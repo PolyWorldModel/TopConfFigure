@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 6,
+  "pages": 20,
+  "next": "data/agent/analysis/07.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "5ef490672354",
+      "title": "FedUV: Uniformity and Variance for Heterogeneous Federated Learning",
+      "authors": "Ha Min Son, Moon-Hyun Kim, Tai-Myoung Chung, Chao Huang, Xin Liu",
+      "rank": "Poster",
+      "sha256": "a3f0d8e1ab29d92ed2c57d3a0a37933d6b41b407373102fd77a875ebab86926c",
+      "sourcePdfSha256": "d6a2eb1f9c2d6290234bc0b32cbad98854748e1ac9bc628f20e65087577869d8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.18372",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/5ef490672354.png",
+      "paper": "https://arxiv.org/abs/2402.18372",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/30003",
+      "pdf": "https://arxiv.org/pdf/2402.18372#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三条分类器权重奇异值谱",
+          "analysis": "按索引展开的三条下降曲线中，黑虚线表示独立同分布基线，红实线和蓝点划线对应异质训练。左端高度差明显，越靠右三线越接近。",
+          "draw": "在同一坐标系画分类层的奇异值序列，用黑虚线表示同分布基线，以红实线和蓝点划线区分两种异质训练方法。把图例置于右上空白，列明异质参数。",
+          "revise": "将粗灰虚网格换成浅细线，避免和黑虚线混淆。缩短蓝色点划线的重复间隔，让尾部仍能辨认三条曲线，保留头部陡降和末端原有的细小差距。"
+        }
+      }
+    },
+    {
+      "id": "da4b27ea4c97",
+      "title": "Temporal Sparse Autoencoders: Leveraging the Sequential Nature of Language for Interpretability",
+      "authors": "Usha Bhalla, Alex Oesterling, Claudio Mayrink Verdun, Himabindu Lakkaraju, Flavio P. Calmon",
+      "rank": "Oral",
+      "sha256": "e140220a6032cab40b381c6a6c8ed5f3110c9f564da5bb3308ac859e29bc555c",
+      "sourcePdfSha256": "942e9de9cc6364e583f65bf854592f1e3c41ec13f10bb5b917ff24e1a046f72f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.05541",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/da4b27ea4c97.png",
+      "paper": "https://arxiv.org/abs/2511.05541",
+      "conference": "https://iclr.cc/virtual/2026/oral/10008574",
+      "pdf": "https://arxiv.org/pdf/2511.05541#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Syntax Word choice Existing",
+      "content": {
+        "zh-CN": {
+          "heading": "拼接语段上的两排特征激活",
+          "analysis": "左侧用思维气泡区分语言层次，再从两张微型波形图引出右侧放大图。上下两排激活轨迹以相同虚线划分三个语段，旁边各列出本模型最活跃的五项特征。",
+          "draw": "用浅底说明语义、上下文与句法的关系，从两种稀疏自编码器引出激活曲线。共享词元轴，用竖线和底部括号标出三段文本，上下各画五条特征轨迹并单列语义图例。",
+          "revise": "增大右侧轨迹图的刻度与图例字号，让段落分界贯穿上下两图相同词元位置。保留两套颜色各自的特征解释，避免把同色曲线合并为一个跨模型图例。"
+        }
+      }
+    },
+    {
+      "id": "da33830dd677",
+      "title": "Less is More: on the Over-Globalizing Problem in Graph Transformers",
+      "authors": "Yujie Xing, Xiao Wang, Yibo Li, Hai Huang, Chuan Shi",
+      "rank": "Oral",
+      "sha256": "83f399ea2fc3ac16cfaca24768020d82145dd03f4cddeef0b6af72c7dcb9aea7",
+      "sourcePdfSha256": "5a61a1df7fffb3cc6689ce3e8277f72b3ac0c319b25250e37b75a1aecb7c6b31",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/da33830dd677.png",
+      "paper": "https://proceedings.mlr.press/v235/xing24b.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35448",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "k-hop Cora CiteSeer",
+      "content": {
+        "zh-CN": {
+          "heading": "图上跳数与两种注意力分布",
+          "analysis": "三幅折线图沿用五种数据集颜色，横轴均为零至八跳。左图从共同起点展开邻域统计量，中右两图并列两种模型的注意力，便于比较同色峰值所处跳数。",
+          "draw": "以离散跳数为公共横坐标，左侧绘制各数据集的邻域统计，中间和右侧分别绘制标准变换器与节点模型的分跳注意力。五个数据集固定配色，按整数采样点折线连接。",
+          "revise": "将重复图例合并到三图上方，避免遮住红色尖峰的下降段。对齐两个注意力面板的纵轴主刻度，保留左图独立量程，检查绿色与紫色折线的峰位未被平滑移位。"
+        }
+      }
+    },
+    {
+      "id": "47567b8b53db",
+      "title": "Measuring Agents in Production",
+      "authors": "Melissa Pan, Negar Arabzadeh, Riccardo Cogo, Yuxuan Zhu, Alexander Xiong, Lakshya A Agrawal, Huanzhi Mao, Emma Shen, Sid Pallerla, Liana Patel, Shu Liu, Tianneng Shi, Xiaoyuan Liu, Jared Quincy Davis, Emmanuele Lacavalla, Alessandro Basile, Shuyi Yang, Paul Castro, Daniel Kang, Koushik Sen, Dawn Song, Joseph E. Gonzalez, Ion Stoica, Matei Zaharia, Marquita Ellis",
+      "rank": "Oral",
+      "sha256": "aadbbf9881c76524fda4f843c645e23b8c1894dffa385499a4c813da969a11ca",
+      "sourcePdfSha256": "df6e0a6cbf0de8b7ab277e2c89c65dc4aa1de30eaab59af734fa9436f44c7892",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/47567b8b53db.png",
+      "paper": "https://proceedings.mlr.press/v306/pan26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71172",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Risk Mitigation Enabling New Tasks Faster Failure Response Time",
+      "content": {
+        "zh-CN": {
+          "heading": "智能体部署动机与区间横条",
+          "analysis": "七项动机按回答占比降序排列，横条从暖色逐渐过渡到冷色。每条末端横跨带帽误差线，右侧给出百分比和括号中的人数，等比例选项保持相同长度。",
+          "draw": "将多选调查的各项比例画成降序水平条，在估计值两侧绘制自助抽样百分位区间，标记比例及人数。保留并列名次，注明多选属性和总人数，避免按总和重新归一化。",
+          "revise": "在误差线右帽与数值间留固定间隙，拓宽最上方两条的标签区域。将长类别名右对齐于零轴，核查两个同占比选项的条长、人数与区间端点。"
+        }
+      }
+    },
+    {
+      "id": "fd2509b301e9",
+      "title": "Overthinking the Truth: Understanding how Language Models Process False Demonstrations",
+      "authors": "Danny Halawi, Jean-Stanislas Denain, Jacob Steinhardt",
+      "rank": "Spotlight",
+      "sha256": "7e8f68f618b216654428f355576472efb4f521d9ae5e70509c17105c4906dcd4",
+      "sourcePdfSha256": "f58b18ba38cea49b751a61cb5e3d8f1876f291854568502a1cf2ecb778b0b433",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2307.09476",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/fd2509b301e9.png",
+      "paper": "https://arxiv.org/abs/2307.09476",
+      "conference": "https://iclr.cc/virtual/2024/poster/18562",
+      "pdf": "https://arxiv.org/pdf/2307.09476#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Layer Heads Text",
+      "content": {
+        "zh-CN": {
+          "heading": "错误示范下的层与注意力头干预",
+          "analysis": "左框用同一批短句对调红绿情感标签，中间按层画校准准确率，蓝线与黑虚线提供无示例和随机参照。右图沿用红绿配色，成对展示三种注意力头干预条件。",
+          "draw": "做三联分类分析，先用上下两组相同句子展示正确与错误标注，再画逐层干预的校准准确率和参照线。末栏按无干预、随机头、选定头分组，每组并列两种示范条件。",
+          "revise": "将右图图例中挤在一起的色块和说明分开，保持红绿顺序与左侧示例一致。对齐两张定量图的准确率刻度，明确显示柱图非零下界，保留中图随机虚线。"
+        }
+      }
+    },
+    {
+      "id": "e35f4d4c2701",
+      "title": "Kandinsky Conformal Prediction: Efficient Calibration of Image Segmentation Algorithms",
+      "authors": "Joren Brunekreef, Eric Marcus, Ray Sheombarsing, Jan-Jakob Sonke, Jonas Teuwen",
+      "rank": "Poster",
+      "sha256": "156c2b066e1d0ac9adc7b872082020062c3566a5aaf0eac027c73bb9bdb8a3c0",
+      "sourcePdfSha256": "e786b4a8c991b3df9825504c38cc87bccc0230a13bab2e39e9132a733c19fece",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2311.11837",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/e35f4d4c2701.png",
+      "paper": "https://arxiv.org/abs/2311.11837",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31312",
+      "pdf": "https://arxiv.org/pdf/2311.11837#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "红色阶梯与校准对角线",
+          "analysis": "方形坐标内，红色阶梯勾出各预测分数箱的实际准确率，灰色虚线表示完全校准。两线的上下关系随分数改变，左上角单列总体校准误差。",
+          "draw": "为分割模型绘制可靠性图，横轴为预测分数，纵轴为条件准确率。将二十个等宽箱的灰柱顶部连成红色阶梯，叠加单位斜率虚线，左上角标出原始误差。",
+          "revise": "提高浅灰柱与白底的分辨度并压淡网格，使红线与对角线交会处更清楚。保留最右深柱的实际宽度和跃升高度，勿将阶梯拟合成平滑曲线。"
+        }
+      }
+    },
+    {
+      "id": "1bc53b13ad26",
+      "title": "Visual symbolic mechanisms: Emergent symbol processing in Vision Language Models",
+      "authors": "Rim Assouel, Declan Campbell, Yoshua Bengio, Taylor Webb",
+      "rank": "Oral",
+      "sha256": "71d6893bf6a71cd6a6f380b3d4b9437d3a972c0853ef297ef7dfd80f7f7bd01f",
+      "sourcePdfSha256": "08152f1cdfbbddd603eb7588e9516776f6d66c69e9fee451571ca27ac8aec223",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.15871",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/1bc53b13ad26.png",
+      "paper": "https://arxiv.org/abs/2506.15871",
+      "conference": "https://iclr.cc/virtual/2026/poster/10011643",
+      "pdf": "https://arxiv.org/pdf/2506.15871#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Retrieval Heads Selection",
+      "content": {
+        "zh-CN": {
+          "heading": "位置编号机制与三类实证图",
+          "analysis": "左上用实线和虚线分出前馈与注意力，蓝红绿模块串起编号检索、选择及特征检索。其余三格分别从主成分点云、逐层相关性和注意力头的中介效应观察机制。",
+          "draw": "将双色三角形的问答路径放在左上，左下用相同点云按位置和特征分别着色。右上绘逐层相关曲线，右下在层与头编号网格中按三个处理阶段点亮色块。",
+          "revise": "把右下角阶段图例移出深色矩阵，统一三阶段在结构图与矩阵中的色相。点云图例仍按目标属性区分，并让两列层号分别对准上下两排散点。"
+        }
+      }
+    },
+    {
+      "id": "83f396739f11",
+      "title": "Dense Associative Memory with Epanechnikov Energy",
+      "authors": "Benjamin Hoover, Zhaoyang Shi, Krishnakumar Balasubramanian, Dmitry Krotov, Parikshit Ram",
+      "rank": "Spotlight",
+      "sha256": "5021086e92eeef5fe96f37247d86c1be9404ed6e7bc9890722a0aacc842aab93",
+      "sourcePdfSha256": "6dcb775005818d9934d2d68d2c4a5aff9c1b2d30d54a5e176113aa8283d348c9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.10801",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/83f396739f11.png",
+      "paper": "https://arxiv.org/abs/2506.10801",
+      "conference": "https://neurips.cc/virtual/2025/poster/117340",
+      "pdf": "https://arxiv.org/pdf/2506.10801#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "一维能谷与二维记忆等高线",
+          "analysis": "左边两行按低、临界和高参数对比两种能量函数，黑点对应存储模式。右边四幅等高线用蓝星标记保留记忆、红星标记新记忆，灰底圈出无支持区域。",
+          "draw": "用两行三列剖面图比较两种能量在不同参数下的极小值，存储位置配竖虚线。右接四张二维等高线图，按红蓝星号分别列出新生和保留记忆的数量。",
+          "revise": "将曲线图中的图例移出临界参数面板，减细上排粗框，防止遮住基线黑点。放大二维图中相邻红星之间的空隙时同步等比放大等高线，并核对各格计数。"
+        }
+      }
+    }
+  ]
+}

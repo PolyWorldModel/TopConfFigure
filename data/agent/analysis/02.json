@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 2,
+  "pages": 20,
+  "next": "data/agent/analysis/03.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "2add9a089b8d",
+      "title": "Protein Discovery with Discrete Walk-Jump Sampling",
+      "authors": "Nathan C. Frey, Daniel Berenberg, Karina Zadorozhny, Joseph Kleinhenz, Julien Lafrance-Vanasse, Isidro Hotzel, Yan Wu, Stephen Ra, Richard Bonneau, Kyunghyun Cho, Andreas Loukas, Vladimir Gligorijevic, Saeed Saremi",
+      "rank": "Oral",
+      "sha256": "dc3cfb46da400dc24b592acff1c0a9df59d0022fbd4c6d0f2072e6ca407f23a2",
+      "sourcePdfSha256": "3510fd410267c846d6cf493ef315372b2edd5bd93bf57f0f012cae96a5945cb1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.12360",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/2add9a089b8d.png",
+      "paper": "https://arxiv.org/abs/2306.12360",
+      "conference": "https://iclr.cc/virtual/2024/poster/17386",
+      "pdf": "https://arxiv.org/pdf/2306.12360#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "五幅彩色带状结构的采样时序",
+          "analysis": "五个带状结构沿水平方向依次排开，以青、蓝、紫、红、黄区分类别。下方仅用一根从起点指向终点的长箭头，提示这些快照来自同一采样链。",
+          "draw": "将已有的五幅结构渲染图按采样顺序等高排列，保留每幅内部的明暗和遮挡。让类别使用离散色相，在白底下方另画时间方向箭头，中央置原有估计量符号。",
+          "revise": "给相邻的蓝色与紫色结构增加横向留白，压低末幅黄色的亮度以看清细轮廓。只调整图幅和光照对比，保持带状结构形态与原始排列次序。"
+        }
+      }
+    },
+    {
+      "id": "2235cc33e1dc",
+      "title": "Understanding and Mitigating Numerical Sources of Nondeterminism in LLM Inference",
+      "authors": "Jiayi Yuan, Hao Li, Xinheng Ding, Wenya Xie, Yu-Jhe Li, Wentian Zhao, Kun Wan, Jing Shi, Xia Hu, Zirui Liu",
+      "rank": "Oral",
+      "sha256": "b089c98760cedfd8e0a66b0498c7f28cf048193b2681ef5e114f5b74e62ad4d2",
+      "sourcePdfSha256": "39822f2798f17bbb1845b3d8e2f0356640771a219be76ac67d5c7b8ed46b2edb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.09501",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/2235cc33e1dc.png",
+      "paper": "https://arxiv.org/abs/2506.09501",
+      "conference": "https://neurips.cc/virtual/2025/oral/130305",
+      "pdf": "https://arxiv.org/pdf/2506.09501#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Qwen2.5-7B-Instruct DeepSeek-R1-Distill-Llama-8B DeepSeek-R1-Distill-Qwen-7B",
+      "content": {
+        "zh-CN": {
+          "heading": "推理精度箱线与批量分歧示例",
+          "analysis": "左侧四色箱线图展示各模型的准确率分布，右侧从同一道数学题分出两条回答。批量大小加粗，黄色突出思路分叉，红绿底和对错图标强调结果差异。",
+          "draw": "左栏绘四种模型在同一精度下的准确率箱线图并保留离群点。右栏在题目框下并排对齐两行推理设置，将不同批量的回答上下展示，标亮分歧片段和最终判定。",
+          "revise": "给左图图例和最高离群点留出距离，把右侧两行推理设置都放到所属回答上方。保留示例中的原始输出字符，确保只突出批量差异及对应结论。"
+        }
+      }
+    },
+    {
+      "id": "ffeb13991201",
+      "title": "DD-Ranking: Rethinking the Evaluation of Dataset Distillation",
+      "authors": "Zekai Li, Xinhao Zhong, Samir Khaki, Zhiyuan Liang, Yuhao Zhou, Mingjia Shi, Ziqiao Wang, Xuanlei Zhao, Wangbo Zhao, Ziheng Qin, Mengxuan Wu, Pengfei Zhou, Haonan Wang, David Junhao Zhang, Jia-Wei Liu, Shaobo Wang, Dai Liu, Linfeng Zhang, Guang Li, Kun Wang, Zheng Zhu, Zhiheng Ma, Joey Tianyi Zhou, Jiancheng Lv, Yaochu Jin, Peihao Wang, Kaipeng Zhang, Lingjuan Lyu, Yiran Huang, Zeynep Akata, Zhiwei Deng, Xindi Wu, George Cazenavette, Yuzhang Shang, Justin Cui, Jindong Gu, Qian Zheng, Hao Ye, Shuo Wang, Xiaobo Wang, Yan Yan, Angela Yao, Mike Zheng Shou, Tianlong Chen, Hakan Bilen, Baharan Mirzasoleiman, Manolis Kellis, Konstantinos N. Plataniotis, Zhangyang Wang, Bo Zhao, Yang You, Kai Wang",
+      "rank": "Oral",
+      "sha256": "c0cd75890e77115108f18bf7de01e27a3c1e2927c048609c08f8f7718677f6e7",
+      "sourcePdfSha256": "3462c3963137de1b5a01d8d2e4f0c7aa20a182a63c741171361d63b146bd4230",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.13300",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/ffeb13991201.png",
+      "paper": "https://arxiv.org/abs/2505.13300",
+      "conference": "https://neurips.cc/virtual/2026/poster/139355",
+      "pdf": "https://arxiv.org/pdf/2505.13300#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Soft Label DD Method MTT DATM",
+      "content": {
+        "zh-CN": {
+          "heading": "硬软标签底色与随机对照线",
+          "analysis": "两个数据集分别成图，蓝线是蒸馏结果，橙线是配套随机选择结果。左图用淡紫和浅粉分隔硬软标签训练，右图以整片粉底标明统一的软标签条件。",
+          "draw": "并排比较两种数据集及每类样本数设置，横轴依给定次序列出方法，纵轴用测试准确率。各方法下放蓝橙配对点并连线，另用背景色带标出标签条件。",
+          "revise": "让左图两种底色的交界准确落在 MTT 与 DATM 之间，右图保持整段软标签底色。保留方形和三角形的原始分组，给贴近上界的末端数据点留白。"
+        }
+      }
+    },
+    {
+      "id": "c08400ac0cab",
+      "title": "Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing",
+      "authors": "Jiacheng Miao, Jin Mu, Guanhua Chen, James Zou",
+      "rank": "Oral",
+      "sha256": "ef927c8cf4db1ad334adedf99073b2933655e50a5b43ddd0ae90aa41983ad03d",
+      "sourcePdfSha256": "26e39241ef51acbe15e3a4d521902a4cc5297523953f9af013dfa34e27575076",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2608.07437",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/c08400ac0cab.png",
+      "paper": "https://arxiv.org/abs/2608.07437",
+      "conference": "https://neurips.cc/virtual/2026/poster/152494",
+      "pdf": "https://arxiv.org/pdf/2608.07437#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "False discovery Fisher-R1 mutation burden",
+      "content": {
+        "zh-CN": {
+          "heading": "异常点检验案例与分层准确率",
+          "analysis": "共用问题下两张散点图分别展示原始量和秩，蓝橙直线对应不同统计方法，沿下方推理读到检验结论。右侧堆放两组难度的横条图。",
+          "draw": "让同一假设检验案例占左侧两栏，依次对齐观测点、方法选择和结论。右侧按相同模型顺序排易难两组准确率，用斜纹标出目标模型。",
+          "revise": "放大秩图上方异常点的说明，让两套横纵轴中的秩标识可辨。给右边条末数值留足空间，左下两种检验的概率值与拒绝判断要分别对应。"
+        }
+      }
+    },
+    {
+      "id": "61ac300ea7fe",
+      "title": "Better than Average: Spatially-Aware Aggregation of Segmentation Uncertainty Improves Downstream Performance",
+      "authors": "Vanessa Emanuela Guarino, Claudia Winklmayr, Jannik Franzen, Josef Lorenz Rumberger, Manuel Pfeuffer, Sonja Greven, Klaus Maier-Hein, Carsten T. Lüth, Christoph Karg, Dagmar Kainmueller",
+      "rank": "Highlight",
+      "sha256": "65235572757f4ef68b5a15409fcd6de3b1221c9409a4d26f2f009721fdea8267",
+      "sourcePdfSha256": "c8fc8919098740aebdab9eba472afd2512f65e145fe9bdde7c7c8312ed47595e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.29941",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/61ac300ea7fe.png",
+      "paper": "https://arxiv.org/abs/2603.29941",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/37954",
+      "pdf": "https://arxiv.org/pdf/2603.29941#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "不确定性网格的聚合与反例",
+          "analysis": "上半部由彩色像素网格缩成单个分数，再列出检测任务和像素统计反例。下半部展开强度分布、分割掩码、空间邻域和多指标混合模型。",
+          "draw": "先用一张不确定性图和一个圆形分数说明聚合，再以小网格对照相同均值下的不同空间结构。底排用并列浅底卡片展示各类聚合依据。",
+          "revise": "加深右上反例编号旁的格线与标注，给中部检测示意的浅色数值提高对比度。将下方空间感知范围线对准掩码和邻域两块，避开强度统计。"
+        }
+      }
+    },
+    {
+      "id": "c74bf425311d",
+      "title": "On the Estimation of Image-matching Uncertainty in Visual Place Recognition",
+      "authors": "Mubariz Zaffar, Liangliang Nan, Julian F. P. Kooij",
+      "rank": "Highlight",
+      "sha256": "2d3dcef8df38a4596e7bfa1819db22d15156dc4b51aa2da891c23ad7f8e4966d",
+      "sourcePdfSha256": "ea3ae75c4e801719fb65b1776833fbc2f2680074bc984631cf6e658f7506faf5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.00546",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/c74bf425311d.png",
+      "paper": "https://arxiv.org/abs/2404.00546",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/29898",
+      "pdf": "https://arxiv.org/pdf/2404.00546#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "地点识别的八条查准查全曲线",
+          "analysis": "横轴召回率、纵轴精确率。红蓝实线和绿色点线区分三类不确定性估计，黑色虚线标出 SUE，图例将每种方法与对应分值并排。",
+          "draw": "在单位方形坐标内比较地点识别方法，按方法族指定色系，以黑色宽虚线突出空间基线。图例逐行列出类别、名称与原始汇总分数。",
+          "revise": "将右下的大图例搬到图外，完整露出深蓝色 BTL 轨迹。三条绿色点线采用不同点距，检查高召回区的交会位置和图例对应关系。"
+        }
+      }
+    },
+    {
+      "id": "b8204be0e539",
+      "title": "Intrinsic Entropy of Context Length Scaling in LLMs",
+      "authors": "Jingzhe Shi, Qinwei Ma, Hongyi Liu, Hang Zhao, Jeng-Neng Hwang, Lei Li",
+      "rank": "Oral",
+      "sha256": "f16ad96ffbc71aa97126ce0efb1f9b4733626ba2141a9264ea29de34dfdd25cd",
+      "sourcePdfSha256": "8ad42ee3c44778dee164038820c53bf8dd04a975b6ca182d44864123a8e3cdd1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.01481",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/b8204be0e539.png",
+      "paper": "https://arxiv.org/abs/2502.01481",
+      "conference": "https://iclr.cc/virtual/2026/oral/10006783",
+      "pdf": "https://arxiv.org/pdf/2502.01481#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Context Length",
+      "content": {
+        "zh-CN": {
+          "heading": "上下文长度的损失分解与实测",
+          "analysis": "左图绿线递减、橙线递增，深蓝合成曲线的低点用红点和竖虚线定位。中图按语料规模比较验证损失差，右图按模型规模展示可见比例与错误率。",
+          "draw": "将理论曲线和两组观测分栏，先标出总损失最低处及对应长度，再画各训练规模相对自身最小值的损失差，最后以可见上下文比例作横轴画错误率。",
+          "revise": "减淡中图粗网格并放大数据规模图例，将过长的标题拆成两行。保留左图无刻度的示意轴，中图长度与右图比例分别标明，避免两者共用刻度。"
+        }
+      }
+    },
+    {
+      "id": "9c2cd4c5decc",
+      "title": "Is it Thinking or Cheating?  Detecting Implicit Reward Hacking by Measuring Reasoning Effort",
+      "authors": "Xinpeng Wang, Nitish Joshi, Barbara Plank, Rico Angell, He He",
+      "rank": "Oral",
+      "sha256": "54544bd7630d4729394e12e0281f4b3c5b183e26445b68fd790df200fd8cd393",
+      "sourcePdfSha256": "12de6af91ec31edf4fc28096328e5630ad0b18f2143b02f07c056d7f65e407ce",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.01367",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/9c2cd4c5decc.png",
+      "paper": "https://arxiv.org/abs/2510.01367",
+      "conference": "https://iclr.cc/virtual/2026/oral/10010464",
+      "pdf": "https://arxiv.org/pdf/2510.01367#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "TRACE CoT Monitor 7B CoT Monitor 14B",
+      "content": {
+        "zh-CN": {
+          "heading": "题号泄露案例与两组检测分数",
+          "analysis": "左侧题卡以红字标出题号，下方粉色气泡展示推理和答案。右侧双柱图共用 F1 纵轴，三档蓝色代表不同规模的监测模型，橙色突出 TRACE。",
+          "draw": "左栏用简短题卡和回答气泡展示线索泄露，突出题号与答案的对应。右侧按两种漏洞来源分面，固定四种检测方法的柱序，柱顶标明三位小数。",
+          "revise": "给题卡和回答气泡之间增加间距，保留题号红色及推理中的加粗片段。两组条形共用底部图例，调淡穿过数值的水平网格，保持相同纵轴上下限。"
+        }
+      }
+    }
+  ]
+}

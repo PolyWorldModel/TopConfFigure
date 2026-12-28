@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 6,
+  "pages": 20,
+  "next": "data/agent/architecture/07.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "5c958babe120",
+      "title": "CREIMBO: Cross-Regional Ensemble Interactions in Multi-view Brain Observations",
+      "authors": "Noga Mudrik, Ryan Ly, Oliver Ruebel, Adam S. Charles",
+      "rank": "Spotlight",
+      "sha256": "1adec15cc9a11096a9c04fee75c36e3a34184f538fa887e11ee8ad6399a64982",
+      "sourcePdfSha256": "e38f9f10e65006adad3b45ab39dd3f52c7366ab9bf6f494cbc473d5fc6c5e843",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.17395",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/5c958babe120.png",
+      "paper": "https://arxiv.org/abs/2405.17395",
+      "conference": "https://iclr.cc/virtual/2025/poster/31159",
+      "pdf": "https://arxiv.org/pdf/2405.17395#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "跨会话脑区观测与共享动力学",
+          "analysis": "酒红上框按会话并排画脑区星点和长短不一的记录。左下共享系统向上提供局部观测，右下紫框将各会话拆成成员矩阵、活动轨迹和随时间变化的动力学权重。",
+          "draw": "采用上宽下分的布局，把不同会话的脑区图与记录条带一一配对。下方从共享神经元集合引出动力学先验，用虚弧线送入各会话的权重图，以粉色框区分特有和共有模式。",
+          "revise": "将顶部粉色说明分配到各自记录图的上下空白，缩短跨会话引线。下排保持星点颜色与矩阵列一致，拉开虚弧线和时间轴，区分浅色星点与未观测灰圆。"
+        }
+      }
+    },
+    {
+      "id": "06ba66bf5fee",
+      "title": "MKGL: Mastery of a Three-Word Language",
+      "authors": "Lingbing Guo, Zhongpu Bo, Zhuo Chen, Yichi Zhang, Jiaoyan Chen, Yarong Lan, Mengshu Sun, Zhiqiang Zhang, Yangyifei Luo, Qian Li, Qiang Zhang, Wen Zhang, Huajun Chen",
+      "rank": "Spotlight",
+      "sha256": "983210108a7731aca039299c8471828e4936041b53ae4c33d4467198c1dd8078",
+      "sourcePdfSha256": "02552bb9876c37f1475421d2ac39cb0e54a6351a23c351be29a0d3afb274637a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.07526",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/06ba66bf5fee.png",
+      "paper": "https://arxiv.org/abs/2410.07526",
+      "conference": "https://neurips.cc/virtual/2024/poster/94246",
+      "pdf": "https://arxiv.org/pdf/2410.07526#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Token Embedding Tokenizer",
+      "content": {
+        "zh-CN": {
+          "heading": "知识图谱词元与双检索器旁路",
+          "analysis": "左侧自下而上串起词典指令、分词、嵌入和评分层。中部放大特殊词元的处理细节，右下和右上两组叠片借虚线分别接入上下文与分数检索。",
+          "draw": "沿左侧搭建由文本指令向上通往知识图谱词表的语言模型，放大嵌入层和评分层到中栏。右侧以错位薄片画两套检索器，用带字母的虚线连接各处理步骤。",
+          "revise": "减少评分层放大框中交叉细线的视觉重量，将步骤文字移到虚线弯折外侧。核对实体和关系符号在分词行与组合嵌入行的位置对应，保留两条不同回路。"
+        }
+      }
+    },
+    {
+      "id": "2e81c07a45fd",
+      "title": "OrthCaps: An Orthogonal CapsNet with Sparse Attention Routing and Pruning",
+      "authors": "Xinyu Geng, Jiaming Wang, Jiawei Gong, Yuerong Xue, Jun Xu, Fanglin Chen, Xiaolin Huang",
+      "rank": "Poster",
+      "sha256": "23c97592bee2b27cdccbde094af76a7c33db1f8c4e2d1e79132190656990e3af",
+      "sourcePdfSha256": "beb64863bca3265e7a483e4d70a0331fcb00c3fb49528b10a627eaeead7a5091",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.13351",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/2e81c07a45fd.png",
+      "paper": "https://arxiv.org/abs/2403.13351",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31115",
+      "pdf": "https://arxiv.org/pdf/2403.13351#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "胶囊预测的动态路由反馈环",
+          "analysis": "从左至右，低层胶囊经权重变换得到预测向量，交叉连线表示按耦合系数加权求和。激活得到高层胶囊后，底部折线回到系数计算处形成迭代。",
+          "draw": "用紫、绿、黄、粉四色排列输入、预测、汇总及输出向量，在汇总与输出之间竖放激活块。预测到汇总用多对多箭头，下方给出临时变量更新和归一化回路。",
+          "revise": "扩大交叉连线区，将首行耦合系数的下标移离箭头。上移加权求和式并补足画布左侧留白，核对反馈先更新临时变量再经归一化返回路由。"
+        }
+      }
+    },
+    {
+      "id": "f4b1009c0b1c",
+      "title": "Rethinking Decoder Design: Improving Biomarker Segmentation Using Depth-to-Space Restoration and Residual Linear Attention",
+      "authors": "Saad Wazir and Daeyoung Kim",
+      "rank": "Poster",
+      "sha256": "f5f222d030e47cc52d8448e3e3f07b8d83cfcfe05de84c9ff009787ffe389bb5",
+      "sourcePdfSha256": "177f346608831206e83111abb13b1a16fee2fd8df00cc6f017ae88958c991939",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.18335",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/f4b1009c0b1c.png",
+      "paper": "https://arxiv.org/abs/2506.18335",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33682",
+      "pdf": "https://arxiv.org/pdf/2506.18335#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "分割解码器阶梯与模块拆解",
+          "analysis": "左侧五级编码特征沿虚线接入阶梯状解码器，蓝绿两类上采样块逐级向上连接。下排展开卷积与注意力模块，右侧长栏单独拆解紫色残差线性注意力块。",
+          "draw": "以五条水平跳连搭起编码和解码主图，沿上升阶梯放置两种上采样块及各尺度输出头。底部按模块底色展开算子序列，将带查询、键、值的残差支路竖排在最右。",
+          "revise": "拉开各输出头上采样倍率与箭头尖端的间距，增大右栏查询、键、值分支之间的空隙。逐级检查蓝绿上采样块的切换位置和桥接层独立输出。"
+        }
+      }
+    },
+    {
+      "id": "2bb664642f4a",
+      "title": "Action-Guided Attention for Video Action Anticipation",
+      "authors": "Tsung-Ming Tai, Sofia Casarin, Andrea Pilzer, Werner Nutt, Oswald Lanz",
+      "rank": "Poster",
+      "sha256": "1f7f4e93811092b4bf4374b13724845df7a39c8fbc585a0c618cbc0550bbc6a7",
+      "sourcePdfSha256": "7d4f7811caed2eab73350d3bb2e0bcee8c76bd2f7767462805a5ada0ce464951",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.01743",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/2bb664642f4a.png",
+      "paper": "https://arxiv.org/abs/2603.01743",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006903",
+      "pdf": "https://arxiv.org/pdf/2603.01743#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "动作预测与帧嵌入双时间轴门控",
+          "analysis": "顶端红线覆盖历史预测，蓝线截取最近窗口，下方绿色帧嵌入与蓝线对齐。中部多头注意力产生历史上下文，右端门控把它与当前帧合成新预测。",
+          "draw": "以双时间轴展开动作预判网络，历史预测经指数移动平均生成查询，近期预测和帧嵌入分别供给键和值。用叠层虚框画多头计算，右侧画互补门权重及加和输出。",
+          "revise": "把红蓝时间窗的端点分别对准首末预测，绿色末帧单独引到门控区。放大两个乘法节点的间距，将互补权重写在对应分支上，避免误读为两路共用同一权重。"
+        }
+      }
+    },
+    {
+      "id": "d82ceeb9c9f7",
+      "title": "Orthrus: Memory-Efficient Parallel Token Generation via Dual-View Diffusion",
+      "authors": "Chien Van Nguyen, Chaitra Hegde, Van Cuong Pham, Ryan A. Rossi, Franck Dernoncourt, Thien Huu Nguyen",
+      "rank": "Spotlight",
+      "sha256": "11dba4d39b50432bae1522d4fdfa87f6705ab3570e4c781dce60386c750e3475",
+      "sourcePdfSha256": "05d0b0f20ee4fdb1139e7b914a5de91f0dcceb3d13c42b9a99e6708f9f533d7f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.12825",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/d82ceeb9c9f7.png",
+      "paper": "https://arxiv.org/abs/2605.12825",
+      "conference": "https://neurips.cc/virtual/2026/poster/150719",
+      "pdf": "https://arxiv.org/pdf/2605.12825#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Orthrus Block Attention",
+      "content": {
+        "zh-CN": {
+          "heading": "双注意力头共享缓存与权重初始化",
+          "analysis": "左侧从模型堆栈引出单块放大图，蓝色雪花标记冻结路径，红色火焰标记可训练扩散头，绿色框代表共享缓存。右边虚框用三条竖箭头展示权重初始化。",
+          "draw": "从嵌入层到语言模型头竖排网络，放大中间一块，画出归一化后的自回归头和扩散头并联、共享一份键值缓存。右栏按查询、键、值三列画由冻结头初始化扩散头的映射。",
+          "revise": "将绿色缓存连线绕至两头下方并各设接点，避免看成注意力头串联。挪开压在权重框角上的雪花与火焰，保持右栏三组权重一一向下对应，初始化箭头与前向流分区。"
+        }
+      }
+    },
+    {
+      "id": "abfc6de6c8cd",
+      "title": "FFN Fusion: Rethinking Sequential Computation in Large Language Models",
+      "authors": "Akhiad Bercovich, Mohammad Dabbah, Omri Puny, Ido Galil, Amnon Geifman, Yonatan Geifman, Izhak Golan, Ehud Karpas, Itay Levy, Zach Moshe, Najeeb Nabwani, Tomer Ronen, Itamar Schen, Elad Segal, Ido Shahaf, Oren Tropp, Ran Zilberstein, Ran El-Yaniv",
+      "rank": "Spotlight",
+      "sha256": "8d18770f3bea87de7feb54d949ab635ced3e2445e154a8bb20b06c491440c162",
+      "sourcePdfSha256": "2cf2ae4b6fc98c148e83314f33140eb7cdb107b03a92b78715785f89c06cc03e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.18908",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/abfc6de6c8cd.png",
+      "paper": "https://arxiv.org/abs/2503.18908",
+      "conference": "https://neurips.cc/virtual/2025/poster/117498",
+      "pdf": "https://arxiv.org/pdf/2503.18908#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "Apply Puzzle FFN Fusion Attention",
+      "content": {
+        "zh-CN": {
+          "heading": "剪枝后连续前馈层的加宽融合",
+          "analysis": "虚线把三座自下而上的网络堆栈隔开。原始紫色前馈层与绿色注意力层交替，中栏部分绿块消失且紫块变窄，右栏用带黑边的宽紫条列出合并的层号。",
+          "draw": "用三列自底向上的网络展示前馈层融合。先绘完整交替块，再按剪枝结果删去部分注意力块并缩窄前馈块，最后把连续前馈层按原分组装入宽框，用弧箭头标出两次变换。",
+          "revise": "将步骤文字移离竖向虚线，统一保留的绿色注意力块宽度。右栏三组融合框中逐一列清层号，尤其分开第二至四层和第五至六层，避免误并为单一宽层。"
+        }
+      }
+    },
+    {
+      "id": "920bef97d173",
+      "title": "On the Role of Computation in Reinforcement Learning",
+      "authors": "Raj Ghugare, Michał Bortkiewicz, Alicja Ziarko, Benjamin Eysenbach",
+      "rank": "Oral",
+      "sha256": "5bdbf11936c89d1c55dce1da8a652841a00c68f49cc8eb9ed3c5a989d3163e92",
+      "sourcePdfSha256": "f0073b73ca6542b51714e391c42a64e22a9f82974d4c76700e87ee71fc0dd8ca",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/920bef97d173.png",
+      "paper": "https://proceedings.mlr.press/v306/ghugare26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71148",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "Recurrent Block Value Linear",
+      "content": {
+        "zh-CN": {
+          "heading": "带外侧回路的策略价值网络",
+          "analysis": "状态从左上沿线性层和归一化层向下进入宽大的循环块，右侧折线标出循环连接。下方经双曲正切与线性变换，接到并列的动作和值输出。",
+          "draw": "用竖向流程表现策略和价值计算。灰色标记状态与输出，浅橙色表示变换层，加宽循环块以容纳两路入口，并从右侧绕回折线，在旁边标出循环变量。",
+          "revise": "把浅橙色连线加深，尤其让循环块顶端与下方交汇处的两个箭头清晰可辨。将动作和值两个灰框对称放在末层下方，保持原图回路方向。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 12,
+  "pages": 20,
+  "next": "data/agent/architecture/13.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "eb7f11c4760f",
+      "title": "Layerwise Federated Learning for Heterogeneous Quantum Clients using Quorus",
+      "authors": "Jason Han, Nicholas S. DiBrita, Daniel Leeds, Jianqiang Li, Jason Ludmir and Tirthak Patel",
+      "rank": "Poster",
+      "sha256": "bdfe007bf95bc37cbf49fe1cf94c57f1587a2fbc24c725eca466609370f72ba3",
+      "sourcePdfSha256": "83510579e07f76b864d2950ea342236589daff32f2149be38820264f9ce398f8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.06228",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/eb7f11c4760f.png",
+      "paper": "https://arxiv.org/abs/2510.06228",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008761",
+      "pdf": "https://arxiv.org/pdf/2510.06228#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Parameter Quantum Computer aggregation",
+      "content": {
+        "zh-CN": {
+          "heading": "异深量子客户端与经典参数总线",
+          "analysis": "紫色聚合服务器在左，浅绿客户端上方排列长度不一的彩色量子线路。上方总线汇回参数，下方总线向各端分发聚合结果，右端图例说明设备差异。",
+          "draw": "画一台经典服务器和一排异构量子客户端，各客户端顶部以不同数量的彩色门层示意可执行深度。上下各铺一条经典通信线，分别指向聚合端和各客户端。",
+          "revise": "将每组量子门和细线路居中放到对应设备上方，拉开与顶端上传总线的间距。统一同层门色但保留各端门数差别，确保下方每条分发箭头止于客户端。"
+        }
+      }
+    },
+    {
+      "id": "396bfb0c2d02",
+      "title": "PINNsFormer: A Transformer-Based Framework For Physics-Informed Neural Networks",
+      "authors": "Zhiyuan Zhao, Xueying Ding, B. Aditya Prakash",
+      "rank": "Poster",
+      "sha256": "e08c877b87c4e0e1b9dd6d02d79d46a0ce80a63fbd6ee01aca8e01204f560fa1",
+      "sourcePdfSha256": "fc89337d7edda40eacd8379efcd1e86be88f28ed03cf7eefd3ea85bf9b8c2c45",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2307.11833",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/396bfb0c2d02.png",
+      "paper": "https://arxiv.org/abs/2307.11833",
+      "conference": "https://iclr.cc/virtual/2024/poster/19142",
+      "pdf": "https://arxiv.org/pdf/2307.11833#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "时空伪序列编码与首项近似解",
+          "analysis": "单个时空坐标在左侧扩展成双列伪序列，经混合网络送入上下两排编码器和解码器。右端绿色输出列与输入同标长度，橙色高亮将首项单独引出。",
+          "draw": "从空间与时间两格输入展开为多行伪序列，用括号标长度。混合网络分别接入浅黄编码层和浅蓝解码层，再经输出网络得到等长单列，框选首格作为近似解。",
+          "revise": "让两端长度括号各自对齐序列首尾，拉开编码堆栈向下的箭头与模块边框。右端橙色高亮只覆盖第一格，确保近似解引线从该格中心出发。"
+        }
+      }
+    },
+    {
+      "id": "ff1d5cf98807",
+      "title": "Improved Operator Learning by Orthogonal Attention",
+      "authors": "Zipeng Xiao, Zhongkai Hao, Bokai Lin, Zhijie Deng, Hang Su",
+      "rank": "Spotlight",
+      "sha256": "35ab96c838426715c74b55431d79f78f970048bdeb2c98e1c56e8df8815cc7e8",
+      "sourcePdfSha256": "c3753de72e1cd6ff57c49947c50a92a6bf9ddf3e44e0f89c51708a5a603534a6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/ff1d5cf98807.png",
+      "paper": "https://proceedings.mlr.press/v235/xiao24c.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34901",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Orthogonal Attention Input function",
+      "content": {
+        "zh-CN": {
+          "heading": "正交注意力与逐层特征上行通路",
+          "analysis": "左侧输入函数色图与离散点集接入上下两套编码器。上排正交注意力逐层更新解表示，下排神经网络块通过垂直箭头供给同层特征，最右输出等值色图。",
+          "draw": "把函数场和离散点集共同接到双编码器，上排串接正交注意力，下排串接特征块。让各列特征垂直向上汇入注意力，省略段上下对齐，末端展示预测函数场。",
+          "revise": "缩短两排中段省略号的占宽，给前后箭头上方的层号留足位置。逐列核对下排输出与上行特征的索引，保留原始分区色图和输出等值线的区别。"
+        }
+      }
+    },
+    {
+      "id": "343497895275",
+      "title": "InterpreTabNet: Distilling Predictive Signals from Tabular Data by Salient Feature Interpretation",
+      "authors": "Jacob Yoke Hong Si, Wendy Yusi Cheng, Michael Cooper, Rahul Krishnan",
+      "rank": "Spotlight",
+      "sha256": "628ac498b5c1d57fc1dd65b8404477e3e4f89487edbc594e23477f8363687fee",
+      "sourcePdfSha256": "05fdd9e14e02415af86d3e8493e6551ee26b5523471769a733357815322c5f08",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/343497895275.png",
+      "paper": "https://proceedings.mlr.press/v235/si24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33065",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "表格注意力的逐步采样回路",
+          "analysis": "两列重复结构均从底部的特征概率柱出发，经向上采样得到紫框中的稀疏柱，再送入特征变换器。顶部横线传递特征，折向下方的支路连接下一步注意力。",
+          "draw": "沿水平轴展开两个决策步，每步下方画Gumbel-Softmax分布，用红色点框圈出特征参数，向上连接紫色点划框中的样本。将特征分拆后的两路分别接至上层主线与下一步。",
+          "revise": "扩大概率图底沿与参数符号的距离，让红框只围住参数行。适当错开半透明样本柱的纵深位置，并确认两处采样箭头各自对应同一步的分布与样本。"
+        }
+      }
+    },
+    {
+      "id": "43861de060fe",
+      "title": "Towards Interpretable and Efficient Attention: Compressing All by Contracting a Few",
+      "authors": "Qishuai Wen, Zhiyuan Huang, Chun-Guang Li",
+      "rank": "Spotlight",
+      "sha256": "9862c08d98e2c9485b51d890c1d53edac31bdfacff6690cf12fc4ad77b359617",
+      "sourcePdfSha256": "fce68e675177fc2e960d5f52b69ab214c5ef7cdbdf935d233ddfb4ab2f1704ad",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.16875",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/43861de060fe.png",
+      "paper": "https://arxiv.org/abs/2509.16875",
+      "conference": "https://neurips.cc/virtual/2025/poster/119786",
+      "pdf": "https://arxiv.org/pdf/2509.16875#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Contraction Broadcast Extraction",
+      "content": {
+        "zh-CN": {
+          "heading": "注意力模块展开与子空间收缩",
+          "analysis": "蓝色引线从左侧网络中的CBSA框引出中央放大结构，按自下而上顺序展示代表提取、收缩和广播。右侧四幅椭圆图用红蓝箭头比较子空间变形。",
+          "draw": "左栏竖画图像到词元的主干并框选注意力层，中栏展开投影、池化、交叉注意力、自注意力和矩阵广播，右栏以同一输入椭圆对照四种注意力操作的输出分布。",
+          "revise": "减淡左栏贯穿主干的粗背景箭头，扩大中央注意力矩阵旁路与维度标记的间距。右侧保留黄蓝椭圆的轴向和红蓝箭头指向，放大底部图例以便核读。"
+        }
+      }
+    },
+    {
+      "id": "564ed9a5aed4",
+      "title": "InfLLM: Training-Free Long-Context Extrapolation for LLMs with an Efficient Context Memory",
+      "authors": "Chaojun Xiao, Pengle Zhang, Xu Han, Guangxuan Xiao, Yankai Lin, Zhengyan Zhang, Zhiyuan Liu, Maosong Sun",
+      "rank": "Poster",
+      "sha256": "23e399b4ee929db49ea059d6794b8aefc8ef62f0737d5d0df75774a9c1b7569b",
+      "sourcePdfSha256": "f3ce2fa33579836017e00fa58cb09198f1125f4f23d099324d65d86e3c97b21c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.04617",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/564ed9a5aed4.png",
+      "paper": "https://arxiv.org/abs/2402.04617",
+      "conference": "https://neurips.cc/virtual/2024/poster/94480",
+      "pdf": "https://arxiv.org/pdf/2402.04617#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Initial Tokens Local Tokens Current Tokens",
+      "content": {
+        "zh-CN": {
+          "heading": "代表词元检索与缓存重组",
+          "analysis": "底部按时间排列初始、移出、局部与当前词元。黄色移出块向上组成记忆单元，各取代表供查询，检索结果夹在绿色初始块和紫色局部块间送入模型。",
+          "draw": "用分色小方块画历史键值与当前输入，把移出窗口的块分组存放于左上记忆库。每组抽一个代表，接收当前词元查询后，将命中组与两端保留块拼成当前缓存。",
+          "revise": "将底部两个括号的引出线分别弯向记忆库与查询框，拉开其交叠区域。核对粉色当前词元有查询和直接输入两条路径，虚框缓存内只保留绿、黄、紫三段。"
+        }
+      }
+    },
+    {
+      "id": "e2d3cedbcdba",
+      "title": "Transferring Linear Features Across Language Models With Model Stitching",
+      "authors": "Alan Chen, Jack Merullo, Alessandro Stolfo, Ellie Pavlick",
+      "rank": "Spotlight",
+      "sha256": "d89c8682fc5ca05a732d6b6d130f9ad97de6ac23965b60fb90f147c94d28eeed",
+      "sourcePdfSha256": "14fe841ac5d586ffc254ebf04696ac44e5cbe2a83dc72a8242445c28f325dfda",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.06609",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/e2d3cedbcdba.png",
+      "paper": "https://arxiv.org/abs/2506.06609",
+      "conference": "https://neurips.cc/virtual/2025/poster/118079",
+      "pdf": "https://arxiv.org/pdf/2506.06609#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Model FLOPs random",
+      "content": {
+        "zh-CN": {
+          "heading": "双向模型拼接与特征迁移",
+          "analysis": "左侧两座模型塔之间穿过橙绿两条仿射映射。右上用沙漏状编解码器和训练曲线展示自编码器迁移，右下用二维与三维向量说明同一映射的用途。",
+          "draw": "画出两套残差流的对应层，用橙色和绿色箭头标明双向变换。右侧先示意映射如何并入编码器、解码器权重，旁置随机与拼接初始化的算力曲线，下面补两种空间的向量示例。",
+          "revise": "将两座模型塔之间的交叉线做成无连接的跨线，避免两个方向被看成汇流。放大训练图右侧两条色标的潜变量刻度，核对下方向量箭头与上方变换符号同向。"
+        }
+      }
+    },
+    {
+      "id": "8511b6b003ca",
+      "title": "Transformer brain encoders explain human high-level visual responses",
+      "authors": "Hossein Adeli, Sun Minni, Nikolaus Kriegeskorte",
+      "rank": "Spotlight",
+      "sha256": "c7bccb4acfc42442d0a5d9aaace516bd4ba7f3e86a9a88d1bc8d23ea0ad6b46c",
+      "sourcePdfSha256": "96ad7b203248ce459413abd7a429efa614046efce051c4c821d0051c4009c340",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.17329",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/8511b6b003ca.png",
+      "paper": "https://arxiv.org/abs/2505.17329",
+      "conference": "https://neurips.cc/virtual/2025/poster/117806",
+      "pdf": "https://arxiv.org/pdf/2505.17329#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "脑区查询引导视觉特征读取",
+          "analysis": "左图用雪花和火焰区分冻结的图像主干与可训练解码端，彩色查询经线性层输出脑响应。右图展开单个脑区的查询、位置编码和图像词元如何生成顶点预测。",
+          "draw": "先竖画图像块经过冻结自注意力主干，再让脑区查询进入交叉注意力解码器。右侧拆解单个查询，以位置增强的键计算注意力分数，与值向量相乘后线性映射至脑区顶点。",
+          "revise": "在左侧两套网络之间为位置编码线单独开辟通道，区分加法节点与交叉走线。右图将查询、键、值标记紧贴各自入口，确保图像词元的值支路绕过位置加法。"
+        }
+      }
+    }
+  ]
+}

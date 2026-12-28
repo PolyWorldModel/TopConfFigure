@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 12,
+  "pages": 26,
+  "next": "data/agent/pipeline/13.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "1f83c5815a6f",
+      "title": "Don't Trust: Verify -- Grounding LLM Quantitative Reasoning with Autoformalization",
+      "authors": "Jin Peng Zhou, Charles Staats, Wenda Li, Christian Szegedy, Kilian Q. Weinberger, Yuhuai Wu",
+      "rank": "Poster",
+      "sha256": "5cace0393cbb741e99d3dee58baf620951e261194e4ebc80e520f0978756f1f7",
+      "sourcePdfSha256": "a8ec9d31b2d96eac058fe5fd3ec14a2b55a0bfe1d86bc4e19814322391afae04",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.18120",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/1f83c5815a6f.png",
+      "paper": "https://arxiv.org/abs/2403.18120",
+      "conference": "https://iclr.cc/virtual/2024/poster/18508",
+      "pdf": "https://arxiv.org/pdf/2403.18120#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Informal Statement Informal Solution then",
+      "content": {
+        "zh-CN": {
+          "heading": "非形式化答案的双列证明核验",
+          "analysis": "左框用点线划分自然语言和形式语言，模型图标串起命题与解答。右框并列两份候选解，绿色底纹凸显答案之别，黄色证明占位块向下接勾叉判定。",
+          "draw": "以求正根为例，左侧画题目、解答及两者的形式化转换。右侧让两种候选各占一列，纵向对齐命题、证明片段、定理证明器和验证结果。",
+          "revise": "扩大右框两条候选路径之间的留白，把回折连线移至卡片外。逐列核对高亮的根、形式命题中的集合与底部勾叉，避免给两列套用同一答案。"
+        }
+      }
+    },
+    {
+      "id": "5561b1ad011a",
+      "title": "ACM-MILP: Adaptive Constraint Modification via Grouping and Selection for Hardness-Preserving MILP Instance Generation",
+      "authors": "Ziao Guo, Yang Li, Chang Liu, Wenli Ouyang, Junchi Yan",
+      "rank": "Spotlight",
+      "sha256": "7e1c83b51a812cffab4b52d1154f29198b4a8dd0cdcf7797318da7af7c1818eb",
+      "sourcePdfSha256": "c24cd8608677dbba4adb23aa4312ca6ae813537c8cfe0cee16306bea8cdb1565",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/5561b1ad011a.png",
+      "paper": "https://proceedings.mlr.press/v235/guo24d.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33006",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Resample Merge in training",
+      "content": {
+        "zh-CN": {
+          "heading": "二部图分组重采样与局部改写",
+          "analysis": "输入二部图向右进入编码器、向下进入嵌入模型。蓝绿虚框圈出两组约束及其概率，重采样区域与橙色特征在中部汇合，淡紫解码路径折向右下的新实例。",
+          "draw": "从约束和变量两列节点画起，上方列出分组，中间标出各组潜表示与概率。分开绘制训练重采样和推理先验入口，下接嵌入支路，末端用金色显示被改写节点。",
+          "revise": "把中部蓝绿概率标签与组框留出一行间隔，虚线重采样框避开下方橙色节点。对照输入与结果，确认仅选中组的约束符号带撇号，变量序号不变。"
+        }
+      }
+    },
+    {
+      "id": "2bf5aaa9d39b",
+      "title": "A Matter of TASTE: Improving Coverage and Difficulty of Agent Benchmarks",
+      "authors": "Tomer Keren, Nitay Calderon, Asaf Yehudai, Yotam Perlitz, Michal Shmueli-Scheuer, Roi Reichart",
+      "rank": "Poster",
+      "sha256": "bbcbeb423e2815c89c15ac46d830823125cd7b9b0c056b8632002ad5db7242ee",
+      "sourcePdfSha256": "e0e21561535846fe5bd96210317977b04c23aa37bbcd6f60a5589214384f2bec",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.28556",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/2bf5aaa9d39b.png",
+      "paper": "https://arxiv.org/abs/2605.28556",
+      "conference": "https://neurips.cc/virtual/2026/poster/150438",
+      "pdf": "https://arxiv.org/pdf/2605.28556#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "task Adaptive Contrastive",
+      "content": {
+        "zh-CN": {
+          "heading": "三阶段工具序列生成与领域双柱",
+          "analysis": "左上从有效与无效序列反馈进入采样循环，再经距离矩阵到三色聚类。下半分区画任务实例化、验证和演变，右侧按三个领域逐行并列性能与覆盖率。",
+          "draw": "把方法区排成上二下一的三个阶段，彩色字母圆点表示工具序列，聚类中心用深色块标出。另设窄栏按航空、零售和电信排列金青双柱，区分性能与覆盖率。",
+          "revise": "为距离矩阵和聚类分界之间留出箭头空间，降低阶段标题灰底的对比度。右栏把红色下降比例和绿色上升比例各自对准对应柱组，勿与柱内原值混排。"
+        }
+      }
+    },
+    {
+      "id": "c733104dea29",
+      "title": "Multi-Draft Speculative Sampling: Canonical Decomposition and Theoretical Limits",
+      "authors": "Ashish Khisti, M.Reza Ebrahimi, Hassan Dbouk, Arash Behboodi, Roland Memisevic, Christos Louizos",
+      "rank": "Spotlight",
+      "sha256": "3c158f61bbc0388071c48ed97f71d761832dc9f5a7e2451e368b9d4135477771",
+      "sourcePdfSha256": "47f9100d2d411067d945e845fd842de663c8d7115ef32d47be4cccc44b2cc036",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.18234",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/c733104dea29.png",
+      "paper": "https://arxiv.org/abs/2410.18234",
+      "conference": "https://iclr.cc/virtual/2025/poster/29904",
+      "pdf": "https://arxiv.org/pdf/2410.18234#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Sampling Speculative Importance",
+      "content": {
+        "zh-CN": {
+          "heading": "多草稿合流后的两步采样",
+          "analysis": "左端多行草稿分别来自同一分布，箭头汇入带权采样框。中间连线上标出所选样本及分布，再经第二个推测采样框输出服从目标分布的样本。",
+          "draw": "沿水平中线布置两个圆角采样器，第一框较高以容纳权重函数，左侧用首两行、省略号和末行代表多份草稿；把中间样本与最终分布直接标在线上方。",
+          "revise": "将上下草稿的斜箭头改成对称入射，给权重公式的下标留出底部空隙。两步编号沿同一基线排列，并辨清中间分布的索引 I 与输入草稿编号。"
+        }
+      }
+    },
+    {
+      "id": "13283fbaa93e",
+      "title": "A Unified Perturbation Framework for Analyzing Leaderboard Stability and Manipulation",
+      "authors": "Hosna Oyarhoseini, Jimmy Lin, Amir-Hossein Karimi",
+      "rank": "Poster",
+      "sha256": "bb16820b502f6645ad801c2ef493eff994aa1618a88e8b4940342fdced6a5915",
+      "sourcePdfSha256": "a035410f691e16390629274c4c533e4d4eabd9e3ac8ef31b567c49075f95eb76",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.15761",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/13283fbaa93e.png",
+      "paper": "https://arxiv.org/abs/2605.15761",
+      "conference": "https://neurips.cc/virtual/2026/poster/148880",
+      "pdf": "https://arxiv.org/pdf/2605.15761#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Drop Flip Top-k membership",
+      "content": {
+        "zh-CN": {
+          "heading": "成对比较扰动与排名指标传递",
+          "analysis": "蓝栏从投票记录拟合实力分，紫栏将四类候选变动经影响度公式关联到三项排序目标。绿栏以阈值线、名次迁移和区间图分别呈现四种分析输出。",
+          "draw": "按蓝、紫、绿三列画排名稳定性分析，先列成对比较表与拟合分数，再以四张小卡区分记录变动和成员移除。将影响度公式接至三项目标，右栏配编号结果示意。",
+          "revise": "放大中栏目标卡和右上小折线的标注。为第二项输出中变红的 B 点增加目标说明，核对名次连线及区间端点，避免把阈值虚线画成变化轨迹。"
+        }
+      }
+    },
+    {
+      "id": "f3259d9de3a2",
+      "title": "Personalized Decision Modeling: Utility Optimization or Textualized-Symbolic Reasoning",
+      "authors": "Yibo Zhao, Yang Zhao, Hongru Du, Hao Frank Yang",
+      "rank": "Spotlight",
+      "sha256": "92bc801bf8991c963bbdc5d4bb78ee38bf245ba3b747b629237c2301ac4c6c04",
+      "sourcePdfSha256": "88f9105fcbab45e35d261cb681a42e15d4007ebd54c708a65512398641b6fcb8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.02194",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/f3259d9de3a2.png",
+      "paper": "https://arxiv.org/abs/2511.02194",
+      "conference": "https://neurips.cc/virtual/2025/poster/118043",
+      "pdf": "https://arxiv.org/pdf/2511.02194#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "群体效用搜索与个体语义更新",
+          "analysis": "顶排六幅等高图用红圈收缩和圈内轨迹区分符号搜索与模板调整。下排先列约束及特征，再画群体候选函数筛选和个体文本反馈回路，最后给出两项结果。",
+          "draw": "在流程上方并排放两组三帧等高图，以红圈和红点表现两级搜索。下方用候选函数及损失配对展示群体优化，再将所选函数引向偏好模板、文本损失和梯度更新。",
+          "revise": "放大两组三帧之间的最优化公式，给个体更新回路下方的文本框增加行距。区分群体索引与个体索引，确认红圈从群体末帧到个体首帧的位置保持衔接。"
+        }
+      }
+    },
+    {
+      "id": "b3db727810d7",
+      "title": "Active Sequential Posterior Estimation for Sample-Efficient Simulation-Based Inference",
+      "authors": "Sam Griesemer, Defu Cao, Zijun Cui, Carolina Osorio, Yan Liu",
+      "rank": "Poster",
+      "sha256": "8cef101d794460888c710551956b13eb2e92f171066e715742a2e40e9972dd7e",
+      "sourcePdfSha256": "94885894e00da8ef1a7acabe5f3597f8cb8fb2b19fb1dea9fdc16638dca35dc5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.05590",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/b3db727810d7.png",
+      "paper": "https://arxiv.org/abs/2412.05590",
+      "conference": "https://neurips.cc/virtual/2024/poster/94187",
+      "pdf": "https://arxiv.org/pdf/2412.05590#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "主动后验估计的五步采样回路",
+          "analysis": "绿色编号从下方提议分布开始，经左侧筛选、上方模拟器到右侧密度估计器，再由底部后验返回。黑线传样本，蓝色点线回传估计器信息供下一轮筛选。",
+          "draw": "将五步后验估计按顺时针布置，在左栏用等高椭圆示意候选筛选，顶栏分出潜变量与观测，右栏以多层分布表示流模型，底边用条件后验连接下一轮提议分布。",
+          "revise": "把红色潜变量积分说明向模拟器下方居中，给蓝色反馈虚线独立通道。检查候选池与入选批次的索引上限，确保参数和模拟观测成对汇入训练箭头。"
+        }
+      }
+    },
+    {
+      "id": "07a3b888984b",
+      "title": "No Need to Talk: Asynchronous Mixture of Language Models",
+      "authors": "Anastasiia Filippova, Angelos Katharopoulos, David Grangier, Ronan Collobert",
+      "rank": "Spotlight",
+      "sha256": "e9b062e7eee7c225f085b1530689d505f81bd1962864cb81b9cbd83c0707810d",
+      "sourcePdfSha256": "9eddd51c21eafcf3f9400a666b6ad5fb2d39f59ad5d3499995813cca9f9c89d2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.03529",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/07a3b888984b.png",
+      "paper": "https://arxiv.org/abs/2410.03529",
+      "conference": "https://iclr.cc/virtual/2025/poster/28307",
+      "pdf": "https://arxiv.org/pdf/2410.03529#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "专家容量约束下的行排序分配",
+          "analysis": "左组直接按行挑选专家，右组用交叉箭头把同一评分矩阵重排后再分配。青、橙、紫三列对应三个专家，行的深浅随置换保留，圆形编号列出分配次序。",
+          "draw": "并列展示同一个三乘三评分矩阵的两种分配顺序。固定列色标识专家，用明暗区分行，右侧按行最小值排序并画行间映射，分配结果用同色编号圆点表示。",
+          "revise": "给交叉置换箭头加大水平间隔，并在矩阵侧标原行号。保持每个专家只占一个圆点，核对右边结果按排序后的行序读取，勿把底色深浅当作分数大小。"
+        }
+      }
+    }
+  ]
+}

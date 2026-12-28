@@ -1,0 +1,109 @@
+{
+  "purpose": "pipeline",
+  "page": 26,
+  "pages": 26,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "da0b01871c96",
+      "title": "Towards the Explainability of Temporal Graph Networks via Memory Backtracking and Topological Attribution",
+      "authors": "Yazheng Liu, Xi Zhang, Sihong Xie, Hui Xiong",
+      "rank": "Spotlight",
+      "sha256": "adbe255c4521b2a66ad133c6b958d1f0376299f078b820af1b1e295d0c919f09",
+      "sourcePdfSha256": "eb48db2e2134ce157aa2d92bbdfd8fa66f127e1faea54a27c52029867a3f7b83",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/da0b01871c96.png",
+      "paper": "https://proceedings.mlr.press/v306/liu26gd.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61239",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Batch 1 Memory Message",
+      "content": {
+        "zh-CN": {
+          "heading": "时序图记忆更新与归因回溯",
+          "analysis": "上排沿青色箭头从带时间戳的图进入两批记忆更新和嵌入模块。下排改由右向左阅读，锁形图标标示固定记忆的做法，另一框将空间与时间贡献分路追溯再汇总。",
+          "draw": "从四节点时序图展开事件消息、记忆更新和目标嵌入，沿用节点编号与记忆色块。让预测输出向下接入解释方法对照，分别展示固定记忆与经拓扑归因、记忆回溯求和的路径。",
+          "revise": "拉开两批消息与更新箭头的间距，放大事件下标和更新字样。下排将青色求和回路与黑色回溯线分层，确认右到左的解释顺序和上下两批间的记忆传递方向。"
+        }
+      }
+    },
+    {
+      "id": "5d75fa98b03b",
+      "title": "Treatment Responder Classification with Abstention",
+      "authors": "Haoxiang Wang, Aoqi Zuo, Ziyan Wang, Zhiheng Zhang, Erdun Gao, Kun Zhang, Haoxuan Li, Mingming Gong",
+      "rank": "Spotlight",
+      "sha256": "2065c06e68984cb90e74f4f0b2cf1af853afb9c11db82811622b1654f1fa5381",
+      "sourcePdfSha256": "ef1a62a92a99c7054d2111f96ec822d617470af50c61cd6651f4aa6a49ae467d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/5d75fa98b03b.png",
+      "paper": "https://proceedings.mlr.press/v306/wang26ly.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63541",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "条件风险分流的三种分类出口",
+          "analysis": "输入经预测器后分为风险评估与预测保留两路。上方拒判器把高风险送至弃权框，低风险向下进入保留节点，再由小圆点分向应答者与非应答者两个绿色出口。",
+          "draw": "把治疗应答分类画成带弃权选项的决策流。左边并列竖放输入和预测器，中部上下排拒判与保留模块，右侧分别标出弃权、应答、未应答的函数取值。",
+          "revise": "给条件风险与高风险箭头增加水平长度，使文字不贴边。将低风险标签紧邻向下箭头，保留预测器直达保留框的下路和末端二分圆点，分清两种函数的取值。"
+        }
+      }
+    },
+    {
+      "id": "d10c57cb88a4",
+      "title": "Variational Learning for Insertion-based Generation",
+      "authors": "Yangtian Zhang, Zhe Wang, Arthur Gretton, Rex Ying, David van Dijk, Michalis K. Titsias, Jiaxin Shi",
+      "rank": "Spotlight",
+      "sha256": "314b2f9363a9541caf8593a7def1b9722d82f4f3ec92f2e0424abbb9a5afc1a4",
+      "sourcePdfSha256": "b31fe40af6ffcaec2f7dd686dbd9a9fa9a7cbf5e2b42897ac30f5f0b8a765e27",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.02133",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/d10c57cb88a4.png",
+      "paper": "https://arxiv.org/abs/2606.02133",
+      "conference": "https://icml.cc/virtual/2026/poster/61101",
+      "pdf": "https://arxiv.org/pdf/2606.02133#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "square",
+      "featured": false,
+      "keywords": "start subgoals",
+      "content": {
+        "zh-CN": {
+          "heading": "迷宫锚点间插入新路标",
+          "analysis": "左右两幅黑白迷宫共享绿起点、红色子目标和蓝终点，右图增加分段彩色路径与黄色虚框。下方序列先列出三个空隙，再用同色方框指出选中的插入位置。",
+          "draw": "在相同网格迷宫上分别画初始锚点和细化路径，用不同线色连接各段。下方用箭头序列依次展示锚点、可选空位、选中空位和新坐标，使黄框与地图中的新路标呼应。",
+          "revise": "加深白色走廊里的淡黄路线，把插入坐标移到不挡转弯的位置并加细引线。下方两排虚框按列对齐，确认新点仍落在两个红色子目标之间且路径未穿墙。"
+        }
+      }
+    }
+  ]
+}

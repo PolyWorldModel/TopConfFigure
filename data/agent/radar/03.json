@@ -1,0 +1,78 @@
+{
+  "purpose": "radar",
+  "page": 3,
+  "pages": 3,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "da5f2f52db84",
+      "title": "Common Task Framework For a Critical Evaluation of Scientific Machine Learning Algorithms",
+      "authors": "Philippe Martin Wyder, Judah Goldfeder, Alexey Yermakov, Yue Zhao, Stefano Riva, Jan P. Williams, David Zoro, Amy Sara Rude, Matteo Tomasetto, Joe Germany, Joseph Bakarji, Georg Maierhofer, Miles Cranmer, J. Nathan Kutz",
+      "rank": "Poster",
+      "sha256": "c6c0e635a72466ca5b1759e4bff2662e72593c1d1256078bcbc72c4923e46db8",
+      "sourcePdfSha256": "399e34c2969cbb9276d25c8efe8af4a15430905bc59cbba9cd897b1d33b53184",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.23166",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/da5f2f52db84.png",
+      "paper": "https://arxiv.org/abs/2510.23166",
+      "conference": "https://neurips.cc/virtual/2025/poster/121454",
+      "pdf": "https://arxiv.org/pdf/2510.23166#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "radar",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Lorenz_Official KS_Official Baseline Zeros",
+      "content": {
+        "zh-CN": {
+          "heading": "洛伦兹与KS的十二轴模型轮廓",
+          "analysis": "两幅雷达图均从正右方起按逆时针排列十二个任务。蓝色方点虚线作基线，各模型以异色点形和透明多边形叠加，共用底部图例及含负值的径向尺度。",
+          "draw": "将两个数据集各自入选的模型画在等径雷达图上，任务编号与角度逐一对应。用粗蓝虚线标基线，实线配不同顶点符号标模型，底部汇列两图涉及的方法。",
+          "revise": "把密集的径向数值放到两条任务轴之间的空隙并加白色底衬，缩小中心方块。保留负值起点和每图各自入选的方法，拉开两圆相邻的任务标签。"
+        }
+      }
+    },
+    {
+      "id": "4fc5665a1940",
+      "title": "Raptor: Scalable Train-Free Embeddings for 3D Medical Volumes Leveraging Pretrained 2D Foundation Models",
+      "authors": "Ulzee An, Moonseong Jeong, Simon Austin Lee, Aditya Gorla, Yuzhe Yang, Sriram Sankararaman",
+      "rank": "Spotlight",
+      "sha256": "52e9f68a6bea394236352ca3ddc66066eedf173a1d5829bf08864dd1f588bf79",
+      "sourcePdfSha256": "e5a5a0474341be450fd5e8ca425b974663539cf2d71b7c052ce981cf1714526a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/4fc5665a1940.png",
+      "paper": "https://proceedings.mlr.press/v267/an25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46452",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "radar",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Raptor Organ Nodule",
+      "content": {
+        "zh-CN": {
+          "heading": "十轴医学影像任务相对性能雷达",
+          "analysis": "十条任务轴围成一圈，六种方法以半透明多边形叠加。径向刻度按Raptor作参照，蓝字给出其各任务原始得分，带加号的脑影像任务另用回归指标。",
+          "draw": "以各任务的参照方法得分归一化半径，沿十个方向排列医学影像任务，绘制六条方法轮廓。蓝色主线顶点标原始分数，用加号区别回归任务，图例置于圆周外下方。",
+          "revise": "降低重叠多边形的填充浓度，将相对刻度移到避开右上蓝字的空隙并加白色衬底。给右下回归轴的加号留出间距，保留各轴蓝字原值与归一化半径的区别。"
+        }
+      }
+    }
+  ]
+}

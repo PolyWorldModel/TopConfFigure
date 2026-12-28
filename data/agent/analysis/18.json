@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 18,
+  "pages": 20,
+  "next": "data/agent/analysis/19.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "3d36e2f0754c",
+      "title": "Near-Optimal Private Linear Regression via Iterative Hessian Mixing",
+      "authors": "Omri Lev, Moshe Shenfeld, Vishwak Srinivasan, Katrina Ligett, Ashia C. Wilson",
+      "rank": "Spotlight",
+      "sha256": "dad550434b6188a85e8dd0d2711293d7712fb749266ff32f01771f03403fd203",
+      "sourcePdfSha256": "d3596588e54db02a187c6cedf0448a9745bc3bc144cad35d2e574aae9ee471ad",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/3d36e2f0754c.png",
+      "paper": "https://proceedings.mlr.press/v306/lev26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64874",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Concrete Slump Fertility",
+      "content": {
+        "zh-CN": {
+          "heading": "四数据集上的隐私预算与超额风险",
+          "analysis": "四栏共用对数隐私预算轴，圆点、星号和菱形沿各自曲线标出测量位置。纵轴上方的科学计数倍率提示各数据集风险量级，底部统一列出三种方法。",
+          "draw": "横排四个回归数据集，分别画超额经验风险随隐私预算的变化。给三种估计器分配橙色圆点、蓝色星号和绿色菱形，叠加已有区间带，在每栏上沿标明纵轴倍率。",
+          "revise": "将首个预算刻度稍向图内收，避免与纵轴最低读数相碰。前三栏与末栏的科学计数倍率分别保留，底部绿色图例改用与图中一致的短虚线和菱形。"
+        }
+      }
+    },
+    {
+      "id": "502261ed130d",
+      "title": "Neural Thickets: Diverse Task Experts Are Dense Around Pretrained Weights",
+      "authors": "Yulu Gan, Phillip Isola",
+      "rank": "Spotlight",
+      "sha256": "fc284a888601ce1a8e6162c0c72b1fcb0d711869e6224fe94984ae4cdfb36f49",
+      "sourcePdfSha256": "b62650322be7780c2bd32bc6f7606f096f7f8292d50df9390c780a822a43f6ce",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/502261ed130d.png",
+      "paper": "https://proceedings.mlr.press/v306/gan26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65901",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Large model Small model Gaussian",
+      "content": {
+        "zh-CN": {
+          "heading": "权重邻域解密度与训练成本联图",
+          "analysis": "左边两个虚线圆以黑星标记预训练权重，用彩色斑块示意不同规模下的任务解集合。中间曲线给出解密度随规模的变化，右边另列准确率轨迹和训练计算量。",
+          "draw": "以一对等大搜索窗口示意小模型与大模型周围的任务解分布，黑星置于中心。在示意图旁接四任务的规模曲线，再用实虚线区分推理次数，附窄柱图比较训练开销。",
+          "revise": "给大模型示意图的四条专家引线留出边缘空间，避免穿过无关色块。右侧准确率图和计算量柱图之间加宽空隙，保留单次与多次推理各自的绿色点形。"
+        }
+      }
+    },
+    {
+      "id": "99633d39d731",
+      "title": "SCOPE: Saliency-Coverage Oriented Token Pruning for Efficient Multimodel LLMs",
+      "authors": "Jinhong Deng, Wen Li, Joey Tianyi Zhou and Yang He",
+      "rank": "Poster",
+      "sha256": "6ba2ab8f8ce0a1dd2f2d0affbaf67227aa40822bc0698cf54b2a2b593d8d7bf0",
+      "sourcePdfSha256": "50a1f9a32777dc0f7146ace8a1c49fe58a99e44c97018447a1aff06c81fde14e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.24214",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/99633d39d731.png",
+      "paper": "https://arxiv.org/abs/2510.24214",
+      "conference": "https://neurips.cc/virtual/2025/poster/116033",
+      "pdf": "https://arxiv.org/pdf/2510.24214#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Tail Tokens Attention Value Selected Token",
+      "content": {
+        "zh-CN": {
+          "heading": "词元覆盖散点与长尾注意力分析",
+          "analysis": "左侧四格用深浅蓝点区分选中与未选词元，中部排序曲线以底色和断轴突出注意力头尾差别。右侧雷达图把四种剪枝方法放在同一组任务轴上。",
+          "draw": "将视觉词元剪枝拆成三组证据，先对齐两种选择规则的点云，再绘制带头尾分区的降序注意力曲线并嵌入尾部统计表，最后以八轴雷达图比较各方法任务表现。",
+          "revise": "拉开中图断轴两侧的排名数字，在尾部括线与曲线之间留白。雷达图减淡多边形填色并把外圈数值向外错开，保持左栏同一示例的点云坐标一致。"
+        }
+      }
+    },
+    {
+      "id": "0ae8dc66e22f",
+      "title": "NorMuon: Making Muon more efficient and scalable",
+      "authors": "Zichong Li, Liming Liu, Chen Liang, Weizhu Chen, Tuo Zhao",
+      "rank": "Spotlight",
+      "sha256": "980cf119b36f94026313a294e37731cd08580aeb585ba84b85dc9d25cf9d7e64",
+      "sourcePdfSha256": "3f329b739da82a20b2b1b5bde2d080785d9075f17da03de75bfbb0e803efd2b5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/0ae8dc66e22f.png",
+      "paper": "https://proceedings.mlr.press/v306/li26dh.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61880",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "AdamW Muon NorMuon",
+      "content": {
+        "zh-CN": {
+          "heading": "更新方向奇异谱与逐神经元范数",
+          "analysis": "四种优化器沿用同一套线色，左图按降序画归一化奇异值，右图按升序排列每个神经元的更新范数。两条黑虚线都标在一，便于比较曲线偏离基准的程度。",
+          "draw": "左右并列呈现矩阵层面与神经元层面的更新分布，分别按奇异值降序和范数升序绘线。给四个优化器稳定配色，各以黑色水平虚线标出单位参照。",
+          "revise": "把黑虚线置于数据线下方，缩短虚线段以露出贴近一的红线。为右端急升处留出边距，左图高值超出显示范围处标明截断，勿将两图索引强行对齐。"
+        }
+      }
+    },
+    {
+      "id": "13e9a500e97d",
+      "title": "Preserving Deep Representations in One-Shot Pruning: A Hessian-Free Second-Order Optimization Framework",
+      "authors": "Ryan Lucas, Rahul Mazumder",
+      "rank": "Poster",
+      "sha256": "ca26fe29ef666028bfb352abf384b5da197cbcfedb3804f7815fa7cea301b80f",
+      "sourcePdfSha256": "354ba6382e31928f7d198e2b876d81acd0e85aa9507512f04559110d7235f847",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.18376",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/13e9a500e97d.png",
+      "paper": "https://arxiv.org/abs/2411.18376",
+      "conference": "https://iclr.cc/virtual/2025/poster/28931",
+      "pdf": "https://arxiv.org/pdf/2411.18376#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Pruning Iteration (Block)",
+      "content": {
+        "zh-CN": {
+          "heading": "不同损失参数下的逐块剪枝准确率",
+          "analysis": "两个模型各占一栏，蓝到红的连续配色区分逐渐增大的参数值。每个圆点对应一次按块剪枝，后半段曲线逐渐分开，左右实验的迭代总数不同。",
+          "draw": "为两组模型和数据集分别画准确率随剪枝块次变化的折线族，参数从小到大使用冷暖渐变，按实际块数布置整数刻度。每幅图用双列图例列出该实验独有的取值。",
+          "revise": "减淡密集竖网格，给接近重合的暖色曲线配不同空实标记。保留左图至第九块、右图至第十六块的范围，核对最高参数只出现在右栏。"
+        }
+      }
+    },
+    {
+      "id": "3ca7afb22440",
+      "title": "Scalable inference of functional neural connectivity at submillisecond timescales",
+      "authors": "Arina Medvedeva, Edoardo Balzani, Alex H Williams, Stephen L Keeley",
+      "rank": "Poster",
+      "sha256": "914f206067aaf025b8576c4a6858ea8cb288b1c23b94bb9ef16d80c198002804",
+      "sourcePdfSha256": "f0c7a8bf570d8965d16fde4616938fbaad4f1fc05a296b7596c196823f9e3122",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.20966",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/3ca7afb22440.png",
+      "paper": "https://arxiv.org/abs/2510.20966",
+      "conference": "https://neurips.cc/virtual/2025/poster/115667",
+      "pdf": "https://arxiv.org/pdf/2510.20966#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "neuron neurons observed",
+      "content": {
+        "zh-CN": {
+          "heading": "脉冲分箱精度与存储开销",
+          "analysis": "左侧把多神经元脉冲经滤波汇总到非线性单元，旁列三种分箱下的响应与黑色真值。两幅误差折线和右端分组柱分别展示离散化偏差与存储成本。",
+          "draw": "从脉冲历史窗引出四路滤波器并回连观测神经元，沿同一时间轴竖排分箱响应和真值，右接两层误差曲线及按记录时长分色的对数存储柱图。",
+          "revise": "拉开响应列与误差列，给纵向标签留白。对齐四条响应的零时刻，误差图保留由小到大的分箱刻度，存储图仍从连续记录起按分箱递减排列。"
+        }
+      }
+    },
+    {
+      "id": "35679e7bc791",
+      "title": "Overcoming PINNs Failure Modes In High Dimension With Low-Rank Fourier Sum",
+      "authors": "Natan Kaminsky, Daniel Freedman, Kira Radinsky",
+      "rank": "Spotlight",
+      "sha256": "800254b466dd8575420e4f191fed272876da8ab15d94a9f1223072008c473807",
+      "sourcePdfSha256": "580527fb758c15350c997f41cdf0a5d6d68ed85da9c061349bdaa8e3cdecb9b9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/35679e7bc791.png",
+      "paper": "https://proceedings.mlr.press/v306/kaminsky26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62522",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三类方程的解场与损失错位",
+          "analysis": "对流、反应、波动各占一组四宫格。上排并列预测场和真解，下排用暖色误差场定位偏差，再以红蓝对数曲线对照相对误差与训练损失的演化。",
+          "draw": "把三类偏微分方程横排，每组按预测、真值、绝对误差、训练轨迹组织四格。场图各附细色条，右下用红线标相对均方根误差、蓝线标损失并保留尖峰。",
+          "revise": "加宽三组之间的空隙，放大预测场旁的小量级色标，避免与真值量程混读。波动方程的步数轴减少刻度密度，图例移出蓝色尖峰区，保留原对数纵轴。"
+        }
+      }
+    },
+    {
+      "id": "ef0bb0f4bf63",
+      "title": "Revealing and Mitigating Over-Attention in Knowledge Editing",
+      "authors": "Pinzheng Wang, Zecheng Tang, Keyan Zhou, Juntao Li, Qiaoming Zhu, Min Zhang",
+      "rank": "Poster",
+      "sha256": "4b793667f2a8fbec0629ef7398a513f32b1aa6b25f729ac86be7df35a3c24b48",
+      "sourcePdfSha256": "ead677c3d577ed1cde632c052c0bc9de6c25487296917f41e52af223f237eb0f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.14838",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/ef0bb0f4bf63.png",
+      "paper": "https://arxiv.org/abs/2502.14838",
+      "conference": "https://iclr.cc/virtual/2025/poster/30995",
+      "pdf": "https://arxiv.org/pdf/2502.14838#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "located Tower Eiffel",
+      "content": {
+        "zh-CN": {
+          "heading": "知识编辑前后注意力跨词偏移",
+          "analysis": "顶栏定义反事实编辑和节点图例。下方按词竖排隐藏状态，黄色突出受编辑影响的列，紫色连线深浅表现注意力强弱，右侧长句上方的成对条图展示额外影响。",
+          "draw": "用竖虚线分开原始召回、编辑后召回与长上下文测试三段。每个词上方堆叠灰色状态块、绿色多边形和紫色注意力节点，顶部用蓝条对比候选答案。",
+          "revise": "为右侧跨多个词的紫色曲线分配不同弧高，维持原有深浅排序。黄色高亮只沿受影响的词列延伸，将勾叉与对应的编辑前后条图对齐，避免指向左侧示例。"
+        }
+      }
+    }
+  ]
+}

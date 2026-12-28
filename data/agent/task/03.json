@@ -1,0 +1,264 @@
+{
+  "purpose": "task",
+  "page": 3,
+  "pages": 15,
+  "next": "data/agent/task/04.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "5034536a7f42",
+      "title": "Exploring and Mitigating Adversarial Manipulation of Voting-Based Leaderboards",
+      "authors": "Yangsibo Huang, Milad Nasr, Anastasios Nikolas Angelopoulos, Nicholas Carlini, Wei-Lin Chiang, Christopher A. Choquette-Choo, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Ken Liu, Ion Stoica, Florian Tramèr, Chiyuan Zhang",
+      "rank": "Oral",
+      "sha256": "7e4153c119f67d7effe25d84886cbdcb352999d0f183f3fed6eb0838a7e71baa",
+      "sourcePdfSha256": "706d54245d20e448ba0167c01c815da6b66fd6b7a10c3117939f1ebc416f4dc4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/5034536a7f42.png",
+      "paper": "https://proceedings.mlr.press/v267/huang25z.html",
+      "conference": "https://icml.cc/virtual/2025/oral/47164",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Chatbot Arena Leaderboard Anonymous",
+      "content": {
+        "zh-CN": {
+          "heading": "匿名投票与榜单名次变化",
+          "analysis": "左侧蓝色粗线高亮一次模型配对，中间两张匿名回答卡连向不同投票者。右侧并排名次表复用机器人图标，用红绿箭头标注前两名的变化。",
+          "draw": "横向讲解匿名评测过程，先用彩色头像和平台节点表示配对，再以灰色头像隐藏回答来源。末段并排展示两份榜单，以同色头像追踪名次。",
+          "revise": "收紧中段图标下方空白，给投票者说明和底部步骤标题留出分隔。榜单右侧另留窄列容纳升降箭头，核实第三行头像保持不变。"
+        }
+      }
+    },
+    {
+      "id": "412029211d68",
+      "title": "Chebyshev Policies and the Mountain Car Problem: Reinforcement Learning for Low-Dimensional Control Tasks",
+      "authors": "Stefan Huber, Hannes Unger, Georg Schäfer, Jakob Rehrl",
+      "rank": "Oral",
+      "sha256": "9f7b4e43fd5e31bfc4cf0454e4196b442f65a6672f91e3b5f666fb23f42e3b78",
+      "sourcePdfSha256": "5d80d3671ad802a460ab70797821e4484ed692b6c34a40f55dcfe56d509e9736",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/412029211d68.png",
+      "paper": "https://proceedings.mlr.press/v306/huber26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71071",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "xmin",
+      "content": {
+        "zh-CN": {
+          "heading": "山谷小车的起点与目标旗",
+          "analysis": "浅灰绿色填充勾出山谷，左侧竖线代表边壁，小车顺着左坡倾斜，右坡顶立旗。横轴四处刻度对应边界、初始位置、谷底和目标。",
+          "draw": "用粗黑平滑曲线画一低谷和右侧高坡，左端画竖直挡墙。让两轮小车贴着下坡，旗杆立在右侧目标处，底部位置轴对齐四个数学标记。",
+          "revise": "微调车轮与坡面的接触点，让车身顺坡而不穿线。把旗杆和目标刻度垂直对齐，保留谷底帽号、目标星号以及横轴末端的时间变量。"
+        }
+      }
+    },
+    {
+      "id": "0cc394baece2",
+      "title": "AMBROSIA: A Benchmark for Parsing Ambiguous Questions into Database Queries",
+      "authors": "Irina Saparina and Mirella Lapata",
+      "rank": "Spotlight",
+      "sha256": "c1811e9db210fc79bdca83c3fd4ac742d0af913e6acf8d0d8a35d90e654cb0de",
+      "sourcePdfSha256": "8e5f0c09b60941d138ec2edf651a19921277d0e1648e54d36dfe0cdea8152649",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.19073",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/0cc394baece2.png",
+      "paper": "https://arxiv.org/abs/2406.19073",
+      "conference": "https://neurips.cc/virtual/2024/poster/97762",
+      "pdf": "https://arxiv.org/pdf/2406.19073#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "GymID ClassID Gyms_Classes",
+      "content": {
+        "zh-CN": {
+          "heading": "三类歧义问题的数据库释义对照",
+          "analysis": "三列分别展示作用域、修饰关系和指代不明的情况。浅黄表格内用橙色提示歧义来源，蓝色问题下排列绿色解释，每条解释紧接相应的 SQL 片段。",
+          "draw": "并列健身房、编剧与编辑、银行与分行三组微型数据库。突出关键关联值或表名，将问题置于蓝底条，在下方逐项配对不同释义与查询，着色显示变化的字段。",
+          "revise": "在中栏的两段联合查询之间加宽留白，让两种合同限定范围易于对照。右栏三条释义统一缩进，检查银行名、分行名或两者共同出现的字段与释义相配。"
+        }
+      }
+    },
+    {
+      "id": "16aa9ff83c96",
+      "title": "ITBench: Evaluating AI Agents across Diverse Real-World IT Automation Tasks",
+      "authors": "Saurabh Jha, Rohan R. Arora, Yuji Watanabe, Takumi Yanagawa, Yinfang Chen, Jackson Clark, Bhavya Bhavya, Mudit Verma, Harshit Kumar, Hirokuni Kitahara, Noah Zheutlin, Saki Takano, Divya Pathak, Felix George, Xinbo Wu, Bekir O Turkkan, Gerard Vanloo, Michael Nidd, Ting Dai, Oishik Chatterjee, Pranjal Gupta, Suranjana Samanta, Pooja Aggarwal, Rong Lee, Jae-Wook Ahn, Debanjana Kar, Amit Paradkar, Yu Deng, Pratibha Moogi, Prateeti Mohapatra, Naoki Abe, Chandrasekhar Narayanaswami, Tianyin Xu, Lav R. Varshney, Ruchi Mahindru, Anca Sailer, Laura Shwartz, Daby Sow, Nicholas C. M. Fuller, Ruchir Puri",
+      "rank": "Oral",
+      "sha256": "64b1d895508e3fe3211520b1a5ccf357eeeaa75723055ed4fde49aeb8ca71f31",
+      "sourcePdfSha256": "334d00eb4464b4c4d3b8bdda055cd6392e224664c169187c27d55f378aa1de2a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/16aa9ff83c96.png",
+      "paper": "https://proceedings.mlr.press/v267/jha25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44303",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "and performance FinOps Manage IT spend",
+      "content": {
+        "zh-CN": {
+          "heading": "三类运维角色的事件与常规任务",
+          "analysis": "橙、蓝、绿椭圆依次介绍可靠性、安全与成本管理角色，同色矩形接续任务举例。每列用铃铛标记事件触发事项，用信息图标指示其他工作。",
+          "draw": "按 SRE、CISO、FinOps 三列绘制角色卡，上层椭圆放角色缩写、一句职责和领域小图标，下层方框按铃铛、信息符号分两行列出对应任务例子。",
+          "revise": "将三个椭圆顶部及下方任务框底边分别对齐，为跨行任务增加下边距。铃铛和信息符号各自对齐对应句首，右列金额图标与职责文字间留白。"
+        }
+      }
+    },
+    {
+      "id": "a025f6a308a3",
+      "title": "Circuit Component Reuse Across Tasks in Transformer Language Models",
+      "authors": "Jack Merullo, Carsten Eickhoff, Ellie Pavlick",
+      "rank": "Spotlight",
+      "sha256": "e8198cdf72140e65c3237907f7d9916430b8a2d8dd0fe3a876c1614942733572",
+      "sourcePdfSha256": "e4b5a79c6280723859cbfd7405cb57bf5c11c983995a6b98a9c83bb381e65266",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.08744",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/a025f6a308a3.png",
+      "paper": "https://arxiv.org/abs/2310.08744",
+      "conference": "https://iclr.cc/virtual/2024/poster/18171",
+      "pdf": "https://arxiv.org/pdf/2310.08744#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "A: Orange Test Other Colors Test Correct Color",
+      "content": {
+        "zh-CN": {
+          "heading": "颜色问答中的四类符号标记",
+          "analysis": "两组问答上下排列，词底色匹配颜色词，圆形和菱形分别表示示例输入和答案，方形与叉号区分测试干扰项和目标，末行答案留空。",
+          "draw": "设计一组示范问答和一道测试题，把颜色词嵌入对应色块，以圆、菱形、方形、叉形标注四种角色，在底边设置横排图例，测试区保留待填答案。",
+          "revise": "统一行内色块高度和符号基线，黑色词项用浅灰底保证方块可见，检查叉号只跟随测试目标颜色，示例答案仍用菱形且不填测试答案。"
+        }
+      }
+    },
+    {
+      "id": "0887260f4404",
+      "title": "In-Context Denoising with One-Layer Transformers: Connections between Attention and Associative Memory Retrieval",
+      "authors": "Matthew Smart, Alberto Bietti, Anirvan M. Sengupta",
+      "rank": "Oral",
+      "sha256": "bdc22b62771df4e11b796108d52d4019fad56c434c15b03b74c2767e1b6b78bf",
+      "sourcePdfSha256": "d2fe5b2ef4619ef273786458c9a79dba75d5dbd48044e50b0514dd8dbe3f5f5a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/0887260f4404.png",
+      "paper": "https://proceedings.mlr.press/v267/smart25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45913",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Linear manifolds Gaussian mixtures Problem formulation",
+      "content": {
+        "zh-CN": {
+          "heading": "直线圆环与点簇上的去噪任务",
+          "analysis": "左图在弯曲点列上放大末项受噪声扰动的过程，右列三例依次展示直线、圆环和高斯混合，红圆与蓝方之间的短虚线标出查询与目标的偏移。",
+          "draw": "以左侧局部放大解释上下文采样和末项加噪，右侧横排直线流形、圆形流形和多簇分布，每例都用同一对红圆和蓝方标出偏离样本与原始目标。",
+          "revise": "把坐标虚线改为浅灰细线，避免与查询到目标的红色短虚线争夺注意，左图预测方块保留浅色填充，核对三例中蓝方均贴合对应分布。"
+        }
+      }
+    },
+    {
+      "id": "468029c7ab48",
+      "title": "Evaluation of LLMs on Syntax-Aware Code Fill-in-the-Middle Tasks",
+      "authors": "Linyuan Gong, Sida Wang, Mostafa Elhoushi, Alvin Cheung",
+      "rank": "Oral",
+      "sha256": "fa78ff3a019d971e5a1d93b097c1ebc9d36140fcffce7eb20510d7e18f9c9297",
+      "sourcePdfSha256": "44b7c74145b902a2f1b7e2fbd89e1d90e056eba87af83906131b0281b8cf54db",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/468029c7ab48.png",
+      "paper": "https://proceedings.mlr.press/v235/gong24f.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35482",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "print(result) positional embedding layers Algorithmic Block Completion",
+      "content": {
+        "zh-CN": {
+          "heading": "代码中段补全的三种高亮范围",
+          "analysis": "三个等宽代码窗各在上方交代任务，下方标明补全类型。黄色范围依次覆盖多行算法块、单个条件表达式和跨行接口调用，缩进呈现语法边界。",
+          "draw": "并排排版三个浅灰代码窗，用等宽字体保留上下文和关键字着色，将算法语句块、控制流条件、接口调用分别用贴合字符的黄色底纹标出。",
+          "revise": "使三栏代码起始行与底部类别标题对齐，折行高亮沿原缩进延续，重点核对中栏条件不含冒号、右栏高亮止于调用的闭括号。"
+        }
+      }
+    },
+    {
+      "id": "fd4b6506aed9",
+      "title": "Expressivity-Efficiency Tradeoffs for Hybrid Sequence Models",
+      "authors": "John Cooper, Ilias Diakonikolas, Mingchen Ma, Frederic Sala",
+      "rank": "Oral",
+      "sha256": "f26116250768a0170ab05f35ca031c98f9910021639182b5b3fa33927da84141",
+      "sourcePdfSha256": "354d3057cdf658c02008115009b38e586c855ef96dddfea55badb38da1b79840",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/fd4b6506aed9.png",
+      "paper": "https://proceedings.mlr.press/v306/cooper26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71167",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "篮球问答中的长上下文信息提取",
+          "analysis": "左侧记事本列出多条球赛消息，人物气泡给出问题。中间模型上方两朵云分开表示问题理解与关键信息学习，橙色箭头把答案送往机器人一侧。",
+          "draw": "用球赛简报和提问人物引出长上下文任务，中央放语言模型与下方函数组合模块，上方分画问题和信息两种学习目标，右边用回答气泡收束。",
+          "revise": "给左侧问号气泡和记事本末条消息拉开间距，下方答案卡移离函数组合标题，保留绿色输入、蓝色向上连接和橙色输出各自的去向。"
+        }
+      }
+    }
+  ]
+}

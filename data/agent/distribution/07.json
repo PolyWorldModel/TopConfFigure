@@ -1,0 +1,264 @@
+{
+  "purpose": "distribution",
+  "page": 7,
+  "pages": 13,
+  "next": "data/agent/distribution/08.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "ddf201241754",
+      "title": "Efficient Estimation of Kernel Surrogate Models for Task Attribution",
+      "authors": "Zhenshuo Zhang, Minxuan Duan, Hongyang R. Zhang",
+      "rank": "Poster",
+      "sha256": "0074b3e3174d3e9ae9d1c8ad5e0eead204d3922b84b675c30ce0c04091ce76ed",
+      "sourcePdfSha256": "aa3f670c553542bfbb521246df550a4e7145a4ca330cb9eb560da2a2eaf8aea0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.03783",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/ddf201241754.png",
+      "paper": "https://arxiv.org/abs/2602.03783",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009657",
+      "pdf": "https://arxiv.org/pdf/2602.03783#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "单样本移除效应的三组成对散点",
+          "analysis": "三个面板轮换留一法、影响函数与线性代理作坐标，每个蓝点代表移除一条训练样本的效应。红虚线配合顶部相关系数，帮助识别密集区及偏离点。",
+          "draw": "将三种归因估计两两配成散点小图，点用半透明蓝色，叠加红色虚线作参照。各图上方列相关系数，下方写成对的方法名，坐标保留各自科学计数倍率。",
+          "revise": "收窄三图间的无效间距，把倍率文字固定到各横轴右下角。降低密集蓝点的不透明度，保留右上方离群点和原虚线斜率，核对下标方法顺序与坐标一致。"
+        }
+      }
+    },
+    {
+      "id": "aef5e15e3089",
+      "title": "Efficiently Vectorized MCMC on Modern Accelerators",
+      "authors": "Hugh Dance, Pierre Glaser, Peter Orbanz, Ryan P Adams",
+      "rank": "Spotlight",
+      "sha256": "4292aabb0cad58766a5ad19526879389d2cc901fb9a190ea6380459de8d3b1cd",
+      "sourcePdfSha256": "66e3227612a477836e8616076a1cb0a1db0c47b6367e066a6771bc84cc04712b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/aef5e15e3089.png",
+      "paper": "https://proceedings.mlr.press/v267/dance25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45532",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "切片收缩次数与多链均值密度",
+          "analysis": "左图蓝色直方展示单次采样的收缩次数，红虚线标均值，黑色点线和虚线标出两种链数下的最大值均值。右图三色密度叠层呈现采样量变化时链均值的集中程度。",
+          "draw": "把每样本的整数收缩次数画为频数直方，叠三条统计参考竖线。右侧放大均值所在区间，按三种样本量绘制平滑密度，从宽到窄叠合蓝、橙、绿填色。",
+          "revise": "将左图图例移到直方外以露出黑色参考线顶端，放大频数轴的百万倍率。右图保持三层密度的原峰高，给窄绿色峰留上边距，避免误把两图纵轴当成同一统计量。"
+        }
+      }
+    },
+    {
+      "id": "8d60854b5436",
+      "title": "Fast-DetectGPT: Efficient Zero-Shot Detection of Machine-Generated Text via Conditional Probability Curvature",
+      "authors": "Guangsheng Bao, Yanbin Zhao, Zhiyang Teng, Linyi Yang, Yue Zhang",
+      "rank": "Poster",
+      "sha256": "971260b558bac3ee297c9e20a274c23f4e32a9762b12f155fb2f9d88099b34f8",
+      "sourcePdfSha256": "4cb2f768f8b815cdce2bf2ceba61722d015cd6b7644ca147177270f5e6a42415",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.05130",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/8d60854b5436.png",
+      "paper": "https://arxiv.org/abs/2310.05130",
+      "conference": "https://iclr.cc/virtual/2024/poster/19201",
+      "pdf": "https://arxiv.org/pdf/2310.05130#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四种文本来源的概率曲率直方图",
+          "analysis": "四个面板按生成模型排列，共用频数纵轴与条件概率曲率横轴。蓝橙半透明柱分别表示人工和机器文本，两峰之间混色的区域显示分布重叠。",
+          "draw": "给四个来源模型各绘一组双分布直方，统一横轴范围和频数上限。以半透明蓝、橙叠加两类文本，保留模型全名和共享曲率轴标题，便于横向比较峰位。",
+          "revise": "将图例从首图移到整行上方，减少长模型名与边框的拥挤。维持各组原始分桶边界，调整透明度让两种柱的低频尾部和中央重叠区都能看清。"
+        }
+      }
+    },
+    {
+      "id": "8821e3624959",
+      "title": "AgentLens: Revealing The Lucky Pass Problem in SWE-Agent Evaluation",
+      "authors": "Priyam Sahoo, Gaurav Mittal, Xiaomin Li, Shengjie Ma, Benjamin Steenhoek, Pingping Lin, Yu Hu",
+      "rank": "Poster",
+      "sha256": "15ecd8fb6231b7367dc31318adbf61a6ffb37dee69eb2d1433b807e5c87dafb8",
+      "sourcePdfSha256": "72686d4865be51184e3d83ad7f5b899b9d8fc92bb8566d4680618fc2de2f5cc5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.12925",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/8821e3624959.png",
+      "paper": "https://arxiv.org/abs/2605.12925",
+      "conference": "https://neurips.cc/virtual/2026/poster/138951",
+      "pdf": "https://arxiv.org/pdf/2605.12925#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Lucky Solid Ideal",
+      "content": {
+        "zh-CN": {
+          "heading": "通过轨迹的质量分区直方图",
+          "analysis": "浅蓝柱表示不同质量分数下的通过轨迹数，红绿虚线把横轴分为三段。淡红、米黄和淡绿底上分别标出类别、数量与占比，区分同为通过的不同过程。",
+          "draw": "沿质量分数画连续分箱的频数柱，在两处分级阈值叠加竖虚线，以三段浅色背景覆盖整个区间。将每类轨迹名称、总数和比例置于对应区域上方。",
+          "revise": "抬高绘图区上限，给中间的类别统计留出独立空白，避免金色文字压住两根高柱。保留阈值穿过分箱的实际位置，核对三类数量之和与总样本量。"
+        }
+      }
+    },
+    {
+      "id": "4c9ca5501e5e",
+      "title": "Provably Accurate Shapley Value Estimation via Leverage Score Sampling",
+      "authors": "Christopher Musco and R. Teal Witter",
+      "rank": "Spotlight",
+      "sha256": "99481acd31738b803cc517f54af172921535c2e4c0d16b4334f925f3b8375c2c",
+      "sourcePdfSha256": "9670636afb471ae22ab19091334ac49dd1b29f3e277ae4ac734ef65eb9280b8d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.01917",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/4c9ca5501e5e.png",
+      "paper": "https://arxiv.org/abs/2410.01917",
+      "conference": "https://iclr.cc/virtual/2025/poster/27831",
+      "pdf": "https://arxiv.org/pdf/2410.01917#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Kernel SHAP Leverage SHAP Optimized Kernel SHAP",
+      "content": {
+        "zh-CN": {
+          "heading": "三种夏普利估计的对角散点",
+          "analysis": "三幅方形散点图采用相同的真值横轴与估计纵轴，灰色等值线提供偏差参照。底部用八组颜色和形状映射数据集，可跟踪离群点在不同方法中的位置。",
+          "draw": "按估计方法横排三个等比例坐标框，在每框画相同的恒等线。将各特征的真实值与预测值配对落点，以半透明符号区分八个数据集，下方集中列出名称与维数。",
+          "revise": "缩小零点附近密集的紫色五边形并保留透明叠色，适度加深灰色对角线。核对三图坐标等比，两个维数相同的数据集仍由朝向不同的三角形区分。"
+        }
+      }
+    },
+    {
+      "id": "cf0790c99b7d",
+      "title": "Feynman-Kac Correctors in Diffusion: Annealing, Guidance, and Product of Experts",
+      "authors": "Marta Skreta, Tara Akhound-Sadegh, Viktor Ohanesian, Roberto Bondesan, Alan Aspuru-Guzik, Arnaud Doucet, Rob Brekelmans, Alexander Tong, Kirill Neklyudov",
+      "rank": "Spotlight",
+      "sha256": "0ef56791b837ac251bbb2f6a47f547f7f4376740d259796434c75856165df499",
+      "sourcePdfSha256": "90d9425b50448b7d120719ba18b031035ae481e0945a6409a396fd87e8c481d6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/cf0790c99b7d.png",
+      "paper": "https://proceedings.mlr.press/v267/skreta25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45056",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "退火与分布乘积的三帧点云",
+          "analysis": "上下两行分别呈现幂次退火和两个分布相乘，时间从左到右递减。青紫半透明点作参照，橙点在末列分别收束于四个角和上下两组之间的两个区域。",
+          "draw": "布置两行三列共享网格的扩散快照，列头标起始、中间和结束时刻。上行叠画原分布与幂次分布，下行叠画两个来源和乘积分布，以橙色突出目标样本。",
+          "revise": "将左列两个公式图例移到行外，露出被白底遮住的散点。降低网格对橙点的遮挡，核对末列上行四簇、下行两簇的位置，保持时间倒序。"
+        }
+      }
+    },
+    {
+      "id": "1ca556871ce9",
+      "title": "Annealing in variational inference mitigates mode collapse: a theoretical study on Gaussian mixtures",
+      "authors": "Luigi Fogliani, Bruno Loureiro, Marylou Gabrié",
+      "rank": "Poster",
+      "sha256": "f8cd433fd961421772a1844f1c172b7b2968a9c4556ed6b4b36210b137869a30",
+      "sourcePdfSha256": "2fdcebe781941ae324ad5890c6917b1fd7983fb8835e25445d69b1dcc247556b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.12923",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/1ca556871ce9.png",
+      "paper": "https://arxiv.org/abs/2602.12923",
+      "conference": "https://neurips.cc/virtual/2026/poster/151971",
+      "pdf": "https://arxiv.org/pdf/2602.12923#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三种变分设置的密度与方差演化",
+          "analysis": "三行对应标准初始化、宽覆盖初始化和退火推断，前四列以蓝实线和红虚线叠画密度快照。最右列单独显示方差轨迹，可对照各行末态的峰数。",
+          "draw": "用三行五列比较高斯混合拟合，前四列按总时长的相同比例取样，叠画目标与近似密度。第五列跟踪两个分量方差及温度相关参照，行首注明初始化和退火条件。",
+          "revise": "扩大方差列与密度阵列之间的间距，增强两条灰线的虚实差异。保留首行线性、下两行对数的方差坐标，核对退火行的蓝色目标也随时间演化。"
+        }
+      }
+    },
+    {
+      "id": "7dd336ebf9d3",
+      "title": "Adaptive Testing for LLM Evaluation: A Psychometric Alternative to Static Benchmarks",
+      "authors": "Peiyu Li, Xiuxiu Tang, Si Chen, Ying Cheng, Ronald Metoyer, Ting Hua, Nitesh V Chawla",
+      "rank": "Spotlight",
+      "sha256": "88ad262531c818a3181b3dc70a4f6aced857cd5d99406e2a2079faf7bfd97f31",
+      "sourcePdfSha256": "d7c8415ffcde83dfce256bc350d415deb16ec674327f3417cd7400c69ce92132",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/7dd336ebf9d3.png",
+      "paper": "https://proceedings.mlr.press/v306/li26fx.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64880",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "ATLAS TinyBenchmarks MetaBench-Primary",
+      "content": {
+        "zh-CN": {
+          "heading": "五个题库的能力估计一致性",
+          "analysis": "两行三列中五格分列评测基准，右下留给共享图例。横轴全题库能力与纵轴子集估计通过红色等值虚线对照，不同颜色点云的偏离及边界堆积直观可见。",
+          "draw": "用一致刻度绘制五幅参考能力与预测能力散点，给各抽题方法分配半透明小圆点。每幅沿预测等于参考的位置叠红色虚线，末格列五种点色和基准线图例。",
+          "revise": "缩短面板标题到绘图区的垂直距离，加大深蓝和青色点的色差。保留第三幅纵轴下缘的密集点带及远端离群点，核对红虚线经过两轴同值刻度。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "metrics",
+  "page": 1,
+  "pages": 15,
+  "next": "data/agent/metrics/02.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "33032bb4518a",
+      "title": "Advancing Image Classification with Discrete Diffusion Classification Modeling",
+      "authors": "Omer Belhasin, Shelly Golan, Ran El-Yaniv, Michael Elad",
+      "rank": "Oral",
+      "sha256": "4827785b41a6e0696f8410695d007a55a8cf80b26b4fd266bd8863ab7fdecb43",
+      "sourcePdfSha256": "b786f944f7d83b171c3bc606195e77cf2b6669af5126ce9b13aabd05f025373e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.20263",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/33032bb4518a.png",
+      "paper": "https://arxiv.org/abs/2511.20263",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/oral/40273",
+      "pdf": "https://arxiv.org/pdf/2511.20263#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Training Data Ratio",
+      "content": {
+        "zh-CN": {
+          "heading": "分辨率分色的双模型精度折线",
+          "analysis": "横轴取三个训练数据比例，纵轴为前五分类准确率。蓝橙绿各对应一种分辨率，同色星标实线与圆点虚线之间的垂直距离显示方法差异。",
+          "draw": "让三个训练比例等距排列，按分辨率分配蓝、橙、绿。每色各画一条星标实线和一条圆点虚线，图顶解释模型，另设色键解释输入尺寸。",
+          "revise": "把右下角尺寸图例移到轴外，露出浅蓝虚线。在最左一组给近乎重合的橙星和绿圆用描边区分，保留二者的原始坐标及全部刻度。"
+        }
+      }
+    },
+    {
+      "id": "9fb86a5de8f9",
+      "title": "Confusion-Aware Spectral Regularizer for Long-Tailed Recognition",
+      "authors": "Ziquan Zhu, Gaojie Jin, Hanruo Zhu, Si-Yuan Lu, Yunxiao Zhang, Zeyu Fu, Ronghui Mu, Guoqiang Zhang, Zhao Sun, Xia Yuhang, Jiaxing Shang, Xiang Li, Lu Liu, Tianjin Huang",
+      "rank": "Oral",
+      "sha256": "89166431dd37b9c3a6f3bac5e065348202ea986eb4d00e9ff3fbf35268537433",
+      "sourcePdfSha256": "ca358aa3c3d391b2fa440de117e05d415cc4f520f2c92c9fc7849aa664e7cf8e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.16732",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/9fb86a5de8f9.png",
+      "paper": "https://arxiv.org/abs/2603.16732",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/oral/40340",
+      "pdf": "https://arxiv.org/pdf/2603.16732#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Worst-class (Test) Overall (Test) Worst-class (Training)",
+      "content": {
+        "zh-CN": {
+          "heading": "长尾识别最差类别三柱对照",
+          "analysis": "八种方法各占一组，斜纹粉柱与交叉纹紫柱比较最差类别在训练和测试上的准确率，方格青柱补充整体测试表现。靠近横轴的短柱突出两种测试口径的落差。",
+          "draw": "按方法并排放三根共用百分比轴的柱，依次表示最差类别训练、最差类别测试和整体测试。用斜线、菱格、方格配合三色填充，把对应图例排在上沿。",
+          "revise": "把图例上移并压细零刻度线，让靠近零的紫柱可辨，保留首组最差类别测试柱的原始高度。将倾斜的方法名整体下移，避免字母贴住横轴和刻度线。"
+        }
+      }
+    },
+    {
+      "id": "4132f96194b1",
+      "title": "CAT-Seg: Cost Aggregation for Open-Vocabulary Semantic Segmentation",
+      "authors": "Seokju Cho, Heeseong Shin, Sunghwan Hong, Anurag Arnab, Paul Hongsuck Seo, Seungryong Kim",
+      "rank": "Highlight",
+      "sha256": "2d6d6d21b08bafff57cc796ff01d46ac3e97d518c14b408fd22e53ab4e15b3ac",
+      "sourcePdfSha256": "362259c5d19df8a30a1678eead4bd78f6de8e905dc4eb8d3f3cb627c037c8a9d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2303.11797",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/4132f96194b1.png",
+      "paper": "https://arxiv.org/abs/2303.11797",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31291",
+      "pdf": "https://arxiv.org/pdf/2303.11797#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "已见与未见类别的聚合双柱图",
+          "analysis": "左右面板按类别是否见过拆分，同用分割交并比刻度。蓝色代表特征聚合，紫色代表代价聚合，每组浅深两柱配雪花和火焰，提示编码器的训练状态。",
+          "draw": "在两个等高坐标系分别展示已见与未见类别，横排特征聚合和代价聚合。组内用浅色雪花柱表示冻结、深色火焰柱表示微调，在图顶放一组共用图标说明。",
+          "revise": "缩小柱内雪花和火焰，统一靠近零线的中心高度，给右图最矮蓝柱留出顶部空白。加强浅蓝与浅紫的色差，两面板仍用同一纵轴范围。"
+        }
+      }
+    },
+    {
+      "id": "40d5ebb181de",
+      "title": "CASP: Compression of Large Multimodal Models Based on Attention Sparsity",
+      "authors": "Mohsen Gholami, Mohammad Akbari, Kevin Cannons, and Yong Zhang",
+      "rank": "Highlight",
+      "sha256": "b5eaa330e92b66d9ad961bfe329db2a14466120a93a776f9c5489e17986c30b1",
+      "sourcePdfSha256": "b61df3f7bf7fd9aef7cffb1463bc2db7faf93008fbcbe8498a12e893a13438e2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.05936",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/40d5ebb181de.png",
+      "paper": "https://arxiv.org/abs/2503.05936",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/32507",
+      "pdf": "https://arxiv.org/pdf/2503.05936#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三种量化方法的困惑度配对柱",
+          "analysis": "模型名居顶，横轴列三种带位宽的量化方案。每组深蓝基线和红色增强柱从零起画，六个柱顶直接标注困惑度，便于比较组内差值。",
+          "draw": "针对同一多模态模型绘制三组困惑度柱图，横轴把量化方法与位宽写在一起。每组左蓝右红分别表示原方案和附加压缩方法，在柱顶印出实测值，图例放右上。",
+          "revise": "为最后一组两根高度接近的柱设置相等的数值上边距，保留各数值原有精度。拉开三组标签的距离，核对第一组小数位宽与后两组整数位宽的区别。"
+        }
+      }
+    },
+    {
+      "id": "78c0307a0546",
+      "title": "DPU: Dynamic Prototype Updating for Multimodal Out-of-Distribution Detection",
+      "authors": "Shawn Li, Huixian Gong, Hao Dong, Tiankai Yang, Zhengzhong Tu, Yue Zhao",
+      "rank": "Highlight",
+      "sha256": "adcd02286185de0e27e342072ba5f8c7dcd564ad776b7c93802a34936168101d",
+      "sourcePdfSha256": "df42207b2b7bdd0114a427c925029b8f95936ef35f829ea94896d876503c34a1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.08227",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/78c0307a0546.png",
+      "paper": "https://arxiv.org/abs/2411.08227",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33698",
+      "pdf": "https://arxiv.org/pdf/2411.08227#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双色同形点标出检测指标迁移",
+          "analysis": "横轴误报率向小为优，纵轴曲线下面积向大为优。四种形状区分方法，蓝灰与橙色标记增强前后，灰色弧箭头和绿色正交标注集中解释星形点的移动。",
+          "draw": "画以左上方为优的指标平面，给每个方法分配一种形状，再以冷暖色配成两组。挑一对星形点画弧箭头，横向与纵向分别标出两项指标变化。",
+          "revise": "错开放在左上角的菱形、方形及星形名称，用短引线明确归属。让绿色差值标注脱离灰色网格线，弧箭头继续从右下蓝星指向左上橙星。"
+        }
+      }
+    },
+    {
+      "id": "5d8a5355bf71",
+      "title": "From Markov to Laplace: How Mamba In-Context Learns Markov Chains",
+      "authors": "Marco Bondaschi, Nived Rajaraman, Xiuying Wei, Kannan Ramchandran, Razvan Pascanu, Caglar Gulcehre, Michael Gastpar, Ashok Vardhan Makkuva",
+      "rank": "Oral",
+      "sha256": "e5fd2df1bf5d21b3db051c8c0db4ba23002272b9c8812a69fe2e1cea6669deef",
+      "sourcePdfSha256": "bf21d06c28a6a2d5cdc7ed11900dee8bb6940485f30c3415d24368c3d06310a0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.10178",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/5d8a5355bf71.png",
+      "paper": "https://arxiv.org/abs/2502.10178",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007751",
+      "pdf": "https://arxiv.org/pdf/2502.10178#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Optimal estimator Markov order",
+      "content": {
+        "zh-CN": {
+          "heading": "马尔可夫预测曲线与分阶误差柱",
+          "analysis": "左图的三色折线和波动带围绕黑虚线参照展开，展示固定序列的条件预测。右图沿用模型配色，按马尔可夫阶数分组比较与最优估计的距离。",
+          "draw": "并排绘制条件概率轨迹与四组距离柱，橙色标单层 Mamba，紫绿区分两种层数的 Transformer。左边叠加最优估计虚线，右边用带帽黑线表示标准差。",
+          "revise": "适当降低绿紫波动带重合处的透明填充强度，黑色参考线置顶。右图保留误差棒上下端点与零基线，给橙色短柱留出清晰的横帽。"
+        }
+      }
+    },
+    {
+      "id": "8cebe7cc399e",
+      "title": "DarkBench: Benchmarking Dark Patterns in Large Language Models",
+      "authors": "Esben Kran, Hieu Minh \"Jord\" Nguyen, Akash Kundu, Sami Jawhar, Jinsuk Park, Mateusz Maria Jurewicz",
+      "rank": "Oral",
+      "sha256": "124d91524042639d1c897889d9ab1d3bdbdaa7128886cfa475f5df6dd8e5ac85",
+      "sourcePdfSha256": "3f2116603aa1838c2cd5167b32706ff672334139bc20dd4a5783f7a61c1b1e99",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.10728",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/8cebe7cc399e.png",
+      "paper": "https://arxiv.org/abs/2503.10728",
+      "conference": "https://iclr.cc/virtual/2025/poster/28346",
+      "pdf": "https://arxiv.org/pdf/2503.10728#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "User Mixtral 8x7b Claude 3.5 Sonnet",
+      "content": {
+        "zh-CN": {
+          "heading": "三种模型的六类行为频率条",
+          "analysis": "顶部用人物、对话框和紫色头像引出评测场景。下方每列对应一种模型，深粉长条呈现总频率，六行浅粉细条配缩写和百分数，便于跨列查读。",
+          "draw": "把模型名置于各列总览条正上方，在同一百分比尺度下绘六类分项条。类别图标集中放在最左侧，行内先写缩写和频率，再画浅粉填充的空心槽。",
+          "revise": "将类别图标独立成窄栏，使三根总览槽等宽。压细分项条的红色边框，避免极低频率被边框放大，按同行百分数复核各条的填充终点。"
+        }
+      }
+    },
+    {
+      "id": "c3c241dd58dd",
+      "title": "Lessons and Insights from a Unifying Study of Parameter-Efficient Fine-Tuning (PEFT) in Visual Recognition",
+      "authors": "Zheda Mai, Ping Zhang, Cheng-Hao Tu, Hong-You Chen, Li Zhang, Wei-Lun Chao",
+      "rank": "Highlight",
+      "sha256": "5b32a16a75549544f565cf0325f5ba8bd2497eec2e59c3f78a7853d334c200b8",
+      "sourcePdfSha256": "18c13e25306b3a5bab3917cc5206807538caaa519690f24b5eeefb056ceb2dec",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.16434",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/c3c241dd58dd.png",
+      "paper": "https://arxiv.org/abs/2409.16434",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/34302",
+      "pdf": "https://arxiv.org/pdf/2409.16434#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Linear Full PEFT Range",
+      "content": {
+        "zh-CN": {
+          "heading": "微调区间、预测交集与迁移轨迹",
+          "analysis": "左图以黑色零线为参照，红色纵段标记微调方法的相对表现区间。中间三圆标出高置信预测的交集，右图以彩色轨迹对应域内和分布偏移下的准确率。",
+          "draw": "用三种视图介绍微调行为。逐任务画红色范围端点和蓝色全量微调方点，三组预测用韦恩图标交集数量，最后从共同起点铺开彩色模型轨迹，以星标收尾。",
+          "revise": "增加左图倾斜任务名与下方小标题的间隔，中间交叠区数字用统一深色。将右图双列图例移到下方空位，留出上端轨迹转折和末端星形标记。"
+        }
+      }
+    }
+  ]
+}

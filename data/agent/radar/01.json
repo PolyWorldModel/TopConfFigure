@@ -1,0 +1,282 @@
+{
+  "purpose": "radar",
+  "page": 1,
+  "pages": 3,
+  "next": "data/agent/radar/02.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "1f4343db09a1",
+      "title": "MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts",
+      "authors": "Pan Lu, Hritik Bansal, Tony Xia, Jiacheng Liu, Chunyuan Li, Hannaneh Hajishirzi, Hao Cheng, Kai-Wei Chang, Michel Galley, Jianfeng Gao",
+      "rank": "Oral",
+      "sha256": "60293c4dc57ead285c43ef0ac33123d3957d43096127e0231809fa10be356111",
+      "sourcePdfSha256": "ee5a616e9481f0f0d6b8ccc9e6d261f1c35fcb0b9c64d1c5c9d2d9462d6fc5e9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.02255",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/1f4343db09a1.png",
+      "paper": "https://arxiv.org/abs/2310.02255",
+      "conference": "https://iclr.cc/virtual/2024/poster/18900",
+      "pdf": "https://arxiv.org/pdf/2310.02255#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "radar",
+      "layout": "landscape",
+      "featured": true,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "同一组模型，两个评价维度",
+          "analysis": "左图按推理能力分轴，右图按视觉情境分轴。顶部只放一份图例，同一模型在两侧颜色一致，读者切换面板时不用记第二套编码。\n\n两幅图的轴数与内容不同。可以沿同一颜色观察表现分布，不能直接比较两个多边形的面积。",
+          "draw": "参考《MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts》的 Figure 1，只使用我的材料。按两套评价维度分别画雷达图，共用系列图例和有依据的量程。为长轴名换行，基准线和目标方法用不同线型。不添加重复整图标题。按最终栏宽校验文字，交付可编辑源和论文用矢量图。",
+          "revise": "对照《MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts》的 Figure 1，检查我的图。逐轴核对数值、刻度方向和系列身份。降低重叠区域填色，保留轮廓，不能为了让面积更大而重排指标。锁定正文、图注和数据，只提交可编辑候选稿。"
+        },
+        "en": {
+          "heading": "Two views of the same models",
+          "analysis": "The left radar chart groups reasoning skills and the right groups visual contexts. A single legend above both charts keeps model colors consistent. The axes differ, so follow the color of one model rather than comparing polygon areas.",
+          "draw": "Draw separate radar charts for the two sets of criteria. Use a shared legend and justified scales. Wrap long spoke labels and distinguish the baseline from the target with different strokes. Deliver editable and vector versions at the intended width.",
+          "revise": "Check each value, axis direction and series identity. Lower the opacity of overlapping fills while keeping outlines visible. Preserve the order of criteria, data, caption and manuscript."
+        },
+        "ja": {
+          "heading": "同じモデルを二組の指標で比べる",
+          "analysis": "左のレーダーチャートは推論能力、右は視覚的な文脈を軸にする。上の凡例を共有するため、同じ色のモデルを追いやすい。軸数と内容が異なるので、多角形の面積は直接比較できない。",
+          "draw": "二組の評価項目を別々のレーダーチャートにし、凡例を一つにまとめる。根拠のある目盛範囲を用い、長い軸名は折り返す。基準法と対象手法は線種でも区別し、編集可能な原稿とベクター図を作る。",
+          "revise": "各頂点の値、目盛の向き、系列の対応を確認する。輪郭を残して重なった塗りを薄くし、項目の順序を変えて面積を広げない。本文と図注はそのままにする。"
+        },
+        "ko": {
+          "heading": "같은 모델을 두 가지 기준으로 평가하기",
+          "analysis": "왼쪽 방사형 차트는 추론 능력, 오른쪽은 시각적 맥락을 축으로 삼는다. 공통 범례에서 한 색을 골라 두 차트의 모델을 추적할 수 있다. 축 수와 내용이 달라 다각형의 면적을 직접 비교하면 안 된다.",
+          "draw": "두 기준을 각각 방사형 차트로 그리고 하나의 범례를 쓰세요. 근거 있는 눈금 범위를 적용하고 긴 축 이름은 줄을 바꾸세요. 기준선과 주요 방법은 선 모양으로도 구분해 편집용 원본과 벡터 그림을 제공하세요.",
+          "revise": "축마다 꼭짓점의 값과 눈금 방향, 계열을 대조하세요. 윤곽선은 남긴 채 겹치는 채움색을 옅게 하세요. 면적을 키우기 위해 항목 순서를 바꾸지 말고 본문과 캡션을 유지하세요."
+        }
+      }
+    },
+    {
+      "id": "bcc3a31b532d",
+      "title": "Medic-AD: Towards Medical Vision-Language Model's Clinical Intelligence",
+      "authors": "Woohyeon Park, Jaeik Kim, Sunghwan Steve Cho, Pa Hong, Wookyoung Jeong, Yoojin Nam, Namjoon Kim, Ginny Y. Wong, Ka Chun Cheung, Jaeyoung Do",
+      "rank": "Oral",
+      "sha256": "b687bb70a725e139074c6f5dcc0d54927bfbc7a185c16fe27be61c62bc5e7450",
+      "sourcePdfSha256": "258434c8123b4f4ceb0fdde0af6303e378a67f6b9a321e4268251514c940d6ad",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.27176",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/bcc3a31b532d.png",
+      "paper": "https://arxiv.org/abs/2603.27176",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/oral/40369",
+      "pdf": "https://arxiv.org/pdf/2603.27176#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "radar",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Overall Head CT COVID-19",
+      "content": {
+        "zh-CN": {
+          "heading": "异常检测与症状追踪九轴雷达",
+          "analysis": "九根轴从脑部影像指标顺时针展开至症状变化分类与总体成绩。七个模型用彩色多边形叠放，红线逐顶点标值，让读者能在每根轴上定位主模型。",
+          "draw": "沿圆周连续安排五个检测 F1 指标和四个追踪百分比指标，轴名分行写清度量。叠画各模型轮廓，只给红色主线加顶点读数，底部用双行图例索引。",
+          "revise": "降低基线多边形的填色浓度，拉开紫色与蓝紫色线条的明度差。把贴着外圈的红字移向空白处并连回顶点，尤其避免左下交叉处的数值被棕线穿过。"
+        }
+      }
+    },
+    {
+      "id": "0bb7c8d531da",
+      "title": "Automated Evaluation of Retrieval-Augmented Language Models with Task-Specific Exam Generation",
+      "authors": "Gauthier Guinet, Behrooz Omidvar-Tehrani, Anoop Deoras, Laurent Callot",
+      "rank": "Oral",
+      "sha256": "9e27933a92fb77129788b2f556ef454463ee272028f75dceb7392cf72484cbfa",
+      "sourcePdfSha256": "f06fe1b56917a569b50dd6d7ac6b08c6d27b485576b4c845935f23b6109de8d0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/0bb7c8d531da.png",
+      "paper": "https://proceedings.mlr.press/v235/guinet24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35572",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "radar",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "八类云服务检索准确率雷达",
+          "analysis": "八条辐射轴各对应一种云服务，四种颜色区分检索方案，实线、点线和虚线再编码三档模型规模。浅蓝底上的白色同心圈用于读取准确率。",
+          "draw": "以云服务类别环绕圆周，顶端放置 Lambda，沿右向半径标百分比刻度。为每个检索方案绘三条同色异线型闭合折线，轮廓内部保持透明。",
+          "revise": "将右侧十二行图例拆成四种方案色样与三种规模线型，拉长点线示例。给右半径的数字加浅色衬底，避免与多条靠近 S3 的轮廓混读。"
+        }
+      }
+    },
+    {
+      "id": "69bc0e6f81df",
+      "title": "Jack of All Tasks Master of Many: Designing General-Purpose Coarse-to-Fine Vision-Language Model",
+      "authors": "Shraman Pramanick, Guangxing Han, Rui Hou, Sayan Nag, Ser-Nam Lim, Nicolas Ballas, Qifan Wang, Rama Chellappa, Amjad Almahairi",
+      "rank": "Highlight",
+      "sha256": "baed80baa9ff0e59348a159f7353b4f2420abf49535283bc384ee37bd1f530ae",
+      "sourcePdfSha256": "d6042728a4dd26a3ea5232dcedfca8aafff0576ba8aa2a36a8f8a44407f132f4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2312.12423",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/69bc0e6f81df.png",
+      "paper": "https://arxiv.org/abs/2312.12423",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/29592",
+      "pdf": "https://arxiv.org/pdf/2312.12423#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "radar",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "TextVQA IconQA POPE",
+      "content": {
+        "zh-CN": {
+          "heading": "四色任务轴与模型覆盖扇区",
+          "analysis": "任务名称用红蓝绿紫区分图像数量与推理粒度，浅绿多边形覆盖全周，其余模型以局部色面展示已有分数。右侧将任务图例和模型图例分开放置。",
+          "draw": "沿圆周按原顺序布置视觉任务，标签颜色编码单图或多图、粗粒度或区域级。让各模型依已有基准结果形成整圈或局部扇区，沿单独的任务轴标原始读数。",
+          "revise": "拉开上方 POPE 和 REC 附近成串的读数，给两套图例分别加简短标题。保留各轴独立量纲，缺少结果的扇区留空，不能将空白解释为零分。"
+        }
+      }
+    },
+    {
+      "id": "70d26e69500e",
+      "title": "ApET: Approximation-Error Guided Token Compression for Efficient VLMs",
+      "authors": "Qiankun Ma, Ziyao Zhang, Haofei Wang, Jie Chen, Zhen Song and Hairong Zheng",
+      "rank": "Highlight",
+      "sha256": "a7f01feb002a3fde1f880206e5d27824862370f72dbd11d06072f85ef17db28b",
+      "sourcePdfSha256": "7bf935ad873acb95058206ce32fd1ad9ab82c6a16b924936eaca976fc49fe9d9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.19870",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/70d26e69500e.png",
+      "paper": "https://arxiv.org/abs/2602.19870",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/39704",
+      "pdf": "https://arxiv.org/pdf/2602.19870#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "radar",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "ApET Video Understanding Image Understanding",
+      "content": {
+        "zh-CN": {
+          "heading": "八轴理解能力与预填充用时",
+          "analysis": "左侧雷达图用两条斜线分开图像与视频任务，红色方点折线突出 ApET。右侧空心横条给出不同配置的预填充毫秒数，两图配色相呼应。",
+          "draw": "把八个评测任务沿圆周按模态相邻排布，径向标百分比，上下标注任务组。旁边用细边空心横条列出预填充耗时，条末直接注明毫秒。",
+          "revise": "缩短两条模态分界线，使其恰好止于外圈。移开与右上曲线挤在一起的径向数字，图例限定在雷达图所含方法，保留耗时栏里的 FA 后缀和起始刻度。"
+        }
+      }
+    },
+    {
+      "id": "5ddc8960b771",
+      "title": "O-TPT: Orthogonality Constraints for Calibrating Test-time Prompt Tuning in Vision-Language Models",
+      "authors": "Ashshak Sharifdeen, Muhammad Akhtar Munir, Sanoojan Baliah, Salman Khan, Muhammad Haris Khan",
+      "rank": "Highlight",
+      "sha256": "58b0e5e8fa534317fd7363abf50fc94509caf6478c84107ccb3c47a69474e199",
+      "sourcePdfSha256": "aba7aec572257ff76cc236c6cb0541c36c43a0159e3b708c9348da5b224c84fa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.12096",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/5ddc8960b771.png",
+      "paper": "https://arxiv.org/abs/2503.12096",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/32701",
+      "pdf": "https://arxiv.org/pdf/2503.12096#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "radar",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "十一条独立刻度轴上的校准误差",
+          "analysis": "数据集名称围绕圆周，紫、橙、红三层轮廓分别代表三种方法。每条辐轴的数值范围不同，比较同一轴上各点离中心的距离即可判断误差高低。",
+          "draw": "将十一组数据集的 ECE 画成一张雷达图，按各自量程沿辐轴标数。三种方法用半透明填充和同色实线连接，图例下置，并标明向内表示误差较低。",
+          "revise": "在 Food 和 OxfordPets 等轮廓接近处加不同形状的空心点，调低三层交叠区的不透明度。刻度向辐轴一侧错开，保留各轴原本的量程。"
+        }
+      }
+    },
+    {
+      "id": "2679f4b38201",
+      "title": "Global Structure-from-Motion Meets Feedforward Reconstruction",
+      "authors": "Linfei Pan, Johannes Schönberger, Marc Pollefeys",
+      "rank": "Highlight",
+      "sha256": "bc56083a076aa673f1af7b01a2a54bfb08b3f891987e55dcc51fd46f8d400fb8",
+      "sourcePdfSha256": "84d8cdfd2bcb2e4ffcb56cb231c24f39b2f73e431e3e50e6eee870dd23d69346",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.26103",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/2679f4b38201.png",
+      "paper": "https://arxiv.org/abs/2605.26103",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/37518",
+      "pdf": "https://arxiv.org/pdf/2605.26103#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "radar",
+      "layout": "square",
+      "featured": false,
+      "keywords": "ours Large-Scale Appearance Change",
+      "content": {
+        "zh-CN": {
+          "heading": "五域重建排名与挑战分段外环",
+          "analysis": "五根辐轴分别代表重建数据集，彩色多边形比较各方法平均名次，外圈多层弧段表示各域面临的挑战。上下两组图例分别解释方法和挑战类型。",
+          "draw": "以五个数据集为雷达轴，按原排名方向绘制各方法折线，半透明填充突出目标方法，在每个扇区外叠放适用的挑战色带，分开设置两套图例。",
+          "revise": "把斜排数据集名向外挪，避免辐轴穿字，拉开外层两条青绿色弧的明度差并注明排名优劣方向，保持弧段端点与所属数据集扇区对齐。"
+        }
+      }
+    },
+    {
+      "id": "ade5a80dff1d",
+      "title": "Asymmetric Duos: Sidekicks Improve Uncertainty",
+      "authors": "Tim G. Zhou, Evan Shelhamer, Geoff Pleiss",
+      "rank": "Spotlight",
+      "sha256": "202dae397e8a8f651cb494b399cea180e09a9c8f6f63342317d179837a6a53e5",
+      "sourcePdfSha256": "2ac7e39b1ff7adeaf4f0d5b4c0c453b2c6356a0ceec4e89cd5701289da9f0a4b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.18636",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/ade5a80dff1d.png",
+      "paper": "https://arxiv.org/abs/2505.18636",
+      "conference": "https://neurips.cc/virtual/2025/poster/119564",
+      "pdf": "https://arxiv.org/pdf/2505.18636#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "radar",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Single Model Asymmetric Duo Deep Ensemble",
+      "content": {
+        "zh-CN": {
+          "heading": "大小模型搭档与三幅增益雷达",
+          "analysis": "左半幅用模块大小和分叉数区分单模型、大小搭档及深度集成，天平暗示可学习权重。右侧三张六轴图以深红基线衬托分布内外的增益。",
+          "draw": "在三种推理结构上方写明相对计算量，中间的大小网络用天平表示加权。右半幅按数据集绘制六维增益雷达，以青橙折线和半透明色带叠在红色基线上。",
+          "revise": "拉开相邻雷达圆周间距，防止准确率与布里尔分数标签相碰。分别按原图设置各圈百分比，第三张仅保留已有的青色系列及基线。"
+        }
+      }
+    }
+  ]
+}

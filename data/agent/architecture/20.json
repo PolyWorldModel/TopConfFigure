@@ -1,0 +1,78 @@
+{
+  "purpose": "architecture",
+  "page": 20,
+  "pages": 20,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "278d8ce99591",
+      "title": "SplAttN: Bridging 2D and 3D with Gaussian Soft Splatting and Attention for Point Cloud Completion",
+      "authors": "Zhaoyang Li, Zhichao You, Tianrui Li",
+      "rank": "Spotlight",
+      "sha256": "9f962e1f60568f2ac30db1a77cee022f5c4c127e4b476de9f409c7b45bcb0af0",
+      "sourcePdfSha256": "fdfdfa77e5d13ae111a5e92c0bed8200d8141e831f82966224bd459cab5f273f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/278d8ce99591.png",
+      "paper": "https://proceedings.mlr.press/v306/li26io.html",
+      "conference": "https://icml.cc/virtual/2026/poster/60900",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Multi-Head Self-Attention EdgeConv",
+      "content": {
+        "zh-CN": {
+          "heading": "飞机点云双路编码与两级补全",
+          "analysis": "左上用彩色投影和注意力矩阵衔接几何与视觉特征，左下另提局部特征。上下两条黑线把特征送进右侧两级解码器，灰虚箭头串起逐步补全的蓝色飞机点云。",
+          "draw": "以残缺飞机点云为起点，上路展开高斯投影、视觉编码及几何查询矩阵，下路画局部图卷积和自注意力。把两路特征沿解码区上下边缘引入重复模块，穿插各级点云预览。",
+          "revise": "减淡解码器阴影并放大浅灰输入飞机，使其和青蓝预测点云可辨。把矩阵下方的值向量回路与局部编码区拉开，逐一核对几何查询和视觉键值的箭头入口。"
+        }
+      }
+    },
+    {
+      "id": "52c17bb45a17",
+      "title": "Transformer Circuits Can Realize Clustering Algorithms",
+      "authors": "Kenneth L. Clarkson, Lior Horesh, Takuya Ito, Charlotte Park, Parikshit Ram",
+      "rank": "Spotlight",
+      "sha256": "e5997e1bc9825745672f70044f0c9e163a2592c0183d3f9a581c337fa6f4c0cd",
+      "sourcePdfSha256": "a5c2224bdd7518335d0de8ee1781581506eeb40c9c2af7f91fedd235ebc889a3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/52c17bb45a17.png",
+      "paper": "https://proceedings.mlr.press/v306/clarkson26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/66541",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "聚类伪代码与双流注意力电路",
+          "analysis": "上方目标函数统领左侧聚类伪代码和右侧双流网络。中间蓝绿两排用相反方向的箭头联系算法变体与架构变化，最右的跨行曲线展示两组表示之间的信息传递。",
+          "draw": "从聚类目标出发，左列排带行号的分配与更新伪代码，右列画含残差加法的双流注意力电路。中间把已有映射与新变体分成两排，用方向相反的箭头连接算法和组件名称。",
+          "revise": "放大右列细小的加法节点及端口，拉开两条跨流弧线和竖向表示条。缩小中间圆角框的内边距，为左边求和式留足下标空间，保留蓝排向右、绿排向左。"
+        }
+      }
+    }
+  ]
+}

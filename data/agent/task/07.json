@@ -1,0 +1,264 @@
+{
+  "purpose": "task",
+  "page": 7,
+  "pages": 15,
+  "next": "data/agent/task/08.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "a4d97ec3eeb1",
+      "title": "Position: Technical Research and Talent is Needed for Effective AI Governance",
+      "authors": "Anka Reuel, Lisa Soder, Benjamin Bucknall, Trond Arne Undheim",
+      "rank": "Oral",
+      "sha256": "7453555146cede3be1932a04f75790f277f7dd32a25b4c423d886e41e1cef297",
+      "sourcePdfSha256": "8eececaad43d61aa906872baf05f9b515d301a669b04faa7a6f458a16b1ad8b0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/a4d97ec3eeb1.png",
+      "paper": "https://proceedings.mlr.press/v235/reuel24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35556",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Technical Research Data",
+      "content": {
+        "zh-CN": {
+          "heading": "四类治理研究与三项政策任务",
+          "analysis": "左边两块色签分别引出技术研究与技术人才，右侧上排四张紫边卡分研究对象，下排三张蓝边卡列政策任务，每卡以粗题和问句界定关注点。",
+          "draw": "为人工智能治理主题设计两层问答式信息图，标题下加一句范围说明。上排四等分放数据、算力、模型和用户交互，下排三等分放政策优先级、落实与合规。",
+          "revise": "加深左栏紫蓝色块，提升白字对比度。上排标题区按最长的两行标题预留高度，让四段提问从同一基线起排，保留下排独立的三列宽度。"
+        }
+      }
+    },
+    {
+      "id": "7c5b1b1c1d5b",
+      "title": "Political Neutrality as Balanced Approval: A Large-Scale Human Evaluation of AI Responses",
+      "authors": "Jonathan Stray, David Zhai Yang, Steven Luo, Miu Nicole Takagi, Serina Chang",
+      "rank": "Spotlight",
+      "sha256": "496d74db4aac0ea6fff6a76b001fbd5e09077b83793ebe86089bd30fa455f909",
+      "sourcePdfSha256": "14a077b59802918c175dc0f65c35af487955681a04746904834de8ef4d40dbea",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.28911",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/7c5b1b1c1d5b.png",
+      "paper": "https://arxiv.org/abs/2605.28911",
+      "conference": "https://neurips.cc/virtual/2026/poster/139670",
+      "pdf": "https://arxiv.org/pdf/2605.28911#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Strongly For Neutral Against",
+      "content": {
+        "zh-CN": {
+          "heading": "双群体认可前沿与问卷抽样",
+          "analysis": "左侧对话气泡与散点同色，虚线前沿和等认可斜线交于蓝点。右侧依次列出议题、提问倾向与回答立场，用乘号和抽取箭头说明问卷组合。",
+          "draw": "把评价定义和调查设计并排绘制。一边用两群体认可度作坐标，将回答类别映射为彩色点；另一边用竖列色签展示组合因素，再接抽取的问项与参与者图标。",
+          "revise": "缩短左图斜线旁文字的占用范围，避开黑点和蓝点。右图把乘号放在列间中线，给抽样卡片加宽，保留两倍提问数量标记和每人抽取的题数。"
+        }
+      }
+    },
+    {
+      "id": "ea3b5130be31",
+      "title": "Position: The Platonic Representation Hypothesis",
+      "authors": "Minyoung Huh, Brian Cheung, Tongzhou Wang, Phillip Isola",
+      "rank": "Oral",
+      "sha256": "5861de84532971ed1a8a8a0e79d8ba04ec37654d5de16f83a888c8b35e49748a",
+      "sourcePdfSha256": "51a87d2e762e1afe90a8ecfa12dec6b5c5a4a0ff877a520851d02fd9952c3db5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/ea3b5130be31.png",
+      "paper": "https://proceedings.mlr.press/v235/huh24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35559",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "立体物体的图文投影与编码",
+          "analysis": "顶部圆锥和红球代表共同的现实对象，左下透视平面呈现图像，右下气泡给出文字。两路编码各自指向灰阶格条，把不同模态映射到表征层。",
+          "draw": "按三角形布局组织现实、图像与文本，顶部绘有明暗的球和锥体。以相机视锥构造左侧投影，右侧放描述气泡，底部为两种编码函数和等长灰阶向量。",
+          "revise": "将相机辅助虚线置于投影色块下层，避免贯穿红球时干扰轮廓。保留现实到文字的虚箭头与图像到文字的实箭头，底部两组灰阶值分别照原图排布。"
+        }
+      }
+    },
+    {
+      "id": "c4022283e873",
+      "title": "Position: Anthropomorphic Misalignment Research Needs Stronger Evidence",
+      "authors": "Vansh Gupta, Peter Nutter, Samuel Stante, Andreas Krause, Florian Tramèr, Lukas Fluri, Xin Chen, Anna Hedström",
+      "rank": "Oral",
+      "sha256": "cb3f245533286b5d994a8c300eb5b2ac3c433e99742413294f8809cd2af0a280",
+      "sourcePdfSha256": "cc1658a581f9f58dd6684492ccbbd329bc2465202ba602ce3cf2b9a56cf1ad0d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/c4022283e873.png",
+      "paper": "https://proceedings.mlr.press/v306/gupta26e.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71063",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "残柱与整柱分隔四阶段证据表",
+          "analysis": "中部四色箭头串联研究阶段，上方虚线框排列九项挑战，下方实线框汇总十二项建议。残缺与完整立柱分别隔开上下各栏，强调证据薄弱处与改进方向。",
+          "draw": "设计四列研究评估表，以横向箭头写阶段名，向上列挑战、向下列改进建议。每列使用独立色系和三套编号，列间搭配破损及完整石柱，顶端横梁承载总标题。",
+          "revise": "缩窄石柱并淡化横梁纹理，给第二栏的长词和第三栏密集条目更多宽度。使编号与各条首行对齐，按阶段核对挑战和建议的归属，避免暗示逐条配对。"
+        }
+      }
+    },
+    {
+      "id": "6859e4c6fb92",
+      "title": "Position: Irresponsible AI: big tech’s influence on AI research and associated impacts",
+      "authors": "Alex Hernández-García, Alexandra Volokhova, Ezekiel Williams, Dounia Shaaban Kabakibo, Mélisande Teng",
+      "rank": "Oral",
+      "sha256": "e0215b04164380df1f5f478ae194ee774f6fcf69877207c8a19a065748be72c0",
+      "sourcePdfSha256": "fc287fb1fa7a0d65612510e7ea023c7be7155aa3ed35d54ad0f494584e69e1cd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/6859e4c6fb92.png",
+      "paper": "https://proceedings.mlr.press/v306/hernandez-garci-a26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71091",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "科技工厂与研究城堡间的双向往来",
+          "analysis": "左侧冷却塔上方的灰烟标出多种社会影响，右侧城堡外散布守门人和花园。中间用公路上的车辆、飘散的论文和蓝色技术带串联两端。",
+          "draw": "用手绘社论漫画表现企业与学术界的关系。安排工厂、山路、城堡三层叙事，让资金、人才、论文分别随不同物件出现，将风险词写进烟云和受污染水体。",
+          "revise": "缩淡灰色烟缘，给红色手写词留出完整行宽。把公路上下两条注释的箭头分别收至纸币和客车旁，保留城门、屋顶望远镜与园圃之间的空间关系。"
+        }
+      }
+    },
+    {
+      "id": "3025c1f5fa1a",
+      "title": "Realism VS Accuracy: Event Sequence Forecasting from a Generative Modeling Perspective",
+      "authors": "Dmitry Osin, Egor Surkov, Petr Mokrov, Igor Udovichenko, Ivan Karpukhin, Evgeny Burnaev, Egor Shvetsov, Alexander Korotin",
+      "rank": "Spotlight",
+      "sha256": "fe039d00c0ceac72b63c8851fe6a4c69a4e10c5c9f5084ad11c6450825d70767",
+      "sourcePdfSha256": "d1ffb5dae1eb41f05ffee91b0d85248b371b0897ec94034910b06d2353f48532",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.12586",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/3025c1f5fa1a.png",
+      "paper": "https://arxiv.org/abs/2610.12586",
+      "conference": "https://neurips.cc/virtual/2026/poster/139504",
+      "pdf": "https://arxiv.org/pdf/2610.12586#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Lost (51%) Bet on black time",
+      "content": {
+        "zh-CN": {
+          "heading": "真实消费分支与均值预测的错位",
+          "analysis": "金额随时间展开，下注后蓝绿实线分出两条真实路径。红虚线沿用低价路径的类别，却落在两种金额之间，图例用两列对错符号分开标明真实感和准确性。",
+          "draw": "用带图标的消费标签充当事件节点，先共用两个起点，再分成高低两路。逐时插入红虚线预测，令同一时点的三种金额纵向可比，并在图例列出两项评价。",
+          "revise": "给分叉后的首组三个交通标签留足垂直间隙，让红线从标签边缘连续露出。将三个时点的金额分别对齐，保持预测类别与绿色支路一致、金额仍按原值标注。"
+        }
+      }
+    },
+    {
+      "id": "b805ec7380f8",
+      "title": "Generalizable Reasoning through Compositional Energy Minimization",
+      "authors": "Alexandru Oarga, Yilun Du",
+      "rank": "Spotlight",
+      "sha256": "f02d6cd971339c147b5faf0612caaec8722a5fef5ee857ac1a8baad7a2f1e792",
+      "sourcePdfSha256": "26f0122c9977bee78286c8587ae868a3fe2db86dc60f7dabe4a4710c6ac3f5f9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.20607",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/b805ec7380f8.png",
+      "paper": "https://arxiv.org/abs/2510.20607",
+      "conference": "https://neurips.cc/virtual/2025/poster/119835",
+      "pdf": "https://arxiv.org/pdf/2510.20607#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Train Evaluation Z0Z0Z0Z0",
+      "content": {
+        "zh-CN": {
+          "heading": "从单行棋盘到多皇后与图着色",
+          "analysis": "训练行以一行方格和一条边作最小示例，评估行扩展到完整棋盘与多节点图。左右两题各用红色波浪箭头连接输入与解，黑棋子和红灰节点仅出现在解侧。",
+          "draw": "用上下两行展示组合推理的规模迁移。左半画空棋盘及皇后放置结果，右半复制同一拓扑后给节点着色；让训练例紧凑、评估例充分展开，统一求解箭头样式。",
+          "revise": "压缩两行间多余留白，降低斜纹棋格密度以显出黑色皇后。固定着色前后的节点坐标与每条边，逐格核对皇后落点，并保持红灰两类节点的填色关系。"
+        }
+      }
+    },
+    {
+      "id": "fc5eb711e8fe",
+      "title": "SLAyiNG: A Diverse and Community-validated Dataset of Queer Slang",
+      "authors": "Leonor Veloso, Lea Hirlimann, Lucija Mihić Zidar, Philipp Wicke, Valentin Hofmann, Hinrich Schütze",
+      "rank": "Spotlight",
+      "sha256": "863a93d832ab0096d4a220c30cb7bdfc85cb220a776aeb13991d76ea9eb32257",
+      "sourcePdfSha256": "125a8a2641b7bbe3ca574d7f351bf0d2c297fdac649d8854c88dd89062b723b8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.17449",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/fc5eb711e8fe.png",
+      "paper": "https://arxiv.org/abs/2509.17449",
+      "conference": "https://neurips.cc/virtual/2026/poster/138946",
+      "pdf": "https://arxiv.org/pdf/2509.17449#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "VOLUNTEERS REPRESENTED term",
+      "content": {
+        "zh-CN": {
+          "heading": "社群俚语数据概览与四字段词条",
+          "analysis": "青色外框内三条彩带分别列出俚语数量、社群覆盖和志愿者规模，对话、彩虹与地球图标辅助识别。橙色外框中浅蓝双列表格以一条例词展示四个字段。",
+          "draw": "制作横向数据集介绍卡，左边按词汇、社群和参与者绘三条带图标的统计条，右侧用一条原始记录示范词项、释义、例句和社群字段，保留示例值的引号与列表形式。",
+          "revise": "把左栏三个图标限定在等宽尾区，避免彩虹压住第二条文字。对齐两侧标题与内容顶边，右表给较长释义多留一行，核对数量后的加号和社群字段括号。"
+        }
+      }
+    }
+  ]
+}

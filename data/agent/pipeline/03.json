@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 3,
+  "pages": 26,
+  "next": "data/agent/pipeline/04.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "762369124a60",
+      "title": "LittleLearner: Language Models Under Pedagogically-Controlled Knowledge Exposure",
+      "authors": "Fanfei Li, Jana Zeller, Manuel Prada-Corral, Thaddäus Wiedemer, Prasanna Mayilvahanan, Ryan Cotterell, Wieland Brendel",
+      "rank": "Oral",
+      "sha256": "cd055b9dcacc077db02caa4bb4081e9a2a4c1e79530ed396f591a53bee655f46",
+      "sourcePdfSha256": "31cf0a7c8cbfe8f637b68a923539aa37435a1380099a858a7073cfbedfe8db00",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2608.13545",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/762369124a60.png",
+      "paper": "https://arxiv.org/abs/2608.13545",
+      "conference": "https://neurips.cc/virtual/2026/oral/148221",
+      "pdf": "https://arxiv.org/pdf/2608.13545#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "LittleCurriculum LittleLearner Scaling",
+      "content": {
+        "zh-CN": {
+          "heading": "四段筛选漏斗与小学语料模型",
+          "analysis": "左侧混合难度文页经四色漏斗筛成小学语料，机器人上方用蓝橙气泡对照知识范围。右端四条弧形箭头引出规模、后训练等研究问题。",
+          "draw": "横向绘制语料筛选到模型研究的流程，用渐窄漏斗分列习得年龄预筛、课程分类、符号过滤和频率采样。复用筛选前后的教材图页，末端分叉列出研究方向。",
+          "revise": "给漏斗最窄处的频率采样标签留出字距。将机器人上方两条蓝色回答与橙色越界示例分组，保留越界说明及右侧两实两虚的问题框。"
+        }
+      }
+    },
+    {
+      "id": "0e48dd7f4830",
+      "title": "Mechanism-Aware Ensemble Conditioning for Data-Limited Emulation of Extreme Events",
+      "authors": "Isabella S. Thiel, Juan Bello-Rivas, Yannis G. Kevrekidis, Themistoklis P. Sapsis",
+      "rank": "Oral",
+      "sha256": "3287dd7316c550a0c63a3a9da398e56eda62a58eae986f3102d48fc3b5230285",
+      "sourcePdfSha256": "1d3f12e38b33ced3f64c4337577ea5ddf87ec8570ca5362b0633d9266fde6f34",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.30746",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/0e48dd7f4830.png",
+      "paper": "https://arxiv.org/abs/2609.30746",
+      "conference": "https://neurips.cc/virtual/2026/oral/151390",
+      "pdf": "https://arxiv.org/pdf/2609.30746#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "扰动轨迹束与分时校正箭头",
+          "analysis": "黑色参考曲线与灰色受约束轨迹逐渐分开。多条虚线组成粉色包络，倾斜椭圆表示局部不稳定子空间，橙色垂线将校正前后的点配对。",
+          "draw": "沿时间轴绘制参考轨迹和受约束模型轨迹，在后者周围展开虚线扰动束。选两个时刻切出粉色椭圆，用竖直点线对齐对应点，绿弧箭头指向参考轨迹。",
+          "revise": "降低粉色包络的阴影浓度，使椭圆截面与虚线成员分层。将校正说明移到绿弧外侧，检查两个箭头的落点均在相应时刻的黑色曲线上。"
+        }
+      }
+    },
+    {
+      "id": "5ba217966581",
+      "title": "Point2CAD: Reverse Engineering CAD Models from 3D Point Clouds",
+      "authors": "Yujia Liu, Anton Obukhov, Jan Dirk Wegner, Konrad Schindler",
+      "rank": "Highlight",
+      "sha256": "7d9972c4eb5669811cffc5db9c3a88a556b1ebefb107fc81ea16da2ecfcc9dfc",
+      "sourcePdfSha256": "07e5a1896b2d35f96af52421744bbe2367cc60fd4cc2b93e3c4263e8866689bd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2312.04962",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/5ba217966581.png",
+      "paper": "https://arxiv.org/abs/2312.04962",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/29886",
+      "pdf": "https://arxiv.org/pdf/2312.04962#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "金框双视角展示点云重建",
+          "analysis": "五面金框串起灰点云、彩色分割、曲面拟合、拓扑裁剪与最终模型。上下两行分别追踪弯曲管件和带孔方块，框内外提供互补视角。",
+          "draw": "把两个几何样件分上下两排置于五组镜框前，框内配对应转角视图。从灰点到按面着色的点簇，再画出拟合曲面外延、相交裁边和收束后的边角。",
+          "revise": "减淡金框四角的花纹并加深阶段名，让两行样件的轮廓更清楚。保留方块在拓扑裁剪阶段伸出的黑色交线，末栏分开标示顶点与孔沿。"
+        }
+      }
+    },
+    {
+      "id": "fd4e537c9f73",
+      "title": "Disentangling Latent Risk Pathways via Bayesian Hypergraph Inference",
+      "authors": "Shengxian Ding, Haonan Gao, Pangpang Liu, Xinyuan Tian, Yize Zhao",
+      "rank": "Oral",
+      "sha256": "b77a288b4ec90f46f22460edf4ea39431f567aba083a288df4623b1e515073a5",
+      "sourcePdfSha256": "a4b83256a4eea565120fa86cc86cde3a5b8605bb94ae2b7b595308157f64f60d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/fd4e537c9f73.png",
+      "paper": "https://proceedings.mlr.press/v306/ding26c.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71125",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "重叠疾病超边与风险效应传播",
+          "analysis": "上排从患者协变量和疾病结局进入重叠的彩色椭圆，再由共享超边向多个疾病节点分流。下排以小型概率图说明超边存在、成员归属和风险调节。",
+          "draw": "按数据、潜在超图、效应传播分三栏。让部分疾病节点同时落在两只椭圆内，以紫色虚线示意后验不确定性。右栏沿分支配密度曲线，下排对齐相应推断环节。",
+          "revise": "将中央超边名称移出椭圆交叠区，确保 A 和 C 的多重归属可见。右栏小密度图与各自箭头保持间隔，下方排斥先验示例与上方共享成员结构分区呈现。"
+        }
+      }
+    },
+    {
+      "id": "b5d931e2ae81",
+      "title": "Improving the Scaling Laws of Synthetic Data with Deliberate Practice",
+      "authors": "Reyhane Askari-Hemmat, Mohammad Pezeshki, Elvis Dohmatob, Florian Bordes, Pietro Astolfi, Melissa Hall, Jakob Verbeek, Michal Drozdzal, Adriana Romero-Soriano",
+      "rank": "Oral",
+      "sha256": "bab10cc0cb60a78e77c0addfafec8f963396ff4d4b13368d87646dfee694357a",
+      "sourcePdfSha256": "c46228971a2c91a8439973909375c1bac74f8eb866cdf5477ff9e52b0938be70",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/b5d931e2ae81.png",
+      "paper": "https://proceedings.mlr.press/v267/askari-hemmat25a.html",
+      "conference": "https://icml.cc/virtual/2025/oral/47271",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Massive Challenging Selection",
+      "content": {
+        "zh-CN": {
+          "heading": "难例筛选与动态生成双回路",
+          "analysis": "上行的大数据块位于生成与筛选之间，下行直接输出动态难例。两条反馈线从学习器返回不同模块，右侧三根柱把数据规模和准确率放在一起比较。",
+          "draw": "画上下两条同起点的训练流程，常规路线由筛选器接收选择标准，刻意练习路线让反馈直达生成器，末端对齐学习器，右侧嵌入三组数据的准确率柱图。",
+          "revise": "将柱图的倍数注释和折箭头上移，给柱顶数值加白底以避开网格，回查上方反馈落在筛选器、下方反馈落在生成器，保持数据量标色不变。"
+        }
+      }
+    },
+    {
+      "id": "75bb312e3f05",
+      "title": "Controlled Text Generation via Language Model Arithmetic",
+      "authors": "Jasper Dekoninck, Marc Fischer, Luca Beurer-Kellner, Martin Vechev",
+      "rank": "Spotlight",
+      "sha256": "e30d0b7280242200b3515de3a76611bf5317d2eb8e07ab36984cf46390ac54c1",
+      "sourcePdfSha256": "9ad3bf045fa83b9453c833e470855b2e9cefec77216e6575edd1ae3c0e1f58d7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2311.14479",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/75bb312e3f05.png",
+      "paper": "https://arxiv.org/abs/2311.14479",
+      "conference": "https://iclr.cc/virtual/2024/poster/18607",
+      "pdf": "https://arxiv.org/pdf/2311.14479#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Mchild Madult Mmagic",
+      "content": {
+        "zh-CN": {
+          "heading": "童话生成的模型算式与分步输出",
+          "analysis": "左侧输入分送给三种属性模型和一个分类器，汇入彩色算式后沿外侧折线继续生成。右表每增加一项算式就配一段输出，便于比较文本变化。",
+          "draw": "以童话续写为例，左边画四路并行打分、算式组合和逐词回馈，右边用横线划分四种公式及对应样文，模型符号在卡片、组合式和表格中保持同色。",
+          "revise": "加大两栏间距并弱化与模型符号异色的卡片边框，给右表公式和正文留出行距，逐行核对减项系数、分类器和联合运算的加入顺序。"
+        }
+      }
+    },
+    {
+      "id": "1b6941b0cfbf",
+      "title": "BetterBench: Assessing AI Benchmarks, Uncovering Issues, and Establishing Best Practices",
+      "authors": "Anka Reuel and Amelia Hardy and Chandler Smith and Max Lamparth and Malcolm Hardy and Mykel J. Kochenderfer",
+      "rank": "Spotlight",
+      "sha256": "8e90e50c5d35873b7ce8c4cff7e610b1a9961507cccd45579dbb8ea80542acdf",
+      "sourcePdfSha256": "10fac252d3edb959821e3cdc43071e8d61d32bd061e065e6a6dece6af3eedb0e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.12990",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/1b6941b0cfbf.png",
+      "paper": "https://arxiv.org/abs/2411.12990",
+      "conference": "https://neurips.cc/virtual/2024/poster/97566",
+      "pdf": "https://arxiv.org/pdf/2411.12990#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "DESIGN DOCUMENTATION IMPLEMENTATION",
+      "content": {
+        "zh-CN": {
+          "heading": "上下交错的基准生命周期箭带",
+          "analysis": "五枚彩色箭头首尾相接形成时间轴，白色序号引导阅读。设计、文档、退役在上，实现和维护在下，同色竖线把每组要点接回相应阶段。",
+          "draw": "以水平五段箭带呈现基准的设计、实现、文档、维护与退役，把奇数阶段的标题和要点置顶，偶数阶段置底，配同色圆头引线和醒目的白色序号。",
+          "revise": "加深黄色退役标题和紫色维护标题以改善白底可读性，把文档栏末行与下一根引线分开，检查五组竖线都落到各自箭段内。"
+        }
+      }
+    },
+    {
+      "id": "3158b370b374",
+      "title": "DyVal: Dynamic Evaluation of Large Language Models for Reasoning Tasks",
+      "authors": "Kaijie Zhu, Jiaao Chen, Jindong Wang, Neil Zhenqiang Gong, Diyi Yang, Xing Xie",
+      "rank": "Spotlight",
+      "sha256": "cf80bd71d8d99993f4c5ef6ff2e0756451a68e75cf3e97877e2bde0e7b5179bb",
+      "sourcePdfSha256": "6f085b263ba059e38e293c9b922a1e6a9c682d947b565f4913860238a3f3eb9e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2309.17167",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/3158b370b374.png",
+      "paper": "https://arxiv.org/abs/2309.17167",
+      "conference": "https://iclr.cc/virtual/2024/poster/18134",
+      "pdf": "https://arxiv.org/pdf/2309.17167#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "General Arithmetic Constraint",
+      "content": {
+        "zh-CN": {
+          "heading": "动态图评测协议与算术实例对齐",
+          "analysis": "上排绿蓝橙三栏依次说明约束、图生成和文字描述，下排沿列对齐一个算术实例。中间深浅蓝节点区分图层，右下蓝字叙述关系、橙字点题。",
+          "draw": "把通用评测协议放在上排，任务与复杂度约束居左，树形和一般有向无环图居中，描述函数居右；下排用一棵算术树逐步演示约束到问题的转换。",
+          "revise": "加高下排为运算符和叶节点字母留白，调整一般图中交叉边的箭头位置，按节点标识逐项核对右侧文字和算术树，保留蓝色描述与橙色提问。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 5,
+  "pages": 20,
+  "next": "data/agent/architecture/06.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "1c3f058dee50",
+      "title": "Bilinear MLPs enable weight-based mechanistic interpretability",
+      "authors": "Michael T. Pearce, Thomas Dooms, Alice Rigg, Jose M. Oramas, Lee Sharkey",
+      "rank": "Spotlight",
+      "sha256": "5cbfeea82e87a00b1ec6a8f74ddce44a7e63f4a77e19eb4cc3f6ecff4b10cacc",
+      "sourcePdfSha256": "9905ef336f99fad3ae78586f3e72b02ed355d62f78b47ea76a9fd32c70c3d6d8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.08417",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/1c3f058dee50.png",
+      "paper": "https://arxiv.org/abs/2410.08417",
+      "conference": "https://iclr.cc/virtual/2025/poster/28827",
+      "pdf": "https://arxiv.org/pdf/2410.08417#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Bilinear layer Bilinear tensor vector",
+      "content": {
+        "zh-CN": {
+          "heading": "双线性张量到交互矩阵的特征分解",
+          "analysis": "左半将双矩阵逐元素积与蓝色三阶张量并置，绿色细条表示同一输入。右半沿输出维乘向量得到粉色方阵，再用横竖向量和特征值方块示意外积求和。",
+          "draw": "把双线性层的两种等价写法画成并列物块，输入条贴在张量的两条输入边。右侧用灰色输出向量收缩张量，依次排出交互矩阵、求和号和加权外积，底部附对应等式。",
+          "revise": "统一两处蓝色张量的透视方向，输出维箭头沿斜边安放。右侧浅橙向量条加宽以容纳下标，逐一核对列向量、转置行向量和特征值方块在公式中的次序。"
+        }
+      }
+    },
+    {
+      "id": "717d0016666f",
+      "title": "A foundation model with multi-variate parallel attention to generate neuronal activity",
+      "authors": "Francesco Carzaniga, Michael Hersche, Abu Sebastian, Kaspar Schindler, Abbas Rahimi",
+      "rank": "Poster",
+      "sha256": "3ee483eacb0e34d462fe6a30051ea41d381db81681621c6e73b774110674b048",
+      "sourcePdfSha256": "bd2827c4dc55dbffa6f9c7e0c3f1370741d2fcc86e766e941801cdabb58499ca",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.20354",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/717d0016666f.png",
+      "paper": "https://arxiv.org/abs/2506.20354",
+      "conference": "https://iclr.cc/virtual/2026/poster/10011475",
+      "pdf": "https://arxiv.org/pdf/2506.20354#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Query MVPA Content",
+      "content": {
+        "zh-CN": {
+          "heading": "多通道波形上的三种注意力范围",
+          "analysis": "左上三道波形以虚框圈出键与查询窗口。下排复用相同信号，黄色单块、绿色整列与青色整行依次标出内容、时间和通道范围，右上用加号汇合三项。",
+          "draw": "按通道分行、时间分列画连续信号，在末行相邻两段标记键与查询。把局部窗口复制三份，分别高亮一格、一列、一行，用相同配色在右上角写出三项之和。",
+          "revise": "让三幅波形的时间分界和通道基线严格对齐，把虚线框内的键、查询标签移到静区。分开底部三条弧线的起点，保留它们都来自查询窗口的关系。"
+        }
+      }
+    },
+    {
+      "id": "688b81db5acb",
+      "title": "NExT-GPT: Any-to-Any Multimodal LLM",
+      "authors": "Shengqiong Wu, Hao Fei, Leigang Qu, Wei Ji, Tat-Seng Chua",
+      "rank": "Oral",
+      "sha256": "a3b0f48e2bbff8a81bc717bef7d0d3288949667b8a7b281530d910e9117e2a7a",
+      "sourcePdfSha256": "7e1bfd34015f71750d31a1b858a8c991ff593c1bcb4a0cdca77be73855d335ea",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/688b81db5acb.png",
+      "paper": "https://proceedings.mlr.press/v235/wu24e.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35529",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Diffusion Understanding Audio",
+      "content": {
+        "zh-CN": {
+          "heading": "语言模型两侧的多模态投影桥接",
+          "analysis": "橙色语言模型居中，文本走顶端弧线，图像、音频、视频沿三行通过输入和输出投影。雪花与火焰区分冻结和训练模块，底部横括线划出五个处理阶段。",
+          "draw": "以中央语言模型为轴，左边依次排各模态图标、编码器和投影，右边镜像排输出投影、扩散模块与结果。文本画直达弧线，底部虚线为其他模态保留入口和出口。",
+          "revise": "加深浅绿色、浅粉色模块内的白字对比，缩小角落训练图标以免压住投影边线。底部五段括线按模块列居中，确保文本弧线直接连到语言模型两侧。"
+        }
+      }
+    },
+    {
+      "id": "e964611a1f35",
+      "title": "Input-to-State Stable Coupled Oscillator Networks for Closed-form Model-based Control in Latent Space",
+      "authors": "Maximilian Stölzle, Cosimo Della Santina",
+      "rank": "Spotlight",
+      "sha256": "93ae1cc9c8660224800829850f2bfc838c5e0706f14e795f317877457e7536f1",
+      "sourcePdfSha256": "92855758f34514f9ee6d47a7a84709f2eabbeb8a51733d8dad5ddaa6145e9468",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.08439",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/e964611a1f35.png",
+      "paper": "https://arxiv.org/abs/2409.08439",
+      "conference": "https://neurips.cc/virtual/2024/poster/93881",
+      "pdf": "https://arxiv.org/pdf/2409.08439#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "oscillators Input State",
+      "content": {
+        "zh-CN": {
+          "heading": "耦合振子回路与潜空间多时刻预测",
+          "analysis": "左侧绿色振子接收输入映射和反馈激励，汇成状态后沿底线回流。右侧上路重构输入，下路把观测编码送入振子网络，经分时积分和解码生成不同时间的图像。",
+          "draw": "先剖开耦合单元，用并排的激励层与弹簧阻尼图示出多路力和状态回馈。再将其缩为带波形节点的网络，接入输入编码、初始观测和通往多个时刻的积分器。",
+          "revise": "放大左侧求和点的正负号，给底部反馈线和彩色微分方程之间加留白。右侧将各积分上限、潜状态下标与对应预测图横向对齐，保留顶端重构旁路。"
+        }
+      }
+    },
+    {
+      "id": "ee37ca7164f2",
+      "title": "OmniVec2 - A Novel Transformer based Network for Large Scale Multimodal and Multitask Learning",
+      "authors": "Siddharth Srivastava, Gaurav Sharma",
+      "rank": "Poster",
+      "sha256": "58a398d161332517c2a5efc7a0f9f8d423418767bad43e90baaaab7cbd0cefb8",
+      "sourcePdfSha256": "32b606609b66e60d73c12c40e627fb3aa8f638c83ca19312dc6e7db52c630d4d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2507.13364",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/ee37ca7164f2.png",
+      "paper": "https://arxiv.org/abs/2507.13364",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31731",
+      "pdf": "https://arxiv.org/pdf/2507.13364#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Transformer tokenizer Cross",
+      "content": {
+        "zh-CN": {
+          "heading": "双路共享编码与跨模态任务分流",
+          "analysis": "红绿词元从上下两路进入蓝色编码器，成对虚线指明共享权重。紫色交叉注意力合并特征后进入橙色变换器，外侧长连线在两支交叉注意力模块接回原模态特征。",
+          "draw": "用上下镜像的词元行、变换器和全连接层表示两种模态，竖虚线标共享参数。中部以交叉注意力完成汇合，再向两个任务头分流，让原模态特征从外围接入各自分支。",
+          "revise": "拉开外侧跳连和画布边界。共享权重用短划双箭头，任务平衡用点状双箭头，检查两根跳连都从全连接层之前引出，并在对应的紫色模块终止。"
+        }
+      }
+    },
+    {
+      "id": "7bd1a4c6ea78",
+      "title": "NaturalSpeech 3: Zero-Shot Speech Synthesis with Factorized Codec and Diffusion Models",
+      "authors": "Zeqian Ju, Yuancheng Wang, Kai Shen, Xu Tan, Detai Xin, Dongchao Yang, Eric Liu, Yichong Leng, Kaitao Song, Siliang Tang, Zhizheng Wu, Tao Qin, Xiangyang Li, Wei Ye, Shikun Zhang, Jiang Bian, Lei He, Jinyu Li, Sheng Zhao",
+      "rank": "Oral",
+      "sha256": "1f4b2c8ab71d8be095c1cf054f0a84e627d8cf5e3a6edbf1d63324e65e3f3269",
+      "sourcePdfSha256": "f414431ce031d102f2fbb85be15b3b23dab7943987453e8a2c75759b5a2d1da6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/7bd1a4c6ea78.png",
+      "paper": "https://proceedings.mlr.press/v235/ju24b.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35499",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Factorized Diffusion Codec Decoder Codec Encoder",
+      "content": {
+        "zh-CN": {
+          "heading": "语音属性扩散与编解码器汇合",
+          "analysis": "左侧从文本向上依次经过音素编码、时长和三层属性扩散，后三层横向汇入虚线码框。右侧语音编码器将属性码和音色嵌入分开，再合流至解码器。",
+          "draw": "采用双列向上读图，左列用不同底色堆叠时长、韵律、内容和细节扩散。抽出后三项接到中央码组，右列给音色单独留一路，与码组一起进入语音解码器。",
+          "revise": "将左上符号说明与扩散框内的上下文学习标记拉开。给三根属性支线加清晰汇合点，确认时长层只向上连接，音色下标与韵律、内容、细节码分置两处。"
+        }
+      }
+    },
+    {
+      "id": "570653d7d9fc",
+      "title": "MuonSSM: Orthogonalizing State Space Models for Sequence Modeling",
+      "authors": "Thai Khanh Nguyen, Vo Ngoc Bich Uyen, Thieu Vo, Tan Minh Nguyen, Cuong Pham",
+      "rank": "Oral",
+      "sha256": "df2d4b2dbfd94355c1e2150e77f8deedfd660b73aeb30406739f5b115872d0a1",
+      "sourcePdfSha256": "228f731fe2447d54e2c91f40c18596d16d7020402e09a5332e889a8f7b3a5204",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/570653d7d9fc.png",
+      "paper": "https://proceedings.mlr.press/v306/nguyen26t.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71058",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "归一化注入与动量记忆双状态",
+          "analysis": "左侧橙区以多层块和小热图展示牛顿–舒尔茨归一化，中间绿色动量块与右侧黄色记忆块分别沿竖线更新。蓝色查询条接在新记忆之后，指向紫色输出。",
+          "draw": "画单个时间步的状态更新，输入经缩放进入橙色归一化子图，与衰减后的旧动量相加。让新动量横接记忆更新加号，再引向查询和输出，沿底边单列虚线参数通路。",
+          "revise": "将两条竖向状态虚线调浅，让底部参数虚线有独立线型。增大转移公式与蓝色块的间隔，检查动量横线越过键向量支路时没有被加上连接点。"
+        }
+      }
+    },
+    {
+      "id": "20d19dd9311a",
+      "title": "Adaptive Data Augmentation with Multi-armed Bandit: Sample-Efficient Embedding Calibration for Implicit Pattern Recognition",
+      "authors": "Minxue Tang, Yangyang Yu, Aolin Ding, Maziyar Baran Pouyan, Taha Belkhouja, Yujia Bao",
+      "rank": "Poster",
+      "sha256": "ec0bff9d324a04fd1b04bf05c706a60a638d96ca55c0c3c17d5e529a9de7dce1",
+      "sourcePdfSha256": "e2d45114c405697c72e4d1ee702232e497ed6d89b5f7e957ac99bbdcd068ab0b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.19385",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/20d19dd9311a.png",
+      "paper": "https://arxiv.org/abs/2602.19385",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/39718",
+      "pdf": "https://arxiv.org/pdf/2602.19385#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "Embedding Model Query",
+      "content": {
+        "zh-CN": {
+          "heading": "冻结嵌入层与镜像双校准器",
+          "analysis": "青色查询与紫色标签从两侧穿过同一冻结嵌入模型。底部两组带旁路的校准器朝中央相向输出，校准后的标签向量与橙色相似度分数逐行对应。",
+          "draw": "上方用一块带雪花的宽梯形容纳共享嵌入模型，分别接单个查询和多条标签。下方镜像摆放两个三层校准器，让输出在中央汇合，按标签索引列出相似度。",
+          "revise": "把两条深色旁路与圆角框边线分开，统一镜像箭头的转弯半径。中央乘号放在查询向量与标签列的交汇处，逐行对齐标签下标、得分和中间的省略号。"
+        }
+      }
+    }
+  ]
+}

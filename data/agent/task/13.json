@@ -1,0 +1,264 @@
+{
+  "purpose": "task",
+  "page": 13,
+  "pages": 15,
+  "next": "data/agent/task/14.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "dfaf9d7e3bc1",
+      "title": "Learning Structured Reasoning via Tractable Trajectory Control",
+      "authors": "Po-Nien Kung, Zhen Yang, Jeffrey Luo, Cheng-Fu Yang, Haikang Deng, Zi-Yi Dou, Yinfei Yang, Nanyun Peng, Zhe Gan, Kai-Wei Chang",
+      "rank": "Spotlight",
+      "sha256": "51938acc1e04c31b159aa73a57eb8034fa563d5d468066482f1ac57a11146ae1",
+      "sourcePdfSha256": "78be43acaffe662d4b3ea3202dd3f754be1d5582d9d5524b3589bd136855e561",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/dfaf9d7e3bc1.png",
+      "paper": "https://proceedings.mlr.press/v306/kung26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/60733",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Pattern Induction Counterfactual",
+      "content": {
+        "zh-CN": {
+          "heading": "五种推理行为的路径对照",
+          "analysis": "上四格用回折、逆序、归纳括号和结果分叉表现不同推理行为，底部通栏将重复步骤引向目标。蓝色斜体短语贴近转折点，帮助将语言线索与步骤变化对应。",
+          "draw": "上方按两行两列画回溯、逆向推理、归纳和反事实，每格给出简短节点序列与一句蓝色语言线索。底部横跨两列展示重复步骤被觉察后转向目标的过程。",
+          "revise": "弱化灰色节点投影，加宽回溯图底部的折返空间，确保箭头从第三步回到第二步。反事实格保留原结果与替代结果间的虚线，底部提示短语两侧各留一段箭距。"
+        }
+      }
+    },
+    {
+      "id": "cf35bcdf916f",
+      "title": "MLE-STAR: Machine Learning Engineering Agent via Search and Targeted Refinement",
+      "authors": "Jaehyun Nam, Jinsung Yoon, Jiefeng Chen, Jinwoo Shin, Sercan Ö. Arik, Tomas Pfister",
+      "rank": "Poster",
+      "sha256": "ad1a1a61646cab95946e1a96ead0b30bba2ae6061552ca84ad07806288224b4c",
+      "sourcePdfSha256": "cd24370b280fae0bdedcb2741b4e306b5f2e1a9114de03f22519d316adf8e16e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.15692",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/cf35bcdf916f.png",
+      "paper": "https://arxiv.org/abs/2506.15692",
+      "conference": "https://neurips.cc/virtual/2025/poster/115409",
+      "pdf": "https://arxiv.org/pdf/2506.15692#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Task Description Dataset MLE Agent",
+      "content": {
+        "zh-CN": {
+          "heading": "机器学习任务到脚本的三段图",
+          "analysis": "左卡将任务描述与多格式数据合并输入，中间机器人用三支短箭指向规划、训练和调试。右侧一根输出箭头连到带编程语言标志的文件，说明交付物为解决方案脚本。",
+          "draw": "用三段横向图示说明工程智能体任务。左侧列说明文档与表格、图片、文本文件，中央从机器人并列引出规划、训练和调试图标，右侧以单份脚本代表输出，底部标明各段角色。",
+          "revise": "收紧两段长箭的留白，把中间三枚表情图标换成等宽线稿并对齐文字。保留从机器人分出的三支独立箭头，省略号与调试图标分开，使其表示还有其他能力。"
+        }
+      }
+    },
+    {
+      "id": "575df7df9274",
+      "title": "Listening Through the Noise: Cauchy-Driven Diffusion Bridges for Robust Gastrointestinal Auscultation and Clinical Benchmarking",
+      "authors": "Dian Ding, Liren Dong, Yu Lu, Juntao Zhou, Ran Wang, Peng Li, Zhenyi Jia, Guangtao Xue",
+      "rank": "Spotlight",
+      "sha256": "5c8eb97ea0f84c35792ea79ccdcfcc57d58e6076b9a6efe0ce2f54a32e05fe06",
+      "sourcePdfSha256": "879fd1180906d530fa70f034dd7bdd26e1576a03c21e9561712355f3bb0a6067",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/575df7df9274.png",
+      "paper": "https://proceedings.mlr.press/v306/ding26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65341",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Auscultation gas-liquid gurgles",
+      "content": {
+        "zh-CN": {
+          "heading": "胃肠听诊与降噪前后频谱",
+          "analysis": "左侧黑白线稿描绘腹部听诊，右上频谱有密集橙紫竖带，右下以白、绿、橙细框分别圈出普通样本、气液咕噜声和金属样瞬态。",
+          "draw": "用听诊器线稿交代采集场景，右侧并排对齐上下两条黑底频谱。上排呈现语音与肠音交织，下排展示降噪样本，把三类声音的短时片段以同色框和文字配对。",
+          "revise": "给下方频谱增设窄注释带，把气液声和金属样瞬态的字移出高亮纹理，用同色引线回指原时间窗。保持上下频谱边界齐平和三框位置不变。"
+        }
+      }
+    },
+    {
+      "id": "40ef0407708f",
+      "title": "Mechanism and Emergence of Stacked Attention Heads in Multi-Layer Transformers",
+      "authors": "Tiberiu Musat",
+      "rank": "Poster",
+      "sha256": "e68f4672982925ec8eb39b31fdf3eb8cc869acbf6ec1efced6bc84913aa858f4",
+      "sourcePdfSha256": "23616eb63494a703c901b95e3a70bc3527715837538826ef28de5f3e3e8d3339",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.12118",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/40ef0407708f.png",
+      "paper": "https://arxiv.org/abs/2411.12118",
+      "conference": "https://iclr.cc/virtual/2025/poster/28194",
+      "pdf": "https://arxiv.org/pdf/2411.12118#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Retrieval Question Conditional Retrieval Question Large Language Model",
+      "content": {
+        "zh-CN": {
+          "heading": "等式链与条件检索问答卡",
+          "analysis": "左右灰色圆角卡分别给出逐项赋值与带人物关系的条件推理。每列上方提问，下方模型作答，浅灰方括号在前提间标出省略的无关信息。",
+          "draw": "按左右双列排直接检索和条件检索示例，逐行呈现等式链或自然语言前提，末行独立提问。用头像区分用户与模型，底部脚注解释浅色省略标记。",
+          "revise": "左列将四行等式的等号和省略标记分别对齐，右列给最长的第三条前提留足宽度。两列问句与回答各自共用基线，适当加深卡片下的灰色脚注。"
+        }
+      }
+    },
+    {
+      "id": "4d388570275f",
+      "title": "Local Covariate Selection for Average Causal Effect Estimation without Pretreatment and Causal Sufficiency Assumptions",
+      "authors": "Zeyu Liu, Zheng Li, Feng Xie, Yan Zeng, Hao Zhang, Kun Zhang",
+      "rank": "Spotlight",
+      "sha256": "9a68278ca6983df02b23105fba53c45686fd89106531367ac0a440b17f2e7c2c",
+      "sourcePdfSha256": "948444f9b714cdca2328afbd3f96771203e6232143c9bf6f6a4936a568be543a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/4d388570275f.png",
+      "paper": "https://proceedings.mlr.press/v306/liu26ca.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61404",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "母婴因果疑问与协变量气泡",
+          "analysis": "黑白插画把孕妇和婴儿置于虚线箭头两端，分别标处理和结果。中央上方云形框并列酒杯、学校和贫血图标，问号悬在待研究的联系上。",
+          "draw": "以处理变量和结果变量为左右锚点，分别画人物及对应的吸烟、出生体重气泡。中央用虚箭头和问号提出因果问题，将三个候选协变量集中放在上方云框。",
+          "revise": "将中间云框的三枚图标等距排开，名称逐个居中，给下方问号单留一行。保留从处理到结果的虚线方向，避免给候选协变量添加未经确认的因果边。"
+        }
+      }
+    },
+    {
+      "id": "11f54e0dba4c",
+      "title": "Overcoming Long Context Limitations of State Space Models via Context Dependent Sparse Attention",
+      "authors": "Zhihao Zhan, Jianan Zhao, Zhaocheng Zhu, Jian Tang",
+      "rank": "Poster",
+      "sha256": "7ecc4bc259745eb028fc85f7a45807e70e17690148784d563f162e6bd3e7cfba",
+      "sourcePdfSha256": "aa7180bbdf0f63c491259aab1ddd8b9e8ccb0f8aaebc3c918212814e1bfe47ce",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2507.00449",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/11f54e0dba4c.png",
+      "paper": "https://arxiv.org/abs/2507.00449",
+      "conference": "https://neurips.cc/virtual/2025/poster/117468",
+      "pdf": "https://arxiv.org/pdf/2507.00449#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Associative Recall Joint Recall do people drive on",
+      "content": {
+        "zh-CN": {
+          "heading": "上下两轮对话区分情境检索",
+          "analysis": "点线以上是一句事实和雪色问答，以下并列两个国家的情境事实。绿色国家名在提问气泡内重复出现，读者可追踪机器人答案依据的那一行。",
+          "draw": "用相同的人物与机器人头像排两组问答。上方由单一事实直接取值，下方给出两条结构相似的背景句，分别着绿蓝色，在疑问句复用目标情境的颜色。",
+          "revise": "加深浅绿和浅蓝地名的文字色，让白底上的条件词更清楚。给下方两句背景文字留出右侧页边距，保持提问气泡里地名与第一条背景句同色。"
+        }
+      }
+    },
+    {
+      "id": "ffa1302eaee7",
+      "title": "On-the-fly Preference Alignment via Principle-Guided Decoding",
+      "authors": "Mingye Zhu, Yi Liu, Lei Zhang, Junbo Guo, Zhendong Mao",
+      "rank": "Poster",
+      "sha256": "1867e529804525e69d2797cdf803803b6ed3cb639f0dada6e910c37da65e297f",
+      "sourcePdfSha256": "8c2ac8d140ad6f94e9db88b85ac47c803b9135321b3e620ba8dbcf484b3b13e2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.14204",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/ffa1302eaee7.png",
+      "paper": "https://arxiv.org/abs/2502.14204",
+      "conference": "https://iclr.cc/virtual/2025/poster/29035",
+      "pdf": "https://arxiv.org/pdf/2502.14204#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "OPAD (ours) Responses",
+      "content": {
+        "zh-CN": {
+          "heading": "同一诗人风格要求下的双回答对读",
+          "analysis": "虚线框中的提问和浅蓝色原则条由两种方法共享。下方灰框以散文段落给出直接回答，淡紫框保留诗句分行，读者可从文字形式辨认风格差异。",
+          "draw": "把用户问题放在顶部虚线圆角框，另以带图标的浅蓝横条说明角色风格。下方并列展示直接提示和引导解码的回答，保留普通段落与分行诗句的排版差别。",
+          "revise": "增大两张回答卡之间的白缝，给左栏首行和右栏最长诗句留内边距。方法名在各自卡片下居中，保留原诗换行与两处省略标记。"
+        }
+      }
+    },
+    {
+      "id": "ab76d2763b1f",
+      "title": "Rollout Roulette: A Probabilistic Inference Approach to Inference-Time Scaling of LLMs using Particle-Based Monte Carlo Methods",
+      "authors": "Isha Puri, Shivchander Sudalairaj, Guangxuan Xu, Kai Xu and Akash Srivastava",
+      "rank": "Poster",
+      "sha256": "b34f5a5cdac7eee2820e7bad52ce2fe3a93e5d2d9ec9849f31c7f894be5fc4ba",
+      "sourcePdfSha256": "3b2072d6d9bcc4eab173192d6ad3f03e6cff5ada2f15a1fdeb07da74cd7bf309",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.01618",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/ab76d2763b1f.png",
+      "paper": "https://arxiv.org/abs/2502.01618",
+      "conference": "https://neurips.cc/virtual/2025/poster/115871",
+      "pdf": "https://arxiv.org/pdf/2502.01618#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Jane has twice as many Final Answer: 6 pencils Final Answer: 3 pencils",
+      "content": {
+        "zh-CN": {
+          "heading": "首步评分与最终正误的反转案例",
+          "analysis": "左侧铅笔分配题分出两条解答，上排三步、下排两步，每步下方附分数。红绿虚框圈出高低不同的首步评分，末端对勾与叉号展示相反的最终结果。",
+          "draw": "把一道算术题分成上下两条候选解答，按步骤对齐列并在下方列出过程评分。首步低分用红框、高分用绿框，末尾独立标注答案正误，呈现早期排序的局限。",
+          "revise": "减轻题卡投影并缩小末端对勾和叉号，给分数留下视觉重心。将两行首步虚框严格对齐，保持低分路径三步答对、高分路径两步答错的原有对应。"
+        }
+      }
+    }
+  ]
+}

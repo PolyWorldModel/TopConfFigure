@@ -1,0 +1,264 @@
+{
+  "purpose": "tradeoffs",
+  "page": 12,
+  "pages": 19,
+  "next": "data/agent/tradeoffs/13.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "4363624b367f",
+      "title": "Time-MoE: Billion-Scale Time Series Foundation Models with Mixture of Experts",
+      "authors": "Xiaoming Shi, Shiyu Wang, Yuqi Nie, Dianqi Li, Zhou Ye, Qingsong Wen, Ming Jin",
+      "rank": "Spotlight",
+      "sha256": "c1c9b5af56205bf543ab90b7d49e7b034b5e07d1bfa2e0b835161de01995d9b3",
+      "sourcePdfSha256": "6777a5dcf0286aa9c042e3d4914d2faf8ededbf1f84b493e27a04989d2d2178d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.16040",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/4363624b367f.png",
+      "paper": "https://arxiv.org/abs/2409.16040",
+      "conference": "https://iclr.cc/virtual/2025/poster/28954",
+      "pdf": "https://arxiv.org/pdf/2409.16040#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "激活参数与单点算力双视图",
+          "analysis": "左侧按对数参数轴散布各规模模型，以特殊点形和两条虚线呈现误差走势。右侧红蓝区分稠密与混合专家，深浅区分少样本和零样本条件。",
+          "draw": "以平均均方误差为两图纵轴，左图逐点标模型名和规模下标，在激活参数轴上保留两组趋势虚线。右图按单点预测算力绘制四条曲线，交叉点配虚线，圆点配实线。",
+          "revise": "将左图靠右的星形标签向内错移，让红黑趋势线从标记下方穿过。右图加深浅色两条零样本线，保留两图各自的误差刻度，勿用相同高度直接比较。"
+        }
+      }
+    },
+    {
+      "id": "41157c00aec0",
+      "title": "Towards General-Purpose Model-Free Reinforcement Learning",
+      "authors": "Scott Fujimoto, Pierluca D'Oro, Amy Zhang, Yuandong Tian, Michael Rabbat",
+      "rank": "Spotlight",
+      "sha256": "830f6820c2d9e272fb8ba321ac72171e01b4daf4284acbee7cd639f90177b7de",
+      "sourcePdfSha256": "3047a2ac776dbff75fc96c74565eeac23ca6f19c6e75efd6707d78e784f6463a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2501.16142",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/41157c00aec0.png",
+      "paper": "https://arxiv.org/abs/2501.16142",
+      "conference": "https://iclr.cc/virtual/2025/poster/29666",
+      "pdf": "https://arxiv.org/pdf/2501.16142#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Gym - Locomotion DMC - Visual Atari - 10M",
+      "content": {
+        "zh-CN": {
+          "heading": "强化学习得分与吞吐量对照",
+          "analysis": "上排四组竖柱按任务列出平均表现与置信区间，副标题说明动作和观测类型。下排横条沿用算法配色，分别显示参数量、训练和评估速度。",
+          "draw": "把四个环境基准排在首行，在柱上竖排算法名并加分层自助法置信区间。下排用横条比较指定环境中的模型规模与帧率，名称旁直接附数值。",
+          "revise": "把上排短柱的算法名称与误差棒错开，底排为极短横条保留外置数值。分别标明训练速度按每秒帧数、评估速度按每秒千帧读轴，保持原有数值单位。"
+        }
+      }
+    },
+    {
+      "id": "d4c90b2b771a",
+      "title": "Autoregressive Boltzmann Generators",
+      "authors": "Danyal Rehman, Charlie B. Tan, Yoshua Bengio, Joey Bose, Alexander Tong",
+      "rank": "Spotlight",
+      "sha256": "f4e28876df5fe5b3bc21d024db5c744e0dcbacbfcb641190cfbbcbc11dbcee0f",
+      "sourcePdfSha256": "7ae7c0867c55e4d4ef4024d3de5b1e8bf01155e5eb440d582238369ae147315d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/d4c90b2b771a.png",
+      "paper": "https://proceedings.mlr.press/v306/rehman26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/66096",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "FLOPs Energy Evaluations Prose",
+      "content": {
+        "zh-CN": {
+          "heading": "训练算力与推理评估次数",
+          "analysis": "首图用浅蓝至深紫五条损失曲线表示参数规模，后三图换用空心圆线比较三种方法。横轴由训练浮点运算量切换为能量评估次数，均按对数展开。",
+          "draw": "将训练规模图置左侧，按参数量递增加深曲线颜色。右侧排三种推理指标，共用能量评估次数刻度，给每种方法的实测点加空心圆，各曲线在实际预算处结束。",
+          "revise": "拉开首图和后三图的间距，防止将规模色阶与方法图例混读。给浅紫和深紫曲线增加线型区别，保留末图深蓝线的局部尖峰及各方法不同的终止位置。"
+        }
+      }
+    },
+    {
+      "id": "36aa82da35b6",
+      "title": "Hyperspherical Normalization for Scalable Deep Reinforcement Learning",
+      "authors": "Hojoon Lee, Youngdo Lee, Takuma Seno, Donghu Kim, Peter Stone, Jaegul Choo",
+      "rank": "Spotlight",
+      "sha256": "bc40872052fb5721d322dd1ee590eafddb49ae09f284c1941afb24cffeac0110",
+      "sourcePdfSha256": "602f3a2908571f12ef873e16730d1c8277847e39e4d34f612135dd1ecac2f497",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/36aa82da35b6.png",
+      "paper": "https://proceedings.mlr.press/v267/lee25u.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44241",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "训练时长与更新比的回报轨迹",
+          "analysis": "横轴记录训练小时，纵轴为成功率归一化得分。各算法用不同色点表示，同算法的多次测量以直线连接，点下灰色小数码注明更新与数据之比。",
+          "draw": "画训练耗时对归一化表现的散点折线图，给各方法独立配色，单次测量只放圆点。把方法名贴近末点，逐点在下方标出 UTD 比值，背景铺浅灰虚线。",
+          "revise": "将 TD-MPC2 标签略向上移，避开粉色连线。为最左下点的比值和最右侧方法名增加边距，保持不同系列即便更新比相同也各自按实际耗时定位。"
+        }
+      }
+    },
+    {
+      "id": "80e0fa597883",
+      "title": "Fundamental Limits of Prompt Compression: A Rate-Distortion Framework for Black-Box Language Models",
+      "authors": "Alliot Nagle, Adway Girish, Marco Bondaschi, Michael Gastpar, Ashok Vardhan Makkuva, Hyeji Kim",
+      "rank": "Poster",
+      "sha256": "4cb81c25bc00570bbdf093a4a4b61d9ca7135556bc0182e4a536a56eb74c8253",
+      "sourcePdfSha256": "029bc1b2d30fead23ef4f4a00e08d070d9d92ae271acbe3ce7a6e6df26ea5048",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.15504",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/80e0fa597883.png",
+      "paper": "https://arxiv.org/abs/2407.15504",
+      "conference": "https://neurips.cc/virtual/2024/poster/95021",
+      "pdf": "https://arxiv.org/pdf/2407.15504#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Log loss QuerySelect Adaptive QuerySelect",
+      "content": {
+        "zh-CN": {
+          "heading": "两种损失下的提示压缩率失真界",
+          "analysis": "左右分别以对数损失和零一损失衡量平均失真，共用平均码率横轴。彩色点线对照两条细密的理论最优曲线，底部黑色水平点线标出无压缩参照。",
+          "draw": "用双面板比较压缩方法，横轴写明压缩前后长度比的期望。不同方法用异形标记，突出粉色星标序列，另绘查询感知与无关两种理论界及无压缩基线。",
+          "revise": "扩展右侧图例外边距，缩小密集区域的粉色星标以露出相邻观测。保持黑色参照线与贴近零值的灰色理论线分别可见，勿将两种损失纵轴统一。"
+        }
+      }
+    },
+    {
+      "id": "290599b02d76",
+      "title": "HW-GPT-Bench: Hardware-Aware Architecture Benchmark for Language Models",
+      "authors": "Rhea Sanjay Sukthanker, Arber Zela, Benedikt Staffler, Aaron Klein, Lennart Purucker, Joerg K.H. Franke, Frank Hutter",
+      "rank": "Poster",
+      "sha256": "ac3c8c78bdac669b142995df6901cf0215bd88a6c5c30d7d33b0ec4892d3343c",
+      "sourcePdfSha256": "2b66d760a5e91a59a86c3943a7d22251cd94930c2e34ccf3f4d8b3e6642e8d6b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.10299",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/290599b02d76.png",
+      "paper": "https://arxiv.org/abs/2405.10299",
+      "conference": "https://neurips.cc/virtual/2024/poster/97460",
+      "pdf": "https://arxiv.org/pdf/2405.10299#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Arch Perplexity Latency",
+      "content": {
+        "zh-CN": {
+          "heading": "弹性架构与硬件查询的帕累托前沿",
+          "analysis": "双竖线划出三栏，左栏以虚实框展示可变网络层与尺寸，中央四色预测器对应多种设备指标，右侧用绿线串起前沿点，下面闭环连接搜索算法和基准。",
+          "draw": "从左至右绘制弹性网络搜索空间、设备性能查询和双目标优化。用渐大圆表示模型规模，中央分列指标与硬件清单，右上画前沿散点，右下标出配置输入和指标返回。",
+          "revise": "增宽左栏注意力模块与虚线外框的文字空间，把层数竖排注释移离栏间双线。右侧保持绿色前沿点和红色候选点的原坐标，检查下方查询与反馈箭头方向。"
+        }
+      }
+    },
+    {
+      "id": "2199e56abe60",
+      "title": "Learning to (Learn at Test Time): RNNs with Expressive Hidden States",
+      "authors": "Yu Sun, Xinhao Li, Karan Dalal, Jiarui Xu, Arjun Vikram, Genghan Zhang, Yann Dubois, Xinlei Chen, Xiaolong Wang, Sanmi Koyejo, Tatsunori Hashimoto, Carlos Guestrin",
+      "rank": "Spotlight",
+      "sha256": "183bd900e28d2f73b65fe0d60f94fd939c4f82d6fb9a5f93915d40ddf07e1897",
+      "sourcePdfSha256": "ded5fc564f609cb0aaabb12a804507e4e5a56a06a791702be6393e01ac3b767f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/2199e56abe60.png",
+      "paper": "https://proceedings.mlr.press/v267/sun25h.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43617",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Transformer Mamba TTT-Linear",
+      "content": {
+        "zh-CN": {
+          "heading": "算力与上下文位置的困惑度双图",
+          "analysis": "左图以稀疏圆点和直线呈现算力扩展趋势，右图用密集波动曲线刻画词元位置变化。两图沿用四种模型色，并分别标注对数坐标。",
+          "draw": "把模型扩展实验与长上下文实验并置。左侧在对数算力轴上标出各规模测点并连线，右侧按倍增词元位置绘出原始困惑度轨迹，两边沿用绿色、红色、蓝色与橙色。",
+          "revise": "将左图接近重合的两种TTT测点改用空心圆和实心三角区分，保持实际算力位置。右图保留长序列末端的细小起伏，避免平滑掩盖蓝橙线的局部差距。"
+        }
+      }
+    },
+    {
+      "id": "4b17e1606f4d",
+      "title": "Efficient Scaling of LLM Training with Flexible Context Parallelism",
+      "authors": "Yifan Niu, Han Xiao, Dongyi Liu, Wei Zhou, Jia Li",
+      "rank": "Poster",
+      "sha256": "90aba17d9e603ba36669b35e76b315e71a5db9f78cf20587461f88aca2d0e500",
+      "sourcePdfSha256": "a4f788f912c14ae47e28d76a43aa5443222d4435033289d1d4feb2f0e9dee856",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.21788",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/4b17e1606f4d.png",
+      "paper": "https://arxiv.org/abs/2602.21788",
+      "conference": "https://neurips.cc/virtual/2026/poster/152668",
+      "pdf": "https://arxiv.org/pdf/2602.21788#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "长度长尾与并行负载的并置",
+          "analysis": "左侧两组密度图分别放大长文本和长视频尾部，右侧用斜纹条表示不同设备组的计算时间。静态与动态分配的条尾齐整程度呈现负载差异。",
+          "draw": "先用半透明密度曲线展示序列长度和视频时长的异质性，各附尾部放大图。旁边从统一起点画静态和动态两组设备时间条，标出每组设备数与总耗时跨度。",
+          "revise": "区分左栏内外两级小标题，减少重复编号的干扰。让尾部放大连线避开密度峰，右侧两种并行方案采用一致的时间比例，保持各自设备组数和条内分界。"
+        }
+      }
+    }
+  ]
+}

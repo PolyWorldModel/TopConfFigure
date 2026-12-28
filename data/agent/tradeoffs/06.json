@@ -1,0 +1,264 @@
+{
+  "purpose": "tradeoffs",
+  "page": 6,
+  "pages": 19,
+  "next": "data/agent/tradeoffs/07.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "0916de27da37",
+      "title": "EfficientLLaVA: Generalizable Auto-Pruning for Large Vision-language Models",
+      "authors": "Yinan Liang, Ziwei Wang, Xiuwei Xu, Jie Zhou, Jiwen Lu",
+      "rank": "Poster",
+      "sha256": "8ef29056848474b94cdc8acd3bba37e4c1bceddb45a58daa250d93461e0453d4",
+      "sourcePdfSha256": "5b153a7682845d9d9cbe7bca932c21abfcbccb6ac012da62b8c82d39236ff5c5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.15369",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/0916de27da37.png",
+      "paper": "https://arxiv.org/abs/2503.15369",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/34439",
+      "pdf": "https://arxiv.org/pdf/2503.15369#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "剪枝比例标注的加速与准确率折线",
+          "analysis": "蓝绿橙三条路径从同一未剪枝点展开，横向读推理加速倍数，纵向读准确率。沿线小数标注对应剪枝比例，橙线很快落到横轴附近。",
+          "draw": "用带箭头坐标轴表达加速和准确率，绘出三种方法从共同基准点出发的折线。蓝绿路径分别在各点旁标剪枝比例，橙色短路径单独标终点，图例置于右上。",
+          "revise": "把粗黑虚网格改浅细线，将蓝绿两组同值比例标注分居各自折线外侧。降低横轴线宽以显出橙色末点，保留实际倍数坐标和三线重合的起点。"
+        }
+      }
+    },
+    {
+      "id": "e2167bc818f1",
+      "title": "Network Sparsity Unlocks the Scaling Potential of Deep Reinforcement Learning",
+      "authors": "Guozheng Ma, Lu Li, Zilin Wang, Li Shen, Pierre-Luc Bacon, Dacheng Tao",
+      "rank": "Oral",
+      "sha256": "2907f8917047ebf2a05c81e8afac9b2ac5d2fe4e9ff64b8771143c77136255fd",
+      "sourcePdfSha256": "8522614e21be35f5ff7e29e394b2c4b67b0d7b15bb56132fac5df3e991bcd722",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/e2167bc818f1.png",
+      "paper": "https://proceedings.mlr.press/v267/ma25l.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44160",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "DDPG Model Size (M)",
+      "content": {
+        "zh-CN": {
+          "heading": "稀疏与稠密网络扩容回报四格图",
+          "analysis": "两列分运动任务，两行分 SAC 与 DDPG。星形配实线表示稀疏网络，圆点配虚线表示稠密网络，三种色系把增深、增宽及两者并行的扩容策略配对。",
+          "draw": "以模型规模为横轴、回合回报为纵轴排成四格。每格从共享基准引出六条趋势线，观测值独立落点。底部按网络类型分两列，同种扩容方式在图例中同行。",
+          "revise": "放大刻度和行内算法标签，把靠近共同起点的虚线明度拉开。星形略缩小以露出交叠的趋势线，保留观测点与线的真实偏差，勿改成逐点连线。"
+        }
+      }
+    },
+    {
+      "id": "2384dbeee501",
+      "title": "Learning Unmasking Policies for Diffusion Language Models",
+      "authors": "Metod Jazbec, Theo X. Olausson, Louis Béthune, Pierre Ablin, Michael Kirchhof, Joao Monteiro, Victor Guilherme Turrisi Da Costa, Jason Ramapuram, Marco Cuturi",
+      "rank": "Oral",
+      "sha256": "06bf4712d7aaa0eb680ff02fae32f5285e86be13fcca46748cf21a130069cf5e",
+      "sourcePdfSha256": "cb79d95f723ac2f61ca4f337589985ad31fe0f0d978c17a58fd2d16576835f45",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/2384dbeee501.png",
+      "paper": "https://proceedings.mlr.press/v306/jazbec26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71028",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Semi-AR NFEs Full-Diffusion",
+      "content": {
+        "zh-CN": {
+          "heading": "双线型解码预算曲线",
+          "analysis": "横轴按倍增间距标出求值次数，三色对应解掩码策略，圆点实线与方点虚线区分两种生成方式。橙色实线在中段陡升，右端接近蓝线。",
+          "draw": "用对数横轴排开求值预算，纵轴标准确率百分比。上方横排三种策略的色标，左上另放块长与线型图例，按各策略实际采样位置连接圆点或方点。",
+          "revise": "减淡次网格，缩窄灰色带的视觉重量，在右端重叠的蓝橙圆点用空心外圈区分。保留两条线的原始坐标和各自采样密度，别把相近终点错开。"
+        }
+      }
+    },
+    {
+      "id": "fa378f70a460",
+      "title": "GaussTR: Foundation Model-Aligned Gaussian Transformer for Self-Supervised 3D Spatial Understanding",
+      "authors": "Haoyi Jiang, Liu Liu, Tianheng Cheng, Xinjie Wang, Tianwei Lin, Zhizhong Su, Wenyu Liu, Xinggang Wang",
+      "rank": "Poster",
+      "sha256": "83076dab72dabb41bb2cee7dd3e21adcd9905125965860df45bcccc86ac78ae8",
+      "sourcePdfSha256": "e446a94001a9618c4b99485b3eed656df0cba60283ef7aa23195c966c2c9de91",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.13193",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/fa378f70a460.png",
+      "paper": "https://arxiv.org/abs/2412.13193",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33441",
+      "pdf": "https://arxiv.org/pdf/2412.13193#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "GaussTR GaussianOcc OccNeRF",
+      "content": {
+        "zh-CN": {
+          "heading": "训练时间与占用预测气泡图",
+          "analysis": "横轴按倍增显示训练时长，纵轴带断口，用于分隔上方小蓝气泡与下方四个较大气泡。透明叠色露出方法间重合区域，圆的大小另表征场景表示参数量。",
+          "draw": "以训练小时数的对数为横轴、平均交并比为纵轴放置方法气泡，按场景表示参数量的对数映射大小。给纵轴间断处画双折线，在气泡旁标方法名和已有会议标签。",
+          "revise": "上移右上角图例并明示气泡大小的对数映射，给重叠的绿蓝气泡各加一条细轮廓。留出底边防止橙色圆被截，维持纵轴断口和所有气泡中心坐标。"
+        }
+      }
+    },
+    {
+      "id": "89db972ba851",
+      "title": "Less is Enough: Synthesizing Diverse Data in LLM Feature Space with Sparse Autoencoders",
+      "authors": "Zhongzhi Li, Xuansheng Wu, Yijiang Li, Lijie Hu, Ninghao Liu",
+      "rank": "Oral",
+      "sha256": "4d5bf58b51ff06ce4974aab82f13dcc36567882ec67a9003701c604ba58cde4a",
+      "sourcePdfSha256": "3009b85990e897bd2bfb594e2aac59b327e9d6e62c5d8d96aa69e8419f2d1183",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/89db972ba851.png",
+      "paper": "https://proceedings.mlr.press/v306/li26hl.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71029",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "MAGPIE Self-Instruct ShareGPT",
+      "content": {
+        "zh-CN": {
+          "heading": "数据量胜率前沿与单位效率",
+          "analysis": "上层用对数横轴展开对话数量，红色虚线串起三个采样规模，双向箭头跨至蓝色参照点。下层改用对数纵轴绘制单位样本效率，最右红柱呼应上图。",
+          "draw": "在上方画样本量与胜率散点，把同一方法不同规模的红点串联，标出与指定基线的数据量倍数。下方按数据集画每千样本效率柱，纵轴取对数并在柱顶保留数值。",
+          "revise": "把上图密集蓝点的名称错层排开并加短引线，避免两个数据集名称连读。下图极小值若有未舍入数据可改用科学计数法，缺失时保留原标签与实际柱高。"
+        }
+      }
+    },
+    {
+      "id": "dcaa2e70faf2",
+      "title": "GroupMamba: Efficient Group-Based Visual State Space Model",
+      "authors": "Abdelrahman Shaker, Syed Talal Wasim, Salman Khan, Juergen Gall, Fahad Shahbaz Khan",
+      "rank": "Poster",
+      "sha256": "0c068a825e6a2671bac478b3b2a77d944e9fbc8970ad22b349f3821c302c9a28",
+      "sourcePdfSha256": "26d00721e91f980fd89ae01950d166756bcac57f4f38d4902e626cdb7fe5135e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.13772",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/dcaa2e70faf2.png",
+      "paper": "https://arxiv.org/abs/2407.13772",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33493",
+      "pdf": "https://arxiv.org/pdf/2407.13772#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "模型参数量与Top-1准确率",
+          "analysis": "八个模型系列用不同颜色和点形标出，系列内按参数量连线，单个配置保留为孤立符号。绿色星形轨迹位于图上方，与紫方块和蓝菱形等形成对照。",
+          "draw": "横轴用百万参数，纵轴用Top-1 分类准确率，为模型家族分配独有标记。只连接同族实测配置，用绿星标记目标系列，独立的十字和叉形点单列在图例。",
+          "revise": "将右下图例移到图外窄栏，露出被遮住的青色折线。适当缩小参数量相近处的密集标记，保留中部多个同横坐标的点及两个未连线的单配置模型。"
+        }
+      }
+    },
+    {
+      "id": "6bed32100394",
+      "title": "Sparse-LaViDa: Sparse Multimodal Discrete Diffusion Language Models",
+      "authors": "Shufan Li, Jiuxiang Gu, Kangning Liu, Zhe Lin, Zijun Wei, Aditya Grover, Jason Kuen",
+      "rank": "Highlight",
+      "sha256": "7a1d118f4ffc6b7b7cea258e7f470208bfe5b1082c5f83ff0945cc3a216c79fe",
+      "sourcePdfSha256": "ccb219b49e5de9e417cfddd2ee85bfba65a8cb628842079d4ab9d8d3f4692faf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.14008",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/6bed32100394.png",
+      "paper": "https://arxiv.org/abs/2512.14008",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/39051",
+      "pdf": "https://arxiv.org/pdf/2512.14008#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Speedup Text-to-Image Image Editing",
+      "content": {
+        "zh-CN": {
+          "heading": "三项多模态任务的单图耗时",
+          "analysis": "文生图、图像编辑和数学推理并排成三幅窄图，每幅由蓝色基线柱与橙色稀疏模型柱组成。纵轴范围随任务调整，橙柱上方直接标注各自的加速倍数。",
+          "draw": "用三幅零起点柱图展示每张图的处理秒数，每项任务单独定纵轴上限，蓝柱在左、橙柱在右。在橙柱上写由同组两项耗时求得的加速倍数，标题注明单位。",
+          "revise": "将共享图例移至总标题下方，拉开橙色柱顶和倍数文字的距离。保留三个不同的秒数刻度，检查每组加速倍数仍对应本组基线，避免按跨图柱高重算。"
+        }
+      }
+    },
+    {
+      "id": "7372dfbff409",
+      "title": "How Much Is One Recurrence Worth? Iso-Depth Scaling Laws for Looped Language Models",
+      "authors": "Kristian Schwethelm, Daniel Rueckert, Georgios Kaissis",
+      "rank": "Spotlight",
+      "sha256": "a3614f517fae66de7bb8cd5619600720b7dd3db4bf213a6deec287d754cd7572",
+      "sourcePdfSha256": "2e3e41e755f6051cb2186a6834d99902a02b07a41ee776fb096e2f6ea001a1fc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.21106",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/7372dfbff409.png",
+      "paper": "https://arxiv.org/abs/2604.21106",
+      "conference": "https://neurips.cc/virtual/2026/poster/150418",
+      "pdf": "https://arxiv.org/pdf/2604.21106#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "recurrence count r N(r)/N(1) (unique) empirical data",
+      "content": {
+        "zh-CN": {
+          "heading": "循环次数与最优损失的双图拟合",
+          "analysis": "左图以单次循环为基准，绿色水平线与蓝色有效容量曲线之间填灰，紫色虚线表示独立参数。右侧按循环次数分色，以叉号、实线和灰虚线对照观测与两种拟合。",
+          "draw": "固定有效深度，在左图按倍增循环次数绘制前向计算、独立参数和有效容量比值，标出共享代价。右图用对数计算预算展开最优损失，分开说明颜色、经验点和拟合线。",
+          "revise": "把左端重合比值标签分别置于基准线上下，避免灰色填充盖住蓝色菱形。右图保留一条公共标准虚线，核对各色叉号坐标独立于拟合曲线，勿吸附到线上。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 7,
+  "pages": 24,
+  "next": "data/agent/geometry/08.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "b08601c091f6",
+      "title": "Extensive-Form Game Solving via Blackwell Approachability on Treeplexes",
+      "authors": "Darshan Chakrabarti, Julien Grand-Clément, Christian Kroer",
+      "rank": "Spotlight",
+      "sha256": "5cb5df8a4c18349d4446c5370f7d0674046c731c5a8fe42cda7086dfa4e54ece",
+      "sourcePdfSha256": "8abfac13e85ed291f40abef850b0a7672b4f2fad80065f9b9ca7129007bb35c5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.04680",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/b08601c091f6.png",
+      "paper": "https://arxiv.org/abs/2403.04680",
+      "conference": "https://neurips.cc/virtual/2024/poster/96365",
+      "pdf": "https://arxiv.org/pdf/2403.04680#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Rt + gt",
+      "content": {
+        "zh-CN": {
+          "heading": "正象限中的遗憾向量更新",
+          "analysis": "水平和竖直坐标轴在原点相交，向右上的虚线穿过单纯形线段上的策略点，抵达遗憾向量端点。随后点线箭头向右下延伸，小方角标出正交关系。",
+          "draw": "画出二维坐标轴和连接两条正半轴的单纯形线段，由原点向遗憾向量端点作虚线并标明交点。再画与虚线垂直的点状更新箭头，在三个位置分别标公式。",
+          "revise": "错开更新终点的叉号与箭头尖端，把直角小方框贴齐两条方向线。保留交点落在单纯形上、更新方向朝右下的几何约束，勿把虚线延长成坐标轴。"
+        }
+      }
+    },
+    {
+      "id": "6c3332025344",
+      "title": "Generating Physically Consistent Molecules with Energy-Based Models",
+      "authors": "Christoph Griesbacher, Lea Bogensperger, Andreas Habring and Thomas Pock",
+      "rank": "Spotlight",
+      "sha256": "1ccb00232001c9c0771fe49af7f3638b8f2014b9feb5e69e812b3e541e15d1fd",
+      "sourcePdfSha256": "9dd07434585c3ef3da344112f74b2beb97563c949cf20f25f99504f88bb2210f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.18381",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/6c3332025344.png",
+      "paper": "https://arxiv.org/abs/2605.18381",
+      "conference": "https://neurips.cc/virtual/2026/poster/152559",
+      "pdf": "https://arxiv.org/pdf/2605.18381#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "能量曲面两侧的恢复方向",
+          "analysis": "网格曲面由两侧黄绿和青蓝色坡面向紫色谷底收拢，沿途排列不同姿态的球棍结构。黑箭头从先验侧与外推侧同时指向中央数据位置。",
+          "draw": "构建横向展开的三维能量谷，在左坡、谷底和右坡分别标先验、数据及外推点的表达式。沿网格放入给定分子构型，用一对向内的箭头表示两侧负梯度。",
+          "revise": "压低网格线对比度，给左右坡脚的负梯度公式留出白边，避开散落的球体。核对右式速度项的额外负号、外推下标和两根箭头朝向谷底的关系。"
+        }
+      }
+    },
+    {
+      "id": "84968916ead4",
+      "title": "On the Role of Discrete Tokenization in Visual Representation Learning",
+      "authors": "Tianqi Du, Yifei Wang, Yisen Wang",
+      "rank": "Spotlight",
+      "sha256": "a7fe127c9922f2c79cf85c303ed6d3a68ddd5a7b17f670a17bf4ceb279b16c8d",
+      "sourcePdfSha256": "51160d05d21fb9671c7c225500464a0a2ee3e5f88bb2bb7601860b9eb6581163",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.09087",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/84968916ead4.png",
+      "paper": "https://arxiv.org/abs/2407.09087",
+      "conference": "https://iclr.cc/virtual/2024/poster/18482",
+      "pdf": "https://arxiv.org/pdf/2407.09087#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Augmentation Graph Tokenization",
+      "content": {
+        "zh-CN": {
+          "heading": "离散词元化前后的增强图",
+          "analysis": "两对小图各由掩码图和增强图组成。左边蓝点对共用方形邻居，红点分离；右边三个点连向同一棕色三角标记，增强图里虚线随之闭合成三角形。",
+          "draw": "并排展示连续与离散表示的邻接变化。保留三枚圆点相对位置，先连到两个方形节点，再淡化方块并将实边汇至同一离散三角节点，每组右侧画出对应增强图。",
+          "revise": "补足最左浅蓝椭圆外侧的留白，略微加深被淡化的方块下标，让细虚线与实边可辨。确认左侧增强图红点孤立，右侧新增的两条边均连接红点。"
+        }
+      }
+    },
+    {
+      "id": "9ad06b8c565a",
+      "title": "Topological Blindspots: Understanding and Extending Topological Deep Learning Through the Lens of Expressivity",
+      "authors": "Yam Eitan, Yoav Gelberg, Guy Bar-Shalom, Fabrizio Frasca, Michael Bronstein, Haggai Maron",
+      "rank": "Oral",
+      "sha256": "d71eeea44e5ce34975923bb898a641b7f2d16946ab58fd239d8f09dd94893b07",
+      "sourcePdfSha256": "f9adb62f5263cf8dcfbc43db17977f8b26764184e74c5807ecd3fd30548e27c5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.05486",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/9ad06b8c565a.png",
+      "paper": "https://arxiv.org/abs/2408.05486",
+      "conference": "https://iclr.cc/virtual/2025/poster/30372",
+      "pdf": "https://arxiv.org/pdf/2408.05486#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三组网格曲面的拓扑差异",
+          "analysis": "三列以蓝、粉、紫标识比较主题。蓝色环面的孔径与网格排布不同，粉色扭带对照圆柱侧面，紫色由一个环面变为两个互不相连的小环面。",
+          "draw": "排成上下两层的三列曲面图，依次比较环面直径、莫比乌斯带与圆柱面的定向性和可平面性、单环面与双分支的同调。以细黑线显示原网格，列内统一视角。",
+          "revise": "给粉色带的扭转处增加轻微明暗层次，保持边界线连续可追踪。留出两个紫色环面之间的白隙，左列沿用原网格连接和环孔比例，不做重新细分。"
+        }
+      }
+    },
+    {
+      "id": "bc59d95b6bdb",
+      "title": "Polynomial-Delay MAG Listing with Novel Locally Complete Orientation Rules",
+      "authors": "Tian-Zuo Wang, Wen-Bo Du, Zhi-Hua Zhou",
+      "rank": "Oral",
+      "sha256": "2598fbe12c77fb07d743fd10bcff2cd78628abbbf568e572f081fc2676ba29fa",
+      "sourcePdfSha256": "1f3554e8b60f3c34cb35e5ad4f98a5b9979ab4bcf6f534bc29b33289a21384b4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/bc59d95b6bdb.png",
+      "paper": "https://proceedings.mlr.press/v267/wang25y.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46347",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "因果图投影与边定向传播",
+          "analysis": "四图保持观测变量的方位，首图额外画灰底选择变量和虚圈潜变量。中间从有向边过渡到双箭头和空心端点，末图用红色横边与蓝色竖边标出定向关系。",
+          "draw": "按有向无环图、极大祖先图、部分祖先图和定向结果横排四幅。固定四个观测节点位置，逐端画出圆圈、箭头或直线，最后用红色标给定方向、蓝色标随之确定的方向。",
+          "revise": "增大空心端点与字母的间隙，尤其分开右上节点相邻的三个端点。逐边核对第二图底部双箭头和末图从 A 到 B 的红箭头及从 B 到 C 的蓝箭头。"
+        }
+      }
+    },
+    {
+      "id": "5094c8193d1c",
+      "title": "Unlearning-based Neural Interpretations",
+      "authors": "Ching Lam Choi, Alexandre Duplessis, Serge Belongie",
+      "rank": "Oral",
+      "sha256": "52a53ec8ecc244105ea4495c979270831dbc5a280823205b534e4b7528adb8d1",
+      "sourcePdfSha256": "df2946fa1507f41c5cb30a7d9feb708c7c6b7292e0a5b74312cb478563d04e99",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.08069",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/5094c8193d1c.png",
+      "paper": "https://arxiv.org/abs/2410.08069",
+      "conference": "https://iclr.cc/virtual/2025/oral/31855",
+      "pdf": "https://arxiv.org/pdf/2410.08069#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "遗忘前后置信曲面的反向匹配",
+          "analysis": "并列网格曲面用相同视角呈现原模型与遗忘后模型，蓝点代表相同图像。右侧蓝点向左侧红色基线点引出长箭头，说明要匹配的置信输出。",
+          "draw": "画两张同视角渐变线框曲面，左面保留输入附近的局部峰，右面展示遗忘后的形状。两边输入都用蓝点，另在原曲面放红色基线点，从右侧蓝点引箭头指向它。",
+          "revise": "削弱局部峰背面的网格线，让蓝点与输入标记清晰露出。将跨图箭头尖端停在红点边缘，核对左右标题的参数帽号和基线符号上的撇号。"
+        }
+      }
+    },
+    {
+      "id": "ffa31ce668ca",
+      "title": "Position: Probabilistic Modelling is Sufficient for Causal Inference",
+      "authors": "Bruno Kacper Mlodozeniec, David Krueger, Richard E Turner",
+      "rank": "Oral",
+      "sha256": "0326f36e9e35710cd48b884b4d97edf9a1bc4cf9124786951e9a323382fe6b19",
+      "sourcePdfSha256": "552cdd7d430b7298895aa8a6d845189075349738326695443326e981f0ade7eb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/ffa31ce668ca.png",
+      "paper": "https://proceedings.mlr.press/v267/mlodozeniec25a.html",
+      "conference": "https://icml.cc/virtual/2025/oral/40135",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Aspirin dosage Headache duration Initial headache severity",
+      "content": {
+        "zh-CN": {
+          "heading": "头痛与用药的三节点因果图",
+          "analysis": "灰圆呈侧向三角形，初始头痛程度分别指向剂量和头痛时长，剂量再指向时长。右侧沿用红蓝绿字母逐行解释变量，让直接与经由剂量的路径都能追踪。",
+          "draw": "用三个等大浅灰圆表示观察变量，红色初始严重程度置顶，蓝色剂量放左中，绿色持续时间置底。画两条斜向有向边和一条直达边，右侧列出同色符号释义。",
+          "revise": "将上下圆心精确对齐，使直达箭头保持竖直。缩小下方相邻箭头的箭头头部，避免汇入点粘连，右侧说明按变量、短横和释义三列对齐。"
+        }
+      }
+    },
+    {
+      "id": "77accd9f462f",
+      "title": "Diffusion Generative Modeling on Lie Group Representations",
+      "authors": "Marco Bertolini, Tuan Le, Djork-Arné Clevert",
+      "rank": "Spotlight",
+      "sha256": "0b5de8d80bc2166a5269aa5b015209fa1cba427e421a1f8f004634887cd6af88",
+      "sourcePdfSha256": "0439d60e44acd41dda1e41293ab024eea50d9f94d2ead9c99bacf387f7c0931d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.02513",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/77accd9f462f.png",
+      "paper": "https://arxiv.org/abs/2502.02513",
+      "conference": "https://neurips.cc/virtual/2025/poster/118693",
+      "pdf": "https://arxiv.org/pdf/2502.02513#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Lie Group diffusion",
+      "content": {
+        "zh-CN": {
+          "heading": "李群与表示空间的扩散路径",
+          "analysis": "上下两层左边为群的椭球示意，右边为表示空间。上层绿色折线路径靠近群的切空间，下层红色折线移到表示空间，蓝虚箭头提示两个切空间间的映射。",
+          "draw": "用成对椭球和平行四边形对比李群扩散与群表示扩散。上排在左侧叠加切平面，下排改在右侧叠加，分别以绿、红折线画轨迹，跨排蓝虚线表示微分映射。",
+          "revise": "放大切平面与底层空间的垂向间距，移开压在投影线附近的公式。沿每条红绿弧线核对群元素、样本下标及箭头朝向，保留蓝色跨层映射的端点。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 5,
+  "pages": 20,
+  "next": "data/agent/analysis/06.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "6341b91ac033",
+      "title": "How Private are DP-SGD Implementations?",
+      "authors": "Lynn Chua, Badih Ghazi, Pritish Kamath, Ravi Kumar, Pasin Manurangsi, Amer Sinha, Chiyuan Zhang",
+      "rank": "Oral",
+      "sha256": "1b956d45441b712e888d5825bce62cec6470496e231c48812ccfa480db1a8151",
+      "sourcePdfSha256": "631b496231faedef13f93a50eb41ef4c94a694f472c415a59a61957add8f080b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/6341b91ac033.png",
+      "paper": "https://proceedings.mlr.press/v235/chua24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35442",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四条隐私开销曲线的分合",
+          "analysis": "横轴为噪声参数，纵轴为隐私参数。蓝圆和橙十字在左端几乎重叠，随后分开，绿倒三角和紫方块则区分两种泊松采样上界。",
+          "draw": "按噪声水平逐点连接四组隐私参数，用圆、十字、方块、倒三角分别标示确定分批、打乱下界和两种泊松上界，图例置于右上留白。",
+          "revise": "给左端蓝圆改用空心描边，使叠在中心的橙十字可见。缩小右下方接近零的标记，保留原采样横坐标与图例中的上下界限定。"
+        }
+      }
+    },
+    {
+      "id": "938f7492715e",
+      "title": "CrystalREPA: Transferring Physical Priors from Universal MLIPs to Crystal Generative Models",
+      "authors": "Chengqian Zhang, Yucheng Jin, Duo Zhang, Tiejun Li, Han Wang",
+      "rank": "Spotlight",
+      "sha256": "40cc42e2a4a33f1b36c6fd65599de39a4216e689f6fa19a79b94c4f46ea120bf",
+      "sourcePdfSha256": "cf8688cd53e05ad7e846e11a9759ab1b6253dc4df26673b3514db0de65704ffe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.08960",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/938f7492715e.png",
+      "paper": "https://arxiv.org/abs/2605.08960",
+      "conference": "https://neurips.cc/virtual/2026/poster/154603",
+      "pdf": "https://arxiv.org/pdf/2605.08960#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "晶体表征差距、结构样例与生成率",
+          "analysis": "左栏按网络层比较两条能量探测误差曲线与教师参考线的间距。中央上下对照同一噪声起点的晶体结构，右栏用灰蓝成对柱展示三种模型的生成指标。",
+          "draw": "将逐层探测误差、两列晶胞样例和分组柱图排成三联画。首尾沿用灰蓝方法色，中栏按方法分行，分别标明结构或电荷问题以及有效样例的能量。",
+          "revise": "移动左图差距文字让双向箭头端点清晰，放大晶胞下的价态上标和化学计量下标。右栏数字与误差帽间留缝，保留三组模型原配对。"
+        }
+      }
+    },
+    {
+      "id": "f941df93aaf7",
+      "title": "D-PACE: Dynamic Position-Aware Cross-Entropy for Parallel Speculative Drafting",
+      "authors": "Tianyu Wu, Yu Yao, Zhenting Qi, Han Zheng, Zhuohan Wang, Haoran Ma, Lawrence Liao, Himabindu Lakkaraju, Ju Li, Yilun Du",
+      "rank": "Spotlight",
+      "sha256": "544b3368c3da1723272b3e93f5d41ad133ebc3848c6c0937b81d35baaa1baccc",
+      "sourcePdfSha256": "dc1b357528e9e99dc9a3570792423d2f88842cd860201a47353d4f28e6b1685e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.18810",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/f941df93aaf7.png",
+      "paper": "https://arxiv.org/abs/2605.18810",
+      "conference": "https://neurips.cc/virtual/2026/poster/152718",
+      "pdf": "https://arxiv.org/pdf/2605.18810#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Qwen3-4B (3L) Qwen3-4B (5L) Qwen3-8B (3L)",
+      "content": {
+        "zh-CN": {
+          "heading": "代理量趋势带与跨模型接受长度",
+          "analysis": "左图以蓝线和浅蓝带展示代理量与接受长度的对应关系，并注明秩相关。右侧四对橙蓝柱标相对增幅，下方虚线将目标模型按数据来源分组。",
+          "draw": "左栏画代理量对接受长度的趋势线与区间带，左上角标秩相关值。右栏按目标模型并列两种方法的柱条，每组上方标增幅，下方分层写配置与数据来源。",
+          "revise": "将右图组名分成模型、层数和块长两到三行，分组虚线停在轴下。明确右纵轴非零起点，左侧阴影按原边界绘制，避免误标为置信区间。"
+        }
+      }
+    },
+    {
+      "id": "9a7a0d0f553e",
+      "title": "Efficient Detection of Long Consistent Cycles and its Application to Distributed Synchronization",
+      "authors": "Shaohan Li, Yunpeng Shi, Gilad Lerman",
+      "rank": "Poster",
+      "sha256": "a2e27d083af9fcba8c4c672576696ecd9a058e5c561ad156dafdc4fd635d7588",
+      "sourcePdfSha256": "83f173fe5e550719b13bf3b6351c14f5fbaca2b5a78dad6edec4f293190bb9b5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.04260",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/9a7a0d0f553e.png",
+      "paper": "https://arxiv.org/abs/2407.04260",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/29927",
+      "pdf": "https://arxiv.org/pdf/2407.04260#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两种扰动下的同步平均角误差",
+          "analysis": "上图四条曲线以圆、十字、星和方框区分方法，下图仅保留三种。下图黄星与紫框基本重合，蓝圆另成低位曲线，两图横轴参数范围不同。",
+          "draw": "上下绘制均匀扰动与二部图均匀扰动下的平均角误差，纵轴共用度数范围，横轴分别按各自参数取值标刻度。按实际参与方法配置两套图例。",
+          "revise": "减小下图黄星，让紫色空心方框包住同坐标的星号。扩大两图左右边距，避免端点符号与坐标轴相压，下图不补上仅在上图出现的橙十字。"
+        }
+      }
+    },
+    {
+      "id": "9bd7fed8bc71",
+      "title": "CoLT: The conditional localization test for assessing the accuracy of neural posterior estimates",
+      "authors": "Tianyu Chen, Vansh Bansal, James G. Scott",
+      "rank": "Spotlight",
+      "sha256": "c4f55196ef94ff7e82a6cb48bd01378a60fe94c04767aa3e4c4375d04c0c76af",
+      "sourcePdfSha256": "184dc2e74f098a621b37d6293c8bdfe4ca6df607b54f77a991529f84551e2162",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2507.17030",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/9bd7fed8bc71.png",
+      "paper": "https://arxiv.org/abs/2507.17030",
+      "conference": "https://neurips.cc/virtual/2025/poster/119741",
+      "pdf": "https://arxiv.org/pdf/2507.17030#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "树形后验扰动与检验功效",
+          "analysis": "前三幅共用坐标范围，红蓝分枝从清晰到弥散，展示不同扰动下的样本分布。末幅沿扰动强度比较四条拒绝率曲线，黑色水平虚线提供参照。",
+          "draw": "横排真实后验及两档扰动的树形采样图，保持分枝朝向、色域和点径一致。右端单列功效曲线，标记各方法的观测点、原有误差棒和水平基准线。",
+          "revise": "让前三幅的枝梢以细小半透明点显示，避免主干过饱和遮住扩散。末图分配更多宽度，以空心和实心标记区分近零重叠曲线，误差棒端帽保持可见。"
+        }
+      }
+    },
+    {
+      "id": "3b84a292a388",
+      "title": "Do Thinking Tokens Help with Safety?",
+      "authors": "Narutatsu Ri, Abhishek Panigrahi, Sanjeev Arora",
+      "rank": "Spotlight",
+      "sha256": "98bcc060281395a8ff61b0b8249d75a653593c7b87c1e7d02ae23ceb9bbb3e78",
+      "sourcePdfSha256": "4cdf722369c77a3025f73cf37ca678e0b471ec448dd873f89d6cb89b6e051a7b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.25013",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/3b84a292a388.png",
+      "paper": "https://arxiv.org/abs/2606.25013",
+      "conference": "https://neurips.cc/virtual/2026/poster/150945",
+      "pdf": "https://arxiv.org/pdf/2606.25013#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四模型思考位置判别比谷形图",
+          "analysis": "四列模型各含红色有害输入和蓝色良性输入两行面积图。横轴将思考进度归一化，低谷与末端回升易于对照，各格纵刻度独立并标有样本及拒绝数。",
+          "draw": "铺设两行四列小图，按输入类型统一折线和浅色填充。用相同百分比刻度对齐思考首尾位置，每格独立标费舍尔判别比量程，把样本统计嵌在顶部留白。",
+          "revise": "给两端尖峰各留少量横向边距，末段曲线与右框线分开。统一样本数注记高度，按原精度保留各纵轴刻度，避免平滑抹掉首尾的陡变。"
+        }
+      }
+    },
+    {
+      "id": "55999e851fb6",
+      "title": "Self-Improvement in Language Models: The Sharpening Mechanism",
+      "authors": "Audrey Huang, Adam Block, Dylan J. Foster, Dhruv Rohatgi, Cyril Zhang, Max Simchowitz, Jordan T. Ash, and Akshay Krishnamurthy",
+      "rank": "Oral",
+      "sha256": "3cb3560777ce53eec8d70b11e33f624d56bf7c3256208d6a9894d6a28510a2ec",
+      "sourcePdfSha256": "df66bfb7d1cc8a34033a4783da1b21d4d9854ddcd87240f7d65930c5067b81fc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.01951",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/55999e851fb6.png",
+      "paper": "https://arxiv.org/abs/2412.01951",
+      "conference": "https://iclr.cc/virtual/2025/poster/29372",
+      "pdf": "https://arxiv.org/pdf/2412.01951#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Correct Incorrect Phi3 (Mini)",
+      "content": {
+        "zh-CN": {
+          "heading": "择优采样增益与答案概率分布",
+          "analysis": "左侧蓝橙热图逐格列模型和任务的增益，中间看数学任务上各模型随采样数变化的轨迹，右侧叠放同一模型答对与答错序列的对数概率直方图。",
+          "draw": "把跨任务汇总、单任务采样曲线和单模型分布排成三栏。热图用发散配色印出带符号数值，折线图加入贪心参考虚线，直方图用相同分箱和半透明蓝橙柱。",
+          "revise": "左侧根据格底深浅切换数字字色，保留极值完整位数。中图将靠近参考线的圆点加细描边，右图降低重合处色块浓度，注意左中两栏各自的百分比基准。"
+        }
+      }
+    },
+    {
+      "id": "d627108cdf9d",
+      "title": "EigenVI: score-based variational inference with orthogonal function expansions",
+      "authors": "Diana Cai, Chirag Modi, Charles C. Margossian, Robert M. Gower, David M. Blei, Lawrence K. Saul",
+      "rank": "Spotlight",
+      "sha256": "5901d4b49a2bbb0b44073bd0bfad8b62a88e6efa0d72a6fa3496b52b04783130",
+      "sourcePdfSha256": "f09dc2c91d1e2d2c7b5638eb200454ebd7f52a5b1acc66b0fc33d9f69cd5be88",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.24054",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/d627108cdf9d.png",
+      "paper": "https://arxiv.org/abs/2410.24054",
+      "conference": "https://neurips.cc/virtual/2024/poster/93317",
+      "pdf": "https://arxiv.org/pdf/2410.24054#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "target",
+      "content": {
+        "zh-CN": {
+          "heading": "三种正交展开逼近目标密度",
+          "analysis": "黑色点虚线表示目标密度，薄荷绿至深蓝实线表示不同展开阶数。三栏分别对应有限区间、单位圆及实数轴，读者可比较各阶在主峰与小峰附近的偏差。",
+          "draw": "并绘勒让德多项式、傅里叶级数和厄米多项式三组密度逼近。用独立阶数图例和相同色序，周期栏按零、圆周率和两倍圆周率标刻度，目标曲线叠在最上层。",
+          "revise": "缩小顶部图例内边距，为中间主峰多留空隙。细化目标点虚线，显出与高阶实线接近处的微小差别。保留左端陡升和三个图例各自不同的阶数。"
+        }
+      }
+    }
+  ]
+}

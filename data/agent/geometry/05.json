@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 5,
+  "pages": 24,
+  "next": "data/agent/geometry/06.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8552251299da",
+      "title": "FITS: Modeling Time Series with $10k$ Parameters",
+      "authors": "Zhijian Xu, Ailing Zeng, Qiang Xu",
+      "rank": "Spotlight",
+      "sha256": "6fcb76f424a41bc1547a3cc63cea47da3b5cb38a4a8e4d99728d748849f40f81",
+      "sourcePdfSha256": "92ccf9c1b94ea80be7fd474ad86f3b1b6536d04dcf258e5f85b80a2785d42c6c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2307.03756",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/8552251299da.png",
+      "paper": "https://arxiv.org/abs/2307.03756",
+      "conference": "https://iclr.cc/virtual/2024/poster/18329",
+      "pdf": "https://arxiv.org/pdf/2307.03756#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Imaginary Real plane",
+      "content": {
+        "zh-CN": {
+          "heading": "复平面上的投影与乘法旋转",
+          "analysis": "左侧橙色向量用虚线向实轴、虚轴投影，勾连直角坐标与指数式。右侧紫色原向量与绿色乘积向量共用原点，两段圆弧交代相位相加。",
+          "draw": "并排画两个带箭头的复平面。用橙色直角投影讲明模长和三角分量，再用紫绿两箭头示意复数相乘，将模长相乘、相位相加的公式置于乘积箭头旁。",
+          "revise": "把左侧分图标题分成长度接近的两行，避免末词单独悬空。右图将两段角标错开，确认第二段圆弧从紫色向量起算，绿色乘积公式的指数完整可见。"
+        }
+      }
+    },
+    {
+      "id": "91dee5e721e9",
+      "title": "LoRA Training Provably Converges to a Low-Rank Global Minimum Or It Fails Loudly (But it Probably Won't Fail)",
+      "authors": "Junsu Kim, Jaeyeon Kim, Ernest K. Ryu",
+      "rank": "Oral",
+      "sha256": "44f9e46f1fe9df5fe885ff42cc8f86cbd94b3763ac7ba2b31931f69dbc5df9b1",
+      "sourcePdfSha256": "bde6a4252d904e243cceb00d91f33efd97b36e178323d2480e4f1807a43abbc5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/91dee5e721e9.png",
+      "paper": "https://proceedings.mlr.press/v267/kim25n.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44076",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Xspurious",
+      "content": {
+        "zh-CN": {
+          "heading": "同心秩区域中的优化轨迹",
+          "analysis": "两层灰色同心区域按秩的范围划界。黑色折线从零点绕行至深灰区内的星标解，三个伪极小值散落在外圈之外，形成位置对照。",
+          "draw": "用灰度画出低秩内盘、中间圆环和满指定秩的外区，按原式分别标注不等号。从原点画一条完全落在内盘的折线路径，在外侧三个方向点出伪极小值。",
+          "revise": "将内盘顶部的不等式略往左上移，为终点的星号下标腾出空间。外侧三个点各自靠近对应文字，保持它们在浅灰边界以外，勿把优化折线平滑成径向直线。"
+        }
+      }
+    },
+    {
+      "id": "7e8c72e9d72c",
+      "title": "FlatLand: Personalized Graph Federated Learning via Tailored Lorentz Space",
+      "authors": "Jiahong Liu, Ram Samarth B B, Xinyu Fu, Menglin Yang, Weixi Zhang, Zhitao Ying, Irwin King",
+      "rank": "Oral",
+      "sha256": "5be76480af9e9124d3bceac7b9028180805fb15795be1e76e58d7c9f865a151a",
+      "sourcePdfSha256": "10e656867d41a99b3c640d5b3f0eeb46a51753f306729228211ae22e8cad14ad",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/7e8c72e9d72c.png",
+      "paper": "https://proceedings.mlr.press/v306/liu26b.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71159",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Degree Client 1 Client 2",
+      "content": {
+        "zh-CN": {
+          "heading": "从度分布到洛伦兹曲面的三色映射",
+          "analysis": "蓝橙绿三条度密度曲线在同一度值处标星，星形又落在右侧三条不同开度的曲线上。灰虚线从底面同一点出发，串起各客户端的几何映射。",
+          "draw": "画一条横跨画布的度轴，在左侧叠放三组半透明核密度曲线。利用右上方尾部空白绘制三层洛伦兹曲面截线，从平面向量引出虚线到各自同色星标。",
+          "revise": "把右侧曲面底面与下方度轴拉开，避免空间坐标被看成度刻度。错开灰色指数映射箭头，复核三颗星的颜色、对应的 K 下标和左图取样竖线。"
+        }
+      }
+    },
+    {
+      "id": "f794a76447bd",
+      "title": "Bridging Theory and Practice in Link Representation with Graph Neural Networks",
+      "authors": "Veronica Lachi, Francesco Ferrini, Antonio Longa, Bruno Lepri, Andrea Passerini, Manfred Jaeger",
+      "rank": "Spotlight",
+      "sha256": "a04165fa620f495f9698a6a696d44a07e0b14bb001f3a5fcd726a06428e6ce04",
+      "sourcePdfSha256": "3ad883f01995667a2592f37e1dfcb5578890e747dc51b036616aa842a7c4e324",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.24018",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/f794a76447bd.png",
+      "paper": "https://arxiv.org/abs/2506.24018",
+      "conference": "https://neurips.cc/virtual/2025/poster/117590",
+      "pdf": "https://arxiv.org/pdf/2506.24018#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "目标边节点配色嵌入聚合公式",
+          "analysis": "左侧图用红虚线标出黄、橙端点间的目标边，邻居用蓝和玫红区分。右侧直接把这些彩色圆点嵌入嵌套算式，串起端点表示和邻域聚合。",
+          "draw": "先画带候选边的局部图，令端点与两名示例邻居各有固定圆底色。右侧将端点映射并排成上下两行，在邻域函数内依次替换邻居，外层以聚合和组合算子收束。",
+          "revise": "减细最外层大括弧并逐层拉开右侧闭括弧间距，按两行基线对齐彩色变量。逐处核对带撇邻居与无撇邻居的颜色，以及端点在映射项和特征项中的次序。"
+        }
+      }
+    },
+    {
+      "id": "a145bcda3423",
+      "title": "Geometric Flow Grounding: A Unified Manifold Decoupling Framework for Dynamics Discovery and Verification",
+      "authors": "Chang Yu, Yuxuan Luo, Yixuan Du, Yuqing Zhou, Siyuan Li, Jingbo Zhou, Jiawei Jiang, Zhen Lei, Stan Z. Li",
+      "rank": "Oral",
+      "sha256": "67f12fd063d0c74b50f031e673b46c42496223be74a991f70322c042861ffef7",
+      "sourcePdfSha256": "54e11c0e765bce4e00fcdab54f4b2117dd8c8d3be8bfb967d0f2b0022a82046f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/a145bcda3423.png",
+      "paper": "https://proceedings.mlr.press/v306/yu26af.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71128",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "流形偏移轨迹与切空间投影",
+          "analysis": "左侧灰曲面上以红虚线标出积分和局部平滑产生的偏移。中间虚框把潜状态、潜速度接入切向投影，右侧三条分支分别指向不同应用。",
+          "draw": "在起伏曲面上描出真实轨迹，局部放大邻域中的多色速度向量，另用虚线标偏离处。右半展示状态与速度双路投影，再用三块浅色卡片列应用。",
+          "revise": "错开邻域平面内三根向量的下标，引线从曲面外缘接入两个偏移位置。减少切平面的填充不透明度，使投影速度箭头与下层曲面均可辨认。"
+        }
+      }
+    },
+    {
+      "id": "08e4be1b64fb",
+      "title": "Diff2Flow: Training Flow Matching Models via Diffusion Model Alignment",
+      "authors": "Johannes Schusterbauer, Ming Gui, Frank Fundel, Björn Ommer",
+      "rank": "Poster",
+      "sha256": "810b4f51935d0e5c18300fba9847b76d1051f7a57fe3f271ad848990ca8bee6e",
+      "sourcePdfSha256": "63b6bacb434bc05c9448265f67a1992e8a55fb0e75f3d956de279430721e750b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.02221",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/08e4be1b64fb.png",
+      "paper": "https://arxiv.org/abs/2506.02221",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/32927",
+      "pdf": "https://arxiv.org/pdf/2506.02221#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Diffusion Flow Matching Noise",
+      "content": {
+        "zh-CN": {
+          "heading": "噪声到数据的双轨迹速度映射",
+          "analysis": "橙色扩散弧和蓝色流匹配直线共享两端点。黑色点线把蓝轨迹上的状态连向橙轨迹，并将橙色速度映到蓝色预测速度，灰虚线提示其他对应位置。",
+          "draw": "以左下噪声、右上数据为公共端点画一弧一直两条路径，各取一处标状态与速度向量。用方向相反的黑色点线分别表示状态逆映射和速度转换。",
+          "revise": "将橙色速度标注与黑点线起点分离，蓝色预测向量靠近尖端处留白。下方点线箭头要指回橙点，上方弧箭仍指向蓝色预测向量。"
+        }
+      }
+    },
+    {
+      "id": "7b5de570fbda",
+      "title": "I/O Complexity of Attention, or How Optimal is FlashAttention?",
+      "authors": "Barna Saha, Christopher Ye",
+      "rank": "Oral",
+      "sha256": "dc53b57c174823b818dfd6ffea70ba0f49478e0be5f22f6f5a788b32170573e3",
+      "sourcePdfSha256": "141e17808e01ef3a07353ebbd2dfefcd62d3ae645a3508d6a73718ce80c14143",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/7b5de570fbda.png",
+      "paper": "https://proceedings.mlr.press/v235/saha24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35531",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四色节点构成四维点积求和树",
+          "analysis": "底部两组橙黄节点分别代表查询和键的四个分量，实线按相同下标接入蓝带内的乘积节点，再由虚线两两归并到顶部绿色矩阵元素。",
+          "draw": "从八个输入圆点向上画二叉求和树，先把查询和键分列两组，同一维度配对相乘。用浅蓝带框住四个乘积，向上两层以虚线连接并突出根节点。",
+          "revise": "拉高输入行与蓝色带之间的距离，减轻交叉实线的拥挤。放大各乘积下标，沿每条边核对两侧分量序号相同，保留上层虚线与下层实线之分。"
+        }
+      }
+    },
+    {
+      "id": "ebb467730801",
+      "title": "How Many Different Outputs Can a Transformer Generate?",
+      "authors": "Maxime Meyer, Mario Michelessa, Caroline Chaux, Vincent Tan",
+      "rank": "Oral",
+      "sha256": "00f68fbe9610ee00edf0024cab210fb331ddb39a39fc2f7cb70e349445588e29",
+      "sourcePdfSha256": "f8bf26170b86d7173fdf924544bacba17098a601dabb926d4de0a56d74e3ecba",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/ebb467730801.png",
+      "paper": "https://proceedings.mlr.press/v306/meyer26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71082",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "嵌入平面上的下一词元分区",
+          "analysis": "平面内不同颜色代表各位置最可能产生的下一词元。大区域用白底胶囊标词元，三个带白边的红点配矩形气泡，定位决定该切面的输入语句。",
+          "draw": "用三个输入的末词元嵌入确定二维切面，按逐点预测结果填充离散色块。仅在较大区域放置对应词元，以红点和带尖角白框标出三处原始输入。",
+          "revise": "缩短右下输入框以露出蓝绿交界的窄带，增强浅色词元文字对比度。保留中心细碎分区的真实轮廓，区分带前导符号和不带符号的词元。"
+        }
+      }
+    }
+  ]
+}

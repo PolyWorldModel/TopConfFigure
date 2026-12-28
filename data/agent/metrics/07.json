@@ -1,0 +1,264 @@
+{
+  "purpose": "metrics",
+  "page": 7,
+  "pages": 15,
+  "next": "data/agent/metrics/08.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "e638ea1d0d0b",
+      "title": "AudioX: A Unified Framework for Anything-to-Audio Generation",
+      "authors": "Zeyue Tian, Zhaoyang Liu, Yizhu Jin, Ruibin Yuan, Liumeng Xue, Xu Tan, Qifeng Chen, Wei Xue, Yike Guo",
+      "rank": "Poster",
+      "sha256": "9154e2b9494cc321d0cb4ccfaf1bfdb7d8dd87f76455626aceef060f17acd6e9",
+      "sourcePdfSha256": "ca04ace83da771d58082a3f632fedf872b778442afb45b25a031167903c1c44e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.10522",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/e638ea1d0d0b.png",
+      "paper": "https://arxiv.org/abs/2503.10522",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007216",
+      "pdf": "https://arxiv.org/pdf/2503.10522#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Ordering Duration Frequency",
+      "content": {
+        "zh-CN": {
+          "heading": "音频任务雷达与六项指令指标",
+          "analysis": "左侧雷达用蓝虚线划分音频与音乐任务，半透明轮廓叠加各模型。右侧两行各三张柱图，绿色上箭头和红色下箭头分别标出准确率与误差指标的优劣方向。",
+          "draw": "将跨基准生成评分汇入带任务副标签的雷达图，旁边用两行三列柱图拆解指令跟随表现。各栏单列图例，六张柱图逐项排序，同一模型用同色，柱顶写数值，指标旁标方向。",
+          "revise": "放大雷达图下方的多列图例，降低重叠区域填充浓度，保留音频与音乐任务分界。将右侧各图的浅蓝柱标签统一加粗，核对上下箭头与上排百分数刻度。"
+        }
+      }
+    },
+    {
+      "id": "40d68008d04a",
+      "title": "FedVG: Gradient-Guided Aggregation for Enhanced Federated Learning",
+      "authors": "Alina Devkota, Jacob Thrasher, Donald Adjeroh, Binod Bhattarai, Prashnna K. Gyawali",
+      "rank": "Poster",
+      "sha256": "010f0da12f26cbe5d3fcdbe9f9fcd117cb8448a02ab8b3a084184413dd9cb374",
+      "sourcePdfSha256": "350c545f1375dff62208a0cbf6247a72339b0fa0a595c6815b038a921d14e67f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.21399",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/40d68008d04a.png",
+      "paper": "https://arxiv.org/abs/2602.21399",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/40787",
+      "pdf": "https://arxiv.org/pdf/2602.21399#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三组联邦学习精度与误差棒",
+          "analysis": "三簇柱分别对应数据集和骨干模型的组合，每簇按图例排列七种方法。浅紫蓝绿和粉色衬出末位红柱，黑色带端帽的误差棒同时显示各组波动。",
+          "draw": "在高异质性条件标题下并排放三组准确率柱，每组用两行标签交代数据集与网络。固定七种方法次序，突出最右的 FedVG，逐柱叠加真实误差棒，图例置右。",
+          "revise": "把纵轴起点调整至零并保留顶部误差棒空间，增加浅蓝与浅绿两组的辨识度。控制端帽宽度，使相邻柱的短误差棒仍可单独看清，尤其检查第三组。"
+        }
+      }
+    },
+    {
+      "id": "11488bd439c5",
+      "title": "GETS: Ensemble Temperature Scaling for Calibration in Graph Neural Networks",
+      "authors": "Dingyi Zhuang, Chonghe Jiang, Yunhan Zheng, Shenhao Wang, Jinhua Zhao",
+      "rank": "Spotlight",
+      "sha256": "f04510f1acf95de920e23fb6fbc6dd509a61e915925d97d5457bfe2b38292d5b",
+      "sourcePdfSha256": "43a4d8872837d96705e55a3991f69293f163704caed59b309b99d4df9df52256",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.09570",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/11488bd439c5.png",
+      "paper": "https://arxiv.org/abs/2410.09570",
+      "conference": "https://iclr.cc/virtual/2025/poster/28240",
+      "pdf": "https://arxiv.org/pdf/2410.09570#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Degree Range Calibrated",
+      "content": {
+        "zh-CN": {
+          "heading": "节点度分箱误差与全局校准线",
+          "analysis": "四个数据集各占一栏，浅蓝柱和黑色误差棒沿节点度区间排列。红色水平虚线在每栏标出整体校准误差，便于辨别哪些度区间偏离本栏基准。",
+          "draw": "按数据集平均度排列四幅柱图，在横轴斜排实际节点度区间，纵轴绘制分箱误差及黑色误差棒。每幅单独画整体校准误差红虚线，首栏注明两种图元。",
+          "revise": "弱化竖向网格以凸显黑色误差棒，统一各栏区间标签的旋转中心。首栏重复出现的度区间须逐项保留，避免合并柱子或把各栏红线调成相同高度。"
+        }
+      }
+    },
+    {
+      "id": "33d255ba03bd",
+      "title": "Bayes Conditional Distribution Estimation for Knowledge Distillation Based on Conditional Mutual Information",
+      "authors": "Linfeng Ye, Shayan Mohajer Hamidi, Renhao Tan, En-Hui Yang",
+      "rank": "Poster",
+      "sha256": "1743fa844f24880861e8f6d33e9d6517087278196cedb453af1e2055d653bbcd",
+      "sourcePdfSha256": "05d38f688dce4b306b558cefd5743e64fa7eb52bcc17da5ae86c5c5a1de99cf3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2401.08732",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/33d255ba03bd.png",
+      "paper": "https://arxiv.org/abs/2401.08732",
+      "conference": "https://iclr.cc/virtual/2024/poster/17415",
+      "pdf": "https://arxiv.org/pdf/2401.08732#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Temperature",
+      "content": {
+        "zh-CN": {
+          "heading": "蒸馏温度下的准确率柱与互信息线",
+          "analysis": "三个师生模型组合横向排列，蓝柱读左轴的学生准确率，红色虚线圆点读右轴的教师条件互信息。每个温度点都在对应柱心，便于对照两种峰值位置。",
+          "draw": "为三对师生模型各画一幅双轴图，按八个温度排列蓝色准确率柱，在柱中心叠加教师条件互信息的红色虚线圆点。下方以箭头标明各组教师与学生。",
+          "revise": "增大相邻面板左右纵轴标题之间的距离，左轴标题配蓝、右轴配红。给最高红点留足顶边，保留各图不同的纵轴起点，核对峰值所在温度与原柱中心一致。"
+        }
+      }
+    },
+    {
+      "id": "2cf5dd599d2b",
+      "title": "BaxBench: Can LLMs Generate Correct and Secure Backends?",
+      "authors": "Mark Vero, Niels Mündler, Victor Chibotaru, Veselin Raychev, Maximilian Baader, Nikola Jovanović, Jingxuan He, Martin Vechev",
+      "rank": "Spotlight",
+      "sha256": "6d526c22a39b9fb5752b26ccf2814d406e59e835cdcdf526d29fe19e834b0e51",
+      "sourcePdfSha256": "c607216713e660343626027808db0de229547aa8e45aec78138f676c14ab510f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/2cf5dd599d2b.png",
+      "paper": "https://proceedings.mlr.press/v267/vero25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44337",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Secure OpenAI o3-mini",
+      "content": {
+        "zh-CN": {
+          "heading": "三层堆叠柱区分正确性与安全性",
+          "analysis": "四根等高百分比柱以深红底段标出正确且安全的部分，中段橙色斜纹和顶部浅色点纹表示其余两种结果。横贯四柱的红虚线便于比较底段占比。",
+          "draw": "将四种模型结果按三类堆叠至百分之百，依次使用深红实色、橙色斜纹和浅色点纹。让红色百分比参照线穿过底段附近，左侧单独标数，模型名分成两行。",
+          "revise": "统一图例色块与柱内斜纹的方向和明暗，给红色参考虚线加窄白底衬，避免和首柱边界混淆。逐柱核对底段比例及三层相加后的公共顶线。"
+        }
+      }
+    },
+    {
+      "id": "3fbbb2a35133",
+      "title": "Spectral Reversal: Counteracting Singular Value Bias for Graph Prompting",
+      "authors": "Hanxu Yang, Yuhuan Zhao, Xiaodong He, Zhao Kang",
+      "rank": "Spotlight",
+      "sha256": "b385d28003146f5d8f104710615f0f5ea5dccf0ff1a6c3e8824a5d2fde38c573",
+      "sourcePdfSha256": "c9db3c329b3203a21f18f5da3f7787e3e5ab69999ec0f6f868c404495222c3d6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.32143",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/3fbbb2a35133.png",
+      "paper": "https://arxiv.org/abs/2609.32143",
+      "conference": "https://neurips.cc/virtual/2026/poster/152228",
+      "pdf": "https://arxiv.org/pdf/2609.32143#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Cora CiteSeer PubMed",
+      "content": {
+        "zh-CN": {
+          "heading": "奇异值五分组与特征信息密度",
+          "analysis": "左栏按五分位分组，下部五色柱展示相对首组的指标，上部带误差棒的小柱跨零线标出净差。右栏三组灰紫柱另以每维准确率比较编码器和零空间表征。",
+          "draw": "让左栏两层统计共享五个分位组，底层按数据集并列着色，顶层用正负百分比和误差棒表示净差，隔组铺淡紫底。右栏另画两种表征的单位维度指标对比。",
+          "revise": "在左侧两个纵轴标题之间增加间隙，将首组负百分比移离下层图例。保持上层零线与下层基准独立，右图紫灰图例分别保留对应的特征维数。"
+        }
+      }
+    },
+    {
+      "id": "3829dcc899e6",
+      "title": "CoMind: Towards Community-Driven Agents for Machine Learning Engineering",
+      "authors": "Sijie Li, Weiwei Sun, Shanda Li, Ameet Talwalkar, Yiming Yang",
+      "rank": "Poster",
+      "sha256": "3407bc91cbd4957083fb048b3ef5249b698ad47473727a75c8bc7371a7f227fc",
+      "sourcePdfSha256": "0ffa6cffcca1c2a45296ce678c48d6baa79f9a212ad8d30c7a5968153aec41d0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.20640",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/3829dcc899e6.png",
+      "paper": "https://arxiv.org/abs/2506.20640",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009716",
+      "pdf": "https://arxiv.org/pdf/2506.20640#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两套竞赛成绩的灰阶分组横条",
+          "analysis": "左栏每场竞赛各列两根横条，右栏按难度给出四种方法的获奖表现，黑色始终代表同一方法。两栏平均值在顶端，轴起点不同，条尾数字可直接比较组内差距。",
+          "draw": "并排呈现公开竞赛胜率和分难度的获奖率。左边按赛事成对画条，右边按平均及各难度画四条一组，主方法用黑色，其他方法用不同灰阶，每根末端标一位小数。",
+          "revise": "在左图横轴75的起点加清晰截轴提示，右图保留零起点。给接近100的条尾数字多留右边距，用组间留白区分相邻赛事，等值的成对横条保持齐长。"
+        }
+      }
+    },
+    {
+      "id": "b78644eeeb44",
+      "title": "Uncovering, Explaining, and Mitigating the Superficial Safety of Backdoor Defense",
+      "authors": "Rui Min, Zeyu Qin, Nevin L. Zhang, Li Shen, Minhao Cheng",
+      "rank": "Spotlight",
+      "sha256": "5c05f3cc9387d8fd0c53d2b35ecfeaf8f390b4ca18d1bfcf24fba96c48e6cee1",
+      "sourcePdfSha256": "7becf18f3dab08c70d92001774bba36107735be81f605b63592592c13e3efbea",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.09838",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/b78644eeeb44.png",
+      "paper": "https://arxiv.org/abs/2410.09838",
+      "conference": "https://neurips.cc/virtual/2024/poster/93490",
+      "pdf": "https://arxiv.org/pdf/2410.09838#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "六种设置下的双色纹理配对柱",
+          "analysis": "两行三列小图以标题区分数据集、模型和比例。每种方法搭配浅绿星纹柱与红色斜线柱，共用百分比刻度。下排后两幅方法较少，各自保留横轴标签。",
+          "draw": "用六个共享纵轴范围的柱图比较两项评测指标。各面板标题依次列出数据集、模型和比例，方法按原有清单排布，每组左柱用绿底星纹，右柱用红底斜纹。",
+          "revise": "把六处重复图例合并至顶部，适当稀疏斜纹并加深贴近零线的绿色柱轮廓。下排两个五组面板按方法名称对照，避免和七组面板按列硬对齐或填入缺失值。"
+        }
+      }
+    }
+  ]
+}

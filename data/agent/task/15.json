@@ -1,0 +1,47 @@
+{
+  "purpose": "task",
+  "page": 15,
+  "pages": 15,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "aa9973170f3e",
+      "title": "SleepLM: Natural-Language Intelligence for Human Sleep",
+      "authors": "Zongzhe Xu, Zitao Shuai, Eideen Mozaffari, Ravi Shankar Aysola, Rajesh Kumar, Yuzhe Yang",
+      "rank": "Spotlight",
+      "sha256": "1165a758772b529d2fb49726e6846c991b618d28c509bb5d60ca83be56a93c1f",
+      "sourcePdfSha256": "319596bdd3952bdc2281b9c80e9c63df70dc9ef10445fac7c1f11ca652cf57a0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/aa9973170f3e.png",
+      "paper": "https://proceedings.mlr.press/v306/xu26at.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65807",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "event sleep SleepLM",
+      "content": {
+        "zh-CN": {
+          "heading": "睡眠信号与分层描述夹列雷达图",
+          "analysis": "左侧用体表位置连到四类波形，下方列出定位、检索等任务。右边按全局、局部和通道分组展示描述，中央模型下方的分色雷达图汇总多种评估场景。",
+          "draw": "画一张睡眠语言模型总览，将人体传感位置与彩色波形排在左栏，多层文本示例置于右栏并高亮关键短语。两侧箭头汇入顶部模型，底部用分区雷达图与任务小图对应。",
+          "revise": "加深指向中央模型的两支浅灰箭头，缩窄雷达图外圈色带，为靠近外缘的轴刻度留白。右栏保留三种边框色，将通道描述的换行点移到完整术语之后。"
+        }
+      }
+    }
+  ]
+}

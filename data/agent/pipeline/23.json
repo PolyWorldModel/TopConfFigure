@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 23,
+  "pages": 26,
+  "next": "data/agent/pipeline/24.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "7da6cd8e7f3b",
+      "title": "Latent Laplace Diffusion for Irregular Multivariate Time Series",
+      "authors": "Zinuo You, Jin Zheng, John Cartlidge",
+      "rank": "Spotlight",
+      "sha256": "1b25b017cd503fa3ffa09de67eb416d0af17fddf6893fa493d20e0fb60839465",
+      "sourcePdfSha256": "4a1f458c287a5ef58fe0535a3260e087d9dd20bf3511579d29921b4d930139e0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/7da6cd8e7f3b.png",
+      "paper": "https://proceedings.mlr.press/v306/you26f.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61165",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Conditioning Latent Trajectory Reverse Process",
+      "content": {
+        "zh-CN": {
+          "heading": "复平面点云展示双向扩散",
+          "analysis": "上方将不规则历史压成三类条件词元，中间四幅复平面点云从左向右逐渐收拢。底行潜变量沿反向箭头加噪，与上方去噪过程共用各时刻的列位置。",
+          "draw": "用间断多色折线表示观测历史，摘要后排出三行条件词元。将复平面散点按噪声至洁净顺序排开，上接条件反向过程，下方以向左的圆节点链展示前向加噪。",
+          "revise": "拉开反向概率公式与横向总线，四个下箭头分别对准散点图中心。底行前向箭头可用另一色强调，逐列核查时间下标从左到右递减，勿调换两种过程。"
+        }
+      }
+    },
+    {
+      "id": "7df14eca33cf",
+      "title": "Theoretical guidelines for annealed Langevin dynamics in compositional simulation-based inference",
+      "authors": "Camille Touron, Gabriel V. Cardoso, Julyan Arbel, Pedro L. C. Rodrigues",
+      "rank": "Poster",
+      "sha256": "a4f9915321f177be7a6a01349fdac886f55cb0b6d0bb987fc084b927e6333391",
+      "sourcePdfSha256": "dab961de361a6b931c0afbae42ba0b0a092603fb436efc68c13e3c30a2bd01ac",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.21253",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/7df14eca33cf.png",
+      "paper": "https://arxiv.org/abs/2605.21253",
+      "conference": "https://neurips.cc/virtual/2026/poster/148461",
+      "pdf": "https://arxiv.org/pdf/2605.21253#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "steps Target posterior",
+      "content": {
+        "zh-CN": {
+          "heading": "退火采样的逆向密度桥",
+          "analysis": "画面从右端标准高斯走向左端目标后验，灰色窄栏中的蓝色等高线逐步分成两团，红点显示样本。绿色虚箭把各层更新后的样本和下一层初值串起来。",
+          "draw": "将退火时间轴从右往左排，在中间三个时刻叠画密度等高线与采样点。上方黑箭表示密度过渡，下方绿色虚箭标各段更新步数，两端列样本向量，底边给出单步公式。",
+          "revise": "加宽三处灰底时间栏，把阶段末值和下一阶段初值的等号放在清楚可读的位置。提高绿色步数文字的对比度，沿右至左核对时间下标与每段迭代次数。"
+        }
+      }
+    },
+    {
+      "id": "4860cb31192b",
+      "title": "LeanAgent: Lifelong Learning for Formal Theorem Proving",
+      "authors": "Adarsh Kumarappan, Mo Tiwari, Peiyang Song, Robert Joseph George, Chaowei Xiao, Anima Anandkumar",
+      "rank": "Poster",
+      "sha256": "0c6032bf7e614881730274679ed7857c3842fd4730403f797a0df7158ee02edc",
+      "sourcePdfSha256": "af3791a20f5fc5d59646c6d38b1e94fc672eef6ed9a40b0eb26ed97d11e04fc6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.06209",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/4860cb31192b.png",
+      "paper": "https://arxiv.org/abs/2410.06209",
+      "conference": "https://iclr.cc/virtual/2025/poster/29455",
+      "pdf": "https://arxiv.org/pdf/2410.06209#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "定理课程排序与检索器迭代",
+          "analysis": "上半从代码仓库抽取定理和证明，经课程安排进入动态库，逐库训练与补证再回写。下半三条横带分别放大难度排序、检索器更新和结合搜索生成证明的过程。",
+          "draw": "以仓库图标和数据库圆柱画总循环，内部标出逐库重复区。下方依次用难度分布和堆叠块解释课程次序，用新旧检索器展示渐进训练，再并列前提、策略和搜索树生成证明。",
+          "revise": "拉开上层数据库出入两根折线，区分逐库读取与新证明回写。下层三条带用与总览匹配的小编号关联，放大难度曲线底部三段颜色并与排序块颜色对应。"
+        }
+      }
+    },
+    {
+      "id": "cb1c7d521ef7",
+      "title": "Verifiers in the Loop: Decoding Time Verification for Code Translation",
+      "authors": "Tianyang Zhou, Somesh Jha, Mihai Christodorescu, Kirill Levchenko, Varun Chandrasekaran",
+      "rank": "Poster",
+      "sha256": "fe485b06f56892d289d6da1263f3f97398c82800f99f28a858f95a865d56468f",
+      "sourcePdfSha256": "a8c4d5c101a07495aed92095b691ecae250ee4160e0261a11208f4a4a2533922",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.17626",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/cb1c7d521ef7.png",
+      "paper": "https://arxiv.org/abs/2605.17626",
+      "conference": "https://neurips.cc/virtual/2026/poster/155211",
+      "pdf": "https://arxiv.org/pdf/2605.17626#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "GENERATION VERIFICATION COMMIT",
+      "content": {
+        "zh-CN": {
+          "heading": "三色验证回路与双出口",
+          "analysis": "蓝色生成框在结构边界交给紫色验证区，通过后沿绿箭头提交。失败沿红线转到橙色恢复区，底部长回路带上下文重试，另有红线通往终止框。",
+          "draw": "沿顶行排生成、验证、反馈三个阶段，在验证和反馈下方分别放提交及回滚。用橙线从回滚外绕回生成，将程序完成与中止两条路径汇入灰色终止节点。",
+          "revise": "加宽反馈与回滚框，给长句留出内边距。将中止标签移至红色折线水平段下方，拉开底部橙色重试线与灰色终止框的距离，使两个出口易于追踪。"
+        }
+      }
+    },
+    {
+      "id": "7643f5081ba5",
+      "title": "Memory-Augmented Potential Field Theory: A Framework for Adaptive Control in Non-Convex Domains",
+      "authors": "Dongzhe Zheng and Wenjie Mei",
+      "rank": "Poster",
+      "sha256": "90b9016e7f6128d746efa615eb2db8439a498cdf57ab82d6527475fe120d870e",
+      "sourcePdfSha256": "9fa8faca8555ef049b6d2f4399ee05c609c775ad4b09e9bc59eb7681f4e2ba04",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.19672",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/7643f5081ba5.png",
+      "paper": "https://arxiv.org/abs/2509.19672",
+      "conference": "https://neurips.cc/virtual/2025/poster/120263",
+      "pdf": "https://arxiv.org/pdf/2509.19672#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "从随机轨迹到记忆势场绕障",
+          "analysis": "五张卡片高低错落，以黄色箭头串联。首张画出随机轨迹，接着标出障碍周围的梯度、历史经验与双色势场，末张用红虚线和绿实线对照两条路径。",
+          "draw": "采用交错五卡说明控制器扩展，依次呈现随机轨迹、拓扑梯度、历史经验、双色势场和增强控制。沿用红色矩形障碍，在末卡以虚圈标出记忆影响区域。",
+          "revise": "压缩卡间横向空白以放大记忆点标注与势场公式。终图保持红虚线横穿障碍所在区域、绿色路径从下绕行，淡化与绿线相交的记忆影响圈。"
+        }
+      }
+    },
+    {
+      "id": "82db65d6b506",
+      "title": "Linguistic Nepotism: Trading-off Quality for Language Preference in Multilingual RAG",
+      "authors": "Dayeon Ki, Marine Carpuat, Paul Mcnamee, Daniel Khashabi, Eugene Yang, Dawn Lawrie, Kevin Duh",
+      "rank": "Spotlight",
+      "sha256": "a4bc313716e21db055a33aacb7102f0521082c88c59e755b1d761d98a5d3d9f3",
+      "sourcePdfSha256": "54f8b1da82e4f6f87667ff6c02f2b15b13f8a6af1e7625edd0f7dacb703534fa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/82db65d6b506.png",
+      "paper": "https://proceedings.mlr.press/v306/ki26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64557",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "comprendre Statement Pool Repeat for all",
+      "content": {
+        "zh-CN": {
+          "heading": "多语证据卡与引用偏好测量",
+          "analysis": "左上从问题和编号证据出发，浅蓝区展示多语翻译、带引用的英文报告与逐句核验。右下粉区保持句子相同，逐行替换一条证据的语言标签。",
+          "draw": "先给证据卡加黑底圆编号，将同一来源叠成不同语言版本。用带编号的报告句连接模型评判和蕴含检验，合格句入池后，在粉底区逐行展示引用预测条件。",
+          "revise": "错开翻译卡的语言角标，给从右向左书写的示例预留独立行。将粉底三行中变化的语言框竖直对齐，核对证据编号从原文到句池始终对应。"
+        }
+      }
+    },
+    {
+      "id": "e23fa5124cfb",
+      "title": "Personalized Bayesian Federated Learning with Wasserstein Barycenter Aggregation",
+      "authors": "Ting Wei, Biao Mei, Junliang Lyu, Renquan Zhang, Feng Zhou, Yifan Sun",
+      "rank": "Poster",
+      "sha256": "8a2e964202c87803ce81cdb695fe4328023289abbd6eafcb2bdb17e5e0933f46",
+      "sourcePdfSha256": "43246abf33b27dfc4a5eea2ff907a4b97ba702e9b7da52a0f82a20ca09bb6b48",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.14161",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/e23fa5124cfb.png",
+      "paper": "https://arxiv.org/abs/2505.14161",
+      "conference": "https://neurips.cc/virtual/2025/poster/117719",
+      "pdf": "https://arxiv.org/pdf/2505.14161#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Server Client 1 Client 2",
+      "content": {
+        "zh-CN": {
+          "heading": "联邦粒子双向通信与重心更新",
+          "analysis": "服务器居上，虚线框内各客户端与本地数据同色，成对斜箭头区分粒子上传和下发。两根黄箭头把系统层级映射到右侧循环中的两个优化目标。",
+          "draw": "将联邦通信与数学更新并排画出。左边用三组异色双向通道表示客户端与服务器交换粒子，右边用两条绿弧连接全局重心最小化和本地证据下界最大化。",
+          "revise": "拉开斜向通道中的上下行箭头，粒子下标贴近对应箭身并避开虚线框。右侧两式按中心线对齐，让全局与本地粒子符号各自落在回环内侧。"
+        }
+      }
+    },
+    {
+      "id": "b5b037a54a28",
+      "title": "Personalized Subgraph Federated Learning with Differentiable Auxiliary Projections",
+      "authors": "Wei Zhuo, Zhaohuan Zhan, Han Yu",
+      "rank": "Poster",
+      "sha256": "e99aadb9243a480379736d0d66bbd5ff0ebf7b19d748eb9cbacd28e513d12e1e",
+      "sourcePdfSha256": "1fd3124d7487193491e43a2f86c7a21ebcb3a7928f5979fdd425cea150914038",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.23864",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/b5b037a54a28.png",
+      "paper": "https://arxiv.org/abs/2505.23864",
+      "conference": "https://neurips.cc/virtual/2025/poster/115105",
+      "pdf": "https://arxiv.org/pdf/2505.23864#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Global Server Auxiliary",
+      "content": {
+        "zh-CN": {
+          "heading": "子图投影与相似度行加权聚合",
+          "analysis": "左侧服务器同时分发图网络和辅助投影向量，中间三组彩色子图各自投向一维轴。右侧相似度矩阵用红框选出一行，分两路更新参数，底边折线回传。",
+          "draw": "以三列串起联邦子图学习，客户端列逐行画节点、局部模型和投影平面，用虚线追踪点的映射。聚合列将矩阵同一行的权重分别引到模型与投影向量两组参数。",
+          "revise": "放大投影平面上的彩色点，淡化跨越局部模型的灰色映射线。让红框恰好包住相似度矩阵第 i 行，两条加权箭头均从这行右侧起笔。"
+        }
+      }
+    }
+  ]
+}

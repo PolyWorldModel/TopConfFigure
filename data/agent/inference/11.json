@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 11,
+  "pages": 19,
+  "next": "data/agent/inference/12.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "f608d9c261c7",
+      "title": "T-REGS: Minimum Spanning Tree Regularization for Self-Supervised Learning",
+      "authors": "Julie Mordacq, David Loiseaux, Vicky Kalogeiton, Steve Oudot",
+      "rank": "Spotlight",
+      "sha256": "8657a0c4f8995b8d864286edd8585f3c5d76847213d6636b610efd0c1f02a4a4",
+      "sourcePdfSha256": "5cfb065e74aa2e54718a276c141797d4821dfd52a33ff31418f06799ea5eaab9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.23484",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/f608d9c261c7.png",
+      "paper": "https://arxiv.org/abs/2510.23484",
+      "conference": "https://neurips.cc/virtual/2025/poster/116424",
+      "pdf": "https://arxiv.org/pdf/2510.23484#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双视图最小生成树与球面配对",
+          "analysis": "两行增广图像经编码和投影得到橙蓝嵌入。中间球面同时画出各自的最小生成树、跨视图连线与球面约束，右侧球面展示同编号成对分散的目标布局。",
+          "draw": "让两条平行增广支路通向同一线框球，在各自颜色内连接最小生成树，另以双色线配对同编号点、点线指向球面。右端再画理想配对分布并配三类线例。",
+          "revise": "降低球面经纬网的灰度，把树边上的双向符号与跨视图连线错开。右图相邻的橙蓝圆轻微分开以露出撇号，保持同号配对与球面相对方位。"
+        }
+      }
+    },
+    {
+      "id": "edb6c0824997",
+      "title": "DynamicRad: Content-Adaptive Sparse Attention for Long Video Diffusion",
+      "authors": "Yongji Long, Shijun Liang, Jintao Li, Yun Li",
+      "rank": "Poster",
+      "sha256": "724818b0431053fdd570069182685bbab9e107a304666292e7335bdbc93b29aa",
+      "sourcePdfSha256": "7545b2ee235c07a8856048eb30fa9a8d9aeb4656695f5d6fdbc3a8ed124cefbd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.20470",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/edb6c0824997.png",
+      "paper": "https://arxiv.org/abs/2604.20470",
+      "conference": "https://neurips.cc/virtual/2026/poster/150232",
+      "pdf": "https://arxiv.org/pdf/2604.20470#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "离线运动查表与在线稀疏掩膜",
+          "analysis": "上层由贝叶斯优化曲线经代理任务接到运动等级查表，下层文本路由与视频词元分路输入蓝橙两种模式，汇成块掩膜后进入带可选适配器的稀疏注意力。",
+          "draw": "上下分区画离线配置和在线推理，表中运动参数标为示意。下方让文本嵌入进入路由器，视频词元绕行后接入所选模式，经块掩膜、稀疏注意力输出视频。",
+          "revise": "在路由器右侧区分配置选择线与视频数据线，拉开蓝色静态网格和橙色动态网格的标签。保留可选适配器的点线接入方式，勿把示意表数值当成实测结果。"
+        }
+      }
+    },
+    {
+      "id": "ecf9c22edb28",
+      "title": "Accelerating Inference of Retrieval-Augmented Generation via Sparse Context Selection",
+      "authors": "Yun Zhu, Jia-Chen Gu, Caitlin Sikora, Ho Ko, Yinxiao Liu, Chu-Cheng Lin, Lei Shu, Liangchen Luo, Lei Meng, Bang Liu, Jindong Chen",
+      "rank": "Poster",
+      "sha256": "25dddcd86061f813ec96d80d34e27f35d4c0dd3fa982f257ac2d2e56decccd34",
+      "sourcePdfSha256": "5386df6c6f735837a58b6c40accb4a6c00787fa1dbe86f581740cfd79d7b4d1e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.16178",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/ecf9c22edb28.png",
+      "paper": "https://arxiv.org/abs/2405.16178",
+      "conference": "https://iclr.cc/virtual/2025/poster/30237",
+      "pdf": "https://arxiv.org/pdf/2405.16178#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Retrieved Documents Drop Document",
+      "content": {
+        "zh-CN": {
+          "heading": "逐文档评估与缓存选择性载入",
+          "analysis": "两道横虚线将检索、逐文档评估和生成隔开。中段每行用黑框点出当前文档，右端绿红标签表示取舍，底部缓存槽用实框与灰虚框重现选择结果。",
+          "draw": "按三层绘制稀疏检索生成流程，中间复制问题和文档槽，每行只突出一个待评文档，送入共享模型输出去留。底层只实画保留缓存槽，再接答案生成。",
+          "revise": "对齐中段各行的文档下标与底部缓存下标，让灰色虚框仍可辨认。按右侧去留标签核查首尾缓存为实框、第二项为虚框，并拉开两个模型节点的行距。"
+        }
+      }
+    },
+    {
+      "id": "7a5085ca97ac",
+      "title": "Leveraging Diffusion Model as Pseudo-Anomalous Graph Generator for Graph-Level Anomaly Detection",
+      "authors": "Jinyu Cai, Yunhe Zhang, Fusheng Liu, See-Kiong Ng",
+      "rank": "Spotlight",
+      "sha256": "d84eb9f6ac5b1c6416770abea9b2383fdedde502ed0b57bbd42622bb7622653c",
+      "sourcePdfSha256": "c14508c16fb8e6cb96d4bbb7cedb76ff57a3418bc52a6b4bd916661eec35766a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/7a5085ca97ac.png",
+      "paper": "https://proceedings.mlr.press/v267/cai25l.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44832",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Latent Diffusion Anomaly Detector Pre-Training",
+      "content": {
+        "zh-CN": {
+          "heading": "潜空间往返扩散生成伪异常图",
+          "analysis": "浅蓝区放置图编码器与解码器，右上暖色区让绿色潜变量向右扩散、橙色潜变量向左去噪。原图与伪异常图再沿两条虚线进入下方检测器。",
+          "draw": "用折返动线展示图异常学习，先编码原图并让初始潜变量分出扰动条件，再画前向扩散和带循环的反向去噪。解码后以红边标出图结构变化，下排接共享图网络与预测器。",
+          "revise": "给左边两根虚线各留一条走线槽，避免原图和伪异常图的输入混淆。将去噪重复次数放在回环正上方，区分上排扩散终点与下排从噪声开始的潜变量。"
+        }
+      }
+    },
+    {
+      "id": "a86842d0281c",
+      "title": "PoSE: Efficient Context Window Extension of LLMs via Positional Skip-wise Training",
+      "authors": "Dawei Zhu and Nan Yang and Liang Wang and Yifan Song and Wenhao Wu and Furu Wei and Sujian Li",
+      "rank": "Poster",
+      "sha256": "781a66945378f59496650841bc8c09f85a3c2964365020b94cdbdc8fabf0dcb9",
+      "sourcePdfSha256": "8f114f1a66c248e93fe15264b31125aaf39e6a388d9db6f318b7fe01e0646e34",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2309.10400",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/a86842d0281c.png",
+      "paper": "https://arxiv.org/abs/2309.10400",
+      "conference": "https://iclr.cc/virtual/2024/poster/19506",
+      "pdf": "https://arxiv.org/pdf/2309.10400#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "skip Relative Positions PoSE: 2048 tokens",
+      "content": {
+        "zh-CN": {
+          "heading": "跳跃位置索引的两种切分示例",
+          "analysis": "上栏是一条连续的全长位置序列，下栏用黄蓝两段展示短输入在不同位置跳跃。弧线跨过索引断点，右侧同色行把样例与相对位置区间配对。",
+          "draw": "以原始窗口和目标窗口为标题信息，上方画从零至末位的连续索引，下方列出两条分块样本，黄段与蓝段交界标跳跃箭头。右侧用区间并集另列各例的相对位置。",
+          "revise": "为两支弧箭分配相同高度，箭头准确落在蓝段首个索引。表中并集符号两侧加细空隙，保持绝对索引与相对区间各自的端点，不能直接互抄。"
+        }
+      }
+    },
+    {
+      "id": "4687591550d9",
+      "title": "Multifidelity Simulation-based Inference for Computationally Expensive Simulators",
+      "authors": "Anastasia N. Krouglova, Hayden R. Johnson, Basile Confavreux, Michael Deistler, Pedro J. Gonçalves",
+      "rank": "Poster",
+      "sha256": "46be473d7034a7fb42cf6570e09761c2ee2843807ba99a4966881114077b515f",
+      "sourcePdfSha256": "b9912baeb83c877f882e7c51633189664283b6fc7f9525fd4ec6de687734bbd3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.08416",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/4687591550d9.png",
+      "paper": "https://arxiv.org/abs/2502.08416",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008587",
+      "pdf": "https://arxiv.org/pdf/2502.08416#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "MULTIFIDELITY NPE",
+      "content": {
+        "zh-CN": {
+          "heading": "双保真模拟与后验反馈回路",
+          "analysis": "左侧先验样本分入上下两种模拟器，蓝色竖箭头把预训练知识传给多保真估计器。右边真实观测与估计器共同指向后验热图，橙色虚线回到多轮采样。",
+          "draw": "将密集低保真和稀疏高保真模拟上下并列，分别用简化与分枝神经元示意。用编号串起先验采样、预训练、迁移与真实观测推断，沿图底画后验返回采样端的虚线。",
+          "revise": "加深底部橙色反馈虚线，使回路绕开后验热图的坐标符号。把真实观测与多保真估计器引出的两个编号 4 分别放在竖箭头和横箭头上。"
+        }
+      }
+    },
+    {
+      "id": "7003e5058f5d",
+      "title": "RA-DIT: Retrieval-Augmented Dual Instruction Tuning",
+      "authors": "Xi Victoria Lin, Xilun Chen, Mingda Chen, Weijia Shi, Maria Lomeli, Rich James, Pedro Rodriguez, Jacob Kahn, Gergely Szilvasy, Mike Lewis, Luke Zettlemoyer, Scott Yih",
+      "rank": "Poster",
+      "sha256": "37d17df4b1b1048f5ad84df1f3de77313077d896c8fdbb3054b08c16305033ba",
+      "sourcePdfSha256": "009c13de0d006a0bcd45347f0261b426e4f08919a7e8e851ce69644b82d1681b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.01352",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/7003e5058f5d.png",
+      "paper": "https://arxiv.org/abs/2310.01352",
+      "conference": "https://iclr.cc/virtual/2024/poster/19562",
+      "pdf": "https://arxiv.org/pdf/2310.01352#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "检索器与语言模型双向微调",
+          "analysis": "左框用橙线分发检索分数，黑虚线把两个候选送入右框。两段背景搭配同一问题和目标答案，紫色反向虚线传回偏好，区分检索器与语言模型的优化目标。",
+          "draw": "将双重指令微调拆成左右两区，左侧从查询检索两份带编号的上下文，右侧分行拼接问题并接入共享模型。正向标答案似然，回向标偏好分布与散度目标。",
+          "revise": "拉开跨栏的黑紫虚线，箭头分别指向背景卡和候选编号。两处散度公式按候选行对齐，保留右侧同一目标答案，勾叉只标上下文的相关性。"
+        }
+      }
+    },
+    {
+      "id": "8a2a408f2c3f",
+      "title": "BOND: Aligning LLMs with Best-of-N Distillation",
+      "authors": "Pier Giuseppe Sessa, Robert Dadashi, Léonard Hussenot, Johan Ferret, Nino Vieillard, Alexandre Ramé, Bobak Shariari, Sarah Perrin, Abe Friesen, Geoffrey Cideron, Sertan Girgin, Piotr Stanczyk, Andrea Michi, Danila Sinopalnikov, Sabela Ramos, Amélie Héliou, Aliaksei Severyn, Matt Hoffman, Nikola Momchev, Olivier Bachem",
+      "rank": "Poster",
+      "sha256": "6cc428975dedeb114e8dbf418c3d4cce30c03e65372b30228ff96dec8d75ae36",
+      "sourcePdfSha256": "a780b6b354210f607875bd029a93888c0b3ad193b12971d54c270be9bd83b38e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.14622",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/8a2a408f2c3f.png",
+      "paper": "https://arxiv.org/abs/2407.14622",
+      "conference": "https://iclr.cc/virtual/2025/poster/31233",
+      "pdf": "https://arxiv.org/pdf/2407.14622#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "多候选择优与蒸馏后直出",
+          "analysis": "左侧模型扇出多份候选，奖励列以粗体指出胜出项。中央蓝箭头引向右侧单模型路径，两侧以相同闪光文档图标标记择优生成所对应的输出目标。",
+          "draw": "把多次采样评分与蒸馏策略推理并排画在圆角面板里。左边逐行对齐候选和奖励，从最高分引出结果，右边只保留提示、微调模型和单份输出。",
+          "revise": "缩小左上方红叉和右图徽标，避免它们压过采样与评分主线。把胜出候选、粗体分数和结果图标排在同一水平线上，左右提示入口等高。"
+        }
+      }
+    }
+  ]
+}

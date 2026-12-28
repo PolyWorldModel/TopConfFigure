@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 7,
+  "pages": 20,
+  "next": "data/agent/analysis/08.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "17ad83f8932d",
+      "title": "Low-Cost High-Power Membership Inference Attacks",
+      "authors": "Sajjad Zarifzadeh, Philippe Liu, Reza Shokri",
+      "rank": "Oral",
+      "sha256": "662ee80d9b843972558692cb044d9af620cdd0dca281a463307d9c31e8c45d47",
+      "sourcePdfSha256": "d026d8b77211e614d6ea803fb3908f2890daf64835b03b8ce89a969d4a8e6c87",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/17ad83f8932d.png",
+      "paper": "https://proceedings.mlr.press/v235/zarifzadeh24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/32909",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "False Positive Rate Random Guess",
+      "content": {
+        "zh-CN": {
+          "heading": "双对数低误报区阶梯曲线",
+          "analysis": "横纵双对数坐标把低误报率一端展开，四条彩色阶梯曲线描绘真阳性率随阈值变化的轨迹。灰色虚对角线给出随机参照，图例并列曲线下面积。",
+          "draw": "在正方形双对数坐标中比较四组评估曲线，横轴为假阳性率、纵轴为真阳性率。保留低值段各次台阶跃迁，加入灰色随机基线，并给各方法附上对应面积值。",
+          "revise": "把右下方半透明图例移至绘图区外，露出被盖住的低值台阶和随机线。为红橙两线增加线型区别，保留各自转折点及图例中的原始精度。"
+        }
+      }
+    },
+    {
+      "id": "869520453754",
+      "title": "Inference-time Alignment via Sparse Junction Steering",
+      "authors": "Runyi Hu, Jie Zhang, Shiqian Zhao, Jiale Meng, Jiwei Li, Jason Zeng, Ming Wu, Michael Heinrich, Yonggang Wen, Tianwei Zhang",
+      "rank": "Spotlight",
+      "sha256": "4c75918ca7221cd4cfd1bff72294aa5eace82c3b5db12a8a8e12556e94f9f4fd",
+      "sourcePdfSha256": "7dfe914024d5d9f508b95cb49ad0c049c59ac5876c6f64f72140bea135781496",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.21215",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/869520453754.png",
+      "paper": "https://arxiv.org/abs/2602.21215",
+      "conference": "https://neurips.cc/virtual/2026/poster/155775",
+      "pdf": "https://arxiv.org/pdf/2602.21215#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Intervene Ratio HEx-PHI AlpacaEval",
+      "content": {
+        "zh-CN": {
+          "heading": "双基准四窗干预比例曲线",
+          "analysis": "横排四窗按两个评测集分组，每组重复两种模型。六种门控策略以统一颜色贯穿各窗，读者可沿干预比例观察奖励峰值、交叉与末端汇合的位置。",
+          "draw": "为两套基准各排一对模型曲线图，横轴共享零至一的干预比例，奖励纵轴按各窗数值范围标注。六种策略使用跨窗同色折线，基准名跨两窗居中，底部共享图例。",
+          "revise": "让同组两窗的间隙小于跨基准间隙，增加基准名与横轴标题的距离。给易重合的熵比和注意力比曲线加不同虚线，保留各窗负值刻度及原有峰位。"
+        }
+      }
+    },
+    {
+      "id": "508affe95f93",
+      "title": "Is Dimensionality a Barrier for Retrieval Models?",
+      "authors": "Kiril Bangachev, Guy Bresler, Jonathan Kogan, Yury Polyanskiy",
+      "rank": "Spotlight",
+      "sha256": "94e7d2579f4b36aa58352c2764570c6791bf3c0e391be938ea5a08a7c2901c69",
+      "sourcePdfSha256": "e2fc0946bb73f664521e814c6fea62b608a82bdf7e271402e6a8d7319ff92a35",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.23556",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/508affe95f93.png",
+      "paper": "https://arxiv.org/abs/2605.23556",
+      "conference": "https://neurips.cc/virtual/2026/poster/148654",
+      "pdf": "https://arxiv.org/pdf/2605.23556#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "InfoNCE Sigmoid",
+      "content": {
+        "zh-CN": {
+          "heading": "两种损失的正间隔维度折线",
+          "analysis": "横轴为样本规模，纵轴为取得正间隔所需的最小维度。红蓝圆点折线分别对应两种损失，蓝线有多段平台且比红线延伸得更远，便于辨认观测范围。",
+          "draw": "在固定检索条件下画样本规模与最小正间隔维度的关系，用红线表示 InfoNCE 损失、蓝线表示 Sigmoid 损失。逐个标出实测点，保留整数维度形成的平台和不同的终止位置。",
+          "revise": "给红色序列改用方形标记，使灰度打印时也能区分两条线。减淡纵向网格，保留蓝线末端的水平段，切勿把红线外推到未测的样本规模。"
+        }
+      }
+    },
+    {
+      "id": "312f1dbba757",
+      "title": "Monitoring AI-Modified Content at Scale: A Case Study on the Impact of ChatGPT on AI Conference Peer Reviews",
+      "authors": "Weixin Liang, Zachary Izzo, Yaohui Zhang, Haley Lepp, Hancheng Cao, Xuandong Zhao, Lingjiao Chen, Haotian Ye, Sheng Liu, Zhi Huang, Daniel Mcfarland, James Y. Zou",
+      "rank": "Oral",
+      "sha256": "ddcb317c06e6ebd825d0a0b6d80db301f6b20c7fb43f0be1abba9aff1eedcd3e",
+      "sourcePdfSha256": "4fe0726512544ee76ddf55cdf072be612802d43cbbdb0282a5ca25f7c612dc26",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/312f1dbba757.png",
+      "paper": "https://proceedings.mlr.press/v235/liang24b.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35507",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "commendable meticulous intricate",
+      "content": {
+        "zh-CN": {
+          "heading": "六个审稿形容词的年度频率",
+          "analysis": "两行三列小图各跟踪一个形容词，绿色圆点连接五个年度。各图共享时间位置但纵轴范围不同，末年陡升的线段便于比较变化时点，实际幅度需按各轴读取。",
+          "draw": "以六个形容词为单位排成两行三列小图，横轴统一为五届会议年份，绿色点线连接逐年频率。每图单设纵轴范围，在左列明确共同数量级，并为各窗标出对应单词。",
+          "revise": "把六个单词从大图例框移到各自窗顶，增加两排之间的间距，避免上排年份压住下排最高点。保留统一的频率倍率和各窗独立起点，勿强制折线归零。"
+        }
+      }
+    },
+    {
+      "id": "c393165bdfdd",
+      "title": "A Robust Out-of-Distribution Detection Framework via Synergistic Smoothing",
+      "authors": "Maria Stoica, Abdelrahman Hekal, and Alessio Lomuscio",
+      "rank": "Poster",
+      "sha256": "629a05734ca7778dcf5e46271f5540509f61d884a50e9ad0a7c3df59c1fe15d8",
+      "sourcePdfSha256": "307e569183d92758928bf9e02a52b7a2e6db98e362f90fc4748369a1c5fc9d10",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.08191",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/c393165bdfdd.png",
+      "paper": "https://arxiv.org/abs/2605.08191",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/40581",
+      "pdf": "https://arxiv.org/pdf/2605.08191#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "扰动得分曲线与重叠中位线",
+          "analysis": "蓝色空心圆实线和橙色叉号虚线逐点展示两组扰动得分。两条中位线几乎重合，橙色斜纹带明显宽于蓝带，提示读者比较围绕中位数的波动。",
+          "draw": "按扰动顺序叠画两组 GEN 得分，用圆点和叉号区分样本。在各自中位线两侧按中位绝对偏差铺带，一组用半透明纯色，另一组用稀疏斜纹，顶部列出统计量。",
+          "revise": "保留两条中位线的真实高度，用错开的短划和点纹显示重合处。降低橙色斜纹密度，让窄蓝带边缘可辨，在下方说明各点代表不同扰动样本。"
+        }
+      }
+    },
+    {
+      "id": "e67568d720d7",
+      "title": "Mecha-nudges for Machines",
+      "authors": "Giulio Frey and Kawin Ethayarajh",
+      "rank": "Spotlight",
+      "sha256": "f936bc041275bf72b601013050975f6973beb536607842d93efff1524a3ebccb",
+      "sourcePdfSha256": "2a6071b64def1508291ea23c4ccf83d94507235fa666881b9e5674cfacc78ad8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.23433",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/e67568d720d7.png",
+      "paper": "https://arxiv.org/abs/2603.23433",
+      "conference": "https://neurips.cc/virtual/2026/poster/156000",
+      "pdf": "https://arxiv.org/pdf/2603.23433#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "发布节点两侧的信息量阶梯变化",
+          "analysis": "蓝红阶梯以灰色菱形代表的基期为参照，各期圆点外包同色半透明区间。两条带标题的竖虚线标记不同发布时间，水平零线便于判断变化方向。",
+          "draw": "以半年为一段画信息量相对变化，水平段中心加白边圆点，区间上下界随分段同步跳变。基期用独立灰菱形落在零线上，发布事件按实际日期放置竖虚线。",
+          "revise": "把基期文字向左下挪开第一条事件线，降低红色背景的饱和度，让浅红区间边缘可辨。保留第二条事件线穿过半年度区段的位置，勿把日期吸附到段首。"
+        }
+      }
+    },
+    {
+      "id": "ccbff01de096",
+      "title": "The Value of Prediction in Identifying the Worst-Off",
+      "authors": "Unai Fischer-Abaigar, Christoph Kern, Juan Carlos Perdomo",
+      "rank": "Oral",
+      "sha256": "97b1ccec1f0c7acf31b46a58befdfdf854a891ecd14470321d4c1db4eb4af229",
+      "sourcePdfSha256": "bb01a336b75797c98289e50c34a6283c62821e8ec570e5c660f4bb338403cdad",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/ccbff01de096.png",
+      "paper": "https://proceedings.mlr.press/v267/fischer-abaigar25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46605",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "筛查扩容与预测提升的概率曲线",
+          "analysis": "三幅图复用黑色筛查概率曲线和竖直阈值。左图点线标出理想策略，中图红虚线展示扩容情形，右图蓝虚线展示预测改进，阴影均落在阈值左侧。",
+          "draw": "以福利结果为横轴、条件筛查概率为纵轴，横排基准、增加容量与提高预测能力三种情形。固定阈值竖线，用灰、红、蓝填充各情形曲线下的目标人群区间。",
+          "revise": "将阈值文字与粗竖线留出空隙，降低红蓝色块的不透明度，使黑色基准清晰可辨。保留右图两线交点和左图理想阶跃的高度。"
+        }
+      }
+    },
+    {
+      "id": "6e2353c846e0",
+      "title": "Theoretical Limitations of Ensembles in the Age of Overparameterization",
+      "authors": "Niclas Dern, John Patrick Cunningham, Geoff Pleiss",
+      "rank": "Oral",
+      "sha256": "d984c625f74e68326bb4078f4953ebd2046d4cf177a2f0fdc672d89ad243d185",
+      "sourcePdfSha256": "0e416292ba8a4b7ec720b6dec2a64999f59e37c65e2693fed2c287b6a47b91b1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/6e2353c846e0.png",
+      "paper": "https://proceedings.mlr.press/v267/dern25a.html",
+      "conference": "https://icml.cc/virtual/2025/oral/47253",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "RF Models Kernel Model Training Data",
+      "content": {
+        "zh-CN": {
+          "heading": "随机特征曲线簇与集成拟合",
+          "analysis": "两幅图都用橙点标出六个训练样本，粉虚线表示核模型。左侧半透明蓝线束在样本间散开，右侧改画蓝色集成曲线，借虚线间隙辨认两条曲线的贴合程度。",
+          "draw": "共享坐标范围并排画随机特征回归结果，左图叠放一百条有限宽模型的浅蓝预测线，右图仅留蓝色集成预测。两边叠加粉色虚线核模型与相同的六个橙色训练点。",
+          "revise": "让右图蓝实线略宽于上层粉虚线，使曲线重合处仍能看出两种模型。两图的橙色训练点均置顶，保留右端两个近邻样本的实际间距。"
+        }
+      }
+    }
+  ]
+}

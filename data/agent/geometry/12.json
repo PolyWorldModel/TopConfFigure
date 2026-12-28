@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 12,
+  "pages": 24,
+  "next": "data/agent/geometry/13.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "e450a7439757",
+      "title": "Discrepancy Minimization in Input-Sparsity Time",
+      "authors": "Yichuan Deng, Xiaoyu Li, Zhao Song, Omri Weinstein",
+      "rank": "Spotlight",
+      "sha256": "ccff58fcbe8f7dad1b64a5e178bab1ffba65fd4785b5cb0b9169e8c4a98741e9",
+      "sourcePdfSha256": "50e8cd60f9e9260d232e435e1f7d12c1dff0b4e33b8c4c2e4b6329653eb79e0e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/e450a7439757.png",
+      "paper": "https://proceedings.mlr.press/v267/deng25f.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45157",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "彩色矩阵块展示右乘压缩",
+          "analysis": "粉色高矩阵右接括号内两个方阵的差，再乘蓝色窄矩阵，左箭头指向绿色细长结果。彩色花括号标注行列维度，底部长括号界定原矩阵的构成。",
+          "draw": "按乘法次序排布矩阵色块，单位阵仅填对角小格，减项画实色方块。让右端蓝块和左端绿块等宽，绿色结果与粉色输入等高，分别用花括号注维度。",
+          "revise": "把单位阵符号从对角小格交界移至易读位置，加深底部紫色括号和文字。核对底括号只跨原矩阵部分，转置上标及左右窄块的复杂度符号完整可见。"
+        }
+      }
+    },
+    {
+      "id": "a99a1bb216b7",
+      "title": "Near-Optimal Experiment Design in Linear non-Gaussian Cyclic Models",
+      "authors": "Ehsan Sharifian, Saber Salehkaleybar, Negar Kiyavash",
+      "rank": "Spotlight",
+      "sha256": "bcb0560b6ef85d9461a9e3b7903f8f6c8471502c411440c60dd2b63cb22e73b9",
+      "sourcePdfSha256": "c5251b1091156f4bd638f827e254f5a72ea0df9dfab99fb35e9f537ec9b2a2b8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.21423",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/a99a1bb216b7.png",
+      "paper": "https://arxiv.org/abs/2509.21423",
+      "conference": "https://neurips.cc/virtual/2025/poster/116004",
+      "pdf": "https://arxiv.org/pdf/2509.21423#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "有向环反转前后的可达路径",
+          "analysis": "左组两个环间的粗箭头标明操作，红色入边与蓝色出边连接上方两簇节点。右组固定起终点，上下用红线分别标出沿环不同半侧抵达终点的路径。",
+          "draw": "左半画同一有向环反转前后的两张图，用倾斜椭圆包住外部代表节点，入边着红、出边着蓝。右半纵排两个例子，以红色有向边连续标出从 u 到 v 的路径。",
+          "revise": "放大环边箭头并让尖端贴近目标圆周，尤其分开反转后汇入同一点的三根红线。检查右上路径经过上弧、右下路径经过下弧，两端点顺序保持一致。"
+        }
+      }
+    },
+    {
+      "id": "dac6a3121374",
+      "title": "Allocation Requires Prediction Only if Inequality Is Low",
+      "authors": "Ali Shirali, Rediet Abebe, Moritz Hardt",
+      "rank": "Spotlight",
+      "sha256": "5999fa10b5429129000096534c09e873898f593e64a7373bc2cda05d0a70a333",
+      "sourcePdfSha256": "58f86be152c2f78b030e65516d67b6ff68789c7225b3d8ab0c9840984651ba9d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/dac6a3121374.png",
+      "paper": "https://proceedings.mlr.press/v235/shirali24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33863",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "High Gini index",
+      "content": {
+        "zh-CN": {
+          "heading": "预算与基尼指数的重叠条件区",
+          "analysis": "纵向预算和横向基尼指数都以绿色括线区分高低范围。绿色实底由斜坡与台阶围出，红色斜纹可覆盖其上，表示占优与非支配两类充分条件的范围存在重叠。",
+          "draw": "在预算与基尼指数平面画条件区域，用绿色填充占优条件，再将非支配条件绘成透明底红斜纹。按原图标出阶梯边界、阈值虚线及坐标外侧的高低区间。",
+          "revise": "降低绿底饱和度以保留交叠区的红纹，给实底和斜纹各加一个图例样块。检查左下无纹绿色区域及左上仅有斜纹的区域，勿把示意阈值改成数值刻度。"
+        }
+      }
+    },
+    {
+      "id": "a4d6d8f2bb4d",
+      "title": "An Efficient Maximal Ancestral Graph Listing Algorithm",
+      "authors": "Tian-Zuo Wang, Wen-Bo Du, Zhi-Hua Zhou",
+      "rank": "Spotlight",
+      "sha256": "1d22209a3b41204a8b2b77dac574835f292e946f8910bc66a8af96d577bb6aba",
+      "sourcePdfSha256": "e1afbacc0a4c0b378ccbe2a7b9840e57e87552b803bd16e3f36b819724e9eeaa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/a4d6d8f2bb4d.png",
+      "paper": "https://proceedings.mlr.press/v235/wang24o.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34233",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "潜在混杂与选择节点的图变换",
+          "analysis": "先用两个三点小图分别展示虚圈节点向外分叉、灰底节点接受两条入边，再将两者放进有向无环图。末图只保留四个可观测节点，边端形状区分三类关系。",
+          "draw": "从左到右排出潜在混杂、选择变量、完整有向无环图及对应祖先图。后两图保持四个观测字母的角点位置，末图顶部用无向边，底部双箭头，两侧向下。",
+          "revise": "增大灰色选择节点与虚圈混杂节点的明度差，留出箭头尖与字母的间隙。检查末图上边两端均无箭头，下边两端都有箭头，勿将其统一成双向连线。"
+        }
+      }
+    },
+    {
+      "id": "ff39ba87f678",
+      "title": "A Semantic-Sampling Framework for Evaluating Calibration in Open-Ended Question Answering",
+      "authors": "Zhanliang Wang, Jiancong Xiao, Ruochen Jin, Shu Yang, Bojian Hou, Li Shen",
+      "rank": "Poster",
+      "sha256": "54dcf4529e26ccb7b62c889fb7f911265e14e745cb23ed04d42457f9bc5a8f99",
+      "sourcePdfSha256": "8ac9973f1429073a2941445dce03f8a8f6acc79219e02afbac74c2bd0ef52445",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.08432",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/ff39ba87f678.png",
+      "paper": "https://arxiv.org/abs/2605.08432",
+      "conference": "https://neurips.cc/virtual/2026/poster/149036",
+      "pdf": "https://arxiv.org/pdf/2605.08432#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "not JDR large-margin logK",
+      "content": {
+        "zh-CN": {
+          "heading": "校准区间边界与系数过零点",
+          "analysis": "左图用竖虚线和橙色曲线将参数平面分为三个色区，纵轴采用对数刻度。右图以红线过零点标出临界参数，蓝色阴影标清对应的 JDR 范围。",
+          "draw": "并排绘制参数分区与首项系数曲线。左侧以两条不同形态的边界分隔浅绿、淡黄和灰区，右侧让深绿与红线共用零基准，空心圆标记红线的根。",
+          "revise": "把左图竖排区名移到绿色带中央，缩短右图临界值引线。校对阴影右缘、空心圆和零线的交点，并保留左侧边界公式中的两倍因子及不同横轴符号。"
+        }
+      }
+    },
+    {
+      "id": "65fc120d6c4b",
+      "title": "Efficient First-Order Optimization on the Pareto Set for Multi-Objective Learning under Preference Guidance",
+      "authors": "Lisha Chen, Quan Xiao, Ellen Hidemi Fukuda, Xinyi Chen, Kun Yuan, Tianyi Chen",
+      "rank": "Spotlight",
+      "sha256": "66feaea0f7143cac59180ef836850082cb71f80eea2fd0d47005328b03323a22",
+      "sourcePdfSha256": "38241603927f81e8d024c454a8eccaf4893dd694dd8266ad6a5b15927f4f839b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/65fc120d6c4b.png",
+      "paper": "https://proceedings.mlr.press/v267/chen25bw.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45381",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "偏好映射与双目标前沿转向",
+          "analysis": "左侧三条蓝色偏好汇入求解器，再分成三条红色解。右侧以两种语言的损失作坐标，实箭头指向红色帕累托前沿，双向虚弧表示偏好的可调范围。",
+          "draw": "用一个居中求解器连接左列偏好和右列解，输入输出逐行对应。旁边绘制双语言损失平面，以红弧表示前沿，蓝色射向弧线的箭头配双向虚弧展示方向调整。",
+          "revise": "让偏好和解的分支拐点各自对齐，将右侧蓝色斜标签移离红弧。保持偏好实箭头端点落在前沿上，虚弧的两个箭头仅沿切向展开，避免误指损失轴。"
+        }
+      }
+    },
+    {
+      "id": "a87c616b421b",
+      "title": "What Preferences Can—and Cannot—Predict in Multi-Agent Online Learning",
+      "authors": "Omar Abbadi, Rida Laraki, Panayotis Mertikopoulos",
+      "rank": "Oral",
+      "sha256": "812b2bcc49cb79f94cb273ee2e77a611d87b3b93d83fdff2e7b6b836e521701a",
+      "sourcePdfSha256": "5ae9ba0495c85aedef81bfcfad8589c31e8a15fdde994985b74b31c698fadb49",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/a87c616b421b.png",
+      "paper": "https://proceedings.mlr.press/v306/abbadi26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71186",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "博弈偏好立方体与学习轨迹",
+          "analysis": "每组先看带方向的立方体，再看相邻的三维轨迹。红边突出对更优回应封闭的策略集合，蓝色细线描出动态路径，两组并置说明偏好与行为可能相符或偏离。",
+          "draw": "给两个三人二策略博弈各画一对立方体，左图用边箭头表示单方获益方向，标红封闭子图，右图叠入真实学习轨迹和起点，成对展示偏好与动态。",
+          "revise": "拉开投影中前后两层顶点，将重叠边上的数字沿法线错开。减淡轨迹线但保留方向箭头，逐边确认两组红色集合的顶点归属，勿把投影交叉画成新节点。"
+        }
+      }
+    },
+    {
+      "id": "2e06269482e7",
+      "title": "Efficient and Scalable Graph Generation through Iterative Local Expansion",
+      "authors": "Andreas Bergmeister, Karolis Martinkus, Nathanaël Perraudin, Roger Wattenhofer",
+      "rank": "Poster",
+      "sha256": "7f8822f19fb2e3559da8ab13618d7b23e3c8d3f577d89cc03c6b14d1016bdc10",
+      "sourcePdfSha256": "e02b05fa03dbe2e48ba4df5f17f20a7f2b16160d84501414e4683a67ac61ce06",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2312.11529",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/2e06269482e7.png",
+      "paper": "https://arxiv.org/abs/2312.11529",
+      "conference": "https://iclr.cc/virtual/2024/poster/19545",
+      "pdf": "https://arxiv.org/pdf/2312.11529#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Coarsening",
+      "content": {
+        "zh-CN": {
+          "heading": "节点收缩与反向扩展的四步图",
+          "analysis": "从左至右五个图依次缩为单点，彩色轮廓与连边标出将被合并的节点，下一层填色承接合并关系。上下反向长箭头区分粗化与扩展细化。",
+          "draw": "在浅灰横带上排布从 G₀ 到 G₄ 的五级图，按节点数量逐级收窄白底画框。给同一收缩集配相同描边，下一层沿用作填充色，另绘相向的粗化和生成箭头。",
+          "revise": "减薄上下灰箭头并加深箭头内文字，给最右单点图补足外侧留白。沿层级逐一核对彩色边与下一图节点的映射，尤其保留未合并节点的独立身份。"
+        }
+      }
+    }
+  ]
+}

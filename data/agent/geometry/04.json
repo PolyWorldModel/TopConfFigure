@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 4,
+  "pages": 24,
+  "next": "data/agent/geometry/05.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "beeca354f8db",
+      "title": "Joint Graph Rewiring and Feature Denoising via Spectral Resonance",
+      "authors": "Jonas Linkerhägner, Cheng Shi, Ivan Dokmanić",
+      "rank": "Oral",
+      "sha256": "643d918a3bf52eb143da762bcae61a77f412d44d38528ee9466ef5e6c24a04b3",
+      "sourcePdfSha256": "f1bd6b1b06155dc0dca48ce0fc7702a8503da545288ffd77bc34d5a64e14d4b2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.07191",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/beeca354f8db.png",
+      "paper": "https://arxiv.org/abs/2408.07191",
+      "conference": "https://iclr.cc/virtual/2025/poster/27686",
+      "pdf": "https://arxiv.org/pdf/2408.07191#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "REWIRE Noisy Graph Rewired Graph",
+      "content": {
+        "zh-CN": {
+          "heading": "图重连与特征去噪的交叉迭代",
+          "analysis": "两端保持六个节点的位置和类别色，中间把邻接矩阵与特征矩阵分列上下，蓝红交叉箭头表示相互更新。右端红线和淡粉线区分新增与删除的边。",
+          "draw": "画两层并行的谱分解与奇异值分解流程，蓝箭头更新图结构，玫红箭头更新节点特征，中间省略重复轮次，末端经连续矩阵和二值矩阵还原节点图。",
+          "revise": "给中央交错箭头增加交叉处的微小断隙，让蓝色始终指向上排、玫红指向下排，增强末端浅粉删边可见度并核对节点旁的黑白特征条。"
+        }
+      }
+    },
+    {
+      "id": "c318061769c9",
+      "title": "Volumetrically Consistent 3D Gaussian Rasterization",
+      "authors": "Chinmay Talegaonkar, Yash Belhe, Ravi Ramamoorthi, Nicholas Antipa",
+      "rank": "Highlight",
+      "sha256": "472e90bfff069c605e162243629181403dc1d6101465868cef583f406baa2c90",
+      "sourcePdfSha256": "2310a0eaa2f4f5052bb6409f62fb69916ffbe1bf08735445b9d70f30b3fc0269",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.03378",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/c318061769c9.png",
+      "paper": "https://arxiv.org/abs/2412.03378",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/34211",
+      "pdf": "https://arxiv.org/pdf/2412.03378#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Camera ray densities along ray Pixel color",
+      "content": {
+        "zh-CN": {
+          "heading": "射线密度峰值与积分混色",
+          "analysis": "上方相机射线穿过红蓝椭球，未相交者置灰。竖虚线投下两段一维密度，中部并列峰值与积分两种透明度计算，底端用色块示意前后混合。",
+          "draw": "自上而下画相机射线、相交高斯的密度剖面和两种透明度公式，左框取峰值，右框在积分内嵌同色曲线，最下方以红蓝色块表示按深度顺序混合的像素。",
+          "revise": "为右侧窄蓝峰的标注增加上方空间，投影虚线对准射线进出椭球的位置，检查底部第二项仍带前层透射因子且红蓝次序与射线一致。"
+        }
+      }
+    },
+    {
+      "id": "db111e13c4e7",
+      "title": "MrRoPE: Mixed-radix Rotary Position Embedding",
+      "authors": "Qingyuan Tian, Wenhong Zhu, Xiaoran Liu, Xiaofeng Wang, Rui Wang",
+      "rank": "Oral",
+      "sha256": "3d6c80b639aad223654550c6ea91fda093e83ae377c4ef7f8d914465d5fd7c32",
+      "sourcePdfSha256": "4ba199128e225191fff0313a8204cda22ebf445f01112518b2b8f40219f2b091",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.22181",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/db111e13c4e7.png",
+      "paper": "https://arxiv.org/abs/2601.22181",
+      "conference": "https://iclr.cc/virtual/2026/oral/10011845",
+      "pdf": "https://arxiv.org/pdf/2601.22181#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "MrRoPE-Pro Progressive MrRoPE",
+      "content": {
+        "zh-CN": {
+          "heading": "旋转频率波形与混合进制柱列",
+          "analysis": "左栏三组波形从低维排到高维，经中间理论公式连至右侧进制柱列。中间维度用虚线括定，红蓝箭头勾勒递减与递增两种变化方向。",
+          "draw": "在左侧分三行展示位置编码变体的频率转换，中间用统一公式归纳，右侧按维度排基数柱，在中间四维内嵌倍率下标，并以红蓝弯箭头比较变化方向。",
+          "revise": "放大中央公式中的连乘上下限，缩短两支弯箭头使其不压柱顶，检查中间维度虚线只围住四个带倍率的柱，左右两端仍为基础符号。"
+        }
+      }
+    },
+    {
+      "id": "76db67666fe9",
+      "title": "Angular Steering: Behavior Control via Rotation in Activation Space",
+      "authors": "Hieu M. Vu and Tan M. Nguyen",
+      "rank": "Spotlight",
+      "sha256": "0ca28194e76b16d3018e802dc04e472d3c3ea58315c59d361c2bc066f715f788",
+      "sourcePdfSha256": "854f695ca70183fe219900bf3c9ee23c1cb0d2cedf49e23a0878c3281fe930ea",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.26243",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/76db67666fe9.png",
+      "paper": "https://arxiv.org/abs/2510.26243",
+      "conference": "https://neurips.cc/virtual/2025/poster/117017",
+      "pdf": "https://arxiv.org/pdf/2510.26243#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "h (activation) dfeature (feature direction)",
+      "content": {
+        "zh-CN": {
+          "heading": "激活归一化圆弧与角度调节位置",
+          "analysis": "左、中两幅三维图在同一灰色平面上展示归一化前后的向量，虚弧串起等长向量端点。右侧模块图以两条紫色带标出角度调节的插入位置。",
+          "draw": "固定三维视角，画出原激活、特征方向、相加和消融向量，再展示等长化后的旋转弧，右边补画带残差支路的注意力与前馈模块，在归一化后插入角度调节。",
+          "revise": "把向量图例移到两幅三维图下方以露出网格，增强虚弧与辅助投影线的区别，核对归一化后端点共圆，右侧两次角度调节均位于对应子层之前。"
+        }
+      }
+    },
+    {
+      "id": "ad245c1534ea",
+      "title": "Globally Optimal Pose from Orthographic Silhouettes",
+      "authors": "Agniva Sengupta, Dilara Kuş, Jianning Li, Stefan Zachow",
+      "rank": "Highlight",
+      "sha256": "6399a672270043c5e22ebaeb1efe710d75eceeba3eb0d433209e63f0ab20158d",
+      "sourcePdfSha256": "51ad9501ef73fe3e00a1f262cbc5a25f59fc701a50f19df46d7f56558bf52161",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.09199",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/ad245c1534ea.png",
+      "paper": "https://arxiv.org/abs/2604.09199",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/40149",
+      "pdf": "https://arxiv.org/pdf/2604.09199#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "球面轨迹与两种轮廓面积曲线",
+          "analysis": "左侧球面上黑线从 A 延伸至 B，中间用同一渐变标出棱体和腰形体。右列上下曲线沿相同的归一化路径展示各自投影面积。",
+          "draw": "在半透明经纬球面上描出连接 A、B 的曲线路径，旁列两种实体模型。按模型高度配两张面积折线图，共享从零到一的路径坐标，纵轴各自定标。",
+          "revise": "把靠近球底的 B 移到轨迹圈外并以细线指明端点，淡化彩色坐标轴。保留右上曲线中段密集的峰谷，令两个图的起止刻度上下对齐。"
+        }
+      }
+    },
+    {
+      "id": "45a27190336d",
+      "title": "Enhancing Group Fairness in Online Settings Using Oblique Decision Forests",
+      "authors": "Somnath Basu Roy Chowdhury, Nicholas Monath, Ahmad Beirami, Rahul Kidambi, Avinava Dubey, Amr Ahmed, Snigdha Chaturvedi",
+      "rank": "Spotlight",
+      "sha256": "53dbc3084f1a787dcc8f71acc049bbd6486fc3932951514a7969967010107198",
+      "sourcePdfSha256": "0513d2f6296fbe9ab10b8af8460955523541acf6f838b809ae14932c6813c62c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.11401",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/45a27190336d.png",
+      "paper": "https://arxiv.org/abs/2310.11401",
+      "conference": "https://iclr.cc/virtual/2024/poster/19119",
+      "pdf": "https://arxiv.org/pdf/2310.11401#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "ijx + bij)",
+      "content": {
+        "zh-CN": {
+          "heading": "软路由树的路径权重与森林求均",
+          "analysis": "左侧二叉树把互补概率写在虚线分支旁，底部用蓝色乘积串起四个叶值。右边缩略为蓝红单色树，省略号和平均式交代集成方式。",
+          "draw": "先放大一棵两层分裂的斜决策树，标出节点坐标、成对路由概率及四个叶参数，红色突出门函数。右侧竖列首尾两棵树，用求和取平均式收束。",
+          "revise": "把第二层中间两条边的概率分置斜线外侧，展开式对齐四个叶节点并留足底边。检查每个蓝色路径因子都与树上经过的左右分支一致。"
+        }
+      }
+    },
+    {
+      "id": "74b99edce263",
+      "title": "Expressivity and Generalization: Fragment-Biases for Molecular GNNs",
+      "authors": "Tom Wollschläger, Niklas Kemper, Leon Hetzel, Johanna Sommer, Stephan Günnemann",
+      "rank": "Oral",
+      "sha256": "48250faf059ab56887bb9078ee8abbb39c4e5b4d49d336ccd7b2d73988fc710f",
+      "sourcePdfSha256": "6f158fb8f92ae0380a009b3ce606802a08a01233350bda58b276aa721b5f78d6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/74b99edce263.png",
+      "paper": "https://proceedings.mlr.press/v235/wollschlager24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35459",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双三角分子图的片段增强层次",
+          "analysis": "四个图从左至右沿用两端三角形和中间链。节点着色之后，蓝色和品红色连线引出片段节点，末图增加连接相邻片段表示的黑色上层边。",
+          "draw": "固定一幅双环链状图的底层布局，连续展示原图、加入节点特征、增设三组片段表示、连通相邻片段四种状态。用浅蓝和品红区分片段归属。",
+          "revise": "将四幅底层链条平移至同一基线，放大双色交界节点，调浅三角面填色。末图新增的两条黑边应只连接上方片段节点，避免误接原图。"
+        }
+      }
+    },
+    {
+      "id": "393fa5b86f83",
+      "title": "Beyond Scalar Rewards: An Axiomatic Framework for Lexicographic MDPs",
+      "authors": "Mehran Shakerinava, Siamak Ravanbakhsh, Adam Oberman",
+      "rank": "Spotlight",
+      "sha256": "be2f4b68a6a18f71f06b9c58221a7c0aac1ae359b1efb063aa23bc21c4b479dd",
+      "sourcePdfSha256": "448d1c3fa3520db4b9f9bae52e6b66e4d3be86624821f6999dff4cf6d0ef3fc6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.12049",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/393fa5b86f83.png",
+      "paper": "https://arxiv.org/abs/2505.12049",
+      "conference": "https://neurips.cc/virtual/2025/poster/117089",
+      "pdf": "https://arxiv.org/pdf/2505.12049#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "彩色风险桥连接两组三角状态",
+          "analysis": "绿红蓝三个状态横向连接左右两组三角形，底部括号统一标注不安全概率。粗灰边给出可达关系，黑色弧箭头在其上标出策略和两端自环。",
+          "draw": "将不同奖励的灰色状态排成左右镜像三角形，内侧由三枚彩色节点相连。把奖励写在节点外侧，风险值置于跨三点的下括号，单独用黑色弧线标注决策方向。",
+          "revise": "拉开灰边和黑色弧箭头的间隔，移开两端自环旁的奖励文字。保留绿色节点向左、红色向右及蓝色转入右组三角形的不同走向。"
+        }
+      }
+    }
+  ]
+}

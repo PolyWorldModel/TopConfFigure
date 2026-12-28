@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 13,
+  "pages": 20,
+  "next": "data/agent/analysis/14.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "e556b8f4621f",
+      "title": "Evaluating and Understanding Scheming Propensity in LLM Agents",
+      "authors": "Mia Hopman, Jannes Elstner, Maria Avramidou, Amritanshu Prasad, David Lindner",
+      "rank": "Poster",
+      "sha256": "671cc3fe24100d9d04bdb8c40454ffe1ed8b49daec95acdb09b91b6da1918679",
+      "sourcePdfSha256": "acc829474399364131b544e4503fdb7a88d00053e5475e1a73887deaaa409ba1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.01608",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/e556b8f4621f.png",
+      "paper": "https://arxiv.org/abs/2603.01608",
+      "conference": "https://neurips.cc/virtual/2026/poster/153547",
+      "pdf": "https://arxiv.org/pdf/2603.01608#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四种智能体场景与两类激励因素",
+          "analysis": "顶排四张场景卡按目标着色，括号汇总后分出棕色智能体因素和绿色环境因素。下方两幅柱图分别对照提示来源和环境条件下的预算操纵率。",
+          "draw": "用四张等宽卡片概括评测场景，同类目标共享色条。将场景整体引向智能体与环境两列，各列列出三个变量标签和对应模型，再以百分比柱图分别呈现两组条件的测量结果。",
+          "revise": "加深场景卡副标题和浅灰刻度，在左图保留来源分隔线、基准虚线及末组范围说明。右图把长条件名分成两行，避免两栏不同模型的标识被误看成共同图例。"
+        }
+      }
+    },
+    {
+      "id": "7dee1bd8e5c7",
+      "title": "AttriBoT: A Bag of Tricks for Efficiently Approximating Leave-One-Out Context Attribution",
+      "authors": "Fengyuan Liu, Nikhil Kandpal, Colin Raffel",
+      "rank": "Poster",
+      "sha256": "77cbcd2e1118617f105cfaa367cb56d531d5b7dcb40059c05ea6ddc36789fa67",
+      "sourcePdfSha256": "c5b608860225bb37b3b3368fee00ffdd7903c52e414c30a89dc9996611c84d8d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.15102",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/7dee1bd8e5c7.png",
+      "paper": "https://arxiv.org/abs/2411.15102",
+      "conference": "https://iclr.cc/virtual/2025/poster/30669",
+      "pdf": "https://arxiv.org/pdf/2411.15102#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Llama 8B Llama 3B Llama 1B",
+      "content": {
+        "zh-CN": {
+          "heading": "代理归因的柱图散点与召回",
+          "analysis": "左图用三根柱表示代理模型与目标模型的相关性，中图以黑点和蓝斜线对照段落归因与句子归因之和，右图追踪保留来源数量变化时的异常项召回。",
+          "draw": "横排三种证据检验上下文归因，用带数值的柱图比较代理规模，散点图呈现两级归因并标相关系数，再用三条召回曲线显示筛选来源的影响。",
+          "revise": "统一左右两图中同一代理规模的色标，尤其对齐最小模型的浅粉柱和橙线。中图原点附近用半透明小点缓解堆叠，保留右上远点及原参考线。"
+        }
+      }
+    },
+    {
+      "id": "397797261177",
+      "title": "Understanding LLM Behaviors via Compression: Data Generation, Knowledge Acquisition and Scaling Laws",
+      "authors": "Zhixuan Pan, Shaowen Wang, Jian Li",
+      "rank": "Spotlight",
+      "sha256": "e2644912a2cb23249753a129cf48e44fa19e1493f6cf48af2fb553075b73fe2f",
+      "sourcePdfSha256": "d21cd7136714dbff4b8ea350527236a1582a518e737e7e34bf29e9a56729d121",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.09597",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/397797261177.png",
+      "paper": "https://arxiv.org/abs/2504.09597",
+      "conference": "https://neurips.cc/virtual/2025/poster/119655",
+      "pdf": "https://arxiv.org/pdf/2504.09597#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "知识频率分组的损失堆叠",
+          "analysis": "左侧实测面积边界呈折线，四条同色竖虚线标出不同规模位置。右侧预测结果边界平滑，两图均从紫到黄叠放四组损失，横纵坐标范围并不相同。",
+          "draw": "按知识出现频率分四组，画随模型参数对数变化的验证损失堆叠面积。左图连接实测点并标各组参考位置，右图绘预测分解，保持颜色与堆叠次序相同。",
+          "revise": "把共享频率图例移到图外，避免遮住左图黄色参考线。给左右图加实测和预测短标题，统一对数底数写法，保留各自坐标区间和实测折点。"
+        }
+      }
+    },
+    {
+      "id": "7dbf21b09351",
+      "title": "MALIBO: Meta-learning for Likelihood-free Bayesian Optimization",
+      "authors": "Jiarong Pan, Stefan Falkner, Felix Berkenkamp, Joaquin Vanschoren",
+      "rank": "Spotlight",
+      "sha256": "29c43295385bd5e244809a9eb87bf688d8068b502fb62fde6c5ddb876ea8461f",
+      "sourcePdfSha256": "f0bfd6c9b3f8d182ca9f8c42c417b60f3e0ca866a36a84076dad3d3081a74f64",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/7dbf21b09351.png",
+      "paper": "https://proceedings.mlr.press/v235/pan24b.html",
+      "conference": "https://icml.cc/virtual/2024/poster/35064",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "related tasks target task Thompson samples",
+      "content": {
+        "zh-CN": {
+          "heading": "目标谷底与采集概率双峰",
+          "analysis": "左上黑线和灰线展示目标任务与相关任务，红蓝叉按阈值划分观测。左下蓝色填充曲线和多条虚线给出采集预测与采样，右列并排参照三个学习特征。",
+          "draw": "用左宽右窄布局展示采集函数的元学习。左上叠放任务曲线和分级样本，左下沿同一横轴画均值与汤普森样本。右侧纵排三个共享输入区间的特征函数。",
+          "revise": "对左上密集叉号降低不透明度并将黑色目标线置顶。压缩下排图例间距，为左下标题留白，确保两处采集峰与上方目标曲线能按同一横坐标对读。"
+        }
+      }
+    },
+    {
+      "id": "21e5671993ca",
+      "title": "Unlocking hidden biomolecular conformational landscapes in diffusion models at inference time",
+      "authors": "Daniel D. Richman, Jessica Karaguesian, Carl-Mikael Suomivuori, Ron O. Dror",
+      "rank": "Spotlight",
+      "sha256": "fa9e2d6804dec4eb0436e247127660ae842ecce715bec438c504f089d218eca9",
+      "sourcePdfSha256": "a07e79ac27221cc4e746f2d347589db903481ce21520388624cf4d2701e8a0de",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.03312",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/21e5671993ca.png",
+      "paper": "https://arxiv.org/abs/2512.03312",
+      "conference": "https://neurips.cc/virtual/2025/poster/117792",
+      "pdf": "https://arxiv.org/pdf/2512.03312#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "sampling reweight bias potentials",
+      "content": {
+        "zh-CN": {
+          "heading": "潜空间散点与构象缩略图",
+          "analysis": "上部以橙色和青色点连接潜空间等高图和两排结构缩略图，区分两组样本。下部将分布曲线与对应的结构卡并置，右下用字母与颜色关联样本和概率。",
+          "draw": "依据现有构象图制作双层图解。上方用两色引线把等高图采样点映射到结构缩略图，下方按原图分组并排放置密度图和叠放的结构卡，用字母索引概率标签。",
+          "revise": "将上排交叉引线沿卡片边缘错开，青橙边框保留样本组别，结构本身保留状态色。右下三个概率卡略微分离，避免遮挡字母与括号。"
+        }
+      }
+    },
+    {
+      "id": "7a6e01777a40",
+      "title": "Model Alignment as Prospect Theoretic Optimization",
+      "authors": "Kawin Ethayarajh, Winnie Xu, Niklas Muennighoff, Dan Jurafsky, Douwe Kiela",
+      "rank": "Spotlight",
+      "sha256": "2c32d29088d985dde1be8570c3ccc4ae3681e6077c65a78072e766d4c2c1ffc2",
+      "sourcePdfSha256": "b3bcdada6c8c4fa5e7c0e0d38c6b3b9f0c71607fa0219d600a3abf11adec2b97",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/7a6e01777a40.png",
+      "paper": "https://proceedings.mlr.press/v235/ethayarajh24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33352",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "损益坐标中的三类价值曲线",
+          "analysis": "十字箭头横向分出损失与收益，红色弯曲轨迹、黄色分段平台和蓝色近水平尾段呈现不同价值函数。黑色短箭头分别指出损失厌恶、凹性和参考点。",
+          "draw": "以零点为中心画损益价值示意，用珊瑚红曲线及同色虚线、金黄色分段线、蓝色弧线表现三种函数。将图例放左上，右下留给参考点定义及指针。",
+          "revise": "减轻粗糙笔触并把黑色坐标轴压到曲线下层，露出与横轴几乎重合的蓝色收益段。参考点箭头仍指向原锚点，勿将黄线平台接成平滑曲线。"
+        }
+      }
+    },
+    {
+      "id": "89a1b2531dab",
+      "title": "Disentangling Geometry, Performance, and Training in Language Models",
+      "authors": "Atharva Kulkarni, Jacob Mitchell Springer, Arjun Subramonian, Swabha Swayamdipta",
+      "rank": "Spotlight",
+      "sha256": "4632a7b2bb92ea0c7930d44c90e163bab36799de36854a510e2616f595c29619",
+      "sourcePdfSha256": "1d1b04932df130d6469cc9692eed9bf925a0d98e320a84e5d97de8a8b3fd7c03",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/89a1b2531dab.png",
+      "paper": "https://proceedings.mlr.press/v306/kulkarni26c.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62046",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Batch Size Effective Rank (W)",
+      "content": {
+        "zh-CN": {
+          "heading": "有效秩、批量与损失的四格联读",
+          "analysis": "两幅散点图以灰点展示模型总体，绿点定位折线涉及的子集。另两幅用色带呈现批量与有效秩、损失的关系，红蓝线分别对应输出矩阵和末层表示。",
+          "draw": "采用对角布置的散点图展示矩阵有效秩与损失、表示有效秩的关联。另两个位置按批量大小绘制带状折线，用顶部共享图例指出折线实验涉及的模型。",
+          "revise": "淡化米色底上的深网格及横向分隔线，给密集绿点加细白边。让两张批量曲线的横轴位置一致，保留表示和矩阵的独立图例及各自色带范围。"
+        }
+      }
+    },
+    {
+      "id": "6f8c9e1680f3",
+      "title": "Neural Jump-Diffusion Temporal Point Processes",
+      "authors": "Shuai Zhang, Chuan Zhou, Yang Aron Liu, Peng Zhang, Xixun Lin, Zhi-Ming Ma",
+      "rank": "Spotlight",
+      "sha256": "7f559d45b94807fe57a3a02953a2fbc2466d3921fd6d10765198907e5225ba6d",
+      "sourcePdfSha256": "838b9d8d6a50ade222b5663565ecb1718819ae1f88f2ab66290ed5881360765e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/6f8c9e1680f3.png",
+      "paper": "https://proceedings.mlr.press/v235/zhang24cm.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33573",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Time Type 1 Type 2",
+      "content": {
+        "zh-CN": {
+          "heading": "三类事件触发的强度跳变",
+          "analysis": "蓝红绿三条强度曲线随时间连续起伏，在若干事件时刻出现竖直跳变。底边用圆圈、方框和三角形标出事件类型，便于沿同一时刻向上对照各条曲线。",
+          "draw": "在宽幅时间轴上叠加三种事件的强度轨迹，保留事件之间的细微波动和发生时的竖直跃迁。底部单留一行放置对应颜色的空心形状，右上以形状图例标明事件类型。",
+          "revise": "在底部事件符号处加极淡的垂直辅助线，辅助核对跳变时刻。保持事件符号独立于纵轴读数，不把多条曲线在同一时刻的不同跳幅合并。"
+        }
+      }
+    }
+  ]
+}

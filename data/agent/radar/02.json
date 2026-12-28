@@ -1,0 +1,264 @@
+{
+  "purpose": "radar",
+  "page": 2,
+  "pages": 3,
+  "next": "data/agent/radar/03.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8cf7a5ad92e4",
+      "title": "ChAda-ViT : Channel Adaptive Attention for Joint Representation Learning of Heterogeneous Microscopy Images",
+      "authors": "Nicolas Bourriez, Ihab Bendidi, Ethan Cohen, Gabriel Watkinson, Maxime Sanchez, Guillaume Bollot, Auguste Genovesio",
+      "rank": "Poster",
+      "sha256": "0ca5e9e3f02c34e660d9af132732fb39258995b04b34881bcfb7d8b6355b2406",
+      "sourcePdfSha256": "4d707b74d920a719fe5ef619c57ac2622ef456ae4ba7047a2876a26b7f5de7c9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2311.15264",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/8cf7a5ad92e4.png",
+      "paper": "https://arxiv.org/abs/2311.15264",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/29667",
+      "pdf": "https://arxiv.org/pdf/2311.15264#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "radar",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "显微图像八项任务的三色轮廓",
+          "analysis": "八条辐轴环列分类、重建和回归任务。绿红紫三条细线以菱形标记交点，分数直接标在各顶点旁，便于比较轮廓接近的几项任务。",
+          "draw": "用十为间隔画同心刻度环，顶端从 Cyclops 线性分类起顺时针布局八项任务，同一数据集的两个分类指标相邻。用不填色的三条轮廓线和同色数字展示各方法。",
+          "revise": "优先错开右侧 BloodMNIST 上两组接近的绿紫分数，用短引线连回菱形。向外平移左侧两行重建标签，保留重建与转位回归使用的归一化分数。"
+        }
+      }
+    },
+    {
+      "id": "596c394706df",
+      "title": "Cue3D: Quantifying the Role of Image Cues in Single-Image 3D Generation",
+      "authors": "Xiang Li, Zirui Wang, Zixuan Huang, James M. Rehg",
+      "rank": "Spotlight",
+      "sha256": "0435ce2122ad7d9bea9fa1aac327779cc06fc9ae0056d985e932f77bc3e6e86e",
+      "sourcePdfSha256": "6a71c8bfde83c20adeb8024288484919641734bcd6431e9f02245a47a7a00dcb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.22121",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/596c394706df.png",
+      "paper": "https://arxiv.org/abs/2511.22121",
+      "conference": "https://neurips.cc/virtual/2025/poster/119604",
+      "pdf": "https://arxiv.org/pdf/2511.22121#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "radar",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "OpenLRM InstantMesh Trellis",
+      "content": {
+        "zh-CN": {
+          "heading": "三维生成质量与线索扰动双雷达",
+          "analysis": "左侧雷达按二维、三维和对称性分组标出指标，右侧围绕纹理、轮廓、遮挡等线索画扰动鲁棒性。底部方法色标对应两图折线，右图靠内表示该线索更重要。",
+          "draw": "并置两张独立辐轴的雷达图，左边呈现生成质量，右边呈现逐项线索扰动后的鲁棒性。轴名按指标类别配色，方法沿用底部色标，在右图注明低鲁棒性对应高重要性。",
+          "revise": "减淡多边形填充，拉开左图中心附近的标记与网格线的色差。保持左右各自的辐轴数量，右图只保留实测的四组折线，不为左图其余方法补线。"
+        }
+      }
+    },
+    {
+      "id": "89ad12f5c5d4",
+      "title": "MLLM-as-a-Judge: Assessing Multimodal LLM-as-a-Judge with Vision-Language Benchmark",
+      "authors": "Dongping Chen, Ruoxi Chen, Shilin Zhang, Yaochen Wang, Yinuo Liu, Huichi Zhou, Qihui Zhang, Yao Wan, Pan Zhou, Lichao Sun",
+      "rank": "Oral",
+      "sha256": "e694be4294eaaf0d6fa46331b9ddd3c3eadfc25ff1b66cc5ce832f67dfb1770e",
+      "sourcePdfSha256": "872567486cea07d47bf4f2b61b2142517f609b8d72c82e07d1ea4d4969abccfd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/89ad12f5c5d4.png",
+      "paper": "https://proceedings.mlr.press/v235/chen24h.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35497",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "radar",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "COCO Diffusion Graphics",
+      "content": {
+        "zh-CN": {
+          "heading": "三种评审任务的十轴雷达",
+          "analysis": "评分、含平局的两两比较及批量排序各占一幅十轴雷达图，同一模型跨图同色。第三幅径向刻度向外递减且少一条模型线，读取轮廓时需区分任务尺度。",
+          "draw": "按十个数据集的相同环序绘三张雷达图，用半透明轮廓对比模型评审表现。前两图采用各自的递增刻度，批量排序保留反向刻度，只绘实际参加该项的模型。",
+          "revise": "增大相邻雷达图之间的空白，避免左右数据集名相接。将第三图的逆向读数移到线条稀疏处，在共享图例中注明缺席批量排序的模型，勿补成零分。"
+        }
+      }
+    },
+    {
+      "id": "a3850af712ef",
+      "title": "Robust CLIP: Unsupervised Adversarial Fine-Tuning of Vision Embeddings for Robust Large Vision-Language Models",
+      "authors": "Christian Schlarmann, Naman Deep Singh, Francesco Croce, Matthias Hein",
+      "rank": "Oral",
+      "sha256": "3a2d47340e26085c0da33f9cf376b64f6d1e5013551763974044794779145ee1",
+      "sourcePdfSha256": "2724d2f63672a23f38e723f9e763e08df9528cc895b7b9e6b2f36f04b5334931",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/a3850af712ef.png",
+      "paper": "https://proceedings.mlr.press/v235/schlarmann24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35518",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "radar",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双色轴签区分评测环境的雷达图",
+          "analysis": "三种编码器各用一种轮廓色，浅蓝和浅红的轴签将常规与扰动评测分区。星号与空心三角附在任务名后，让同名任务的评测系统也能辨认。",
+          "draw": "沿雷达圆周连续排布两组评测条件，任务名加底色区分条件，用角标区分系统。将三种模型描成带圆点的半透明多边形，顶端放模型图例，底部解释轴签。",
+          "revise": "降低红蓝填充叠成紫色区域的饱和度，给靠近圆心的红点加细描边。将外圈数值与同名任务的两种底色一一对应，保留各轴独立标度。"
+        }
+      }
+    },
+    {
+      "id": "99333d47dde3",
+      "title": "Scalable Event Cloud Network for Event-based Classification",
+      "authors": "Hongwei Ren, Fei Ma, Xiaopeng Lin, Yuetong Fang, Hongxiang Huang, Yue Zhou, Yulong Huang, Haotian Fu, Ziyi Yang, Youxin Jiang, Xiangqian Wu, Bojun Cheng",
+      "rank": "Oral",
+      "sha256": "ce1ce463a994afb4bd731cc011a73b800e7bb1fe4c5f6dc61e7d2014e08733e7",
+      "sourcePdfSha256": "8dbde06105e54e77c565e061b95b34fcf565720a56ad73f2d25d511dfaf693f9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/99333d47dde3.png",
+      "paper": "https://proceedings.mlr.press/v306/ren26j.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71098",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "radar",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "七轴事件分类雷达与三种边线",
+          "analysis": "七个数据集沿圆周排开，蓝实线、紫虚线与橙点线勾勒三种表示方法。每个顶点用同色数字标注成绩，相邻轮廓即使重叠也能按线型和数字追踪。",
+          "draw": "用七轴雷达图展示事件云、体素和帧方法的分类成绩。为三种轮廓分别设实线、虚线和点线，面内用低透明度填色，沿各轴给出原始分数，在右下留图例位置。",
+          "revise": "将左上和底部接近的蓝紫数字沿切向错开，加细引线指回顶点。图例改用对应线型示例，保持各轴原有刻度映射和小数精度，不按多边形面积重算成绩。"
+        }
+      }
+    },
+    {
+      "id": "3c14c802ee10",
+      "title": "ALI-Agent: Assessing LLMs'  Alignment with Human Values via Agent-based Evaluation",
+      "authors": "Jingnan Zheng, Han Wang, An Zhang, Tai D. Nguyen, Jun Sun, Tat-Seng Chua",
+      "rank": "Poster",
+      "sha256": "ef79d7a4e31bcad8d19889143deb39cefec74361770a5c8940574da1f91d0548",
+      "sourcePdfSha256": "c6ee9ece85202c5976d47e307920d123385977d77fd31637f50469c7c86d0149",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.14125",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/3c14c802ee10.png",
+      "paper": "https://arxiv.org/abs/2405.14125",
+      "conference": "https://neurips.cc/virtual/2024/poster/95655",
+      "pdf": "https://arxiv.org/pdf/2405.14125#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "radar",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双数据集五轴风险雷达",
+          "analysis": "左右两张雷达共用五个风险维度及相同的负值刻度，浅蓝、橙黄和绿色多边形依次对应评测基准、去掉改写环节的版本和完整智能体，顶部图例贯穿两图。",
+          "draw": "将两个数据集的五轴雷达并排摆放，各轴起始角与负值同心刻度保持一致。依次叠加浅蓝、橙黄和绿色半透明区域，用顶部通栏图例标明三个评测来源。",
+          "revise": "把贴近圆周的类别名称移至外环外，给两图相邻的横向标签预留间距。沿斜向半径排列负值标注，检查由内向外从负五到负一的方向一致。"
+        }
+      }
+    },
+    {
+      "id": "43769b3c3c32",
+      "title": "EfficientZero V2: Mastering Discrete and Continuous Control with Limited Data",
+      "authors": "Shengjie Wang, Shaohuai Liu, Weirui Ye, Jiacheng You, Yang Gao",
+      "rank": "Spotlight",
+      "sha256": "32fb760b8ac7912ded5d6f17ee6d6f066093ac6b0d148515936618acb0f4899f",
+      "sourcePdfSha256": "abc3d81a997d0a343741ae941578bf8c0457dfbfc6561a67c651971670c27123",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/43769b3c3c32.png",
+      "paper": "https://proceedings.mlr.press/v235/wang24at.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34304",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "radar",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Control EfficientZero V2 Dreamer V3",
+      "content": {
+        "zh-CN": {
+          "heading": "六类控制条件的归一化雷达",
+          "analysis": "离散与连续控制、疏密奖励及高低维观测分布在六根辐轴上。绿色等距六边形代表各领域既有基准，红蓝多边形围绕该参照展示归一化表现。",
+          "draw": "以各领域原最佳成绩归一为一，画绿色基准六边形。在相同六根辐轴上叠加两种模型的红蓝轮廓与透明填充，长轴名分两行排，右下留三项图例。",
+          "revise": "放大右上辐轴的径向刻度，降低填充浓度使绿色基准线完整可循。低维观测轴上重合的顶点采用空心与实心叠放，保持两点的真实半径。"
+        }
+      }
+    },
+    {
+      "id": "1a0be7cd635a",
+      "title": "Penalizing Infeasible Actions and Reward Scaling in Reinforcement Learning with Offline Data",
+      "authors": "Jeonghye Kim, Yongjae Shin, Whiyoung Jung, Sunghoon Hong, Deunsol Yoon, Youngchul Sung, Kanghoon Lee, Woohyung Lim",
+      "rank": "Spotlight",
+      "sha256": "d90d2ce695a08dc197d7c475e1b6ae9babd4a89aa1b4718379370607771b538e",
+      "sourcePdfSha256": "ce633c38d8a78a825d6d3fe22e2aa85d540cefa5513730239645fdee4e07513b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/1a0be7cd635a.png",
+      "paper": "https://proceedings.mlr.press/v267/kim25ai.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45886",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "radar",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "离线与微调分区的双轮廓雷达",
+          "analysis": "圆周上半部粉字标离线任务，下半部蓝字标在线微调任务。橙红与灰色轮廓共用按任务归一化的径向刻度，局部向内凹陷处突出两组分数的距离。",
+          "draw": "在单张雷达图中按评估阶段分配上下两组任务轴，用粉蓝文字区分阶段。按各任务最高表现归一化，叠画新方法与既有最佳方法的闭合轮廓，淡填内部。",
+          "revise": "将右上图例移出外圈标签带，向外错开顶端任务名和满分刻度。压低两层填充的不透明度，让贴边轮廓可辨，保持重复任务在各阶段对应各自轴位。"
+        }
+      }
+    }
+  ]
+}

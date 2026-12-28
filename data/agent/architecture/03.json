@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 3,
+  "pages": 20,
+  "next": "data/agent/architecture/04.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "7c6169652d50",
+      "title": "Learning dynamics in linear recurrent neural networks",
+      "authors": "Alexandra Maria Proca, Clémentine Carla Juliette Dominé, Murray Shanahan, Pedro A. M. Mediano",
+      "rank": "Oral",
+      "sha256": "ba587ea124ad69886c7d49c61e97d06d162c474792abed0e35f719dc457cd9ea",
+      "sourcePdfSha256": "3d146fe63cb060af168030d1c69d660db1d0890886ff5b602d6b1ea195deb96e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/7c6169652d50.png",
+      "paper": "https://proceedings.mlr.press/v267/proca25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45649",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "循环状态链与时变奇异值对应",
+          "analysis": "横排隐状态通过省略号跨过中间时刻，输入从下方注入，终端向上接损失。红色把当前输入、目标与下方相关矩阵分解中的时变项联系起来。",
+          "draw": "将线性循环网络按时间轴展开，保留首段、任意时刻和末端，在三类边旁分别写输入、递归及输出权重。下方居中列出相关矩阵的求和与奇异值分解。",
+          "revise": "统一状态框尺寸并拉开省略号两侧的断箭头，给末端损失留足顶部空间。核对输入时刻与下一隐状态的下标差，红色仅沿用在原先强调的变量上。"
+        }
+      }
+    },
+    {
+      "id": "05626d9bfe36",
+      "title": "Associative Transformer",
+      "authors": "Yuwei Sun, Hideya Ochiai, Zhirong Wu, Stephen Lin, Ryota Kanai",
+      "rank": "Poster",
+      "sha256": "07c01efc1f1dc47a6045a6d2c07af914df64e12cc153f1e6333b26a8c1a4fa0e",
+      "sourcePdfSha256": "e46dcddc139c139c61cac10fd11456975ccf04888db7973d0746f4aae75aa30d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2309.12862",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/05626d9bfe36.png",
+      "paper": "https://arxiv.org/abs/2309.12862",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/35076",
+      "pdf": "https://arxiv.org/pdf/2309.12862#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "attention Explicit Bottleneck",
+      "content": {
+        "zh-CN": {
+          "heading": "显式记忆瓶颈与联想模块展开",
+          "analysis": "左图将不同色相的图块压成一列，分路进入交叉注意力和显式记忆，再由联想网络重建。右图以绿色轮廓标出全局工作区在残差模块中的位置。",
+          "draw": "用色相区分图像、明度区分图块，绘出压平、稀疏瓶颈、记忆更新和联想重建。右侧缩画带两条残差的完整模块，下方以橙绿小条对照两种架构的层数。",
+          "revise": "将注意力热图下移，避免与回流折线重叠。沿三条输入线分别标清查询、键和值，核对底部直连路径绕过显式记忆进入联想网络。"
+        }
+      }
+    },
+    {
+      "id": "974a40fd454f",
+      "title": "Cell ontology guided transcriptome foundation model",
+      "authors": "Xinyu Yuan, Zhihao Zhan, Zuobai Zhang, Manqi Zhou, Jianan Zhao, Boyu Han, Yue Li, Jian Tang",
+      "rank": "Spotlight",
+      "sha256": "5f12b98787d6f1afb98aa814d481f44fb7d7ed01c9b6c9a7cb531b1968c634be",
+      "sourcePdfSha256": "ab6611c2fb3e29911d23f097a393f92656c31f910bf4e4817168e05cb83f30ee",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.12373",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/974a40fd454f.png",
+      "paper": "https://arxiv.org/abs/2408.12373",
+      "conference": "https://neurips.cc/virtual/2024/poster/94537",
+      "pdf": "https://arxiv.org/pdf/2408.12373#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Cells Cell Type Gene",
+      "content": {
+        "zh-CN": {
+          "heading": "本体与细胞表征的双层对齐图",
+          "analysis": "左侧以分类图和带斜纹的矩阵介绍两类输入，中部两层斜面用星形和圆点区分表示。右侧矩阵以紫框突出对应行，下方六张卡片概览应用任务。",
+          "draw": "用左右两块小图容纳类别层次和数据示意，中间将两种表征空间画成悬叠平面。借垂直虚线对应同色星标，右方以局部描边并置关系矩阵，底栏分组呈现任务。",
+          "revise": "让红色距离标注沿虚线外侧排开，避开黄色弧线和圆点。右上蓝色与右下灰色矩阵保持首行描边，放宽底部卡片文字与小图间的留白。"
+        }
+      }
+    },
+    {
+      "id": "db1767227195",
+      "title": "Graph Metanetworks for Processing Diverse Neural Architectures",
+      "authors": "Derek Lim, Haggai Maron, Marc T. Law, Jonathan Lorraine, James Lucas",
+      "rank": "Spotlight",
+      "sha256": "361a7612e1ed4a0d481acbedf1f36cc09f8421a724c1e40441208ee51ea82553",
+      "sourcePdfSha256": "bde36c9e74801b9757024c7be036fa8c365f24927c8f8eb5044aeb2791a3781a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2312.04501",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/db1767227195.png",
+      "paper": "https://arxiv.org/abs/2312.04501",
+      "conference": "https://iclr.cc/virtual/2024/poster/18054",
+      "pdf": "https://arxiv.org/pdf/2312.04501#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "从网络层栈到参数图的元网络",
+          "analysis": "左栏自下而上列线性层、激活和归一化。中央将网络展开为有向参数图，橙色附加节点在上，虚线偏置节点在下。右栏缩略图夹着图神经网络，展示边属性变化。",
+          "draw": "把三栏宽度分配为窄、宽、窄。沿用层栈配色，将中间的神经元按层排成列，连边代表参数，额外画归一化与偏置节点。右侧上下复用同一拓扑，用边粗表现处理结果。",
+          "revise": "在中央图放大箭头尖与节点边界的间隙，淡化交叉边中段，让顶端橙色节点和底部偏置节点各自的去向可追踪。右栏保持上下节点坐标一致，仅调整已有边的视觉权重。"
+        }
+      }
+    },
+    {
+      "id": "9f362c453f79",
+      "title": "Population Transformer: Learning Population-level Representations of Neural Activity",
+      "authors": "Geeling Chau, Christopher Wang, Sabera Talukder, Vighnesh Subramaniam, Saraswati Soedarmadji, Yisong Yue, Boris Katz, and Andrei Barbu",
+      "rank": "Oral",
+      "sha256": "bd0c98c7c3a15e7a703b8eeb0481e5f8e5ac90096906f342bde53dbbc0b4e317",
+      "sourcePdfSha256": "a70a61de3a34eaf3856a55096ca57a55f1f9c1ad16c0e4e08e2509694041e8c9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.03044",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/9f362c453f79.png",
+      "paper": "https://arxiv.org/abs/2406.03044",
+      "conference": "https://iclr.cc/virtual/2025/oral/31885",
+      "pdf": "https://arxiv.org/pdf/2406.03044#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "多电极时间编码与两级判别",
+          "analysis": "左栏自下而上把电压波形转为时频块，经红虚框内的冻结编码器提取时间嵌入，再加三维位置。右栏以两组脑图配词元序列，分别展示整体与单通道判别。",
+          "draw": "用左侧通栏展开两条代表性电极信号，从频谱分块、时间编码到位置相加，再汇入群体编码器。右上用双色词元组表示两个时刻，右下用绿色突出替换通道与来源电极。",
+          "revise": "加宽左右虚框之间的间隔，给右下绿色词元的斜引线留白，确认它落在另一时刻的绿色电极上，右上蓝色分类词元仅承担整体判别。"
+        }
+      }
+    },
+    {
+      "id": "bb6b08f3280c",
+      "title": "Pinet: Optimizing hard-constrained neural networks with orthogonal projection layers",
+      "authors": "Panagiotis D. Grontas and Antonio Terpin and Efe C. Balta and Raffaello D'Andrea and John Lygeros",
+      "rank": "Oral",
+      "sha256": "7d98ff2b16059dc3c74272257c38ad9b8c6d5e6d25c76bb88c6db94a881c878b",
+      "sourcePdfSha256": "307e1fb800607a61eb1f2e77805c3325beaf5fa83e6cf18f10af6d90326310ae",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2508.10480",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/bb6b08f3280c.png",
+      "paper": "https://arxiv.org/abs/2508.10480",
+      "conference": "https://iclr.cc/virtual/2026/oral/10010691",
+      "pdf": "https://arxiv.org/pdf/2508.10480#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Backbone network Projection layer Backprop",
+      "content": {
+        "zh-CN": {
+          "heading": "骨干网络到可行域的正交投影",
+          "analysis": "浅蓝、粉灰、浅橙底区分网络、投影和优化。蓝虚线汇向域外输出，橙箭头进入红色多面体，最右以等高线展示损失，顶端黑箭头标反传。",
+          "draw": "横排全连接网络、带坐标轴的可行多面体和损失等高线，在中格以颜色区分投影前后两点，右格沿用橙点，跨栏上缘画反向梯度箭头。",
+          "revise": "将反传标记上移留出独立通道，细化多面体背侧红虚线。拉开投影箭尖、橙点与变量名的距离，确保两图中的输出点仍同色。"
+        }
+      }
+    },
+    {
+      "id": "8d0a7ed0073f",
+      "title": "Consistent Geometric Deep Learning via Hilbert Bundles and Cellular Sheaves",
+      "authors": "Kartik Tandon, Julian Gould, Tanishq Bhatia, Francesca Dominici, Alejandro Ribeiro, Claudio Battiloro",
+      "rank": "Spotlight",
+      "sha256": "12cb9f47e4b9c7349bf3aa0228c71fe1f4c9f63933adc9fc4237c5168380b403",
+      "sourcePdfSha256": "657d783037625fe6c2ed1942ef77eaecf3dc7eca7b274c586736dcf57f8be84a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.06395",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/8d0a7ed0073f.png",
+      "paper": "https://arxiv.org/abs/2605.06395",
+      "conference": "https://neurips.cc/virtual/2026/poster/153249",
+      "pdf": "https://arxiv.org/pdf/2605.06395#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "从连续流形到离散层网络",
+          "analysis": "上排两次采样将带函数信号的曲面变为图，再将节点信号化为数值向量。下排两条滤波与非线性交替的网络由向左金箭头关联，标明收敛方向。",
+          "draw": "横向串联希尔伯特丛、希尔伯特胞腔层和网络层，采样步骤放入灰框，弯箭头引出各自的拉普拉斯算子。两端下接网络结构，底部反向标极限关系。",
+          "revise": "清理大黑框周围的浅灰矩形细边，给中右两框之间的算子名称增加横向间隔。保留底部极限符号下标及从离散网络指向连续网络的金箭头。"
+        }
+      }
+    },
+    {
+      "id": "4ebbfb06ef83",
+      "title": "DeTikZify: Synthesizing Graphics Programs for Scientific Figures and Sketches with TikZ",
+      "authors": "Jonas Belouadi, Simone Paolo Ponzetto, Steffen Eger",
+      "rank": "Spotlight",
+      "sha256": "ff4769ad43ad0f01e734312d3364446bd01a3086413aa30003672333deb8846e",
+      "sourcePdfSha256": "a342217524b16e7392c1d35fb87f7f27779980caa07b46d74f97fd44aa035209",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.15306",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/4ebbfb06ef83.png",
+      "paper": "https://arxiv.org/abs/2405.15306",
+      "conference": "https://neurips.cc/virtual/2024/poster/94474",
+      "pdf": "https://arxiv.org/pdf/2405.15306#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "DeTikZify LATEX Engine SigLIP",
+      "content": {
+        "zh-CN": {
+          "heading": "草图到编译图的奖励反馈环",
+          "analysis": "左右对应三组草图或图像与排版结果。中央灰框从下往上串联视觉编码、线性层和语言模型，右侧编译引擎经底部回线送回奖励。",
+          "draw": "按原理图、分区圆图和状态图三行配对输入输出。中间从视觉编码器向上搭建生成网络，顶端接到叠放代码页的编译器，底部留奖励反馈线路。",
+          "revise": "拉开三路输入的汇合弯线，给视觉编码器下方反馈箭头独立留白。保留冰块和火焰的层级归属，左右同一示例的缩略图中心线对齐。"
+        }
+      }
+    }
+  ]
+}

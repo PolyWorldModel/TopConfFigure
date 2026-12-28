@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 4,
+  "pages": 19,
+  "next": "data/agent/inference/05.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "2fdcac7f98ee",
+      "title": "MorphSeek: Fine-grained Latent Representation-Level Policy Optimization for Deformable Image Registration",
+      "authors": "Runxun Zhang and Yizhou Liu and Li Dongrui and Bo XU and Jingwei Wei",
+      "rank": "Highlight",
+      "sha256": "f36196fb39c5c8b3d1c210865b59e83ab0352c8ede932d4b34b588a3e16e11a2",
+      "sourcePdfSha256": "68ba50ab80f60f95dd4fe4c916004595cce669663042f8416585631bb734b8e5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.17392",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/2fdcac7f98ee.png",
+      "paper": "https://arxiv.org/abs/2511.17392",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/37934",
+      "pdf": "https://arxiv.org/pdf/2511.17392#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Skip Connected Gaussian Heads Sample",
+      "content": {
+        "zh-CN": {
+          "heading": "配准网络从高斯采样到组内择优",
+          "analysis": "上排左侧改造编码器并保留跳接，右侧预热时以均值解码。下排粉色块标出状态、候选动作和奖励，奖杯标出送往下一步的组内最优项。",
+          "draw": "按上二下一分区画配准训练流程。黄色网络旁分列高斯双头和采样曲线，预热框下接三项蓝色损失，微调区展开多路候选并汇入橙色优选节点。",
+          "revise": "放宽微调区的粉色动作列，让对数概率与采样下标各占独立位置。将奖杯居中对准橙框，保留预热使用均值、微调多次采样的符号差别。"
+        }
+      }
+    },
+    {
+      "id": "05f73c956157",
+      "title": "In-Context Pretraining: Language Modeling Beyond Document Boundaries",
+      "authors": "Weijia Shi and Sewon Min and Maria Lomeli and Chunting Zhou and Margaret Li and Gergely Szilvasy and Rich James and Xi Victoria Lin and Noah A. Smith and Luke Zettlemoyer and Scott Yih and Mike Lewis",
+      "rank": "Spotlight",
+      "sha256": "5f1620c3b4bdd1c3b5b985c4c9a0f998c09fdb0319f92998e3c2dc89be8310a7",
+      "sourcePdfSha256": "f03ba11a8c64dd474e71f67da5918fbf3c312a41066e7b4bb6682f3781ba48f6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.10638",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/05f73c956157.png",
+      "paper": "https://arxiv.org/abs/2310.10638",
+      "conference": "https://iclr.cc/virtual/2024/poster/18861",
+      "pdf": "https://arxiv.org/pdf/2310.10638#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "关联文档与随机上下文的续写对照",
+          "analysis": "左侧用粉、绿文档组区分世界杯和巴黎主题。右侧上下两行保持待续写段及输出一致，前文分别配同主题和异主题材料，橙弧线标出可利用的依据。",
+          "draw": "左边画按主题分色的文档池，右边画两套等宽语言模型。固定右段文本和预测短语，仅替换左段前文，用橙色弧线从相关金额连到输出。",
+          "revise": "把上方跨文档弧线抬至模型框上沿，避开回形针和标题。让两行输入拼接点垂直对齐，下排绿色前文保留空白上方，勿补画引用线。"
+        }
+      }
+    },
+    {
+      "id": "326275d572a8",
+      "title": "Efficient Stitchable Task Adaptation",
+      "authors": "Haoyu He, Zizheng Pan, Jing Liu, Jianfei Cai, Bohan Zhuang",
+      "rank": "Poster",
+      "sha256": "1eb10b55c5b8d4b51dea69f383402a46e33bb5e7c13b4e50f08fdf6ffe117e03",
+      "sourcePdfSha256": "1055fc08c02120229cb01137b2de68502d8144325b97cb6aacc8402e989f434b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2311.17352",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/326275d572a8.png",
+      "paper": "https://arxiv.org/abs/2311.17352",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31736",
+      "pdf": "https://arxiv.org/pdf/2311.17352#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Stitching Layer Small",
+      "content": {
+        "zh-CN": {
+          "heading": "跨层拼接与候选子网循环采样",
+          "analysis": "左栏蓝线从小网络跨到大网络，紫块表示拼接层。中栏用火焰和雪花区分可训练与冻结部件，右栏虚框容纳候选路径，外侧弧箭串联采样与移动平均。",
+          "draw": "先以双排网络画一条跨规模的蓝色路径，再展开低秩适配、偏置项及冻结的原模块。将不同拼接路径收进右侧虚线集合，旁画评分与采样循环。",
+          "revise": "缩小中段火焰与雪花，分别贴近所属模块角落，避免盖住层名。拉开右侧上下回弧与候选集边线，保持蓝色路径从小网络前层进入大网络后层。"
+        }
+      }
+    },
+    {
+      "id": "6d0548ca9c30",
+      "title": "Efficiently Assemble Normalization Layers and Regularization for Federated Domain Generalization",
+      "authors": "Khiem Le, Long Ho, Cuong Do, Danh Le-Phuoc, Kok-Seng Wong",
+      "rank": "Poster",
+      "sha256": "8f8d2fb8fea3e8233e3f182318fb8cc71d1e733ce35933b9f7145368220d6e79",
+      "sourcePdfSha256": "74a3bd11c3750476fee424db48dedc5dfc1060056ee1191d7aed6437802194e4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.15605",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/6d0548ca9c30.png",
+      "paper": "https://arxiv.org/abs/2403.15605",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/30637",
+      "pdf": "https://arxiv.org/pdf/2403.15605#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "多域客户端归一化与联邦通信",
+          "analysis": "底部三组配色代表不同客户端，锁形数据桶留在本地，灰色 BN 与彩色 IN 并行。黑虚线连接各端与中央服务器，红虚线独立指向未见域测试集。",
+          "draw": "按客户端横向重复双分支归一化模块，画出本地分类头和全局头各自的损失路径。服务器置于右上，双向虚线跨域通信，图例注明 BN 仅本地更新。",
+          "revise": "收紧左上图例下的空白，让三条黑虚线分层接入服务器边框。红色实线正则项和红虚线测试路径拉开线型差异，锁标记与本地数据桶保持成组。"
+        }
+      }
+    },
+    {
+      "id": "e5d22d66f781",
+      "title": "Fast-WAM: Do World Action Models Need Test-time Future Imagination?",
+      "authors": "Tianyuan Yuan, Zibin Dong, Yicheng Liu, Hang Zhao",
+      "rank": "Spotlight",
+      "sha256": "dcf34685aa0fdd559d341ee1204f10471f186006d13b91641b0a282b88a916db",
+      "sourcePdfSha256": "4eea24883dcc4d8a5c0f760870f501baabb07db4eb65e5fd6c3b4b500601be8d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.16666",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/e5d22d66f781.png",
+      "paper": "https://arxiv.org/abs/2603.16666",
+      "conference": "https://neurips.cc/virtual/2026/poster/149922",
+      "pdf": "https://arxiv.org/pdf/2603.16666#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Training Inference Noise",
+      "content": {
+        "zh-CN": {
+          "heading": "世界动作模型训练与推理三列图",
+          "analysis": "三列对照联合去噪、先视频后动作及直接预测动作。上排显示训练时各模块的可见范围，下排用斜纹表示纯噪声，右端单次前向仅从当前帧向动作模块传递缓存。",
+          "draw": "搭建两行三列框图，以蓝黄方块分别编码视频帧和动作，描边、浅填充与斜纹按阶段区分状态。训练画虚线可见域，推理在两种分步方案之间标出缓存传递箭头。",
+          "revise": "拉开中列和右列相邻的可见域虚线，训练与推理图例分开对齐。放大浅色噪声斜纹，保持右下视频模块上方留空，核对缓存箭头均从视频指向动作。"
+        }
+      }
+    },
+    {
+      "id": "610b9893d776",
+      "title": "Generative Retrieval Meets Multi-Graded Relevance",
+      "authors": "Yubao Tang, Ruqing Zhang, Jiafeng Guo, Maarten de Rijke, Wei Chen, Xueqi Cheng",
+      "rank": "Spotlight",
+      "sha256": "dba1110101f11224019f9a1f0824351caefd1ef8dc08f3451864aa975aec88f2",
+      "sourcePdfSha256": "da38ba8d048c426716f65294f52fc1daca393f07ec2f84bef367eb5ab75ec072",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.18409",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/610b9893d776.png",
+      "paper": "https://arxiv.org/abs/2409.18409",
+      "conference": "https://neurips.cc/virtual/2024/poster/96782",
+      "pdf": "https://arxiv.org/pdf/2409.18409#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Docid push pull",
+      "content": {
+        "zh-CN": {
+          "heading": "分级文档与查询星点的推拉",
+          "analysis": "左侧编解码器分别处理查询与文档编号，经过线性层和平均池化。右侧橙星位于同心区域中央，分级蓝点沿箭头向内聚拢，红色负例沿水平轴向外分离。",
+          "draw": "用橙蓝两路描绘查询和文档编号的序列编码、变换与池化，再以弧箭头引出分级对比空间。以星形查询为中心，按相关等级安排三层蓝点和向外推开的红点。",
+          "revise": "增大顶端池化汇合标记与双箭头的间距，降低同心区域灰色填充。让中心橙星盖住交叠线段，逐级比对蓝点深浅，保留红箭头朝外的方向。"
+        }
+      }
+    },
+    {
+      "id": "66339075941c",
+      "title": "MMAudio: Taming Multimodal Joint Training for High-Quality Video-to-Audio Synthesis",
+      "authors": "Ho Kei Cheng, Masato Ishii, Akio Hayakawa, Takashi Shibuya, Alexander Schwing, Yuki Mitsufuji",
+      "rank": "Poster",
+      "sha256": "e85b6825caf1b5d84bccb84fb642e6be87ce288125ae165b3d3451836b170e7b",
+      "sourcePdfSha256": "9e791b04b1307332f9d5060226191e40269a0cdda33a1ea777f04182c88d4a11",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.15322",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/66339075941c.png",
+      "paper": "https://arxiv.org/abs/2412.15322",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33479",
+      "pdf": "https://arxiv.org/pdf/2412.15322#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "punctuated by",
+      "content": {
+        "zh-CN": {
+          "heading": "双源联合训练与音频生成",
+          "analysis": "浅蓝上半区把音视频含可选文本的数据与音文数据汇入中央模型。下半虚框以内，视频和文字条件从左进入，右侧波形输出与输入之间用点线强调语义和时间对齐。",
+          "draw": "让圆角模型条横跨训练与推理分界，上方用括形连线汇合两种带波形的数据来源。下方将视频与文本条件引到模型，再弯向右侧音频波形，以点线标出跨模态对齐关系。",
+          "revise": "将中央模型条与虚框接缝处理干净，让上下箭头的尖端分开。下方点线两端分别落在条件与输出中心下方，保留训练端视频字幕可选的括号。"
+        }
+      }
+    },
+    {
+      "id": "c78594d29efc",
+      "title": "SDXL: Improving Latent Diffusion Models for High-Resolution Image Synthesis",
+      "authors": "Dustin Podell, Zion English, Kyle Lacey, Andreas Blattmann, Tim Dockhorn, Jonas Müller, Joe Penna, Robin Rombach",
+      "rank": "Spotlight",
+      "sha256": "36abd5fbe36c9407d616a64e4182beacd43f482d2d95471eec7486409a4c8251",
+      "sourcePdfSha256": "f832961455a94254d4bb8619073d09550bb0de39e6b7837eb26421c35c7bfc62",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2307.01952",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/c78594d29efc.png",
+      "paper": "https://arxiv.org/abs/2307.01952",
+      "conference": "https://iclr.cc/virtual/2024/poster/18250",
+      "pdf": "https://arxiv.org/pdf/2307.01952#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "胜率柱图与双阶段潜变量细化",
+          "analysis": "左侧四根彩柱顶端直接列出偏好胜率，右侧蓝绿模块依次生成和细化潜变量。底部提示词连入两个阶段，粉色解码器将末端潜变量转成大尺寸图像。",
+          "draw": "左半画四种生成设置的用户偏好柱图，突出基础版与加细化器的两根柱。右半从噪声开始展开基础模型、细化器和解码器，标注中间与最终分辨率，提示词分送两级。",
+          "revise": "给最高红柱上方数值增加留白，扩大右图各潜变量中的尺寸文字。分开两个回环与下方提示词分支，复核细化前后尺寸不变，分辨率变化只在解码之后。"
+        }
+      }
+    }
+  ]
+}

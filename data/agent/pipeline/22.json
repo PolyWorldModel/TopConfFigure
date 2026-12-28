@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 22,
+  "pages": 26,
+  "next": "data/agent/pipeline/23.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "742714e7f9d9",
+      "title": "Transformers as Measure-Theoretic Associative Memory: A Statistical Perspective and Minimax Optimality",
+      "authors": "Ryotaro Kawata, Taiji Suzuki",
+      "rank": "Poster",
+      "sha256": "d5af1747518d9b354db8c4507951fa8550360db1512c0939645d7aa99372e4ad",
+      "sourcePdfSha256": "ab2f896e76009af06bf769b92a2feb4fb3b16869bb5ea508411db4eff115e5ca",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.01863",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/742714e7f9d9.png",
+      "paper": "https://arxiv.org/abs/2602.01863",
+      "conference": "https://iclr.cc/virtual/2026/poster/10011756",
+      "pdf": "https://arxiv.org/pdf/2602.01863#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "recall Mixture Evaluate",
+      "content": {
+        "zh-CN": {
+          "heading": "从混合测度召回指定分量",
+          "analysis": "三个黑白圆角框横向展开。分量符号在框顶保持原位，召回后第三项边框加粗，前两项变虚，读者可一路追踪被选中的测度如何参与预测。",
+          "draw": "把混合测度与查询写在左框，中央用映射式说明索引选择，右框列出求值式。沿三框上缘重复同组三个分量，以实虚边框区分入选和落选项。",
+          "revise": "给召回与预测两条短箭头留足标注宽度。将三排分量卡片按同一基线排齐，放大星号和嵌套下标，检查右框保留的粗边与中央所选索引一致。"
+        }
+      }
+    },
+    {
+      "id": "2d807aa439ad",
+      "title": "TLLC: Transfer Learning-based Label Completion for Crowdsourcing",
+      "authors": "Wenjun Zhang, Liangxiao Jiang, Chaoqun Li",
+      "rank": "Spotlight",
+      "sha256": "418e6a51a0171f9aceb7316b64eff4688c399658c89c3ae22fd943da29f360b4",
+      "sourcePdfSha256": "bc7e741996f87c7ecd5f427031f93dba983bd8e4c24da0367d8c0113ab4cad30",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/2d807aa439ad.png",
+      "paper": "https://proceedings.mlr.press/v267/zhang25ah.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46098",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Original crowdsourced data",
+      "content": {
+        "zh-CN": {
+          "heading": "众包标签补全的双域分流",
+          "analysis": "原始众包数据先沿竖线分成源域和目标域。上支预训练后回到中线，下支绕过预训练进入迁移环节，之后按圈号追踪嵌入学习和标签补全。",
+          "draw": "用直角连线画一条先分后合的众包学习流程。上方源域输入预训练网络，下方目标域接入迁移箭头，右侧接新嵌入和补全数据，沿线标五个动作及序号。",
+          "revise": "拉开预训练框右边缘与目标域折线之间的距离，给汇合处加实心接点。将动作和圈号分别对齐到对应箭头上下，避免目标域看似也流入预训练框。"
+        }
+      }
+    },
+    {
+      "id": "d70e7880d5b9",
+      "title": "Universal Model Routing for Efficient LLM Inference",
+      "authors": "Wittawat Jitkrittum, Harikrishna Narasimhan, Ankit Singh Rawat, Jeevesh Juneja, Congchao Wang, Zifeng Wang, Alec Go, Chen-Yu Lee, Pradeep Shenoy, Rina Panigrahy, Aditya Krishna Menon, Sanjiv Kumar",
+      "rank": "Poster",
+      "sha256": "9ef6b26e784ebed8e0ec19dec3ec98eae91facb8c4477d2328b183f931c316aa",
+      "sourcePdfSha256": "b494be75ac18b13ae320a9c97c28f931e43d2f3687bfed40abceff1d36a7dc7f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.08773",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/d70e7880d5b9.png",
+      "paper": "https://arxiv.org/abs/2502.08773",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007775",
+      "pdf": "https://arxiv.org/pdf/2502.08773#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Prompt Embedder Per-cluster errors",
+      "content": {
+        "zh-CN": {
+          "heading": "双路簇向量与代价加权路由",
+          "analysis": "上路将提示编码为簇归属，下路给出模型分簇误差。蓝红绿三列由质心符号对齐，两路点积后叠加紫色成本项，再经菱形最小值节点选出模型。",
+          "draw": "上下两行分别放提示嵌入和候选模型嵌入，在对应列重复彩色簇心图标。让归属向量与误差矩阵汇入点积，右边按模型逐行加上代价，再向下输出路由结果。",
+          "revise": "把浅色验证样本叉号加深，保留训练样本圆点。误差分数与成本向量按同一模型行高排版，核算示例中加入成本后的最小项与末端网络图标是否一致。"
+        }
+      }
+    },
+    {
+      "id": "d844937d5c7e",
+      "title": "Unleashing LLMs in Bayesian Optimization: Preference-Guided Framework for Scientific Discovery",
+      "authors": "Xinzhe Yuan, Zhuo Chen, Jianshu Zhang, Huan Xiong, Nanyang Ye, Yuqiang Li, Qinying Gu",
+      "rank": "Poster",
+      "sha256": "9fa0e72133c4f0a1b8c71511a25792ad9077b0ec99c43f50e08f7acd0d4981cf",
+      "sourcePdfSha256": "3b2724109febebac6ee02db4a50656faeea6d63346c1ccb60b9403b1654e27be",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.17976",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/d844937d5c7e.png",
+      "paper": "https://arxiv.org/abs/2605.17976",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010010",
+      "pdf": "https://arxiv.org/pdf/2605.17976#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Prior Knowledge LLM reasoning Mean",
+      "content": {
+        "zh-CN": {
+          "heading": "区域偏好引导的贝叶斯优化环",
+          "analysis": "左栏从先验知识云团下行到初始实验表。右侧四格将代理模型、区域偏好、局部均值调整和采集实验围成一圈，曲线中的红点让调整前后的观测位置可比。",
+          "draw": "把语义热启动单列在左，用初始实验箭头接入右侧四格循环。用橙色等高图框选偏好区域，在代理曲线图叠画调整后的绿色均值与色带，再连接采集和观测。",
+          "revise": "提高中央循环箭头与浅底的反差，缩小其对四格边角的遮挡。将两张代理曲线的横轴对齐，保留红色采样点位置，并让局部偏移箭头落在阴影区内。"
+        }
+      }
+    },
+    {
+      "id": "da90175aa374",
+      "title": "ViTSP: A Vision Language Models Guided Framework for Solving Large-Scale Traveling Salesman Problems",
+      "authors": "Zhuoli Yin, Yi Ding, Reem Khir, Hua Cai",
+      "rank": "Poster",
+      "sha256": "259ee197fd6eb37951f755cb76e096715524e57bdcb07e5e420dfac83d37e6e3",
+      "sourcePdfSha256": "65f4e39531c1ebcd6b4b98793bafc4e9084b826d7d7af61d98b5877f6f7d899a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.23465",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/da90175aa374.png",
+      "paper": "https://arxiv.org/abs/2509.23465",
+      "conference": "https://iclr.cc/virtual/2026/poster/10011752",
+      "pdf": "https://arxiv.org/pdf/2509.23465#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Solvers VLMs Node",
+      "content": {
+        "zh-CN": {
+          "heading": "路径子区域选择与异步求解队列",
+          "analysis": "上方用灰虚框圈出路径子问题，中部双轨时间条表示视觉语言模型与求解器的异步工作。队列向下接入自右向左的优化过程，黄色固定段与红色新路线相互区分。",
+          "draw": "围绕全局解、轨迹池和子问题队列安排三层画面。上层从路线图选区，中层并列模型与求解器时间条，下层用黄段、合并节点及红箭还原局部重连过程。",
+          "revise": "拉开轨迹池与全局解两条回传线，在进入队列和取出任务处加清晰箭头。保持上下两幅选区图中的节点位置，逐段检查黄色固定边与红色新边的衔接。"
+        }
+      }
+    },
+    {
+      "id": "1cb5e1a962a4",
+      "title": "Is Data Shapley Not Better than Random in Data Selection? Ask NASH",
+      "authors": "Xiao Tian, Jue Fan, Rachael Hwee Ling Sim, Zixuan Wang, Nancy F. Chen, Bryan Kian Hsiang Low",
+      "rank": "Spotlight",
+      "sha256": "ab3c1a6e23906f626717d96be7ff2946c4758134783c568ca755c1210fb2a0b4",
+      "sourcePdfSha256": "f1c90611b43f453b93c12e351de6b0647b9a9b8a0560e81691b2d61d38ddd47e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/1cb5e1a962a4.png",
+      "paper": "https://proceedings.mlr.press/v306/tian26c.html",
+      "conference": "https://icml.cc/virtual/2026/poster/60914",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "square",
+      "featured": false,
+      "keywords": "informative decompose aggregate",
+      "content": {
+        "zh-CN": {
+          "heading": "木桶分格展示数据贡献分解",
+          "analysis": "顶部借分格木桶表示复合目标，六只药瓶的液面表示数据在各角色上的强弱。下方放大镜逐格检视分值，再用三条曲线把分解结果引入右侧彩色木桶。",
+          "draw": "以三色液面贯穿目标、样本和聚合结果。先对照完整木桶和六个编号瓶，再画整体估值与分角色估值，把三组小瓶中的贡献分数连向最终分格木桶。",
+          "revise": "放大瓶内分数并加宽瓶号间距，让三组估值中的同一编号上下对齐。调整三根聚合曲线的弯度，分别落进对应色格，保留目标刻线与实际液面的区别。"
+        }
+      }
+    },
+    {
+      "id": "0af18b03ef7b",
+      "title": "Towards Practical Defect-Focused Automated Code Review",
+      "authors": "Junyi Lu, Lili Jiang, Xiaojia Li, Jianbing Fang, Fengjun Zhang, Li Yang, Chun Zuo",
+      "rank": "Spotlight",
+      "sha256": "1f47b557cfa3945c510ee1ee0c69746929f860bf66a15dc45ded837f169dcad6",
+      "sourcePdfSha256": "186644bd2356f564ed4d08764b0ab1334e89ba2837ca27ccce4b157935e40671",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/0af18b03ef7b.png",
+      "paper": "https://proceedings.mlr.press/v267/lu25f.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44165",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Auto Review Workflow Comment on Website",
+      "content": {
+        "zh-CN": {
+          "heading": "合并请求自动审查的折返流程",
+          "analysis": "上排从发起合并请求向右经过用户与文件两道名单检查，再进入右侧虚线大框。下排反向读，依次定位代码行、发布网站评论并通知参与者。",
+          "draw": "将自动审查画成两排折返的黑白图标流程。上排用人物和文件搭配放大镜区别两种资格检查，右端跨两排放审查框，下排以定位、评论和铃铛图标表示反馈。",
+          "revise": "统一两枚放大镜的大小与图下注释基线，给首个较长动作名增加断行空间。把虚框的入口、出口分别对准上下两条中线，确保反馈箭头朝左。"
+        }
+      }
+    },
+    {
+      "id": "93d3f77c8af5",
+      "title": "HiBug2: Efficient and Interpretable Error Slice Discovery for Comprehensive Model Debugging",
+      "authors": "Muxi Chen, Chenchen Zhao, Qiang Xu",
+      "rank": "Poster",
+      "sha256": "90d79fc3f4096091fdd159f3b8b1e0fd5ae221b44dddd6e8c786da0b1056d614",
+      "sourcePdfSha256": "06c928ea238e4bba9ebd82b742aa956ca1f9fc281ddf332ccb567e16fc915dfe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2501.16751",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/93d3f77c8af5.png",
+      "paper": "https://arxiv.org/abs/2501.16751",
+      "conference": "https://iclr.cc/virtual/2025/poster/28538",
+      "pdf": "https://arxiv.org/pdf/2501.16751#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Model LLM Agent Data",
+      "content": {
+        "zh-CN": {
+          "heading": "模型修复与切片发现闭环",
+          "analysis": "上方虚线框把数据信息逐步转成属性和标签，右下将标注数据划出的切片与模型预测汇合，底部向左的长箭头将筛出的切片送回数据引擎。",
+          "draw": "以黑白线稿画模型调试循环，左下从数据引擎连到训练模型，数据另向上进入智能体标注区，右下按标注枚举切片并结合预测找错，沿底边回送高价值切片。",
+          "revise": "拉开下方两块的边界和回流箭头，给预测接入切片筛查处加清楚的汇合点。将训练文字移离箭杆，确认向上分支仍从原始数据引出。"
+        }
+      }
+    }
+  ]
+}

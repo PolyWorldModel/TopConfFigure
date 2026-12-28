@@ -1,0 +1,264 @@
+{
+  "purpose": "metrics",
+  "page": 8,
+  "pages": 15,
+  "next": "data/agent/metrics/09.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "bbb1ad90ff31",
+      "title": "The Master Key Hypothesis: Unlocking Cross-Model Capability Transfer via Linear Subspace Alignment",
+      "authors": "Rishab Balasubramanian and Pin-Jie Lin and Rituraj Sharma and Anjie Fang and Fardin Abdi and Viktor Rozgic and Zheng Du and Mohit Bansal and Tu Vu",
+      "rank": "Spotlight",
+      "sha256": "e778fe44a71993eada78ce44aa65ec344bfa08db4d40a6b02c1f03acb40cea1b",
+      "sourcePdfSha256": "0fdceb566600983fb158c04aebe548855a9665fb61b11251ff5be5389841f889",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.06377",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/bbb1ad90ff31.png",
+      "paper": "https://arxiv.org/abs/2604.06377",
+      "conference": "https://neurips.cc/virtual/2026/poster/152307",
+      "pdf": "https://arxiv.org/pdf/2604.06377#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "MATH Math Qwen3-14B-Base",
+      "content": {
+        "zh-CN": {
+          "heading": "能力迁移前后的两组三色准确率柱",
+          "analysis": "两幅柱图分别列出三项和四项数学评测，米白、浅棕、深橙表示各自的基础、对照及迁移模型。图例下标写明能力来源，两幅纵轴起点不同。",
+          "draw": "分别用两幅分组柱图说明思维链和数学推理迁移。每项评测按基础、对照、迁移后顺序并列三根渐深暖色柱，图例完整写明模型规模、来源及适用的思维链条件。",
+          "revise": "在右图纵轴起点加截轴提示，避免与左图零起点混读。将两栏图例中的来源下标加大，给右侧较长的评测名称预留两行，维持所有组内三柱的先后次序。"
+        }
+      }
+    },
+    {
+      "id": "55b2a0dd6f82",
+      "title": "ViP: A Differentially Private Foundation Model for Computer Vision",
+      "authors": "Yaodong Yu, Maziar Sanjabi, Yi Ma, Kamalika Chaudhuri, Chuan Guo",
+      "rank": "Oral",
+      "sha256": "e02a8756047a156cf5c691ba08b7e84bd9941b99bda82b547ce95e419b53b7c9",
+      "sourcePdfSha256": "a816cd1db6ec82a6aadb42c3ca4c3548bf1c9875a2af8191d39c9acbccdc0bc7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/55b2a0dd6f82.png",
+      "paper": "https://proceedings.mlr.press/v235/yu24k.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35567",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "分类与检测分割的分组柱",
+          "analysis": "左图在三个数据集上比较线性探测准确率，右图按检测和分割展示平均精度。绿色与灰色跨面板复用，其他基线随任务变化，两个纵轴各有独立起点。",
+          "draw": "做两幅并排分组柱图，在分类一侧逐数据集列出已有方法，另一侧按检测与分割分组。将共有模型固定为绿色与灰色，分别标明线性探测准确率和平均精度。",
+          "revise": "把图例移到各自标题下方，避免挤压高柱。加粗两图最低刻度以提示非零起点，核对第三个分类组只有三根柱，勿给缺席方法补零。"
+        }
+      }
+    },
+    {
+      "id": "b87bccd0701e",
+      "title": "Unlearning That Lasts: Utility-Preserving, Robust, and Almost Irreversible Forgetting in LLMs",
+      "authors": "Naman Deep Singh, Maximilian Müller, Francesco Croce and Matthias Hein",
+      "rank": "Spotlight",
+      "sha256": "d4259a203454db102d43fa0618a5b7e4696b49bc2a32b259c71dd2367d4c7751",
+      "sourcePdfSha256": "31c58cce5b5a301aa9505871da94504d7883fcbf04213b05461758170aabddf8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.02820",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/b87bccd0701e.png",
+      "paper": "https://arxiv.org/abs/2509.02820",
+      "conference": "https://neurips.cc/virtual/2026/poster/149440",
+      "pdf": "https://arxiv.org/pdf/2509.02820#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "JensUn Ideal zone GradDiff",
+      "content": {
+        "zh-CN": {
+          "heading": "遗忘质量散点与最坏情形柱图",
+          "analysis": "左侧散点以横向响应质量和纵向遗忘集准确率定位方法，浅黄区域指向右下角。右图沿用方法色，实底柱和斜纹柱并列对比标准与最坏情形评估。",
+          "draw": "给原模型用星号、重点方法用菱形，其余设为彩色圆点，标出两轴改善方向。第二个数据集改用成对柱，竖虚线隔开原模型与遗忘方法，顶部共用方法图例。",
+          "revise": "下扩散点图零刻度外的留白，避免菱形底尖触框。右图把两处零值标签贴近对应空柱位置，保留方法颜色与评估纹理两套独立图例。"
+        }
+      }
+    },
+    {
+      "id": "ff44eccb4472",
+      "title": "What do EEG Foundation Models Capture from Human Brain Signals?",
+      "authors": "Ling Tang, Qian Chen, Jilin Mei, Houshi Xu, Quanshi Zhang, Jing Shao, Na Zou, Xia Hu, Dongrui Liu",
+      "rank": "Spotlight",
+      "sha256": "20573e60e5a9250352e88985549c9226d353a113abb74eea01d1d868736e5edf",
+      "sourcePdfSha256": "dd90779e7372dcf408fb4890d7551b2d210993578415698ba21182e1cce40816",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.11410",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/ff44eccb4472.png",
+      "paper": "https://arxiv.org/abs/2605.11410",
+      "conference": "https://neurips.cc/virtual/2026/poster/150770",
+      "pdf": "https://arxiv.org/pdf/2605.11410#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Foundation model Baseline",
+      "content": {
+        "zh-CN": {
+          "heading": "脑电双路审计与六轴雷达",
+          "analysis": "脑电信号向上分入六组手工特征，向下接入基础模型，右列列出三个审计问题。下方蓝紫雷达区分学到与使用，成组三柱以斜纹补足性能差距。",
+          "draw": "顶部从电极帽和波形引出手工特征与端到端模型两路，旁列探测、擦除和解释三个问题。底部让六轴雷达沿用特征缩写，用五组三柱表示各任务的解释比例。",
+          "revise": "将特征与模型间的弯箭头收回蓝紫框右侧留白，避开黄色提问区。拉宽左端柱组并居中数字，让相邻的两个满值标签分开，斜纹段仍以同一顶线为界。"
+        }
+      }
+    },
+    {
+      "id": "03800ab27e57",
+      "title": "DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents",
+      "authors": "Mingxuan Du and Benfeng Xu and Chiwei Zhu and Xiaorui Wang and Zhendong Mao",
+      "rank": "Poster",
+      "sha256": "0cde09c3b2f910b7bb0975511ce44af4060c8e646442006b56d22e13e39872a2",
+      "sourcePdfSha256": "d022542332e4198775f23faf9667819a801f49547fad7763211ec110ccb37eeb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.11763",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/03800ab27e57.png",
+      "paper": "https://arxiv.org/abs/2506.11763",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008065",
+      "pdf": "https://arxiv.org/pdf/2506.11763#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "报告质量五组柱与引用双轴",
+          "analysis": "左宽幅以五组四色柱对照报告质量，右窄幅的两组柱分别读取准确率和有效引用数。通栏图例固定四个智能体的次序，柱顶数字加粗标出组内最高值。",
+          "draw": "上方横排四个智能体图例，左侧用紫色阶和灰色画综合分及四个分项，右侧保留同样柱序，给引用准确率与有效引用数各设一侧刻度和单位。",
+          "revise": "右图给两组柱各加朝向对应刻度的短标记，左侧准确率保留百分号，右侧引用数保留计数单位。错开指令遵循组相近的两枚柱顶数字，不移动柱子。"
+        }
+      }
+    },
+    {
+      "id": "48227d61ddfb",
+      "title": "DisTaC: Conditioning Task Vectors via Distillation for Robust Model Merging",
+      "authors": "Kotaro Yoshida, Yuji Naraki, Takafumi Horie, Ryotaro Shimizu, Hiroki Naganuma",
+      "rank": "Poster",
+      "sha256": "08310d8fe26ee44573e8c6efdaef3c47d9b102005bcf53bcd1f5c3ea9c67a4ba",
+      "sourcePdfSha256": "f38375833bea3d6cf9409ba0356db3d2f3e0c18e694413237c2fc319b88d1703",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2508.01148",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/48227d61ddfb.png",
+      "paper": "https://arxiv.org/abs/2508.01148",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009077",
+      "pdf": "https://arxiv.org/pdf/2508.01148#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Original LR Mismatch w/o LS",
+      "content": {
+        "zh-CN": {
+          "heading": "合并准确率与两类诊断柱图",
+          "analysis": "左图用三色柱比较四种合并方法，后两图按相同八个任务展开。灰蓝柱展示学习率变化下的向量范数，灰黄柱用对数轴比较标签平滑前后的预测熵。",
+          "draw": "先画四组归一化准确率柱，再把学习率与标签平滑拆成两张任务级诊断图。中图用线性轴、右图用对数轴，各配局部图例，并以灰色串联参照设置。",
+          "revise": "给中右图相邻的长任务名增大横向间距，统一旋转角度和锚点。加大图例中的学习率指数，保留熵图纵轴的十次幂刻度，避免误作线性柱高差。"
+        }
+      }
+    },
+    {
+      "id": "55ccba9ead79",
+      "title": "VenusBench-Mobile: A Challenging and User-Centric Benchmark for Mobile GUI Agents with Capability Diagnostics",
+      "authors": "Yichen Gong, Zhuohan Cai, Sunhao Dai, Yuqi Zhou, Zhangxuan Gu, Changhua Meng, Shuheng Shen",
+      "rank": "Oral",
+      "sha256": "ee01121a01ea594bd3ee81490d778c32681daf9783250045501edee6491aec47",
+      "sourcePdfSha256": "eb34153def1962cb16d6aa51427c448193e202f6cbae31dec9e88a00734989c5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/55ccba9ead79.png",
+      "paper": "https://proceedings.mlr.press/v306/gong26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71034",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Drop",
+      "content": {
+        "zh-CN": {
+          "heading": "双基准成功率与难度密度峰",
+          "analysis": "左图用上下底色、圆点实线与方点虚线区分两个移动基准，红色大括号标出同规模成功率落差。右图叠放浅蓝和米色密度，展示能力等级分数的分布范围。",
+          "draw": "左宽右窄并置成功率与任务难度，左图按模型规模落点，以颜色分模型、符号和线型分基准，只连接同系列观测。右图用对应底色绘出半透明密度轮廓。",
+          "revise": "将左图基准名称移到远离散点的色带角落，红括号两端严格对齐最大规模的蓝圆和蓝方块。右图减淡交叠填充，保留浅蓝曲线相邻的局部峰。"
+        }
+      }
+    },
+    {
+      "id": "7081fbdb2d72",
+      "title": "Orochi: Versatile Biomedical Image Processor",
+      "authors": "Gaole Dai, Chenghao Zhou, Yu Zhou, Rongyu Zhang, Yuan Zhang, Chengkai Hou, Tiejun Huang, Jianxu Chen, Shanghang Zhang",
+      "rank": "Spotlight",
+      "sha256": "7bf8bec19441ea7423c60e89019de02193733d4b57879f751759f6893fee51b2",
+      "sourcePdfSha256": "cdc41b81a148479594b31131e7aca1a51901a9fb0fcadf87c5fe8bc0d7ffd84f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.22583",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/7081fbdb2d72.png",
+      "paper": "https://arxiv.org/abs/2509.22583",
+      "conference": "https://neurips.cc/virtual/2025/poster/117985",
+      "pdf": "https://arxiv.org/pdf/2509.22583#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "医学图像处理的四任务覆盖表",
+          "analysis": "左栏从图像退化画到联合预训练和微调，右表用列底色区分四项任务，以勾叉显示模型覆盖情况。黄色便签逐项列指标，末两行可对照不同配置。",
+          "draw": "将采样、退化、Mamba 预训练和三级微调纵向压入侧栏，主区按模型与任务交叉排表。用行名底色呼应主任务列，勾叉旁贴已有报告的分数及指标名。",
+          "revise": "适当加宽左栏，拉开冻结雪花与训练火焰。给末列便签留足右边距，按列对齐指标和小数，检查绿色勾选但未附分数的单元格仍维持原状。"
+        }
+      }
+    }
+  ]
+}

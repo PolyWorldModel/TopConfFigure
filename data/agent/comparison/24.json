@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 24,
+  "pages": 32,
+  "next": "data/agent/comparison/25.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "d749b366e2d9",
+      "title": "Expressive Graph Neural Networks via Equivariant Use of Noise",
+      "authors": "Xiyuan Wang, Muhan Zhang",
+      "rank": "Spotlight",
+      "sha256": "1b58acb037d02f36180bc674ec015729e84ef0f48cad7a9b02a7277a491ea453",
+      "sourcePdfSha256": "cc9f2859e728edc51f333372b4f0821b998dc7650bf13c58fa9c58aa0379cefe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/d749b366e2d9.png",
+      "paper": "https://proceedings.mlr.press/v306/wang26kj.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63831",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Ideal Output Ideal MPNN",
+      "content": {
+        "zh-CN": {
+          "heading": "四环六环的节点着色对照",
+          "analysis": "顶排一对空心环图加噪后部分节点变灰，下排比较理想输出和三种图网络。环间异色表示能区分图，环内同色表示对称节点获得相同表示。",
+          "draw": "固定四环和六环的节点位置，顶层并排展示原图和二值噪声特征。下层由两组输入各分出两对结果，用节点颜色展示理想、普通、加噪和等变网络的表示。",
+          "revise": "把四条斜箭头的模型名移离箭头尖端，拉开底部各组说明。逐个比对噪声图的灰点和普通加噪输出的异色点，保留等变输出与理想输出间的配色一致性。"
+        }
+      }
+    },
+    {
+      "id": "e5ba8c652511",
+      "title": "SleeperNets: Universal Backdoor Poisoning Attacks Against  Reinforcement Learning Agents",
+      "authors": "Ethan Rathbun, Christopher Amato, Alina Oprea",
+      "rank": "Poster",
+      "sha256": "de0a84723a35b508f60ab46db466e12535ddf15fd9983f467a54ef2b22a8ee96",
+      "sourcePdfSha256": "b7327aaf375ba9b2d469bdc88a5e44c6ac9a4c10d973a40650fd04228c1e768c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.20539",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/e5ba8c652511.png",
+      "paper": "https://arxiv.org/abs/2405.20539",
+      "conference": "https://neurips.cc/virtual/2024/poster/95806",
+      "pdf": "https://arxiv.org/pdf/2405.20539#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Agent Environment Training",
+      "content": {
+        "zh-CN": {
+          "heading": "策略评估内外环的可见信息",
+          "analysis": "外框包围策略评估，灰色内框圈住智能体与环境的即时交互。两个黑色图标分别位于内外环，顶端轨迹线与底部策略回线区分回合数据和更新后的策略。",
+          "draw": "从防御评估视角绘制嵌套边界，粉色智能体与蓝色环境置于内层，训练模块置于外层。用统一图标标明两处风险位置，分开标注单步反馈与回合信息。",
+          "revise": "将内框标题和顶部轨迹标签留出独立行距，缩小中间图标以露出两侧箭头。核对动作和反馈方向相反，底部更新线仍从训练模块返回智能体。"
+        }
+      }
+    },
+    {
+      "id": "1c4f3b7d5754",
+      "title": "Compact Memory for Continual Logistic Regression",
+      "authors": "Yohan Jung, Hyungi Lee, Wenlong Chen, Thomas Möllenhoff, Yingzhen Li, Juho Lee, Mohammad Emtiyaz Khan",
+      "rank": "Poster",
+      "sha256": "0b28e6ee32b96d14f4067edd5a6f09c392e56ee825fe624ffd5114f86bdb9eee",
+      "sourcePdfSha256": "a40de7249c4b2877a0dab17dd5eabfa9e21ec077548b5448afb5dcac6dca3e9e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.09167",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/1c4f3b7d5754.png",
+      "paper": "https://arxiv.org/abs/2511.09167",
+      "conference": "https://neurips.cc/virtual/2025/poster/117523",
+      "pdf": "https://arxiv.org/pdf/2511.09167#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Continual Learning",
+      "content": {
+        "zh-CN": {
+          "heading": "持续学习的红色记忆支路",
+          "analysis": "左右各有一条黑色参数演进链，灰色任务数据自下方输入。右图新增粉底记忆向量与权重，红色斜箭连接参数和记忆，水平红线延续跨任务的记忆状态。",
+          "draw": "将标准持续学习和带紧凑记忆的更新并排，两个时刻的参数在同一水平线上。右图单独开辟红色记忆行，以斜箭表示读写并以横箭衔接相邻记忆。",
+          "revise": "给最右粉框留出完整外边距，把灰色任务下标加深。黑色输入箭与水平红线交叉处不画汇合点，检查上一时刻记忆仍斜向输入下一时刻参数。"
+        }
+      }
+    },
+    {
+      "id": "2f5358b73a62",
+      "title": "Revisiting the Power of Prompt for Visual Tuning",
+      "authors": "Yuzhu Wang, Lechao Cheng, Chaowei Fang, Dingwen Zhang, Manni Duan, Meng Wang",
+      "rank": "Spotlight",
+      "sha256": "9a80124466cf4bc0341260df27d48dc68cd73fbd8a169cc4f4b4e20977dfaf7d",
+      "sourcePdfSha256": "903833929ecd492891b44f4c978c6b6dc8d8f24879cc852fcc46829ea5429a5f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/2f5358b73a62.png",
+      "paper": "https://proceedings.mlr.press/v235/wang24i.html",
+      "conference": "https://icml.cc/virtual/2024/poster/35101",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Patch Embed input Head",
+      "content": {
+        "zh-CN": {
+          "heading": "图块采样初始化与深浅提示",
+          "analysis": "左栏从多层灰色图块嵌入横向抽取红色提示，虚线右边两列自下向上对照浅层和深层方案。火焰与雪花区分可调提示、分类头和冻结骨干。",
+          "draw": "先画图块嵌入经过多层模块的上行通路，在层旁展示抽样生成的提示。并排复制骨干，浅层仅底部放红色可调提示，深层逐层放置，两列顶端均接可调头。",
+          "revise": "把底部分类标记上的雪花移入框内，给各层提示下标增加字距。核对浅层上方灰色传递项与深层红色独立提示的区别，冻结块不能误加火焰。"
+        }
+      }
+    },
+    {
+      "id": "090b23da908b",
+      "title": "Towards Cheaper Inference in Deep Networks with Lower Bit-Width Accumulators",
+      "authors": "Yaniv Blumenfeld, Itay Hubara, Daniel Soudry",
+      "rank": "Poster",
+      "sha256": "2e4143bcd516c0bd7e28bc352bc86582fa247da8b1d8555ac04090d9272ee1e9",
+      "sourcePdfSha256": "491cee797e7d4713c7603bc3c809d872f770f40423d94932c3daaf9daa96282f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2401.14110",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/090b23da908b.png",
+      "paper": "https://arxiv.org/abs/2401.14110",
+      "conference": "https://iclr.cc/virtual/2024/poster/17819",
+      "pdf": "https://arxiv.org/pdf/2401.14110#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Qprod Qacc Multiply",
+      "content": {
+        "zh-CN": {
+          "heading": "量化乘加单元与分块累加链",
+          "analysis": "左图灰色圆角框圈定乘加内部的乘积量化和累加量化，权重与输入量化在框外。右图多行乘加链按块分组，每行末端接入纵向加法与再量化通路。",
+          "draw": "并排画单步量化乘加和分块累加。左图从两路输入到乘积量化，再与上一步部分和相加。右图每行表示一块，逐项标输入下标，省略中间项和中间块。",
+          "revise": "将右侧表示省略块的粗点行改细，留出与竖向量化箭头的间隙。核对首块末项与次块首项下标相接，左图两种内部量化操作仍落在灰色硬件框内。"
+        }
+      }
+    },
+    {
+      "id": "778c053fc64e",
+      "title": "ELBOing Stein: Variational Bayes with Stein Mixture Inference",
+      "authors": "Ola Rønning, Eric Nalisnick, Christophe Ley, Padhraic Smyth, Thomas Hamelryck",
+      "rank": "Poster",
+      "sha256": "fffd08ad369abe67250437aa039b4538f55989d7d937f7aa331f2a8c4f7a1106",
+      "sourcePdfSha256": "2c331c39ca5b2d85fc852e7dc36aa203ee8f997933173cda34dda06ec77ef372",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.22948",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/778c053fc64e.png",
+      "paper": "https://arxiv.org/abs/2410.22948",
+      "conference": "https://iclr.cc/virtual/2025/poster/31111",
+      "pdf": "https://arxiv.org/pdf/2410.22948#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双峰后验中的粒子与混合密度",
+          "analysis": "左右两幅蓝色等高线复用同一双峰轮廓。左图散放红色粒子，右图用两块红色密度覆盖峰区，中间灰椭圆里的参数点经虚线与各自的分布相连。",
+          "draw": "并列绘制同一后验的两种近似，左框用离散圆点标示粒子，右框叠绘椭圆形分量。在两框间留出参数空间，用两条弧线标注参数与分量的对应关系，式子排在框下。",
+          "revise": "将右侧两条虚线的分量标注稍向左移，避开黑色边框。减淡红色填充使蓝色峰形仍可辨认，保持两处峰位和下方等权求和式不变。"
+        }
+      }
+    },
+    {
+      "id": "16e118095e39",
+      "title": "The Mamba in the Llama: Distilling and Accelerating Hybrid Models",
+      "authors": "Junxiong Wang, Daniele Paliotta, Avner May, Alexander M. Rush, and Tri Dao",
+      "rank": "Poster",
+      "sha256": "67e845bcea9dc76587943308bcba279f2f34af73db19b770937b0e1fc4c789e4",
+      "sourcePdfSha256": "b2545d083b28cb93aa2619d14b6469067812ae2f1449b4b08e41112d930683be",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.15237",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/16e118095e39.png",
+      "paper": "https://arxiv.org/abs/2408.15237",
+      "conference": "https://neurips.cc/virtual/2024/poster/93289",
+      "pdf": "https://arxiv.org/pdf/2408.15237#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Attention Mamba",
+      "content": {
+        "zh-CN": {
+          "heading": "注意力头到Mamba的投影映射",
+          "analysis": "两列从底部输入向上连接相同的残差和门控结构。灰色主模块下，洋红、蓝、红三组字母标明投影对应，橙色块代表复用权重，浅绿色突出新增部分。",
+          "draw": "让注意力与Mamba模块在同一高度左右对齐，底部把K与B、Q与C、V与x分别配成同色。用浅绿补出两侧新参数，顶部画一致的门控支路并用雪花标示冻结部分。",
+          "revise": "加深细灰连接线，给浅绿色小块描边并补充橙绿图例。雪花靠近上方前馈模块，避开残差线，检查右列两端的A和Δ没有误用复用权重的橙色。"
+        }
+      }
+    },
+    {
+      "id": "03e0a5ff23df",
+      "title": "Prediction models that learn to avoid missing values",
+      "authors": "Lena Stempfle, Anton Matsson, Newton Mwai, Fredrik D. Johansson",
+      "rank": "Spotlight",
+      "sha256": "df447f403571aa22c735caa5c412b46936a184349c6200dc94990db85414537e",
+      "sourcePdfSha256": "33adc0fb3adc2749f89c5abbb418e0b1420f4c3e3f791dcb91595e13160d8cf9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/03e0a5ff23df.png",
+      "paper": "https://proceedings.mlr.press/v267/stempfle25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43980",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "MMSE score low",
+      "content": {
+        "zh-CN": {
+          "heading": "两棵判别树的分支与概率条",
+          "analysis": "竖虚线分隔普通树与MA树，根节点采用不同判断条件。各框并列样本占比和估计量，底部色条记录认知障碍概率，左右分支用真假字母标向。",
+          "draw": "将两棵决策树的根节点置于同一水平线，框内分两行排条件与统计量，概率放入紧贴下沿的色条。依原树用橙蓝描边，标明真假分支、省略子树和各自AUC。",
+          "revise": "拉开中央分隔线与两侧概率框的间距，统一估计量上方帽符号的高度。右树第二次分叉的真值在左，须逐箭头保留原有方向，避免按首层顺序重排。"
+        }
+      }
+    }
+  ]
+}

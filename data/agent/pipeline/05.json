@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 5,
+  "pages": 26,
+  "next": "data/agent/pipeline/06.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "cc8ce9b6d9b7",
+      "title": "Deep Barycentric Regression for Optimal Transport Map Estimation and Its Statistical Optimality",
+      "authors": "Kunwoong Kim, Insung Kong, Yongdai Kim",
+      "rank": "Spotlight",
+      "sha256": "86f99d26903e6ab1123115eeb32da75e0c0fcbc0be6cec687ed8d69e83e493dd",
+      "sourcePdfSha256": "d8e3a3f6b4361a681ebb09e602a59c67bae1c4b792d042f2acce7292d2189405",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.06598",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/cc8ce9b6d9b7.png",
+      "paper": "https://arxiv.org/abs/2609.06598",
+      "conference": "https://neurips.cc/virtual/2026/poster/151777",
+      "pdf": "https://arxiv.org/pdf/2609.06598#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Source data Barycentric targets",
+      "content": {
+        "zh-CN": {
+          "heading": "运输计划热图到重心回归映射",
+          "analysis": "左框由绿橙点集经代价矩阵和稀疏运输计划得到棕色重心目标。中框复用源点和目标训练神经网络，右框以要点和小型映射图汇总性质。",
+          "draw": "用两个带浅金步骤栏的面板展示最优运输估计。先将源与目标点集转为两张蓝色矩阵和重心点，再从源点经神经网络拟合重心，右边补映射示意。",
+          "revise": "区分橙色原目标和棕色重心点的色相，保持中栏复用的两组点云形状不变。放大运输计划中的浅色格，右下映射箭头避开点群边缘。"
+        }
+      }
+    },
+    {
+      "id": "28063146d6fe",
+      "title": "RefineStat: Efficient Exploration for Probabilistic Program Synthesis",
+      "authors": "Madhav Kanda, Shubham Ugare, Sasa Misailovic",
+      "rank": "Oral",
+      "sha256": "3980c7930f221db56072c70848d3e9708f27fa660822ead3648b2e764da85216",
+      "sourcePdfSha256": "e3bfd16e3c26dbdb5d5279226a0f29e0b0d8ed2df38ea786dcccb0736ac466b9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.01082",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/28063146d6fe.png",
+      "paper": "https://arxiv.org/abs/2509.01082",
+      "conference": "https://iclr.cc/virtual/2026/oral/10009426",
+      "pdf": "https://arxiv.org/pdf/2509.01082#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "概率程序的可靠性检查与回退环",
+          "analysis": "数据和提示从左下进入蓝色约束生成框，先验与似然代码居中，右上橙框列出贝叶斯检查。红叉沿横向回路返回生成端，绿勾向下进入通过检查的模型。",
+          "draw": "按四个带编号的箭头组织概率程序生成流程。左右分设生成约束与诊断项目，中央分层展示先验和似然，失败时向左回退，通过时向下展示模型及预测带。",
+          "revise": "把黄色先验和似然标签移至两组代码框内的独立右栏，留出点线边框。拉开回退箭头与第三步编号，核对红叉回蓝框、绿勾到下方结果的方向。"
+        }
+      }
+    },
+    {
+      "id": "6417a65a5398",
+      "title": "Double-Ended Synthesis Planning with Goal-Constrained Bidirectional Search",
+      "authors": "Kevin Yu, Jihye Roh, Ziang Li, Wenhao Gao, Runzhong Wang, Connor W. Coley",
+      "rank": "Spotlight",
+      "sha256": "69dd1bda18aa8f49a673894178eef2592bff4ba1c3460610227c483c36c2b939",
+      "sourcePdfSha256": "59af0f795aee6662b4654b8fa42714bb5292f0a24de7da595a80022e03e9410f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.06334",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/6417a65a5398.png",
+      "paper": "https://arxiv.org/abs/2407.06334",
+      "conference": "https://neurips.cc/virtual/2024/poster/95604",
+      "pdf": "https://arxiv.org/pdf/2407.06334#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "starting material Non-buyable Building block",
+      "content": {
+        "zh-CN": {
+          "heading": "合成路线单端与双端搜索树",
+          "analysis": "两棵树均从红框目标出发，圆形材料和橙方反应交替相连。左侧解路径终止于可选构件，右侧紫框指定原料反向接入，浅色虚线保留探索分支。",
+          "draw": "左右复用同一棵候选树的起点和上方分叉。用绿色问号放大左侧可选叶节点，右边加一个向树内连入的指定端点，用实黑箭头和灰虚箭头区别解与探索。",
+          "revise": "适当加深虚线箭头，给右树相向汇合处的蓝色圆点留出空隙。让两边红框目标等高并对齐，保留图例中蓝绿圆点、橙色方块及两类箭头的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "5b005794f2a3",
+      "title": "Jailbreak Foundry: From Papers to Runnable Attacks for Reproducible Benchmarking",
+      "authors": "Zhicheng Fang, Jingjie Zheng, Chenxu Fu, Wei Xu",
+      "rank": "Oral",
+      "sha256": "7a944ccc1eb77ddc9c6e8a28d5a3d427b858fbd74d154aa9dd135ecc851352d4",
+      "sourcePdfSha256": "aa2aa1c754405b554eb04cde771465bca675628395d911865976713d09922aa7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/5b005794f2a3.png",
+      "paper": "https://proceedings.mlr.press/v306/fang26y.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71103",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "JBF-FORGE paper JBF-LIB",
+      "content": {
+        "zh-CN": {
+          "heading": "论文复现与标准评测三栏流程",
+          "analysis": "上方论文和可选仓库汇入蓝色复现区，中间灰区用叠卡表示共享注册表，右端杏色区列出评测环节。底部分流线连接版本结果、可比指标与记录。",
+          "draw": "把复现、公共库和评测画成三块圆角容器，内部依次采用横排角色卡、四格工具卡和纵排评测卡。可选来源走绿色虚线，输出沿底部横线分到三类成果。",
+          "revise": "扩宽公共库与评测区的间隙，让注册表的叠页、版本回路和运行箭头各有空间。统一工具图标的视觉大小，加深底部浅色分流线，保留可选输入虚线。"
+        }
+      }
+    },
+    {
+      "id": "5d183c20cfaf",
+      "title": "Interpreting and Improving Large Language Models in Arithmetic Calculation",
+      "authors": "Wei Zhang, Chaoqun Wan, Yonggang Zhang, Yiu-Ming Cheung, Xinmei Tian, Xu Shen, Jieping Ye",
+      "rank": "Oral",
+      "sha256": "96e66aff56b4b72134cf86a2d922c1f2c4ee198a0ea7a5409a04dee2321c9b2d",
+      "sourcePdfSha256": "337c01ccfaf0f535f1faaa731af5e3ff17e9ea73c645c7cbbbf200cefd879969",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/5d183c20cfaf.png",
+      "paper": "https://proceedings.mlr.press/v235/zhang24bk.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35553",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "FINE-TUNE Black-Box LLMs",
+      "content": {
+        "zh-CN": {
+          "heading": "算术组件定位、分析与定向微调",
+          "analysis": "左上用放大镜和红节点示意定位，右栏将加法输入经关注操作数和逐层计算引向预测。左下以绿色节点呈现定向微调，编号指明跨栏阅读顺序。",
+          "draw": "组织成左侧上下两卡、右侧通高一栏的三步图。用相同拓扑的小网络标记定位和微调组件，在分析栏把示例算式中的运算及数字着红，垂直接出预测结果。",
+          "revise": "强化三个步骤编号，给右栏输入条留够内边距，将两条脑形图标旁的弧箭头对准相应模块。左下保持绿色菱形指向网络，核对红绿节点的位置对应。"
+        }
+      }
+    },
+    {
+      "id": "1849b524e077",
+      "title": "FedMef: Towards Memory-efficient Federated Dynamic Pruning",
+      "authors": "Hong Huang, Weiming Zhuang, Chen Chen, Lingjuan Lyu",
+      "rank": "Poster",
+      "sha256": "b25cea87b947b374b6f58176246f04c2cb11dbcabbd9244cb379c1bbb68ca1e5",
+      "sourcePdfSha256": "1c0f12f7aa512b312f7243561ab0e9365685f39c94414a3a253fcd8311abe5a1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.14737",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/1849b524e077.png",
+      "paper": "https://arxiv.org/abs/2403.14737",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/30378",
+      "pdf": "https://arxiv.org/pdf/2403.14737#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Pruning After Pruned",
+      "content": {
+        "zh-CN": {
+          "heading": "联邦剪枝训练轮与调整轮回路",
+          "analysis": "水平虚线分隔服务器和设备，桃色训练轮与黄色调整轮跨过这条线。九宫格用蓝色深浅和斜纹跟踪参数，边角小图分别呈现激活内存及剪枝前后准确率。",
+          "draw": "从完整参数矩阵起笔，按编号画随机剪枝、设备训练、聚合及调整阶段，顶端折线把更新后的矩阵送回起点。左下放内存双柱，右下以两组菱形连线显示准确率变化。",
+          "revise": "给顶部返回线增留边距，数值接近零的白格与剪除斜纹分开辨认。右下百分比移至各自虚线括号外侧，保持 SAP 与 BaE 的强调色及矩阵掩码变化。"
+        }
+      }
+    },
+    {
+      "id": "e57b701f03ad",
+      "title": "Compositional Monte Carlo Tree Diffusion for Extendable Planning",
+      "authors": "Jaesik Yoon, Hyeonseo Cho, Sungjin Ahn",
+      "rank": "Spotlight",
+      "sha256": "ed3e94ad8e0f6402c8c98d73f5fc1ae764457a401b1aaeeddf28e912be347164",
+      "sourcePdfSha256": "f48535744d4905bd010330ebc00b45ef2f73e9c5b7e83178f1a4e606ee66224c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.21361",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/e57b701f03ad.png",
+      "paper": "https://arxiv.org/abs/2510.21361",
+      "conference": "https://neurips.cc/virtual/2025/poster/116012",
+      "pdf": "https://arxiv.org/pdf/2510.21361#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "同一迷宫中的四种拼接规划",
+          "analysis": "四张相同迷宫固定左下起点和右上目标，依次呈现单条续接、树状备选、多源会合及预建图。方块、红色虚圈和灰色圆点分别标记规划段、连接处与图节点。",
+          "draw": "复用一张黑墙灰通道的迷宫底图，在四栏逐步展示顺序重规划、在线分支、不同源的彩色路径和灰色预建网络。用淡色保留旁支，中央下方合并符号图例。",
+          "revise": "将第三栏两个红色虚圈稍放大，保证内部彩色方块可辨。末栏深色选中边与浅灰候选边拉开明度，保持各条轨迹的实际终点，别把未到目标的路径补齐。"
+        }
+      }
+    },
+    {
+      "id": "84f74d2f1df6",
+      "title": "Few-Step Cofolding with All-Atom Flow Maps",
+      "authors": "Gianluca Scarpellini, Ron Shprints, Peter Holderrieth, Juno Nam, Pranav Murugan, Rafael Gómez-Bombarelli, Tommi Jaakkola, Maruan Al-Shedivat, Nicholas Matthew Boffi, Avishek Joey Bose",
+      "rank": "Spotlight",
+      "sha256": "5cc5b419806b90f515a1530be496d4c1e2259e25d611010d958bc3cfa0061738",
+      "sourcePdfSha256": "7a1d9de36aab57597d3b14725986212c09d212a75996ae8c7cec3c14643bbb62",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.08375",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/84f74d2f1df6.png",
+      "paper": "https://arxiv.org/abs/2606.08375",
+      "conference": "https://neurips.cc/virtual/2026/poster/151026",
+      "pdf": "https://arxiv.org/pdf/2606.08375#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "流映射轨迹与候选构象局部对照",
+          "analysis": "顶端蓝色结构从线团过渡到清晰折叠，下方橙色弧线与黑色虚线跨越状态点。右边形状各异的标记在局部叠图中复现，绿色星号标示参照。",
+          "draw": "将已有结构快照沿页顶按阶段排列，下半部以不同线型区分图中的状态连线。最右侧等距叠放四张局部对照图，左上角用叉号和多边形复现主图标记。",
+          "revise": "给右端密集的符号列与灰色轮廓之间加留白，粉色箭头与公式分开。侧栏局部图保持原有叠合位置和绿色参照色，底部横轴保留向左的箭头。"
+        }
+      }
+    }
+  ]
+}

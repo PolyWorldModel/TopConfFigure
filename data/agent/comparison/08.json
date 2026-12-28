@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 8,
+  "pages": 32,
+  "next": "data/agent/comparison/09.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8e18300ef552",
+      "title": "Planner Aware Path Learning in Diffusion Language Models Training",
+      "authors": "Fred Zhangzhi Peng, Zachary Bezemek, Jarrid Rector-Brooks, Shuibai Zhang, Anru R. Zhang, Michael Bronstein, Alexander Tong, Avishek Joey Bose",
+      "rank": "Oral",
+      "sha256": "9373a163d692af1b29913dc638283f286eb84df9079230f37e050168afcb1c9c",
+      "sourcePdfSha256": "4ce7746909170af9eda5733a6786219f2eab59b272248998e36efc366e808968",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.23405",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/8e18300ef552.png",
+      "paper": "https://arxiv.org/abs/2509.23405",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007707",
+      "pdf": "https://arxiv.org/pdf/2509.23405#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "逐位解掩码路径的箭头权重对照",
+          "analysis": "左右两组四行五列方块记录同一词序列逐步显现。左侧灰箭头等重，右侧用描黑边的深紫箭头突出每步解开的一个位置，余下路径淡化。",
+          "draw": "复制同一套从全掩码到完整字母序列的状态格。左半把仍需预测的位置等权连接，右半按实际解码顺序加粗选中路径，其余用浅紫短箭。",
+          "revise": "统一两侧格距，缩短紫箭箭身以免黑描边贴住方块。逐列对照两图状态，确认突出箭头依次落在第三、一、四、二行且已显字母不再连线。"
+        }
+      }
+    },
+    {
+      "id": "5ac6b053d901",
+      "title": "Multi-Scale Gaussian-Language Map for Zero-shot Embodied Navigation and Reasoning",
+      "authors": "Sixian Zhang, Yiyao Wang, Xinhang Song, Keming Zhang, Zijian Xu, Shuqiang Jiang",
+      "rank": "Highlight",
+      "sha256": "3aefd63ec2d111d46fcd72e068589c54846c5bfd0cd966a25414a339fe05399f",
+      "sourcePdfSha256": "a8d86826969a516fff978896f52c72daa199b557aa7f5a3595d65fdfbf93870b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.01736",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/5ac6b053d901.png",
+      "paper": "https://arxiv.org/abs/2605.01736",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/36951",
+      "pdf": "https://arxiv.org/pdf/2605.01736#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "二维索引网格连接实例与区域",
+          "analysis": "上排用网格、节点网络和三维点云对比语义地图。下排透视网格圈出蓝绿两块范围，经编号分流到单床与卧室区域的文字和视觉表示。",
+          "draw": "先并列展示三类地图如何存储类别或特征，再放大新地图的俯视索引网格。由同一位置引出实例与区域编号，各接一张含说明文字和渲染图的卡片。",
+          "revise": "放大底部透视格中的蓝绿嵌套轮廓，降低背景纹理对比度。将编号框两根彩色引线分别对准对应卡片，床的单体渲染与区域内家具组合保持区别。"
+        }
+      }
+    },
+    {
+      "id": "4dbb7f18dc6d",
+      "title": "Diffusion Models With Learned Adaptive Noise",
+      "authors": "Subham Sekhar Sahoo, Aaron Gokaslan, Chris De Sa, Volodymyr Kuleshov",
+      "rank": "Spotlight",
+      "sha256": "f85d6828281f4225c46362f6604c205d2b4fbb1280d5bee1dbe9fc29b95fe948",
+      "sourcePdfSha256": "2fd545ec7fa2a66913b51c449abae8f632efac88fbaea5f2bd4acd6b177c8618",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2312.13236",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/4dbb7f18dc6d.png",
+      "paper": "https://arxiv.org/abs/2312.13236",
+      "conference": "https://neurips.cc/virtual/2024/poster/93802",
+      "pdf": "https://arxiv.org/pdf/2312.13236#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "噪声调度勾叉表与每维比特柱图",
+          "analysis": "左图按行列出多变量、可学习、自适应及证据下界改善，用绿勾红叉区分两种调度。右图依次绘制六种方法的每维比特数，末柱用蓝色突出。",
+          "draw": "左半按性质设四行箭形标签，设置两列圆形勾叉，单独给末行结论铺暖色底。右半画带断轴标记的六根柱，顶端直接标数，向下箭头说明指标方向。",
+          "revise": "把左侧彩色方法名与三项属性保持颜色对应，两列圆标对齐。给右图斜排的长方法名增加下边距，保留纵轴断点、下降指示及各柱原有小数位。"
+        }
+      }
+    },
+    {
+      "id": "c656c0f0eff5",
+      "title": "Large Language Models are Efficient Learners of Noise-Robust Speech Recognition",
+      "authors": "Yuchen Hu, Chen Chen, Chao-Han Huck Yang, Ruizhe Li, Chao Zhang, Pin-Yu Chen, EnSiong Chng",
+      "rank": "Spotlight",
+      "sha256": "23dcaff08cb2dce0aec64d117080514ddfeceb443481af4bf9d803006adb6abc",
+      "sourcePdfSha256": "3b012bd7e86e064cff55cbb7367dabde7fbc29144148e68d3147bf0a1b46d0dd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2401.10446",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/c656c0f0eff5.png",
+      "paper": "https://arxiv.org/abs/2401.10446",
+      "conference": "https://iclr.cc/virtual/2024/poster/18285",
+      "pdf": "https://arxiv.org/pdf/2401.10446#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Language Noisy Speech Adapter",
+      "content": {
+        "zh-CN": {
+          "heading": "语音纠错的两条去噪支路",
+          "analysis": "三栏从底部带噪波形向上经过识别、候选文本和语言模型。中栏橙线从音频分支，右栏绿线从文本分支并接收橙色蒸馏虚线，顶端勾叉标结果。",
+          "draw": "把基础纠错、音频去噪和语言去噪并排，主链统一由下向上。给冻结模块加雪花，适配器加火焰，侧边分别引出音频噪声与语言噪声的估计路径。",
+          "revise": "将右栏橙色蒸馏虚线与绿色实线分开接入噪声框，蓝色分栏虚线保持细淡。对齐顶部三句回答，保留各自词形、缺词和勾叉的原始对应。"
+        }
+      }
+    },
+    {
+      "id": "7216e4fa7a0e",
+      "title": "Improving Transformers with Dynamically Composable Multi-Head Attention",
+      "authors": "Da Xiao, Qingye Meng, Shengping Li, Xingyuan Yuan",
+      "rank": "Oral",
+      "sha256": "a2f6a7b4fe9125e4987228734a37195e798f622682533cc5a79e767919576a4e",
+      "sourcePdfSha256": "2b397da6a9ff45ec7b31958bd866acdb6c04d4f31170ec6339a10568eef21c5a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/7216e4fa7a0e.png",
+      "paper": "https://proceedings.mlr.press/v235/xiao24d.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35524",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "attn. matrices comp. map",
+      "content": {
+        "zh-CN": {
+          "heading": "八头注意力组合矩阵图解",
+          "analysis": "四个八阶方阵用黑白格在蓝灰底上的位置区分互激与抑制、两种共享及自身门控。右下把注意力矩阵叠片展开为乘式，说明组合发生在哪一维。",
+          "draw": "让前三张矩阵横排，第四张移到左下，分别在互换坐标、单行、单列和主对角线上点亮或压暗目标格。余下空间画转置叠片乘组合图得到新叠片。",
+          "revise": "给蓝灰网格配小型明暗方向图例，把行共享和列共享的说明各收进本图宽度。右下虚线只圈选示例切片，腾出转置符号的位置，逐格核对行列方向。"
+        }
+      }
+    },
+    {
+      "id": "e99e9ad29872",
+      "title": "Near-Optimal Decision Trees in a SPLIT Second",
+      "authors": "Varun Babbar, Hayden Mctavish, Cynthia Rudin, Margo Seltzer",
+      "rank": "Oral",
+      "sha256": "e54870ee57198b8aaed186b1c1ae99eaf073de01e07d684275010e8001d5832b",
+      "sourcePdfSha256": "b1c582d0e9c48e7dffa51d0ecbff2d7c56a2b36605061e1f007b1e737f3c6cfc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/e99e9ad29872.png",
+      "paper": "https://proceedings.mlr.press/v267/babbar25a.html",
+      "conference": "https://icml.cc/virtual/2025/oral/47254",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "目标值与耗时平面中的决策树",
+          "analysis": "贪心树、所提树和最优树分别占据左上、左下与右下，坐标方向表达两项代价。树旁并列目标值和耗时，原点蓝勾与轴端红叉提示偏好方向。",
+          "draw": "以无刻度双箭轴组织三棵两层小树，圆节点写变量下标，分叉注二元取值，虚三角省略子树。让数值对跟随各树，在左下低代价区域放勾号。",
+          "revise": "给右侧最优树的耗时文本补足右边距，缩小两端红叉以免压过树名。对齐每组数值列，保持左右子节点、分支标签及耗时近似符号原样。"
+        }
+      }
+    },
+    {
+      "id": "9a12f9a0759c",
+      "title": "CoT Information: Improved Sample Complexity under Chain-of-Thought Supervision",
+      "authors": "Awni Altabaa, Omar Montasser, John Lafferty",
+      "rank": "Spotlight",
+      "sha256": "b853100fa6837a2973adc31c294968cae8f0f7e6b9205edc6f90b7cf75cac210",
+      "sourcePdfSha256": "09d47af5a3640eacadf6727ca2e6439d34c450af4a6dfbc493d8acdd0573f625",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.15927",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/9a12f9a0759c.png",
+      "paper": "https://arxiv.org/abs/2505.15927",
+      "conference": "https://neurips.cc/virtual/2025/poster/118270",
+      "pdf": "https://arxiv.org/pdf/2505.15927#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "CoT Supervision End-to-End Supervision Input",
+      "content": {
+        "zh-CN": {
+          "heading": "端到端与思维链监督双路径",
+          "analysis": "薄荷绿问题框和杏色答案框由顶部折线直接相连，水平路径则经过宽蓝框中的小数比较过程。两种监督共享起止点，变量记号逐框标在下方。",
+          "draw": "用一道简短数值比较题组织三张卡片，输入与答案等宽，中间留足完整推理文本的空间。将直接监督画成跨过中框的直角箭头，逐步监督沿中线分段连接。",
+          "revise": "调整蓝框行宽和词间距，消除英文单词跨行断开。将三组变量与角色名对齐基线，顶端路线标签居中，保留小数末位的零及两条路线指向同一答案。"
+        }
+      }
+    },
+    {
+      "id": "4150ceb4e1ec",
+      "title": "RAVEN: Radar Adaptive Vision Encoders for Efficient Chirp-wise Object Detection and Segmentation",
+      "authors": "Anuvab Sen, Mir Sayeed Mohammad, Saibal Mukhopadhyay",
+      "rank": "Highlight",
+      "sha256": "e9cc1e61951d977c161570f2206a458f3252c18ab15d81bf0f31769bd7aee7f3",
+      "sourcePdfSha256": "f8c099d89bf3554eca6af8bb26ec69ec76aae38c04caecee02435948e59aa7e4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.04490",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/4150ceb4e1ec.png",
+      "paper": "https://arxiv.org/abs/2604.04490",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/37786",
+      "pdf": "https://arxiv.org/pdf/2604.04490#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "雷达采样粒度与跨天线编码对照",
+          "analysis": "左边三行用彩框依次截取整帧、单个啁啾和单个采样点，接入不同编码器。右上多路状态空间模块经注意力汇合，右下四轴雷达图对照损失与资源开销。",
+          "draw": "在相同通道时序底图上改变选取窗口宽度，逐行接出卷积或注意力、循环网络及流式状态空间路径。右列单列逐天线建模与虚拟阵列，并附四轴代价多边形。",
+          "revise": "减淡各分区的点线边界，保留三种采样框的鲜明轮廓。雷达图图例挪到下方空白，错开轴上密集数字，四个轴各自的单位及越小越优提示须可辨认。"
+        }
+      }
+    }
+  ]
+}

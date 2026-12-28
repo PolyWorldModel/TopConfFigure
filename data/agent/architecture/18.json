@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 18,
+  "pages": 20,
+  "next": "data/agent/architecture/19.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "3bd06605f35f",
+      "title": "LiME: Lightweight Mixture of Experts for Efficient Multimodal Multi-task Learning",
+      "authors": "Md Kowsher, Haris Mansoor, Nusrat Jahan Prottasha, Ozlem Garibay, Victor Zhu, Zhengping Ji, Chen Chen",
+      "rank": "Spotlight",
+      "sha256": "30df76ee775b748e3d5df8298efaee7f6141c49462988599f33a52b095795bcd",
+      "sourcePdfSha256": "1ffb2bde3d6a4521f0dc790dbdd2dc5b618332cf7b59e3497bcc6e62a5f29b2c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/3bd06605f35f.png",
+      "paper": "https://proceedings.mlr.press/v306/kowsher26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64728",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "共享适配器与专家负载四联图",
+          "analysis": "前两格从下往上展示独立专家与共享适配器，浅蓝雪花块表示冻结权重。第三格拆开路由阈值选择，末格将概率柱形变化与两项均衡损失相连。",
+          "draw": "用四栏从结构到路由再到损失解释轻量专家模型。紫色沙漏表示低秩适配器，圆点对表示调制量，选中通路加深。末栏上下排概率柱，以虚线标均匀目标。",
+          "revise": "扩宽自动选取阈值的小框，把算式移离路由柱顶。共享模块旁的虚线和实线分槽走线，末栏统一概率柱的基线与均匀参考线，保留两种损失的汇合。"
+        }
+      }
+    },
+    {
+      "id": "ba3382c8c124",
+      "title": "MELODI: Exploring Memory Compression for Long Contexts",
+      "authors": "Yinpeng Chen, DeLesley Hutchins, Aren Jansen, Andrey Zhmoginov, David Racz, Jesper Andersen",
+      "rank": "Poster",
+      "sha256": "5eaa654cd0cf9a2da088c810274751555f731199460d14d1e067fa0f9deb4628",
+      "sourcePdfSha256": "8debc3d5d8e3a7d6138789b62ca5eb1063c397f342bce28218a6fadc86f0b377",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.03156",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/ba3382c8c124.png",
+      "paper": "https://arxiv.org/abs/2410.03156",
+      "conference": "https://iclr.cc/virtual/2025/poster/29502",
+      "pdf": "https://arxiv.org/pdf/2410.03156#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双窗口中的长短记忆接力",
+          "analysis": "两个相邻窗口均以浅灰短期层夹住深灰长期层。蓝色成对记忆块沿三行横传，深灰框内的小色条从左到右增加，灰色词元则排在上下两端。",
+          "draw": "并列画第一个窗口及其后继，底部放输入词元、顶部放输出词元。把单层长期压缩嵌在两组重复短期层之间，用蓝箭头逐层递送短期记忆，并标长期记忆的索引范围。",
+          "revise": "放大深灰条内记忆下标，拉开层名与右上角重复次数。让三排蓝色箭头严格水平，核对右窗长期记忆比左窗多一格、窗间短期记忆块仍为一对。"
+        }
+      }
+    },
+    {
+      "id": "1f03820ce059",
+      "title": "MambaPEFT: Exploring Parameter-Efficient Fine-Tuning for Mamba",
+      "authors": "Masakazu Yoshimura, Teruaki Hayashi and Yota Maeda",
+      "rank": "Poster",
+      "sha256": "c85c23e74842d7402beab26cb5bc0f0fcd8138c6c404f46d5514c728e226e090",
+      "sourcePdfSha256": "e041c4fdcb2daa95e6e995a104b863cb11b385b826531cc8abaaba1e0103bc7b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.03855",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/1f03820ce059.png",
+      "paper": "https://arxiv.org/abs/2411.03855",
+      "conference": "https://iclr.cc/virtual/2025/poster/29486",
+      "pdf": "https://arxiv.org/pdf/2411.03855#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "tuning Causal Conv1d Selective Scan",
+      "content": {
+        "zh-CN": {
+          "heading": "状态空间块的微调插入位置",
+          "analysis": "自下而上的主线穿过嵌入、提示和重复模块。内层灰框将状态空间运算包住，粉色整块、加号条和沙漏分别标出局部微调、加性方法与低秩模块。",
+          "draw": "画一个堆叠多次的圆角状态空间块，从输入投影分出卷积分支和门控旁路，内部连向蓝色选择性扫描。用附着在线性层旁的沙漏和窄条注明适配位置，左下配符号表。",
+          "revise": "把门控与残差两条长旁路拉开，乘法和加法圆节点分别居中对齐。给输入投影、步长投影的下标留白，检查粉色标记仍紧贴原本可调的组件。"
+        }
+      }
+    },
+    {
+      "id": "4bc353ef5b54",
+      "title": "Optimal Control for Transformer Architectures: Enhancing Generalization, Robustness and Efficiency",
+      "authors": "Kelvin Kan, Xingjian Li, Benjamin J. Zhang, Tuhin Sahai, Stanley Osher, Markos A. Katsoulakis",
+      "rank": "Poster",
+      "sha256": "6970c16d5f600840aa6a68d306dc0062b13f83c40a460cbfff23517994ce28b1",
+      "sourcePdfSha256": "877c93f40b3cba3ace02f23e60d341e08b5c0bbc90e8e39f2f0a4c5d0400f189",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.13499",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/4bc353ef5b54.png",
+      "paper": "https://arxiv.org/abs/2505.13499",
+      "conference": "https://neurips.cc/virtual/2025/poster/118764",
+      "pdf": "https://arxiv.org/pdf/2505.13499#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Transformer Dynamical System Continuous-time",
+      "content": {
+        "zh-CN": {
+          "heading": "离散变换器到连续控制的横向展开",
+          "analysis": "左端蓝色模块沿深度堆叠，第二段换成红色时间轴和动力系统。粗黑箭头引向含两个红框的最优控制区，末端绿色标签分列理论保证和经验收益。",
+          "draw": "横向串起变换器层栈、连续时间表达、控制理论与结果四段。前两段保持输入在下、输出在上，控制框以加号连接时间建模和最优传输正则，结尾上下分放两类依据。",
+          "revise": "放宽红色动力系统框给复合函数下标留白，统一时间轴两端标记的位置。收窄右侧黑色括线，让理论保证和实验收益的绿色条目各自留在原框内。"
+        }
+      }
+    },
+    {
+      "id": "bb0e5057bf82",
+      "title": "Multi-Modal and Multi-Attribute Generation of Single Cells with CFGen",
+      "authors": "Alessandro Palma, Till Richter, Hanyi Zhang, Manuel Lubetzki, Alexander Tong, Andrea Dittadi, Fabian Theis",
+      "rank": "Poster",
+      "sha256": "bfca96e70ae84dbaee1e2d2ec7c504649597e7d2674227ec84cbe2bc7f3dddcd",
+      "sourcePdfSha256": "9f355757684f4d5d6cd77d61e2b03dcfe97eb20c6c8a4e7c1f7713efb6952076",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.11734",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/bb0e5057bf82.png",
+      "paper": "https://arxiv.org/abs/2407.11734",
+      "conference": "https://iclr.cc/virtual/2025/poster/31082",
+      "pdf": "https://arxiv.org/pdf/2407.11734#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Gene expression cell",
+      "content": {
+        "zh-CN": {
+          "heading": "单细胞潜变量分接双解码器",
+          "analysis": "左侧灰红渐变框上方是概率路径，下方多种属性汇入条件变量。右侧从同一潜表示分出伯努利和负二项两路，分别用图标指向同一细胞中的两种模态。",
+          "draw": "把条件流画成横向渐变带，两端配先验与目标分布曲线，底部用括号收拢属性图标。右半将两个梯形解码器上下对齐，配原始分布公式、模态名称和细胞汇合图。",
+          "revise": "将上下分布公式分别靠近对应输出方框，放大属性图标与条件变量间距。保留上路连接可及性、下路连接表达量，末端两根弧线各自指向细胞内对应图标。"
+        }
+      }
+    },
+    {
+      "id": "823b354d876b",
+      "title": "Multi-objective Differentiable Neural Architecture Search",
+      "authors": "Rhea Sanjay Sukthanker, Arber Zela, Benedikt Staffler, Samuel Dooley, Josif Grabocka, Frank Hutter",
+      "rank": "Poster",
+      "sha256": "f481e9291b9a7549230ce9b10f4915a7c6d11aad79d5bca9a3c6d037c01a4de4",
+      "sourcePdfSha256": "10c713384d58b275143ef241037e31e5221fcfbee4c591df9c0b9ed723ee9a23",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.18213",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/823b354d876b.png",
+      "paper": "https://arxiv.org/abs/2402.18213",
+      "conference": "https://iclr.cc/virtual/2025/poster/30667",
+      "pdf": "https://arxiv.org/pdf/2402.18213#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "设备特征分流的多目标架构搜索",
+          "analysis": "左上偏好权重与下方设备特征汇入绿色超网络，采样架构同时送入蓝色超网和多层预测器。右侧公式把各目标损失与跨设备梯度更新对应起来。",
+          "draw": "沿横向布置偏好采样、梯形超网络和架构采样器，向上接带彩色候选边的超网，向下接按目标叠放的预测器，另从设备表引出各自的特征线。",
+          "revise": "把采样器下方的多根弧线分开接入预测器上沿，设备特征统一从左接入。放大混合算子小图例，保留架构采样前后两个不同的符号。"
+        }
+      }
+    },
+    {
+      "id": "91f7653d4ece",
+      "title": "REMI: Reconstructing Episodic Memory During Internally Driven Path Planning",
+      "authors": "Zhaoze Wang, Genela Morris, Dori Derdikman, Pratik Chaudhari, Vijay Balasubramanian",
+      "rank": "Poster",
+      "sha256": "ace4c74c42f49600490daf6612b11193b1470009ba7e8dd6921ac21b8b49915c",
+      "sourcePdfSha256": "c0bdd4bd1a6e6da1c1685950f1c613e10422e7dec1893a2d816fc03f4b3ee748",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2507.02064",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/91f7653d4ece.png",
+      "paper": "https://arxiv.org/abs/2507.02064",
+      "conference": "https://neurips.cc/virtual/2025/poster/118558",
+      "pdf": "https://arxiv.org/pdf/2507.02064#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "海马与内嗅皮层回路及细胞响应图",
+          "analysis": "左半上下两个循环子网由蓝色双向通路相连，周围嵌入不同细胞的空间场和调谐曲线。右半按来源与去向划分连接矩阵，成组热图展示细胞响应。",
+          "draw": "用上下相接的两个圆形子网画脑区回路，在外围用细引线接位置场、网格场、速度曲线和方向极图。右侧按细胞群排分块矩阵及对应时长的响应图阵列。",
+          "revise": "扩大两套连接矩阵顶部的列标间距，让速度与方向缩写分开。上排热图的两个时长标签各自居中覆盖两行，保留矩阵横向为来源、纵向为去向。"
+        }
+      }
+    },
+    {
+      "id": "38ee714f255e",
+      "title": "Multimodal Latent Language Modeling with Next-Token Diffusion",
+      "authors": "Yutao Sun, Hangbo Bao, Wenhui Wang, Zhiliang Peng, Li Dong, Shaohan Huang, Yaoyao Chang, Jianyong Wang, Furu Wei",
+      "rank": "Spotlight",
+      "sha256": "3a6b690b81dc24e05442eca1f6e89b1d246e76bd69c58b42a17f591b70e84a2f",
+      "sourcePdfSha256": "710040b9a28ad7c707d0d5847e019b0c35ba4cb790fd305776a7ff638e1d3051",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/38ee714f255e.png",
+      "paper": "https://proceedings.mlr.press/v306/sun26c.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64225",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Causal Transformer Language Modeling Latent Language Modeling",
+      "content": {
+        "zh-CN": {
+          "heading": "离散词元与连续向量的因果建模对照",
+          "analysis": "两个并排结构均由浅蓝色因果变换层和灰色三角连接组成。左边输入输出全用圆点，右边在部分位置换成分段色条，显示连续向量与离散词元共存。",
+          "draw": "固定两栏的层高与五个序列位置，画出从下至上的因果连接。以暖色圆点表示离散词元，以渐变分段矩形表示连续向量，右栏在输入和预测端按序错开一位。",
+          "revise": "减淡两层之间的斜虚线并加粗垂直输入输出箭头。把每根连续色条的中心对准所在序列位置，核对右下三根向量与右上三根向量的移位关系。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 6,
+  "pages": 11,
+  "next": "data/agent/agents/07.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "5db3ec886a8d",
+      "title": "DrugSAGE: Self-evolving Agent Experience for Efficient State-of-the-Art Drug Discovery",
+      "authors": "Yikun Zhang, Xiwei Cheng, Tianyu Liu, Yuanqi Du, and Wengong Jin",
+      "rank": "Poster",
+      "sha256": "8a102f3003eb7639c29eae0dd236af7112ae762e24331976bc989e4b1f7ff467",
+      "sourcePdfSha256": "76bbecd44b229d4d13e24410213a891b1f9799b49a6a9465b99c88f340d7c0a3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.15461",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/5db3ec886a8d.png",
+      "paper": "https://arxiv.org/abs/2605.15461",
+      "conference": "https://neurips.cc/virtual/2026/poster/149474",
+      "pdf": "https://arxiv.org/pdf/2605.15461#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Time verified Repositories",
+      "content": {
+        "zh-CN": {
+          "heading": "按预算分流的经验检索与树搜索",
+          "analysis": "左侧绿色支路构建技能库，橙色主线从任务路由分为零预算直接返回与有预算的筛选、细化和集成。底部紫框将方案、改动和执行记录分区，箭头标示读写方向。",
+          "draw": "先画新任务与下方探索智能体、技能库，再从任务横接路由。零预算分支向下止于奖杯，有预算分支展开多棵树和集成框，底部用紫线连接经验库与路由、搜索。",
+          "revise": "拉开技能库顶部绿线与橙色外框的间距。将经验读取实线和执行回写虚线分列在树搜索框底部，给两个预算条件留白，避免直接返回的奖杯看似连向筛选。"
+        }
+      }
+    },
+    {
+      "id": "92f164d81f6e",
+      "title": "ACC-Collab: An Actor-Critic Approach to Multi-Agent LLM Collaboration",
+      "authors": "Andrew Estornell, Jean-Francois Ton, Yuanshun Yao, Yang Liu",
+      "rank": "Poster",
+      "sha256": "d5328725efaf019d162d67559ed8aa9bb6ed76024bdf33e01d147307b9792382",
+      "sourcePdfSha256": "441703e51f293a2050bebd2ac5eed2cfee01222611c01c1d98021e0ff90837ad",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.00053",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/92f164d81f6e.png",
+      "paper": "https://arxiv.org/abs/2411.00053",
+      "conference": "https://iclr.cc/virtual/2025/poster/28401",
+      "pdf": "https://arxiv.org/pdf/2411.00053#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三路辩论轨迹汇成偏好对",
+          "analysis": "橙蓝角色从同一轮对话分出三路，居中的自然辩论同时接入上下两个质量差计算圆。绿色与红色引导结果按阈值组成偏好对，右侧训练后沿底部回流。",
+          "draw": "画演员与评论者的成对消息，上中下分别表示趋向答案、自然讨论和偏离答案。用自然轨迹作共同参照，将满足条件的配对收入圆柱库，再连回两类模型训练。",
+          "revise": "加宽两枚质量差圆与偏好库之间的距离，使倾斜的条件式避开箭头尖端。保留上下分支的条件先后，逐对核对入库时橙、绿、红消息的排列。"
+        }
+      }
+    },
+    {
+      "id": "258eddccb196",
+      "title": "Economy of Minds: Emerging Multi-Agent Intelligence with Economic Interactions",
+      "authors": "Zhenting Qi, Huangyuan Su, Ao Qu, Chenyu Wang, Yu Yao, Han Zheng, Kushal Chattopadhyay, Guowei Xu, Zihan Wang, Weirui Ye, Vijay Janapa Reddi, Ju Li, Paul Pu Liang, Himabindu Lakkaraju, Sham Kakade, Yilun Du",
+      "rank": "Poster",
+      "sha256": "db1a1e979c77c13aa4407c255bee1cc69b288ac524a02b5305c46026b3f5ab8b",
+      "sourcePdfSha256": "38b15c5d525de6e2ea0ca2a335d43d351fc5238801ac993372f690fd70a89089",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.02859",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/258eddccb196.png",
+      "paper": "https://arxiv.org/abs/2606.02859",
+      "conference": "https://neurips.cc/virtual/2026/poster/150266",
+      "pdf": "https://arxiv.org/pdf/2606.02859#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "任务流上的六帧智能体群落演化",
+          "analysis": "六个圆角快照通过黑三角锚定在向右的任务流上。浅色圆点代表群体成员，黑边圈标新建、灰叉标淘汰，小箭头展示每个阶段成员间的连接。",
+          "draw": "沿一条任务时间轴等距摆放六幅群体快照，保持成员色彩可追踪。用描边提示新增节点、叉号提示移除节点，以细箭头绘制局部拓扑，末端加省略号。",
+          "revise": "增大快照内的细箭头，缩短箭杆以免箭头埋进节点。适当减淡灰叉，让被淘汰节点的原色仍可辨，并使六枚黑三角分别对准各帧中心。"
+        }
+      }
+    },
+    {
+      "id": "2d1889168a75",
+      "title": "Agents' Room:  Narrative Generation through Multi-step Collaboration",
+      "authors": "Fantine Huot, Reinald Kim Amplayo, Jennimaria Palomaki, Alice Shoshana Jakobovits, Elizabeth Clark, Mirella Lapata",
+      "rank": "Poster",
+      "sha256": "8bb9718c17b05f9d829e5dc4b91da74c06f3817b3beddca51c4b03f73f73c612",
+      "sourcePdfSha256": "8fd573ce115131cfae3b909179bbb6c66a6e9de30cbd83824cd8fa8c65dd5e2b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.02603",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/2d1889168a75.png",
+      "paper": "https://arxiv.org/abs/2410.02603",
+      "conference": "https://iclr.cc/virtual/2025/poster/30214",
+      "pdf": "https://arxiv.org/pdf/2410.02603#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Scratchpad Orchestrator Planning Agents",
+      "content": {
+        "zh-CN": {
+          "heading": "拼图式共享草稿与写作分工",
+          "analysis": "指挥者位于输入与输出之间，下方用蓝、粉虚框分开规划和写作角色。顶端共享草稿由同色拼片连接，可从每一块反查对应贡献者。",
+          "draw": "以指挥者为中心横向串联文档输入输出，下面分组排列四名规划角色与五名写作角色。上方将输入和各角色贡献按色拼成草稿条，用双向箭头连接指挥者。",
+          "revise": "加宽右侧写作组并错开长角色名，避免高潮和相邻阶段的文字相碰。逐块对齐两组人像与草稿拼片的色阶，保留最左绿片对应输入文档。"
+        }
+      }
+    },
+    {
+      "id": "2d0daeaf34f7",
+      "title": "ClinTutor-R1: Advancing Scalable and Robust One-to-Many Alignment in Clinical Socratic Education",
+      "authors": "Zhitao He, Haolin Yang, Zeyu Qin, Yi R. Fung",
+      "rank": "Spotlight",
+      "sha256": "871050b4e6de3c4cf7907f97b2f283887f8f3802b44595d8f9e31a39419b5e28",
+      "sourcePdfSha256": "4535391e69591ec992d13408df3e6844a29ac7743f2eba20455e2e8c232ffb9d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/2d0daeaf34f7.png",
+      "paper": "https://proceedings.mlr.press/v306/he26as.html",
+      "conference": "https://icml.cc/virtual/2026/poster/66715",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "agents",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "Dyadic Interaction Thinking: The user Goal: Balance",
+      "content": {
+        "zh-CN": {
+          "heading": "临床教学从单人到小组的对齐",
+          "analysis": "上部机器人与单个学员双向沟通，中部换成三人协作圈，多条思考气泡指向导师。下部折线把学员人数与教学表现对应，橙线突出所提模型。",
+          "draw": "纵排三个分区，用蓝色虚线隔开单人教学、多学员协作与规模实验。分别画师生双向箭头和组内虚线关系，底部以不同点形的四条曲线展示人数变化时的评分。",
+          "revise": "给中段目标气泡与各学员气泡分配独立的引线落点，避免在机器人天线旁交叉。把折线图中的模型小图标移近对应名称，勿覆盖橙线与上方虚线的交会处。"
+        }
+      }
+    },
+    {
+      "id": "da06f49254f8",
+      "title": "PeFLL: Personalized Federated Learning by Learning to Learn",
+      "authors": "Jonathan Scott, Hossein Zakerinia, Christoph H. Lampert",
+      "rank": "Poster",
+      "sha256": "8758ba3dc0179f9a77f333e2318d5059fe6fc6f6463aec1d9f055452f2a0a91c",
+      "sourcePdfSha256": "e2cdcde45b94d21b7250c0d6b3c290e6a686074fbd8249c0d193489d481dd016",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.05515",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/da06f49254f8.png",
+      "paper": "https://arxiv.org/abs/2306.05515",
+      "conference": "https://iclr.cc/virtual/2024/poster/18806",
+      "pdf": "https://arxiv.org/pdf/2306.05515#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Server Client",
+      "content": {
+        "zh-CN": {
+          "heading": "服务端与客户端的三次斜向通信",
+          "analysis": "上下两条圆角横栏代表服务器与客户端，三根斜箭依次下行、上行、再下行，箭旁标注把嵌入网络、客户端描述符和个性化模型对应到传输方向。",
+          "draw": "用淡紫和淡红两条等宽横栏隔出通信区，按从左到右的顺序折线式排列三次传输。首段下发嵌入网络，中段回传描述符，尾段下发个性化模型，符号沿对应箭头排布。",
+          "revise": "加深横栏底色以衬托白字，将三组斜排标签与箭杆的距离调匀。给中间上行箭头的尖端留白，避免描述符符号贴近服务器边缘而被误归到下一段。"
+        }
+      }
+    },
+    {
+      "id": "cf6d900bb9e7",
+      "title": "Asynchronous Federated Reinforcement Learning with Policy Gradient Updates: Algorithm Design and Convergence Analysis",
+      "authors": "Guangchen Lan, Dong-Jun Han, Abolfazl Hashemi, Vaneet Aggarwal, Christopher G. Brinton",
+      "rank": "Poster",
+      "sha256": "ed07b2d55854d597e9c0ddc2dd5cc3eb88dc60c0558c733d92898d40ba2b4d48",
+      "sourcePdfSha256": "374946f3e8fafb83d62b7fe4d2b2b52da02417aef50da562ccc482cee397431a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.08003",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/cf6d900bb9e7.png",
+      "paper": "https://arxiv.org/abs/2404.08003",
+      "conference": "https://iclr.cc/virtual/2025/poster/30959",
+      "pdf": "https://arxiv.org/pdf/2404.08003#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Server Environment computing",
+      "content": {
+        "zh-CN": {
+          "heading": "异步策略更新的轮次快照",
+          "analysis": "顶部时间轴抽取第一、第二和第 k 步，黄色人物轮换标出先完成计算者。金色上下行箭头连向服务器，绿色箭头连环境，紫框放大首轮本地过程。",
+          "draw": "沿全局步数横排三组服务器和智能体，每轮只给完成者着色，分别标梯度上传与新策略下发。左侧引出局部放大框，分解策略接收、延迟调整和采样计算。",
+          "revise": "将成对金箭头平行错开，参数下标贴近各自方向。首轮紫框引线绕开编号 N，增加底部蓝带高度，让采样分布式和环境标签各有空间。"
+        }
+      }
+    },
+    {
+      "id": "4aafde434218",
+      "title": "Automated Design of Agentic Systems",
+      "authors": "Shengran Hu, Cong Lu, Jeff Clune",
+      "rank": "Poster",
+      "sha256": "1b471ca32fdb45ac4ff283e823e7d5905455a6ac57e4924e79698ebc0de886fa",
+      "sourcePdfSha256": "32eb1c1a6888e35fae0f618e33c58698b54d9c49bc063fef91ee591719fca376",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.08435",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/4aafde434218.png",
+      "paper": "https://arxiv.org/abs/2408.08435",
+      "conference": "https://iclr.cc/virtual/2025/poster/28073",
+      "pdf": "https://arxiv.org/pdf/2408.08435#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Meta Agent Task New Agent",
+      "content": {
+        "zh-CN": {
+          "heading": "元智能体搜索环与档案实例",
+          "analysis": "黑色折线串起元智能体、新方案与档案库，蓝色自环单独表示方案迭代。档案下方用虚线引出三种结构，分别展示同行评议、视觉验证和分治协作。",
+          "draw": "画一条从已有档案取材、提出新智能体、测试并回存的闭环。右端展开方案摘要、名称和代码字段，底部用三张小流程图展示档案中不同的协作方式。",
+          "revise": "缩短顶部回路的垂直空隙，给蓝色自检环与主环留出明显间隔。下排统一任务框和答案框的尺寸，保留评议回路、串行验证和分治汇总各自的箭头方向。"
+        }
+      }
+    }
+  ]
+}

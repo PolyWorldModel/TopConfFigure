@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 11,
+  "pages": 20,
+  "next": "data/agent/architecture/12.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "29c00f88de52",
+      "title": "Masked Autoencoders with Multi-Window Local-Global Attention Are Better Audio Learners",
+      "authors": "Sarthak Yadav, Sergios Theodoridis, Lars Kai Hansen and Zheng-Hua Tan",
+      "rank": "Poster",
+      "sha256": "1d269fc01af26bc28c28436a222a91cf48fb424fa525d54fab116676e9164740",
+      "sourcePdfSha256": "8f98a3c84968f92437f4759d15d0ea28e14d3d43e4b5db197602c845a397e085",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.00561",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/29c00f88de52.png",
+      "paper": "https://arxiv.org/abs/2306.00561",
+      "conference": "https://iclr.cc/virtual/2024/poster/18683",
+      "pdf": "https://arxiv.org/pdf/2306.00561#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "多窗口注意力与音频掩码重建",
+          "analysis": "左图用不同颜色的分块条表示各注意力头的窗口大小，向上汇入拼接层。右图把遮挡频谱拆成可见块，编码后补回灰色掩码，再由黄色解码器重建。",
+          "draw": "左半自下而上展开 V、K、Q 三路多窗口注意力，让各头按颜色对应后汇合。右半横向画频谱切块、编码、插回掩码和复原，只在解码器标 MW-MHA。",
+          "revise": "放大左图各窗口的细小分隔线和全局注意力括号，避免叠层边缘粘连。右图保持灰块插入位置与原频谱遮挡一致，给黄色解码框加宽容纳缩写。"
+        }
+      }
+    },
+    {
+      "id": "8b4d9220b98a",
+      "title": "MgNO: Efficient Parameterization of Linear Operators via Multigrid",
+      "authors": "Juncai He, Xinliang Liu and Jinchao Xu",
+      "rank": "Poster",
+      "sha256": "acc0525d98212c81946886a6be4a5797e032532ec51bab8dc15acb7feacd4f26",
+      "sourcePdfSha256": "ce9e4fcfc0b7e0d2ef873c648cc4bffb5ba392f503eace235c28e03592c85490",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.19809",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/8b4d9220b98a.png",
+      "paper": "https://arxiv.org/abs/2310.19809",
+      "conference": "https://iclr.cc/virtual/2024/poster/19328",
+      "pdf": "https://arxiv.org/pdf/2310.19809#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "多重网格的三级回升与跳连",
+          "analysis": "透视色块由大变小再回升，蓝实箭头表示同层迭代，绿线向下限制、黑线向上延拓。蓝虚线跨过中间层，在绿色加号处与回升特征汇合并归一化。",
+          "draw": "把多通道场画成斜立薄片，按细、中、粗三级排成阶梯。左侧逐层下采样，底部连续迭代后从右侧回升，在两层跳连末端放加号，右下示意算子作用。",
+          "revise": "加大最底层薄片间距，避免蓝色迭代箭头被遮。将两处绿色加号移到黑色延拓线与蓝虚线的交点，清理左下图例线段周围的细小灰框。"
+        }
+      }
+    },
+    {
+      "id": "5f50d60718fa",
+      "title": "In-Context Learning of Temporal Point Processes with Foundation Inference Models",
+      "authors": "David Berghaus, Patrick Seifner, Kostadin Cvejoski, César Ojeda, Ramsés J. Sánchez",
+      "rank": "Poster",
+      "sha256": "e5147406af6fde192387c0334baf327e94530f2c7b5b06ad0cc097cbd9a20c9c",
+      "sourcePdfSha256": "2a80125a4f80a26ed551eb739c532a33e37aa96eb1d6470c0ff25d9d55863430",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.24762",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/5f50d60718fa.png",
+      "paper": "https://arxiv.org/abs/2509.24762",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008085",
+      "pdf": "https://arxiv.org/pdf/2509.24762#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "History Transformer Time",
+      "content": {
+        "zh-CN": {
+          "heading": "事件历史查询与标记条件强度",
+          "analysis": "左侧多条带不同线型的事件时间轴进入编码器，历史序列从下方单独接入解码器查询端。粉色事件标记在空心圆处汇合，右端蓝色参数向下给出条件强度。",
+          "draw": "用短竖线、虚线和点线描述带标记事件，按时间排成多行。编码器输出分接解码器的值和键，截到时刻 t 的历史提供查询，汇入标记后列出三个估计参数。",
+          "revise": "拉开历史框中最后一个事件与粉色时刻线的间距，给编码器分叉线留出清楚的直角。检查标记箭头在解码器之后汇入，右侧参数上下标完整可读。"
+        }
+      }
+    },
+    {
+      "id": "c1ffadc234fd",
+      "title": "Multi-modal Gaussian Process Variational Autoencoders for Neural and Behavioral Data",
+      "authors": "Rabia Gondur, Usama Bin Sikandar, Evan Schaffer, Mikio Christian Aoi, Stephen L Keeley",
+      "rank": "Poster",
+      "sha256": "f8164862cbf29ec505349bb82778b6502247a02bcdeded6db9d1301b8eab2ae4",
+      "sourcePdfSha256": "b22d433c4448666e4e941cfaeaf6cbb73383f4eec011bacd010d0cd8e9d22cc0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.03111",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/c1ffadc234fd.png",
+      "paper": "https://arxiv.org/abs/2310.03111",
+      "conference": "https://iclr.cc/virtual/2024/poster/18372",
+      "pdf": "https://arxiv.org/pdf/2310.03111#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "true latent network",
+      "content": {
+        "zh-CN": {
+          "heading": "傅里叶潜变量与旋转数字重建",
+          "analysis": "上方将按时间堆叠的数字帧编码到频域，再经逆变换得到时域潜变量并解码。下方从左到右对照重建帧、三组角度轨迹和均方误差棒，黑虚线标出真实角度。",
+          "draw": "用浅绿模块串起图像序列、编码器、频率映射、变分参数、逆傅里叶变换和解码器。下排按模型排重建样例，旁列三幅角度折线与一幅误差汇总图。",
+          "revise": "把下排模型名与样例行中心对齐，给角度纵轴和数字帧之间增加留白。加宽最右图例以容纳剪枝模型名，四种颜色贯穿轨迹和误差棒，黑虚线仅表示真值。"
+        }
+      }
+    },
+    {
+      "id": "7b3a2d1bd84d",
+      "title": "A Little Goes a Long Way: Efficient Long Context Training and Inference with Partial Contexts",
+      "authors": "Suyu Ge, Xihui Lin, Yunan Zhang, Jiawei Han, Hao Peng",
+      "rank": "Poster",
+      "sha256": "ced3c040fb2bf5c0c5267a31e5ae05c6f148a1c6e59aa5d84ca43fe0e5b80180",
+      "sourcePdfSha256": "3db0cafea8db920b317600b04df3508e0f19dc7ad4de83473156142b47ccbc2f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.01485",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/7b3a2d1bd84d.png",
+      "paper": "https://arxiv.org/abs/2410.01485",
+      "conference": "https://iclr.cc/virtual/2025/poster/29510",
+      "pdf": "https://arxiv.org/pdf/2410.01485#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "中层全注意力与两种稀疏掩码",
+          "analysis": "左边三段网络以整条绿色表示中层全注意力，上下两段只在部分位置着色。右边两张方格掩码分别呈现首列加斜带、左侧固定列加稀疏块的可见区域。",
+          "draw": "将上下两段缩减键值的层画成浅绿间隔条，中段填满绿色，词元沿竖箭头输入输出。右侧并排绘制两张等大的因果掩码，灰底上逐格填出可见位置。",
+          "revise": "统一两张掩码的格宽与边框粗细，保留左图首列和右图前两列各自的可见范围。左侧词元按箭头中心排齐，注意输入与输出相差一个词元。"
+        }
+      }
+    },
+    {
+      "id": "00522085b586",
+      "title": "Structured Sparse Transition Matrices to Enable State Tracking in State-Space Models",
+      "authors": "Aleksandar Terzić, Nicolas Menet, Michael Hersche, Thomas Hofmann, Abbas Rahimi",
+      "rank": "Spotlight",
+      "sha256": "40ab3e541c495577d6f04a671b3bcd3cce6cb2a33856301d0f02c54aff207773",
+      "sourcePdfSha256": "5ff516601375266b1ab8747d0cb2c9c177f5417ea56ae272d75a439cba8aa2a7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.22284",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/00522085b586.png",
+      "paper": "https://arxiv.org/abs/2509.22284",
+      "conference": "https://neurips.cc/virtual/2025/poster/118046",
+      "pdf": "https://arxiv.org/pdf/2509.22284#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Magnitude Phase Column",
+      "content": {
+        "zh-CN": {
+          "heading": "列独热与复对角矩阵双路生成",
+          "analysis": "同一输入分入上方薄荷绿和下方浅蓝两区。前者对候选矩阵加权再逐列稀疏化，后者分别预测幅值与相位，右端乘法节点将两路接成状态转移矩阵。",
+          "draw": "上层串联线性映射、Softmax、候选矩阵求和与列稀疏化，下层并排画幅值和相位网络并合成为复对角项，末端按先P后D的次序写出乘积。",
+          "revise": "把列和约束移到垂直输出线右侧独立排版，给下层相位指数留出上标高度。区分复对角项的合成节点与最终矩阵乘法，维持两条输入线的来源。"
+        }
+      }
+    },
+    {
+      "id": "8ffb12ce7ff1",
+      "title": "A Unified Framework for Forward and Inverse Problems in Subsurface Imaging using Latent Space Translations",
+      "authors": "Naveen Gupta, Medha Sawhney, Arka Daw, Youzuo Lin, Anuj Karpatne",
+      "rank": "Poster",
+      "sha256": "3ae8fb9463dd32b582aed68c8c660bcf881db4a6052eafa7660e966367cff811",
+      "sourcePdfSha256": "5ef8e3e4e7ac08f0e0fae4a03f4ccddf66aa37ab1c473ff2f9d74c7971aac1b4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.11247",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/8ffb12ce7ff1.png",
+      "paper": "https://arxiv.org/abs/2410.11247",
+      "conference": "https://iclr.cc/virtual/2025/poster/27736",
+      "pdf": "https://arxiv.org/pdf/2410.11247#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "速度场与地震波形的双向潜空间映射",
+          "analysis": "左边速度热图和右边地震波形各有一对编码器与解码器。蓝绿潜变量堆栈夹着两块粉色映射，内外反向箭头共同标明正演和反演的读图方向。",
+          "draw": "对称放置速度场、波形及其重建样例，向内编码到蓝绿两组潜特征。中间用上下相反的映射块连接两域，在外缘加长虚箭头分别标注正演和反演。",
+          "revise": "增强两组潜变量上方波浪号与重建符号的辨识度，居中对齐粉色映射框和短箭头。沿上路从速度读到波形，再沿下路反查输出端解码器。"
+        }
+      }
+    },
+    {
+      "id": "edbc95204af1",
+      "title": "NfgTransformer: Equivariant Representation Learning for Normal-form Games",
+      "authors": "Siqi Liu, Luke Marris, Georgios Piliouras, Ian Gemp, Nicolas Heess",
+      "rank": "Poster",
+      "sha256": "c1a9ac5f6bf762964c584f39a814a452edf1e1df5289b2ddc3e36a5dc298a548",
+      "sourcePdfSha256": "d90873560b5840bb19ea43fcc76d830dc5829d5d48995fbdfddd9cc4534890d0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.08393",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/edbc95204af1.png",
+      "paper": "https://arxiv.org/abs/2402.08393",
+      "conference": "https://iclr.cc/virtual/2024/poster/19458",
+      "pdf": "https://arxiv.org/pdf/2402.08393#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "NfgTransformer NfgTransformerBlock Action-to-play",
+      "content": {
+        "zh-CN": {
+          "heading": "博弈动作嵌入的三段注意力更新",
+          "analysis": "上方概览把收益张量与零初始化动作嵌入送入重复模块，下方放大模块内部，红、青、橙三段注意力由虚线集合和重排箭头衔接，底部长线传递查询。",
+          "draw": "把博弈编码器画成总览和展开图，顶层标模块重复次数。展开动作到联合动作、自身对局信息交叉注意力和动作间更新，分别标注查询及键值来源。",
+          "revise": "压淡上下框之间的展开阴影，给中部重排箭头和两组集合公式补足竖向间距。检查交叉注意力上方接键值、下方接查询，区分外层与末段重复次数。"
+        }
+      }
+    }
+  ]
+}

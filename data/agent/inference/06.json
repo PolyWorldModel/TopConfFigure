@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 6,
+  "pages": 19,
+  "next": "data/agent/inference/07.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "3b7e53ead952",
+      "title": "Provably Safe, Yet Scalable Reinforcement Learning",
+      "authors": "Kai S. Yun, Zeyang Li, Navid Azizan",
+      "rank": "Spotlight",
+      "sha256": "a92eaaca6e5f7458b3e67b1c26d12224de3dc2ad0bd5525069e4c1c408928fdb",
+      "sourcePdfSha256": "fac69a05852b5954b516e52c3c2d6b2e253d5e68dc97089dd24bc7b5f9094db3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.14536",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/3b7e53ead952.png",
+      "paper": "https://arxiv.org/abs/2606.14536",
+      "conference": "https://neurips.cc/virtual/2026/poster/152935",
+      "pdf": "https://arxiv.org/pdf/2606.14536#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "安全到达策略接入控制不变层",
+          "analysis": "左侧米黄色阶段用集合扩张和三种轨迹说明安全到达训练，中间灰框组合基础控制器与冻结策略。右侧粉色阶段把控制不变层接入策略网络并标出反向传播。",
+          "draw": "按两阶段呈现安全强化学习。先在嵌套区域中画快慢到达与不安全轨迹，再用分段公式组织备用策略，右端并列受约束目标、网络反馈回路与控制不变层判别图。",
+          "revise": "拉开左侧回报公式与轨迹图例，给右侧反向传播箭头独立走线。保留第一阶段对应子问题二、第二阶段对应子问题一的次序，核对绿红虚线各自的安全含义。"
+        }
+      }
+    },
+    {
+      "id": "0c99587d7af5",
+      "title": "Flow Map Distillation Without Data",
+      "authors": "Shangyuan Tong, Nanye Ma, Saining Xie, Tommi Jaakkola",
+      "rank": "Poster",
+      "sha256": "113aa63009d89800379475d7ce216646db52cf3e8cc92a757a76cc5b947cc810",
+      "sourcePdfSha256": "07d4aa3ddd1824ad492b65bc75f31d22895aa8fdb7480fce9f6181caa0e4bea0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.19428",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/0c99587d7af5.png",
+      "paper": "https://arxiv.org/abs/2511.19428",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/39093",
+      "pdf": "https://arxiv.org/pdf/2511.19428#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "sample add noise",
+      "content": {
+        "zh-CN": {
+          "heading": "双向分布演化与两条蒸馏轨迹",
+          "analysis": "上半橙色加噪向左、蓝色采样向右，绿色框圈住共同先验，红框对比中间分布。下半两条虚曲线配红绿向量，向量颜色与各自目标式中的函数呼应。",
+          "draw": "先用两排嵌套等密度轮廓交代数据和教师从何处一致、何处偏离，再纵排两幅轨迹示例。以圆点标向量起讫，红色表示映射项、绿色表示速度项，公式随图置下。",
+          "revise": "加深橙蓝两排的箭头与标签，保持加噪和采样方向相反。下排分别保留绿箭头从橙点和黑点出发的差异，核对公式中的彩色函数与对应向量一致。"
+        }
+      }
+    },
+    {
+      "id": "258992f9fa33",
+      "title": "An Emulator for Fine-tuning Large Language Models using Small Language Models",
+      "authors": "Eric Mitchell, Rafael Rafailov, Archit Sharma, Chelsea Finn, Christopher D. Manning",
+      "rank": "Poster",
+      "sha256": "2f27057c36aa332c12e0db6af063cfef3e2d08275e426bcab943600b0980cfdb",
+      "sourcePdfSha256": "f82019ba5ac86ec88dd58e3e807936641fe448c065fb79537cb581d5fe4af429",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.12962",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/258992f9fa33.png",
+      "paper": "https://arxiv.org/abs/2310.12962",
+      "conference": "https://iclr.cc/virtual/2024/poster/19092",
+      "pdf": "https://arxiv.org/pdf/2310.12962#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "大小模型两段训练的交叉组合",
+          "analysis": "上下两行用方块大小区分模型规模，蓝色实箭头到基础模型，绿色虚箭头到对话模型。右框先列同规模训练的两道等式，再把跨规模组合保留成带问号的问题。",
+          "draw": "把小模型与大模型排成两行，每行依次放初始、基础、对话状态，用四个不同字母标两种规模的预训练与微调。右侧以同色代数式并列已知配对和待研究配对。",
+          "revise": "将斜排的规模说明改为左对齐行标，让两行箭头中心落在同一列。取消字母重阴影，保留深浅蓝绿差异，逐式核查交叉配对为 A 加 D、C 加 B，问号仍在。"
+        }
+      }
+    },
+    {
+      "id": "30d19ee61bf5",
+      "title": "Weak-to-Strong 3D Object Detection with X-Ray Distillation",
+      "authors": "Alexander Gambashidze, Aleksandr Dadukin, Maksim Golyadkin, Maria Razzhivina, Ilya Makarov",
+      "rank": "Poster",
+      "sha256": "7bddc1ba84fa0360a0c4677e18b2fda9fa632f93126b78a45fc33905f59f902a",
+      "sourcePdfSha256": "cad5ea392e78d262f83c354c9682b475d213390e84d586a405237e858d38e6a3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.00679",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/30d19ee61bf5.png",
+      "paper": "https://arxiv.org/abs/2404.00679",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/30116",
+      "pdf": "https://arxiv.org/pdf/2404.00679#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "点云补全前后的三维检测框叠图",
+          "analysis": "原始激光雷达帧位于左上，横向经过黄色补全模块得到车辆更稠密的右图。两条竖向检测路径各自输出框线叠图，蓝色真值框为红色和黄色预测提供共同参照。",
+          "draw": "用倒置的双支路展示点云补全对三维检测的影响。左列原始帧直达基线检测器，右列补全帧进入教师网络，底部以同一视角绘制两组预测框和真值框。",
+          "revise": "为两幅底图增设共用的三色线框图例，加深白底上较难辨认的黄色框，并用不同线型区分重叠边。保持车体点迹、框角和投影视角，不额外连接两个检测器。"
+        }
+      }
+    },
+    {
+      "id": "213c7afd3a38",
+      "title": "Bi-LoRA: Efficient Sharpness-Aware Minimization for Fine-Tuning Large-Scale Models",
+      "authors": "Yuhang Liu, Tao Li, Zhehao Huang, Zuopeng Yang, and Xiaolin Huang",
+      "rank": "Poster",
+      "sha256": "c3ca2021e7e4f913e8d8fd59d362603af27ec4d8a14b5fad04319b889bab17ff",
+      "sourcePdfSha256": "75030882d71ba3c11988f22a9f6a5dd6d1649183c9f849c9212e28f2f3e7519e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2508.19564",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/213c7afd3a38.png",
+      "paper": "https://arxiv.org/abs/2508.19564",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006423",
+      "pdf": "https://arxiv.org/pdf/2508.19564#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双低秩支路的反向优化与推理取舍",
+          "analysis": "灰色竖虚线隔开微调与推理。左边蓝色冻结矩阵与两对橙色梯形并列，蓝下箭头和红上箭头区分优化方向；右边保留主支路与原权重相加，图例解释辅助符号。",
+          "draw": "让训练和推理共用自下而上的输入输出布局。训练侧把主适配器、辅助适配器与冻结权重并排，在两支路上方分别标下降和上升，推理侧仅保留第一对因子及主干。",
+          "revise": "把实心梯度箭头与空心前向箭头稍作水平错位，给第二支路的归一化图标留出间隙。核对两个秩括号及因子编号，推理图中只显示第一支路并与原权重汇合。"
+        }
+      }
+    },
+    {
+      "id": "82b407351543",
+      "title": "Procedural Pretraining: Warming Up Language Models with Abstract Data",
+      "authors": "Liangze Jiang, Zachary Shinnick, Anton Van Den Hengel, Hemanth Saratchandran, Damien Teney",
+      "rank": "Oral",
+      "sha256": "880a4d64bcf56a46acc91f74a6c17b82752ceb3c29524c72bc9546e520ac2138",
+      "sourcePdfSha256": "3995a0c41f391ec41f062d2165b0bf6b8bde27aa4b3eb14a24adb5ddade7ea25",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/82b407351543.png",
+      "paper": "https://proceedings.mlr.press/v306/jiang26ap.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71170",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Language Code Math",
+      "content": {
+        "zh-CN": {
+          "heading": "程序化预训练到四域迁移柱图",
+          "analysis": "左侧集合运算样例经灯泡箭头过渡到自然语言、代码和数学语料。右侧四个小柱图用三色比较不同迁移范围，灰虚线标标准预训练基线，红框标出各域选定柱。",
+          "draw": "将抽象操作的输入输出对排在左端，中间竖放三类标准预训练样本，右边为四个评测域分别画带误差棒的三色柱图。逐域标明程序数据类型和度量，共享迁移图例。",
+          "revise": "为基线虚线和红色柱框分配独立图例标记，扩大四幅小图之间的纵轴留白。前三幅沿用困惑度，末幅保留准确率百分比，逐图核对红框位置与原有高低方向。"
+        }
+      }
+    },
+    {
+      "id": "7b2aa942f260",
+      "title": "HyPINO: Multi-Physics Neural Operators via HyperPINNs and the Method of Manufactured Solutions",
+      "authors": "Rafael Bischof, Michal Piovarči, Michael A. Kraus, Siddhartha Mishra, Bernd Bickel",
+      "rank": "Spotlight",
+      "sha256": "c20daaffacf394fe82c1ad9cf1caa03fa05b092c4cee4a175be89d3cc629fe66",
+      "sourcePdfSha256": "0499f8befc9323a7efdc1eb61a84d3dbc365d50803d950ece0178718d170382c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.05117",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/7b2aa942f260.png",
+      "paper": "https://arxiv.org/abs/2509.05117",
+      "conference": "https://neurips.cc/virtual/2025/poster/117629",
+      "pdf": "https://arxiv.org/pdf/2509.05117#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "HyPINO Swin Transformer Swin Block",
+      "content": {
+        "zh-CN": {
+          "heading": "物理场预测的训练全景与局部放大",
+          "analysis": "上排从有无监督样本经过绿色编码区、三层参数映射到两组评估式。左下虚线引出调制模块细节，右下将零样本场图和后续适配独立成区。",
+          "draw": "分两层说明物理场预测，训练层串联样本矩阵、编码器、逐层权重与残差评估。下层左侧放大调制和跳连，右侧并列零样本预测及迭代修正、微调两条适配路径。",
+          "revise": "缩短跨越样本区的虚线放大引线，避免误连到无监督样本的红叉。将三组全连接输出分别对准参数框，放大右侧评估公式下标并保留两类损失的分区。"
+        }
+      }
+    },
+    {
+      "id": "06d17d9a778d",
+      "title": "Speech Self-Supervised Learning Using Diffusion Model Synthetic Data",
+      "authors": "Heting Gao, Kaizhi Qian, Junrui Ni, Chuang Gan, Mark A. Hasegawa-Johnson, Shiyu Chang, Yang Zhang",
+      "rank": "Oral",
+      "sha256": "851360f5f1b8b3255cbb1629c9aba06f6940d168f1a768ad0366f0ae18bb1c2d",
+      "sourcePdfSha256": "293999cc4fb38c23111cc43c41c38a3d2e6ff5cb978c5a4462577beab9109af3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/06d17d9a778d.png",
+      "paper": "https://proceedings.mlr.press/v235/gao24j.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35493",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Dataset Train Network",
+      "content": {
+        "zh-CN": {
+          "heading": "实虚线分开语音合成与训练路径",
+          "analysis": "实线从小型真实语料穿过初始网络，将语音表示和说话人身份分两路送入修改与合成模块。下方虚线标训练来源，合成语料另以虚线接到黑底最终网络。",
+          "draw": "画一条黑白语音扩增链，用两个不同大小的圆柱代表真实集和合成集。以条码和斜纹条区分语音表示与身份，平行送入修改器和扩散合成器，另用虚线指出训练用集。",
+          "revise": "为底部训练虚线预留横向通道，在通往初始网络的分叉处加明显连接点。保持修改器两侧各有两根实箭头，合成集通往最终网络的虚线旁单独保留训练标签。"
+        }
+      }
+    }
+  ]
+}

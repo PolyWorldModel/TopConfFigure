@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 10,
+  "pages": 32,
+  "next": "data/agent/comparison/11.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "3ea7708673d9",
+      "title": "Turning Up the Heat: Min-p Sampling for Creative and Coherent LLM Outputs",
+      "authors": "Minh Nhat Nguyen, Andrew Baker, Clement Neo, Allen Roush, Andreas Kirsch, Ravid Shwartz-Ziv",
+      "rank": "Oral",
+      "sha256": "7c73be2558f2b9657928b928625194c5600add3ea812c18da8b40d8907076188",
+      "sourcePdfSha256": "e0741ff294435fec05f98159ed72df52b2a42ac61239a04aec25e1bb06247a69",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.01082",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/3ea7708673d9.png",
+      "paper": "https://arxiv.org/abs/2407.01082",
+      "conference": "https://iclr.cc/virtual/2025/oral/31888",
+      "pdf": "https://arxiv.org/pdf/2407.01082#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Index Lots of low-probability tokens leading to incoherence",
+      "content": {
+        "zh-CN": {
+          "heading": "四格采样分布与横纵截线",
+          "analysis": "按列固定高低置信分布，蓝柱看单项概率，红线读右轴累计概率。上排用竖线截取候选序列，下排横线标出随峰值改变的最低概率。",
+          "draw": "以两种置信度各画一列概率降序柱及累计曲线，上排分别展示核采样和固定数量采样，下排均用最小相对概率采样。灰色遮罩随截线方向变化，突出被筛除区域。",
+          "revise": "缩小四格中的粗黑箭头，移开压住红线的注释框，保留同列上下图相同的概率刻度。下排横线分别按本列最高柱计算，避免将相同比率画成相同绝对值。"
+        }
+      }
+    },
+    {
+      "id": "f5d5d88b52a6",
+      "title": "LSK3DNet: Towards Effective and Efficient 3D Perception with Large Sparse Kernels",
+      "authors": "Tuo Feng, Wenguan Wang, Fan Ma, Yi Yang",
+      "rank": "Poster",
+      "sha256": "376c38b8972ba4ab21ed75ff0ae245f912b10391616b3761cfd61e3835ee1c82",
+      "sourcePdfSha256": "d5a894b9c3be57645d499a9876023ef39bb5c311e45bb65eb88edbe97d067185",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.15173",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/f5d5d88b52a6.png",
+      "paper": "https://arxiv.org/abs/2403.15173",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/30698",
+      "pdf": "https://arxiv.org/pdf/2403.15173#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Channel-Wise Din/Dout Sparse weights",
+      "content": {
+        "zh-CN": {
+          "heading": "空间稀疏立方体与通道筛选",
+          "analysis": "左上完整网格和左下缺块网格以橙色突出同一空间组，分别展示共享与剪枝生长后的权重形态。右侧绿色薄片从多到少，单独说明按通道排序筛选。",
+          "draw": "用相同轴测视角画致密与稀疏卷积核，逐行放大橙色局部分组，展示共享权重及动态稀疏权重。另设蓝底窄栏，用成排薄片、回转箭头和下箭头表示通道排序与选择。",
+          "revise": "降低绿色分组网格的线宽，使缺失块的边缘不与分隔线混淆。把右栏的通道维度标记移到薄片外侧，保持两组空间坐标轴方向和橙色示例位置一致。"
+        }
+      }
+    },
+    {
+      "id": "13db7ffd1bbd",
+      "title": "Improving Sound Source Localization with Joint Slot Attention on Image and Audio",
+      "authors": "Inho Kim, Youngkil Song, Jicheol Park, Won Hwa Kim, Suha Kwak",
+      "rank": "Poster",
+      "sha256": "b4752274541c286af115bd1088ed6776c01c78499537935e2073158fae42aeb0",
+      "sourcePdfSha256": "9d420543e0eb0d06c13319c28c801eaa22ebbc55623b14bbc0a8e039f3054d09",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.15118",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/13db7ffd1bbd.png",
+      "paper": "https://arxiv.org/abs/2504.15118",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/34392",
+      "pdf": "https://arxiv.org/pdf/2504.15118#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Contrastive Learning Global Audio Feature",
+      "content": {
+        "zh-CN": {
+          "heading": "猫图与声波的双槽配对",
+          "analysis": "左边局部蓝块与整段音频特征配对，右边从共同初始槽分别指向图像和音频注意力。绿色区域标出猫与对应声音，红色双箭头只连接两路目标槽。",
+          "draw": "以猫和房屋的剪影配含两种声音的波形，左右对照局部图像配全局音频与联合槽注意力。让两路从同一组初始槽分出，用绿灰槽分开目标与干扰声源。",
+          "revise": "对齐波形中的声源图标与绿色时间窗，减淡猫身后灰色网格。把右侧红色双箭头对准上下绿色槽的中心，留出与旁边灰色槽的间隔。"
+        }
+      }
+    },
+    {
+      "id": "1fab39bfe0fe",
+      "title": "Mitigating Reward Hacking in RLHF via Bayesian Non-negative Reward Modeling",
+      "authors": "Zhibin Duan, Guowei Rong, Zhuo Li, Bo Chen, Mingyuan Zhou, Dandan Guo",
+      "rank": "Oral",
+      "sha256": "a5a3d69442426de16faaeab170ccfe4264ebefbc2a5969d3356d87579c99f077",
+      "sourcePdfSha256": "05c0bd77932df84dc939d98598b7fde708e56324d18f8166681cd26042c799a3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/1fab39bfe0fe.png",
+      "paper": "https://proceedings.mlr.press/v306/duan26c.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71087",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "奖赏特征纠缠与稀疏去偏",
+          "analysis": "上下两行复用向量乘法布局。上行质量、长度和风格的箭头交错汇入黄色特征格，下行各自落在不同格子，绿色权重列的留白显示去偏前后的区别。",
+          "draw": "画两行从输入对到标量奖励的矩阵乘法示意。上行让三个属性交叉指向多格表征并配稠密绿色权重，下行拆开属性落点，使用保留白格的权重列，末端放同色奖励方块。",
+          "revise": "拉开上排交叉箭头在黄色格顶边的落点，统一两排向量格宽及乘号、等号的水平位置。逐格保留下方特征和权重的白色位置，勿自行补色。"
+        }
+      }
+    },
+    {
+      "id": "326d9dae6959",
+      "title": "K-Sort Arena: Efficient and Reliable Benchmarking for Generative Models via K-wise Human Preferences",
+      "authors": "Zhikai Li, Xuewen Liu, Dongrong Joe Fu, Jianquan Li, Qingyi Gu, Kurt Keutzer, Zhen Dong",
+      "rank": "Poster",
+      "sha256": "0b8daf5712affd881b88e7810bd77f09b014c94745c1360582bf53975af3191a",
+      "sourcePdfSha256": "029072339537aa57f813ce0cc0b9ab87af973ae4a4f6ec2a8830793fb76db2e0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.14468",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/326d9dae6959.png",
+      "paper": "https://arxiv.org/abs/2408.14468",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/34676",
+      "pdf": "https://arxiv.org/pdf/2408.14468#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "One-on-One Free-for-All",
+      "content": {
+        "zh-CN": {
+          "heading": "双文档互选与四图全排序",
+          "analysis": "中间竖虚线隔开两种投票形式，左侧橙色文档以双向箭头相连，右侧四张绿框图围住交叉箭头。底部同一评审图标旁分别给出二选偏好和完整排序。",
+          "draw": "用左右两栏解释成对投票与多项排序，左列并置两份字母编号文档，右列用四宫格图像展示候选。各列下方放评审图标和一条与候选编号匹配的排序结果。",
+          "revise": "加深右侧四向箭头与浅绿图框，减淡图框里的山形符号以突出字母。让两侧结果条等高对齐，逐字核对四个候选在排序中各出现一次。"
+        }
+      }
+    },
+    {
+      "id": "7258f1d75371",
+      "title": "A Cognitive Process-Inspired Architecture for Subject-Agnostic Brain Visual Decoding",
+      "authors": "Jingyu Lu, Haonan Wang, Qixiang Zhang, Xiaomeng Li",
+      "rank": "Poster",
+      "sha256": "166f15228724dcc270476e50fb3eefe229e0be7ab053311b6b5d1e6c0224070f",
+      "sourcePdfSha256": "e91b28b0e9e90a9d271f66d77cc7289eb83ed3a88222d781d3d6d3b26a7b03f9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.02565",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/7258f1d75371.png",
+      "paper": "https://arxiv.org/abs/2511.02565",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010440",
+      "pdf": "https://arxiv.org/pdf/2511.02565#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Training Subject-specific Subject-agnostic",
+      "content": {
+        "zh-CN": {
+          "heading": "专属与共享脑解码器对照",
+          "analysis": "两张卡使用同样的脑图和风景图。左卡把未见个体接入专属解码器后画出杂乱结果，右卡将不同个体汇入共享模块，下方色带区分新个体的训练和测试开销。",
+          "draw": "并排绘制面向单个受试者与跨受试者的脑视觉解码。已见和未见个体使用不同脑图，左边分行显示重建差异，右边汇聚到一个解码器，底栏分别呈现新个体所需时间。",
+          "revise": "把未见个体标记移至两栏相同位置，明确右栏橙色回环只附于训练人群。分开排版已有训练和新个体测试耗时，保持左侧异常输出上的涂线可见。"
+        }
+      }
+    },
+    {
+      "id": "3eef19ebf70a",
+      "title": "ModaVerse: Efficiently Transforming Modalities with LLMs",
+      "authors": "Xinyu Wang and Bohan Zhuang and Qi Wu",
+      "rank": "Poster",
+      "sha256": "fc8f45f1539fa4e93d96fadabed0cb190c6a22ce8fe0b810ddffe7600c149be5",
+      "sourcePdfSha256": "744a9aa88f345f869d6d69ee76f0f4a519f5a80d1f4fa0729f7c0053f0e195f8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2401.06395",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/3eef19ebf70a.png",
+      "paper": "https://arxiv.org/abs/2401.06395",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/30292",
+      "pdf": "https://arxiv.org/pdf/2401.06395#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四种多模态接入方式与训练状态",
+          "analysis": "四栏都以浅黄竖条代表语言模型。左两栏可对照编码、投影和解码层的火焰与雪花，右两栏转向外部生成工具，底部表情并列评价三个维度。",
+          "draw": "横排四种接入路线，以相同高度的语言模型为轴，把图像、视频和音频按行接入。用火焰标出训练部分，雪花标出冻结部分，在各栏下方对齐三项定性评价。",
+          "revise": "给火焰与雪花留出独立角位，避免盖住短字母层名。把三个评价词与各自表情配成固定小组，保留第二、四栏语言模型内的紫色 LoRA 块。"
+        }
+      }
+    },
+    {
+      "id": "72e98261ff35",
+      "title": "AnalogGenie: A Generative Engine for Automatic Discovery of Analog Circuit Topologies",
+      "authors": "Jian Gao, Weidong Cao, Junyi Yang, Xuan Zhang",
+      "rank": "Spotlight",
+      "sha256": "7b2e84e79d396b004545d4e392871eb3ff6ec88e26a997c8f21fe78c27bee5be",
+      "sourcePdfSha256": "88678a85d7e139706d30b4e39f9ad65b3e82bfed7316a21f2caa18c498a9d21d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.00205",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/72e98261ff35.png",
+      "paper": "https://arxiv.org/abs/2503.00205",
+      "conference": "https://iclr.cc/virtual/2025/poster/28646",
+      "pdf": "https://arxiv.org/pdf/2503.00205#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "SPICE Topology Graph",
+      "content": {
+        "zh-CN": {
+          "heading": "电路增连在图与网表中的表达",
+          "analysis": "左列依次把晶体管电路改写为两行 SPICE 网表和节点图。右列用绿色虚线扩展图中的边和节点，再用红色占位符呈现网表新增一行所需的多个字段。",
+          "draw": "选一对晶体管组成的小电路，同栏画出原理图、网表和等价连接图。另栏复制连接图并虚画待增边与器件，下面在相同网表后用一排彩色占位符示意补全。",
+          "revise": "增大 PM1、NM1 圆节点以容纳器件名，把绿色虚边的端点贴在圆周上。网表换用等宽字，逐项对齐两处已有端口序列，红色问号保持未定状态。"
+        }
+      }
+    }
+  ]
+}

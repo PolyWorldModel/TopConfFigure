@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 19,
+  "pages": 24,
+  "next": "data/agent/geometry/20.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8c74447f4eb1",
+      "title": "Position: Amazing Things Come From Having Many Good Models",
+      "authors": "Cynthia Rudin, Chudi Zhong, Lesia Semenova, Margo Seltzer, Ronald Parr, Jiachang Liu, Srikar Katta, Jon Donnelly, Harry Chen, Zachery Boner",
+      "rank": "Spotlight",
+      "sha256": "8a8d9e00b28188d21b5bb7c35abdf0a13705e918a9f2698dcba034a568c2cbc6",
+      "sourcePdfSha256": "6b4a00f83fc5692d5d8d7c639e8dec7c54ab888937268a1ae25bd89e230724ef",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/8c74447f4eb1.png",
+      "paper": "https://proceedings.mlr.press/v235/rudin24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33089",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Rashomon set models Packing net",
+      "content": {
+        "zh-CN": {
+          "heading": "蓝色装填圆与橙色简模型",
+          "analysis": "不规则浅蓝区域表示候选集合，四个蓝色圆心各连向一个橙点，短线旁给出距离上界。上方虚箭头指圆，下方实箭头指简模型，分清两类标记。",
+          "draw": "在柔和的不规则集合轮廓中布置四个等半径装填圆，标出蓝色中心和散布的橙色模型点。每个中心连向邻近橙点并注距离约束，外围引线分别解释圆和点。",
+          "revise": "把下方扇形长引线改成错层细引线，避开圆心附近的距离标注。维持四个圆的相对位置与半径，核对每个被短线选中的橙点仍处于对应圆内。"
+        }
+      }
+    },
+    {
+      "id": "d6a3be705566",
+      "title": "Position: Graph Foundation Models Are Already Here",
+      "authors": "Haitao Mao, Zhikai Chen, Wenzhuo Tang, Jianan Zhao, Yao Ma, Tong Zhao, Neil Shah, Mikhail Galkin, Jiliang Tang",
+      "rank": "Spotlight",
+      "sha256": "63598e8a49aa2f6e3913194ee298a6be0f861156b93c9c92a752a4bdaebfbe7a",
+      "sourcePdfSha256": "55745d9afec2f86965bb1946ff6578e43c111497f87953842d79363aa5bf6787",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/d6a3be705566.png",
+      "paper": "https://proceedings.mlr.press/v235/mao24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34571",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "桥边相连的镜像四环",
+          "analysis": "两个等大的菱形四环以一条水平桥边连接，外侧与上侧的四个节点带下标。左右镜像突出外侧节点的对称性，也让读者能比较它们与同一上方节点的邻接关系。",
+          "draw": "在白底上画两个等大、左右镜像的四节点菱形环，内侧顶点用单条水平边接通。只给外端和顶部四个节点排斜体下标标签，保持其余节点空心，边线无方向。",
+          "revise": "让内侧两圆间的桥边严格水平，边端止于圆周。将四个下标按视觉中心微调，保持左右环的边长相等，别给用于比较的非邻接点额外补边。"
+        }
+      }
+    },
+    {
+      "id": "71577a9e954f",
+      "title": "Dynamics Reveals Structure: Challenging the Linear Propagation Assumption",
+      "authors": "Hoyeon Chang, Bálint Mucsányi, Seong Joon Oh",
+      "rank": "Spotlight",
+      "sha256": "84bd92f1229fd7a9154d8b80dc8fbfa75d4b4b52ff7a6f6ca33bc3d88847d328",
+      "sourcePdfSha256": "02527546419148fbcaac8a2ffc7956dcd49712703165c95648cf45ee9c6a922a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/71577a9e954f.png",
+      "paper": "https://proceedings.mlr.press/v306/chang26f.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64453",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Query Gradient Parameter Manifold",
+      "content": {
+        "zh-CN": {
+          "heading": "逻辑否定与切空间反向梯度",
+          "analysis": "左侧流形上铺着浅蓝切平面，从同一点发出的红蓝箭头指向相反方向，黑虚线另示参数更新。右侧四框把查询取反与梯度翻转排成上下对应的两条路径。",
+          "draw": "在弯曲灰色流形上叠一块倾斜切平面，画反向的查询梯度和独立的黑色参数位移。旁边搭四角关系图，上排连接命题及其否定，下排连接梯度及其反向量。",
+          "revise": "将上方等式框向右留出左边距，加深切平面轮廓。让黑虚线终点与红蓝梯度箭头错开，保留近似符号及右侧下排箭头下方的负单位算子。"
+        }
+      }
+    },
+    {
+      "id": "c11471f94d49",
+      "title": "Shadow Cones: A Generalized Framework for Partial Order Embeddings",
+      "authors": "Tao Yu, Toni J.B. Liu, Albert Tseng, Christopher De Sa",
+      "rank": "Poster",
+      "sha256": "53da304aad09ce457ee0a95645b8661723bd6ae95f865d8c81a2261210aed18c",
+      "sourcePdfSha256": "1ded110fa50387e1ee9c834585e166f1e896f64d973359e20d9226d672119916",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.15215",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/c11471f94d49.png",
+      "paper": "https://arxiv.org/abs/2305.15215",
+      "conference": "https://iclr.cc/virtual/2024/poster/17377",
+      "pdf": "https://arxiv.org/pdf/2305.15215#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "圆盘阴影锥中的两组偏序",
+          "analysis": "大圆盘中红色光源向蓝点引出点状测地线，绿色边界夹出灰色阴影。两侧各列一组偏序关系，右侧两片阴影的重叠区域容纳共同关联的蓝点。",
+          "draw": "在庞加莱圆盘内布置中心红色光源和左右两组三个蓝点，沿原测地线延展绿色锥边，半透明填充阴影。把相应偏序与不可比符号置于两侧圆外。",
+          "revise": "将靠近光源的蓝色字母移开红色点线，给重叠阴影增加一级明度差。保持右端蓝点位于两锥交集，核对两边的偏序方向和双竖线对应点组。"
+        }
+      }
+    },
+    {
+      "id": "461c74211e85",
+      "title": "Effective Model Pruning : Measuring the Redundancy of Model Components",
+      "authors": "Yixuan Wang, Dan P. Guralnik, Saiedeh Akbari, Warren Dixon",
+      "rank": "Spotlight",
+      "sha256": "fdcc89bff1282e11ff586ca3bdebd357d7a6db4e77f0f1b5f7be13e60e24485f",
+      "sourcePdfSha256": "0b970cee9d7bef9320596d36fb1522332deef90d57474c509ad477038582311d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/461c74211e85.png",
+      "paper": "https://proceedings.mlr.press/v306/wang26bp.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62904",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "单纯形内外的三层同心球",
+          "analysis": "深蓝棱线勾出三维单纯形，红、绿、灰色半透明球由外向内收缩。带下标的点落在顶点、棱边与内部，最内一层退化成重心处的单点。",
+          "draw": "用固定三维视角绘制四面体单纯形，叠加同心的三层透明球面，以深色轮廓保留前后棱。按下标标出四个代表点，第四个只在重心落点，图例列出其余球体。",
+          "revise": "降低内层灰球与蓝紫面的叠色浓度，为重心及其邻点标签加细白描边。给左上图例留边，核对四面体棱线经过的代表点，保持三层球的半径比例。"
+        }
+      }
+    },
+    {
+      "id": "4408e0b09645",
+      "title": "Rethinking Score Distillation as a Bridge Between Image Distributions",
+      "authors": "David McAllister, Songwei Ge, Jia-Bin Huang, David W. Jacobs, Alexei A. Efros, Aleksander Holynski, Angjoo Kanazawa",
+      "rank": "Poster",
+      "sha256": "780b6d3aea025c7cc5960361431a532fd16f0187c0f72588c19dd5aead57d03d",
+      "sourcePdfSha256": "9f56e8d0cda97e089aa59feac75dbb3dc51de9a4fb8ca5f06fc911a6dffd271a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.09417",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/4408e0b09645.png",
+      "paper": "https://arxiv.org/abs/2406.09417",
+      "conference": "https://neurips.cc/virtual/2024/poster/95788",
+      "pdf": "https://arxiv.org/pdf/2406.09417#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Target distribution Current distribution",
+      "content": {
+        "zh-CN": {
+          "heading": "双分布桥与第三分布错位",
+          "analysis": "左边桃色当前分布与蓝色目标分布之间有绿色虚线和浅绿弯曲路径，上方噪声点分出两支。右图加入粉色次级分布，绿色箭头随起点改变而错开。",
+          "draw": "用竖虚线分开理想桥接和分布失配两幅示意。左图在两个分布上方设噪声点，黄青箭头分别落向两端。右图把黄色支路改落在下方次级分布，保留两条分离的绿虚箭头。",
+          "revise": "加深左侧浅绿曲线与最优路径标签，将旋转的黄青公式贴近各自斜边但避开箭尖。右上绿虚线终点留足边距，不要把错开的两段强行接通。"
+        }
+      }
+    },
+    {
+      "id": "08a314084465",
+      "title": "SPARKLE: A Unified Single-Loop Primal-Dual Framework for Decentralized Bilevel Optimization",
+      "authors": "Shuchen Zhu, Boao Kong, Songtao Lu, Xinmeng Huang, Kun Yuan",
+      "rank": "Poster",
+      "sha256": "c24569cac04728ffa82ae44893f746fad35a596e9b4e77df2e4f95894e936915",
+      "sourcePdfSha256": "b930d49202d1ca84b71c441004c282db027f2ed1eebb463e650c05b1c4bb4230",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.14166",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/08a314084465.png",
+      "paper": "https://arxiv.org/abs/2411.14166",
+      "conference": "https://neurips.cc/virtual/2024/poster/94168",
+      "pdf": "https://arxiv.org/pdf/2411.14166#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Upper-level Lower-level Auxiliary-level",
+      "content": {
+        "zh-CN": {
+          "heading": "三层去中心化机制的交织色带",
+          "analysis": "上层、下层与辅助层横排成三组，各组四个渐变椭圆表示可选机制。多条细色带穿过不同高度的椭圆并彼此交叉，沿线可追踪同一算法的跨层选择。",
+          "draw": "并列三层机制，每层用相同的二乘二椭圆阵列放置选项。为每个算法绘一条连续曲线，依次穿过所选机制，随层级切换线色，顶部用同色文字标注层序。",
+          "revise": "加深过浅的桃色与淡绿线，在交叉处添加窄白衬边以便追踪。将椭圆标签移出色带经过处，尤其避开右上省略号，逐条核对跨层路径未被接错。"
+        }
+      }
+    },
+    {
+      "id": "1f8cd374f1a1",
+      "title": "Attention on the Sphere",
+      "authors": "Boris Bonev, Max Rietmann, Andrea Paris, Alberto Carpentieri, Thorsten Kurth",
+      "rank": "Poster",
+      "sha256": "737ff907124bc8f30335242ca6c6fcf1541b827604103fd601c19bf20f620d30",
+      "sourcePdfSha256": "2d1eda101c63b91f309393c47aa2d901da67bb4d3c4a27371faf9c611ec44765",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.11157",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/1f8cd374f1a1.png",
+      "paper": "https://arxiv.org/abs/2505.11157",
+      "conference": "https://neurips.cc/virtual/2025/poster/117783",
+      "pdf": "https://arxiv.org/pdf/2505.11157#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "球面邻域从形变到加权",
+          "analysis": "三颗深蓝球保持相同视角和白色采样点，左图黄色邻域近极区收窄，中图改为沿球面展开的圆斑，右图在相同斑块内引入渐变，区分位置权重。",
+          "draw": "让三颗等大球共享经纬采样与两处查询位置。先映射平面矩形窗口，再画等测地距离邻域，最后只给这些邻域施加积分权重渐变，保留极区密集采样点。",
+          "revise": "在黄色区域为白点加深色细边，让高纬点密度可辨。为第三球的渐变单列权重色标，复核中右两球的邻域轮廓、球面取向和采样位置完全对齐。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 17,
+  "pages": 26,
+  "next": "data/agent/pipeline/18.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8d447e4774e4",
+      "title": "ERIS: Enhancing the Privacy–Utility–Scalability Trade-Off in Federated Learning via Federated Shard Aggregation",
+      "authors": "Dario Fenoglio, Pasquale Polverino, Akash Dhasade, Jacopo Quizi, Martin Gjoreski, Marc Langheinrich",
+      "rank": "Poster",
+      "sha256": "73d52a953b37861e03d2c0aeacd85310d1eed9309834aa27eebba7d839fa6640",
+      "sourcePdfSha256": "dd909b60ce9af8b630d237ae8dcdd34b9892995fa9f0b563e16b769a96221161",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.08617",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/8d447e4774e4.png",
+      "paper": "https://arxiv.org/abs/2602.08617",
+      "conference": "https://neurips.cc/virtual/2026/poster/151365",
+      "pdf": "https://arxiv.org/pdf/2602.08617#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Partitioning Distributed Shifted Compression",
+      "content": {
+        "zh-CN": {
+          "heading": "蓝绿模型分片的汇聚与回传",
+          "analysis": "左栏用矩阵和小网络成对展示梯度、压缩与分片。右栏两套同构节点图以蓝绿双圈标出两个聚合端，中央聚合公式分隔客户端上传与聚合后回传。",
+          "draw": "将单轮客户端计算纵向拆为原始梯度、可选压缩、双色分片。右侧复制一组节点位置，左图向两个聚合端传片，右图反向分发，中央列出分片更新式。",
+          "revise": "缩小紧贴连线的小网络缩略图，给两个双圈节点周围的箭头预留入口。按蓝绿颜色分别追踪分片掩码、聚合端及其回传方向，保留公式中的时间上标。"
+        }
+      }
+    },
+    {
+      "id": "9e2caa9ab149",
+      "title": "PRES: Toward Scalable Memory-Based Dynamic Graph Neural Networks",
+      "authors": "Junwei Su, Difan Zou, Chuan Wu",
+      "rank": "Poster",
+      "sha256": "8dd1bb09c21bd8aa9b5d0911efc8042215fe5a78bbb0236c64a3d933433939b3",
+      "sourcePdfSha256": "a3d7bcc829f8366f19376905d1ef8b96911f1e70ae571651a2f010d18f895a42",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.04284",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/9e2caa9ab149.png",
+      "paper": "https://arxiv.org/abs/2402.04284",
+      "conference": "https://iclr.cc/virtual/2024/poster/18136",
+      "pdf": "https://arxiv.org/pdf/2402.04284#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Events Mem.at t0 Dynamic",
+      "content": {
+        "zh-CN": {
+          "heading": "时间事件流驱动记忆更新",
+          "analysis": "底部密集竖线铺成事件时间带，绿箭头从中提取旧记忆和消息，棕箭头汇入新记忆，随后经蓝色嵌入块返回服务。圆形编号串起各阶段。",
+          "draw": "把动态图与带时间戳的事件序列放在左下关联展示，用括号界定离线区间。从时间带向上引出两条同色支路，汇合更新记忆，再沿右侧下行计算嵌入并回接时间带。",
+          "revise": "将绿色分叉路径与离线数据括号拉开，给右下回流箭头单独留出弯道。检查旧记忆与消息同时指向新记忆，编号圆点不能压住时间带的起止刻度。"
+        }
+      }
+    },
+    {
+      "id": "4608294347e9",
+      "title": "Aioli: A Unified Optimization Framework for Language Model Data Mixing",
+      "authors": "Mayee F. Chen, Michael Y. Hu, Nicholas Lourie, Kyunghyun Cho, Christopher Ré",
+      "rank": "Poster",
+      "sha256": "48cb26da249b54091a4fe3cbd6ef9ba70b305d4fcceeb799720b08bfb580c742",
+      "sourcePdfSha256": "2acb179100ec76d2e2cafc5340f827a037842df63d5498317df50829939a17a8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.05735",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/4608294347e9.png",
+      "paper": "https://arxiv.org/abs/2411.05735",
+      "conference": "https://iclr.cc/virtual/2025/poster/28121",
+      "pdf": "https://arxiv.org/pdf/2411.05735#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Estimate Lt+1(pt) lin Proportion of ArXiv",
+      "content": {
+        "zh-CN": {
+          "heading": "数据混合从拟合偏差到在线估计",
+          "analysis": "三个圈号带出问题、诊断与方法。左侧公式下接混合比例饼图，中间黑叉样本对比蓝绿拟合线，右侧在训练轨迹分叉处用橙色标记参数估计。",
+          "draw": "把语料混合优化拆成三幕，先用粉底目标函数统领多组比例饼图，再用两个语料域的散点与拟合线诊断参数偏差，最后让三条损失曲线从共同起点分开并在末端直标。",
+          "revise": "为中间两幅比例图留足纵轴文字空间，黑叉置于拟合线前景。右图橙色括号紧贴估计区段，错开三个终点的参数下标，蓝绿两色与前栏含义保持对应。"
+        }
+      }
+    },
+    {
+      "id": "865ad0aeebc3",
+      "title": "PhyloGFN: Phylogenetic inference with generative flow networks",
+      "authors": "Mingyang Zhou, Zichao Yan, Elliot Layne, Esmeralda S. Whitammer, Dinghuai Zhang, Moksh Jain, Mathieu Blanchette, Yoshua Bengio",
+      "rank": "Poster",
+      "sha256": "f91e98bd47166f7da90d4fad1f107f481e689ebb84d0bb719f610ce470031063",
+      "sourcePdfSha256": "6f533ef1405271e5fe931c554d8725b0e44c4445ab30647d91ec93a76c5ced0c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.08774",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/865ad0aeebc3.png",
+      "paper": "https://arxiv.org/abs/2310.08774",
+      "conference": "https://iclr.cc/virtual/2024/poster/18107",
+      "pdf": "https://arxiv.org/pdf/2310.08774#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Transformer Encoder Pairwise",
+      "content": {
+        "zh-CN": {
+          "heading": "系统发育树的合并路径与采样策略",
+          "analysis": "左侧多行小框从四个孤立叶节点展开，分支箭头通向不同无根树。右侧用蓝框表示前后状态，粉色网络先选树对，再采样连接所需的枝长。",
+          "draw": "将状态空间和策略网络放入两个并排虚线圆框。左边逐列展示成对合并树的几种路径，右边把树特征送入编码器和两两组合层，接拓扑选择头、枝长采样头及新状态。",
+          "revise": "把左侧各层状态符号对齐下方树框，将省略号置于未展开分支的中线上。右侧放大树对下标和枝长标记，确认选中的树对先进入枝长网络再汇入新状态。"
+        }
+      }
+    },
+    {
+      "id": "19b390240717",
+      "title": "An Efficient Framework for Crediting Data Contributors of Diffusion Models",
+      "authors": "Chris Lin, Mingyu Lu, Chanwoo Kim, Su-In Lee",
+      "rank": "Poster",
+      "sha256": "d28311b258a8cdc8204103b64a963ca4499dd244dddfd11eaf6981554fec36f4",
+      "sourcePdfSha256": "0710f5108a306afa054032dc1952694455a0cccdd4c483f67616ff863b8432b4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.03153",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/19b390240717.png",
+      "paper": "https://arxiv.org/abs/2407.03153",
+      "conference": "https://iclr.cc/virtual/2025/poster/30712",
+      "pdf": "https://arxiv.org/pdf/2407.03153#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "扩散模型剪枝后的贡献归因分支",
+          "analysis": "蓝框把训练与归因分开，灰色稠密网络剪枝后分成三条蓝色微调支路。各支路的样图和指标由右括号汇集，最终以橙色色块对应各数据贡献者。",
+          "draw": "从贡献者清单向右画训练好的扩散模型和剪枝近似模型，再按不同贡献者子集平行展开微调、生成缩略图与属性测量。将各行测量汇合后回填个人Shapley值。",
+          "revise": "统一三行微调网络、生成样图和测量公式的基线，拉开集合下标与右括号的距离。两端贡献者编号须一一对应，中间子集的交叠成员不要拆成互斥组。"
+        }
+      }
+    },
+    {
+      "id": "51c8668b7440",
+      "title": "Linearization Turns Neural Operators into Function-Valued Gaussian Processes",
+      "authors": "Emilia Magnani, Marvin Pförtner, Tobias Weber, Philipp Hennig",
+      "rank": "Spotlight",
+      "sha256": "2a0dfb534f5a31d1e55e81de71310ec1956d30462baf1179967c801fdacfe5db",
+      "sourcePdfSha256": "f5b5577e66ca31ee86dee9edf2084542f4d0e3ce5898c7c220b402525c54a755",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/51c8668b7440.png",
+      "paper": "https://proceedings.mlr.press/v267/magnani25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46474",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "LUNO Currying Probabilistic",
+      "content": {
+        "zh-CN": {
+          "heading": "神经算子从函数到点值再返回",
+          "analysis": "四格按顺时针编号，蓝曲线表示输入函数，绿色表示权重，粉色定位求值点。右下点值分布经概率柯里化对应到左下红框中的整条函数不确定带。",
+          "draw": "画二乘二交换图，上排并置函数算子与逐点求值，下排把固定权重换成分布。右列在同一位置标出点值与概率密度，左下用金色阴影包住输出函数，标注横纵变换名称。",
+          "revise": "将四格内相同的输入曲线和权重栏对齐，给两条横向双头箭头上的变换名留足空间。核查右列粉色取点虚线位置一致，左下红框只围最终的函数值分布。"
+        }
+      }
+    },
+    {
+      "id": "ab7127d15a82",
+      "title": "Conformal Policy Control",
+      "authors": "Drew Prinster, Clara Fannjiang, Ji Won Park, Kyunghyun Cho, Anqi Liu, Suchi Saria, Samuel Don Stanton",
+      "rank": "Spotlight",
+      "sha256": "48a8596c5102fde5b594d8b70c68dd8574585e4d5fc7210f0f79b2822cae38bd",
+      "sourcePdfSha256": "754fe349ce8894181b7b19f69d47e834bbb05d86d784224db4071336d636b0f5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/ab7127d15a82.png",
+      "paper": "https://proceedings.mlr.press/v306/prinster26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61296",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Calibration Data Policy Sampling",
+      "content": {
+        "zh-CN": {
+          "heading": "风险阈值校准与策略采样回路",
+          "analysis": "浅青色观测流分成训练与校准数据，优化策略用珊瑚色表示。中央风险图以红色水平阈值和蓝色竖线定位校准参数，右端叠画三种策略分布。",
+          "draw": "从初始安全策略和提示集合出发，分流训练与校准样本。用用户给定的水平风险线与风险曲线的交点锁定采样参数，连接接受拒绝采样器，再以蓝色回路指向新一轮观测。",
+          "revise": "拉开顶部青色与蓝色反馈线的间距，让阈值气泡避开蓝色参数标记。校准图的实心点须落在黑色曲线和红色虚线交处，右端分布的颜色与各自策略一致。"
+        }
+      }
+    },
+    {
+      "id": "fa18da0dc213",
+      "title": "Prompt Risk Control: A Rigorous Framework for Responsible Deployment of Large Language Models",
+      "authors": "Thomas P. Zollo, Todd Morrill, Zhun Deng, Jake C. Snell, Toniann Pitassi, Richard Zemel",
+      "rank": "Poster",
+      "sha256": "d68106994903dbac750e00f0210fa0e9f579b78f490fa5380b9a1b7d4b5a520a",
+      "sourcePdfSha256": "8645ed73791fdee1d6c6bcd63ec5be0f31da93c82b7bf6a7c1d5f0f6793e0eef",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2311.13628",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/fa18da0dc213.png",
+      "paper": "https://arxiv.org/abs/2311.13628",
+      "conference": "https://iclr.cc/virtual/2024/poster/19408",
+      "pdf": "https://arxiv.org/pdf/2311.13628#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Prompt Risk Control Chatbot",
+      "content": {
+        "zh-CN": {
+          "heading": "候选提示词的风险筛选与选用",
+          "analysis": "灰色候选列表与四个辅助输入同时指向蓝色风险控制模块，绿色区域保留筛选后的原编号。框选项与用户查询分别进入右侧聊天模型，再输出结果。",
+          "draw": "将候选提示词纵排编号，中央蓝框上下分置风险函数、阈值、损失函数和验证集。把筛选子集列在浅绿框内，再圈出实际选用的一项，与独立查询共同连向聊天模型。",
+          "revise": "压缩左侧候选段落间的空白，使编号与右侧保留项易于对照。把选中项的内框与绿色外框拉开，斜箭头从内框出发，避免读成全部候选都被传给模型。"
+        }
+      }
+    }
+  ]
+}

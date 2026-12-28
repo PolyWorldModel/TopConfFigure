@@ -1,0 +1,109 @@
+{
+  "purpose": "comparison",
+  "page": 32,
+  "pages": 32,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "6ac4802f089f",
+      "title": "Unifying Masked Diffusion Models with Various Generation Orders and Beyond",
+      "authors": "Chunsan Hong, Sanghyun Lee, Jong Chul Ye",
+      "rank": "Spotlight",
+      "sha256": "383a879bae197af39ff4df23f196ab45e8aa52af8d13ad7ffabcda526e7bdc4f",
+      "sourcePdfSha256": "ba691cd3c98b0ba001c737b15ff24159d51fc9d56fd81e81449cfd1265f6ef19",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/6ac4802f089f.png",
+      "paper": "https://proceedings.mlr.press/v306/hong26f.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65757",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Generation Order Priority",
+      "content": {
+        "zh-CN": {
+          "heading": "四行同句以橙色深浅标示生成次序",
+          "analysis": "四行模型名后接同一句子的不同生成状态。黑字标已生成部分，橙色深浅表示候选词的优先级，底部长色条让读者能对比连续前缀、分块和跨位置选择。",
+          "draw": "将自回归、扩散、分块扩散和可学习顺序模型逐行排列，用同一例句展示当前进度。生成完成的词用黑体，候选词从浅橙至深橙按优先级着色，在文本下方配连续图例。",
+          "revise": "让相同词在各行垂直对齐，以固定列宽隔开模型名和句子。适当加深最浅的橙色并同步调整色条，保留各行原有截点、已生成黑词和候选词的优先次序。"
+        }
+      }
+    },
+    {
+      "id": "5f883c3838aa",
+      "title": "WBMM: Windowed Batch Matrix Multiplication for Efficient Large Receptive Field Convolution",
+      "authors": "Wan Song, Wei Zhou, Rui Wang, Jun Yu, Toru Kurihara, Jiajia Xu, Shu Zhan",
+      "rank": "Spotlight",
+      "sha256": "04b5cdd9559e5ea7c6dc2ad0e3fff2afe057fd8939e51bb9b83140cd0b64f257",
+      "sourcePdfSha256": "060216ec0f85d6dc9cba95d927a9656118b89cf9e3434c63fee83975cd319a26",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/5f883c3838aa.png",
+      "paper": "https://proceedings.mlr.press/v306/song26ae.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64126",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "index Matrix M Batched",
+      "content": {
+        "zh-CN": {
+          "heading": "邻域逐点收集与四色窗口矩阵",
+          "analysis": "左边浅蓝输入网格突出红色中心及黄色邻域，旁边单列卷积核和输出点。右边把输入拆成四色窗口，用青色索引箭头连接位置表与权重矩阵，输出沿用窗口色序。",
+          "draw": "以竖虚线分隔逐通道卷积和窗口批量矩阵乘法。左侧放大单点所需的方形邻域，右侧把四个连续窗口、相对位置表及权重矩阵连成计算图，用同色小网格对应输出。",
+          "revise": "将左图收集邻居的灰字挪至网格外并加深，放大右侧绿色乘法说明和矩阵维度标注。保留窗口内的格数与四色排列，区分查表的竖箭头和输入的弯箭头。"
+        }
+      }
+    },
+    {
+      "id": "7f9de50c5c1b",
+      "title": "mHC: Manifold-Constrained Hyper-Connections",
+      "authors": "Zhenda Xie, Yixuan Wei, Huanqi Cao, Chenggang Zhao, Chengqi Deng, Jiashi Li, Damai Dai, Huazuo Gao, Mingyu Xu, Kuai Yu, Liang Zhao, Shangyan Zhou, Zhean Xu, Zhengyan Zhang, Wangding Zeng, Shengding Hu, Yuqing Wang, Jingyang Yuan, Lean Wang, Wenfeng Liang",
+      "rank": "Spotlight",
+      "sha256": "3beab8d97d2c702ef71294584c82dc66dd9bfe3b969051615338747ee315dc74",
+      "sourcePdfSha256": "afa40227e8255c70fb25879562c52e2f12e360b462e97440cfe991802048ef96",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/7f9de50c5c1b.png",
+      "paper": "https://proceedings.mlr.press/v306/xie26aa.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61870",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Res Mapping Pre Mapping Post Mapping",
+      "content": {
+        "zh-CN": {
+          "heading": "三种残差连接的叠片与映射分支",
+          "analysis": "三栏都从底部输入向上汇入加法节点。左栏以单片表示标准残差，中栏用叠片和橙框展开三类映射，右栏在相同位置换成绿色投影公式，突出流形约束的作用位置。",
+          "draw": "并排画标准残差、超连接和流形约束超连接，统一自下而上的主干、蓝色网络层与加法节点。后两栏用叠片表示多路状态，在残差、前置和后置映射框内对照变换公式。",
+          "revise": "对齐三栏加法圆点与蓝色网络层，适当加宽绿色公式框，为投影算子的上下标留白。检查残差支路直接上行，前后映射仍分居网络层两侧，叠片层数保持一致。"
+        }
+      }
+    }
+  ]
+}

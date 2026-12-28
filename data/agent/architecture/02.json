@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 2,
+  "pages": 20,
+  "next": "data/agent/architecture/03.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "17bf282fdc62",
+      "title": "Information Shapes Koopman Representation",
+      "authors": "Xiaoyuan Cheng, Wenxuan Yuan, Yiming Yang, Yuanzhao Zhang, Sibo Cheng, Yi He, Zhuo Sun",
+      "rank": "Oral",
+      "sha256": "d4c73bbd50b2ba523ab1b090bc70cb6a092258ff2dfa76d733a81b401e2aec8a",
+      "sourcePdfSha256": "a39d888897adc06f6dd13c920bac8e575d32295012409266a65b736728348e4b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.13025",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/17bf282fdc62.png",
+      "paper": "https://arxiv.org/abs/2510.13025",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009363",
+      "pdf": "https://arxiv.org/pdf/2510.13025#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Koopman Operator Latent space",
+      "content": {
+        "zh-CN": {
+          "heading": "谱信息解耦与三组注水图",
+          "analysis": "左上编码器和解码器夹住潜空间算子，下排用曲面映射和复平面色环解释信息分量。右上三组空心容器以淡蓝水位展示不同目标下的谱分配。",
+          "draw": "把 Koopman 算子放在潜变量之间，下接原空间与潜空间的双向映射及彩色谱图。另用同高容器并列互信息、冯诺依曼熵和联合目标的分配。",
+          "revise": "增加左上目标函数与横虚线的距离，放大谱图的实虚轴刻度。三组注水柱顶部和底部齐平，保留空槽、极低水位和省略号之间的区别。"
+        }
+      }
+    },
+    {
+      "id": "627627d64350",
+      "title": "NeRFPrior: Learning Neural Radiance Field as a Prior for Indoor Scene Reconstruction",
+      "authors": "Wenyuan Zhang, Emily Yue-ting Jia, Junsheng Zhou, Baorui Ma, Kanle Shi, Yu-Shen Liu, Zhizhong Han",
+      "rank": "Highlight",
+      "sha256": "f2144e3a1eb1f4219b227b9e1f79185b9a480181069044f9048c6905fb480412",
+      "sourcePdfSha256": "062030cd47c99e9b1196ef26df4962134d46654dc0a9e1e13e439286eaa7c346",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.18361",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/627627d64350.png",
+      "paper": "https://arxiv.org/abs/2503.18361",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33382",
+      "pdf": "https://arxiv.org/pdf/2503.18361#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Density Color color",
+      "content": {
+        "zh-CN": {
+          "heading": "双场先验监督多视图重建",
+          "analysis": "左侧多视图分给上下两路，橙色射线穿过密度场和颜色场，粉色连线向下对应两类先验监督。绿色预测支路分别通往深度一致性与光度损失。",
+          "draw": "将多视图重建分两层绘制，上层以两个体素网格突出查询点及邻域，下层由射线采样点进入两个感知机。以跨层彩线标先验监督，右端画两种损失的示意。",
+          "revise": "拉开粉色竖向监督线与灰色说明框的间距，给射线上绿色采样点加细描边。检查距离场经上路到深度损失，颜色经第二感知机到光度损失。"
+        }
+      }
+    },
+    {
+      "id": "69931d3c956d",
+      "title": "AMAGO: Scalable In-Context Reinforcement Learning for Adaptive Agents",
+      "authors": "Jake Grigsby, Linxi Fan, Yuke Zhu",
+      "rank": "Spotlight",
+      "sha256": "c28c2b887b8fbc15ce696e00bda05bc20bd935d735734da28f46798f3914b84b",
+      "sourcePdfSha256": "49ec701a607d80f3a80d9eb03397f28b96ced3485286bf4a319c65af5e0f1a97",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.09971",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/69931d3c956d.png",
+      "paper": "https://arxiv.org/abs/2310.09971",
+      "conference": "https://iclr.cc/virtual/2024/poster/18839",
+      "pdf": "https://arxiv.org/pdf/2310.09971#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "跨整段轨迹共享的长序列模型",
+          "analysis": "左边用地球和机器人说明环境采样与适应，右边三个时间步各自编码六类输入，送入横跨全图的绿色模块，再由灰色隐状态分送策略与价值分支。",
+          "draw": "以首、中、末三个时刻作列，底部用六种色块排列观测、动作、奖励等字段，逐列向上编码。让长序列 Transformer 横贯各列，顶端展开中间时刻的双分支。",
+          "revise": "给中列隐状态上方的说明单留一行，避免碰到两侧层叠卡片。将三列虚线箭头对准各自编码器中心，核对动作与奖励的撇号及时间下标。"
+        }
+      }
+    },
+    {
+      "id": "0b3b14759c02",
+      "title": "BTR: Binary Token Representations for Efficient Retrieval Augmented Language Models",
+      "authors": "Qingqing Cao, Sewon Min, Yizhong Wang, Hannaneh Hajishirzi",
+      "rank": "Spotlight",
+      "sha256": "8619b297681adab75a191f285aa8acd42210c086e8928f27d6988a7be0ae0816",
+      "sourcePdfSha256": "dd598b2d0475a6e5d168b3e648973bddacdaabac2188140b35deb3a654013d18",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.01329",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/0b3b14759c02.png",
+      "paper": "https://arxiv.org/abs/2310.01329",
+      "conference": "https://iclr.cc/virtual/2024/poster/19511",
+      "pdf": "https://arxiv.org/pdf/2310.01329#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Reader Encoder Decoder",
+      "content": {
+        "zh-CN": {
+          "heading": "检索阅读器中的二值缓存与压缩",
+          "analysis": "蓝色主线将查询送入检索器，三组段落与查询并行编码后汇入解码器。绿色旁路上下分置，分别说明运行时压缩与离线压缩、可缓存二值表示的联系。",
+          "draw": "从语料索引和查询画出检索入口，平铺三行段落与查询配对。蓝框圈住阅读器，用小色块显示编码结果拼接，在上方连接运行时压缩，在下方标出二值化与缓存。",
+          "revise": "把读写缓存的绿色线与蓝色主干分开留白，扩大拼接前细小词元块。确认运行时压缩同时指向编码器和解码器，离线压缩箭头朝向下方缓存框。"
+        }
+      }
+    },
+    {
+      "id": "3b0b6eeb109a",
+      "title": "Any2Graph: Deep End-To-End Supervised Graph Prediction With An Optimal Transport Loss",
+      "authors": "Paul Krzakala, Junjie Yang, Rémi Flamary, Florence d'Alché-Buc, Charlotte Laclau, Matthieu Labeau",
+      "rank": "Spotlight",
+      "sha256": "4f8494f997924454f6be66c6068bd428bcc1206e485b43721f32a97c4f15674d",
+      "sourcePdfSha256": "d5705caf9f70ab95dfd3bc0bed616c75ad1ec064e65eafc579bb934595fe4e26",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.12269",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/3b0b6eeb109a.png",
+      "paper": "https://arxiv.org/abs/2402.12269",
+      "conference": "https://neurips.cc/virtual/2024/poster/93336",
+      "pdf": "https://arxiv.org/pdf/2402.12269#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Input Set Of Features Nodes Embeddings",
+      "content": {
+        "zh-CN": {
+          "heading": "四个节点查询与补齐目标图的配对",
+          "analysis": "输入特征穿过绿色 Transformer 区，四个彩色节点嵌入在米色解码区分成三路。右边把预测和补齐目标逐项对齐，深灰格及末位零标出额外节点。",
+          "draw": "从输入编码器接到带四个节点查询的 Transformer，图解码器上路组合节点对，中下路分别预测特征和存在性。末端并排画三节点目标补齐后的张量与预测，顶端括起损失。",
+          "revise": "扩大预测与目标两列之间的间隔，给带帽符号单留标注位。检查目标邻接矩阵第四行和第四列均涂深灰，特征末行同色，存在向量末项为零。"
+        }
+      }
+    },
+    {
+      "id": "5bc6b86c4076",
+      "title": "The Sign Code: The Hidden Binary Nature of Deep Networks",
+      "authors": "Niclas Göring, Shuofeng Zhang, Roi Holtzman, Yoonsoo Nam, Ard A. Louis",
+      "rank": "Oral",
+      "sha256": "d67a5c4339c1edd762e60fc6ab782d5ee8ab1d1917ce8122656563100541ce60",
+      "sourcePdfSha256": "7d340e86ab9eecbf058a570aa4f637995b11312d05e420b9649c1eaf60cbc457",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.23616",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/5bc6b86c4076.png",
+      "paper": "https://arxiv.org/abs/2610.23616",
+      "conference": "https://neurips.cc/virtual/2026/poster/155585",
+      "pdf": "https://arxiv.org/pdf/2610.23616#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "神经元符号与幅值干预曲线",
+          "analysis": "品红框从全连接网络中选出节点，中央将激活拆成上下两项。红蓝文字对应右图两种干预，双向箭头量出指定强度下的准确率差距。",
+          "draw": "采用网络定位、激活分解和干预响应三联图，将符号置上、幅值置下并以箭头接回神经元，右侧用同色曲线展示准确率随强度变化和随机基线。",
+          "revise": "减弱中央公式背后的灰色光晕，让两条干预说明与对应曲线严格同色，右图差距箭头保持同一横坐标并准确接触红蓝曲线。"
+        }
+      }
+    },
+    {
+      "id": "ec47095182e9",
+      "title": "AnaCP: Toward Upper-Bound Continual Learning via Analytic Contrastive Projection",
+      "authors": "Saleh Momeni, Changnan Xiao, Bing Liu",
+      "rank": "Spotlight",
+      "sha256": "8ff3b50aa83e20a2a4c31106af14b03fb76ff94c065dd1c9a47ee6d6a2fc57ef",
+      "sourcePdfSha256": "879cc9b58bc44ce3f5db00095ee843de8bd97c2236cbd97d457f4de3a9f5ee0a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.13880",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/ec47095182e9.png",
+      "paper": "https://arxiv.org/abs/2511.13880",
+      "conference": "https://neurips.cc/virtual/2025/poster/115870",
+      "pdf": "https://arxiv.org/pdf/2511.13880#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "随机与对比投影的三阶段特征簇",
+          "analysis": "左半用绿层和蓝层区分随机投影与对比投影，虚线右方并排展示提取、随机和增强特征。五种颜色跨图不变，可跟踪各类别由混杂到成簇的变化。",
+          "draw": "从预训练模块向右画输入、随机映射、对比映射和分类器，旁边并排放三幅特征降维散点，固定类别配色和黑色标记，用上方弯箭头标注解析对比投影。",
+          "revise": "减细左侧全连接边以显出节点层级，缩小右侧灰色大箭头并抬高说明文字，复核三幅散点各自的五类颜色和黑点位置，不移动重叠样本。"
+        }
+      }
+    },
+    {
+      "id": "df1c0a9f68a7",
+      "title": "Fast Timing-Conditioned Latent Audio Diffusion",
+      "authors": "Zach Evans, Cj Carr, Josiah Taylor, Scott H. Hawley, Jordi Pons",
+      "rank": "Oral",
+      "sha256": "74892f5897da377db52ff17aa6f9dad7fdcf4d3eb319ce5ff0536c7f85af560a",
+      "sourcePdfSha256": "b93b3dc866cc2e0012e63f8859c27419b814b339ce703e8e5c159d580023c5d8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/df1c0a9f68a7.png",
+      "paper": "https://proceedings.mlr.press/v235/evans24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35481",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "noise prompt CLAP text",
+      "content": {
+        "zh-CN": {
+          "heading": "双时间嵌入汇入音频扩散网络",
+          "analysis": "文本经过蓝色冻结编码器，两条绿色时间嵌入向上接入紫色条件框。中央绿色沙漏同时接收噪声和条件，输出的潜变量再经蓝色解码器变为音频。",
+          "draw": "用居中的绿色对称梯形表示可训练扩散网络，文本特征与时间条件并排进入下端口，噪声单独走上端口。下方两路分别嵌入起始秒数与总秒数，右侧接冻结解码器。",
+          "revise": "把两个时间输入的折线转角拉开，确保箭头都止于时间框。给提示特征与时间框之间留细分界，保持蓝色冻结模块和绿色训练模块的配色分工。"
+        }
+      }
+    }
+  ]
+}

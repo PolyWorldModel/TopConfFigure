@@ -1,0 +1,264 @@
+{
+  "purpose": "tradeoffs",
+  "page": 8,
+  "pages": 19,
+  "next": "data/agent/tradeoffs/09.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "3e7919b1b613",
+      "title": "OPUS: Towards Efficient and Principled Data Selection in Large Language Model Pre-training in Every Iteration",
+      "authors": "Shaobo Wang, Xuan Ouyang, Tianyi Xu, Yuzheng Hu, Jialin Liu, Guo Chen, Tianyu Zhang, Junhao Zheng, Kexin Yang, Xingzhang Ren, Dayiheng Liu, Linfeng Zhang",
+      "rank": "Oral",
+      "sha256": "d8d4061a81280f0c5e20d9902c729d32904dfb396a8351bb38395543c7322c59",
+      "sourcePdfSha256": "b5f9ae39f07ffa8cf5110b951b5fd6866b4bcad9c0b141169be8877bf10d3d25",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/3e7919b1b613.png",
+      "paper": "https://proceedings.mlr.press/v306/wang26gc.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71030",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Data Selection Raw Gradient Optimizer-Induced",
+      "content": {
+        "zh-CN": {
+          "heading": "优化路径偏角与训练开销折线",
+          "analysis": "上方两幅等高图将原始梯度与实际优化路径的偏角、朝目标弯曲的绿色路径并置。下方折线以竖、横双箭头分别表示同开销下的得分差和同水平下的开销差。",
+          "draw": "先在成对等高图中用红虚线、蓝曲线展示方向偏差，再用绿色曲线连向金色目标星。下方按训练词元规模绘制多方法折线，用直角布置的双箭头标出两种比较。",
+          "revise": "缩减上图绿色轨迹的光晕，把下图长段说明移至折线稀疏区。保留横轴各训练规模的原刻度位置，让两支比较箭头分别对准同一规模和相近得分的点。"
+        }
+      }
+    },
+    {
+      "id": "923d6821385b",
+      "title": "CPUBone: Efficient Vision Backbone Design for Devices with Low Parallelization Capabilities",
+      "authors": "Moritz Nottebaum, Matteo Dunnhofer, Christian Micheloni",
+      "rank": "Poster",
+      "sha256": "abeb8009998ddc10d0ac0a307fe0b4936e13e4e71462e9a99c42274174860adb",
+      "sourcePdfSha256": "93ac283533566f5565e1b5c5a1c6b7dfefea9b56ea2c9decfc15df5532fc3285",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.26425",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/923d6821385b.png",
+      "paper": "https://arxiv.org/abs/2603.26425",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/40756",
+      "pdf": "https://arxiv.org/pdf/2603.26425#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "处理器延迟与分类精度的家族折线",
+          "analysis": "横轴为 ARM 处理器延迟，纵轴为分类首选准确率。七条不同线型的折线串联各架构的规模变体，粗蓝叉号及同色型号文字让目标系列容易追踪。",
+          "draw": "按实测推理延迟和首选准确率定位各型号，同一架构内连线。为每个家族分配颜色、点形和线型，目标模型用粗蓝点划线与叉号，右下角汇总架构图例。",
+          "revise": "将低延迟端挤在一起的型号标签错层外移，必要时加短引线。调浅右下图例底色，缩小蓝色叉号对邻近灰方块的遮挡，保持同族型号连接关系。"
+        }
+      }
+    },
+    {
+      "id": "9c19ba329050",
+      "title": "SegMAN: Omni-scale Context Modeling with State Space Models and Local Attention for Semantic Segmentation",
+      "authors": "Yunxiang Fu, Meng Lou, Yizhou Yu",
+      "rank": "Poster",
+      "sha256": "c9b188153c6c834da7b9fb1104bd8a092afe23949313484eb065ee32ce5d4cff",
+      "sourcePdfSha256": "73d7e4c9cbf234c2c0e2d4e1c2ee2a963603c7fa04a3e947dc7760ee2414f271",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.11890",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/9c19ba329050.png",
+      "paper": "https://arxiv.org/abs/2412.11890",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33260",
+      "pdf": "https://arxiv.org/pdf/2412.11890#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "分类与三项分割的参数效率四联图",
+          "analysis": "左上按参数量比较分类骨干的Top-1准确率，其余三图展示不同数据集的平均交并比。红色十字实线贯穿四图，其他模型家族用彩色点形和虚线区分。",
+          "draw": "用二乘二面板绘制参数规模与性能曲线。左上对照分类编码器，另三栏使用一致的分割模型标记。将目标模型画成红十字实线，分类轴写明Top-1，分割轴标明mIoU。",
+          "revise": "移除两列之间的重复细竖线，将三张分割图的相同图例合并到底部，分类图保留独立图例。缩小左上密集区的标记，保留编码器与完整模型名称差异及各自纵轴范围。"
+        }
+      }
+    },
+    {
+      "id": "9b571c51df68",
+      "title": "Skip Tuning: Pre-trained Vision-Language Models are Effective and Efficient Adapters Themselves",
+      "authors": "Shihan Wu, Ji Zhang, Pengpeng Zeng, Lianli Gao, Jingkuan Song, Heng Tao Shen",
+      "rank": "Poster",
+      "sha256": "edbfaa45944b3ebac4086361a9578593b99945c380d6777966db9ada86846c38",
+      "sourcePdfSha256": "906ac51c38710049dc9bdee376fef4280feff309aaa97f39a7602ca126b460f8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.11509",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/9b571c51df68.png",
+      "paper": "https://arxiv.org/abs/2412.11509",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33614",
+      "pdf": "https://arxiv.org/pdf/2412.11509#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "泛化与少样本任务横条矩阵",
+          "analysis": "四行任务依次比较训练时间、内存和准确率。各栏浅色横条承载基线，底行深色条突出目标方法。前两列的红色倍数紧挨短条，右列以深绿条展示准确率。",
+          "draw": "按三种泛化设置与少样本学习排四行，训练秒数、内存和准确率分三列。时间与内存用对数轴，在目标方法末端标红色改进倍数。少样本一行按实际方法数缩短高度。",
+          "revise": "把任务组名与方法名分成两级左边栏，给短横条旁的红色倍数预留空间。每组按自身方法列表同步三列行位，保留资源列对数轴与准确率列不同的起始刻度。"
+        }
+      }
+    },
+    {
+      "id": "60bb1fe4b779",
+      "title": "SHViT: Single-Head Vision Transformer with Memory Efficient Macro Design",
+      "authors": "Seokju Yun, Youngmin Ro",
+      "rank": "Poster",
+      "sha256": "52494d7edc85146285da93580edd7a2ad81726de67dbc714cd4dfe6447b85c55",
+      "sourcePdfSha256": "b1c64d266e023f9af0e702789f147d69bc48e78746f94b9e159d025e3f8c0c26",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2401.16456",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/60bb1fe4b779.png",
+      "paper": "https://arxiv.org/abs/2401.16456",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31487",
+      "pdf": "https://arxiv.org/pdf/2401.16456#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "吞吐量与分类准确率的家族折线",
+          "analysis": "横轴是同一显卡每秒处理的图像数，纵轴是分类准确率。黄色菱形实线贯穿目标模型的四个配置，其余模型家族用各色虚线连接，图例独立列于右边。",
+          "draw": "以显卡实测图像吞吐量为横轴、图像分类Top-1准确率为纵轴，按模型家族连接各配置点。用金黄菱形实线突出目标系列，其他系列使用不同点形的虚线，右侧竖排图例。",
+          "revise": "加深浅黄实线和浅蓝方块，缩小左上方相互覆盖的标记并加白色细描边。按图例检查每组点的连接归属，尤其保留低吞吐量处近乎竖直的两点连线。"
+        }
+      }
+    },
+    {
+      "id": "bf3ea6150884",
+      "title": "An Information Theoretic Perspective on Agentic System Design",
+      "authors": "Shizhe He, Avanika Narayan, Ishan S. Khare, Scott W. Linderman, Christopher Ré, Dan Biderman",
+      "rank": "Poster",
+      "sha256": "8308902d8a391aeb7af85d6b2f5d9257c807c7da547b347234467f8339111268",
+      "sourcePdfSha256": "144d60b7b5992f1fd7e2df5be9026d506cd7328ecf3534430e4b2f2679a71500",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.21720",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/bf3ea6150884.png",
+      "paper": "https://arxiv.org/abs/2512.21720",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007928",
+      "pdf": "https://arxiv.org/pdf/2512.21720#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "压缩预测链与端侧模型容量时间图",
+          "analysis": "左边多种输入经梯形压缩器变成带问号的中间表示，再由预测器输出答案。右图以绿黄折线和填色表示两类设备的容量变化，叠加带名称与排名的模型散点。",
+          "draw": "将输入、摘要和答案分别标为三个变量，在压缩器与预测器中写出条件概率，用红框强调摘要。右侧按年份和模型参数量绘制两类设备的容量边界，以深浅不同的散点标示模型排名。",
+          "revise": "把右图相邻年份密集散点的标签上下错开，特别拉开两枚蓝色小模型标签之间的距离。保留对数参数轴，将底部设备颜色图例与模型排名深浅图例分组排齐。"
+        }
+      }
+    },
+    {
+      "id": "422a350ccaa3",
+      "title": "SnAG: Scalable and Accurate Video Grounding",
+      "authors": "Fangzhou Mu, Sicheng Mo, Yin Li",
+      "rank": "Poster",
+      "sha256": "416d634763c2c0b87643f1858857bd0f9711e0e883a77ed8bb99694ed9011749",
+      "sourcePdfSha256": "99d0da399ee5fc0acf2877184ad08bb9570ede3b1b0b32d600b84fc43d140802",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.02257",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/422a350ccaa3.png",
+      "paper": "https://arxiv.org/abs/2404.02257",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31102",
+      "pdf": "https://arxiv.org/pdf/2404.02257#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "SnAG VLG-Net CONE",
+      "content": {
+        "zh-CN": {
+          "heading": "吞吐量精度图的双向投影",
+          "analysis": "彩色圆点沿横向吞吐量和纵向检索指标分布，右上红星由两条虚线向左、向下投影，分别接到灰点与蓝点的比较箭头，区分两种增益。",
+          "draw": "在单卡吞吐量与视频定位精度散点图上直接标注各模型。用红星突出目标方法，向两种参照模型分别作水平和竖直投影，以红色斜体标明各自的相对差异。",
+          "revise": "给灰点上方很短的竖箭头腾出间隙，将精度增益标注贴近该箭头。速度标注留在蓝点右侧横箭头上方，保留相对百分比、倍数及单卡条件。"
+        }
+      }
+    },
+    {
+      "id": "65f0f385cbd5",
+      "title": "QTIP: Quantization with Trellises and Incoherence Processing",
+      "authors": "Albert Tseng, Qingyao Sun, David Hou, Christopher De Sa",
+      "rank": "Spotlight",
+      "sha256": "ea496093519d133bf4b5a830d003a7dd58eebc21b28132611fbc7bcd41ee2c05",
+      "sourcePdfSha256": "5ac6965ccd8bcb5146fc2e7272abfc0aaa6df09a328148fd82d48c6ef3db1e77",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.11235",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/65f0f385cbd5.png",
+      "paper": "https://arxiv.org/abs/2406.11235",
+      "conference": "https://neurips.cc/virtual/2024/poster/96418",
+      "pdf": "https://arxiv.org/pdf/2406.11235#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Quantization QTIP Ultra-High Dimensional",
+      "content": {
+        "zh-CN": {
+          "heading": "位移网格量化路径与模型规模曲线",
+          "analysis": "左侧分块权重矩阵将视线引向四列二进制状态，红箭头在黑色连边中串出一条量化路径。右图以模型体积和困惑度为轴，用圆点实线与三角虚线区分方案。",
+          "draw": "从权重矩阵顶行抽出分块，接到逐列重复的四状态网格上，用醒目路径说明量化选择。另设对数容量横轴，分别画不同位宽与参照方法的困惑度折线。",
+          "revise": "给状态列之间增加横向间距，将红路径置于交叉黑边上层，确认经过的二进制编号不变。右图用不同空实三角区分相近灰线，保留每种位宽的实际采样范围。"
+        }
+      }
+    }
+  ]
+}

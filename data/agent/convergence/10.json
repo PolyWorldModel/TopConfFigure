@@ -1,0 +1,264 @@
+{
+  "purpose": "convergence",
+  "page": 10,
+  "pages": 14,
+  "next": "data/agent/convergence/11.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "91374e0763a7",
+      "title": "Stable Gradients for Stable Learning at Scale in Deep Reinforcement Learning",
+      "authors": "Roger Creus Castanyer, Johan Obando-Ceron, Lu Li, Pierre-Luc Bacon, Glen Berseth, Aaron Courville, Pablo Samuel Castro",
+      "rank": "Spotlight",
+      "sha256": "67432273abe75927f45d28e69ba0abd6c033d74f40178e783906845d24e6996d",
+      "sourcePdfSha256": "5c243f17bfd5ec85ac7a5d3693e91d1688e39dce19fc73ad089f09f27170d899",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.15544",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/91374e0763a7.png",
+      "paper": "https://arxiv.org/abs/2506.15544",
+      "conference": "https://neurips.cc/virtual/2025/poster/117652",
+      "pdf": "https://arxiv.org/pdf/2506.15544#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Stationary Non-Stationary MLP Depth: Small",
+      "content": {
+        "zh-CN": {
+          "heading": "网络深宽变化下的准确率与梯度",
+          "analysis": "左侧两张训练曲线以虚实区分平稳与非平稳环境，用黄、粉、紫表示网络宽度。右侧三组箱线图依深度展开，同色斜纹与实填箱对照两种环境的梯度范数。",
+          "draw": "把浅层和深层模型的准确率轨迹上下排列，右边按小、中、大深度并排绘制梯度范数箱线图。每个宽度下配两只箱，跨面板复用宽度颜色和统一纵轴。",
+          "revise": "将左上角图例移离训练后段的回升曲线，给急降处留出可辨的线宽。加强右图浅色纹理及须线的对比，保留深宽组合下紧贴底部的窄箱与中位线。"
+        }
+      }
+    },
+    {
+      "id": "45b2c3013779",
+      "title": "Fundamental Benefit of Alternating Updates in Minimax Optimization",
+      "authors": "Jaewook Lee, Hanseul Cho, Chulhee Yun",
+      "rank": "Spotlight",
+      "sha256": "9a7c4a1ec02cf0fa9fbbd133e801f7b7c34c08fe81205b64a008683c05f86ae5",
+      "sourcePdfSha256": "dc5f42942e27dde13db08050a4e5a8f91e82e25589fa2aa930c211ed1551ccfa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/45b2c3013779.png",
+      "paper": "https://proceedings.mlr.press/v235/lee24e.html",
+      "conference": "https://icml.cc/virtual/2024/poster/32925",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "Sim-GDA Alt-GDA Alex-GDA",
+      "content": {
+        "zh-CN": {
+          "heading": "对数收敛曲线与均衡点螺旋轨迹",
+          "analysis": "上图用对数距离和黑色虚线阈值对照各方法所需的梯度计算量，下图在两个坐标分量上重现同色轨迹，黄点标起始位置，红星标纳什均衡。",
+          "draw": "针对同一二次博弈，上排画各算法到均衡点距离随梯度计算次数的变化，设对数纵轴。下排以匹配色绘制选定坐标的迭代折线，单独标出起点和均衡点。",
+          "revise": "稀疏显示轨迹上的方法缩写，在中心密集区仅保留路径和置顶的红星。把上图图例移离绿色点线和底部容差线，勿删减达到阈值前的迭代记录。"
+        }
+      }
+    },
+    {
+      "id": "76b2b1c7732a",
+      "title": "Emergent Capabilities Arise Randomly from Learning Sparse Attention Patterns",
+      "authors": "Vatsal Baherwani, Zixi Chen, Shikai Qiu, Andrew Gordon Wilson, Pavel Izmailov",
+      "rank": "Poster",
+      "sha256": "0eaeec8c578f8b95e1f46ec053e045524827e2d27c8f0c83fd70b9367402abd6",
+      "sourcePdfSha256": "603443dca79acded5d0f616763c9e6d90b3811eb5fa47e321451385ccb427bc6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.25010",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/76b2b1c7732a.png",
+      "paper": "https://arxiv.org/abs/2606.25010",
+      "conference": "https://neurips.cc/virtual/2026/poster/154003",
+      "pdf": "https://arxiv.org/pdf/2606.25010#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Larger Models Learn Faster Point of Emergence",
+      "content": {
+        "zh-CN": {
+          "heading": "重复任务的涌现时刻与注意力转变",
+          "analysis": "左下橙点按模型规模分组，虚线连接平均涌现步数，灰叉表示未解决。右下绿线的跃升处有竖向色带，上方两对热图展示相应注意力头的变化。",
+          "draw": "用重复序列示例引出多随机种子的涌现步数散点图，纵轴用对数刻度。右侧选一条目标概率轨迹标出跃升窗口，在上方按注意力头成对放置转变前后矩阵及概率增量。",
+          "revise": "错开左图顶端重合的灰叉与橙色测点，保留未解决标记所在的训练上限。将右侧绿色标带和注释箭头对准原始转折区，两组小热图统一色阶并分行标注。"
+        }
+      }
+    },
+    {
+      "id": "0b4a4777c08c",
+      "title": "MobileRL: Online Agentic Reinforcement Learning for Mobile GUI Agents",
+      "authors": "Yifan Xu, Xiao Liu, Xinghan Liu, Jiaqi Fu, Hanchen Zhang, Bohao Jing, Shudan Zhang, Yuting Wang, Wenyi Zhao, Yuxiao Dong",
+      "rank": "Poster",
+      "sha256": "90191fcdef485ab04b048c148b7c49b42c395f61b64005f8a32ed9968d95722b",
+      "sourcePdfSha256": "6cded3004baf25446e7deadd95f8072bb92ae2e060eb27b33b9c674051275dad",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.18119",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/0b4a4777c08c.png",
+      "paper": "https://arxiv.org/abs/2509.18119",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010890",
+      "pdf": "https://arxiv.org/pdf/2509.18119#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Train Test Step",
+      "content": {
+        "zh-CN": {
+          "heading": "移动智能体的增益柱与轨迹成功率",
+          "analysis": "前两幅柱图分别比较两个安卓基准，灰柱代表其他模型，蓝柱用顶端斜纹区分强化学习增量。右图用蓝色训练曲线及阴影搭配紫色虚线测试点。",
+          "draw": "将两项基准的任务成功率与训练期间的轨迹成功率并排。每组基准独立排列模型并标柱顶读数，突出模型用浅蓝底段表示监督微调、深蓝斜纹表示新增部分，右图按步数绘制。",
+          "revise": "为旋转的长模型名增加底边距，降低斜纹密度使两段分界可读。保留两个基准各自的纵轴起点，右图测试点置于阴影上层，不给测试曲线误加训练带。"
+        }
+      }
+    },
+    {
+      "id": "ebef671b46ac",
+      "title": "Learning-Rate-Free Stochastic Optimization over Riemannian Manifolds",
+      "authors": "Daniel Dodd, Louis Sharrock, Christopher Nemeth",
+      "rank": "Spotlight",
+      "sha256": "cd323fd628316b642caae23ebde63acad00e5d1db021dd28c6528238af62601f",
+      "sourcePdfSha256": "14c4f96ad94f654c5d942c103757c34dc8951890cf80a5f77c658568ae96de32",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/ebef671b46ac.png",
+      "paper": "https://proceedings.mlr.press/v235/dodd24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33494",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "RDoG RSGD Optima",
+      "content": {
+        "zh-CN": {
+          "heading": "双球面上的步长偏差",
+          "analysis": "两颗经纬网球体共享视角，黑十字定位最优点。左球红轨迹大幅往返，右球红点挤在起点附近，蓝线提供同一条收敛路径作参照。",
+          "draw": "并排画两个透明的单位球，以相同初值比较两种优化器。用带圆点的蓝红折线标迭代位置，左列展示大步长越过目标，右列展示小步长推进缓慢。",
+          "revise": "左球心附近的红线遮住目标，将黑十字置顶并加细白边，淡化经纬线。右图保留红蓝轨迹重叠的起步段，用不同点径分辨两者。"
+        }
+      }
+    },
+    {
+      "id": "993c253437bc",
+      "title": "Correcting Split Selection in Online Decision Trees via Anytime-Valid Inference",
+      "authors": "Salim I. Amoukou, Saumitra Mishra, Manuela Veloso",
+      "rank": "Spotlight",
+      "sha256": "8fe70e715b14d09043e5f771a83612bafc84578d1c4e36a9d0fbbdb26f86aab6",
+      "sourcePdfSha256": "879f595e9290b14181d6c9e9915725f641c8dc13bc6df44ac11ada54cd2335dc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/993c253437bc.png",
+      "paper": "https://proceedings.mlr.press/v306/i-amoukou26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62555",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "损失尖峰与叶数台阶",
+          "analysis": "上下图共用样本数量横轴，蓝色 HT 在上图出现多次尖峰，下图阶梯持续抬升。黄红两线在两幅图里沿用同一含义，便于对照误差和树的规模。",
+          "draw": "按在线样本到达顺序排两幅共享横轴的曲线图，上方绘 Brier 损失，下方用阶梯表现叶节点数。三种算法跨图同色，图例放在底部一行。",
+          "revise": "将上下两图纵向网格精确对齐，在黄色和红色的平台段辅以不同短划样式。保留蓝线接近三万样本处的窄尖峰，避免平滑操作掩盖波动。"
+        }
+      }
+    },
+    {
+      "id": "27735de0b24b",
+      "title": "Muon Outperforms Adam in Tail-End Associative Memory Learning",
+      "authors": "Shuche Wang, Fengzhuo Zhang, Jiaxiang Li, Cunxiao Du, Chao Du, Tianyu Pang, Zhuoran Yang, Mingyi Hong, Vincent Y. F. Tan",
+      "rank": "Poster",
+      "sha256": "155b7eec481dc7786a35a62bdcbc567e287d414d92a96a752932acc0ce418cd0",
+      "sourcePdfSha256": "b8083bad34e60d53bab166c4fa0474bf44b93671ef32ae018fc7b69abf335e0e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.26030",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/27735de0b24b.png",
+      "paper": "https://arxiv.org/abs/2509.26030",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006936",
+      "pdf": "https://arxiv.org/pdf/2509.26030#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Training Steps All Adam",
+      "content": {
+        "zh-CN": {
+          "heading": "门控与优化器组合的末段放大",
+          "analysis": "四格按列区分是否门控，按行区分独立模块与组合配置。蓝橙实线贯穿全部子图，其他线型标出优化器分配，嵌入小窗放大训练末段的验证损失。",
+          "draw": "为门控和非门控前馈层各画一列损失曲线，上排逐块切换优化器，下排展示联合配置。固定全 Adam 与全 Muon 的颜色，并在各图嵌入最后两千步的局部图。",
+          "revise": "将图例中的注意力和前馈权重按列排齐，给放大小窗预留独立空位。加大末段窗口刻度，逐格核对其纵轴端值及虚实线与主图一致。"
+        }
+      }
+    },
+    {
+      "id": "b15087a0daed",
+      "title": "ReLoRA: High-Rank Training Through Low-Rank Updates",
+      "authors": "Vladislav Lialin, Namrata Shivagunde, Sherin Muckatira, Anna Rumshisky",
+      "rank": "Poster",
+      "sha256": "c6e1a798fed89a1b84806f1e688c8f6235aafe779d139adaa67d01c86245592e",
+      "sourcePdfSha256": "456aa1b49414be59efeb39e23754b81eeb336f1a209fcd773119b565613e392b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2307.05695",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/b15087a0daed.png",
+      "paper": "https://arxiv.org/abs/2307.05695",
+      "conference": "https://iclr.cc/virtual/2024/poster/19143",
+      "pdf": "https://arxiv.org/pdf/2307.05695#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Step",
+      "content": {
+        "zh-CN": {
+          "heading": "参数切换点对齐训练损失",
+          "analysis": "上图以蓝绿线呈现两种规模的训练损失，橙色 ReLoRA 在红色竖虚线处出现并贴近蓝线。下方窄图用单级台阶标出同一时刻可训练参数量的改变。",
+          "draw": "用上下共轴图展示低秩更新的切换时刻。上方并绘原网络、小网络和切换后的损失轨迹，下方画可训练参数阶梯，穿过两图的红虚线对准第五千步。",
+          "revise": "给下方阶梯轴补上与图例对应的百万参数单位，用虚实线区分上图几乎重叠的蓝橙轨迹。橙线从切换点起画，保留各条损失曲线的原始波动。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 7,
+  "pages": 19,
+  "next": "data/agent/inference/08.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "ff73ad929048",
+      "title": "Language Models can Self-Improve at State-Value Estimation for Better Search",
+      "authors": "Ethan Mendes, Alan Ritter",
+      "rank": "Spotlight",
+      "sha256": "c22b073486f33c395b0e36c8fe7b801bf06742b65b3902ca266f12bb2680fb44",
+      "sourcePdfSha256": "603fb066e323eb0e5eeb423459557018c45d4bd80b55cd144799999cdeafe17a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.02878",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/ff73ad929048.png",
+      "paper": "https://arxiv.org/abs/2503.02878",
+      "conference": "https://neurips.cc/virtual/2025/poster/117628",
+      "pdf": "https://arxiv.org/pdf/2503.02878#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Transitions Lookahead Values and",
+      "content": {
+        "zh-CN": {
+          "heading": "三栏搜索设定中的信息来源",
+          "analysis": "粉、蓝、绿标题将三类搜索设定分列，黄色竖签区分学习与推理阶段。网页转移、奖励判定和示范各有图标，右下框单列前瞻估值和理由参与学习的路径。",
+          "draw": "以同一网页状态转移为例，对照学习时有奖励和示范、推理时有奖励、仅有环境转移三种条件。每栏按阶段列可见信息，右栏将前瞻学习和后续推理装入独立框。",
+          "revise": "减轻反复出现的黑色圆角描边，给右下前瞻数值、理由与括注分别留行。缩短中栏上方留白，同时保留该栏单独的推理标签，勿添加原图没有的学习模块。"
+        }
+      }
+    },
+    {
+      "id": "3ea9536a087c",
+      "title": "Test-Time Model Adaptation with Only Forward Passes",
+      "authors": "Shuaicheng Niu, Chunyan Miao, Guohao Chen, Pengcheng Wu, Peilin Zhao",
+      "rank": "Oral",
+      "sha256": "62c0ee2bf37735aeb2432ca0308d7344604b7d36d10bfffecdcaf8a19dda50c6",
+      "sourcePdfSha256": "7e5072e2f558ffcace5b375346d235fcbd94d16747f7d735bb449c05f04d7d39",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/3ea9536a087c.png",
+      "paper": "https://proceedings.mlr.press/v235/niu24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35460",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Activation Head Distribution",
+      "content": {
+        "zh-CN": {
+          "heading": "提示优化回路与激活平移点簇",
+          "analysis": "左侧虚框内锁标记冻结层，火焰标记可调提示。中间源模型的统计量与测试特征共同进入适应度计算，右边蓝橙点簇以实虚两线区分均值方向和样本平移。",
+          "draw": "把测试时前向适配画成主回路，预测熵和特征分布差异合成适应度，优化器只回连提示。旁列源模型的一次性统计支路，右侧用两团散点展示向源域平移的几何意义。",
+          "revise": "拉开两路均值与标准差标注和分类标记的间隙，蓝色回线落到提示向量，避开锁图标。点簇图保留从测试均值到源均值的实箭头，虚箭头从空心样本出发。"
+        }
+      }
+    },
+    {
+      "id": "181d0cc0b41a",
+      "title": "Rejection Mixing: Fast Semantic Propagation of Mask Tokens for Efficient DLLM Inference",
+      "authors": "Yushi Ye, Feng Hong, Huangjie Zheng, Xu Chen, Zhiyong Chen, Yanfeng Wang, Jiangchao Yao",
+      "rank": "Poster",
+      "sha256": "08c4216b76f89fb4369068f3dae7ce37aa824f62f6ddbb709650ed9264587307",
+      "sourcePdfSha256": "7b175eda7d15bd4ae23f1c03d90f0afc419710083cf88d7939a303e00bdc9413",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.22868",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/181d0cc0b41a.png",
+      "paper": "https://arxiv.org/abs/2602.22868",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/38923",
+      "pdf": "https://arxiv.org/pdf/2602.22868#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Decoding ReMix Mask",
+      "content": {
+        "zh-CN": {
+          "heading": "解码回路与速度精度分叉",
+          "analysis": "左栏上部直接从遮罩走向词元，下部在虚框内加入渐变圆和混合自环。右栏两支虚箭从同一基线向右分叉，斜排文字同时标出提速与精度变化。",
+          "draw": "用灰圆、渐变圆、蓝圆画出遮罩、连续状态和词元，蓝色自环配橙色逆向箭头。右邻速度与准确率散点图，用两条带数值的虚箭连接基线和比较点。",
+          "revise": "把沿斜线排布的速度和精度文字移向分叉外侧，避开网格交点与终点标签。保留左侧蓝色自环、橙色返回箭头及图底三种状态的对应色。"
+        }
+      }
+    },
+    {
+      "id": "a92263eaf0eb",
+      "title": "Iterative Label Refinement Matters More than Preference Optimization under Weak Supervision",
+      "authors": "Yaowen Ye, Cassidy Laidlaw, Jacob Steinhardt",
+      "rank": "Spotlight",
+      "sha256": "5976f7fded3068d795541ee485b3e10669845385f72762f75b8d7d6340dcb03a",
+      "sourcePdfSha256": "0a8911309a3ae601332dd89efdae52037a0b24a343081189aa8ffb4363d0f262",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2501.07886",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/a92263eaf0eb.png",
+      "paper": "https://arxiv.org/abs/2501.07886",
+      "conference": "https://iclr.cc/virtual/2025/poster/28265",
+      "pdf": "https://arxiv.org/pdf/2501.07886#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "unreliable demonstration demonstrations",
+      "content": {
+        "zh-CN": {
+          "heading": "模型替换与标签迭代双回路",
+          "analysis": "上下流程都经过监督微调和偏好比较，灰虚线分别回到模型和原始数据。右图以绿橙红区分监督可靠性组合，以实虚线区分两种迭代方法。",
+          "draw": "将比较反馈画成两条路径，上排由排序结果更新模型，下排让模型回答与原始示例参与比较并回写数据。右侧按轮次绘制相对初始准确率的六条曲线。",
+          "revise": "加深两条灰色替换回路，在终点旁留出箭头空隙，核对上排指向网络、下排指向数据。右图拆开颜色和线型图例，给零线以下的虚线留空间。"
+        }
+      }
+    },
+    {
+      "id": "1bfea603b25a",
+      "title": "Deep Confident Steps to New Pockets: Strategies for Docking Generalization",
+      "authors": "Gabriele Corso, Arthur Deng, Benjamin Fry, Nicholas Polizzi, Regina Barzilay, Tommi Jaakkola",
+      "rank": "Poster",
+      "sha256": "e12dae71acd8b5042577a4f7ed1198756a2b862b79fd2203bee8e8d42e923955",
+      "sourcePdfSha256": "c8022ecbf5a2e628e42a03302a5595390020d40d65cc630490c5803ff6c14170",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.18396",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/1bfea603b25a.png",
+      "paper": "https://arxiv.org/abs/2402.18396",
+      "conference": "https://iclr.cc/virtual/2024/poster/18522",
+      "pdf": "https://arxiv.org/pdf/2402.18396#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "置信度回流的双轨扩散示意",
+          "analysis": "三幅同视角分子表面从左到右排列，虚线分出上下两条生成轨迹，末端绿红结构对应高低置信度。外围点线回到早期概率式，配上升和下降箭头。",
+          "draw": "保留三阶段表面轮廓和粉色区域，用蓝色棒状结构标起点与中间状态，末端上下分别着绿、红。以长虚线走生成方向，细点线绕过外缘回指概率项。",
+          "revise": "将上下反馈线的弯角拉到分子轮廓之外，为概率式的上下标预留高度。保留上方绿色上箭与下方红色下箭，防止回流箭头误接到生成轨迹。"
+        }
+      }
+    },
+    {
+      "id": "3d09c7e38249",
+      "title": "The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models",
+      "authors": "Zanlin Ni, Shenzhi Wang, Yang Yue, Tianyu Yu, Weilin Zhao, Yeguo Hua, Tianyi Chen, Jun Song, Cheng Yu, Bo Zheng, Gao Huang",
+      "rank": "Oral",
+      "sha256": "5b6bcb458a8a52888c267c3bb5bceb99ec7c55c225a46bb59ead736dd4701e9a",
+      "sourcePdfSha256": "7178f81df684c9a9f8f5dfec4dbdef50ffed71dc90bee01dea48ef9cb5708a3c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/3d09c7e38249.png",
+      "paper": "https://proceedings.mlr.press/v306/ni26e.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71086",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Bypasses Uncertainty Confronts Uncertainty",
+      "content": {
+        "zh-CN": {
+          "heading": "跨过不确定词元的回弧",
+          "analysis": "两行蓝色词元链在同一列设红色分叉点。上行直走，淡色分支向右延伸；下行深蓝弧线先跳过再返回，两枚红叉标出随之消失的候选分支。",
+          "draw": "以对齐的两行圆点呈现自回归和任意顺序。上行保留红节点上下的浅色候选链，下行从前一节点跨接后一节点，再由末端回指红点并划去两条备选。",
+          "revise": "把下行两段弧线的箭头与圆点边缘贴齐，上弧留出空间绕过红叉，下弧与斜体旁注错开。保留上行潜在分支的浅色与主链黑箭的层次。"
+        }
+      }
+    },
+    {
+      "id": "9fca24d7b780",
+      "title": "DeepZero: Scaling Up Zeroth-Order Optimization for Deep Model Training",
+      "authors": "Aochuan Chen, Yimeng Zhang, Jinghan Jia, James Diffenderfer, Jiancheng Liu, Konstantinos Parasyris, Yihua Zhang, Zheng Zhang, Bhavya Kailkhura, Sijia Liu",
+      "rank": "Poster",
+      "sha256": "be06ab94db70c0d4d437b1122068cc3101a5691827c956edb81d0f66b6e840d9",
+      "sourcePdfSha256": "5080bb3fc08c5866c1cf37a978bde2ee04c91ba49543aca21ae2037989fc5a87",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.02025",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/9fca24d7b780.png",
+      "paper": "https://arxiv.org/abs/2310.02025",
+      "conference": "https://iclr.cc/virtual/2024/poster/17745",
+      "pdf": "https://arxiv.org/pdf/2310.02025#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Gradient Backpropagation Computational",
+      "content": {
+        "zh-CN": {
+          "heading": "零阶梯度估计与剪枝并行训练",
+          "analysis": "上排左图以虚线把损失送回网络，右图借剪刀区分活跃和休眠参数。下排从多进程分配走向梯度收集，旁边的散点图用绿色星号定位目标方法。",
+          "draw": "安排四个图区，依次说明基于查询的梯度估计、剪枝前后连边、共享数据的多进程分工及精度比较。用灰蓝节点区别冻结与活跃特征，另用线型编码参数状态。",
+          "revise": "把查询回路的绿色虚线与剪枝的灰虚线分设图例，加大各进程内网络缩图。右下散点的名称和数值分列点位上下，保留计算图两类方法的竖向分界。"
+        }
+      }
+    },
+    {
+      "id": "d32f87b7837f",
+      "title": "DRPO: Efficient Reasoning via Decoupled Reward Policy Optimization",
+      "authors": "Gang Li, Yan Chen, Ming Lin, Tianbao Yang",
+      "rank": "Poster",
+      "sha256": "eae31013709880d73b7cbc7d4b1bbe8262e58cac70581a1c353dfdf129f898c2",
+      "sourcePdfSha256": "c51029d06fd80966bea240348ddc429145c1e19963857038f3a13b3fb7f0e4d9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.04474",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/d32f87b7837f.png",
+      "paper": "https://arxiv.org/abs/2510.04474",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010492",
+      "pdf": "https://arxiv.org/pdf/2510.04474#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "GRPO DRPO Length",
+      "content": {
+        "zh-CN": {
+          "heading": "第三个正确回答的信号变号",
+          "analysis": "六个回答以蓝红区分正误，三行重复其长度柱，并接入不同奖励处理。红虚框始终追踪第三个正确回答，展示优势值转负以及改用学习信号后的正值。",
+          "draw": "左列放六个回答及正误标志，中间按原顺序重复长度柱，分别接仅按正确性、加入长度惩罚、解耦奖励三条路径。右端画带零线的信号柱与对应目标式。",
+          "revise": "把三行第三根柱精确垂直对齐，红虚框绕开相邻柱及零线数值。保留中行负号和下行微小正柱的高度差，右栏上两行共用公式，下行单列。"
+        }
+      }
+    }
+  ]
+}

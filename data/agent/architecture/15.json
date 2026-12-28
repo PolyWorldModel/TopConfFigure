@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 15,
+  "pages": 20,
+  "next": "data/agent/architecture/16.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "c5bf11395906",
+      "title": "The Expressive Leaky Memory Neuron: an Efficient and Expressive Phenomenological Neuron Model Can Solve Long-Horizon Tasks.",
+      "authors": "Aaron Spieler, Nasim Rahaman, Georg Martius, Bernhard Schölkopf, Anna Levina",
+      "rank": "Poster",
+      "sha256": "ed37bfb7ae2d1f4deddafe6b4dee7cdd8f44603861ea813989ba5395b3ef06f7",
+      "sourcePdfSha256": "74004919491dd125732ba54cf8ffe62d3eb303725239fa786c39c415be28db9a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.16922",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/c5bf11395906.png",
+      "paper": "https://arxiv.org/abs/2306.16922",
+      "conference": "https://iclr.cc/virtual/2024/poster/17545",
+      "pdf": "https://arxiv.org/pdf/2306.16922#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "锥体神经元与双状态更新",
+          "analysis": "左侧橙色神经元树突点缀绿色突触，蓝色波形与粉色输出呼应右图。右上以蓝绿两路状态贯穿衰减和整合节点，右下同色方程逐项说明更新。",
+          "draw": "采用左大右双层布局，左绘皮层锥体神经元及信号，右上绘泄漏记忆单元，右下逐行排出衰减、突触、记忆与输出方程。用颜色把生物部件和变量对应起来。",
+          "revise": "在蓝绿两条状态线之间拉开乘加节点和非线性模块的间距。逐一匹配右下公式中的时间下标、衰减系数和粉色读出权重，保留蓝色信号细节。"
+        }
+      }
+    },
+    {
+      "id": "6ba74d92b3c5",
+      "title": "Memory Inception: Latent-Space KV Cache Manipulation for Steering LLMs",
+      "authors": "Andy Zeyi Liu, Michael Zhang, Ilana Greenberg, Adam Alnasser, Lucas Baker, John Sous",
+      "rank": "Poster",
+      "sha256": "51e35d990eb1104bb6cbda70f6a6a636f7efd96226e4501d8f390c0ab5d7c8cf",
+      "sourcePdfSha256": "6177c4fae3a870c8175d74f4e60bf57af2303226f42ff00ca55ead30bb5a72e0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.06225",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/6ba74d92b3c5.png",
+      "paper": "https://arxiv.org/abs/2605.06225",
+      "conference": "https://neurips.cc/virtual/2026/poster/151646",
+      "pdf": "https://arxiv.org/pdf/2605.06225#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "选择性缓存挂接与逐点注意力",
+          "analysis": "左栏三种引导方法用层块对照，中栏从文本、橙色缓存槽、位置筛选走到选层挂接。虚框再拆出历史、记忆和可选参考三段注意力输入，右栏图标归纳属性。",
+          "draw": "采用三栏画布，中间放大潜在记忆流程，用青色标所选层、头与组，橙色标附加槽。下接单位置查询到输出的横带，再以层级小圆柱比较两种存储范围。",
+          "revise": "给选层框下的橙色槽与下一层标题留足行距，拉开底部存储公式及变量释义。核对青色点位只落在选中层，灰色可选参考段与蓝色可见历史仍分开。"
+        }
+      }
+    },
+    {
+      "id": "bd83413b7470",
+      "title": "SwitchHead: Accelerating Transformers with Mixture-of-Experts Attention",
+      "authors": "Róbert Csordás, Piotr Piękos, Kazuki Irie, Jürgen Schmidhuber",
+      "rank": "Poster",
+      "sha256": "c452001a6d78f68957e8bd8d7b025aaaa965bb94e1ad15b65d3831d5fe98c652",
+      "sourcePdfSha256": "67d0a688fd5cfb47cd7af8b2254d8234c8d850bd06b8c5f66e7d5c203c042a5e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2312.07987",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/bd83413b7470.png",
+      "paper": "https://arxiv.org/abs/2312.07987",
+      "conference": "https://neurips.cc/virtual/2024/poster/96404",
+      "pdf": "https://arxiv.org/pdf/2312.07987#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "单注意力矩阵与双专家投影",
+          "analysis": "错位虚框表示多个独立头，橙色键与查询投影汇成网格矩阵。青色选择器分别指向两叠绿色专家，值投影先与注意力相乘，输出投影随后汇入跨头加号。",
+          "draw": "画出一个完整注意力头，再用偏移虚线框暗示并行头。输入沿顶边分流给键、查询和两组选择逻辑，在值与输出位置各绘一叠专家卡片，右侧附颜色图例。",
+          "revise": "拉开顶层输入分叉线与双虚框边距，给两个选择器的下箭头留空。逐段追踪矩阵到点乘再到输出专家的顺序，保证每头只出现一个注意力矩阵。"
+        }
+      }
+    },
+    {
+      "id": "5250f9cb24c4",
+      "title": "Efficient Diffusion Transformer Policies with Mixture of Expert Denoisers for Multitask Learning",
+      "authors": "Moritz Reuss, Jyothish Pari, Pulkit Agrawal, Rudolf Lioutikov",
+      "rank": "Poster",
+      "sha256": "bfbacc594480020d1266738b866e428c7a24678f434662a14ed62e246797a48e",
+      "sourcePdfSha256": "2dd77d83a115a0ef0cf7a0fad3f47f6324a30c9683cd172d9d650022819f5613",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.12953",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/5250f9cb24c4.png",
+      "paper": "https://arxiv.org/abs/2412.12953",
+      "conference": "https://iclr.cc/virtual/2025/poster/28417",
+      "pdf": "https://arxiv.org/pdf/2412.12953#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "去噪两端的专家路由切换",
+          "analysis": "左侧多色输入自下而上进入重复注意力块。右侧虚框把去噪首尾展开成两个同构模块，蓝色实框专家与虚线专家互换，路由器的控制线落在选择加权节点。",
+          "draw": "先在左侧纵向概括噪声、目标、双相机及动作输入，再横向放大两个噪声等级的路由过程。固定四个专家的顺序，以蓝底标出入选者，底部用长箭头指明去噪方向。",
+          "revise": "增大专家编号下标，把未选支路的虚线与外层虚框拉开。检查左展开图突出第二和第四专家，右图突出第一和第三专家，并让控制箭头避开各路汇合点。"
+        }
+      }
+    },
+    {
+      "id": "fb6f7ca13226",
+      "title": "TransAgent: Transfer Vision-Language Foundation Models with Heterogeneous Agent Collaboration",
+      "authors": "Yiwei Guo, Shaobin Zhuang, Kunchang Li, Yu Qiao, Yali Wang",
+      "rank": "Poster",
+      "sha256": "597f48ea88c983f4c0064dfe75a9091a145f60dfb4511d077e1e71b9f834f651",
+      "sourcePdfSha256": "d0ddf187f3c7292554ea29c1257e82399b2c48da8e40f30c0eb4d21cfc37a83f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.12183",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/fb6f7ca13226.png",
+      "paper": "https://arxiv.org/abs/2410.12183",
+      "conference": "https://neurips.cc/virtual/2024/poster/93312",
+      "pdf": "https://arxiv.org/pdf/2410.12183#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Visual Vision-Language Foundation Model",
+      "content": {
+        "zh-CN": {
+          "heading": "三路智能体汇入视觉语言模型",
+          "analysis": "蓝色视觉、绿色语言与橙色多模态智能体从三侧包围灰色双编码器。左边提示条用火焰区分可训练部分，右栏勾叉表和断轴柱组分别给出能力与精度对照。",
+          "draw": "把视觉语言模型置于中心，三类知识源从上、下、右侧以宽箭头汇入，图文输入从左侧接入。虚线右边上排画三项能力表，下排画基础类、新类及调和均值的成对柱。",
+          "revise": "加深浅底上的智能体类别小标题与雪花符号，让图文细箭头避开知识入口。右下断轴斜线保持同高，红色增幅箭头分别对准对应柱对的顶部。"
+        }
+      }
+    },
+    {
+      "id": "2645ee363ff9",
+      "title": "Flowers: A Warp Drive for Neural PDE Solvers",
+      "authors": "Till Muser, Alexandra Spitzer, Matti Lassas, Maarten V. De Hoop, Ivan Dokmanić",
+      "rank": "Spotlight",
+      "sha256": "445a45a96e454729c1e8ce481492ed80d0bf47f77d2673944d4e5dca1bfc1851",
+      "sourcePdfSha256": "d0c11d66ab9ee711b7a53b8f21ea8dd8433081902c6515f116aeee8b15013a03",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/2645ee363ff9.png",
+      "paper": "https://proceedings.mlr.press/v306/muser26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63822",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Warping Stage head H head 1",
+      "content": {
+        "zh-CN": {
+          "heading": "多头场变形的双支路与网格采样",
+          "analysis": "左端从彩色输入场提取同一位置的通道向量，中部分出仿射混合与位移预测。蓝色叠框表示多个头，每头的值场和弯曲网格汇合，右侧再拼接为输出场。",
+          "draw": "用叠放热图表现多通道输入，从选定像素引线到通道向量，再分接线性投影和位移网络。在多头叠框中并排展示值场、局部位移放大图和变形网格覆盖后的场，末端合并各头。",
+          "revise": "缩小靠近图块边缘的粗体分图字母，拉开两支网络公式与连线的距离。位移放大框标出起点与方向，确保同一头的值场和位移网格接入同一变形结果。"
+        }
+      }
+    },
+    {
+      "id": "cd7e0ed34e30",
+      "title": "Universal Physics Transformers: A Framework For Efficiently Scaling Neural Operators",
+      "authors": "Benedikt Alkin and Andreas Fürst and Simon Schmid and Lukas Gruber and Markus Holzleitner and Johannes Brandstetter",
+      "rank": "Poster",
+      "sha256": "89bc7e87a27ed91ade0a60049a932cf70f928a266120f75ef6ce7680790199ac",
+      "sourcePdfSha256": "5c0fc9fe4acd4888141a9f0ca8cacb374271365866f216fdaa5882c6ea21b892",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.12365",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/cd7e0ed34e30.png",
+      "paper": "https://arxiv.org/abs/2402.12365",
+      "conference": "https://neurips.cc/virtual/2024/poster/93621",
+      "pdf": "https://arxiv.org/pdf/2402.12365#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Encoder Approximator Decoder",
+      "content": {
+        "zh-CN": {
+          "heading": "流场与粒子共用潜空间",
+          "analysis": "上方用流场和粒子图并列展示两个时刻，下方把橙色特征与绿色位置送进编码器。回环只包围蓝色潜表示的演化，右侧查询位置另接解码器。",
+          "draw": "将两类物理观测排在左上，拆为成对色条向下编码。用固定数量的蓝条穿过近似器并回绕至目标时刻，再从右侧注入查询点，向上还原两类输出。",
+          "revise": "把三色图例移到两组快照之间的空白中央，压低回环顶线以腾出时间标记。检查蓝条数量前后一致，绿色查询箭头只进入解码器。"
+        }
+      }
+    },
+    {
+      "id": "991e42c580b1",
+      "title": "VeLoRA: Memory Efficient Training using Rank-1 Sub-Token Projections",
+      "authors": "Roy Miles, Pradyumna Reddy, Ismail Elezi, Jiankang Deng",
+      "rank": "Poster",
+      "sha256": "f5b925ff62e807e6a1b6db27f2e1ff639ec7dcd9f9e0d6ce789ae06a795ea000",
+      "sourcePdfSha256": "286e03e102e68eb3ebdc29a8c90190582938ac7a0a1e312d14731e0d8849ce2d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.17991",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/991e42c580b1.png",
+      "paper": "https://arxiv.org/abs/2405.17991",
+      "conference": "https://neurips.cc/virtual/2024/poster/94503",
+      "pdf": "https://arxiv.org/pdf/2405.17991#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Adapter update rule grad input",
+      "content": {
+        "zh-CN": {
+          "heading": "适配器旁展开激活压缩与还原",
+          "analysis": "左中两图均将绿色冻结权重与粉色可训练适配器并联，中图更新式里的红色激活量引向右侧。堆叠长条在前向投影后变短，再经转置投影恢复为估计量。",
+          "draw": "先并排展示参数高效微调和激活压缩方案，冰块与火焰区分冻结和训练分支。用红弧线从更新式引出词元切片图，画出前向压缩、中间存储及反向近似重建。",
+          "revise": "让两组加法节点、权重和适配器沿相同水平线排列，拉开更新式与模块名称。加深右侧投影带上的向量标记，确保转置上标和重建量的帽号可辨。"
+        }
+      }
+    }
+  ]
+}

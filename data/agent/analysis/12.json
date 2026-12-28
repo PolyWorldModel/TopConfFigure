@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 12,
+  "pages": 20,
+  "next": "data/agent/analysis/13.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "a4ee8920f13b",
+      "title": "Model Merging by Uncertainty-Based Gradient Matching",
+      "authors": "Nico Daheim, Thomas Möllenhoff, Edoardo Maria Ponti, Iryna Gurevych, Mohammad Emtiyaz Khan",
+      "rank": "Poster",
+      "sha256": "3853ae69d35fe0497e2d3b47eb67804b780ed548159a3ec6360bcf1770c5bdc7",
+      "sourcePdfSha256": "4716543383a717762648cbb7b3ccd33f8363f756dfb1d91876092b067c82d32f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.12808",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/a4ee8920f13b.png",
+      "paper": "https://arxiv.org/abs/2310.12808",
+      "conference": "https://iclr.cc/virtual/2024/poster/19152",
+      "pdf": "https://arxiv.org/pdf/2310.12808#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Gradient Mismatch Gradient mismatch Task Arithmetic",
+      "content": {
+        "zh-CN": {
+          "heading": "合并模型偏差与梯度失配散点",
+          "analysis": "左图以星形标目标点，蓝箭头和红箭头分别联系单模型与合并模型，下沿公式呼应同色偏差。右图用灰方块与红圆圈标两种方法，同号点由灰虚线配对。",
+          "draw": "左侧淡化损失曲线，叠放两个参数点、合并点与目标星标，在底部框出梯度失配近似式。右侧以失配量和测试误差差值为轴，连接同一编号的两种方法。",
+          "revise": "把右图左下重叠的圆内编号移到外侧用细引线标注，保持点心坐标和配对虚线不动。加深左图浅蓝偏差符号，逐个核对公式与箭头的颜色。"
+        }
+      }
+    },
+    {
+      "id": "e29160c4a470",
+      "title": "Dynamic Dual-Feedback Conformal Inference for Time Series Forecasting",
+      "authors": "Songlin Du, Ling Luo, Uwe Aickelin",
+      "rank": "Poster",
+      "sha256": "d2249f8766a7e0c68f31098fd675cacb604ea0ab02de3598c94ad376fb932d63",
+      "sourcePdfSha256": "97d220bfdfa2c0a3393703c93e2597e85222b6f78a84118d4cd497c713336ba9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.26987",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/e29160c4a470.png",
+      "paper": "https://arxiv.org/abs/2610.26987",
+      "conference": "https://neurips.cc/virtual/2026/poster/155680",
+      "pdf": "https://arxiv.org/pdf/2610.26987#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "尺度变化下两类反馈函数的交点",
+          "analysis": "左右面板固定同一斜率参数，分别取不同尺度。蓝线穿过原点后持续上升，橙线在正半轴先升后降；纵轴相近而横轴范围变化，便于对照交点与峰形。",
+          "draw": "将两项互补权重分别乘以同一双曲正切函数，蓝橙双色绘于两个尺度面板。用黑色零轴定位共同原点，分别标明各图横轴范围与固定参数。",
+          "revise": "将重复的函数图例并为一份，分式用完整分母括号排清。保持两个面板各自的横轴数值与零点位置，尤其留出右图橙线陡升段与黑色纵轴的区分。"
+        }
+      }
+    },
+    {
+      "id": "a6a6a7eb9035",
+      "title": "Fine-grained Analysis of In-context Linear Estimation: Data, Architecture, and Beyond",
+      "authors": "Yingcong Li, Ankit Singh Rawat, Samet Oymak",
+      "rank": "Poster",
+      "sha256": "93f867ca0d2289ba77040385ac8a1ee89a5327c8d8cfe5cfda05303999d39b25",
+      "sourcePdfSha256": "844e9822567a355c32754c5e434b5a9c1a3ac6b9b69c38dbb0842c85c88ad04b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.10005",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/a6a6a7eb9035.png",
+      "paper": "https://arxiv.org/abs/2407.10005",
+      "conference": "https://neurips.cc/virtual/2024/poster/93823",
+      "pdf": "https://arxiv.org/pdf/2407.10005#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Linear Att Theorem 1",
+      "content": {
+        "zh-CN": {
+          "heading": "三组风险曲线叠加理论点线",
+          "analysis": "横轴均为上下文样本数，三栏分别比较网络结构、检索相关度和低秩参数。彩色实线与标记描出实测风险，细点线贴着对应曲线标示理论预测。",
+          "draw": "对同一估计任务绘制三联风险图，左栏叠加两种结构，中栏按相关度分组，右栏按秩分组。实测点以不同形状连成实线，理论值用细点线同步绘制。",
+          "revise": "左图红蓝曲线几乎重合，可改用空心圆套实心小标记并将理论点线置顶。中右两图保持参数与标记的原对应关系，避免水平错移真实样本位置。"
+        }
+      }
+    },
+    {
+      "id": "53b00ace4515",
+      "title": "Foundation Inference Models for Markov Jump Processes",
+      "authors": "David Berghaus, Kostadin Cvejoski, Patrick Seifner, Cesar Ojeda, Ramses J. Sanchez",
+      "rank": "Poster",
+      "sha256": "7db76316fd927e3bd680aa7657264a13cb7cbceb21614fb17179896416a79fbe",
+      "sourcePdfSha256": "d1409c688a739573feb1ed7e21ee0abd684b5f82947d01945d546c5588592d1e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.06419",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/53b00ace4515.png",
+      "paper": "https://arxiv.org/abs/2406.06419",
+      "conference": "https://neurips.cc/virtual/2024/poster/94231",
+      "pdf": "https://arxiv.org/pdf/2406.06419#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "离散采样和连续电流中的跳变",
+          "analysis": "两幅时间图都叠有黑色阶梯。左图蓝色空心圆记录不同状态上的离散采样，右图蓝色电流在阶梯附近起伏，以不同观测形式展示相似的状态切换。",
+          "draw": "横排两幅跳变过程图，左边在黑色阶梯上逐个放置空心采样点，右边用细蓝线保留电流噪声并叠加一种粗粒化阶梯。各自标清时间和纵轴单位。",
+          "revise": "减小左图密集平台上的空心圆边线宽度，右图让黑色跳变边缘与蓝色短暂尖峰都可见。保留原始采样时刻和两套时间单位，避免跨图强行对齐。"
+        }
+      }
+    },
+    {
+      "id": "321d7295b30f",
+      "title": "The Non-Linear Representation Dilemma: Is Causal Abstraction Enough for Mechanistic Interpretability?",
+      "authors": "Denis Sutter, Julian Minder, Thomas Hofmann, Tiago Pimentel",
+      "rank": "Spotlight",
+      "sha256": "aae49ffd27fb7d4c66140d5978fe34c2f9d979cfe7330a63ea381c700c07bc01",
+      "sourcePdfSha256": "19e24a3f52da0bc2721dc62060b6fae3583cc2012f07fcaa08e36cc180de0c82",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2507.08802",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/321d7295b30f.png",
+      "paper": "https://arxiv.org/abs/2507.08802",
+      "conference": "https://neurips.cc/virtual/2025/poster/117348",
+      "pdf": "https://arxiv.org/pdf/2507.08802#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Causal Identity Linear",
+      "content": {
+        "zh-CN": {
+          "heading": "三种对齐映射下的干预准确率",
+          "analysis": "从左侧真假分类网络截取中间层，与下方层次相等算法对应。中央三排散点展示映射和逆映射，彩色光晕标出干预点。右表三种映射的准确率依次为 0.8、0.9、1.0。",
+          "draw": "以截层网络和二值判别散点为起点，分三排展示恒等、线性和非线性映射。各排并置变换空间与逆映射结果，用圆叉区分类别、光晕突出干预样本。",
+          "revise": "放大三排散点图的坐标下标，给逆映射箭头留出等宽通道。按底部干预图例核对四种光晕，确保右表行序与恒等、线性、非线性三条路径一致。"
+        }
+      }
+    },
+    {
+      "id": "a143ec43a3c6",
+      "title": "Efficient Generative Transformer Operators for Million-Point PDEs",
+      "authors": "Armand Kassaï Koupaï, Lise Le Boudec, Patrick Gallinari",
+      "rank": "Poster",
+      "sha256": "4ac01a5c3a49054e53ecda8b43c8a0e2a859aaefc1e0736e82442a8af7602a2f",
+      "sourcePdfSha256": "1b816895386f31f99e0608f3392972637ae5b45e46ea6830d991d94648b92bfc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.04974",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/a143ec43a3c6.png",
+      "paper": "https://arxiv.org/abs/2512.04974",
+      "conference": "https://neurips.cc/virtual/2026/poster/153950",
+      "pdf": "https://arxiv.org/pdf/2512.04974#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Compression ratio Timestep Tasks",
+      "content": {
+        "zh-CN": {
+          "heading": "压缩、长程推演与任务误差三联图",
+          "analysis": "左图用带标记折线比较压缩倍率，中图用颜色区分模型、虚实线区分推演方式，右图以对数轴成对展示三项任务的相对误差。",
+          "draw": "围绕相对L2误差组织一宽两窄的三联图，依次画倍率由高到低的折线、按时间步延伸的多方法轨迹和带柱顶读数的生成式与确定式对照柱组。",
+          "revise": "拉开右图三组任务标签的间隔，将中图两套图例的文字放大。左图保留粉色末段虚线、菱形与OOM注记的关联，避免把该点画成正常实测值。"
+        }
+      }
+    },
+    {
+      "id": "ac2e2e7c6f77",
+      "title": "Long-Context Generalization with Sparse Attention",
+      "authors": "Pavlo Vasylenko, Hugo Pitorro, André F. T. Martins, Marcos Treviso",
+      "rank": "Poster",
+      "sha256": "f231330cd1fbc49fde3593edcf86eb48d4c26228622396d485ceae61695c9d68",
+      "sourcePdfSha256": "2e6ca23fed20c9237824b6b0106181eb6ae3c4d72055fd3c9ae68cafa8a75546",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.16640",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/ac2e2e7c6f77.png",
+      "paper": "https://arxiv.org/abs/2506.16640",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009641",
+      "pdf": "https://arxiv.org/pdf/2506.16640#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Softmax SSMax ASEntmax",
+      "content": {
+        "zh-CN": {
+          "heading": "训练区间外的长序列准确率",
+          "analysis": "两图都以灰色窄带标出分布内区间，横轴按倍增序列长度展开。左侧比较精确匹配率，右侧比较准确率，紫绿曲线用不同线型分辨变体。",
+          "draw": "并排画两种检索任务的长度泛化曲线。各自从训练长度范围起画灰色背景带，向右按二倍间隔设刻度，纵轴标百分比，以色相区分注意力家族、线型区分配置。",
+          "revise": "给两图顶部接近满分的重叠曲线留一点上边距。压缩左侧内嵌图例的行距，避免挡住黑色骤降段，保留两块灰带各自的终点和不同的纵轴名称。"
+        }
+      }
+    },
+    {
+      "id": "30012dd3d461",
+      "title": "How Transformers Utilize Multi-Head Attention in In-Context Learning? A Case Study on Sparse Linear Regression",
+      "authors": "Xingwu Chen, Lei Zhao, Difan Zou",
+      "rank": "Poster",
+      "sha256": "fc126523166a95f4d32249462e557a6833946a84d0e555984e897e308414df74",
+      "sourcePdfSha256": "98b7223be2b4f44dbd625cda41aedb56c9cd363b729fe62a020e043152984330",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.04532",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/30012dd3d461.png",
+      "paper": "https://arxiv.org/abs/2408.04532",
+      "conference": "https://neurips.cc/virtual/2024/poster/94218",
+      "pdf": "https://arxiv.org/pdf/2408.04532#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "in-context examples lasso ridge",
+      "content": {
+        "zh-CN": {
+          "heading": "稀疏回归任务与注意力头分析",
+          "analysis": "上排从稀疏回归输入讲到模型结构，放大多头注意力以区分首层预处理和后续层优化。下排依次呈现不同头数的风险曲线、逐层逐头评分和剪枝前后的逐层风险。",
+          "draw": "上排左列写回归式与样本矩阵，中央画带残差连接的模型，右侧用虚线引出两种层级的注意力示意。下排对齐样本数与风险折线、四层四头热图和剪枝对照曲线。",
+          "revise": "加深右上注意力头的浅色轮廓，保留首层与后续层的明暗差异。给左下蓝色虚线越过纵轴上界处添箭头，热图首层仍放底部，右下用不同点形区分两条四头曲线。"
+        }
+      }
+    }
+  ]
+}

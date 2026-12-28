@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 2,
+  "pages": 19,
+  "next": "data/agent/inference/03.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "fd593ef41ca1",
+      "title": "Bad Seeing or Bad Thinking? Rewarding Perception for Multimodal Reasoning",
+      "authors": "Haozhe Wang, Qixin Xu, Changpeng Wang, Taofeng Xue, Chong Peng, Wenhu Chen, Fangzhen Lin",
+      "rank": "Oral",
+      "sha256": "af907df8203677224bdf43767f20d25c9b579edd43f2c0891098907477caf804",
+      "sourcePdfSha256": "3ca3f4da00da85419dbcfe570ce8a54a4efe18c2e9a62b511cfe5314162c3914",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/fd593ef41ca1.png",
+      "paper": "https://proceedings.mlr.press/v306/wang26ji.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71095",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Perception Reasoning Synergy",
+      "content": {
+        "zh-CN": {
+          "heading": "蒙眼验证器与感知推理双环",
+          "analysis": "淡绿框内用眼睛与大脑头像表示感知和推理，弧形箭头围绕协同关系。外圈把问题和视觉证据送至蒙眼文本推理器，红字区分两处验证。",
+          "draw": "把视觉模型画成上下相对的两个头像，右侧分别接证据便签和推理齿轮。上方让蒙眼文本推理器接收问题与落地证据，用外侧回路标明结果验证共用验证器。",
+          "revise": "把顶部蒙眼说明和推理器名称排成两行并增加行距，让两条浅蓝箭头停在图标两侧。拉开红色验证标签与灰箭头，保持视觉输入只进入视觉模型。"
+        }
+      }
+    },
+    {
+      "id": "43920ca70753",
+      "title": "Clarification as Supervision: Reinforcement Learning for Vision-Language Interfaces",
+      "authors": "John Gkountouras, Ivan Titov",
+      "rank": "Oral",
+      "sha256": "020e5f8444bf7f5077294779a8217413a7c04547c2c0835bc48b20c7b434d38d",
+      "sourcePdfSha256": "8b81027c04aa715d19fbe60e244e8726b001d7c997710c9adad8bcd7af1d7711",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.26594",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/43920ca70753.png",
+      "paper": "https://arxiv.org/abs/2509.26594",
+      "conference": "https://neurips.cc/virtual/2026/poster/152087",
+      "pdf": "https://arxiv.org/pdf/2509.26594#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Direct Answer Path LLM Reasoner meet at vertex B. Angle DBA is",
+      "content": {
+        "zh-CN": {
+          "heading": "几何问答中的澄清奖励分支",
+          "analysis": "奶油色区放几何题与初始描述，薄荷色区示范直接作答，桃色区展示训练期追问。两条路径各自经正确性菱形分配奖励，虚线回到描述模型。",
+          "draw": "将三角形题、可训练描述器和首轮描述放在左侧。中右并列直接回答与仅训练时的澄清对话，用雪花标冻结角色，用红绿椭圆列出各分支的原始奖励。",
+          "revise": "淡化对话气泡的斜纹，把右栏追问、确认与再作答纵向隔开。加深底部四条虚线并错开回流位置，保留两条路径不同的正奖励及示例中各自的答案。"
+        }
+      }
+    },
+    {
+      "id": "f63013145a93",
+      "title": "Characterizing, Evaluating, and Optimizing Complex Reasoning",
+      "authors": "Haoran Zhang, Yafu Li, Zhi Wang, Zhilin Wang, Shunkai Zhang, Xiaoye Qu, Yu Cheng",
+      "rank": "Oral",
+      "sha256": "86fd18b04fb9623898a6ef0ee32195dbd142990aec94588ce3f42588b7310432",
+      "sourcePdfSha256": "6dd493149cf5acbcd42edb03c78640b011621eabd556b8a039bdeef1c4171f69",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/f63013145a93.png",
+      "paper": "https://proceedings.mlr.press/v306/zhang26cr.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71153",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "从推理轨迹分步到奖励闭环",
+          "analysis": "左栏四色卡片围着 ME² 原则，中栏从分步文本向下展开有向图和成对偏好。右栏以 TRM 为中心，上接候选筛选，下接策略优化回路。",
+          "draw": "用三栏串起推理评价和优化。四个评价维度各设一色并复用于勾选表，中间并排放分支汇合图和两条轨迹，右侧分层画择优、训练和奖励反馈。",
+          "revise": "减淡 ME² 与 TRM 圆章阴影，为左栏长词留出内边距。放大轨迹下方的勾选状态和偏好符号，确认右下采样与奖励箭头仍按原方向闭合。"
+        }
+      }
+    },
+    {
+      "id": "c497ec372b95",
+      "title": "LoongRL: Reinforcement Learning for Advanced Reasoning over Long Contexts",
+      "authors": "Siyuan Wang, Gaokai Zhang, Li Lyna Zhang, Ning Shang, Fan Yang, Dongyao Chen, Mao Yang",
+      "rank": "Oral",
+      "sha256": "a2c41ccc2223eeda37e11df7bd033c9acc00db413ae0916712499049b622ee0f",
+      "sourcePdfSha256": "1c026fd28fae9879e1453983a11887401260a352141abfac2007654f9a323c1e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.19363",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/c497ec372b95.png",
+      "paper": "https://arxiv.org/abs/2510.19363",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007439",
+      "pdf": "https://arxiv.org/pdf/2510.19363#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Correct Wrong played for profession",
+      "content": {
+        "zh-CN": {
+          "heading": "长文问答的分段与混合推理轨迹",
+          "analysis": "左右文本框用同一道足球问答比较有无 KeyChain 数据的模型轨迹。左框灰色小标题划分计划、检索和复核，右框多色句子交错，底端勾叉标记答题结果。",
+          "draw": "为同一道多跳问题排两栏回答，左栏稍宽并按处理阶段分段，右栏保留检索与推断交织的原顺序。蓝橙区分思路和引用，黑色呈现最终答案，角落标注正误。",
+          "revise": "将两栏末尾的原始答案字符串单独排一行，保留模型输出中的命令和括号。把红叉与绿勾放在同一基线上，给灰色阶段标题增加段前间距。"
+        }
+      }
+    },
+    {
+      "id": "80a6568ca155",
+      "title": "AdaSPEC: Selective Knowledge Distillation for Efficient Speculative Decoders",
+      "authors": "Yuezhou Hu, Jiaxin Guo, Xinyu Feng, Tuo Zhao",
+      "rank": "Spotlight",
+      "sha256": "69c545119e1fa47a91e60efbdf2d1b13b7948da94e0085fd87a08798c7465c44",
+      "sourcePdfSha256": "542eb018ef4ff37b0d3dd08760985156e3877388f911120905f9fb3bcf52dda2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.19779",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/80a6568ca155.png",
+      "paper": "https://arxiv.org/abs/2510.19779",
+      "conference": "https://neurips.cc/virtual/2025/poster/115055",
+      "pdf": "https://arxiv.org/pdf/2510.19779#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "算术句中被选中的蒸馏词元",
+          "analysis": "句子里绿色下划线标出部分词语和算式，随后展开为九个位置。经过居中的损失模块，底行在相同位置上加空心绿框和勾号，展示参与训练的子集。",
+          "draw": "用一个含算式的短句说明选择性蒸馏。先标出绿色文本片段，再按顺序列出九个词元编号，中间横放 AdaSPEC 损失框，底行原位重排并标明被选中的位置。",
+          "revise": "把底排勾号移至各自方框正下方并增加底部留白，避免落到邻位。核对第 2 及第 4 至 8 位保留绿色标识，未选位置仍显示编号。"
+        }
+      }
+    },
+    {
+      "id": "89180e9f54b1",
+      "title": "DoRA: Weight-Decomposed Low-Rank Adaptation",
+      "authors": "Shih-Yang Liu, Chien-Yi Wang, Hongxu Yin, Pavlo Molchanov, Yu-Chiang Frank Wang, Kwang-Ting Cheng, Min-Hung Chen",
+      "rank": "Oral",
+      "sha256": "ad1065f1e5d14751d5fc99bb1cd4daa5965a56b541905e02bca676d7a4f8146b",
+      "sourcePdfSha256": "9ca594270deea1a22911419836fc02432e3a83a06f253ecfb0612cfed3e2b2ce",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/89180e9f54b1.png",
+      "paper": "https://proceedings.mlr.press/v235/liu24bn.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35576",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Magnitude Weight Direction",
+      "content": {
+        "zh-CN": {
+          "heading": "权重幅值分解与低秩方向更新",
+          "analysis": "左上预训练权重向下分成幅值与方向，右侧冻结的蓝色基矩阵叠加由绿色低秩因子构成的更新。黄色细条表示列归一化，向上箭头表示合并。",
+          "draw": "用左右两列画 DoRA 初始化和适配。每列上层放可训练幅值，下层框住方向及其列范数倒数。右下让低秩因子与冻结矩阵的更新路径汇于加号，顶部给出合并权重。",
+          "revise": "拉开幅值与方向之间的乘号和虚线边框，让右下 A、B 的秩标记居中。确认右侧归一化分母包含更新后的方向，绿色只标可训练项及合并结果。"
+        }
+      }
+    },
+    {
+      "id": "8c094435b104",
+      "title": "Instant Policy: In-Context Imitation Learning via Graph Diffusion",
+      "authors": "Vitalis Vosylius, Edward Johns",
+      "rank": "Oral",
+      "sha256": "b2732adbd6dc7ed7d73e67addfd07033fe2bd6af1f340745e4e1072f201c0350",
+      "sourcePdfSha256": "905c15bbcf9e64bd8d8a1bb19bd920ea6b1f1cc084f7e4a17ac41d3b39de98f3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.12633",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/8c094435b104.png",
+      "paper": "https://arxiv.org/abs/2411.12633",
+      "conference": "https://iclr.cc/virtual/2025/poster/28628",
+      "pdf": "https://arxiv.org/pdf/2411.12633#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "机械夹爪示范到闭环执行",
+          "analysis": "两幅红色轨迹示范从左侧接入图扩散模型，中央下方叠卡显示训练用伪示范，右侧用紫线和半透明夹爪残影展开闭环执行过程。",
+          "draw": "把新任务的少量示范放左侧，以红线串联夹爪姿态，中间上下排图结构扩散模型与训练样例叠卡，右侧放大执行场景，用紫色箭线描出闭环运动。",
+          "revise": "淡化中央图中密集的灰色连边，增强右侧紫色轨迹和箭头与夹爪残影的反差。保留左侧示范和中间训练伪示范的独立说明，按轨迹颜色突出关键词。"
+        }
+      }
+    },
+    {
+      "id": "e3cc561192ef",
+      "title": "Fed-ADE: Adaptive Learning Rate for Federated Post-adaptation under Distribution Shift",
+      "authors": "Heewon Park, Mugon Joe, Miru Kim, Kyungjin Im, Minhae Kwon",
+      "rank": "Highlight",
+      "sha256": "7b394cc3fe09e577c190f72de994442ffdf8e0ac8fc2976e5e575dacb824b32b",
+      "sourcePdfSha256": "7da6071a064e018c492e37a77879b64d6b5c7f99a36fe8061eb0dbd0386a5adf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.01040",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/e3cc561192ef.png",
+      "paper": "https://arxiv.org/abs/2603.01040",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/37082",
+      "pdf": "https://arxiv.org/pdf/2603.01040#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "分布漂移驱动联邦学习率调整",
+          "analysis": "顶部服务器汇聚并下发共享层，底部三个客户端以成对柱图表示漂移程度，学习率从左向右递增。雪花和火焰区分冻结与更新的部分。",
+          "draw": "在上方画共享层聚合公式，以黑色上行和蓝色下行箭头连接三个客户端。每栏并置本地网络和接收全局层后的网络，下方将标签分布变化对应到学习率。",
+          "revise": "将客户端名和机器人图标收进各自边框，分开学习率连线与柱图标题，检查蓝色下行仅替换共享部分，个性化层下标仍与本客户端一致。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "task",
+  "page": 9,
+  "pages": 15,
+  "next": "data/agent/task/10.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "9e519a25106f",
+      "title": "Learning to Solve Differential Equation Constrained Optimization Problems",
+      "authors": "Vincenzo Di Vito, Mostafa Mohammadian, Kyri Baker, Ferdinando Fioretto",
+      "rank": "Spotlight",
+      "sha256": "5c4c0a02418446c2242fc5e60c27da30d6da2ef160cb08b8972388582af16dac",
+      "sourcePdfSha256": "7e2b29d70af1928cc53f36670bd2c3ac36b0ce732486bb5a204608b997f02ecf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.01786",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/9e519a25106f.png",
+      "paper": "https://arxiv.org/abs/2410.01786",
+      "conference": "https://iclr.cc/virtual/2025/poster/29404",
+      "pdf": "https://arxiv.org/pdf/2410.01786#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "time",
+      "content": {
+        "zh-CN": {
+          "heading": "四节点电网与两侧状态曲面",
+          "analysis": "黑线把两个白色发电节点与两个深灰负荷节点连成环。两侧彩色曲面经箭头指向发电机，棕色状态量与蓝色决策量用匹配的下标标出各自归属。",
+          "draw": "将电网简化为四节点闭环，白点外接发电机图标，灰点旁放楼宇。左右各嵌入带色标的状态曲面，以箭头引向对应机组，用两种字色区分状态和输出。",
+          "revise": "把左侧状态符号从曲面坐标框移到箭头旁，放大两处小色标的刻度。调整发电机与节点间的间距，核对两组状态和输出的下标仍一一对应。"
+        }
+      }
+    },
+    {
+      "id": "646bc8d32a39",
+      "title": "Efficient Backdoor Attacks for Deep Neural Networks in Real-world Scenarios",
+      "authors": "Ziqiang Li, Hong Sun, Pengfei Xia, Heng Li, Beihao Xia, Yi Wu, Bin Li",
+      "rank": "Poster",
+      "sha256": "66a1ff744768bde60036d35b1bdaec08840a3f09037a9417e6a43f19ab9b1e6d",
+      "sourcePdfSha256": "094f7879810a2e431ac9bfbe23cdcf39c094afdaec9059eabba2a67390a198fa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.08386",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/646bc8d32a39.png",
+      "paper": "https://arxiv.org/abs/2306.08386",
+      "conference": "https://iclr.cc/virtual/2024/poster/17536",
+      "pdf": "https://arxiv.org/pdf/2306.08386#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Data Collector Malicious Source",
+      "content": {
+        "zh-CN": {
+          "heading": "单源与多源采集的双色点簇",
+          "analysis": "左图用一组红蓝混合散点和水平箭头表示单一来源。右图上方混合点簇与下方纯蓝点簇分别通过斜箭头指向同一采集者，省略号暗示还可能有其他来源。",
+          "draw": "用人物剪影和点簇对比两种数据来源结构，左边一条水平流向，右边上、下两条斜向汇入同一接收端。用红蓝两色及沿线标签区分来源类别。",
+          "revise": "把左图单路流程移到与右图采集者等高的位置，减少上方空白。让右侧两支箭头的端点各自清楚可见，保留下方点簇的单一颜色和来源间的省略号。"
+        }
+      }
+    },
+    {
+      "id": "17592a9ab2a7",
+      "title": "Emergence and Effectiveness of Task Vectors in In-Context Learning: An Encoder Decoder Perspective",
+      "authors": "Seungwook Han, Jinyeop Song, Jeff Gore, Pulkit Agrawal",
+      "rank": "Spotlight",
+      "sha256": "b7fa6f72c864b82eac7b1848125d20552e7baf10c24c7b32b9eeb560b17cf5d4",
+      "sourcePdfSha256": "ec7a482c932e37b602fc173f0a7f99f85a508d11e916afece13cf0eb4808e56b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/17592a9ab2a7.png",
+      "paper": "https://proceedings.mlr.press/v267/han25h.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46660",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Encoding Decoding Bitwise arithemetic",
+      "content": {
+        "zh-CN": {
+          "heading": "任务向量分群与解码分化",
+          "analysis": "左侧任务卡引出语言模型，中部沿训练方向同时展示彩色点群分离与通用算法分支。右侧用红蓝星标串起可解码示意和性能散点。",
+          "draw": "把任务向量的形成画成上下同步的两条路径。上轨用三帧彩点从混合到分簇，下轨由灰星分出三色专用算法，右侧接可解码与否的样例及趋势散点。",
+          "revise": "将编码、解码两排的起始模型和终点色组垂直对齐，给双向弧箭留白。右端分隔样例中的判别边界与散点趋势线，核对星标颜色及两种指标缩写。"
+        }
+      }
+    },
+    {
+      "id": "e456015ff607",
+      "title": "Group Preference Optimization: Few-Shot Alignment of Large Language Models",
+      "authors": "Siyan Zhao, John Dang, Aditya Grover",
+      "rank": "Poster",
+      "sha256": "8256e8de7479e284377004bb769d52ed34e753488439cbfef25a9a9d0fcc8990",
+      "sourcePdfSha256": "4c16a8855812f7f748f03cdeb95eaf8a6c1194e11df6e5056589fd6f93bb93f2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.11523",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/e456015ff607.png",
+      "paper": "https://arxiv.org/abs/2310.11523",
+      "conference": "https://iclr.cc/virtual/2024/poster/19125",
+      "pdf": "https://arxiv.org/pdf/2310.11523#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Prompt Response Group",
+      "content": {
+        "zh-CN": {
+          "heading": "群体偏好分布与少样本预测",
+          "analysis": "左半从同一道选择题引出基础回答及四组不同偏好柱图。右半将带标签的上下文样例收进蓝框，独立查询从旁路输入，下方并列真实与预测偏好。",
+          "draw": "用一道三选题和四个群体的小柱图表现偏好差异。右侧将问题与回答卡上下嵌入绿色样例框，示例下配金色标签，待测卡独立接入群体偏好模型。",
+          "revise": "统一四个小柱图的基线与选项次序，降低蓝色上下文框饱和度。核对右侧待测卡没有提前附上标签，真实值与带帽预测值只在输出端并排。"
+        }
+      }
+    },
+    {
+      "id": "a94c5edefee5",
+      "title": "Rectified Point Flow: Generic Point Cloud Pose Estimation",
+      "authors": "Tao Sun and Liyuan Zhu and Shengyu Huang and Shuran Song and Iro Armeni",
+      "rank": "Spotlight",
+      "sha256": "1caa09196eb3902907d6f09bc5d2f021cf4e9ea7344c97eee71710db17e5d855",
+      "sourcePdfSha256": "6b6b93a0974686e17e44f9623ff79b680fab700fad40827d7f90199a88053e73",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.05282",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/a94c5edefee5.png",
+      "paper": "https://arxiv.org/abs/2506.05282",
+      "conference": "https://neurips.cc/virtual/2025/poster/117185",
+      "pdf": "https://arxiv.org/pdf/2506.05282#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Point Clouds Part Shape Assembly",
+      "content": {
+        "zh-CN": {
+          "heading": "点云从噪声到逐部件位姿",
+          "analysis": "上排用桌子展示形状组装，下排用动物点云展示成对配准。蓝箭头标出锚定部分，虚框内散点逐渐聚成形，经过逐部件奇异值分解后以红灰叠图显示姿态变化。",
+          "draw": "按组装和配准排两行，列间对齐条件点云、带噪点云、逐步估计和恢复位姿。两条虚框共用一支渐变流向箭头，框外各立一块逐部件分解模块，再用红灰对照估计与条件部件。",
+          "revise": "将中间渐变箭头压窄，给上下虚框留出间隙。减轻点云下方投影，加深末列灰色部件说明，使红色旋转箭头避开散点，同时保留蓝色锚定部件的原位。"
+        }
+      }
+    },
+    {
+      "id": "edfcd34fdd64",
+      "title": "Do Models Explain Themselves? Counterfactual Simulatability of Natural Language Explanations",
+      "authors": "Yanda Chen, Ruiqi Zhong, Narutatsu Ri, Chen Zhao, He He, Jacob Steinhardt, Zhou Yu, Kathleen Mckeown",
+      "rank": "Spotlight",
+      "sha256": "2ed7bfca29f1f6928425edf30473c89e2b8df4c330c68d06ea2b599f3d7118e8",
+      "sourcePdfSha256": "fdca91238fd19ff2570bd5f62dd94d6517dc14d96bf1c2e17b592ea2cbfb0e51",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/edfcd34fdd64.png",
+      "paper": "https://proceedings.mlr.press/v235/chen24bl.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34820",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Answer: Yes How AI actually answers related",
+      "content": {
+        "zh-CN": {
+          "heading": "解释引出的预期与实际回答",
+          "analysis": "上方蓝橙气泡呈现一次问答和长解释，两条黑箭头指向同一句追问。左边粉色思考泡模拟用户预期，右边展示实际回答，红弧线点明二者冲突。",
+          "draw": "先画一轮人机对话，把模型解释单列为宽气泡。由解释分出左右两路，重复完全相同的追问，左路放进用户想象泡，底部用红色双向弧线对照不同答复。",
+          "revise": "缩短分叉处说明文字的行宽，让两支黑箭头穿过留白。将左右追问和回答分别对齐到相同高度，保留左侧思考泡尾和红弧线两端的指向。"
+        }
+      }
+    },
+    {
+      "id": "daebf07a81cb",
+      "title": "Scaling Laws For Scalable Oversight",
+      "authors": "Joshua Engels, David D. Baek, Subhash Kantamneni, Max Tegmark",
+      "rank": "Spotlight",
+      "sha256": "2bef359e61c9066019de9d4f46fcabc7f11755e108568849f328bb89b1d71ae9",
+      "sourcePdfSha256": "fda29c9a8724dc9ce6cc6c22f81fa239e2223292b5a28aa7023c1d9db1fcbecb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.18530",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/daebf07a81cb.png",
+      "paper": "https://arxiv.org/abs/2504.18530",
+      "conference": "https://neurips.cc/virtual/2025/poster/115536",
+      "pdf": "https://arxiv.org/pdf/2504.18530#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Guard Houdini Nested Scalable",
+      "content": {
+        "zh-CN": {
+          "heading": "监督博弈到分级协议优化",
+          "analysis": "蓝橙绿三栏依次展示四类监督游戏、两种角色的评分关系和嵌套监督阶梯。警卫与戴帽人物反复出现，帮助追踪角色从模拟到理论图中的对应关系。",
+          "draw": "用四宫格小场景介绍监督任务，重复两种人物剪影。中栏把通用与领域评分作为坐标，绘制两条带平台的示意线；右栏以逐级抬升的阶梯表示嵌套监督。",
+          "revise": "缩细左侧四格分界，避免压过角色轮廓。中栏将红蓝人物移到相应线条的空白侧，右栏拉开斜向箭头和阶梯小人，不给概念折线补写测量刻度。"
+        }
+      }
+    },
+    {
+      "id": "ebf4e36086b7",
+      "title": "SciArena: An Open Evaluation Platform for Non-Verifiable Scientific Literature-Grounded Tasks",
+      "authors": "Yilun Zhao, Kaiyan Zhang, Tiansheng Hu, Sihong Wu, Ronan Le Bras, Charles McGrady, Taira Anderson, Jonathan Bragg, Joseph Chee Chang, Jesse Dodge, Matt Latzke, Yixin Liu, Xiangru Tang, Zihang Wang, Chen Zhao, Hannaneh Hajishirzi, Doug Downey, Arman Cohan",
+      "rank": "Spotlight",
+      "sha256": "68fbb3b63516fcaa3ff71c7c1150aeb7927c7e9c45224b1ef19777a4068c30b3",
+      "sourcePdfSha256": "c993835eabc1956ba665f6b21f814d069b03539798b662a5f7bce1b1ab22ef0c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2507.01001",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/ebf4e36086b7.png",
+      "paper": "https://arxiv.org/abs/2507.01001",
+      "conference": "https://neurips.cc/virtual/2025/poster/121564",
+      "pdf": "https://arxiv.org/pdf/2507.01001#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Leaderboard SciArena-Eval Human",
+      "content": {
+        "zh-CN": {
+          "heading": "从文献问答投票到两种评估",
+          "analysis": "黄、绿、蓝三栏依次呈现科研人员对两份带引文回答投票、按 Elo 排列的模型榜单，以及用成对偏好数据检验模型裁判的过程。",
+          "draw": "左栏画问题气泡和检索入口，下方并列两份带编号引文的回答，用金色拇指标出票选。中栏排紧凑榜单，右栏将多组偏好票用箭头连向裁判图标。",
+          "revise": "把左下拇指移到获选回答的框边，给引文编号留足行距。右栏统一每组 A、B 方框宽度，缩小拇指以免遮字，榜单分数按小数点对齐。"
+        }
+      }
+    }
+  ]
+}

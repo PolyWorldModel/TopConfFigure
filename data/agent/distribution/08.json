@@ -1,0 +1,264 @@
+{
+  "purpose": "distribution",
+  "page": 8,
+  "pages": 13,
+  "next": "data/agent/distribution/09.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8fd0984c6560",
+      "title": "Generalized Random Forests Using Fixed-Point Trees",
+      "authors": "David Fleischer, David A. Stephens, Archer Y. Yang",
+      "rank": "Spotlight",
+      "sha256": "27dc311ac0d1cde1935d7b9cfa34f28a211983b14aee469ae58a9fc2f9d71838",
+      "sourcePdfSha256": "381ccffe812d7d907e4bc4ef4915121c057c0355c98ca34dceddd2074ab24877",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/8fd0984c6560.png",
+      "paper": "https://proceedings.mlr.press/v267/fleischer25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46613",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Method grad Regressor Correlation",
+      "content": {
+        "zh-CN": {
+          "heading": "相关性升高时的分裂值与方差",
+          "analysis": "上部红青两层箱线图共用水平虚线，展示两种方法的分裂值分布。下部沿相关系数绘制方差中位数，用对数轴和半透明分位带展开跨数量级的差异。",
+          "draw": "把两种方法的分裂值箱线图沿纵向分面，共用相关系数横轴和中点参考线。下方另绘重复试验的方差中位数折线，沿用红青配色，在对数纵轴上填充第十至第九十分位区间。",
+          "revise": "把跨越上下箱线面板边框的图例移至空白区，给青色极窄箱体保留清晰边线。下图各分位带按实际上下界绘制，勿在对数坐标中强制改成对称带。"
+        }
+      }
+    },
+    {
+      "id": "3d7421b627aa",
+      "title": "The Power of LLM-Generated Synthetic Data for Stance Detection in Online Political Discussions",
+      "authors": "Stefan Sylvius Wagner and Maike Behrendt and Marc Ziegele and Stefan Harmeling",
+      "rank": "Spotlight",
+      "sha256": "cd587a46af3894e07f95f030af3af173189802f8c5836d9f8ea9283967743140",
+      "sourcePdfSha256": "fecb7745343e2446dc797edcd0529d7bf7a7d635b1ff77b7540b9f0eaad7acd6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.12480",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/3d7421b627aa.png",
+      "paper": "https://arxiv.org/abs/2406.12480",
+      "conference": "https://iclr.cc/virtual/2025/poster/27816",
+      "pdf": "https://arxiv.org/pdf/2406.12480#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Positive Synth Negative Synth Train data",
+      "content": {
+        "zh-CN": {
+          "heading": "两类合成样本间的信息点",
+          "analysis": "两幅无刻度点图以红色和浅黄圆点表示两类合成样本，菱形代表训练数据。右图用灰色虚椭圆圈出两簇之间带渐变色的高信息量样本。",
+          "draw": "并排布置筛选前后的样本示意，左右保留红黄两簇圆点，混入相应颜色或空心的训练菱形。第二幅在簇间用渐变填充突出所选点，右侧解释颜色和形状。",
+          "revise": "减淡面板投影，统一训练点的菱形朝向与描边粗细。放大图例里的渐变菱形并给虚椭圆留内边距，确保圈内外样本归属与原图一致。"
+        }
+      }
+    },
+    {
+      "id": "765c52e2dd7d",
+      "title": "Balancing Understanding and Generation in Discrete Diffusion Models",
+      "authors": "Yue Liu, Yuzhong Zhao, Zheyong Xie, Qixiang Ye, Jianbin Jiao, Yao Hu, Shaosheng Cao, Yunfan Liu",
+      "rank": "Spotlight",
+      "sha256": "f754a2b34983dc44bf4e27bcbe6768153a34de6c2281dda412b6f71bd793e310",
+      "sourcePdfSha256": "a80ebc3d074a9df45cb9cfd38242970bcd2f55628283a2b1d2809517dd82806d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/765c52e2dd7d.png",
+      "paper": "https://proceedings.mlr.press/v306/liu26gi.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61499",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "UDLM MDLM GIDD",
+      "content": {
+        "zh-CN": {
+          "heading": "混合噪声核与双困惑度权衡",
+          "analysis": "左边虚线把普通词元和掩码分区，蓝色均匀噪声与绿色掩码项在末列相加。右边用彩点比较不同混合比例，黑虚线作参照，红线和箭头标出折中位置。",
+          "draw": "左置带行列类别标记的转移矩阵，在矩阵下解释两种噪声符号。右置生成与零样本困惑度散点图，标注混合比例，以红色引线指向前沿上的选中点。",
+          "revise": "错开右下角三个相邻点的名称，给混合比例配短引线绕开黑虚线。保持红色折中点与前沿的相对位置，检查矩阵仅在掩码列出现绿色加项。"
+        }
+      }
+    },
+    {
+      "id": "ab0409c32f64",
+      "title": "SpecMER: Fast Protein Generation with K-mer Guided Speculative Decoding",
+      "authors": "Thomas Walton, Darin Tsui, Aryan Musharaf, Amirali Aghazadeh",
+      "rank": "Spotlight",
+      "sha256": "ddc511bbeb76c1ec4838ce8470c98bf20ad25f439a2c9d24e4b945d4e48164d6",
+      "sourcePdfSha256": "59b7c9c545c2ed2ee033b2c691a692a5615d2b85abbadee292ea317e8d8a3d27",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.21689",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/ab0409c32f64.png",
+      "paper": "https://arxiv.org/abs/2509.21689",
+      "conference": "https://neurips.cc/virtual/2025/poster/120095",
+      "pdf": "https://arxiv.org/pdf/2509.21689#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Target model Draft",
+      "content": {
+        "zh-CN": {
+          "heading": "候选示意与对数似然长尾对照",
+          "analysis": "左侧两块浅灰区域并列说明单条与多条候选的差异。右侧四幅直方图用统一横轴展示对数似然，三处红虚框标出低频尾部，左下蓝色柱形较为离散。",
+          "draw": "左侧上下放两幅已有流程示意，右侧按二乘二排列四种来源的频率直方图。统一对数似然刻度，分别保留各图频率范围，在三幅平滑曲线下框出右尾。",
+          "revise": "扩大直方图上下两排之间的空隙，减细红色虚框，露出靠近横轴的短柱。保留左下面板离散的尖峰，不加平滑线，确保各列横坐标可垂直对照。"
+        }
+      }
+    },
+    {
+      "id": "dda9f2a0f889",
+      "title": "Walk the Talk? Measuring the Faithfulness of Large Language Model Explanations",
+      "authors": "Katie Matton, Robert Osazuwa Ness, John Guttag, Emre Kiciman",
+      "rank": "Spotlight",
+      "sha256": "12a5812c32d23c3b441e252265223918e86941f7ed874236d0b699741bfa5945",
+      "sourcePdfSha256": "c8dc6fe8bbddc3e2cd57031268cc41bd26d667dfcb70e0d08f95c22e8dfa80b2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.14150",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/dda9f2a0f889.png",
+      "paper": "https://arxiv.org/abs/2504.14150",
+      "conference": "https://iclr.cc/virtual/2025/poster/30987",
+      "pdf": "https://arxiv.org/pdf/2504.14150#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "解释忠实度与理想对角线",
+          "analysis": "三种模型在同一标准化坐标系中对比因果概念效应与解释隐含效应。橙绿红点区分三类概念，蓝线及扇形可信区间围绕原点展开，灰虚线表示理想一致。",
+          "draw": "横排三个模型的概念散点图，标题列各自忠实度。将行为、上下文和身份设为不同点色，叠加蓝色估计线及九成可信区间，以等值虚线作参照。",
+          "revise": "拉开第二、三幅标题的间距，长模型名可与分数分行。调低蓝色带的遮盖度，让原点左下的绿色密集点可辨，并保持三图相同的轴限与对角参考线。"
+        }
+      }
+    },
+    {
+      "id": "860180688c61",
+      "title": "On the Variance of Neural Network Training with respect to Test Sets and Distributions",
+      "authors": "Keller Jordan",
+      "rank": "Poster",
+      "sha256": "19456bda2f40a814195d8f621cdc76c49061a874d463fb9298f583ebe6c57790",
+      "sourcePdfSha256": "ca3be654e5b3d1d06735a27334bda1b78e307944ec79f6a741337671daf9ea86",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2304.01910",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/860180688c61.png",
+      "paper": "https://arxiv.org/abs/2304.01910",
+      "conference": "https://iclr.cc/virtual/2024/poster/17783",
+      "pdf": "https://arxiv.org/pdf/2304.01910#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双断轴上的四组准确率直方图",
+          "analysis": "同一横轴用两处斜杠跳过空白准确率区间，蓝橙绿红四簇细柱对应不同训练轮数。从左侧宽缓分布到右侧两座窄峰，可同时观察位置与离散程度。",
+          "draw": "把四组重复训练的测试准确率画成未经平滑的细柱直方图，沿准确率轴从低到高分段排列。仅在无数据的间隔断轴，上下边框同步标记，图例放在左上。",
+          "revise": "加宽两处断轴的白色间隔，让斜杠与相邻百分比刻度保持距离。给右端红峰留出顶部空间，调节时四组共用纵向尺度，勿把短柱尾部平滑掉。"
+        }
+      }
+    },
+    {
+      "id": "02b50fff72b5",
+      "title": "QLLM: Accurate and Efficient Low-Bitwidth Quantization for Large Language Models",
+      "authors": "Jing Liu, Ruihao Gong, Xiuying Wei, Zhiwei Dong, Jianfei Cai, Bohan Zhuang",
+      "rank": "Poster",
+      "sha256": "7a3de9b3878e88214b125914ad6c54cccdab583398796a11f762dddcb0c49700",
+      "sourcePdfSha256": "e4cf695cb4fe63b772aa14c7f263b741bc3adfb50c28e8e9e9cbde3ac50650d3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.08041",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/02b50fff72b5.png",
+      "paper": "https://arxiv.org/abs/2310.08041",
+      "conference": "https://iclr.cc/virtual/2024/poster/19073",
+      "pdf": "https://arxiv.org/pdf/2310.08041#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Channel ID",
+      "content": {
+        "zh-CN": {
+          "heading": "量化前后三组通道极值",
+          "analysis": "三幅小图依次展示原模型、SmoothQuant 和 QLLM，橙蓝细线分列零值两侧。横轴通道编号一致，纵轴范围各异，尖峰位置和绝对数值需结合刻度读取。",
+          "draw": "把同一线性层在三种处理下的激活极值并排铺开，逐通道绘橙色最大值与蓝色最小值，共用顶端图例。按各组实际范围设纵轴，突出零线附近的密集波动。",
+          "revise": "放大三组纵轴的刻度字号并在角落标明各自范围，避免按图上高度直接比较。极窄峰值采用矢量细线输出，核对最深负峰未被裁平。"
+        }
+      }
+    },
+    {
+      "id": "5fecc902d1f0",
+      "title": "Optimal Aggregation of LLM and PRM Signals for Efficient Test-Time Scaling",
+      "authors": "Peng Kuang, Yanli Wang, Xiaoyu Han, Yaowenqi Liu, Kaidi Xu, Haohan Wang",
+      "rank": "Poster",
+      "sha256": "bd3ca394a517a82b0b9c1ca1e062bfcabf9348a1a5583587868ae7fcadac4d57",
+      "sourcePdfSha256": "e942a29739fe44f19f4bb01a484fc1369f4a556927e2240f536d45aee72acfbe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.13918",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/5fecc902d1f0.png",
+      "paper": "https://arxiv.org/abs/2510.13918",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006667",
+      "pdf": "https://arxiv.org/pdf/2510.13918#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "PRM Score Optimal Weighing Function Correct Answers",
+      "content": {
+        "zh-CN": {
+          "heading": "评分密度与最优权重过零点",
+          "analysis": "两行奖励模型与三列语言模型组成六格，蓝红直方重叠表示答对与答错的评分密度。绿线按右轴读取，红叉标出各组合的权重过零位置。",
+          "draw": "按模型配对画六个双轴直方图，横轴为过程奖励分数，左轴读两类答案的半透明密度柱，右轴读最优权重曲线，在右轴零线与曲线交点加红叉。",
+          "revise": "将右侧权重轴的刻度染成与曲线一致的深绿，零值虚线在每格右端加短标记。两端高密度柱仍贴合原分箱，红叉保留在原曲线交点。"
+        }
+      }
+    }
+  ]
+}

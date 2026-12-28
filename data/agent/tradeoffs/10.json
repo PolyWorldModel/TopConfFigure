@@ -1,0 +1,264 @@
+{
+  "purpose": "tradeoffs",
+  "page": 10,
+  "pages": 19,
+  "next": "data/agent/tradeoffs/11.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "cd2296c5c5cb",
+      "title": "VIMCAN: Visual-Inertial 3D Human Pose Estimation with Hybrid Mamba-Cross-Attention Network",
+      "authors": "Zepeng Yang, Junxuan Bai, Hao Li, Ju Dai, Junjun Pan, Yongfeng Yin, Bin Li",
+      "rank": "Poster",
+      "sha256": "d535d5c2655be70bfbd94fe301f0814282213a558ffdd8f208a1c9e1fbd50158",
+      "sourcePdfSha256": "e5e6fce0d9c94f3810c5d9f785aadf4b520cc2a1e2b774a5e57ee4a50b43ad66",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.07552",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/cd2296c5c5cb.png",
+      "paper": "https://arxiv.org/abs/2605.07552",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/40086",
+      "pdf": "https://arxiv.org/pdf/2605.07552#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Sequence Length VIMCAN GCN-Transformer",
+      "content": {
+        "zh-CN": {
+          "heading": "序列长度与峰值内存双标记图",
+          "analysis": "每个序列长度上各有一枚黄色圆点和蓝色五角星，纵轴以兆字节计。灰虚线网格方便沿列比较两种模型的内存，圆点的大小也随序列长度改变。",
+          "draw": "选取一组递增的输入长度，在同一纵列放两种模型的峰值内存观测，分别用金色实圆与深蓝星形。按给定尺寸映射保留符号大小变化，图例置于左上。",
+          "revise": "下移绘图区底边，给最短序列处的蓝星补足尖角空间。减细灰色网格，缩小图例的灰底面积，核查各列圆心和星心仍对准同一长度刻度。"
+        }
+      }
+    },
+    {
+      "id": "de4b84caef83",
+      "title": "When Does Non-Uniform Replay Matter in Reinforcement Learning?",
+      "authors": "Michal Korniak, Mikołaj Czarnecki, Yarden As, Piotr Miłoś, Pieter Abbeel, Michal Nauman",
+      "rank": "Spotlight",
+      "sha256": "cf5a720a689bae35d4ab70775659a2aedf59346fab7f453b7261bef404988554",
+      "sourcePdfSha256": "4d811b7ec4a2a87f6329d96f450ed33e0499d131d4da588b24983cad17c9f612",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.10236",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/de4b84caef83.png",
+      "paper": "https://arxiv.org/abs/2605.10236",
+      "conference": "https://neurips.cc/virtual/2026/poster/153281",
+      "pdf": "https://arxiv.org/pdf/2605.10236#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Unif. T. Geom. ERE BRC HumanoidBench (20 Tasks)",
+      "content": {
+        "zh-CN": {
+          "heading": "回放策略的收益与耗时三联柱",
+          "analysis": "前两图分别对照并行模拟和多任务学习中的曲线下面积增益，末图汇总耗时差。绿色、粉色和橙色柱顺序固定，黑色误差棒与水平虚线标出不确定性和参照点。",
+          "draw": "以均匀回放为零基准，画两张增益图和一张耗时图。在标题下列出各自任务范围，用带符号百分比标柱高，并叠加分层自助法所得的百分之九十五置信区间。",
+          "revise": "把三图柱顶百分比对准柱心并避开误差棒横帽，尤其拉开右图靠近零线的两枚标签。保留均匀回放跨零的区间，单独设置耗时轴的百分比量程。"
+        }
+      }
+    },
+    {
+      "id": "7a9a4ea3b448",
+      "title": "Dynamic Sparse No Training:  Training-Free Fine-tuning for Sparse LLMs",
+      "authors": "Yuxin Zhang, Lirui Zhao, Mingbao Lin, Yunyun Sun, Yiwu Yao, Xingjia Han, Jared Tanner, Shiwei Liu, Rongrong Ji",
+      "rank": "Poster",
+      "sha256": "cb865d6811eb9213af05cba367263a6e80c7be5d61520efdd208040f8afc9716",
+      "sourcePdfSha256": "ae0e83e372e43ebe3c1265d4fccba6b1c9828c366d052c90f73ee296b3ecddca",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.08915",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/7a9a4ea3b448.png",
+      "paper": "https://arxiv.org/abs/2310.08915",
+      "conference": "https://iclr.cc/virtual/2024/poster/19572",
+      "pdf": "https://arxiv.org/pdf/2310.08915#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四档模型困惑度与对数耗时",
+          "analysis": "两图按相同顺序列出四种模型规模。左侧每组四柱成对呈现剪枝方法及其扩展的困惑度，右侧换成三柱和对数秒轴，分别列图例说明方法组合变化。",
+          "draw": "左宽右窄布局比较四个参数规模，左图按两种方法分别并排基础版与扩展版，用线性轴画困惑度。右图用三种方法的独立图例与十进对数轴画运行秒数。",
+          "revise": "将右图科学计数刻度排成十的幂次并突出秒单位。保留左右各自的青色图例含义，稍加宽左图两对柱子之间的间隙，防止读成四种互不关联的方法。"
+        }
+      }
+    },
+    {
+      "id": "0859225ff1dc",
+      "title": "WeDLM: Reconciling Diffusion Language Models with Standard Causal Attention for Fast Inference",
+      "authors": "Aiwei Liu, Minghua He, Shaoxun Zeng, Sijun Zhang, Linhao Zhang, Chuhan Wu, Wei Jia, Yuan Liu, Zhou Xiao, Jie Zhou",
+      "rank": "Oral",
+      "sha256": "7e0ba3f48fd813b1501ea0d6d91008fe459329c0d03a84b56d5d4d43c09c1363",
+      "sourcePdfSha256": "9b233645a8aafd2054f65dba3114acd358f4f40d42f7ac54caf26bf4b8085742",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/0859225ff1dc.png",
+      "paper": "https://proceedings.mlr.press/v306/liu26av.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71142",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "WeDLM-8B Qwen3-8B GSM8K",
+      "content": {
+        "zh-CN": {
+          "heading": "推理速率散点与五项能力雷达",
+          "analysis": "左图用三种点形标出速度和准确率的组合，红星突出目标模型。右图沿五条任务轴叠放红实线与蓝虚线，展示指令版本相对基线的逐项表现。",
+          "draw": "将推理速度与 GSM8K 准确率画成带模型名的散点图，以红星、蓝三角和灰圆区分三类模型。右侧给指令模型绘制同心圆雷达，五轴顶点均标分数。",
+          "revise": "把顶部资源链接缩为一行次要信息，给 ARC-C 和 GSM8K 两色分数各留内外侧空位。保留左右独立图例，避免将基础模型与指令版本混为同一组。"
+        }
+      }
+    },
+    {
+      "id": "f831cf148269",
+      "title": "Accelerating Augmentation Invariance Pretraining",
+      "authors": "Jinhong Lin, Cheng-En Wu, Yibing Wei, Pedro Morgado",
+      "rank": "Poster",
+      "sha256": "4753891905ee6a3570be9f564df78ff0540bad445e994c1bc67d6267733db2fa",
+      "sourcePdfSha256": "2c7e9e57983da1c5bf5c781ec1d7918d261c50ef4782d84df0d677eab52c6383",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.22364",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/f831cf148269.png",
+      "paper": "https://arxiv.org/abs/2410.22364",
+      "conference": "https://neurips.cc/virtual/2024/poster/94817",
+      "pdf": "https://arxiv.org/pdf/2410.22364#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "MoCo Accelerated MoCo Used Budgets (M)",
+      "content": {
+        "zh-CN": {
+          "heading": "两种预训练预算下的精度折线",
+          "analysis": "四幅折线按两个数据集分组，组内圆点表示近邻评估，方点表示线性探测。横轴用归一化训练预算，让红色加速方案与淡紫基线的开销可以直接对照。",
+          "draw": "为两个 ImageNet 规模各画一对预算曲线，横轴按百万次基准前向计算计量，纵轴分别取 NN 和 LP 准确率。仅连实测点，以红线强调加速版所需预算。",
+          "revise": "将四个重复图例合并成一组颜色键，另在各小图标题写明评估方式。提高淡紫线的对比度，保留两套预算刻度和各曲线实际终点，避免外推至相同预算。"
+        }
+      }
+    },
+    {
+      "id": "9793d54b8df7",
+      "title": "Accelerating LLM Pre-Training through Flat-Direction Dynamics Enhancement",
+      "authors": "Shuchen Zhu, Rizhen Hu, Mingze Wang, Mou Sun, Xue Wang, Kun Yuan, Zaiwen Wen",
+      "rank": "Poster",
+      "sha256": "7a1913a0fd368c082982c5fadfbf33ac1eb0d4a792e62fce900b542a12fc1eab",
+      "sourcePdfSha256": "bfcf8d27340ce2a0dbd3237fc2f57b3a3f75b8c7e0dca2bff67fe7438de6fa8b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.22681",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/9793d54b8df7.png",
+      "paper": "https://arxiv.org/abs/2602.22681",
+      "conference": "https://neurips.cc/virtual/2026/poster/150025",
+      "pdf": "https://arxiv.org/pdf/2602.22681#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Muon Muon-LITE num of iterations",
+      "content": {
+        "zh-CN": {
+          "heading": "词元预算下的损失与规模律",
+          "analysis": "前两图按模型规模分开，青色实线和黑色点划线对照不同预算的验证损失，红色横纵箭头分别标出等损失耗时差与终点差。右图用星点连线比较最终损失。",
+          "draw": "用两幅迭代曲线和一幅规模律图展示预训练效率。在各预算终点标纵向损失差，以水平虚线标等损失位置；末图横轴改用非嵌入参数量对数刻度，连结实测星点。",
+          "revise": "把左图加速倍数移到水平箭头下方空白，分开终点差值与纵向箭尖。图例内写明数字代表词元与参数之比，核查两种模型规模各自拥有的预算档位。"
+        }
+      }
+    },
+    {
+      "id": "1bc091f2104b",
+      "title": "Behavior Generation with Latent Actions",
+      "authors": "Seungjae Lee, Yibin Wang, Haritheja Etukuru, H. Jin Kim, Nur Muhammad Mahi Shafiullah, Lerrel Pinto",
+      "rank": "Spotlight",
+      "sha256": "89c11b135df27d5a0e540085f782b4ed369d12a80f05c1c9680877f86d7d4f8a",
+      "sourcePdfSha256": "b3e7e50a1069cd4b4a3c946d90e1005a30241592ee027042bdab2961721507fd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/1bc091f2104b.png",
+      "paper": "https://proceedings.mlr.press/v235/lee24y.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33379",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "VQ-BeT (Us) DiffusionPolicy-T DiffusionPolicy-C",
+      "content": {
+        "zh-CN": {
+          "heading": "推块轨迹与条件生成的速度排名",
+          "analysis": "左侧六格在同一 T 形推块场景叠加彩色轨迹。中、右散点分别表示无条件和有条件生成，横轴从第五向第一递进，灰箭头提示右下方兼具靠前排名和较低延迟。",
+          "draw": "以两行三列呈现不同算法推块轨迹，固定起点标记及目标块位置。右边并排绘制两种生成设置的平均排名与推理毫秒数，反排横轴名次，用紫色菱形强调目标方法。",
+          "revise": "缩细标示优劣方向的灰箭头，为中图顶部相邻点名加短引线。保持两图纵轴量程各自独立，核对两种生成条件下方法标签与点形，保留左侧轨迹的真实折返。"
+        }
+      }
+    },
+    {
+      "id": "63d00333a456",
+      "title": "FreeKV: Boosting KV Cache Retrieval for Efficient LLM Inference",
+      "authors": "Guangda Liu, Chengwei Li, Zhenyu Ning, Jing Lin, Yiwu Yao, Danning Ke, Minyi Guo, Jieru Zhao",
+      "rank": "Poster",
+      "sha256": "5e574d0df437d466e5af7cbf6936728a8ab94c32e0237d6b0a678e35de01d5e3",
+      "sourcePdfSha256": "04be3f1aae3a2e08291b7fe7061608b8e5f25f3ad52742d8f3ca9495122f1c3f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.13109",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/63d00333a456.png",
+      "paper": "https://arxiv.org/abs/2505.13109",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006722",
+      "pdf": "https://arxiv.org/pdf/2505.13109#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Retrieval NIAH Summarization",
+      "content": {
+        "zh-CN": {
+          "heading": "缓存策略准确率与逐词延迟拆分",
+          "analysis": "左图为三组任务各配四根竖柱，深红标出检索策略。右图改用横向堆叠条，斜纹段突出召回耗时，便于同时比较每个输出词元的总耗时和组成。",
+          "draw": "用并列柱对比完整缓存、两种丢弃和检索的归一化准确率。右侧按卸载方案逐行画时间条，选择、召回和其余耗时依次堆叠，召回段填细斜线。",
+          "revise": "扩大左右图之间的留白，给右图较长的方法名腾出空间。将两组红色图例分别贴近各自轴框，核查无卸载行只保留原有的黄色时间段。"
+        }
+      }
+    }
+  ]
+}

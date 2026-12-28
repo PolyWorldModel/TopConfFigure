@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 2,
+  "pages": 24,
+  "next": "data/agent/geometry/03.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "058c4c5a0d45",
+      "title": "MemoNav: Working Memory Model for Visual Navigation",
+      "authors": "Hongxin Li, Zeyu Wang, Xu Yang, Yuran Yang, Shuqi Mei, Zhaoxiang Zhang",
+      "rank": "Highlight",
+      "sha256": "30ccaeeb18dd0f9f4602bebb5cd650c2b27a09809651a29624ff9dc32450f6bb",
+      "sourcePdfSha256": "4d962a50b7dffbf81a57c1df96e3991df6191d0d7c2436a153e4cbe6f9373514",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.19161",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/058c4c5a0d45.png",
+      "paper": "https://arxiv.org/abs/2402.19161",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/29828",
+      "pdf": "https://arxiv.org/pdf/2402.19161#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三站导航的注意力节点地图",
+          "analysis": "三幅室内地图按左下、左上、右上依次阅读。黑色实边固定拓扑，蓝色虚线追踪路线，节点由黑至浅蓝表示注意力分数，绿色旗帜逐站出现。",
+          "draw": "重复同一张浅灰平面图，按折角顺序排出三个目标阶段，用渐变箭头串联。每帧保留拓扑边、着色节点和机器人位置，右下空位集中说明分数、旗帜与路线标记。",
+          "revise": "增强两枚跨图箭头的对比度，让读者从左下起读。蓝色虚线路径稍避开黑色实边，图例补上路径样线，保留低分黑节点与各帧原有旗帜位置。"
+        }
+      }
+    },
+    {
+      "id": "63b5e8798874",
+      "title": "Equivalence is All: A Unified View for Self-supervised Graph Learning",
+      "authors": "Yejiang Wang, Yuhai Zhao, Zhengkui Wang, Ling Li, Jiapu Wang, Fangting Li, Miaomiao Huang, Shirui Pan, Xingwei Wang",
+      "rank": "Oral",
+      "sha256": "f15bb230ed6c04a87fd5e5e343c79917f03cf57a936051705d971f330961c1c7",
+      "sourcePdfSha256": "bc1ba37000982daecd37f4a7d803463029e91c3006249777e1764d7ff11d787a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/63b5e8798874.png",
+      "paper": "https://proceedings.mlr.press/v267/wang25ez.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44874",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "七节点图的两种置换",
+          "analysis": "左图三枚橙色叶节点围住绿色节点，右图绿粉两点互换位置。空心双箭头与粗实边分工，指明循环记号对应哪组编号。",
+          "draw": "并排绘制同一七节点图的两种排列，固定左右分支的骨架，让编号和色彩随节点移动。将循环记号放到留白处，用空心箭头标出置换。",
+          "revise": "把右图绿粉置换箭头与横向粗边再拉开，左图两枚橙箭头留出等宽间隙。逐个核对圆内编号、配色与括号中的循环顺序。"
+        }
+      }
+    },
+    {
+      "id": "99d95faf21fb",
+      "title": "Contrasting Multiple Representations with the Multi-Marginal Matching Gap",
+      "authors": "Zoe Piran, Michal Klein, James Thornton, Marco Cuturi",
+      "rank": "Oral",
+      "sha256": "2faa5f16fe6d055c1bd90a97130baa36289ef4509215bff5e3c301c382f399aa",
+      "sourcePdfSha256": "cc6cb4b950d524d75ab3c522f0fecfb410f1d1f62af87e1e48ec339eb12f4d48",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/99d95faf21fb.png",
+      "paper": "https://proceedings.mlr.press/v235/piran24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35500",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "polymatching optimal ground truth",
+      "content": {
+        "zh-CN": {
+          "heading": "三帧轮廓追踪多视图匹配",
+          "analysis": "灰箭头串起三个时刻，颜色区分样本，形状区分视图。半透明色块与黑色点划轮廓分别围出真实匹配和最优匹配，黑箭头示意梯度。",
+          "draw": "在三个圆形视窗中重复四种颜色、三种形状的嵌入点，按各时刻更新坐标。叠画真实分组色块和最优分组轮廓，右侧单列梯度与分组图例。",
+          "revise": "淡化圆形投影，拉开底部时间箭头与下标。给左帧相交的分组轮廓增加明暗差，确保梯度箭头可辨，末帧近零公式避开上方绿色簇。"
+        }
+      }
+    },
+    {
+      "id": "744ac3b6ba72",
+      "title": "Exploring The Loss Landscape Of Regularized Neural Networks Via Convex Duality",
+      "authors": "Sungyoon Kim, Aaron Mishkin and Mert Pilanci",
+      "rank": "Oral",
+      "sha256": "83e8c396172b289809e93563c9b0c5e081282354e572f67e95f244b6af646598",
+      "sourcePdfSha256": "4c9aa81c23c639948bd5096039c040017c6c05834a97f6b019aa1fc34a7258fd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.07729",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/744ac3b6ba72.png",
+      "paper": "https://arxiv.org/abs/2411.07729",
+      "conference": "https://iclr.cc/virtual/2025/poster/30981",
+      "pdf": "https://arxiv.org/pdf/2411.07729#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "m: number of neurons",
+      "content": {
+        "zh-CN": {
+          "heading": "神经元数轴上的解集连通性",
+          "analysis": "横轴标出神经元数量的五处临界位置，虚线框上下交错。红点代表孤立解，蓝色椭圆代表非单点连通分支，最右框仅剩一个蓝色区域。",
+          "draw": "画一条双向数轴，按临界值的顺序上下交替引出解集示意框。用分离的红点和蓝色实心椭圆表现分支类型，让读者沿轴追踪连通性的变化。",
+          "revise": "将粗虚框减细，给相邻的临界值公式留足上下间距。核对小写和大写带星变量、末端最小值表达式，以及五框中蓝区和孤点的数量。"
+        }
+      }
+    },
+    {
+      "id": "1140d706290b",
+      "title": "Fully Dynamic Euclidean Bi-Chromatic Matching in Sublinear Update Time",
+      "authors": "Gramoz Goranci, Peter Kiss, Neel Patel, Martin P. Seybold, Eva Szilagyi, Da Wei Zheng",
+      "rank": "Oral",
+      "sha256": "b605e554f0d955c5e08c53b056f1487b09308ced50c00b2a093de3a1a230e476",
+      "sourcePdfSha256": "cccfe262ad15b8bff45b91f628fff6d3b2ab43a3b432612eda7440c3819de3c5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/1140d706290b.png",
+      "paper": "https://proceedings.mlr.press/v267/goranci25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43715",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四象限聚合到逐点匹配",
+          "analysis": "三个正方形沿用同一十字分区，左图用叉和空心圆标两类点，中图按象限汇总供需并给边标量，右图回到原坐标逐对连线。",
+          "draw": "以三联图展示二色匹配，首尾两图复用全部点的位置。中间以每格一个代表点概括供需，在点旁标有符号数量，连边旁标该方向的匹配数。",
+          "revise": "让分区线比匹配线更浅，节点数字统一放在外侧，边的数量贴近线段中部。逐象限核对右图的跨区配对数与中间三条边的标值。"
+        }
+      }
+    },
+    {
+      "id": "184406df7b0a",
+      "title": "A Mutual Information Perspective on Federated Contrastive Learning",
+      "authors": "Christos Louizos, Matthias Reisser, Denis Korzhenkov",
+      "rank": "Spotlight",
+      "sha256": "d39a9ab7a5c96d8a317a82167c063880a1b4ba4732e3bb2331c7bcc089258075",
+      "sourcePdfSha256": "d3d439a7e1a9a059094388a14697d86ff56c52961c275077a79a307c50f55bb5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.02081",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/184406df7b0a.png",
+      "paper": "https://arxiv.org/abs/2405.02081",
+      "conference": "https://iclr.cc/virtual/2024/poster/18925",
+      "pdf": "https://arxiv.org/pdf/2405.02081#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三种分布偏移的着色因果边",
+          "analysis": "黑色箭头沿标签、特征延伸到两个表示节点。上方来源变量以蓝边指向标签，红边指向特征，成对的绿色边则把两种影响并列呈现。",
+          "draw": "以标签到特征再分叉到两种表示为黑色骨架，把来源变量放在上方。用蓝、红分别画标签偏斜和协变量偏移，用双绿箭头表示联合偏移。",
+          "revise": "为三色边添加紧凑图例，拉开同一圆边上两枚箭头的落点。保持来源到标签、来源到特征各有一条绿边，右端两个表示的下标顺序沿用原图。"
+        }
+      }
+    },
+    {
+      "id": "80da85e256dc",
+      "title": "GeSubNet: Gene Interaction Inference for Disease Subtype Network Generation",
+      "authors": "Ziwei Yang, Zheng Chen, Xin Liu, Rikuto Kotoge, Peng Chen, Yasuko Matsubara, Yasushi Sakurai, Jimeng Sun",
+      "rank": "Oral",
+      "sha256": "c870025ffef882d61d7826a70160e1c3bf53a9049f4229d08a74e3d66d2a00cc",
+      "sourcePdfSha256": "0a7ad6121164cadd722092be76a85c2a27fa71f63e44f31a6d04ed388cd01027",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.13178",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/80da85e256dc.png",
+      "paper": "https://arxiv.org/abs/2410.13178",
+      "conference": "https://iclr.cc/virtual/2025/poster/28630",
+      "pdf": "https://arxiv.org/pdf/2410.13178#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Subtype A Subtype C Subtype B",
+      "content": {
+        "zh-CN": {
+          "heading": "候选基因子网与三类人群的问号",
+          "analysis": "左侧灰色网络中以红色节点和浅蓝底圈出关注基因，右侧复用相同布局并加虚线子网边界。三条带问号的点线指向不同亚型，表明关联尚未确定。",
+          "draw": "固定节点位置画两份相互作用网络，第一份以底色突出行为一致的基因集，第二份叠加疾病网络与候选子网轮廓。用问号和点线表达亚型归属的不确定性。",
+          "revise": "把右侧人群图标向外移，给三枚问号和虚线箭头各留空隙。加大节点名称并以白底衬字，检查候选子网边界与已有功能连边仍能区分。"
+        }
+      }
+    },
+    {
+      "id": "d63f868e6ec2",
+      "title": "Geometry of Neural Reinforcement Learning in Continuous State and Action Spaces",
+      "authors": "Saket Tiwari, Omer Gottesman, George Konidaris",
+      "rank": "Oral",
+      "sha256": "c19756c92967c951b50173d129648cec90470a454d4f09361ac2ba06b58c243e",
+      "sourcePdfSha256": "b3b705a7b72df65821de146536a3b4741acf719b3abe54350d95dd2acb633ff8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2507.20853",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/d63f868e6ec2.png",
+      "paper": "https://arxiv.org/abs/2507.20853",
+      "conference": "https://iclr.cc/virtual/2025/oral/31905",
+      "pdf": "https://arxiv.org/pdf/2507.20853#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "圆柱面邻域与平面坐标图",
+          "analysis": "左侧三根虚线轴穿过蓝色圆柱，灰斑 U 标示曲面上的局部区域。右侧二维轴内的黄圆 O 与灰斑由上下两条方向相反的映射箭头相连。",
+          "draw": "在三维虚线坐标系中画半透明圆柱和侧面邻域 U，右侧另立二维坐标系放置黄色区域 O。上弧用 φ 指向平面，下弧用 ψ 返回曲面。",
+          "revise": "将斜向虚轴的末端与下弧标签拉开，适当加深灰斑边缘。映射箭头分别落在两个区域的轮廓上，避免读成整根圆柱与黄圆一一对应。"
+        }
+      }
+    }
+  ]
+}

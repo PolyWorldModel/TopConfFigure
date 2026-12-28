@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 17,
+  "pages": 19,
+  "next": "data/agent/inference/18.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "4cf0ecceeae9",
+      "title": "Learning to Execute Graph Algorithms Exactly with Graph Neural Networks",
+      "authors": "Muhammad Fetrat Qharabagh, Artur Back De Luca, George Giapitzakis, Kimon Fountoulakis",
+      "rank": "Spotlight",
+      "sha256": "8a9e6f1509fe8f64623b87303019dadfb13f52cf85e3a97dec511f25c5029dec",
+      "sourcePdfSha256": "b793217b25b4a187d9567b6b161a9902d23627b41d9ea40457c21037f87e1046",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/4cf0ecceeae9.png",
+      "paper": "https://proceedings.mlr.press/v306/fetrat-qharabagh26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63296",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双色指令矩阵与三节点执行",
+          "analysis": "酒红标题下用黄绿矩阵区分计算位与通信位，右接局部网络训练公式。深绿标题下复用同一三角图，将节点更新和邻居消息相加拆开演示。",
+          "draw": "上层并列输入、输出二进制表和局部网络集成过程，下层横排两个相同拓扑。给节点配更新前后位串，通信阶段把绿色消息列按加法竖式对齐。",
+          "revise": "扩大下半区节点与位串的间距，避开三角形斜边。通信竖式的加号统一置于消息区左缘，逐节点核对黄色列保持本地值、绿色列对齐邻居信息。"
+        }
+      }
+    },
+    {
+      "id": "9f54abdf0ad7",
+      "title": "Multi-Agent Reinforcement Learning with Communication-Constrained Priors",
+      "authors": "Guang Yang and Tianpei Yang and Jingwen Qiao and Yanqing Wu and Jing Huo and Xingguo Chen and Yang Gao",
+      "rank": "Poster",
+      "sha256": "cd75c90462bc86eb752c9a7034fdb02fa9e362d5b37d9428f640a60c670bc4c3",
+      "sourcePdfSha256": "715e35b903881bb74f5731462459c8930b0a51e9978f9385dbe382aaba2f38f9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.03528",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/9f54abdf0ad7.png",
+      "paper": "https://arxiv.org/abs/2512.03528",
+      "conference": "https://neurips.cc/virtual/2025/poster/120198",
+      "pdf": "https://arxiv.org/pdf/2512.03528#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Communication Link Lossless message Messages",
+      "content": {
+        "zh-CN": {
+          "heading": "通信先验分流与奖励回写",
+          "analysis": "左侧环境与智能体产生消息，中部以斜纹和纯色标出有损与无损消息。右上两个估计器接收回放数据，长折线按正负号回到底部轨迹中的奖励框。",
+          "draw": "沿底部铺状态、动作和奖励轨迹，向上放大通信消息及链路预测。右侧从回放池分送两种条件样本至并列估计器，以黑线回写奖励、彩色虚线分别连接训练损失。",
+          "revise": "给两根跨图回写线留独立走线槽，将正负号贴近各自的奖励入口。橙色损失虚线绕开估计器公式，核对有损斜纹和回放分支的条件标签。"
+        }
+      }
+    },
+    {
+      "id": "ca294c7b7833",
+      "title": "OmniDraft: A cross-vocabulary, online adaptive drafter for on-device speculative decoding",
+      "authors": "Ramchalam Kinattinkara Ramakrishnan, Zhaocong Yuan, Shaojie Zhuo, Chen Feng, Yicheng Lin, Chenzheng Su, Xiaopeng Zhang",
+      "rank": "Poster",
+      "sha256": "c3f056f36a55d2aea0778b817168de77ed2c6efe70c5e73561572a662e0f4e25",
+      "sourcePdfSha256": "6cb211edbb95691fb574512efe7fb2266dfcfa641fa94383c6f9d7f206860343",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2507.02659",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/ca294c7b7833.png",
+      "paper": "https://arxiv.org/abs/2507.02659",
+      "conference": "https://neurips.cc/virtual/2025/poster/118052",
+      "pdf": "https://arxiv.org/pdf/2507.02659#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Target Drafter vocabulary",
+      "content": {
+        "zh-CN": {
+          "heading": "跨词表合并与草稿反馈环",
+          "analysis": "左侧五个深蓝草稿块递推生成片段，中间翻译器与绿色缓存往返，将三个子词合并。右侧浅蓝目标模型并行处理新词元，底部红绿结果沿蒸馏路径返回。",
+          "draw": "画出五步草稿序列及各步分布，中央用跨词表翻译器和短语缓存解释多对一切分，右侧让目标模型对齐三枚译后词元与起始符，底部用弧线接回蒸馏条。",
+          "revise": "将三个待合并片段上方加细括号，与缓存中的合并示例对齐。分开翻译器的双向缓存箭头和外侧回传弧线，核对目标输出的撇号、下标及红绿分界。"
+        }
+      }
+    },
+    {
+      "id": "c323379c898c",
+      "title": "MrT5: Dynamic Token Merging for Efficient Byte-level Language Models",
+      "authors": "Julie Kallini, Shikhar Murty, Christopher D. Manning, Christopher Potts, Róbert Csordás",
+      "rank": "Poster",
+      "sha256": "2c23c0d47f215e1d818311e82f93c2ff4e00ab5b668548fb2f954e821e92b717",
+      "sourcePdfSha256": "4ba6187fc44080b18175b419a22945ba9ec95528e4c95f1133fed17303264b2e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.20771",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/c323379c898c.png",
+      "paper": "https://arxiv.org/abs/2410.20771",
+      "conference": "https://iclr.cc/virtual/2025/poster/29408",
+      "pdf": "https://arxiv.org/pdf/2410.20771#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Delete Gate hard deletion soft deletion",
+      "content": {
+        "zh-CN": {
+          "heading": "三列词元的软屏蔽与硬删除",
+          "analysis": "左右编码器下方都是粉蓝绿三列，中间放大删除门的三个分值。训练端蓝列在门后变成淡色虚框，测试端上方只保留粉绿两列，直观表现序列缩短。",
+          "draw": "用同一组三字符搭建左右两座编码器，在相同层画粉色横带并放大中央门控。将分数、勾叉按字符配色对齐，左侧保留被屏蔽列的虚线，右侧重排剩余两列。",
+          "revise": "把门控分数与下方虚箭头逐列居中，训练侧降低被屏蔽连接的明度，测试侧留出由三列收为两列的过渡高度，核对删除前两边都有中间蓝列。"
+        }
+      }
+    },
+    {
+      "id": "641be7520a58",
+      "title": "PALQO: Physics-informed model for Accelerating  Large-scale Quantum Optimization",
+      "authors": "Yiming Huang, Yajie Hao, Jing Zhou, Xiao Yuan, Xiaoting Wang, Yuxuan Du",
+      "rank": "Poster",
+      "sha256": "a6d5716efa59c57f867114541eda90a0b438dab888d543bec3fc4e9d197ce7a3",
+      "sourcePdfSha256": "332082fa2617179f2e94079b395a242d744a4d855d23a873b02602f33fd4b8bd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.20733",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/641be7520a58.png",
+      "paper": "https://arxiv.org/abs/2509.20733",
+      "conference": "https://neurips.cc/virtual/2025/poster/116504",
+      "pdf": "https://arxiv.org/pdf/2509.20733#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "量子优化轨迹与角度递推",
+          "analysis": "左栏将多步电路叠成训练轨迹，中栏网络输出经导数和数据分支汇入三项损失。右栏斜纹节点表示已训练网络，蓝色虚线只把预测角度送回输入端。",
+          "draw": "以浅紫、黄、蓝标题分隔数据构建、模型训练和预测。用时间索引串起电路快照，训练区以黄色实点和青色虚边点区分真值与预测，预测区用红斜杠遮蔽未用输出。",
+          "revise": "拉开中栏导数圆节点与三项损失框，给偏导下标留白。预测栏将蓝色回路压到网络下方，明确起点是角度输出，红斜杠所示输出不接回路。"
+        }
+      }
+    },
+    {
+      "id": "672d089a5365",
+      "title": "Predicting partially observable dynamical systems via diffusion models with a multiscale inference scheme",
+      "authors": "Rudy Morel, Francesco Pio Ramunno, Jeff Shen, Alberto Bietti, Kyunghyun Cho, Miles Cranmer, Siavash Golkar, Olexandr Gugnin, Geraud Krawezik, Tanya Marwah, Michael McCabe, Lucas Meyer, Payel Mukhopadhyay, Ruben Ohana, Liam Parker, Helen Qu, François Rozet, K.D. Leka, François Lanusse, David Fouhey, Shirley Ho",
+      "rank": "Poster",
+      "sha256": "95e05e8096936e32991f98b73b398d9325965ffd362fb23b5d4036067235a525",
+      "sourcePdfSha256": "3537afd6bc1bf613a409a9b4d39c600496feeba7268bd2fe9f67fc09cae31fd4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.19390",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/672d089a5365.png",
+      "paper": "https://arxiv.org/abs/2511.19390",
+      "conference": "https://neurips.cc/virtual/2025/poster/118611",
+      "pdf": "https://arxiv.org/pdf/2511.19390#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "多尺度采样模板与逐轮推理格网",
+          "analysis": "左侧连续场快照下方以疏密不同的紫格标出三种模板，右侧上下格网对比自回归和多尺度推理。深灰标已有步，红蓝分别标条件步和本轮生成步。",
+          "draw": "将连续时间帧拆成三排间隔不同的样本，对准下方模板格的紫色位置。右半按轮次绘制两套推理格网，共用时间零点，沿多尺度格网用黄框标记对应位置。",
+          "revise": "为灰、红、蓝、白格补上简短色键，把黄色描边略向格内收，避免遮住黑色格线。逐列对齐两套推理图的零时刻，保留下图跨越空格的离散采样。"
+        }
+      }
+    },
+    {
+      "id": "b41a22e99223",
+      "title": "On the Linear Speedup of Personalized Federated Reinforcement Learning with Shared Representations",
+      "authors": "Guojun Xiong, Shufan Wang, Daniel Jiang, Jian Li",
+      "rank": "Poster",
+      "sha256": "de73cf8806ad5491706309df8d2a1db5c042b48bebfee59e046f78bc073912bc",
+      "sourcePdfSha256": "1a7bfe1e4cc33a114b0958063fc3d51883f92ec76769b3177deb2bddd8e24d90",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.15014",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/b41a22e99223.png",
+      "paper": "https://arxiv.org/abs/2411.15014",
+      "conference": "https://iclr.cc/virtual/2025/poster/30560",
+      "pdf": "https://arxiv.org/pdf/2411.15014#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "At the beginning of round t Local Weight Update Agent 1",
+      "content": {
+        "zh-CN": {
+          "heading": "三智能体一轮内的两阶段参数更新",
+          "analysis": "三幅快照保留服务器、智能体和环境的位置，红色横箭头串起轮初、本地权重更新及表征更新。红字标出变化量，末图蓝字标记表征的上下行传递。",
+          "draw": "先搭出一个服务器对应三组智能体与环境的树状图，再复制成三帧。中帧只把本地权重换成新时标，末帧补充共享表征的上传、平均及下发标记。",
+          "revise": "给末帧服务器上方留出公式区，把红色均值式从右边缘移入。将蓝色半步表征沿虚线上行排列，整步表征沿实线下行排列，避免三个智能体的上标串位。"
+        }
+      }
+    },
+    {
+      "id": "e0e92dbb60e2",
+      "title": "Modular Pretraining Enables Access Control",
+      "authors": "Ethan Roland, Murat Cubuktepe, Erick Martinez, Stijn Servaes, Keenan Pepper, Michael Vaiana, Diogo S De Lucena, Judd Rosenblatt, Addie Foote, Cem Anil, Alex Cloud",
+      "rank": "Spotlight",
+      "sha256": "99a3d7dd1b68605ff7a8a6e9fc535424a49a1383422d1479c0c0f1224d4b6592",
+      "sourcePdfSha256": "0ae1a0b1f2d1c69d33452e50ebc03026634bb3840d4a4968601de3b6d1c9d9fb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/e0e92dbb60e2.png",
+      "paper": "https://proceedings.mlr.press/v306/roland26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/60631",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "模块预训练的前向与梯度开关",
+          "analysis": "左右两栏分别从辅助数据和核心数据向上进入相同模块阵列。蓝线前向、橙线反向，虚线表示随机开启的支路，灰色斜纹则标出本次未启用的模块。",
+          "draw": "在两种数据输入上方各画同一排核心与辅助模块，从前层向加法节点走蓝色前向箭头，反向走橙箭头。左栏将核心梯度画虚，右栏将可选辅助通路画虚。",
+          "revise": "把加法节点附近的蓝橙箭头错开，放大图例内两段虚线。左侧保留辅助模块的实线回传，右侧保留核心模块的实线双向通路，避免把随机启用画成停用。"
+        }
+      }
+    }
+  ]
+}

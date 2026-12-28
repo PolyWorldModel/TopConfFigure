@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 5,
+  "pages": 32,
+  "next": "data/agent/comparison/06.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "09d9d2ac2f6d",
+      "title": "Decomposing Uncertainty for Large Language Models through Input Clarification Ensembling",
+      "authors": "Bairu Hou, Yujian Liu, Kaizhi Qian, Jacob Andreas, Shiyu Chang, Yang Zhang",
+      "rank": "Oral",
+      "sha256": "b735908ef512ffdc8c5d6db86daa3725926afcd244f59bc31e3fde97befb419e",
+      "sourcePdfSha256": "8983ada706825bfe07bd442663cfb818cf2598d455ea4fb7fc3658d8f90f5d93",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/09d9d2ac2f6d.png",
+      "paper": "https://proceedings.mlr.press/v235/hou24b.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35506",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Uncertainty Deep Input",
+      "content": {
+        "zh-CN": {
+          "heading": "两种集成方法的不确定性归属",
+          "analysis": "上排叠放多个神经网络，下排改为澄清输入后调用语言模型。两排都从分歧和平均个体不确定性分叉，右侧认知与偶然不确定性的上下位置互换。",
+          "draw": "上下对齐两种集成框架，深度集成画多套参数，输入澄清集成画澄清项与输入拼合。固定两条统计分支的位置，在右端按各自定义放置不确定性类别。",
+          "revise": "降低后层网络卡片的文字对比度，避免参数上标压边。为下排澄清虚线预留通道，逐条核对分歧分支上排指向认知、下排指向偶然不确定性。"
+        }
+      }
+    },
+    {
+      "id": "17f258ce4a99",
+      "title": "DISCO: Mitigating Bias in Deep Learning with Conditional Distance Correlation",
+      "authors": "Emre Kavak, Tom Nuno Wolf, Christian Wachinger",
+      "rank": "Oral",
+      "sha256": "c3d126ea2637da912f9cd2839468dffd92cfcdd186dc326994ac6f50d987db94",
+      "sourcePdfSha256": "b40328ab366aadf5d495fc851e52000b37bf4893109b037544eee7b83824833a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/17f258ce4a99.png",
+      "paper": "https://proceedings.mlr.press/v306/kavak26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71124",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三组因果图中的偏差来源",
+          "analysis": "三图上沿保持 Y 指向 X 的箭头。左、右两幅的底部节点分别向两端发散和承接中介路径，中图多出的灰色 S 标出隐含条件。",
+          "draw": "将混杂、碰撞与中介结构横向并排，固定 X 和 Y 的位置。左右用三角形，中间以四边形展示两个父节点汇入 S 的关系，仅给 S 加灰底。",
+          "revise": "把三组圆的直径和顶边高度调齐，略放大 B 的下标。逐一检查左右图中 Y 与底部变量之间相反的箭头，中图两支箭头需同时指向灰圆。"
+        }
+      }
+    },
+    {
+      "id": "69839155eedb",
+      "title": "DiJiang: Efficient Large Language Models through Compact Kernelization",
+      "authors": "Hanting Chen, Liu Zhicheng, Xutao Wang, Yuchuan Tian, Yunhe Wang",
+      "rank": "Oral",
+      "sha256": "831c8c47e9adcaff851f3ce90bcbb151127bed5aa6b2f829bbc6ae67ca97d715",
+      "sourcePdfSha256": "107f8c78720d57635f3a12d7b960b7ca874557e40cdaefccc1f9ab63a46b609a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/69839155eedb.png",
+      "paper": "https://proceedings.mlr.press/v235/chen24ab.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35583",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Attention SoftMax Feed Forward",
+      "content": {
+        "zh-CN": {
+          "heading": "放大框对照两种注意力乘法顺序",
+          "analysis": "左侧 Transformer 层引出右侧放大框，虚线将两种注意力计算隔开。粉色矩阵乘法之间的尺寸标注，揭示两条路线产生的中间矩阵不同。",
+          "draw": "从含残差连接的网络层展开注意力模块。左半将 Q、K 相乘后接 SoftMax 与 V，右半对 Q、K 做快速余弦变换，让变换后的 K 先与 V 相乘，底部列复杂度。",
+          "revise": "把两侧 Q、K、V 放到同一基线上，给每段尺寸留出空白。重点检查右侧 V 绕过 Fast DCT，且 D×D 标在首次乘法之后，左半仍保留 N×N。"
+        }
+      }
+    },
+    {
+      "id": "c5470cbe021e",
+      "title": "Cubic Discrete Diffusion: Discrete Visual Generation on High-Dimensional Representation Tokens",
+      "authors": "Yuqing Wang, Chuofan Ma, Zhijie Lin, Yao Teng, Lijun Yu, Shuai Wang, Jiaming Han, Jiashi Feng, Yi Jiang, Xihui Liu",
+      "rank": "Highlight",
+      "sha256": "70eea58e058d18581f00238a3f46d0716ae3c8ada9014ffb3fa75fe64318b410",
+      "sourcePdfSha256": "de701a269f68b29ae0d15a06859b0dc1fdbea0bc204b13c4f57b74c98a847b43",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.19232",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/c5470cbe021e.png",
+      "paper": "https://arxiv.org/abs/2603.19232",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/37755",
+      "pdf": "https://arxiv.org/pdf/2603.19232#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "粉色格块追踪低维与高维生成",
+          "analysis": "上组用薄方格表现空间词元，下组用长方体增加特征深度。每组按时间并列四帧，粉色格子逐一延伸或分散出现，区分自回归与并行扩散。",
+          "draw": "画上下两组等距投影网格，各设自回归和扩散两行，从空白、首步、次步跳到完成帧。高维组沿斜轴加深网格，让扩散着色同时散布在空间与深度方向。",
+          "revise": "把末帧的宽、高和维度标签沿对应棱边外移，避免挤压终止步数。核对两组自回归终点分别含二维和三维乘积，扩散行保留不同的不等号。"
+        }
+      }
+    },
+    {
+      "id": "e1a7da358dd4",
+      "title": "LLM Fingerprinting via Semantically Conditioned Watermarks",
+      "authors": "Thibaud Gloaguen, Robin Staab, Nikola Jovanović, Martin Vechev",
+      "rank": "Oral",
+      "sha256": "f8428fc3f6119f19e6a25f52a0237d4eeb569fb31a037f02df8ad6e66186e0d0",
+      "sourcePdfSha256": "ec328bad1575b2cc8809507bb3624310007cb62eb6f836dc0f0dc33737374d61",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.16723",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/e1a7da358dd4.png",
+      "paper": "https://arxiv.org/abs/2505.16723",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007013",
+      "pdf": "https://arxiv.org/pdf/2505.16723#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三栏对照模型指纹识别方式",
+          "analysis": "左栏用机器人图标列举模型发布后的多种部署状态，中栏通过问答气泡与勾叉表示固定配对的检测差异，右栏用彩色词片展示语义域与统计信号的组合。",
+          "draw": "将模型发布场景、固定问答指纹、语义条件指纹排成三栏。用一致的机器人图例表示不同模型状态，抽象气泡示意检测结果，底部并排标注隐蔽性和鲁棒性。",
+          "revise": "把气泡上方的机器人排成独立一行，避免遮住多色文本。对齐两种方法的底部判断框，确保单次检测旁的勾叉和整体属性的勾叉有明确间隔。"
+        }
+      }
+    },
+    {
+      "id": "5dcfd868a4d5",
+      "title": "mPLUG-Owl2: Revolutionizing Multi-modal Large Language Model with Modality Collaboration",
+      "authors": "Qinghao Ye, Haiyang Xu, Jiabo Ye, Ming Yan, Anwen Hu, Haowei Liu, Qi Qian, Ji Zhang, Fei Huang, Jingren Zhou",
+      "rank": "Highlight",
+      "sha256": "e114344e4c5a5d93a049231dbffb43f2239bd4526ce2389dccb97d8cc03ce30c",
+      "sourcePdfSha256": "7331a10c94a8784498f9249bb3aabc366f00e2537055fa72dc02685bdce2c086",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2311.04257",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/5dcfd868a4d5.png",
+      "paper": "https://arxiv.org/abs/2311.04257",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31761",
+      "pdf": "https://arxiv.org/pdf/2311.04257#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "mPLUG-Owl2 Modality Interference Modality Collaboration",
+      "content": {
+        "zh-CN": {
+          "heading": "多任务雷达图与模态解码器对照",
+          "analysis": "上方十轴雷达图叠放多个视觉语言模型的任务得分，下方蓝框并排展示两种解码器。橙绿词元和二元标记将图文输入与模态自适应模块对应起来。",
+          "draw": "先用十条独立刻度轴比较多模态评测，再在下方等宽画常规与自适应解码器。图像和文字词元分别着橙绿两色，右框补上模态编号，以方向箭头区分两栏说明。",
+          "revise": "扩大雷达图半径并将内圈数字沿各轴错开，避开 MME 的长刻度值。下方两框对齐前馈层，确保二元标记只在自适应一侧且逐个对应词元。"
+        }
+      }
+    },
+    {
+      "id": "c42e99aa388b",
+      "title": "Aligner-Encoders: Self-Attention Transformers Can Be Self-Transducers",
+      "authors": "Adam Stooke, Rohit Prabhavalkar, Khe Chai Sim, and Pedro Moreno Mengibar",
+      "rank": "Spotlight",
+      "sha256": "8d7443408cf5d2e804b7685dab2eafe9b66d5e49dea672923240e3f5d25b1bb1",
+      "sourcePdfSha256": "5b03978ad1c950a190d979ced86fb303ce8d0cf28017b2cfb84724e0b12f6aa5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.05232",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/c42e99aa388b.png",
+      "paper": "https://arxiv.org/abs/2502.05232",
+      "conference": "https://neurips.cc/virtual/2024/poster/93383",
+      "pdf": "https://arxiv.org/pdf/2502.05232#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "音频帧到两种嵌入位置的箭头",
+          "analysis": "两栏底部共享相同深浅绿色音频帧。左侧蓝箭头竖直上行，输出保留分散位置。右侧红箭头斜向左上方，将信息集中到文本对齐序列的前几个位置。",
+          "draw": "并排绘制传统编码器和对齐编码器，底部复制同一串音频帧。左侧让四根蓝箭头就地上行，右侧从对应帧引四根红箭头汇向输出开头的四个独立槽位。",
+          "revise": "缩小灰底中间的编码器名牌，露出箭身走向。对齐上下条带的槽宽，逐个检查右图红箭头与开头四个深红槽的对应关系，保留左图分散的蓝槽。"
+        }
+      }
+    },
+    {
+      "id": "bc2b14ea90a0",
+      "title": "Mamba-3: Improved Sequence Modeling using State Space Principles",
+      "authors": "Aakash Lahoti, Kevin Y. Li, Berlin Chen, Caitlin Wang, Aviv Bick, J. Zico Kolter, Tri Dao, Albert Gu",
+      "rank": "Oral",
+      "sha256": "8abbc1b035341c9ed7963ac1eaaa8f60e245aeb9bb7973e8a2d63593466bfd86",
+      "sourcePdfSha256": "17e65b882c4b7dc7dad82a437e54c5fa973e4624d5653dc431f1a2a55538c826",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.15569",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/bc2b14ea90a0.png",
+      "paper": "https://arxiv.org/abs/2603.15569",
+      "conference": "https://iclr.cc/virtual/2026/oral/10010353",
+      "pdf": "https://arxiv.org/pdf/2603.15569#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双带掩码与矩形梯形积分对照",
+          "analysis": "左侧把结构掩码拆为下三角衰减矩阵与双带矩阵，淡色块标出非零结构。虚线右侧在同形曲线下分别填蓝色阶梯和黄色梯形，突出同一个积分区间。",
+          "draw": "把两只相乘的矩阵并排在左，第一只对角为一，第二只仅填主、次对角。右侧复制同一采样曲线，对照端点保持和两端平均的面积近似，深框标出相邻采样时刻。",
+          "revise": "将积分式稍微上移，留出波峰上方的空隙。拉开两矩阵相邻的括号，检查 β 位于 γ 的下一条斜带，两种阴影区的起止时刻相同。"
+        }
+      }
+    }
+  ]
+}

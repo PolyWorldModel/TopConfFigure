@@ -1,0 +1,282 @@
+{
+  "purpose": "heatmap",
+  "page": 1,
+  "pages": 6,
+  "next": "data/agent/heatmap/02.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "cf78bce36ddf",
+      "title": "Neural Redshift: Random Networks are not Random Functions",
+      "authors": "Damien Teney, Armand Nicolicioiu, Valentin Hartmann, Ehsan Abbasnejad",
+      "rank": "Oral",
+      "sha256": "6ba98ba864b2e817f073516bc310a9284da1b3fe999b886ac0d4bd7af36b8f03",
+      "sourcePdfSha256": "fde40d9cb991f92afa71ed86c66dc4ad365463ae9abc590991210da0ef52d2a7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.02241",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/cf78bce36ddf.png",
+      "paper": "https://arxiv.org/abs/2403.02241",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/oral/32015",
+      "pdf": "https://arxiv.org/pdf/2403.02241#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "landscape",
+      "featured": true,
+      "keywords": "ReLU GELU TanH",
+      "content": {
+        "zh-CN": {
+          "heading": "四组热力图怎样共用一把尺？",
+          "analysis": "四张矩阵横排，权重幅度和深度只在边缘标一次，橙白蓝色标横跨底部。对齐后的同一行列可以在四种激活函数间直接比较。\n\n橙端指向较低频率，蓝端指向较高频率。相同颜色能跨面板比较，依赖的是一致的归一化方式。",
+          "draw": "参考《Neural Redshift: Random Networks are not Random Functions》的 Figure 1，只使用我的材料。固定每幅矩阵的行列顺序和范围，用同一连续色标表示同一个量。把共同轴名和色标移到面板外，分别写清两端的含义。不添加重复整图标题。按最终栏宽校验文字，交付可编辑源和论文用矢量图。",
+          "revise": "对照《Neural Redshift: Random Networks are not Random Functions》的 Figure 1，检查我的图。逐格核对矩阵方向，确认共用色标的上下限一致。保留原始索引，不能单独拉伸某一幅的色阶。锁定正文、图注和数据，只提交可编辑候选稿。"
+        },
+        "en": {
+          "heading": "One scale for four heatmaps",
+          "analysis": "Four matrices share the outer labels for weight magnitude and depth. The orange–white–blue scale goes from low to high frequency. A given cell color is comparable across activation functions only when normalization is consistent.",
+          "draw": "Keep row and column order fixed in each matrix. Use one continuous scale for the same measured quantity, place shared labels outside the panels and label both ends of the scale. Check the final width and export editable and vector files.",
+          "revise": "Check the cell orientation against the source matrices and confirm identical color limits. Preserve the original indices. Do not stretch the colors of one panel independently or change the data or text."
+        },
+        "ja": {
+          "heading": "四つのヒートマップで尺度を共有する",
+          "analysis": "四枚の行列を横に置き、重みの大きさと深さは外側に一度だけ記す。下の橙、白、青の色帯は低周波から高周波へ続く。正規化が一致して初めて同じ色を直接比較できる。",
+          "draw": "行と列の順序を固定し、同じ量を共通の連続色で表す。軸名と色帯はパネルの外にまとめ、両端の意味を記す。掲載幅で確認し、編集可能な原稿とベクター図を用意する。",
+          "revise": "元の行列と各マスの向きを突き合わせ、色帯の上下限が共通か確認する。添字を維持し、一枚だけ色の範囲を引き伸ばさない。本文、図注、数値を保つ。"
+        },
+        "ko": {
+          "heading": "네 히트맵에 하나의 척도 쓰기",
+          "analysis": "행렬 네 개를 가로로 정렬하고 가중치 크기와 깊이는 바깥에 한 번만 적는다. 아래 색상 막대는 주황에서 흰색을 거쳐 파란색으로 가며 낮은 주파수부터 높은 주파수까지 나타낸다. 정규화가 같아야 색을 직접 비교할 수 있다.",
+          "draw": "행과 열의 순서를 고정하고 같은 양에는 하나의 연속 색상 척도를 쓰세요. 공통 축 이름과 색상 막대를 패널 밖으로 옮기고 양쪽 끝의 의미를 밝히세요. 실제 너비에서 확인하고 편집 원본과 벡터 그림을 제공하세요.",
+          "revise": "원본 행렬과 각 칸의 방향을 대조하고 네 패널의 색상 상한과 하한이 같은지 확인하세요. 인덱스를 유지하고 한 패널만 따로 색 범위를 늘리지 마세요. 본문, 캡션, 데이터는 보존하세요."
+        }
+      }
+    },
+    {
+      "id": "ee6d26d46481",
+      "title": "A multi-scale information geometry reveals the structure of mutual information in neural populations",
+      "authors": "Simone Azeglio, Steeve Laquitaine, Ulisse Ferrari, Matthew Chalk",
+      "rank": "Oral",
+      "sha256": "32d217d4748a2e5277c40ba729d1787ca346d457ad255bc4f00d4949a3336186",
+      "sourcePdfSha256": "fffce73f10c07aba1c53043cb32d00d24c0869921856f380744bc51b7570c8fb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.06304",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/ee6d26d46481.png",
+      "paper": "https://arxiv.org/abs/2605.06304",
+      "conference": "https://neurips.cc/virtual/2026/oral/154782",
+      "pdf": "https://arxiv.org/pdf/2605.06304#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "monotonic monotonic tuning curve bell shaped",
+      "content": {
+        "zh-CN": {
+          "heading": "调谐曲线的多尺度信息热图",
+          "analysis": "上排蓝色钟形和橙色单调响应在右上给出重合的双峰信息曲线。下排两张热图沿对数尺度铺开，亮区一分一合，右下再以双色曲线显示多尺度差异。",
+          "draw": "按两行三列布置神经调谐案例，前两列由响应函数下接尺度贡献热图，横轴为对数尺度，两图共用黑紫黄颜色条。最右列上下分别叠绘两类信息量。",
+          "revise": "将尺度贡献标题移到两幅热图共同的上边缘，补足纵轴负刻度的左侧空间。右上双峰保留蓝实线与橙虚线叠画，调节虚线间距让两色交替可辨。"
+        }
+      }
+    },
+    {
+      "id": "f55d3cf7088c",
+      "title": "Approximating Nash Equilibria in Normal-Form Games via Stochastic Optimization",
+      "authors": "Ian Gemp, Luke Marris, Georgios Piliouras",
+      "rank": "Oral",
+      "sha256": "10cd9455b9677c539f836201c7fa94af6acd1af1fbb2f958d3f4869f00b740d1",
+      "sourcePdfSha256": "55d13981bbc987db586c4c8d49566b3f5412833828a2447ad4f682c9fceb57da",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.06689",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/f55d3cf7088c.png",
+      "paper": "https://arxiv.org/abs/2310.06689",
+      "conference": "https://iclr.cc/virtual/2024/poster/18288",
+      "pdf": "https://arxiv.org/pdf/2310.06689#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双人博弈的双行温度热图",
+          "analysis": "五列依次调整温度参数，横纵轴分别是双方选择同一动作的概率。上排红色低值区从局部延伸为斜带，下排低值集中在对角两端，每排右侧自带色标。",
+          "draw": "将两名玩家的概率平面复制为两行五列，列间改变温度，上下行分别绘损失上界与偏离量之和。用红低蓝高的对数色标渲染采样网格，在列头保留参数表达式。",
+          "revise": "统一十块概率平面的边长和刻度位置，扩大两排公式与横轴标题间距。把两根色条对齐到各自行高，保留对数刻度和红色斜带中的原始像素格。"
+        }
+      }
+    },
+    {
+      "id": "7838eaf478f0",
+      "title": "Auto-Compressing Networks",
+      "authors": "Vaggelis Dorovatas, Georgios Paraskevopoulos, Alexandros Potamianos",
+      "rank": "Oral",
+      "sha256": "fec92d120a54e41c3d3ec49b4b11d8779f584abdd6cf80b05ec37fdb096b215a",
+      "sourcePdfSha256": "c18443f402eb258e2a3421f45facc73d22b2e07a2fb390104476d64a00d8b1c1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.09714",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/7838eaf478f0.png",
+      "paper": "https://arxiv.org/abs/2506.09714",
+      "conference": "https://neurips.cc/virtual/2025/oral/130294",
+      "pdf": "https://arxiv.org/pdf/2506.09714#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Residual Networks Epochs Auto-Compressing Networks",
+      "content": {
+        "zh-CN": {
+          "heading": "逐层梯度与性能贡献的热区迁移",
+          "analysis": "两对橙色热图都以训练轮次为横轴、从下向上递增的层号为纵轴。左对比较梯度范数在底层的分布，右对呈现性能贡献在高层或中低层形成的深色带。",
+          "draw": "横排两对逐层训练热图，每对左放残差网络、右放自压缩网络。第一对展示归一化梯度范数，第二对展示增量性能贡献，按各组原始层数和轮次采样设置格子。",
+          "revise": "把纵向旋转的层号改为正排，保证最底行仍是第一层。每对内部对齐格宽与色阶，保留两种指标各自的颜色范围，避免误将两组不同训练轮次逐列对应。"
+        }
+      }
+    },
+    {
+      "id": "bb2499223b11",
+      "title": "Can Neural Networks Achieve Optimal Computational-statistical Tradeoff? An Analysis on Single-Index Model",
+      "authors": "Siyu Chen, Beining Wu, Miao Lu, Zhuoran Yang, Tianhao Wang",
+      "rank": "Oral",
+      "sha256": "368fdb9757a9f62a1d86d47401959e36e670b066094b687db1d4c622e62e913c",
+      "sourcePdfSha256": "302226723dfa6827af91fe63fcc2229ca19e32df2ae60a9c46a19b15dd2ab578",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.15219",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/bb2499223b11.png",
+      "paper": "https://arxiv.org/abs/2606.15219",
+      "conference": "https://iclr.cc/virtual/2025/oral/31793",
+      "pdf": "https://arxiv.org/pdf/2606.15219#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "log k/log d Conjecture fail",
+      "content": {
+        "zh-CN": {
+          "heading": "精度等值线与理论可行区域",
+          "analysis": "左图在维度与样本数平面铺设黄蓝色阶，三条不同线型标出精度阈值。右图用分区色块区分成功、猜想和失败区域，红色竖虚线标记尺度分界。",
+          "draw": "将实测等高图和理论分区图左右对照。左边沿色阶过渡带描出三条阈值线，右边在对数比坐标中以实虚边界分区，为猜想区域另加文字和边线。",
+          "revise": "把右图图例移出左上成功区域，露出被遮挡的黑色斜虚线。错开原点处的两个零值标签，保留红竖线与上下分段边界的交点及左图三条等值线的次序。"
+        }
+      }
+    },
+    {
+      "id": "5c12ba2188b1",
+      "title": "Understanding Task Transfer in Vision-Language Models",
+      "authors": "Bhuvan Sachdeva, Karan Uppal, Abhinav Java, Vineeth N. Balasubramanian",
+      "rank": "Oral",
+      "sha256": "13fa8747df75ef993079a0645ed7e1c4dce4cdb357f2302c983032ee107740e0",
+      "sourcePdfSha256": "f9da6d16ee72959f2da3ef706187bc550eff9f1aafa1ee56b24cf67f0e00a1a0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.18787",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/5c12ba2188b1.png",
+      "paper": "https://arxiv.org/abs/2511.18787",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/oral/40378",
+      "pdf": "https://arxiv.org/pdf/2511.18787#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Finetune Evaluate Art Style",
+      "content": {
+        "zh-CN": {
+          "heading": "任务迁移矩阵与红绿有向图",
+          "analysis": "左侧叠放单任务微调卡，中间矩阵按来源行、目标列展示十三项任务间的迁移分数。右图用蓝色圆点表示任务，多条绿色箭头指向视觉相似度与艺术风格。",
+          "draw": "用三段横图串起单任务微调、跨任务评测和有向网络。矩阵每格写分数，色条从左侧绿色正值过渡到右侧红色负值，网络沿用符号配色并标出任务全名。",
+          "revise": "放大矩阵行列缩写，让右图节点标签与矩阵缩写逐一对应。为视觉相似度节点周围的多枚箭头分配不同入射角，保留色条左正右负的方向。"
+        }
+      }
+    },
+    {
+      "id": "97d8a2012bcd",
+      "title": "How Do Transformers Learn to Associate Tokens: Gradient Leading Terms Bring Mechanistic Interpretability",
+      "authors": "Shawn Im, Changdae Oh, Zhen Fang, Sharon Li",
+      "rank": "Oral",
+      "sha256": "d3de2c6856261e5b4553856dbcd3ebc1784f0150b39c5499a139856da1ce11a7",
+      "sourcePdfSha256": "8cbc5304aea2af69da8098a394f6fa05a8dd49b0228685bdccf0afb25030e7a4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.19208",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/97d8a2012bcd.png",
+      "paper": "https://arxiv.org/abs/2601.19208",
+      "conference": "https://iclr.cc/virtual/2026/poster/10011066",
+      "pdf": "https://arxiv.org/pdf/2601.19208#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "关联基函数与权重矩阵配对",
+          "analysis": "左上通过单向、双向和分叉箭头示意三类词元关联，粗黑箭头引向底部的矩阵组合式，再折返到右上两对理论权重与学习权重热图。",
+          "draw": "沿左上、下方、右上的顺序安排三段编号。将关联类型的蓝绿黄符号嵌入注意力矩阵算式，末段并列查询键及输出权重的理论和实测热图，共用余弦相似度色条。",
+          "revise": "把底部公式的大括线与矩阵标签拉开，颜色符号贴近所属函数。上方热图按两两配对加宽组间距，固定词元索引次序和色阶以供逐格比较。"
+        }
+      }
+    },
+    {
+      "id": "2affcb1b145a",
+      "title": "An Evidence-Based Post-Hoc Adjustment Framework for Anomaly Detection Under Data Contamination",
+      "authors": "Sukanya Patra and Souhaib Ben Taieb",
+      "rank": "Spotlight",
+      "sha256": "63a69815ad4ec46c79f16553d34313e7ee3900dbfe55f4a84ba0b4806853a5b8",
+      "sourcePdfSha256": "ed56b51c54f367ddcb8586eb5ca112365d431a6afc695d9f97412ae69f41b797",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.21296",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/2affcb1b145a.png",
+      "paper": "https://arxiv.org/abs/2510.21296",
+      "conference": "https://neurips.cc/virtual/2025/poster/118342",
+      "pdf": "https://arxiv.org/pdf/2510.21296#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Ground truth Blind Refine",
+      "content": {
+        "zh-CN": {
+          "heading": "四种异常检测配置的等值区域",
+          "analysis": "四张等值填色图固定蓝色正常点和两簇橙色异常点的位置，从监督参照到事后调整逐列对比，最右共用色条帮助辨认各样本周围的数值变化。",
+          "draw": "沿水平方向排布监督参照、全作正常、筛除部分异常和事后调整四种结果，统一样本坐标与紫黄标尺，叠加带数值的等值线和顶部类别图例。",
+          "revise": "将最后一幅密集区域的等值标签沿曲线移至点群外围，缩小点描边，保留事后调整得到的不规则边界及四幅图相同的色阶范围。"
+        }
+      }
+    }
+  ]
+}

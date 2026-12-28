@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 19,
+  "pages": 20,
+  "next": "data/agent/architecture/20.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "3f969207451e",
+      "title": "STaRFormer: Semi-Supervised Task-Informed Representation Learning via Dynamic Attention-Based Regional Masking for Sequential Data",
+      "authors": "Maximilian Forstenhäusler, Daniel Külzer, Christos Anagnostopoulos, Shameem Puthiya Parambath, Natascha Weber",
+      "rank": "Poster",
+      "sha256": "19b13dcbdfbad3cb2b179a6ed85b29275d7e1f64710e6ad44b766389af67d495",
+      "sourcePdfSha256": "5b17f687cfda47d59ee96cadb5f1a2900915de7f217452aa8c4dc3d654189f78",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.10097",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/3f969207451e.png",
+      "paper": "https://arxiv.org/abs/2504.10097",
+      "conference": "https://neurips.cc/virtual/2025/poster/116860",
+      "pdf": "https://arxiv.org/pdf/2504.10097#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Mask Task DAReM",
+      "content": {
+        "zh-CN": {
+          "heading": "双塔序列学习与逐层注意力掩码",
+          "analysis": "左边两座编码塔从底部接收原序列与遮盖序列，粉色模块将左塔注意力引至右塔输入。右边按批次展开四层热图，经聚合、评分后逐列指向区域掩码。",
+          "draw": "左半并排画任务塔和重建塔，顶端汇入对比学习，跨塔支路从多头注意力接到掩码序列。右半按十六个样本分列，依次堆叠四层注意力图、聚合条、分数柱和掩码框。",
+          "revise": "用极细的列界线贯穿聚合带和分数柱，将底部十六个箭头各自对准对应样本中心。加深粉色模块向右塔底部的折线，避免误读为两塔中层直接相连。"
+        }
+      }
+    },
+    {
+      "id": "427383dd4c08",
+      "title": "Position: Modular Memory is the Key to Continual Learning Agents",
+      "authors": "Vaggelis Dorovatas, Malte Schwerin, Andrew D. Bagdanov, Lucas Caccia, Antonio Carta, Laurent Charlin, Barbara Hammer, Tyler L. Hayes, Timm Hess, Christopher Kanan, Dhireesha Kudithipudi, Xialei Liu, Vincenzo Lomonaco, Jorge Mendez-Mendez, Darshan Patil, Ameya Prabhu, Elisa Ricci, Tinne Tuytelaars, Gido M Van De Ven, Liyuan Wang, Joost Van De Weijer, Jonghyun Choi, Martin Mundt, Rahaf Aljundi",
+      "rank": "Spotlight",
+      "sha256": "cbddd4abe29fbf7cd5b28cd6c289dbc2c0beae3c759a5fc37d6bab7e66f64293",
+      "sourcePdfSha256": "bdac914bf92eac4b632dde4a62c84f8992affbcfd23c043541e400e058510a1c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/427383dd4c08.png",
+      "paper": "https://proceedings.mlr.press/v306/dorovatas26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/67101",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "长短期记忆读写与技能蒸馏",
+          "analysis": "长期记忆居左，工作记忆和核心模型共处浅蓝区。紫色反向双线区分检索与写入，红弧表示处理循环，顶部蓝线越过工作记忆直达核心，底部橙线接外界。",
+          "draw": "并排绘制长期记忆、工作记忆与核心模型三只高圆角框，给长期记忆加绿色自循环，用蓝色跨框箭头另示技能蒸馏。下方画外部世界，分开输入信号和动作出口。",
+          "revise": "将水平分界虚线置于模块背后，给右边内外两种状态的竖排标签留间隔。紫色检索箭头向右、写入箭头向左，顶部蒸馏线从长期记忆出发且只落在核心模型。"
+        }
+      }
+    },
+    {
+      "id": "fe6e9271ce15",
+      "title": "Towards Understanding the Universality of Transformers for Next-Token Prediction",
+      "authors": "Michael E. Sander and Gabriel Peyré",
+      "rank": "Poster",
+      "sha256": "996ce86db2c5889d8f4c03ab1849f1239c0ee393fadd52634763d5b980c1a7eb",
+      "sourcePdfSha256": "4870ffdce2f6e7b30bbf304c13c48533f7dc403690c3e05461cddf2748ca3c17",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.03011",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/fe6e9271ce15.png",
+      "paper": "https://arxiv.org/abs/2410.03011",
+      "conference": "https://iclr.cc/virtual/2025/poster/27720",
+      "pdf": "https://arxiv.org/pdf/2410.03011#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "重复变换层与跨层加法旁路",
+          "analysis": "横向主链交替排列淡紫变换框与浅绿状态圆，从初始层走向重复层。下方两条直角旁路各经过一个红色加号并向上接回状态，末端投影式指向下一词元。",
+          "draw": "从输入前缀画一条横向箭链，单独标记首个变换层，后续重复模块用省略号压缩。给状态圆标明层数和序列范围，在下方画带加号的旁路，最右写末位置的投影近似式。",
+          "revise": "增加末端投影公式与状态圆之间的间隔，统一层号上标和时间下标的高度。保留第二条旁路从省略号下方引出的画法，两枚加号居中，回接箭头对准状态圆底部。"
+        }
+      }
+    },
+    {
+      "id": "f2be5fd5faa5",
+      "title": "Zero-shot Imputation with Foundation Inference Models for Dynamical Systems",
+      "authors": "Patrick Seifner, Kostadin Cvejoski, Antonia Körner, Ramsés J. Sánchez",
+      "rank": "Poster",
+      "sha256": "c58b8cd832e81abefd62b9fa5c816d333e721570511a9c9dd563262114d3239d",
+      "sourcePdfSha256": "be3e09d255e9941498a98fe8570c31cf996542652b86f146c167c39241394ec1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.07594",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/f2be5fd5faa5.png",
+      "paper": "https://arxiv.org/abs/2402.07594",
+      "conference": "https://iclr.cc/virtual/2025/poster/29879",
+      "pdf": "https://arxiv.org/pdf/2402.07594#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "缺失时段两侧编码与查询算子",
+          "analysis": "左图以灰白节点和蓝底状态链描述生成关系。中部蓝色观测区夹住白色缺口，两端编码向中央汇合。右侧上下文向量与查询时刻共同进入函数估计模块。",
+          "draw": "将动力系统插补分成生成图、时间缺口与神经算子三栏。用虚曲线跨过缺测区，两侧样本分别编码后合成中间向量，末栏从查询时刻和上下文向上连接估计函数。",
+          "revise": "把中栏缺口跨度箭头与两条分界线精确对齐，增大算子框内上下标间距。保留灰白圆区分观测状态，并检查查询时刻经过单独变换后才与上下文汇合。"
+        }
+      }
+    },
+    {
+      "id": "dcc650449223",
+      "title": "Recurrent Equivariant Constraint Modulation: Learning Per-Layer Symmetry Relaxation from Data",
+      "authors": "Stefanos Pertigkiozoglou, Mircea Petrache, Shubhendu Trivedi, Kostas Daniilidis",
+      "rank": "Spotlight",
+      "sha256": "ecf7d1a9ea0118f154674269f22c8d6e190b10b5d34c84aab7607bf5dba62ef8",
+      "sourcePdfSha256": "48e78199b1a256bc4f8186fa807805c088cfec3a93a79b0b26950506534dd04f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/dcc650449223.png",
+      "paper": "https://proceedings.mlr.press/v306/pertigkiozoglou26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63928",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Training Time",
+      "content": {
+        "zh-CN": {
+          "heading": "递归调制双时步与对称环形样本",
+          "analysis": "左侧并排两个训练步，蓝色等变项与三种纹理的非等变项经调制相加，点划线贯穿状态更新。右侧两行各配一条系数曲线和一幅红蓝环形散点。",
+          "draw": "展开相邻两步网络，把等变主路、纹理区分的非等变支路与状态更新单元分层连接。竖虚线右侧用两组粉色面积曲线配对对称及非对称的同心环样本。",
+          "revise": "把状态点划线与上行调制支线的交汇处画清楚，让两个时间下标落在各自模块内。右侧统一环图半径和散点大小，同时保留下排密度变化及曲线非零尾部。"
+        }
+      }
+    },
+    {
+      "id": "bf5d39e4941a",
+      "title": "SVD as a Fast Interpretability Method for Transformers",
+      "authors": "Min Xue, Artur Andrzejak",
+      "rank": "Spotlight",
+      "sha256": "20fbf39a6e7dd9c9ea5b0dd6f9f2be79ee8af1b5ec2951a3fcad9702b34722dd",
+      "sourcePdfSha256": "8cdff7d7142e552c89855c4254312e253ab6a0015316c9b1b9b0e752cb20f804",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/bf5d39e4941a.png",
+      "paper": "https://proceedings.mlr.press/v306/xue26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/66016",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "奇异值分解与跨层子空间贡献",
+          "analysis": "上排将前馈网络分解为一叠检测器、增益与效应器单元。下排蓝绿箭头分别表示输入和目标的对齐量，在红色乘积公式汇合，右侧层叠方格标出高贡献单元。",
+          "draw": "用水平虚线分隔权重分解和贡献分析。上方从两组网络权重引向蓝绿双锥与中央增益，下方用输入和目标两套向量投影求贡献，右边以透视网格高亮逐层子空间。",
+          "revise": "下移高贡献标签，使其与分区虚线分离，引线准确落在青色格内。增大检测器、效应器公式的下标，核对奇异值增益只计入规定的对齐项。"
+        }
+      }
+    },
+    {
+      "id": "dbd3915854db",
+      "title": "Scalable Option Learning in High-Throughput Environments",
+      "authors": "Mikael Henaff, Scott Fujimoto, Michael Matthews, Michael Rabbat",
+      "rank": "Spotlight",
+      "sha256": "91b2a279d825d542bc45b126ef3a1cec8ec6e6604ea238f0d4010631ba58d7d3",
+      "sourcePdfSha256": "8ac544d4eb8719c8fc56d68f43b2a381ebe62205a6fcfc9b40ef57e75fa2649d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/dbd3915854db.png",
+      "paper": "https://proceedings.mlr.press/v306/henaff26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61547",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Rewards POLICY NETWORK Advantages",
+      "content": {
+        "zh-CN": {
+          "heading": "并行执行器与批量回报矩阵",
+          "analysis": "左侧层叠框表示多个执行器，轨迹向右发送，权重反向返回。学习端用多色网格对齐奖励、策略索引和观测，分别整理控制器与选项回报，再接两种损失。",
+          "draw": "把执行端环境、策略索引与网络画成闭环并叠放多份。右侧按批次和时间绘制矩阵，将奖励按策略拆成三张稀疏网格，连接优势、目标值、预测值及两类损失。",
+          "revise": "拉开跨区的轨迹箭头和权重回传标签，给三幅稀疏奖励矩阵留出一致行距。沿右侧弧线检查优势进入策略损失，青色预测值和目标值共同进入价值损失。"
+        }
+      }
+    },
+    {
+      "id": "486e3c204d0a",
+      "title": "Spectral-Informed Neural Networks Outperform Spectral methods in High-dimensional PDEs",
+      "authors": "Tianchi Yu, Ivan Oseledets",
+      "rank": "Spotlight",
+      "sha256": "34590ea97bf2fc21bc045a3cefa8c74aafbb35ccdfea87e9c053d1312979ae95",
+      "sourcePdfSha256": "c0d0ab9a2104b8e86b4869541731bff54b10d00ba8cebe6a929536ebb37434f5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/486e3c204d0a.png",
+      "paper": "https://proceedings.mlr.press/v306/yu26ao.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64759",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "SINN Modified MLP(a)",
+      "content": {
+        "zh-CN": {
+          "heading": "频谱网络的双层逐点乘法",
+          "analysis": "上方虚框保留原网络从时间与频率输入到频谱输出的路径，下方频率分支送往感知机和缩放器。两个黄色乘法节点由下往上连接，在右侧合成修正输出。",
+          "draw": "用嵌合的虚线边框区分原始频谱网络和新增计算。将频率输入向下分接到两个粉红模块，使辅助输出与缩放量先逐点相乘，再接入上层频谱预测，末端用蓝圆标结果。",
+          "revise": "让左侧频率分支的折线与虚框交点更清晰，给两级乘法之间的上行箭头加粗箭头尖。移开右上角模块名，检查时间输入仍只接主网络，缩放支路仍先汇入下方乘法。"
+        }
+      }
+    }
+  ]
+}

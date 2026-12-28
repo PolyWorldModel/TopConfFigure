@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 11,
+  "pages": 32,
+  "next": "data/agent/comparison/12.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "399d0d7d7a66",
+      "title": "Discrete Spatial Diffusion: Intensity-Preserving Diffusion Modeling",
+      "authors": "Javier E. Santos, Agnese Marcato, Roman Colman, Nicholas Lubbers, Yen Ting Lin",
+      "rank": "Spotlight",
+      "sha256": "0ccd0ee9ea9755359448f6cfae55776a7335f0c379c402e2633586f1cb208831",
+      "sourcePdfSha256": "ef13dcb6aab23ea082bc9fade9ce6293d0c4d8a7398935bfc9c027839fa3a22d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.01917",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/399d0d7d7a66.png",
+      "paper": "https://arxiv.org/abs/2505.01917",
+      "conference": "https://neurips.cc/virtual/2025/poster/116326",
+      "pdf": "https://arxiv.org/pdf/2505.01917#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "强度柱升降与空间跳跃对照",
+          "analysis": "上排两图分别用连续柱高和离散层数表达单点强度变化。下排把顶层涂蓝，横向列出它从紫色堆栈移向四个相邻位置的可能去向。",
+          "draw": "用统一斜投影网格承载像素强度，上排比较连续变化和逐层减少，配密度小图或转移式。下排沿用分层柱，只把一个蓝色单元分别移到四个邻格。",
+          "revise": "拉开下排四种结果的网格间距，以留白提示它们是并列去向。保持紫柱剩余层数一致，核查被柱体遮挡的蓝色单元仍可辨，避免误读为强度消失。"
+        }
+      }
+    },
+    {
+      "id": "511b838c9567",
+      "title": "Mono-InternVL: Pushing the Boundaries of Monolithic Multimodal Large Language Models with Endogenous Visual Pre-training",
+      "authors": "Gen Luo, Xue Yang, Wenhan Dou, Zhaokai Wang, Jiawen Liu, Jifeng Dai, Yu Qiao, Xizhou Zhu",
+      "rank": "Poster",
+      "sha256": "1cec80094706151a6ae42915a4fb32b0d0e5021d49d92a1ad70539e668fda9d4",
+      "sourcePdfSha256": "2eeabeb7486fbc7f8f39a5bb74309ef8836367707d1ca416a696f2d12c687abf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.08202",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/511b838c9567.png",
+      "paper": "https://arxiv.org/abs/2410.08202",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33855",
+      "pdf": "https://arxiv.org/pdf/2410.08202#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Visual Experts Mono-InternVL",
+      "content": {
+        "zh-CN": {
+          "heading": "视觉专家嵌入位置与多任务雷达",
+          "analysis": "左侧三条自下而上的路径从外接编码器、混合色模型过渡到内嵌视觉专家，黄蓝分别指示视觉编码与文本解码。右侧雷达用多组彩色轮廓对照任务分数。",
+          "draw": "先用相同的图像、文字入口与回答出口对齐三种架构，将外接模块、整体渐变和内部嵌套分别画清。以竖虚线分隔右侧任务雷达，图例列出各模型及规模。",
+          "revise": "给第二、第三张结构图保留同一组标题覆盖范围，内嵌黄色专家块与蓝色外框分出间隙。雷达数字和任务名分圈排布，减淡填色以露出灰色虚线参考轮廓。"
+        }
+      }
+    },
+    {
+      "id": "07b6bd71d15d",
+      "title": "Kermut: Composite kernel regression for protein variant effects",
+      "authors": "Peter Mørch Groth and Mads Herbert Kerrn and Lars Olsen and Jesper Salomon and Wouter Boomsma",
+      "rank": "Spotlight",
+      "sha256": "c0c57f8d8906b57b38f50c6bf29e229554c94f62d05bbad01fcf0cdf3c07934f",
+      "sourcePdfSha256": "9beba4876810143de57c3f4b9d6bca95a71393afda9de43208f65f629e36f110",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.00002",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/07b6bd71d15d.png",
+      "paper": "https://arxiv.org/abs/2407.00002",
+      "conference": "https://neurips.cc/virtual/2024/poster/93963",
+      "pdf": "https://arxiv.org/pdf/2407.00002#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "弯折序列上的黑圈位点与核值表",
+          "analysis": "左侧弯折参考序列的彩色圆点旁附小柱图。虚线右侧各示例用黑圈突出单个位点，后三列下方按同一顺序列出三项核值和横线下的综合高低。",
+          "draw": "用彩色字母圆点排成弯折链，左边陈列带局部小柱图的参考图。右侧等距复制轮廓，黑圈标出各例的差异位置，下方按列对齐分项和合计的高低标签。",
+          "revise": "把最右侧小柱图稍向下移，缩短连向黑圈的灰色引线。统一三个核值表的等号位置和横线高度，保留原有高低组合。"
+        }
+      }
+    },
+    {
+      "id": "a9927e1d85c7",
+      "title": "OneLLM: One Framework to Align All Modalities with Language",
+      "authors": "Jiaming Han, Kaixiong Gong, Yiyuan Zhang, Jiaqi Wang, Kaipeng Zhang, Dahua Lin, Yu Qiao, Peng Gao, Xiangyu Yue",
+      "rank": "Poster",
+      "sha256": "1df6653a938bb22612da5e17ed63dbf04dda02d85031915f563be24f1f07230f",
+      "sourcePdfSha256": "6a1124a3cc787fd0235e88a7c4dc630d83a07a8148117134fa4821974d19ad40",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2312.03700",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/a9927e1d85c7.png",
+      "paper": "https://arxiv.org/abs/2312.03700",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31234",
+      "pdf": "https://arxiv.org/pdf/2312.03700#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Vision LLM Image Encoder",
+      "content": {
+        "zh-CN": {
+          "heading": "模态分支合流位置与覆盖范围",
+          "analysis": "三排流程依次呈现图像单路、多模态分路和共享编码器。灰框表示编码器，橙框表示投影，下方八个图标及两个刻度说明模型覆盖模态的差别。",
+          "draw": "固定输入、编码、投影、语言模型四列，用三行对照单路、投影后合流和编码前合流。在共享投影下方加模态词元入口，底边用图标轴标示支持范围。",
+          "revise": "给顶部编码器和语言模型补足外边距，将底部八个模态图标的中心对准刻度。保留第三行模态词元指向共享投影的独立箭头，让第二行仍在投影之后合流。"
+        }
+      }
+    },
+    {
+      "id": "ade3ff520dcc",
+      "title": "Temporal Difference Flows",
+      "authors": "Jesse Farebrother, Matteo Pirotta, Andrea Tirinzoni, Remi Munos, Alessandro Lazaric, Ahmed Touati",
+      "rank": "Oral",
+      "sha256": "10ac5bfd100b040ae1a463334484b8dd119004b0f4ad4d69fbee0f6be726b56b",
+      "sourcePdfSha256": "01c65960036701c724e07701c4b47a450a2f4276eb44aac4ef6cacd5c718b44b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/ade3ff520dcc.png",
+      "paper": "https://proceedings.mlr.press/v267/farebrother25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44320",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "单峰到双峰的三种流路径",
+          "analysis": "三栏重复相同的蓝色分布等高线，左为单峰，右为双峰。前两栏的直线和虚线路径分别从不同或共享的起点出发，末栏仅在途中画出局部速度箭头。",
+          "draw": "以固定的源分布和目标双峰作三幅底图，分别叠加独立起点、耦合起点和局部速度预测。用两色虚折线表示样本路径，黑点标记取样位置，旁注各自的条件变量。",
+          "revise": "将第一栏交叠的起点符号向外错开，用细引线锁定空心点；第二栏保留实虚线共用端点，末栏的短箭头停在途中，避免误画成完整连线。"
+        }
+      }
+    },
+    {
+      "id": "6fa08a997f14",
+      "title": "Pausing Policy Learning in Non-stationary Reinforcement Learning",
+      "authors": "Hyunin Lee, Ming Jin, Javad Lavaei, Somayeh Sojoudi",
+      "rank": "Oral",
+      "sha256": "b342e019d3b5660e940d87414addbbdae88757868fb131657800f4acc63f6bb6",
+      "sourcePdfSha256": "bd27229486d4fde1d3954430a67dd24a3ef72633727b1163261230e775e4bb47",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/6fa08a997f14.png",
+      "paper": "https://proceedings.mlr.press/v235/lee24l.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35461",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "奖励反转与两种策略的概率堆叠",
+          "analysis": "左图用红蓝线段展示两个动作的奖励在起止时刻互换，省略号略去中段。右边两图用总高为一的堆叠柱表示动作概率，比较两种策略在中间阶段的差别。",
+          "draw": "画三联非平稳老虎机示意，先用两种颜色标出动作的首尾奖励，再画保守与悲观策略各四根概率柱。沿用动作颜色，在保守策略末柱旁用括号标出上段份额。",
+          "revise": "将动作标签稍移离终点线段，为后两图补齐一致的概率刻度。让括号只跨中图末柱的蓝色部分，保留两种策略相同的起止构成和不同的中间占比。"
+        }
+      }
+    },
+    {
+      "id": "4b926dd61d12",
+      "title": "MOTIVE: A Drug-Target Interaction Graph For Inductive Link Prediction",
+      "authors": "John Arevalo, Ellen Su, Anne E Carpenter, Shantanu Singh",
+      "rank": "Spotlight",
+      "sha256": "d4d74b1f30b2f9d9d07ef26acf3b42d0c81b9ba6f501bf428a84f17d68177910",
+      "sourcePdfSha256": "8a3de91b7aaa8175ed4be4ce72334a74b8f149f953b4c900ec38da5bdba39c96",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.08649",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/4b926dd61d12.png",
+      "paper": "https://arxiv.org/abs/2406.08649",
+      "conference": "https://neurips.cc/virtual/2024/poster/97758",
+      "pdf": "https://arxiv.org/pdf/2406.08649#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "train validation test",
+      "content": {
+        "zh-CN": {
+          "heading": "随机划分与冷源划分的可见子图",
+          "analysis": "两行分别展示随机拆边与按源节点留出的划分，首列给出完整关系图。后三列以灰、蓝、黄区分训练、验证和测试，实线传递消息，点线标记待预测边。",
+          "draw": "固定源节点字母与目标节点数字的两列坐标，按两种划分策略铺成两行四列。先画划分彩边全图，再按阶段仅显示可见节点及连接，以点线单列预测目标。",
+          "revise": "放大左侧边颜色图例和底部线型图例。冷源行中为暂不可见的节点保留原空位，检查验证与测试时重现的源节点，以及蓝边从点线转为实线的阶段。"
+        }
+      }
+    },
+    {
+      "id": "b6bbe4baeb57",
+      "title": "Position: Beyond Personhood: Agency, Accountability, and the Limits of Anthropomorphic Ethical Analysis",
+      "authors": "Jessica Dai",
+      "rank": "Oral",
+      "sha256": "b4a923bc56b8310c309e82c2efb8cdc98a119964965298138c8fb8b9bfe9b934",
+      "sourcePdfSha256": "407806a64da7955c2abd3abc36aa463bca84578f3d0a7b36aa847fd027c8c26a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/b6bbe4baeb57.png",
+      "paper": "https://proceedings.mlr.press/v235/dai24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35574",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Political political process correctness",
+      "content": {
+        "zh-CN": {
+          "heading": "两种能动观下的责任归属分叉",
+          "analysis": "左侧五个问题从哲学背景推进到实践追责。橙列沿机械能动观向下止于红色问号，绿列从意志能动观的否定判断分叉，分别讨论过程与具体应用。",
+          "draw": "按问题排成行，橙绿两列并置两种能动观。上段浅底列出定义和伦理依据，中段用深色横条作是非判断，底部一列留问号，另一列拆成两条各自对应的追责路径。",
+          "revise": "加深绿色卡片与白字的明暗反差，把两条分叉箭头固定到下排卡片中心。问号所在格与绿色结论行等高，保留机械能动观下追责问题尚未解答的含义。"
+        }
+      }
+    }
+  ]
+}

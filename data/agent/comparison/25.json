@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 25,
+  "pages": 32,
+  "next": "data/agent/comparison/26.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "a1641b5987ac",
+      "title": "FedARC: Anchor-Guided Residual Compensation for Data and Model Heterogeneous Federated Learning",
+      "authors": "Chentao Lu, Xuhao Ren, Dawei Xu, Chuan Zhang, Liehuang Zhu",
+      "rank": "Spotlight",
+      "sha256": "37e83b2e146f82b139d53c517c77e4167bef3b170a63b5c3b41122216a558d70",
+      "sourcePdfSha256": "55602f123ff6aec4ee1f04b2338fe8584037c498946909005f9c40a54bbe56cd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/a1641b5987ac.png",
+      "paper": "https://proceedings.mlr.press/v306/lu26aa.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61413",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四种联邦共享路径与嵌入点云",
+          "analysis": "左侧四格用黄蓝模块区分异构和同构分支，虚框标出各法共享范围。右上放大红色残差支路及紫色对齐线，右下两幅彩色点云对照特征聚集形态。",
+          "draw": "将四种异构联邦学习策略排成二乘二小图，向上堆叠各方上传的组件。右上单列锚点对齐与残差加法节点，右下按相同类别配色并排展示基线和所提方法的二维嵌入。",
+          "revise": "扩大右上角上标和残差加号，错开粉色对齐线与金色主路径。点云降低描边强度以显露重叠区域，保留两幅各自的坐标范围、准确率及同类点的颜色对应。"
+        }
+      }
+    },
+    {
+      "id": "501bcbd78475",
+      "title": "Time-FFM: Towards LM-Empowered Federated Foundation Model for Time Series Forecasting",
+      "authors": "Qingxiang Liu, Xu Liu, Chenghao Liu, Qingsong Wen, Yuxuan Liang",
+      "rank": "Poster",
+      "sha256": "44fbccde562ae83457f76a96f03aee4baff23a691df174284bbd25f035eaa02e",
+      "sourcePdfSha256": "10ff57a066ee6216addc872b3d90c4167a1d6d89be243da0606ca8764046c8c9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.14252",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/501bcbd78475.png",
+      "paper": "https://arxiv.org/abs/2405.14252",
+      "conference": "https://neurips.cc/virtual/2024/poster/95835",
+      "pdf": "https://arxiv.org/pdf/2405.14252#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Unified Model server Fine-tune",
+      "content": {
+        "zh-CN": {
+          "heading": "四栏预测范式与联邦冻结标记",
+          "analysis": "前两栏用蓝橙时序对照分域模型与统一模型，后两栏把双客户端接到顶部服务器。火焰和雪花贴在模块内，标出语言模型及适配层的训练状态。",
+          "draw": "以竖虚线隔开分域预测、跨域预测及两种联邦适配。前半重复两域输入和输出曲线，后半画服务器与成对客户端，底边集中解释样本深浅、任务形状及冻结和微调符号。",
+          "revise": "让四栏标题与顶部对齐，给最后一栏跨模态适配层增加左右内边距。区分红色参数交换线和黑色前向箭头，核对雪花只落在相应的预训练模型上。"
+        }
+      }
+    },
+    {
+      "id": "de86201df8f3",
+      "title": "FedPissa: Towards Federated Personalized Adaptation of Foundation Models via LoRA Subspace Mapping",
+      "authors": "Wenwen He, Wenke Huang, Yi Liu, Jian Liang, Xirui Li, Guansong Pang, Mang Ye",
+      "rank": "Spotlight",
+      "sha256": "8208f06b4f08d7b4f660bbacb40d9970525a7e486746dd8b6ee8ce576c6660d8",
+      "sourcePdfSha256": "ba275363831082028f57c3e20e242ebc1ec0dc2144c6315fc6c0e1ce1f558026",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/de86201df8f3.png",
+      "paper": "https://proceedings.mlr.press/v306/he26p.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63191",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Dual-LoRA Structure Knowledge",
+      "content": {
+        "zh-CN": {
+          "heading": "双路与单路LoRA的汇合方式",
+          "analysis": "横虚线以上以黄绿两组沙漏形矩阵表示本地和全局分支，叠框代表多个客户端。下半只保留一组矩阵，与灰色冻结权重汇合，右侧色框列出知识耦合及冲突。",
+          "draw": "上下对照两种个性化适配架构。上图将多客户端的双LoRA、路由器和专家混合接到求和端，下图简化为单个适配器与冻结主干，分别在空白处标出计算和知识共享难点。",
+          "revise": "减淡后排客户端的虚框和文字，保证最前方两组矩阵下标清晰。拉开上图路由器与冗余提示的距离，保留下图向左输出的箭头和冻结主干旁的雪花。"
+        }
+      }
+    },
+    {
+      "id": "0a11cc421db4",
+      "title": "Understanding the Gains from Repeated Self-Distillation",
+      "authors": "Divyansh Pareek, Simon S. Du, Sewoong Oh",
+      "rank": "Poster",
+      "sha256": "ad58dad151952bdd4f80f57ecd45eee8f20d6fb663b7370ca917d91598e5643f",
+      "sourcePdfSha256": "f43f0d897e1b0f669f397cabf3dad0b0485d2593f8f1ab03fd380dee84acd6b8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.04600",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/0a11cc421db4.png",
+      "paper": "https://arxiv.org/abs/2407.04600",
+      "conference": "https://neurips.cc/virtual/2024/poster/94147",
+      "pdf": "https://arxiv.org/pdf/2407.04600#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "k-step self-distillation",
+      "content": {
+        "zh-CN": {
+          "heading": "单步与多步自蒸馏的方块链",
+          "analysis": "上排教师与学生由一条带参数的箭头相连。下排从初始学生延伸到第k步，方块由浅黄逐级转棕，逐步参数写在箭头上方，省略号表示中间轮次。",
+          "draw": "用两条左对齐的水平链对照一次与重复自蒸馏。首排只放教师、学生和单个系数，下排列出初始状态、前两步及末步，将每步系数标在连线上，行尾对齐方法名。",
+          "revise": "缩短上排模型链与行尾说明之间的空白，可将两行说明统一放到左端。加深末格文字与深棕底的反差，保留每个系数上标的总轮数和下标的实际步号。"
+        }
+      }
+    },
+    {
+      "id": "18ae4f81e4d8",
+      "title": "Optimal algorithmic complexity of inference in quantum kernel methods",
+      "authors": "Elies Gil-Fuster, Seongwook Shin, Sofiene Jerbi, Jens Eisert, Maximilian J. Kramer",
+      "rank": "Poster",
+      "sha256": "4d8770cb5920a97181becbbb9cad5f8e342c0be5d233e6d6153dfbf053808fc6",
+      "sourcePdfSha256": "fdbbf8175a20713d74603651b57c53c21a960f03a798343059980eff05687175",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.15214",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/18ae4f81e4d8.png",
+      "paper": "https://arxiv.org/abs/2604.15214",
+      "conference": "https://neurips.cc/virtual/2026/poster/151049",
+      "pdf": "https://arxiv.org/pdf/2604.15214#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "List-and-sum All-at-once amplitude estimation",
+      "content": {
+        "zh-CN": {
+          "heading": "放大镜矩阵对照四种核估计策略",
+          "analysis": "顶边与左边的双向箭头定义两项选择。粉蓝放大镜分别表示抽样和量子振幅估计，上排逐点查看，下排整集查看，中央保留同一训练集轮廓与符号表。",
+          "draw": "在中央绘出星形与方块组成的训练集，左右各排两种观察方式。上排为每个数据点配小放大镜，下排以大镜圈住整个集合，两列换用粉蓝镜柄，外侧双向箭头标出选择维度。",
+          "revise": "减小灰色轴箭头的厚度，放大中央图例中两类估计方法的识别符号。逐格核对星形、方块的数量与相对位置，让蓝镜柄的量子标记在小图中也能辨清。"
+        }
+      }
+    },
+    {
+      "id": "61b80acd0330",
+      "title": "Simple linear attention language models balance the recall-throughput tradeoff",
+      "authors": "Simran Arora, Sabri Eyuboglu, Michael Zhang, Aman Timalsina, Silas Alberti, James Zou, Atri Rudra, Christopher Re",
+      "rank": "Spotlight",
+      "sha256": "cabbfd9239fcbb59a3974bb2ffe333bc0f94d28f7e978fcc86f3f5ad165ca152",
+      "sourcePdfSha256": "7302bcb151820272e023afed91eea36544c8093b15010293cf915562440c6508",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/61b80acd0330.png",
+      "paper": "https://proceedings.mlr.press/v235/arora24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33515",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "recall and comparison range recall",
+      "content": {
+        "zh-CN": {
+          "heading": "滑窗宽度曲线与三种注意力掩码",
+          "analysis": "左侧两图在相同窗口范围加灰色底纹，分别展示硬件耗时和关联召回。右侧三格用深蓝下三角、青色斜带及两者叠合表示注意力范围，下方勾叉对照两种能力。",
+          "draw": "以两张共享窗口宽度刻度的曲线图开场，耗时轴取对数，召回轴保留线性刻度。分隔线右边并列三张因果掩码，让组合矩阵以青色覆盖近邻带、深蓝保留远端历史。",
+          "revise": "挪开左图紧贴高值点的窗口数字，统一两处灰底区间的右边界。减细矩阵网线，逐行核对组合图近邻带宽与滑窗图相同，下方两类能力说明按行对齐。"
+        }
+      }
+    },
+    {
+      "id": "eb8c164ad495",
+      "title": "Unifying Feature and Cost Aggregation with Transformers for Semantic and Visual Correspondence",
+      "authors": "Sunghwan Hong, Seokju Cho, Seungryong Kim, Stephen Lin",
+      "rank": "Poster",
+      "sha256": "89edb36953c9660504d5af531b884c82c3bcd47901dfdf779aec0c9bd0ced635",
+      "sourcePdfSha256": "2e09ab52db355185e46cab4823b355e4cceb9cc8bbe255a79d7f12ff4ecf3fd9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.11120",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/eb8c164ad495.png",
+      "paper": "https://arxiv.org/abs/2403.11120",
+      "conference": "https://iclr.cc/virtual/2024/poster/18187",
+      "pdf": "https://arxiv.org/pdf/2403.11120#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Feature Cost Aggregation",
+      "content": {
+        "zh-CN": {
+          "heading": "三联图对比特征与代价聚合",
+          "analysis": "三栏均从上下两路图像提取特征，橙蓝小块对应两路描述子，绿色表示代价。虚框依次位于代价计算前、计算后和两路联合区域，标出聚合范围。",
+          "draw": "以源图和目标图为上下轨，横向并列特征聚合、代价聚合与联合聚合。复用同一计算节点，改变虚框所包的色块，在联合栏用弧箭头画出跨组交互。",
+          "revise": "给右栏联合框多留横向空间，用浅灰细虚线分组、黑虚线圈出整体。绕开绿色块调整弧线，核对源、目标直连支路与中间代价支路都能追到终点。"
+        }
+      }
+    },
+    {
+      "id": "38d07e9a29e0",
+      "title": "Enabling Realtime Reinforcement Learning at Scale with Staggered Asynchronous Inference",
+      "authors": "Matthew Riemer, Gopeshh Subbaraj, Glen Berseth, Irina Rish",
+      "rank": "Poster",
+      "sha256": "db04c422e7e7212f2dccd151950f1d34e79c5b593635a1669085b697f2181cef",
+      "sourcePdfSha256": "491600b6afdf7d5cac43c6a8037da0b6a1fe66dc3987deba7b1342a5b24c106c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.14355",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/38d07e9a29e0.png",
+      "paper": "https://arxiv.org/abs/2412.14355",
+      "conference": "https://iclr.cc/virtual/2025/poster/28874",
+      "pdf": "https://arxiv.org/pdf/2412.14355#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Agent Learning Environment",
+      "content": {
+        "zh-CN": {
+          "heading": "红色自环区分异步学习节奏",
+          "analysis": "左幅以学习、推理和环境串成单个红色闭环。右幅叠放多个脑部与云朵图标，为学习、推理及环境各画带时间符号的自环，表示进程各自推进。",
+          "draw": "左右各放一组机器人、学习脑图、推理云与地球。先用状态奖励、参数、动作箭头闭合顺序流程，再在异步侧分开状态通道，错位叠放进程并标注各自周期。",
+          "revise": "拉开右图脑部副本的垂直间距，降低后层轮廓对比度，同时让各周期符号清晰可见。把参数和状态文字分置推理云两侧，保留动作箭头的反向关系。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 14,
+  "pages": 19,
+  "next": "data/agent/inference/15.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "c790b1cab4aa",
+      "title": "EDiT: A Local-SGD-Based Efficient Distributed Training Method for Large Language Models",
+      "authors": "Jialiang Cheng, Ning Gao, Yun Yue, Zhiling Ye, Jiadi Jiang, Jian Sha",
+      "rank": "Poster",
+      "sha256": "4fa73144c882d1040eb44f22b4ca9d704763dbc9d9da20b11aeb4f516a4c5108",
+      "sourcePdfSha256": "9093d30c5f78460f0ab155dcc8d4d0a85a6a28443e426ac429c527ba5ec4d092",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.07210",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/c790b1cab4aa.png",
+      "paper": "https://arxiv.org/abs/2412.07210",
+      "conference": "https://iclr.cc/virtual/2025/poster/27758",
+      "pdf": "https://arxiv.org/pdf/2412.07210#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Communication Worker B Forward Pass",
+      "content": {
+        "zh-CN": {
+          "heading": "四设备分片与同步时序",
+          "analysis": "左侧四台设备按二乘二排列，实色和斜纹标记持有与释放的参数分片。右侧三条工作进程带按前向、反向和更新推进，红蓝双箭头区分同步组和分片组通信。",
+          "draw": "将四设备网格放左侧，用横蓝纵红标通信快慢。右边以工作进程B为中心对齐相邻两行，按阶段画算子框，虚框标可选操作，跨行双箭头指到具体算子。",
+          "revise": "加宽反向计算框，避免英文在词中间断行。给红色周期同步和预热同步各留标签空隙，核对蓝箭头分别落在参数汇集和梯度归约分散处，不补画第四条时序。"
+        }
+      }
+    },
+    {
+      "id": "4a69ed455bc3",
+      "title": "FIRE: Multi-fidelity Regression with Distribution-conditioned In-context Learning using Tabular Foundation Models",
+      "authors": "Rosen Ting-Ying Yu, Nicholas Sung, Faez Ahmed",
+      "rank": "Spotlight",
+      "sha256": "460d72daed47e0c9deee7858b31d708b21b89fe2cb26246f8dddcd1f567a577b",
+      "sourcePdfSha256": "ba83bf4a6eb4c1ad96e1d04b9a1cffa053d13f0f13d0fe02949a9dbc9b865237",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/4a69ed455bc3.png",
+      "paper": "https://proceedings.mlr.press/v306/yu26au.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64775",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "多保真回归的残差校正双栏",
+          "analysis": "蓝色左栏按低保真建模、高保真特征增强和残差学习分三层。红色右栏对查询重复提取均值、方差和分位数，末端加号把基础均值与绿色残差预测合并。",
+          "draw": "用两列三行表现上下文学习和推理。蓝框基础模型接三项统计量，左侧组合增强特征与残差成样本，右侧黄色查询经过相同增强后接绿色残差模型和末端求和。",
+          "revise": "给左侧第二层标题与统计量下行箭头留出间隔，增大增强特征公式的下标。确认末端加号一支来自基础均值，另一支来自残差预测，冻结标志仍附在模型框上。"
+        }
+      }
+    },
+    {
+      "id": "97fd27de5960",
+      "title": "SkillFactory: Self-Distillation for Learning Cognitive Behaviors",
+      "authors": "Zayne Sprague, Jack Lu, Manya Wadhwa, Sedrick Keh, Mengye Ren, Greg Durrett",
+      "rank": "Poster",
+      "sha256": "19abb8d274ac9c9c36bffc15a1035777b8e4c66b4f4366f5874026b6b7a50826",
+      "sourcePdfSha256": "669dc31645d8fc4ce3f7ea15bae56dd00c920444e346cae8aac644c02bb43588",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.04072",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/97fd27de5960.png",
+      "paper": "https://arxiv.org/abs/2512.04072",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006943",
+      "pdf": "https://arxiv.org/pdf/2512.04072#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Reflection Base Model SFT dataset",
+      "content": {
+        "zh-CN": {
+          "heading": "回答与反思重排成两阶段训练样本",
+          "analysis": "左列上下两轮采样由折线相连，中列用成对标签包住回答和反思，红绿背景区分两次尝试，灰条提示重试。右列沿粗箭头依次排列监督微调与强化学习。",
+          "draw": "把样本来源、重组后的示例及训练阶段分为三列。由左列两处输出分别引线到中间对应色框，示例内按尝试、答案、反思、判定排标签，右列用重试和思考图标标记技能。",
+          "revise": "放宽中列标签与示例文字的间隙，使左右起止标签逐行对齐。将左下采样标题靠近所属流程，保留两条跨栏箭头分别落入回答和反思框，避免误接灰色过渡句。"
+        }
+      }
+    },
+    {
+      "id": "56133bdcce6e",
+      "title": "Efficient stagewise pretraining via progressive subnetworks",
+      "authors": "Abhishek Panigrahi, Nikunj Saunshi, Kaifeng Lyu, Sobhan Miryoosefi, Sashank Reddi, Satyen Kale, Sanjiv Kumar",
+      "rank": "Poster",
+      "sha256": "0949c4708ec8b5e2656db0c0caa89f2fdf6134ff0914a3f548fba297de47786b",
+      "sourcePdfSha256": "3af087a316654ebdb6f7344ed27a2ac694aca640b98dc0bb021ed5c3d39752ed",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.05913",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/56133bdcce6e.png",
+      "paper": "https://arxiv.org/abs/2402.05913",
+      "conference": "https://iclr.cc/virtual/2025/poster/29274",
+      "pdf": "https://arxiv.org/pdf/2402.05913#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两批次沿四层网络逐段减少跳层",
+          "analysis": "三列都自下向上堆放四个浅蓝层块，两路批次从底部进入。前两列折线路径在不同高度绕开层块，末列变成两路直连，底下注明每阶段略过的层数。",
+          "draw": "固定四层网络的尺寸和纵向位置，横排三个预训练阶段。左右输入分别对应两个批次，以绕行线表示各自跳过的层，按每步跳两层、跳一层、全层经过的次序展示。",
+          "revise": "加大层块之间的垂直间距，把各批次绕行拐角移到块外。第一列左路从第一层跨到第四层，右路分两次绕行，末列保持每对相邻层都有双箭头。"
+        }
+      }
+    },
+    {
+      "id": "58687fc1158d",
+      "title": "SpeechOp: Inference-Time Task Composition for Generative Speech Processing",
+      "authors": "Justin Lovelace and Rithesh Kumar and Jiaqi Su and Ke Chen and Kilian Q Weinberger and Zeyu Jin",
+      "rank": "Poster",
+      "sha256": "bd46eb9b59bfeb5156a0a177f961c27468c003e5583e9ff3f2e11b8c1b5fd057",
+      "sourcePdfSha256": "4e024d252d6a4a62177eace0adbaf2229ddc7c2586c8049dcc533cba98ab8a0f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.14298",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/58687fc1158d.png",
+      "paper": "https://arxiv.org/abs/2509.14298",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008326",
+      "pdf": "https://arxiv.org/pdf/2509.14298#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "square",
+      "featured": false,
+      "keywords": "SpeechOp Transcript Voice Sample",
+      "content": {
+        "zh-CN": {
+          "heading": "三层波形图拆解语音任务组合",
+          "analysis": "顶层六列输入输出共用一条横贯全宽的模型条，中层用加号连接成对条件展示三种组合。底部带噪波形分叉，一路经转写后与原语音共同进入模型。",
+          "draw": "按训练、组合推理、隐式组合分成三层。用虚框装文本和输入波形、实框放输出，分离任务上下排双波形。底层以浅蓝底突出转写器及原音旁路的汇合。",
+          "revise": "适当加高顶层分离任务的输出区，让前景与背景标签紧随各自波形。底层将竖排模型框加宽为横排，保留转写和带噪语音的两条独立输入线。"
+        }
+      }
+    },
+    {
+      "id": "5c546c96ddc3",
+      "title": "Stopping Computation for Converged Tokens in Masked Diffusion-LM Decoding",
+      "authors": "Daisuke Oba and Danushka Bollegala and Masahiro Kaneko and Naoaki Okazaki",
+      "rank": "Poster",
+      "sha256": "320a6f332a25222ec0a3318f7d8a398d94d1452e9d464796c4d9c9877ca38aa7",
+      "sourcePdfSha256": "e8ae715c1591e7290aa0cfa2579a3ffc06c750acd6e7c9e6864e0e38e27f0184",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.06412",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/5c546c96ddc3.png",
+      "paper": "https://arxiv.org/abs/2602.06412",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009632",
+      "pdf": "https://arxiv.org/pdf/2602.06412#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "masked prompt decoded",
+      "content": {
+        "zh-CN": {
+          "heading": "锁标与断箭头展示解码复用",
+          "analysis": "中央时间轴向下，左右两套词元网格从相同提示位置开始。基线每列连续计算，右图在橙色锁标后转为浅色缓存格并停止下行箭头，标明已复用的计算。",
+          "draw": "对齐两幅六行采样网格，用白框、蓝格和浅青虚框区分掩码、解码、缓存复用。仅在锁定发生时加锁标，后续行保留占位，图例注明其键值仍可被关注。",
+          "revise": "把红色缓存脚注收进图例下的独立说明行，略加深浅青格边缘以区别空白掩码。逐列核查锁标落在末次计算格，后续复用格上方不再有计算箭头。"
+        }
+      }
+    },
+    {
+      "id": "cb930d635aa4",
+      "title": "Prediction-Only Distillation in Linear and Logistic Regression",
+      "authors": "Hien Dang, Pratik Patil, Alessandro Rinaldo",
+      "rank": "Poster",
+      "sha256": "af5c6d55f0a48ad0c99b9389fa1668c45e676892b45ec30e354a559035c82e38",
+      "sourcePdfSha256": "eb569b46f0038551b559486afe3da81da6fc34ac32b8950317e285090cd8974b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.15450",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/cb930d635aa4.png",
+      "paper": "https://arxiv.org/abs/2607.15450",
+      "conference": "https://neurips.cc/virtual/2026/poster/149713",
+      "pdf": "https://arxiv.org/pdf/2607.15450#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Teacher Pseudo-label data Pure-distilled (PD)",
+      "content": {
+        "zh-CN": {
+          "heading": "双行箭头区分伪标签和预测混合",
+          "analysis": "上排从不可用的训练集连到蓝色教师，下排绿色新样本接收教师预测后用于训练浅蓝学生。右上橄榄色框写出混合公式，右下校准集通过虚线提供权重。",
+          "draw": "把教师训练放在左上，伪标签生成与纯蒸馏学生训练排在下方。训练步骤用实线，其余传递用虚线，在汇入混合学生的两路预测旁分别写出互补系数。",
+          "revise": "抬高混合公式，为底部两支虚线箭头留出缓冲区。把校准数据的权重符号和学生贡献系数分开排，核查教师预测与纯蒸馏预测对应的系数未互换。"
+        }
+      }
+    },
+    {
+      "id": "dafdfd5cc83c",
+      "title": "Unsupervised Pretraining for Fact Verification by Language Model Distillation",
+      "authors": "Adrián Bazaga and Pietro Liò and Gos Micklem",
+      "rank": "Poster",
+      "sha256": "cf46162fc531a9ad2755313aeb252406db1efdb54688fc7c9a93b38a23b081e6",
+      "sourcePdfSha256": "7fd77319838aabbbf00887a772edf3237afbcc777c9e535be4f3229377e8433a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2309.16540",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/dafdfd5cc83c.png",
+      "paper": "https://arxiv.org/abs/2309.16540",
+      "conference": "https://iclr.cc/virtual/2024/poster/19573",
+      "pdf": "https://arxiv.org/pdf/2309.16540#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Claim Frozen Language",
+      "content": {
+        "zh-CN": {
+          "heading": "正负证据分流与三项蒸馏损失",
+          "analysis": "宽幅预训练区从声明和知识库两路提取特征，绿色正证据与红色负样本分开接入底部三项损失。右侧窄栏以锁标注明冻结模块，沿证据筛选得到判定。",
+          "draw": "用竖虚线划开自监督预训练与可选微调。左侧画知识图、负样本池和共享评分条，把嵌入与分数分别引向损失框。右侧以两条高分证据演示预测头输入。",
+          "revise": "将左侧红色扰动回路沿空白通道外移，交叉点用跨线桥区分。拉开正负证据下方的嵌入、分数括号，逐项追踪三类损失所接收的信号。"
+        }
+      }
+    }
+  ]
+}

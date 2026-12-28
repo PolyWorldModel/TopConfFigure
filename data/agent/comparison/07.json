@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 7,
+  "pages": 32,
+  "next": "data/agent/comparison/08.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "dbbbfc59c477",
+      "title": "FLASK: Fine-grained Language Model Evaluation based on Alignment Skill Sets",
+      "authors": "Seonghyeon Ye, Doyoung Kim, Sungdong Kim, Hyeonbin Hwang, Seungone Kim, Yongrae Jo, James Thorne, Juho Kim, Minjoon Seo",
+      "rank": "Spotlight",
+      "sha256": "82350d54f1cefd097aa47503e86d03080234b009b728079f9524fff6060dfb74",
+      "sourcePdfSha256": "03db0c6a08df376198b2eff8f6129cfa47f331d225eb7c7bda82e88402d35612",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2307.10928",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/dbbbfc59c477.png",
+      "paper": "https://arxiv.org/abs/2307.10928",
+      "conference": "https://iclr.cc/virtual/2024/poster/19170",
+      "pdf": "https://arxiv.org/pdf/2307.10928#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Evaluation Instance-specific Score Rubric Evaluator",
+      "content": {
+        "zh-CN": {
+          "heading": "单一总分与分技能评分分支",
+          "analysis": "左边短流程把回答压成一个分数。中部标注器展开领域、技能和难度，再从技能派生两种评分准则，红字突出问题差别。右侧输出逐项分数和小雷达图。",
+          "draw": "以同一个物理问题贯穿全图。左侧窄栏画整体打分，右侧宽区分为标注和评估两段，把通用技能准则与实例准则并列对读，评估器下依次放分项得分和雷达图。",
+          "revise": "将两列红字示例按相同基线折行，留出准则标题与分叉箭头的间隙。放大右端雷达刻度，维持左图单分和右图分技能输出的区别，勿把两套准则连成前后步骤。"
+        }
+      }
+    },
+    {
+      "id": "799c395a06a8",
+      "title": "From Coarse to Fine: Enable Comprehensive Graph Self-supervised Learning with Multi-granular Semantic Ensemble",
+      "authors": "Qianlong Wen, Mingxuan Ju, Zhongyu Ouyang, Chuxu Zhang, Yanfang Ye",
+      "rank": "Oral",
+      "sha256": "376a6a736ff0090bf6afeaed470785dcadc736bac1d6242be7bdf39c1375e720",
+      "sourcePdfSha256": "c5367c5324845a50c5047a987b5c739d949214b5c7c4029417ce854baab1b1c0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/799c395a06a8.png",
+      "paper": "https://proceedings.mlr.press/v235/wen24e.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35541",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Coarse Granularity Fine Granularity COOH",
+      "content": {
+        "zh-CN": {
+          "heading": "氨基酸骨架与侧链的粗细粒度",
+          "analysis": "左右圆角框以相同位置重复四种氨基酸示意。左框加粗共用骨架，右框反转明暗强调局部侧链，横虚线与勾叉进一步划分细粒度下的两组样例。",
+          "draw": "复制一套两行两列的分子简图，保持四种名称与结构一一对应。粗粒度框将共有连接画黑、外围画灰，细粒度框交换强调范围，在两行之间插入分组虚线。",
+          "revise": "将右框中央的勾叉稍向空白处移动，避开丝氨酸上方的羟基标注。增强灰色键线的印刷可见性，保留粗细两框中各自激活的黑色子图及原有分组。"
+        }
+      }
+    },
+    {
+      "id": "29ac45fd7c29",
+      "title": "MacTok: Robust Continuous Tokenization for Image Generation",
+      "authors": "Hengyu Zeng, Xin Gao, Guanghao Li, Yuxiang Yan, Jiaoyang Ruan, Junpeng Ma, Haoyu Albert Wang, Jian Pu",
+      "rank": "Highlight",
+      "sha256": "dc781b7dc88bcce6fb69914a31d8236353e9670d1208458df167c6af89652f35",
+      "sourcePdfSha256": "364f81d3cef51bdec3b7cf8423b3bc4726a74b1769032daf4db88b7712e2d9ac",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.29634",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/29ac45fd7c29.png",
+      "paper": "https://arxiv.org/abs/2603.29634",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/36668",
+      "pdf": "https://arxiv.org/pdf/2603.29634#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Collapsed Uncollapsed Latent token",
+      "content": {
+        "zh-CN": {
+          "heading": "三种遮蔽位置与潜空间点云",
+          "analysis": "三行复用编码器与解码器，灰块在不同位置表示被遮蔽的词元。右侧上括号合并前两行，对应紧密重叠的点云，下括号单列图像遮蔽对应的多色分支。",
+          "draw": "纵排无掩码、潜词元掩码和图像掩码三套 KL-VAE。把词元画成贴近模块两侧的色块列，损失名分列箭头上下，用大括号将三种设置映射到右侧两幅潜空间散点。",
+          "revise": "拉开右侧灰色括号与散点边界，避免少量离群点被当作括号装饰。按下方图例逐行核对灰块替换的是哪类词元，保持顶部两行共享同一塌缩示例。"
+        }
+      }
+    },
+    {
+      "id": "4f93239c790a",
+      "title": "DA-VPT: Semantic-Guided Visual Prompt Tuning for Vision Transformers",
+      "authors": "Li Ren, Chen Chen, Liqiang Wang, Kien Hua",
+      "rank": "Poster",
+      "sha256": "095fb07ca7c049823655865dd9c9c615393d318caeb06af71c73eca074070572",
+      "sourcePdfSha256": "6ecd56867d21cfd5711414e8561fb4ccf05e042ca77d015ce9230cfeb418257e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.23694",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/4f93239c790a.png",
+      "paper": "https://arxiv.org/abs/2505.23694",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33078",
+      "pdf": "https://arxiv.org/pdf/2505.23694#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Prompt VPT-Deep Tunable",
+      "content": {
+        "zh-CN": {
+          "heading": "提示微调双塔与词元拉推关系",
+          "analysis": "左右两塔均以蓝色雪花标记冻结层、橙色火焰标记可调模块。顶端球面用圆点、星形、方块区分词元，右塔增加红绿方向箭头，与上方两项附加损失对应。",
+          "draw": "用中间虚线隔开两种视觉提示微调方法，底部按行对齐分类词元、提示和图像词元。上方保留同构的两层主干和分类头，在右侧球面内另画拉近与推远关系。",
+          "revise": "扩大右侧球面星形和邻近圆点之间的空隙，给短箭头留出清楚的起止位置。保持绿色指拉近、红色指推远，逐个匹配损失式里的符号对与顶端图例。"
+        }
+      }
+    },
+    {
+      "id": "0fecee79d843",
+      "title": "MGD$^3$ : Mode-Guided Dataset Distillation using Diffusion Models",
+      "authors": "Jeffrey A Chan Santiago, Praveen Tirupattur, Gaurav Kumar Nayak, Gaowen Liu, Mubarak Shah",
+      "rank": "Oral",
+      "sha256": "dca79f9daef0e395a0be9f2213f3a756d7c7086339d66f37541612cffd4f0409",
+      "sourcePdfSha256": "599c613e44c9be4c204d8f7f2d09415e54c13003aed4cb7f48c8723751bbc9d2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/0fecee79d843.png",
+      "paper": "https://proceedings.mlr.press/v267/santiago25a.html",
+      "conference": "https://icml.cc/virtual/2025/oral/47231",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Dataset Original Dataset Distilled Dataset",
+      "content": {
+        "zh-CN": {
+          "heading": "数据集蒸馏的匹配与生成两路",
+          "analysis": "上排蓝色原始集和黄色蒸馏集从两端经网络汇向匹配损失，红色点线反向回传。下排用两个浅色框将学习数据分布与合成数据集排成连续步骤。",
+          "draw": "以水平线分隔两类蒸馏路线。上层把匹配损失放在正中，黑箭头相向输入，红色点箭头只向小数据集一侧返回。下层让生成模型分别出现在学习框末端和合成框开端。",
+          "revise": "在上排黑色输入箭头与红色回传箭头之间加大行距，将红线图例移至标题右侧。保持上下两处原始集与蒸馏集的颜色一致，检查下排只有从左向右的生成链。"
+        }
+      }
+    },
+    {
+      "id": "9a5d073a88d0",
+      "title": "CSBrain: A Cross-scale Spatiotemporal Brain Foundation Model for EEG Decoding",
+      "authors": "Yuchen Zhou, Jiamin Wu, Zichen Ren, Zhouheng Yao, Weiheng Lu, Kunyu Peng, Qihao Zheng, Chunfeng Song, Wanli Ouyang, Chao Gou",
+      "rank": "Spotlight",
+      "sha256": "b302e0f6cdbf39ef384aedab16735826e474a121c602559f0d4a2de9ff17e634",
+      "sourcePdfSha256": "a49ca4075ddf19fcb5b0f2cb6755be33e478b68a673e1802079d203193a432df",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.23075",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/9a5d073a88d0.png",
+      "paper": "https://arxiv.org/abs/2506.23075",
+      "conference": "https://neurips.cc/virtual/2025/poster/117249",
+      "pdf": "https://arxiv.org/pdf/2506.23075#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "脑电跨尺度稀疏连线与任务雷达",
+          "analysis": "左上从五道脑电波形引出密集辐射连线，左下改用蓝色时间窗与绿色脑区标记，映射到稀疏网格。右侧十一轴雷达以蓝色外轮廓突出所提方法。",
+          "draw": "按上下两行对照相同导联的分词和注意力模式。保留上排中心辐射结构，下排用横蓝、纵绿高亮位置和弧线区分跨窗、跨区关系，右侧放共享方法图例的多任务雷达。",
+          "revise": "放大雷达内部浅色数字和底部虚线图例，将过密的弧线标签错开放置。检查脑电各行导联顺序一致，蓝色跨窗曲线仍落在同一导联，绿色跨区曲线保留原连接位置。"
+        }
+      }
+    },
+    {
+      "id": "d0e3b5c48f93",
+      "title": "Dexterous Grasp Transformer",
+      "authors": "Guo-Hao Xu, Yi-Lin Wei, Dian Zheng, Xiao-Ming Wu and Wei-Shi Zheng",
+      "rank": "Poster",
+      "sha256": "f437a9ca2233d564141c3a03b7ba42f50129826a07a3538f382b686d57d7aea4",
+      "sourcePdfSha256": "d8a5576c01ba404176469d3d639346b73d6607a406eb5ac0840f9f2a352d1579",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.18135",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/d0e3b5c48f93.png",
+      "paper": "https://arxiv.org/abs/2404.18135",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31413",
+      "pdf": "https://arxiv.org/pdf/2404.18135#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Object Transformer Decoder",
+      "content": {
+        "zh-CN": {
+          "heading": "从重复采样到多查询抓握姿态",
+          "analysis": "三条浅色横带共用杯子点云。上行分隔生成模型训练和多次采样推理，中行沿单一特征预测一次抓握，下行以彩色星形查询配对多个特征，输出不同朝向的手。",
+          "draw": "取同一杯子视角画三种抓握框架。生成路线在推理端画采样叠页和重叠手姿，普通判别路线画单特征方块，底行将一排星形查询送入解码器并从上沿取出对应的多色特征。",
+          "revise": "拉开底行解码器上下两排虚框，按颜色对齐星形查询与特征方块。右端多姿态手形可用半透明轮廓分层，保留上排姿态接近与下排方向分散的视觉差别。"
+        }
+      }
+    },
+    {
+      "id": "641f9b9b89c2",
+      "title": "Machine Learning meets Algebraic Combinatorics: A Suite of Datasets Capturing Research-level Conjecturing Ability in Pure Mathematics",
+      "authors": "Herman Chau, Helen Jenne, Davis Brown, Jesse He, Mark Raugas, Sara C. Billey, Henry Kvinge",
+      "rank": "Oral",
+      "sha256": "68161ceb57ccd2b104be9c0540f44fe8b19a46016148082c889423fdaccb64ee",
+      "sourcePdfSha256": "c738c9c741eb5e1cc5be5c9fa67f3375eb886719867f5846d53ba5e371ce8c5e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/641f9b9b89c2.png",
+      "paper": "https://proceedings.mlr.press/v267/chau25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43763",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "同一分拆的三幅杨表格图",
+          "analysis": "从左到右依次是空杨图、标准杨表和半标准杨表。三幅均按三、二、二格左对齐排列，右图首行和末行的重复数字凸显填法差异。",
+          "draw": "用等大的正方格并排画出分拆（三、二、二）的三种表示。左图留空，中图填入一至七，右图保留成对的二和六，数字均置于格心。",
+          "revise": "将三组顶边校准到同一水平线，内外框统一笔宽，交点避免复描。逐格核对右图首行一二二和底行六六，保持右下缺格轮廓。"
+        }
+      }
+    }
+  ]
+}

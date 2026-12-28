@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 27,
+  "pages": 32,
+  "next": "data/agent/comparison/28.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "e504bba0d9eb",
+      "title": "SMI: Statistical Membership Inference for Reliable Unlearned Model Auditing",
+      "authors": "Jialong Sun, Zeming Wei, Jiaxuan Zou, Jiacheng Gong, Jie Fu, Chengyang Dong, Heng Xu, Jialong Li, Bo Liu",
+      "rank": "Poster",
+      "sha256": "ea058c2a11d647f0f9d1254a0a7ce197085c10c948118ff6e7cbcbc192a1931d",
+      "sourcePdfSha256": "4e5aa3b58cf7d3dee625a85d62a823c9fd98b6871202d7717298e4ab3de5596f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.01150",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/e504bba0d9eb.png",
+      "paper": "https://arxiv.org/abs/2602.01150",
+      "conference": "https://neurips.cc/virtual/2026/poster/153407",
+      "pdf": "https://arxiv.org/pdf/2602.01150#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Model Score Member",
+      "content": {
+        "zh-CN": {
+          "heading": "两类成员判定与三类遗忘审计",
+          "analysis": "左右两框分别容纳两行与三行样本，蓝、橙、紫贯穿样本图标、概率分布和散点。右下紫色遗忘样本也连到非成员标签，红问号突出审计判断的歧义。",
+          "draw": "以左右双栏解释成员判定与遗忘审计的差异。每行串接样本、模型、分布及评分点云，右栏增设紫色遗忘样本行，保持其与橙色行输出同名，并在末端放问号。",
+          "revise": "缩短顶部图例项之间的空隙，为右栏非成员标签留足单行宽度。把紫色与橙色重叠分布的轮廓画清，红问号靠近第三行输出箭头，避免看似新的判定类别。"
+        }
+      }
+    },
+    {
+      "id": "0280eda9f005",
+      "title": "Soft Reasoning: Navigating Solution Spaces in Large Language Models through Controlled Embedding Exploration",
+      "authors": "Qinglin Zhu, Runcong Zhao, Hanqi Yan, Yulan He, Yudong Chen, Lin Gui",
+      "rank": "Spotlight",
+      "sha256": "59d06e51d8597056513f7141634a3334e37ab791e8925ba311112f024aeda943",
+      "sourcePdfSha256": "6aa384b443deb3c38a375f03997bc4901476103ba1e7ed1345049b4dbfcaa83b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/0280eda9f005.png",
+      "paper": "https://proceedings.mlr.press/v267/zhu25ae.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46470",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "converge Darrell Allen",
+      "content": {
+        "zh-CN": {
+          "heading": "温度采样与嵌入扰动的词元分布",
+          "analysis": "左侧问题经模型得到首词元分布，右上用实柱与虚轮廓表示温度调节后的排序，右下错叠多组扰动分布。只有下排采样结果回连贝叶斯优化模块。",
+          "draw": "从同一问题和首词元柱图分出两路。上路用虚线柱帽展示调温前后的相对次序，下路按不同高斯嵌入分层画候选分布，各接迭代解码，并从下路引回扰动更新箭头。",
+          "revise": "将下方三层透明柱图改为共享词元顺序的窄幅小图，分别标出扰动下标，避免文字和柱身互相遮盖。保留上路候选排序以及仅下路具有的优化回环。"
+        }
+      }
+    },
+    {
+      "id": "79463107c896",
+      "title": "Exponential Dynamic Energy Network for High Capacity Sequence Memory",
+      "authors": "Arjun Karuvally, Pichsinee Lertsaroj, Terrence J. Sejnowski, Hava T. Siegelmann",
+      "rank": "Poster",
+      "sha256": "1faa3e7ef487028fc7514a5ad0e1113dd8cbd960fdb4fd38ae94b5978862ca68",
+      "sourcePdfSha256": "1ef6363d1f07a61d440683ace3d7aeb82070a3767844dd7eb5772e5de54211ca",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.24965",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/79463107c896.png",
+      "paper": "https://arxiv.org/abs/2510.24965",
+      "conference": "https://neurips.cc/virtual/2025/poster/118920",
+      "pdf": "https://arxiv.org/pdf/2510.24965#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Static Energy Network Dynamic",
+      "content": {
+        "zh-CN": {
+          "heading": "静态单次回忆与动态能谷迁移",
+          "analysis": "左上快慢神经元之间的弧箭头交代网络结构。右上蓝色状态球落进固定能谷，下排用连续四帧展示谷底变化和状态转移，谷下的数字图块与人物回忆顺序对应。",
+          "draw": "把快慢神经群结构放在左上，另用人头像和思维泡引出两种记忆过程。静态过程画两帧双谷势能，动态过程画四帧变形能谷，以蓝球残影和帧间箭头串出回忆次序。",
+          "revise": "对齐各帧下方的记忆图块，统一蓝球实心终点和淡色残影的明度顺序。让第二帧灰色旧谷线明显弱于黑色新谷线，保留上排停驻与下排迁移的差异。"
+        }
+      }
+    },
+    {
+      "id": "e80bd6b7c184",
+      "title": "Taming Knowledge Conflicts in Language Models",
+      "authors": "Gaotang Li, Yuzhong Chen, Hanghang Tong",
+      "rank": "Spotlight",
+      "sha256": "0f21a790296af1e3dd8af41adf4679659118573fe8a725b96afd56c9b4b68241",
+      "sourcePdfSha256": "35cc3a7095c81e0c32f1be73e10053a97b7db2a426c7fea257a30e4206e5ffe3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/e80bd6b7c184.png",
+      "paper": "https://proceedings.mlr.press/v267/li25c.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46677",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Memory Head Context",
+      "content": {
+        "zh-CN": {
+          "heading": "记忆与上下文双流叠加对照",
+          "analysis": "两个浅灰面板都包含上下两个注意力头。左栏各头只输出一种颜色，右栏在每个头内并置浅绿与浅蓝，出口也保留两色，直观区分专属与叠加编码。",
+          "draw": "画两个并排的变换器层，统一四个注意力头的尺寸和双色输入。左边用单色填充和单箭头输出，右边分色填充并保留双输出，底部标明两种信息来源。",
+          "revise": "将右栏双色分界线固定在头框的中线，压低填色饱和度以突出文字。核对每个输入端绿上蓝下，左侧单输出颜色与底部记忆或上下文图例相符。"
+        }
+      }
+    },
+    {
+      "id": "e4ae9fb9322a",
+      "title": "Few-Shot Knowledge Distillation of LLMs With Counterfactual Explanations",
+      "authors": "Faisal Hamman, Pasan Dissanayake, Yanjun Fu, Sanghamitra Dutta",
+      "rank": "Poster",
+      "sha256": "3cc265c24695fa287be45f735df94fc12001d52691de154d91b9ea890329db5f",
+      "sourcePdfSha256": "795b0d5e7a0ef8b0b55d2a289fa4271022dbb7f6535f3d7d0241fec8ea43b2fc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.21631",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/e4ae9fb9322a.png",
+      "paper": "https://arxiv.org/abs/2510.21631",
+      "conference": "https://neurips.cc/virtual/2025/poster/119420",
+      "pdf": "https://arxiv.org/pdf/2510.21631#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "反事实配对如何约束学生边界",
+          "analysis": "首格以完整红蓝点云衬出教师边界，中间两格淡化未选样本，紫色虚线展示不同少样本边界。末格用点线连接原点与异类叉号，突出新增的边界约束。",
+          "draw": "固定四格中的点坐标与教师曲线。依次展示全量数据、两组少样本及带反事实配对的一组，用醒目实点表示已选项、叉号表示配对项，虚线勾出学生边界。",
+          "revise": "增强后三格中浅色教师曲线的可见度，让其仍弱于学生虚线。把配对点线压到叉号下层，末格上下增加留白以容纳边界端点，逐对核实两端类别颜色。"
+        }
+      }
+    },
+    {
+      "id": "f36db0dbf6eb",
+      "title": "Graph Neural Networks Gone Hogwild",
+      "authors": "Olga Solodova, Nick Richardson, Deniz Oktay, Ryan P. Adams",
+      "rank": "Poster",
+      "sha256": "430dbfbc68c4fabd47b1c31f7d3d66d32285815a60494a592f1f7f5ce46738ee",
+      "sourcePdfSha256": "cdefc43f88ee5b98849bdf8568466da91f0be2a4c13d8afcd3e424f0aded4225",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.00494",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/f36db0dbf6eb.png",
+      "paper": "https://arxiv.org/abs/2407.00494",
+      "conference": "https://iclr.cc/virtual/2025/poster/29350",
+      "pdf": "https://arxiv.org/pdf/2407.00494#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "节点异步更新路径与输出直方图",
+          "analysis": "左上给出四个节点的链图，下方用两张时间展开图对照同步与异步更新。红箭与淡灰边标出依赖变化，右侧四幅直方图呈现多次异步运行的节点输出。",
+          "draw": "先画带二元特征的线性图，再将消息传递沿时间向右展开。同步图各层竖直对齐，异步图按实际更新时刻错位，以红线突出变动依赖，旁列各节点频数分布。",
+          "revise": "将异步计算图中被替代的灰边压到红箭下，避免交点盖住方向。给右侧四张直方图增加标题间距，逐一确认节点名称与分布对应，保留各自分箱。"
+        }
+      }
+    },
+    {
+      "id": "547015022575",
+      "title": "HOPE for a Robust Parameterization of Long-memory State Space Models",
+      "authors": "Annan Yu, Michael W. Mahoney, N. Benjamin Erichson",
+      "rank": "Poster",
+      "sha256": "855d02882440f51c40bbfe82672dc95b9bac5e5f226b533b65c6b8ea3081d7fc",
+      "sourcePdfSha256": "cfc9f46e2e57accb2fc31612f250f4d7f8f799de61f03d107adc601f51181d80",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.13975",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/547015022575.png",
+      "paper": "https://arxiv.org/abs/2405.13975",
+      "conference": "https://iclr.cc/virtual/2025/poster/29646",
+      "pdf": "https://arxiv.org/pdf/2405.13975#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Hankel Operator HOPE-SSM System",
+      "content": {
+        "zh-CN": {
+          "heading": "线性时不变层的两种参数化",
+          "analysis": "上下两条编码到解码的网络结构相同，蓝色与红色层分别引向连续系统和汉克尔算子。中间灰框列出离散系统，双向连接展示表示之间的转换关系。",
+          "draw": "上下复用状态空间模型骨架，逐层对齐线性块、非线性和输出。中排放连续系统、离散系统与汉克尔算子，用虚引线标参数来源，用有向实线标不同转换。",
+          "revise": "将系统辨识文字移离通向下方红块的斜虚线，为两个反向箭头各留一行说明。核对离散矩阵的上横线、层号及脉冲响应与系统辨识的相反方向。"
+        }
+      }
+    },
+    {
+      "id": "e8882bda56db",
+      "title": "Why High-rank Neural Networks Generalize?: An Algebraic Framework with RKHSs",
+      "authors": "Yuka Hashimoto, Sho Sonoda, Isao Ishikawa, Masahiro Ikeda",
+      "rank": "Poster",
+      "sha256": "06deb2130cf4dd5e1572ea0e4272a28dd04c238b0a2a5157e346fa4f3b761745",
+      "sourcePdfSha256": "553ad2c381af19c2cabb9341c3cf27107ad445e976cf13d17fc56e10dc21cf1f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.21895",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/e8882bda56db.png",
+      "paper": "https://arxiv.org/abs/2509.21895",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007500",
+      "pdf": "https://arxiv.org/pdf/2509.21895#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两种算子界的函数空间选择",
+          "analysis": "上下行依次给出激活函数条件、所用空间和共同的算子工具。中央椭圆标出索博列夫空间与平方可积空间的包含关系，右侧蓝橙框对照适用性和求值难度。",
+          "draw": "采用双行推导对照，左列加粗不同的激活函数假设，中列区分两种再生核希尔伯特空间的构造，接相同的算子与再生性质，末列用双色框收纳各自适用条件。",
+          "revise": "增加两行中间的留白，把包含关系椭圆居中放在空间列下方。统一右侧结论框宽度与项目符号缩进，核实平方可积空间的上标和包含符号朝向。"
+        }
+      }
+    }
+  ]
+}

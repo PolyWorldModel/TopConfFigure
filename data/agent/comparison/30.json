@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 30,
+  "pages": 32,
+  "next": "data/agent/comparison/31.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "e833639956a5",
+      "title": "Quantum-PEFT: Ultra parameter-efficient fine-tuning",
+      "authors": "Toshiaki Koike-Akino, Francesco Tonin, Yongtao Wu, Frank Zhengqing Wu, Leyla Naz Candogan, Volkan Cevher",
+      "rank": "Poster",
+      "sha256": "2750892068ef7f9e47cb6e1adf7437f52cee20272889833bcac97aa704b06ba8",
+      "sourcePdfSha256": "20fa91edab4f3558a49a057692d385b32127ce113753c381c09a09feed18f8bb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.05431",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/e833639956a5.png",
+      "paper": "https://arxiv.org/abs/2503.05431",
+      "conference": "https://iclr.cc/virtual/2025/poster/28975",
+      "pdf": "https://arxiv.org/pdf/2503.05431#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "orthogonal node diagonal",
+      "content": {
+        "zh-CN": {
+          "heading": "三种微调方法的冻结主路与旁路",
+          "analysis": "三幅图都让带雪花的紫色权重沿左路直通。绿色可训练块从两级低秩矩阵变为三级分解，最右图则把绿色节点外置，以蓝箭指向橙色分解块。",
+          "draw": "以同一冻结权重主干为参照并排画三种微调旁路。先画一收一放的矩阵梯形，再插入对角矩形，第三列从右边引入两组正交节点和中间的对角节点。",
+          "revise": "把三列权重块及末端箭头分别排齐，给第三列蓝箭标签单独留宽。保持上下绿色节点指向两只梯形，中间细条指向对角块，转置符号置于右上。"
+        }
+      }
+    },
+    {
+      "id": "e0195d16df06",
+      "title": "Strassen Attention, Split VC Dimension and Compositionality in Transformers",
+      "authors": "Alexander Kozachinskiy, Felipe Urrutia, Hector Jimenez, Tomasz Steifer, Germán Pizarro, Matías Fuentes, Francisco Meza, Cristian B. Calderon, Cristóbal Rojas",
+      "rank": "Poster",
+      "sha256": "0333cc26042347ad3c05e84969a7a78dc575c26cc78093078d84955a3960ae7a",
+      "sourcePdfSha256": "2e8005a34afc7566e7b1a2952895686d439898c9d8823583dd61634e3b853441",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2501.19215",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/e0195d16df06.png",
+      "paper": "https://arxiv.org/abs/2501.19215",
+      "conference": "https://neurips.cc/virtual/2025/poster/119315",
+      "pdf": "https://arxiv.org/pdf/2501.19215#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "nodes Strassen Attention",
+      "content": {
+        "zh-CN": {
+          "heading": "四类注意力算子与单层残差图",
+          "analysis": "左侧四宫格用矩形和立体张量表示不同阶的注意力运算，右上汇总圆形算子符号。右下从橙色标题的方案引出放大连线，交代它在单层残差结构中的位置。",
+          "draw": "把标准、三阶、三角与Strassen注意力排成宽窄两列，标出矩阵维度及索引，以虚框圈归一化或指数步骤。右边另画算子表和含两条残差旁路的纵向网络。",
+          "revise": "拉宽下排三路输入交叉处，为指数框外的X、Z、Y留独立标签槽。加深算子圆圈中的点、十字和除号，逐一对照右上图例，避免加权和与普通加法混淆。"
+        }
+      }
+    },
+    {
+      "id": "d3a29a234f0c",
+      "title": "Samba: Simple Hybrid State Space Models for Efficient Unlimited Context Language Modeling",
+      "authors": "Liliang Ren, Yang Liu, Yadong Lu, Yelong Shen, Chen Liang, Weizhu Chen",
+      "rank": "Poster",
+      "sha256": "8440172e13a1d64b221338b64b93eb25c8b2b34b6f920c57f0b788bbd1f65082",
+      "sourcePdfSha256": "e2f8a2d499b98003b7ab0bf1b2cf57f366ebdccb3eb8fca36e71e7825457651d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.07522",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/d3a29a234f0c.png",
+      "paper": "https://arxiv.org/abs/2406.07522",
+      "conference": "https://iclr.cc/virtual/2025/poster/29115",
+      "pdf": "https://arxiv.org/pdf/2406.07522#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四列混合状态空间层堆叠",
+          "analysis": "橙色Mamba、绿色前馈层和蓝色滑窗注意力组成四个垂直序列。第二列仅三块，旁注重复次数相应改变，其余三列按四块成组，便于比较层序与配比。",
+          "draw": "用浅灰圆角外框分别包住四种重复单元，第一列按状态空间、前馈、滑窗、前馈自上而下，第二列去掉首个前馈，后两列展示交替前馈和纯状态空间堆叠。",
+          "revise": "将四列第一层与底部方法名分别对齐，让第二列外框随三层自然缩短。每个倍数靠近所属框的左腰，复核第二列为总层数除以三，其余除以四。"
+        }
+      }
+    },
+    {
+      "id": "17bf5c7dc050",
+      "title": "Towards Effective Federated Graph Foundation Model via Mitigating Knowledge Entanglement",
+      "authors": "Yinlin Zhu, Xunkai Li, Jishuo Jia, Miao Hu, Di Wu, Meikang Qiu",
+      "rank": "Poster",
+      "sha256": "920dfdab64f343439b923f3b2dab805571f067aa86806c61ac43222a4fd2d4db",
+      "sourcePdfSha256": "a558ff74558381e1434cbba30f2f262c46292edb97ebaddd96ee449225ca7fb2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.12684",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/17bf5c7dc050.png",
+      "paper": "https://arxiv.org/abs/2505.12684",
+      "conference": "https://neurips.cc/virtual/2025/poster/118809",
+      "pdf": "https://arxiv.org/pdf/2505.12684#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Learning System Silo 1 Silo 3",
+      "content": {
+        "zh-CN": {
+          "heading": "联邦图学习的双侧局限与汇合",
+          "analysis": "左上用数据图标和三类图任务表现异质性，左下用受阻连线表示孤岛限制。右侧上半画服务器与三客户端的往返，下半放大首个客户端的本地流程。",
+          "draw": "左列分两层比较联邦图学习与图基础模型的局限，复用社交、蛋白质和共购图标。右列画三端汇聚和广播，再从客户端一引出采集、标准化和本地预训练。",
+          "revise": "加深右半的浅灰聚合箭头，将上传标签与回弯箭头分开。在客户端一放大入口留出图标间距。检查三个数据域的图标在左右两侧逐个对应。"
+        }
+      }
+    },
+    {
+      "id": "77f1b466eac7",
+      "title": "TrajAgent: An LLM-Agent Framework for Trajectory Modeling via Large-and-Small Model Collaboration",
+      "authors": "Yuwei Du, Jie Feng, Jie Zhao, Yong Li",
+      "rank": "Poster",
+      "sha256": "39402f633d0227bb101aa7ebc3009fffd61ae0d82b3ad1c929358b3f76e19d6f",
+      "sourcePdfSha256": "a7a4b15891a5a9fcd0d3fcb04d12799f76760a5a420462593da6df3de81a0f3c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.20445",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/77f1b466eac7.png",
+      "paper": "https://arxiv.org/abs/2410.20445",
+      "conference": "https://neurips.cc/virtual/2025/poster/119545",
+      "pdf": "https://arxiv.org/pdf/2410.20445#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Model Framework Multi-Task Model",
+      "content": {
+        "zh-CN": {
+          "heading": "单任务模型到大小模型协作",
+          "analysis": "左侧把分立模型与多任务模型并列，固定或受限的任务和数据分列上下。右侧由渐变色智能体连接两类模型，红绿回环分别提示训练与推理。",
+          "draw": "绘制三种轨迹建模方式，统一用斜纹块表示任务、实色块表示数据。前两种画独立通道和共享模型，第三种将多源数据汇入智能体，再连接大小模型和可扩展任务。",
+          "revise": "理顺协作框内红色小回环与绿色大回环，给大小模型的分界留出间隙。将图例里两种学习方式的箭头与相应文字贴近，保留任务扇出和数据汇入的方向。"
+        }
+      }
+    },
+    {
+      "id": "f8a900621833",
+      "title": "Posterior Behavioral Cloning: Pretraining BC Policies for Efficient RL Finetuning",
+      "authors": "Andrew Wagenmaker, Perry Dong, Raymond Tsao, Chelsea Finn, Sergey Levine",
+      "rank": "Spotlight",
+      "sha256": "81ef63001e29640b482232655ead5109279fa3db37d78d16e65dbd1e5b5723ee",
+      "sourcePdfSha256": "98f1011193dcfa440fd1f8dc55801334e2f1d7e23e51637958113176dd13aa56",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/f8a900621833.png",
+      "paper": "https://proceedings.mlr.press/v306/wagenmaker26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65049",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Demonstration data Posterior BC policy RL finetuned policy",
+      "content": {
+        "zh-CN": {
+          "heading": "机械臂示范与两种策略轨迹",
+          "analysis": "两行从同样的机械臂示范出发，蓝色轨迹显示通往两个目标的样本疏密。中列紫色细线和宽带区分普通与后验克隆，末列以勾叉提示微调后的差异。",
+          "draw": "用两行三列重复同一机械臂、苹果和西兰花位置。首列画疏密不同的示范路径，中列对照单线策略与带状策略，末列画各自微调轨迹，以橙箭头串起阶段。",
+          "revise": "把过程箭头收进列间空隙，避免遮挡绿框和末列勾叉。保留下排紫带上下两支的宽度差，并检查上排微调后向上偏离苹果的箭头未被吸附到目标。"
+        }
+      }
+    },
+    {
+      "id": "141e76586ad6",
+      "title": "Ranking Time Series using a Time Warping Ideal Point Model",
+      "authors": "Lucas Zoroddu, Pierre Humbert, Laurent Oudre",
+      "rank": "Spotlight",
+      "sha256": "78efb2ab67c99ed98f5bac84ac01ea21ac81e89939809e2b822b2134d8ff14d7",
+      "sourcePdfSha256": "e4edcd0149027a2361f5424768bbb56bad94b51e1dbce92994e27903f227c9fc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/141e76586ad6.png",
+      "paper": "https://proceedings.mlr.press/v306/zoroddu26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/66190",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Ranking using DTW Ranking using L2 Ideal",
+      "content": {
+        "zh-CN": {
+          "heading": "方波错位与伸缩下的距离排序",
+          "analysis": "上方以蓝色理想方波和橙红绿三个候选作图例。下方两行比较两种距离，三列依次展示对齐、平移和伸缩，彩色字母不等式给出每种条件的排序。",
+          "draw": "先画理想序列与三条幅度或噪声不同的候选序列，再排两行三列叠线图。按列改变时间对齐方式，按行使用欧氏距离和动态时间规整，图下用同色字母标明次序。",
+          "revise": "对齐同一列上下两幅的方波边沿，减细橙色噪声线以显露蓝色基准。保留平移与伸缩两列绿色方波各自的起止点，逐格核对彩色字母与小于号顺序。"
+        }
+      }
+    },
+    {
+      "id": "f3680323fc03",
+      "title": "Recurrent Structural Policy Gradient for Partially Observable Mean Field Games",
+      "authors": "Clarisse Wibault, Johannes Forkel, Sebastian Rene Towers, Tiphaine Wibault, Juan Agustin Duque, George Whittle, Andreas Schaab, Yucheng Yang, Chiyuan Wang, Michael A Osborne, Benjamin Moll, Jakob Nicolaus Foerster",
+      "rank": "Spotlight",
+      "sha256": "7c3084a8045e3ddbd3df3a56abbdb66e79372457a1c9940aef2a8cc1a95900f4",
+      "sourcePdfSha256": "8e5b3a2e7e4e9b8bad7bf1680bee29adb217ecb24fa4de23ca8ff6753d4e31a0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/f3680323fc03.png",
+      "paper": "https://proceedings.mlr.press/v306/wibault26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63589",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "平均场网格与样本更新双视图",
+          "analysis": "左上以蓝色方格深浅表示解析更新前后分布，左下改用离散样本。右边个体状态和共享观测分别进入嵌入层与循环网络，经感知机连接两类动作输出。",
+          "draw": "左侧上下两行各画一次平均场更新，用网格概率与样本点集对照同一状态空间。右侧并排放嵌入和循环分支、纵长感知机，再分出类别得分及连续动作密度示意。",
+          "revise": "在左下更新后散点图的右轴端补足空白，防止离群点与轴尖混淆。右图分开循环反馈与共享观测入口，保留两种动作输出之间的或选关系。"
+        }
+      }
+    }
+  ]
+}

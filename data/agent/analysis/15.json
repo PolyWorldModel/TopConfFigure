@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 15,
+  "pages": 20,
+  "next": "data/agent/analysis/16.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "d9a2287f2aca",
+      "title": "Position: Don't Use the CLT in LLM Evals With Fewer Than a Few Hundred Datapoints",
+      "authors": "Sam Bowyer, Laurence Aitchison, Desi R. Ivanova",
+      "rank": "Spotlight",
+      "sha256": "2e762c51667d700e62c943b11e594c35215b010586c7f4ebb6d69b8b1465bc98",
+      "sourcePdfSha256": "d9edc21df36d9e0bde2f2d1ef18f472cd35a90972233e39da3dc4143f8ce2bee",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/d9a2287f2aca.png",
+      "paper": "https://proceedings.mlr.press/v267/bowyer25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/40132",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Bayes Wilson Clopper-Pearson",
+      "content": {
+        "zh-CN": {
+          "heading": "小样本准确率区间的越界对照",
+          "analysis": "每个模型下并排五根彩色区间线，黑色短横标经验均值。灰色水平线划出零和一的界限，橙色区间在部分组中越过边界，满分组的区间收缩也可对照。",
+          "draw": "按六个模型分组绘制小样本准确率的五种区间估计。保持方法顺序与色彩固定，用黑横线跨组内标出均值，在零和一之外预留可视范围以展示超界端点。",
+          "revise": "减淡上下两条边界线，将满分组中重合的零宽区间以细引线标出，防止被均值线盖住。保留橙色误差棒越界部分，图例按组内从左到右顺序排列。"
+        }
+      }
+    },
+    {
+      "id": "724507a6cb50",
+      "title": "Capturing Polysemanticity with PRISM: A Multi-Concept Feature Description Framework",
+      "authors": "Laura Kopf, Nils Feldhus, Kirill Bykov, Philine Lou Bommer, Anna Hedström, Marina M.-C. Höhne, Oliver Eberle",
+      "rank": "Poster",
+      "sha256": "41586c98f4185953549121224c0ee07de6b96c17b877b9ba2b5a1604fc751ddd",
+      "sourcePdfSha256": "d4461cbf0f5162a5f069869d371162d3a54e39d7d3d705e9ddfc3def065caadc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.15538",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/724507a6cb50.png",
+      "paper": "https://arxiv.org/abs/2506.15538",
+      "conference": "https://neurips.cc/virtual/2025/poster/117141",
+      "pdf": "https://arxiv.org/pdf/2506.15538#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "棱镜分解特征与双重评分",
+          "analysis": "左侧神经网络中的黄色单元经棱镜分出蓝绿粉三种描述。右侧以同色向量夹角表示概念间差异，再用带灰色对照的激活分布评估各描述。",
+          "draw": "从一个高亮特征拉虚线至棱镜，三束彩色箭头分别接概念描述框。右半并列余弦相似度向量图和激活密度图，让描述、向量与密度峰共享颜色。",
+          "revise": "扩大左侧被选特征及其编号，拉开右侧蓝绿向量标签与箭头间距。密度填充适度透明，保留靠近原点的灰色对照峰和原有重叠关系。"
+        }
+      }
+    },
+    {
+      "id": "4dd022a7b7df",
+      "title": "Dynamic Sparse Training versus Dense Training: The Unexpected Winner in Image Corruption Robustness",
+      "authors": "Boqian Wu, Qiao Xiao, Shunxin Wang, Nicola Strisciuglio, Mykola Pechenizkiy, Maurice van Keulen, Decebal Constantin Mocanu, Elena Mocanu",
+      "rank": "Poster",
+      "sha256": "3d8f0c3733f89ad43168569ca8d1370fe880020d4151e2c78370e1794ca2332a",
+      "sourcePdfSha256": "e434a8b7ca44b6f96067956b1fffc0a6ff28f240977268d2bcf15dc27cee1931",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.03030",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/4dd022a7b7df.png",
+      "paper": "https://arxiv.org/abs/2410.03030",
+      "conference": "https://iclr.cc/virtual/2025/poster/28977",
+      "pdf": "https://arxiv.org/pdf/2410.03030#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "density regrow soft memory bound",
+      "content": {
+        "zh-CN": {
+          "heading": "扰动增益条与稀疏密度阶梯",
+          "analysis": "左端橙色横条从零线向两侧伸展，以黑线表示各类图像扰动的波动。右侧四种训练策略按时间描绘绿色密度区，小窗拆开一次移除和再生的变化。",
+          "draw": "左列按扰动类型画相对稠密模型的准确率增益，右列并置四个密度时间图。共享满密度红线、目标橙虚线和内存软上界蓝虚线，各自放大一次更新。",
+          "revise": "拓宽左栏容纳长扰动名称及水平误差线，给负向条保留零线左侧空间。右侧小窗等高排列，逐一核对再生尖峰和阶梯下降与三条参考线的相对位置。"
+        }
+      }
+    },
+    {
+      "id": "f639cbbef7e0",
+      "title": "MemReward: Graph-Based Experience Memory for LLM Reward Prediction with Limited Labels",
+      "authors": "Tianyang Luo, Tao Feng, Zhigang Hua, Yan Xie, Shuang Yang, Ge Liu, Jiaxuan You",
+      "rank": "Poster",
+      "sha256": "8065ebbe2a7dcedd0680c0f00f34aae708358c6d6545efa46dc68678253512ff",
+      "sourcePdfSha256": "ceaab4210092a90c4aa9de1336dc958ea127c3f07771d6bc3e071da83fbbed58",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.19310",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/f639cbbef7e0.png",
+      "paper": "https://arxiv.org/abs/2603.19310",
+      "conference": "https://neurips.cc/virtual/2026/poster/154901",
+      "pdf": "https://arxiv.org/pdf/2603.19310#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Labels (%) R1-p (20% GT) MemReward (Ours)",
+      "content": {
+        "zh-CN": {
+          "heading": "少标签与全监督参照四联图",
+          "analysis": "四栏依次切换域内外任务及两种模型规模。灰叉和紫圆位于相同的两成标签位置，绿三角位于全标签端，灰虚线仅连接两种基准，纵轴范围逐栏变化。",
+          "draw": "横排四个标签比例与平均准确率的小图，以双行标题区分规模和任务域。两成标签处上下摆放基准与记忆方法的实测点，连接灰叉和全监督绿三角作参照。",
+          "revise": "略缩小横轴标题与粗体刻度，给四栏各自的纵轴标签留出空间。让同栏紫圆和灰叉保持相同横坐标，灰虚线只连接灰叉和绿三角。"
+        }
+      }
+    },
+    {
+      "id": "2600ec73e22e",
+      "title": "Scale-wise Distillation of Diffusion Models",
+      "authors": "Nikita Starodubcev, Ilya Drobyshevskiy, Denis Kuznedelev, Artem Babenko, Dmitry Baranchuk",
+      "rank": "Poster",
+      "sha256": "2fc06fbc50085ee027397abaa46d305013d54208e850ab12b03dbfca84c7a256",
+      "sourcePdfSha256": "0778fa3682f554a4fa29999f4144813497db6b3d08354975cd7c60bc5c1e8742",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.16397",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/2600ec73e22e.png",
+      "paper": "https://arxiv.org/abs/2503.16397",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008849",
+      "pdf": "https://arxiv.org/pdf/2503.16397#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Noise Latents Spatial Frequency",
+      "content": {
+        "zh-CN": {
+          "heading": "时空功率谱与分辨率边界",
+          "analysis": "四张双对数图前两张比较不同时间步，后两张分别读空间频率和时间频率。蓝橙紫线表示噪声、带噪潜变量和原潜变量，红绿竖虚线标出降采样的频率边界。",
+          "draw": "按模型分两组并列绘制四幅功率谱，叠画三类信号。用红绿竖点线和浅色背景区分频段，线上标各自的空间尺寸或帧数及缩减倍数，保留独立对数刻度。",
+          "revise": "扩大红绿分界线之间的文字空间，将缩减倍数与对应尺寸同列对齐。给交汇处的蓝橙线分配不同点形，核对末图使用帧数，前三图使用空间尺寸。"
+        }
+      }
+    },
+    {
+      "id": "bf0ec1e38d62",
+      "title": "Understanding Domain Generalization: A Noise Robustness Perspective",
+      "authors": "Rui Qiao, Bryan Kian Hsiang Low",
+      "rank": "Poster",
+      "sha256": "8111fbd612ac0cd7d74d602d1d40ddf954a467a0c523acc5880712678863fad4",
+      "sourcePdfSha256": "36beb28ecd0ff678d4e9f4441dc821633c042406738a622d2cc20e2eb24e10f6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2401.14846",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/bf0ec1e38d62.png",
+      "paper": "https://arxiv.org/abs/2401.14846",
+      "conference": "https://iclr.cc/virtual/2024/poster/18974",
+      "pdf": "https://arxiv.org/pdf/2401.14846#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Minority Groups Noise Level Majority Groups",
+      "content": {
+        "zh-CN": {
+          "heading": "标签噪声下的群体误差与决策边界",
+          "analysis": "前两图用蓝绿虚线及误差带对照两群体随噪声和训练量变化的测试误差。第三图把不同角度的边界叠到双色点云上，末图按噪声水平分解权重范数。",
+          "draw": "将测试误差、特征空间与参数分析排成四联图。前两幅以菱形和圆点区别群体，均值外画标准误带，训练量用对数轴。第三幅叠画三条决策线，第四幅用异形点区分范数分量。",
+          "revise": "统一前两图图例顺序并减淡标准误带的边缘。把第三幅图例移出蓝色点簇，为末图多层上下标增加行距，保留首尾两图不同的噪声取值范围。"
+        }
+      }
+    },
+    {
+      "id": "b4d898d6e1f5",
+      "title": "Dynamical Properties of Tokens in Self-Attention and Effects of Positional Encoding",
+      "authors": "Duy-Tung Pham, An The Nguyen, Viet-Hoang Tran, Nhan-Phu Chung, Xin T. Tong, Tan M. Nguyen, Thieu N. Vo",
+      "rank": "Poster",
+      "sha256": "d97324738a4ec0c4d46bbaa6ad93d4094c216df15be9221b0bd6cc2e4462f7fa",
+      "sourcePdfSha256": "dae41c80f6f7f10d5480973ec8397a2e20e1f25057d8ef58bd128f4bef4ac4c9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.03058",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/b4d898d6e1f5.png",
+      "paper": "https://arxiv.org/abs/2512.03058",
+      "conference": "https://neurips.cc/virtual/2025/poster/116586",
+      "pdf": "https://arxiv.org/pdf/2512.03058#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "六对词元距离的升降轨迹",
+          "analysis": "左右图各用六条同色对应的曲线表示四个词元两两之间的距离。左图多条轨迹向上弯且有近水平线，右图逐渐下降，独立纵轴反映两组量级差异。",
+          "draw": "横向对照对称部分正定和负定时的距离演化，时间刻度对齐，纵轴按各自范围绘制。将六对词元的距离范数集中列在右侧图例，跨图保持颜色映射。",
+          "revise": "给两支近似橙色的曲线增加不同线型，并同步更新范数图例。为面板补上各自的正负定条件，保留左侧近水平轨迹及右图交点，不统一纵轴上限。"
+        }
+      }
+    },
+    {
+      "id": "54c7e8374ae7",
+      "title": "Error-quantified Conformal Inference for Time Series",
+      "authors": "Junxi Wu, Dongjian Hu, Yajie Bao, Shu-Tao Xia, Changliang Zou",
+      "rank": "Poster",
+      "sha256": "ab0f6c033c36823a8fe21a91d170f7f5e20e61c32e7af801a56bdf4a1e137c3e",
+      "sourcePdfSha256": "bff5e60c640f0fa90037953b6df9826b92e0bae44e1dcfe345c51c3ba435b3eb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.00818",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/54c7e8374ae7.png",
+      "paper": "https://arxiv.org/abs/2502.00818",
+      "conference": "https://iclr.cc/virtual/2025/poster/29659",
+      "pdf": "https://arxiv.org/pdf/2502.00818#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Sets Time",
+      "content": {
+        "zh-CN": {
+          "heading": "覆盖率时序与预测集合局部放大",
+          "analysis": "上图两条折线围绕灰色虚线显示滚动覆盖率，蓝色波动较大。下图黑色时间序列叠加蓝橙预测带，用灰框和连线把后期选段放大到左上角。",
+          "draw": "上下共用年份轴，上排对照两种方法的五十点滚动覆盖率并画参考线，下排沿观测序列叠加半透明预测集合。截取后期同一时间窗，用引线接到放大图。",
+          "revise": "把下图灰色引线调细并让端点贴合取景框，放大框内以不同透明度区分蓝橙重叠区域。核对窗口起止与原序列一致，保留上图短时覆盖率跌落。"
+        }
+      }
+    }
+  ]
+}

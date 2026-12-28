@@ -1,0 +1,78 @@
+{
+  "purpose": "table",
+  "page": 1,
+  "pages": 1,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "kernels",
+      "title": "ChunkAttention: Efficient Self-Attention with Prefix-Aware KV Cache and Two-Phase Partition",
+      "authors": "Lu Ye, Ze Tao, Yong Huang, Yang Li",
+      "rank": "Special",
+      "sha256": "0452c0fe4828f491eba1eda7a1a13a3ef9f4ad550235cf83cf9e5cbaaddfb634",
+      "sourcePdfSha256": "60ffa86c2c9ed3d0ba92190f743ca7c19f521befda9f039a844a1cfc45069e0b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/kernels.png",
+      "paper": "https://aclanthology.org/2024.acl-long.623",
+      "conference": "https://aclanthology.org/2024.acl-long.623/",
+      "pdf": "https://aclanthology.org/2024.acl-long.623.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Table 1",
+      "version": "ACL",
+      "category": "table",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "分组表格",
+      "content": {
+        "zh-CN": {
+          "heading": "瓶颈随批大小怎样变化？",
+          "analysis": "左侧一个批大小跨四行，右侧三个算子并列，指标按固定顺序重复。黑白表格用组间细线划分条件，粗体把目光带到自注意力的算术强度与延迟。\n\n粗体所在列并非每行最大值。它强调的是关注对象。沿同一列向下读时，应隔四行比较同一指标，避免把单位不同的相邻行拿来排序。",
+          "draw": "请把我的测量数据整理成 LaTeX 表格。外层按实验条件分组，组内依次列相同的指标和单位，各模块横向并列。用组间细线和合并单元格减少重复。注明加粗代表研究重点还是最优值，未经指定不自动加粗。交付可编辑表格源码。",
+          "revise": "保留我表里的全部数字、精度、单位与脚注。固定每组的指标顺序，对齐小数点，避免组间横线切过合并单元格。按“条件、指标、模块”三项逐格回查，特别核对加粗项。编译到实际栏宽检查溢出，不改正文。"
+        }
+      }
+    },
+    {
+      "id": "capacity",
+      "title": "Layer-Condensed KV Cache for Efficient Inference of Large Language Models",
+      "authors": "Haoyi Wu, Kewei Tu",
+      "rank": "Special",
+      "sha256": "97879f9a98725e290a511af7153ee56cf8ec4164428433eefccc7078fc843934",
+      "sourcePdfSha256": "e9d2900043803b83fe80fb1a84a34030f99741ae595922d2318e07e5cff05b43",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/capacity.png",
+      "paper": "https://aclanthology.org/2024.acl-long.602",
+      "conference": "https://aclanthology.org/2024.acl-long.602/",
+      "pdf": "https://aclanthology.org/2024.acl-long.602.pdf#page=5",
+      "pdfPage": 5,
+      "reference": "Table 1",
+      "version": "ACL",
+      "category": "table",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "多级表头",
+      "content": {
+        "zh-CN": {
+          "heading": "怎样把两个指标放进一张宽表？",
+          "analysis": "最左三列确定 GPU、模型和序列长度，右侧两大列组分别给出批大小与吞吐量。每组内基线与两种设置顺序完全相同。黑白横线只跨它负责的列，读者可以从任一数字向上找到条件。\n\n括号中的倍数紧跟绝对值。它的分母是同一行、同一指标下的基线。序列长度里的加号表示两个阶段的长度，不能把相同总长度当作同一实验。",
+          "draw": "请为我的结果生成双层表头的 LaTeX 表格。左侧放完整实验条件，右侧每个指标各占一组，组内使用相同方法顺序。单位写入组表头。仅在分母明确且非零时列倍率，注明基线与计算方向。保留原有精度和缺失项。",
+          "revise": "检查我表里的每个子列是否归到正确的组表头。统一组内列次序并连同数值一起移动，调整局部横线和间距。抽取首行、换组行与末行，按同条件基线复核倍率，考虑原始精度。发现不一致时列出位置，不擅自改值。"
+        }
+      }
+    }
+  ]
+}

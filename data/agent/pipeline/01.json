@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 1,
+  "pages": 26,
+  "next": "data/agent/pipeline/02.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "0133b72aa988",
+      "title": "Grounding and Enhancing Grid-based Models for Neural Fields",
+      "authors": "Zelin Zhao, Fenglei Fan, Wenlong Liao, and Junchi Yan",
+      "rank": "Oral",
+      "sha256": "f23e50f361c3d7b30a6dbffdaaf28250f2f867d470248273da974e85e38940f3",
+      "sourcePdfSha256": "71ec1e3cffc8292778b286380069e6e2333d0c061854a95198308c4a121bd797",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.20002",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/0133b72aa988.png",
+      "paper": "https://arxiv.org/abs/2403.20002",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/30207",
+      "pdf": "https://arxiv.org/pdf/2403.20002#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Query coordinate Feature",
+      "content": {
+        "zh-CN": {
+          "heading": "双路核加权与网格选点",
+          "analysis": "左半把查询坐标分送索引和核函数，特征与核值在圆点汇合。右半以绿色标出查询点，红色顶点显示方格和三角网的取值邻域。",
+          "draw": "左侧从坐标引出两支，索引指向特征向量并斜接核函数，两路合成输出。右侧上下排方格与不规则网，沿箭头展示同一次查询前后的节点着色。",
+          "revise": "移开贴着绿点的坐标字母，给红色顶点加细白边。逐行叠看索引前后两张网，方格应选中四个角，三角形应选中三个顶点，查询点不能偏移。"
+        }
+      }
+    },
+    {
+      "id": "4894adcbf66a",
+      "title": "Accelerated training through iterative gradient propagation along the residual path",
+      "authors": "Erwan Fagnou, Paul Caillon, Blaise Delattre, Alexandre Allauzen",
+      "rank": "Oral",
+      "sha256": "ef9179f420d7f3c08b1ac5f6030596288b889854f6f7efe5e32182f04aeb8b01",
+      "sourcePdfSha256": "e3f77b58a2991d4100f5f9f8eb2de8fd13979e0b11e942c0d548a5c997a7fec6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2501.17086",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/4894adcbf66a.png",
+      "paper": "https://arxiv.org/abs/2501.17086",
+      "conference": "https://iclr.cc/virtual/2025/poster/30119",
+      "pdf": "https://arxiv.org/pdf/2501.17086#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "残差梯度沿三层路径分解",
+          "analysis": "左栏上下演示残差层的前向与反向操作。右栏把三层串联，蓝线直通，红橙黄线各绕经一个不同模块，左向箭头将路径对应到分组的梯度项。",
+          "draw": "先用圆角矩形与菱形解释单层分支，再铺开三层网络。叠加半透明彩线追踪零次和一次穿过上方模块的反传路径，左端逐条对齐梯度项，右下列乘积展开。",
+          "revise": "把彩色路径置于黑色运算箭头下层，错开主干上的平行线。沿红橙黄三路逐一核对经过的层号与右下乘积里雅可比项的下标，保留左栏灰色附加项。"
+        }
+      }
+    },
+    {
+      "id": "4cca95a55ff6",
+      "title": "A Taxonomy of Challenges to Curating Fair Datasets",
+      "authors": "Dora Zhao, Morgan Klaus Scheuerman, Pooja Chitre, Jerone T.A. Andrews, Georgia Panagiotidou, Shawn Walker, Kathleen H. Pine, Alice Xiang",
+      "rank": "Oral",
+      "sha256": "9484cafd25ad7b0fb116c7e91d5d3180065db16686eb3bd934faece02eef979a",
+      "sourcePdfSha256": "414d2bb05be99870fbd9c3e83545bf3f9f7ca0e9d87da3589a747c0f8fc8978e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.06407",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/4cca95a55ff6.png",
+      "paper": "https://arxiv.org/abs/2406.06407",
+      "conference": "https://neurips.cc/virtual/2024/oral/98019",
+      "pdf": "https://arxiv.org/pdf/2406.06407#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "数据集生命周期与公平挑战环图",
+          "analysis": "五枚粗弧箭头围成顺时针闭环，实施和测试外侧各附更细的子阶段。左右两列挑战用同色圆点与引线连接，能分辨问题对应主阶段还是子阶段。",
+          "draw": "让需求、设计、实施、测试和维护依次咬合成彩色环。沿实施和测试的外缘追加窄弧，分别标出各自子阶段，把挑战名称移到环外，以同色折线指回对应弧段。",
+          "revise": "扩展底部两组蓝色引线的间隔，让每组文字围绕各自圆点垂直居中。增加外环窄弧的文字空间，保持测试分支与实施分支各自的连接层级。"
+        }
+      }
+    },
+    {
+      "id": "fcaf5bf245eb",
+      "title": "Advantage Alignment Algorithms",
+      "authors": "Juan Agustin Duque, Milad Aghajohari, Tim Cooijmans, Razvan Ciuca, Tianyu Zhang, Gauthier Gidel, Aaron Courville",
+      "rank": "Oral",
+      "sha256": "154650ba5659748d6020d1edb1c68b7644083eae42e290335b716b6d3207e50b",
+      "sourcePdfSha256": "d35525afc66accdfbf274381f37d71e53704a6cc67ac6dd3b65101e747d44039",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.14662",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/fcaf5bf245eb.png",
+      "paper": "https://arxiv.org/abs/2406.14662",
+      "conference": "https://iclr.cc/virtual/2025/poster/29701",
+      "pdf": "https://arxiv.org/pdf/2406.14662#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "START State",
+      "content": {
+        "zh-CN": {
+          "heading": "优势符号表与合作概率柱图",
+          "analysis": "左表斜分表头写出两种优势量，蓝红两行按历史优势的符号区分，白色正负号标出乘积方向。右图以五根蓝柱及黑色误差棒呈现各状态的合作概率。",
+          "draw": "用带斜线表头的符号矩阵解释动作概率更新，列为对手当前优势，行为自身折扣历史优势。右侧按起始状态与四种历史动作组合排列合作概率柱。",
+          "revise": "拉宽左上斜分格，避免折扣求和式碰到边线。减细右侧柱边框并给误差棒端帽留白，保留超出零到一刻度的区段和矩阵内同号为正的格位。"
+        }
+      }
+    },
+    {
+      "id": "bd944a2d2ac8",
+      "title": "A Recursive Decomposition Framework for Causal Structure Learning in the Presence of Latent Variables",
+      "authors": "Zheng Li, Feng Xie, Shenglan Nie, Xichen Guo, Ruxin Wang, Hao Zhang",
+      "rank": "Oral",
+      "sha256": "5808259e74ec7f6e4db51f2fd9e8e455a66042de9c6ed2ec4361c0aa0b2d98c4",
+      "sourcePdfSha256": "5d0ebd3f4d0b0a64535d65d9cf9264bc4ca792aa3eacb976f23fd8712d21c1fc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/bd944a2d2ac8.png",
+      "paper": "https://proceedings.mlr.press/v306/li26hu.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71123",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Global Learning Causal Structure",
+      "content": {
+        "zh-CN": {
+          "heading": "因果结构学习的双路汇合",
+          "analysis": "左上变量全集向下直达因果结构，另一条路线先向右拆成多组变量，再向下学习局部结果并向左合并。两条虚线框让子集和局部结构逐项对应。",
+          "draw": "把全集和目标结构放在同一竖列，用短箭头表现全局学习。右边增加上下两排圆角小框，按一致下标排变量子集与局部结构，以向左合并箭头闭合分治路线。",
+          "revise": "给右侧学习说明留出完整行宽，将上下虚框中的首项、次项与末项纵向对齐。左下结果框保留两个独立入箭头，一个来自全集，一个来自局部结构。"
+        }
+      }
+    },
+    {
+      "id": "8fce76dad86d",
+      "title": "Improving Environment Novelty Quantification for Effective Unsupervised Environment Design",
+      "authors": "Jayden Teoh, Wenjun Li, Pradeep Varakantham",
+      "rank": "Oral",
+      "sha256": "51ca2846ef4984edf37a9a690ff8cff8e817acb4bc1ef8d112e6a855fb58a586",
+      "sourcePdfSha256": "be7a5845cf5ab55275156f62385b9513d9e5b75ff0eef6a6a400acd0d6bad79f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.05726",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/8fce76dad86d.png",
+      "paper": "https://arxiv.org/abs/2502.05726",
+      "conference": "https://neurips.cc/virtual/2024/poster/94954",
+      "pdf": "https://arxiv.org/pdf/2502.05726#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "关卡缓存与新颖度双路反馈",
+          "analysis": "学生与教师之间的黑线直接传递环境遗憾值，橙线绕经下方的 CENIE 点云框传递新颖度。蓝色回环指示覆盖更新，上方缓存串起关卡生成与训练。",
+          "draw": "把师生放在左右两端，上方以叠放关卡连接教师生成和学生训练。中间直送遗憾值，下方将小片近期轨迹引向历史散点，再把新颖度向上送回教师。",
+          "revise": "拉开右下角蓝色更新回环与橙色输出线，让回环箭头朝向历史覆盖图内侧。加深近期轨迹的小散点，同时保持它与历史点集的疏密差。"
+        }
+      }
+    },
+    {
+      "id": "641c8eb4156e",
+      "title": "CLIOPATRA: Extracting Private Information from LLM Insights",
+      "authors": "Meenatchi Sundaram Muthu Selva Annamalai, Emiliano De Cristofaro, Peter Kairouz",
+      "rank": "Oral",
+      "sha256": "278b9e3319fd57c7e1de9ac5992af51ac58ce700fdd862362a2ac58342bc2da0",
+      "sourcePdfSha256": "d33f0ede655561b5761824512554e5a0c44a91ea789f5a74f32d644c5e6da862",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.09781",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/641c8eb4156e.png",
+      "paper": "https://arxiv.org/abs/2603.09781",
+      "conference": "https://neurips.cc/virtual/2026/oral/152544",
+      "pdf": "https://arxiv.org/pdf/2603.09781#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Conversations Facets Clusters",
+      "content": {
+        "zh-CN": {
+          "heading": "对话聚类摘要的三道隐私检查",
+          "analysis": "粉色对话条转换为蓝色特征条，橙框把多条特征归成簇，绿色短条表示簇摘要。三道网纹竖栏分别标明个人信息移除、小簇舍弃和可疑摘要过滤。",
+          "draw": "用手写风标题配合横向数据流，将输入条目、提取特征、分组和摘要画成逐步合并的色条。把三项隐私处理放在对应阶段的网纹栏下，黑箭头穿栏而过。",
+          "revise": "减淡三处红色交叉网纹，使黑箭头连续可辨。把上下两簇的中心分别对齐对应绿色摘要，保留聚类步骤的普通箭头，避免读者误认这里也有一道过滤。"
+        }
+      }
+    },
+    {
+      "id": "84f1c6be829c",
+      "title": "Learning rigid-body simulators over implicit shapes for large-scale scenes and vision",
+      "authors": "Yulia Rubanova, Tatiana Lopez-Guevara, Kelsey R. Allen, William F. Whitney, Kimberly Stachenfeld, Tobias Pfaff",
+      "rank": "Oral",
+      "sha256": "f7cd4bf6a8a6aeea8328ddef639c0fea4476bd6996f0c1d150f6014d5ed70bd6",
+      "sourcePdfSha256": "d98ef2422b89a1b1303096de909f3c68963b128a6c43e33a3173f9537cade556",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.14045",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/84f1c6be829c.png",
+      "paper": "https://arxiv.org/abs/2405.14045",
+      "conference": "https://neurips.cc/virtual/2024/poster/95252",
+      "pdf": "https://arxiv.org/pdf/2405.14045#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "timestep t+1 timestep t Graph NN",
+      "content": {
+        "zh-CN": {
+          "heading": "双色刚体从隐式形状到下一帧",
+          "analysis": "蓝色小牛与红色绳结先配各自的距离场切片和感知机。中间场景及图网络沿用对象颜色，黄色箭头引向下一时刻，局部坐标轴显示两物体姿态变化。",
+          "draw": "选取轮廓差异明显的两个刚体，分别画半透明形体、距离场切面与参数标记。将同色坐标轴附在当前场景中，经过带节点连边的模拟器后展示下一帧姿态。",
+          "revise": "弱化网络框内的背景绳结，保留红蓝节点及实虚边的区别。前后两帧地面网格采用一致视角，坐标轴随各自刚体转动，时间标记置于场景正下方。"
+        }
+      }
+    }
+  ]
+}

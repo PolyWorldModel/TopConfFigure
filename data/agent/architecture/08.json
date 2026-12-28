@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 8,
+  "pages": 20,
+  "next": "data/agent/architecture/09.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "487b51d929b7",
+      "title": "Beyond the Permutation Symmetry of Transformers: The Role of Rotation for Model Fusion",
+      "authors": "Binchi Zhang, Zaiyi Zheng, Zhengzhang Chen, Jundong Li",
+      "rank": "Spotlight",
+      "sha256": "64247fee6b9bc6a6dab798c49d3a630863590534c3fca8a2124921d0d3634313",
+      "sourcePdfSha256": "6873e1159c4ac5b37a5271d2883ff8810155b895abb48e24d67e26c5f329e235",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/487b51d929b7.png",
+      "paper": "https://proceedings.mlr.press/v267/zhang25dk.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43634",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Attention Q Linear K Linear",
+      "content": {
+        "zh-CN": {
+          "heading": "注意力旋转对称的红蓝公式映射",
+          "analysis": "左图三路投影汇入注意力层，查询与键之间用红色标出成对旋转，值和输出层用蓝色标记另一对。右侧浅橙公式区以相同配色指出两对矩阵的对应位置。",
+          "draw": "左右并列注意力结构和等价表达式，左侧由底部三条线性投影接至注意力及输出层。红色标查询和键的旋转对，蓝色标值和输出的旋转对，公式中复用双色。",
+          "revise": "把红色旋转标记分别贴近查询与键的竖箭头，右侧公式扩大转置上标及括号间距。逐项检查旋转矩阵与转置矩阵的乘法次序，保留输出投影上的蓝色逆向标记。"
+        }
+      }
+    },
+    {
+      "id": "22b3fae63e45",
+      "title": "CausalLM is not optimal for in-context learning",
+      "authors": "Nan Ding, Tomer Levinboim, Jialin Wu, Sebastian Goodman, Radu Soricut",
+      "rank": "Poster",
+      "sha256": "cfa9b87c97e291bf39f472a3fb4542e35acc792a7f7fd78f5f338b357f90e8f9",
+      "sourcePdfSha256": "2e73eba296825d0497a4c75a8b70ee2e2a2a91ce77616a41a7f7775b06acf87f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2308.06912",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/22b3fae63e45.png",
+      "paper": "https://arxiv.org/abs/2308.06912",
+      "conference": "https://iclr.cc/virtual/2024/poster/18127",
+      "pdf": "https://arxiv.org/pdf/2308.06912#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "绿色样本列与红色查询列的逐层残差",
+          "analysis": "向上箭头提示从底层读取，绿色列由各样本标签起步，红色查询列从零起步。层间公式标明残差更新，顶部两道括号分别给出样本列和查询列的趋向。",
+          "draw": "按列排上下文样本及独立的红色查询项，按行堆叠学习层。将每层输出公式写在相邻色块之间，横向和纵向省略号分别表示更多样本与更多层，顶端分组标极限。",
+          "revise": "加宽查询列以容纳长下标，把每层的负号与预测符号放在同一行。让左侧长括号只覆盖绿色样本，右侧短括号独立对准红块，复核顶端负号与底部零值。"
+        }
+      }
+    },
+    {
+      "id": "e5fb2cd9be7c",
+      "title": "Hymba: A Hybrid-head Architecture for Small Language Models",
+      "authors": "Xin Dong, Yonggan Fu, Shizhe Diao, Wonmin Byeon, Zijia Chen, Ameya Sunil Mahabaleshwarkar, Shih-Yang Liu, Matthijs Van Keirsbilck, Min-Hung Chen, Yoshi Suhara, Yingyan Lin, Jan Kautz, Pavlo Molchanov",
+      "rank": "Spotlight",
+      "sha256": "63fdea9719058c3d4f24a8d5aabcf38373080a52212fae65d97d5fce8bdb7c23",
+      "sourcePdfSha256": "56889c27374e502c0a02ae421237411ceb51fbd6b8e9aac52614577240308c0d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.13676",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/e5fb2cd9be7c.png",
+      "paper": "https://arxiv.org/abs/2411.13676",
+      "conference": "https://iclr.cc/virtual/2025/poster/30655",
+      "pdf": "https://arxiv.org/pdf/2411.13676#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Input Proj Split",
+      "content": {
+        "zh-CN": {
+          "heading": "混合头分流与三类记忆连线",
+          "analysis": "上半幅将输入投影后的特征拆成蓝色状态空间头和红色注意力头，各自门控归一化后取均值。下半幅沿灰色序列展开绿色元记忆、红色快照和蓝色递归记忆。",
+          "draw": "画上下对应的混合头结构与记忆解释。上排把绿色元标记和灰色输入共同投影，分为两组堆叠的头，再汇入均值模块。下排用扇出线、逐项箭头和自环分别表示三种记忆。",
+          "revise": "收小上排多头色块的投影阴影，让两条归一化箭头从上下进入均值框。下排为绿色扇出线分配略有间距的起点，核对红箭头只连末三项，蓝色自环接在渐变块上。"
+        }
+      }
+    },
+    {
+      "id": "6c59a38f3103",
+      "title": "Learning Equivariant Non-Local Electron Density Functionals",
+      "authors": "Nicholas Gao, Eike Eberhard, Stephan Günnemann",
+      "rank": "Spotlight",
+      "sha256": "3dfb9eb5726f63b4b22163f9b53fc6a3679412586d7ba2705535ec30c6bef1ce",
+      "sourcePdfSha256": "7359390fcfc3590244458b4ceb634e9eb301b136255a0ef9100f25238b9848bb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.07972",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/6c59a38f3103.png",
+      "paper": "https://arxiv.org/abs/2410.07972",
+      "conference": "https://iclr.cc/virtual/2025/poster/30333",
+      "pdf": "https://arxiv.org/pdf/2410.07972#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "等变消息传递后的双支能量读出",
+          "analysis": "左侧蓝色密度轮廓配径向滤波与红蓝球谐图，中部紫底图网络在节点间传递特征。右侧黄区经空间积分、粉区经原子求和，两条箭头共同指向能量表达式。",
+          "draw": "分四块画出核中心等变特征、图上消息传递、非局部重加权和图读出。把初始特征标在灰紫交界，终态特征分两处接往右侧上下分支，保留积分与求和符号。",
+          "revise": "在紫色网络与右侧两面板之间留出终态特征标签的位置，防止遮住等值线。右下求和框与积分框错层排列，核对两支箭头最终都指向交换关联能。"
+        }
+      }
+    },
+    {
+      "id": "de73e6d88619",
+      "title": "xLSTM: Extended Long Short-Term Memory",
+      "authors": "Maximilian Beck, Korbinian Pöppel, Markus Spanring, Andreas Auer, Oleksandra Prudnikova, Michael Kopp, Günter Klambauer, Johannes Brandstetter, Sepp Hochreiter",
+      "rank": "Spotlight",
+      "sha256": "abf27d554a6c5e300ff830a0d5f3cd23c2f4317ccac3a4e184f22f393917b2e2",
+      "sourcePdfSha256": "4ff5c189ebae4b8d1df59435654434a1993b7de3924708609fce1dd086cb8da4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.04517",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/de73e6d88619.png",
+      "paper": "https://arxiv.org/abs/2405.04517",
+      "conference": "https://neurips.cc/virtual/2024/poster/96260",
+      "pdf": "https://arxiv.org/pdf/2405.04517#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Memory Cells sLSTM mLSTM",
+      "content": {
+        "zh-CN": {
+          "heading": "扩展记忆单元到残差块堆叠",
+          "analysis": "左端传统单元以色块关联门控、记忆和公式。中间上下分为标量与矩阵记忆，两幅残差块分别用交叉箭头和网格区分内部结构，虚线再指到最右的层堆栈。",
+          "draw": "从传统 LSTM 状态式和单元环路出发，向右分成两种扩展记忆。粉色标共有指数门控，绿色标各自记忆机制，将双单元结构置于残差旁路内并映射到堆叠层。",
+          "revise": "加强两排残差旁路和加号的对比度，放大下排矩阵内网格。上排交叉连线不加汇合点，逐条核对放大虚线所接层块的深浅与两类单元背景一致。"
+        }
+      }
+    },
+    {
+      "id": "18dcb12be986",
+      "title": "Deconstructing Positional Information: From Attention Logits to Training Biases",
+      "authors": "Zihan Gu, Ruoyu Chen, Han Zhang, Hua Zhang, Yue Hu",
+      "rank": "Poster",
+      "sha256": "d8286c67d8cdefa9af596a4ff5553ea29a579ad1c2d098053f9a4f6e02371330",
+      "sourcePdfSha256": "a6c57da711b30c584c0297d134481ee7d4ea8d256a9ebc94762615464692315a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.13027",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/18dcb12be986.png",
+      "paper": "https://arxiv.org/abs/2505.13027",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010808",
+      "pdf": "https://arxiv.org/pdf/2505.13027#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "RoPE ALiBi Generalization Gap",
+      "content": {
+        "zh-CN": {
+          "heading": "位置编码分解与注意力头低谷",
+          "analysis": "红绿箭头从内容项和位置项穿过查询与键投影，汇入左下公式框。灰蓝和粉色曲箭头分别指向右侧准确率示意图，粉色窄带另标出单个头的低谷。",
+          "draw": "从隐藏状态分解画到注意力矩阵，在下方并列两行公式，用框线圈出相加项和逐元素乘项。将其引向右侧训练轮次曲线及按注意力头排列的低谷图。",
+          "revise": "给两组跨栏弧线留出独立通道，将运算标签贴近对应线段。核对 Toeplitz 上括线覆盖的公式项，低谷引线对准粉带内的空心圆。"
+        }
+      }
+    },
+    {
+      "id": "56b0995b6312",
+      "title": "Let SSMs be ConvNets: State-space Modeling with Optimal Tensor Contractions",
+      "authors": "Yan Ru Pei",
+      "rank": "Spotlight",
+      "sha256": "df4b64267a729992c26185fabe39ac17867048dbcb5f4997051c878bf10dcc04",
+      "sourcePdfSha256": "85ae7b539196dcf192904cad9c457b7694e71e2b6530362cba71c7cc7e9471f4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2501.13230",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/56b0995b6312.png",
+      "paper": "https://arxiv.org/abs/2501.13230",
+      "conference": "https://iclr.cc/virtual/2025/poster/29733",
+      "pdf": "https://arxiv.org/pdf/2501.13230#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "weight matrices basis kernels depthwise",
+      "content": {
+        "zh-CN": {
+          "heading": "四类卷积块的张量连边",
+          "analysis": "四个张量图共用左侧图例，红圆代表输入，蓝方块和绿方块分别代表权重和基核。黑点标出共享索引，交叉连线与下方瓶颈中的额外矩阵揭示收缩方式差异。",
+          "draw": "将逐通道、全连接式、分组和瓶颈配置排成两行两列，用带字母的黑节点标示共享维度。每幅配对应收缩公式，瓶颈图额外展开放在两端的投影矩阵。",
+          "revise": "增加分组图顶部两个索引的间距，交叉线仅在真实连接处加黑点。瓶颈图横向拓宽，让输入输出箭头与字母分离，依公式逐项核对各矩阵连接的指标。"
+        }
+      }
+    },
+    {
+      "id": "80058969fa33",
+      "title": "Lightweight Neural App Control",
+      "authors": "Filippos Christianos, Georgios Papoudakis, Thomas Coste, Jianye Hao, Jun Wang, Kun Shao",
+      "rank": "Spotlight",
+      "sha256": "90881267d3cfea1dc4172fbd9406f6a22aabaf4f719eb74223f81c7737734f3b",
+      "sourcePdfSha256": "5c3cb40b016c2af6910aabe96aabc997fbaab1819812bfa5928540b91ba2a22b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.17883",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/80058969fa33.png",
+      "paper": "https://arxiv.org/abs/2410.17883",
+      "conference": "https://iclr.cc/virtual/2025/poster/30577",
+      "pdf": "https://arxiv.org/pdf/2410.17883#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "手机控件三路编码与动作预测",
+          "analysis": "手机屏幕上的上下两个控件各引出图像、文字及属性编码，蓝粉白分块向量送入竖直序列。浅灰历史条目与深边当前条目区分时间，末端两箭头给出动作分量。",
+          "draw": "从屏幕的两个控件各引出 CLIP、BERT 和独热编码三路，按属性、文本、图像顺序拼接。把两枚向量放进含历史状态的序列框，再由不同位置引出动作类型与细节。",
+          "revise": "给两组编码线路各留独立的转弯区，向量分隔线对齐相应输入箭头。检查控件下标与序列中的两项一致，末端两箭头分别从结束标记和类型嵌入发出。"
+        }
+      }
+    }
+  ]
+}

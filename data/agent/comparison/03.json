@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 3,
+  "pages": 32,
+  "next": "data/agent/comparison/04.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "7b207ed0e9df",
+      "title": "Any-Order GPT as Masked Diffusion Model: Decoupling Formulation and Architecture",
+      "authors": "Shuchen Xue, Tianyu Xie, Tianyang Hu, Zijin Feng, Jiacheng Sun, Kenji Kawaguchi, Zhenguo Li, Zhi-Ming Ma",
+      "rank": "Oral",
+      "sha256": "a59f3eb08862cb23987bdba91abd8c25f43d041d9b6944e4644634773170c2b9",
+      "sourcePdfSha256": "d047b815722ce5ce7af6e1f978cfd47b9b47d1847ee6dbb93d635ade74d52d35",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/7b207ed0e9df.png",
+      "paper": "https://proceedings.mlr.press/v306/xue26k.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71083",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Causal Attention Full Attention Autoregressive",
+      "content": {
+        "zh-CN": {
+          "heading": "桥接模型拆开建模与注意力差异",
+          "analysis": "两个椭圆共享因果注意力，两个蓝色节点共享掩码扩散表述，中间节点由此连接两组单因素比较。跨两端的长弧配上打叉天平，提醒直接比较会混入两种差异。",
+          "draw": "将三种组合横排，以颜色编码生成方式，以轮廓形状编码注意力类型。相邻节点用双向箭头分别标出变化因素，上方跨端弧线配红叉天平指出混杂比较。",
+          "revise": "向两边拉开节点，使两条箭头上的因素名各自居中，避免右侧文字贴住蓝色方框。将天平与红叉整体稍微上移，在弧顶留一道白隙。"
+        }
+      }
+    },
+    {
+      "id": "7bb310a6b6f0",
+      "title": "CIG: Exploration via Conditional Information Gain",
+      "authors": "Tim Joseph, Marcus Fechner, Philipp Stegmaier, Karam Daaboul, J. Marius Zöllner",
+      "rank": "Oral",
+      "sha256": "11d403b1ebb70fe13683e981abd140d2f9588896f74b60834897dc445802f11a",
+      "sourcePdfSha256": "38be342bba9015db4a4d2deef20a3d2fb96dbf38e9c800ed6a7ef82d8c944187",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.20878",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/7bb310a6b6f0.png",
+      "paper": "https://arxiv.org/abs/2605.20878",
+      "conference": "https://neurips.cc/virtual/2026/oral/149191",
+      "pdf": "https://arxiv.org/pdf/2605.20878#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Replay Buffer Imagined rollout Hybrid",
+      "content": {
+        "zh-CN": {
+          "heading": "三种内在奖励的条件状态对照",
+          "analysis": "每行复用同一段回放与想象轨迹。实框和连线突出参与计分的上下文，虚框淡出未使用部分。跨回合重置的竖虚线与轨迹内部的弧线区分两种记忆范围。",
+          "draw": "按终身、单回合和混合奖励分三行，固定历史状态、重置线与未来三步的位置。用权重节点连接历史，用弧线回指轨迹前缀，行末写对应的条件公式。",
+          "revise": "稍微上移混合行的轨迹内比较注释，分开嵌套弧线的箭头。贯穿三行的重置线统一落在旧回合末态与新回合初态之间，保留各行状态框的虚实差异。"
+        }
+      }
+    },
+    {
+      "id": "02f150bcb589",
+      "title": "Dataset Distillation with Neural Characteristic Function: A Minmax Perspective",
+      "authors": "Shaobo Wang and Yicun Yang and Zhiyuan Liu and Chenghao Sun and Xuming Hu and Conghui He and Linfeng Zhang",
+      "rank": "Highlight",
+      "sha256": "44a6a09e45bf4241fe55fa717e0ac3b0748436872b33bfa92226e44d4e89bc59",
+      "sourcePdfSha256": "db26d847ae151979aa90b306753909ee3ef42ed3c816876e1170e84acd37326e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.20653",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/02f150bcb589.png",
+      "paper": "https://arxiv.org/abs/2502.20653",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/32462",
+      "pdf": "https://arxiv.org/pdf/2502.20653#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Real Data Synthetic Data Ours",
+      "content": {
+        "zh-CN": {
+          "heading": "从固定空间匹配到先放大再缩小",
+          "analysis": "红圆与蓝星分别表示合成数据和真实数据。上排两组图在不同固定空间内缩小距离，下排先以绿色箭头切换参数化空间，再用橙色箭头展示合成点集的移动。",
+          "draw": "画两排点集演变图，上排并列欧氏空间与希尔伯特空间中的两步匹配，下排贯通四帧展示极大极小过程。以虚线框标空间，用弧线表示两簇间的差异。",
+          "revise": "把空间标签从损失公式上方略抬高，让下排两个参数下标可辨。绿色阶段突出空间切换，橙色阶段保持空间标签不变，逐帧核对红圆和蓝星的归属。"
+        }
+      }
+    },
+    {
+      "id": "25711a474621",
+      "title": "R^2-Seg: Training-Free OOD Medical Tumor Segmentation via Anatomical Reasoning and Statistical Rejection",
+      "authors": "Shuaike Shen, Ke Liu, Jiaqing Xie, Shangde Gao, Chunhua Shen, Ge Liu, Mireia Crispin-Ortuzar, Shangqi Gao",
+      "rank": "Oral",
+      "sha256": "efc9cf6df84679d4ab44c8ec84c6b615e9e5035c8b943f0a1d91565f1276d854",
+      "sourcePdfSha256": "1d1feb4333bba508769187a4cc3177b4805326e3fa2ed1261fc36ced666bd2dc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.12691",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/25711a474621.png",
+      "paper": "https://arxiv.org/abs/2511.12691",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/oral/40334",
+      "pdf": "https://arxiv.org/pdf/2511.12691#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "分布偏移下的图文定位边界",
+          "analysis": "左右两栏沿用相同文本分布，视觉分布从蓝绿分离变为交叠。经定位模块后，底部两幅曲线用红色虚线作判别边界，右栏标出假阳性与真阳性区域。",
+          "draw": "成对展示分布内外的视觉与文本编码，固定文本侧曲线，让视觉侧两峰的重叠程度改变。每栏经橙色定位标记接到底部掩码分布，用虚线和异色文字解释判别区域。",
+          "revise": "减淡右下双峰的填色，显露交叠处的绿色轮廓与红色边界。把真假阳性标签分别移到相应峰旁，核对两栏视觉输入下标不同、文本条件相同。"
+        }
+      }
+    },
+    {
+      "id": "cd8bff082625",
+      "title": "Energy-Based Transformers are Scalable Learners and Thinkers",
+      "authors": "Alexi Gladstone, Ganesh Nanduru, Md Mofijul Islam, Peixuan Han, Hyeonjeong Ha, Aman Chadha, Yilun Du, Heng Ji, Jundong Li, Tariq Iqbal",
+      "rank": "Oral",
+      "sha256": "81c576cdc119555bc4db2865181d5f318497932a6dfb8704ba218f6c3f99718c",
+      "sourcePdfSha256": "9faca97cf869a8e00004e4baae4b8957ebb67adf782d2e80f39fabec5a154623",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2507.02092",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/cd8bff082625.png",
+      "paper": "https://arxiv.org/abs/2507.02092",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008832",
+      "pdf": "https://arxiv.org/pdf/2507.02092#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四种自回归架构的输入与输出",
+          "analysis": "橙色表示历史序列，绿色承载计算，蓝色标出候选或输出。前两栏直接预测下一项，后两栏把候选也送入模型，分别读出噪声与能量，底线划分前三种方法。",
+          "draw": "横排前馈式 Transformer、循环网络、扩散模型和能量模型。第二栏把词元竖排并逐步送进循环单元，后两栏共用历史与候选并入的布局，以输出公式体现差别。",
+          "revise": "拉开后两栏蓝色候选框与橙色前缀的缝隙，让汇入箭头清晰可追。对齐四栏的输出中心和方法名基线，底部分类横线只延伸到第三栏末端。"
+        }
+      }
+    },
+    {
+      "id": "22ad49f24f66",
+      "title": "F^3OCUS - Federated Finetuning of Vision-Language Foundation Models with Optimal Client Layer Updating Strategy via Multi-objective Meta-Heuristics",
+      "authors": "Pramit Saha, Felix Wagner, Divyanshu Mishra, Can Peng, Anshul Thakur, David Clifton, Konstantinos Kamnitsas, J. Alison Noble",
+      "rank": "Highlight",
+      "sha256": "4ca86da81ccdfca829deba34c7d413fc67dfdc3da22a5c9f37d43e6dad83c3e5",
+      "sourcePdfSha256": "28b22bd0eec2895a4b15acedd3973d485b1b0cfd46653dcc94e71d56990094e4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.11912",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/22ad49f24f66.png",
+      "paper": "https://arxiv.org/abs/2411.11912",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/34425",
+      "pdf": "https://arxiv.org/pdf/2411.11912#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "联邦选层从独立打分到联合优化",
+          "analysis": "上下两图都用粉绿层块表示两个客户端的选择。上图直接聚合，下图扩展服务器区域，以双色虚线把本地重要性、层多样性与黄色优化模块联系起来。",
+          "draw": "先用两个并列层序列展示各客户端独立选层，再在下排复用层数与颜色，展开服务器端的多目标优化。把评分反馈画成双色虚线，模型聚合另走实线。",
+          "revise": "增大下图服务器左缘的布线间距，避免粉色评分线与黑色聚合线粘连。按客户端复核层序号到服务器竖排色块的映射，上图重合选择的双色格仍要保留。"
+        }
+      }
+    },
+    {
+      "id": "c201ffaac581",
+      "title": "Comparing noisy neural population dynamics using optimal transport distances",
+      "authors": "Amin Nejatbakhsh, Victor Geadah, Alex H. Williams, David Lipshutz",
+      "rank": "Oral",
+      "sha256": "fab0d3bbd2f1a7ca45e55873372a1f2ec35fd59b02194462989414d4331ff1e6",
+      "sourcePdfSha256": "8ea2d20373a674fcd3fd850f46ac618531ed63af1ae71f04f69e5629481cc006",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.14421",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/c201ffaac581.png",
+      "paper": "https://arxiv.org/abs/2412.14421",
+      "conference": "https://iclr.cc/virtual/2025/oral/31814",
+      "pdf": "https://arxiv.org/pdf/2412.14421#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "红蓝神经轨迹的三种对齐",
+          "analysis": "左侧把两群神经元的脉冲序列转为红蓝轨迹，右侧重复同一状态空间，依次加粗均值、叠加分时椭圆、用虚线匹配整条轨迹。",
+          "draw": "横排四格，首格上下对应多次试验脉冲与放电状态轨迹。后三格淡化单次轨迹，分别突出均值箭头、各时刻边缘分布和因果最优传输的路径配对。",
+          "revise": "给相邻的后两格标题腾出间距，降低重叠椭圆的填充浓度。末格保留折线路径的原始拐点，让黑色虚线箭头准确落在配对位置。"
+        }
+      }
+    },
+    {
+      "id": "2b0c69f0e3c0",
+      "title": "CausalBind: Causal Modeling and Learning for Protein-Molecule Virtual Screening",
+      "authors": "Loka Li, Jin Tian, Kun Zhang",
+      "rank": "Oral",
+      "sha256": "9c9e508ac40eca11bafcce0d07401435b65244ab7351874a3869b3f9a7da19fa",
+      "sourcePdfSha256": "11fa81582c48e36f6a94ff631c6d5bfd430a8a707d7ac4131c2233636ca56baf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.07340",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/2b0c69f0e3c0.png",
+      "paper": "https://arxiv.org/abs/2610.07340",
+      "conference": "https://neurips.cc/virtual/2026/poster/151296",
+      "pdf": "https://arxiv.org/pdf/2610.07340#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Small Contact Interface Hydrogen Bond",
+      "content": {
+        "zh-CN": {
+          "heading": "全表面对齐与局部接触放大图",
+          "analysis": "左右都由灰色表面缩略图引出局部放大。左侧棕红箭头铺满表面与网格之间，右侧青色轮廓和绿色标记集中在狭小界面，形成疏密对照。",
+          "draw": "采用相同视角并排摆放两幅表面放大图，左侧用成排细箭头表现密集对应，右侧仅高亮已有局部接触标记，从图外用深蓝引线标明各类作用。",
+          "revise": "缩小左右两组灰色放大箭头的箭头尖，保留相同裁取尺度。将右边长标签分行对齐，错开末两条引线与青色轮廓，不移动已有接触标记。"
+        }
+      }
+    }
+  ]
+}

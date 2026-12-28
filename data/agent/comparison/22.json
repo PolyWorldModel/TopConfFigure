@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 22,
+  "pages": 32,
+  "next": "data/agent/comparison/23.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "5daaaf8838f0",
+      "title": "Decoupling Skeleton and Flesh: Efficient Multimodal Table Reasoning with  Disentangled Alignment and Structure-aware Guidance",
+      "authors": "Yingjie Zhu, Xuefeng Bai, Kehai Chen, Yang Xiang, Youcheng Pan, Xiaoqiang Zhou, Min Zhang",
+      "rank": "Spotlight",
+      "sha256": "c1c6f6b2ff2c1940d5b2a05b212335750bd7947e642c7840e2c4aa39876994cf",
+      "sourcePdfSha256": "f50c6ffa58a73760080e005eba5fe333b660bae03dc0eb5739f04453aceb4bf8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/5daaaf8838f0.png",
+      "paper": "https://proceedings.mlr.press/v306/zhu26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64262",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "SFT / RL Training Catastrophic",
+      "content": {
+        "zh-CN": {
+          "heading": "表格推理的三条处理路线",
+          "analysis": "三条虚线框横带共用右端输出位置。上排突出标注数据与训练回路，中排围绕模型布置外接工具，下排用绿色串起小规模对齐、探索、抽取和推理。",
+          "draw": "纵向对照微调、工具增强与结构引导三条表格推理路线。分别画数据投入、双向工具调用和内部推理步骤，把资源需求及限制做成贴近对应流程的短标签。",
+          "revise": "让三排输出框严格对齐，微调与对齐的数据量标签统一字号。中排三组工具线错开箭头端，底部探索到推理的三个图标等距排列，保留红绿评估标签。"
+        }
+      }
+    },
+    {
+      "id": "28a1f90adacc",
+      "title": "Beyond Linear Approximations: A Novel Pruning Approach for Attention Matrix",
+      "authors": "Yingyu Liang, Jiangxuan Long, Zhenmei Shi, Zhao Song, Yufa Zhou",
+      "rank": "Poster",
+      "sha256": "afa92183628ff8c3c6c9eb8416a89b13f34f4452151c5e6983b9f556ef633174",
+      "sourcePdfSha256": "f84363ec69cea9bb48198442d2f98353735700d10d6a099a5929680b75bed69a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.11261",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/28a1f90adacc.png",
+      "paper": "https://arxiv.org/abs/2410.11261",
+      "conference": "https://iclr.cc/virtual/2025/poster/28105",
+      "pdf": "https://arxiv.org/pdf/2410.11261#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Softmax",
+      "content": {
+        "zh-CN": {
+          "heading": "融合注意力与双投影掩码对照",
+          "analysis": "上式在输入及其转置之间插入一对掩码和融合权重，外套 Softmax。下方并列查询、键的独立乘积，绿色长矩形与土黄、灰色方块展示各矩阵维度。",
+          "draw": "用有尺寸括号的矩形拼出剪枝公式。上排展示单掩码与融合权重逐元素相乘后夹在输入及其转置之间，下排拆成两组各有掩码的查询和键投影。",
+          "revise": "缩小各矩阵尺寸括号与边框的间距，空出逐元素乘号两侧的距离，避免与维度字母混读。调整下排居中间隙，维持查询和键各自的下标配对。"
+        }
+      }
+    },
+    {
+      "id": "2cbbcadeee9b",
+      "title": "Multi-Track Message Passing: Tackling Oversmoothing and Oversquashing in Graph Learning via Preventing Heterophily Mixing",
+      "authors": "Hongbin Pei, Yu Li, Huiqi Deng, Jingxin Hai, Pinghui Wang, Jie Ma, Jing Tao, Yuheng Xiong, Xiaohong Guan",
+      "rank": "Spotlight",
+      "sha256": "1f0743d52196a8c90cb86584bb46e48b4b1460c9d35e102e04379253f9d798c3",
+      "sourcePdfSha256": "3416fddcf186dc1ffe2ed8fe4f9cb8758e2306f499142658746aca8b829b835c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/2cbbcadeee9b.png",
+      "paper": "https://proceedings.mlr.press/v235/pei24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/35130",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "图消息过平滑与过压缩双轨对照",
+          "analysis": "左列用短链展示过平滑，右列用长有向图展示过压缩。上排节点特征条逐层混色，下排粉蓝轨道分开传播，实弧和虚弧区分写入特征与读回消息。",
+          "draw": "按问题分左右、按传播方法分上下，画出短链两轮和长图多轮的信息传播。每个节点下排三格特征条，底行将特征分入红蓝轨道，末端再用虚箭头连回所属节点。",
+          "revise": "给上下两排输出特征条预留独立竖列，避免与读回虚弧挤在一起。逐个核对空白格、混色格以及实虚箭头朝向，保留长图省略段和传播次数。"
+        }
+      }
+    },
+    {
+      "id": "e1c600035172",
+      "title": "HESTIA: A Hessian-Guided Differentiable Quantization-Aware Training Framework for Extremely Low-Bit LLMs",
+      "authors": "Guoan Wang, Feiyu Wang, Zongwei Lv, Yikun Zong, Tong Yang",
+      "rank": "Poster",
+      "sha256": "af99054d3d475ef2f4b01ca72190c28e8cfa4a6aa8071a029dc2ed4c425abaae",
+      "sourcePdfSha256": "857d023c442a1631d0d5f6b5d135fc860b5ba9c62b64aa71f736d7c3b146c56b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.20745",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/e1c600035172.png",
+      "paper": "https://arxiv.org/abs/2601.20745",
+      "conference": "https://neurips.cc/virtual/2026/poster/148592",
+      "pdf": "https://arxiv.org/pdf/2601.20745#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Non-differentiable Differentiable No true gradients",
+      "content": {
+        "zh-CN": {
+          "heading": "硬量化与温控软量化回传对照",
+          "analysis": "左栏蓝色阶梯与下方恒等替代线之间标红叉，红色箭头表示近似梯度回传。右栏叠加不同温度的平滑曲线，用金色路径连接基于海森矩阵的退火模块。",
+          "draw": "将直通估计和温控软量化排成镜像双栏，每栏上部画从左向右的前向量化，下部向左回传。左侧信号断点用红叉，右侧用多温度函数图和金色退火框表达可微路径。",
+          "revise": "放大右栏曲线图内的温度图例，提高最浅温度线与背景的对比度。压低退火插画的饱和度，保留左栏断点和右栏贯通的回传箭头及两类权重记号。"
+        }
+      }
+    },
+    {
+      "id": "e78113facd22",
+      "title": "Don't Reinvent the Wheel, Just Realign the Spokes: Resource-Efficient Federated Fine-Tuning via Rank-Wise Expert Assembly",
+      "authors": "Yebo Wu, Jingguang Li, Zhijiang Guo, Li Li",
+      "rank": "Spotlight",
+      "sha256": "e12fc621c1faacf02d69cb562ab24e2621c29b879d9470e998a1fd3eb9cf3d25",
+      "sourcePdfSha256": "661053d1a0e0732f994ed0481909ba024ea96162438befafaaf60258489a5e20",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/e78113facd22.png",
+      "paper": "https://proceedings.mlr.press/v306/wu26ab.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65026",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "LoRA Router Rank-Wise Router",
+      "content": {
+        "zh-CN": {
+          "heading": "从整套低秩模块到按秩路由",
+          "analysis": "左右两套联邦微调框架共用雪花标识冻结权重。左边火焰附在两块低秩矩阵上，右边移到路由器旁，客户端双向箭头也随之更换传输对象。",
+          "draw": "把传统微调和按秩选专家并排画成两套通信图。以成对梯形表示低秩矩阵，右侧从仓库分任务引下彩色专家，在下方画配额输入和可训练路由器。",
+          "revise": "淡化手机插画阴影，拉开右侧仓库下发虚线与路由器上行虚线的间距。保留两块初始矩阵旁的火焰和专家上的雪花，检查通信箭头仍是双向。"
+        }
+      }
+    },
+    {
+      "id": "621ea33a59f6",
+      "title": "CrossMPT: Cross-attention Message-passing Transformer for Error Correcting Codes",
+      "authors": "Seong-Joon Park, Hee-Youl Kwak, Sang-Hyo Kim, Yongjune Kim, Jong-Seon No",
+      "rank": "Poster",
+      "sha256": "72b6d053bfb619604b87f6776bf3bc7269d0b1b31c9440d2ef5dcae6cd43753e",
+      "sourcePdfSha256": "fadd21826a9e5013b5554777f26a8df189e9d05d088c0c7bfded77288f069074",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.01033",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/621ea33a59f6.png",
+      "paper": "https://arxiv.org/abs/2405.01033",
+      "conference": "https://iclr.cc/virtual/2025/poster/28830",
+      "pdf": "https://arxiv.org/pdf/2405.01033#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Parity check matrix Mask matrix of ECCT Mag-syn",
+      "content": {
+        "zh-CN": {
+          "heading": "完整掩码与转置分块对照",
+          "analysis": "两侧从相同的黑白校验矩阵出发。左边在完整方阵中用红框标出两个非对角块，右边只呈现对应的横、竖矩形，直观看出原矩阵和转置的关系。",
+          "draw": "并排画相同的二值校验矩阵，各以粗箭头引出注意力掩码。左侧保留完整网格并强调两个交叉区域，右侧沿原方阵位置单列这两块，标清矩阵和转置。",
+          "revise": "将红框改成较细描边，减轻橙色覆盖，使块内深浅格与图例对应。左右按相同格距对齐，逐格核查横块与竖块保持转置关系，留空处不要补格。"
+        }
+      }
+    },
+    {
+      "id": "72ba1b884037",
+      "title": "Optimizing Adaptive Attacks against Watermarks for Language Models",
+      "authors": "Abdulrahman Diaa, Toluwani Aremu, Nils Lukas",
+      "rank": "Spotlight",
+      "sha256": "85aad82a0de8960592dd6d3062238f42068a88509c5774672314f8413dbd6d1a",
+      "sourcePdfSha256": "13a8bff9f21bed71ff93252978a77dac4efed3fdbe4502239c1c5e239764c15f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/72ba1b884037.png",
+      "paper": "https://proceedings.mlr.press/v267/diaa25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46148",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Secret key KeyGen Paraphrase",
+      "content": {
+        "zh-CN": {
+          "heading": "水印评估的双层角色分界",
+          "analysis": "水平虚线把提供方和评估场景分为上下两层，浅绿与浅蓝框沿列对齐。钥匙图标旁的标签区分两种身份，跨区虚线在视觉上有别于层内实线。",
+          "draw": "以双层角色泳道呈现水印评估的概念对照，绿色框表示标识与核验环节，蓝色框表示模型，粉色框单列文本变体。用抽象钥匙图标区分身份，保留横向分界。",
+          "revise": "将角色名移入左侧窄栏，给横向分界虚线留出上下空白，减轻斜虚线交叉处的拥挤。保持上下两行核验框齐边，区分图标标签与底部括注。"
+        }
+      }
+    },
+    {
+      "id": "50e9cdda6d56",
+      "title": "Reducing Transformer Key-Value Cache Size with Cross-Layer Attention",
+      "authors": "William Brandon, Mayank Mishra, Aniruddha Nrusimha, Rameswar Panda, Jonathan Ragan Kelly",
+      "rank": "Poster",
+      "sha256": "2f5e289b392ecc7e44d7c28ac15521483b30601dcdcd065c64f8c4a3b56514b7",
+      "sourcePdfSha256": "1ecbd39c150d725a216d9e9409af7999a6a81e43938f4e03924a688b29fa67c4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.12981",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/50e9cdda6d56.png",
+      "paper": "https://arxiv.org/abs/2405.12981",
+      "conference": "https://neurips.cc/virtual/2024/poster/95548",
+      "pdf": "https://arxiv.org/pdf/2405.12981#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Attention Transformer with Traditional Transformer",
+      "content": {
+        "zh-CN": {
+          "heading": "相邻注意力层共享键值投影",
+          "analysis": "两列都从下往上堆叠两层注意力。左图每层各有红色键值投影，右图只在下层保留一处，并用一根跨层红线接入上层注意力，黑线展示其余计算和残差。",
+          "draw": "按相同高度并排搭建传统与跨层注意力，逐层放置归一化、投影、注意力、加法和前馈模块。仅把键值路径涂红，在共享侧将下层投影分送两个注意力框。",
+          "revise": "在红色跨层竖线穿过黑色残差线的两处扩大断线间隙，避免误读为相加。保持右上查询投影独立，红线箭头直达注意力侧边，左右两列加号对齐。"
+        }
+      }
+    }
+  ]
+}

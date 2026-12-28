@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 3,
+  "pages": 20,
+  "next": "data/agent/analysis/04.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8738dead4ba1",
+      "title": "Generative Social Choice: The Next Generation",
+      "authors": "Niclas Boehmer, Sara Fish, Ariel D. Procaccia",
+      "rank": "Oral",
+      "sha256": "4b28359984f71e7f405a2f87272e5158019cd6e6e6eee121e26973ade337c5c8",
+      "sourcePdfSha256": "a1e89f2f72f13ee58537c5764a666c48076252f3829773b0fa57cd21475023a1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/8738dead4ba1.png",
+      "paper": "https://proceedings.mlr.press/v267/boehmer25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45972",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "complex uniform fast",
+      "content": {
+        "zh-CN": {
+          "heading": "四组误差设定与灰色理论排除区",
+          "analysis": "四幅折线按参数组合横向排列，橙绿蓝区分三种过程。灰色矩形沿图顶改变范围，标出理论保证排除的区域，曲线给出各横轴取值下的平均最大违规量。",
+          "draw": "在四组误差设定下逐点绘出三种过程的平均最大违规量，横轴统一为参数 c。依各组理论边界填浅灰矩形，图底以数学式标明四个参数的取值。",
+          "revise": "将重复图例合成一行，给蓝绿重合线配不同点形。保留首图较小的纵轴量程，按各自坐标复查灰区左下角，尤其注意末图仅覆盖右上小块。"
+        }
+      }
+    },
+    {
+      "id": "a7377e80276e",
+      "title": "A Phase Transition between Positional and Semantic Learning in a Solvable Model of Dot-Product Attention",
+      "authors": "Hugo Cui, Freya Behrens, Florent Krzakala, Lenka Zdeborová",
+      "rank": "Spotlight",
+      "sha256": "ef2d920a9a62f0c52d33fa651c27962beb2e206392cc94776c952c6de9923568",
+      "sourcePdfSha256": "70b36933571cf3bdbb8969a12154d9c946b81e12daacc3ad88d3e20ce9d9363c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.03902",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/a7377e80276e.png",
+      "paper": "https://arxiv.org/abs/2402.03902",
+      "conference": "https://neurips.cc/virtual/2024/poster/96203",
+      "pdf": "https://arxiv.org/pdf/2402.03902#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "positional semantic sample complexity",
+      "content": {
+        "zh-CN": {
+          "heading": "从注意力双谷到学习相图",
+          "analysis": "左栏以粉蓝方框区别教师的语义和位置项，中栏沿用两色标记损失曲面的两个极小值，右栏在样本复杂度与混合权重平面展示损失差。",
+          "draw": "画三栏注意力学习示意图，依次摆放词元与师生公式、带两处谷底标记的曲面及零值居中的双色热图。用绿虚线叠加分界，标出各区域损失较低的机制。",
+          "revise": "稍加深中间曲面的浅色网格，把两处文字移离斜轴。右图压缩区域标签以避开绿虚线，核对色条正负与两种谷底颜色的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "bdca513b4153",
+      "title": "Accelerating Optimization via Differentiable Stopping Time",
+      "authors": "Zhonglin Xie, Yiman Fong, Haoran Yuan, Zaiwen Wen",
+      "rank": "Spotlight",
+      "sha256": "7f37a5c79c3f6252ce0a4350e0b9cdd00821107715107248758f1f4c09aa0f67",
+      "sourcePdfSha256": "de96f351744dd974ddb753e4a012236d8c3ab3dead8d0383295ca2e912cf58fe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.22509",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/bdca513b4153.png",
+      "paper": "https://arxiv.org/abs/2505.22509",
+      "conference": "https://neurips.cc/virtual/2025/poster/118578",
+      "pdf": "https://arxiv.org/pdf/2505.22509#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "TJ (solid) NJ (transparent)",
+      "content": {
+        "zh-CN": {
+          "heading": "等高线轨迹与停止时间双轴放大图",
+          "analysis": "左图红绿路径从同一点出发，实线和带点虚线区分连续流与离散步。右图借双纵轴及局部放大窗，比较多个阈值下停止时间与步数随参数的变化。",
+          "draw": "在等高线上叠画两组预条件参数的连续和离散路径，用星与三角标出停止点。旁图按阈值着色，深浅线分别读连续时间与离散步数，放大小参数区间。",
+          "revise": "压缩左图图例中的重复符号并移离起始轨迹，放大蓝色停止边界附近的终点标记。右图插窗内外均保持左读时间、右读步数，核对取景框的参数范围。"
+        }
+      }
+    },
+    {
+      "id": "ac5ab4315fcb",
+      "title": "How Do Large Language Monkeys Get Their Power (Laws)?",
+      "authors": "Rylan Schaeffer, Joshua Kazdan, John Hughes, Jordan Juravsky, Sara Price, Aengus Lynch, Erik Jones, Robert Kirk, Azalia Mirhoseini, Sanmi Koyejo",
+      "rank": "Oral",
+      "sha256": "ad6a9ee28a54c026acab9a2f64287e9bcc9b2a9f5c9f489563af4326b2efc421",
+      "sourcePdfSha256": "26983b490b2554c9deee8f11d3641297591c3b5b91a39c20094b6d303974234c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/ac5ab4315fcb.png",
+      "paper": "https://proceedings.mlr.press/v267/schaeffer25a.html",
+      "conference": "https://icml.cc/virtual/2025/oral/47224",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "Model MATH Pythia 70M",
+      "content": {
+        "zh-CN": {
+          "heading": "重复采样次数与负对数指标双图",
+          "analysis": "上下两张双对数图分别展示数学任务与安全评估，横向均为尝试次数。多组彩色实线伴有同色虚线，下图粉线单独下探至图底，右侧两组图例分别标明模型。",
+          "draw": "将两类重复采样实验上下排列，以尝试次数为横轴，成功率的负对数为纵轴，两轴都用对数刻度。实线与相应虚线同色，两幅模型图例分别排在右边。",
+          "revise": "统一上下绘图区的宽度，给下图较长的模型名留足右栏。保留下图粉线触及坐标下界的位置，勿延长实测线。分别核对两图的模型名与线色。"
+        }
+      }
+    },
+    {
+      "id": "125cc104069e",
+      "title": "The Algorithm Is Not the Behavior: Learned Priors Override Look-Ahead in a Chess-Playing Neural Network",
+      "authors": "Elias Sandmann, Sebastian Lapuschkin, Wojciech Samek",
+      "rank": "Oral",
+      "sha256": "45f79b30fb2ada907fbf0e999fc9f39cef5196e8393f998caafa4dac05614bdb",
+      "sourcePdfSha256": "ca9fe7a6cdc526c5d155c1b76b81fd431726b2f92470507a57702e20e000aece",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2508.21380",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/125cc104069e.png",
+      "paper": "https://arxiv.org/abs/2508.21380",
+      "conference": "https://neurips.cc/virtual/2026/oral/152269",
+      "pdf": "https://arxiv.org/pdf/2508.21380#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "棋局快照串联逐层着法概率",
+          "analysis": "左下折线以青绿和红色追踪胜着与败着，虚线把层位连到上方棋盘。末端分叉至右侧两个后续局面，水平条另示胜和负概率。",
+          "draw": "以层序为横轴画各候选着法概率，灰线淡化其余走法，挑出关键层在上方配棋盘与落子箭头，输出端按走法引到相应残局和胜和负条图。",
+          "revise": "把三个层位的黑色引线错开走线，强化末段红绿折线的交点可读性，确保右侧胜和负标签对准各自的条，勿把局面胜率当作出招概率。"
+        }
+      }
+    },
+    {
+      "id": "ab4e6c6bb99d",
+      "title": "Emergent Equivariance in Deep Ensembles",
+      "authors": "Jan E Gerken, Pan Kessel",
+      "rank": "Oral",
+      "sha256": "f9c97ec3cac352b2bb09c3dda47310dd748fe8cffc613750cc75c6ec69ea000b",
+      "sourcePdfSha256": "5a4cf5316d4ab12c0d1757093c30f400045f2cf59e0adb7c2f6286a84fce942c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/ab4e6c6bb99d.png",
+      "paper": "https://proceedings.mlr.press/v235/gerken24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35462",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "集成旋转不变性的三列局部放大",
+          "analysis": "训练、测试和分布外数据各占一列，实线和色带描绘成员表现。下排放大椭圆圈出的近零区域，可见集成均值虚线随规模增大逐渐接近红色 NTK 基准。",
+          "draw": "按数据划分排三列，上排以集成规模为对数横轴叠加成员波动带和均值虚线，下排放大各列近零段，用相同颜色代表网络宽度并保留 NTK 参照线。",
+          "revise": "把虚线椭圆的连接线移到刻度文字外侧，用浅色细线区分放大框与坐标轴，逐列匹配放大前后的叉号位置，同时保留各自纵轴量级。"
+        }
+      }
+    },
+    {
+      "id": "e9dbc4d150ba",
+      "title": "LLM-SRBench: A New Benchmark for Scientific Equation Discovery with Large Language Models",
+      "authors": "Parshin Shojaee, Ngoc-Hieu Nguyen, Kazem Meidani, Amir Barati Farimani, Khoa D Doan, Chandan K. Reddy",
+      "rank": "Oral",
+      "sha256": "aaca92440c28cf10675f750845319a9c6154d082de2098e6a7f122e5b085fa7f",
+      "sourcePdfSha256": "8d0fae4e76182ca34ae921d16110363dbfa7d6dc9a0ba7e1869f4f109068c0d3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/e9dbc4d150ba.png",
+      "paper": "https://proceedings.mlr.press/v267/shojaee25a.html",
+      "conference": "https://icml.cc/virtual/2025/oral/47220",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "候选搜索的数值与符号双误差",
+          "analysis": "三色虚线配圆点和正倒三角，按候选数量展示数值误差，左轴跨多个数量级。三条同色水平实线对应右轴最终符号误差，数值写在右端。",
+          "draw": "沿横轴排列搜索候选数，左轴以数量级和独立零位显示数值误差，右轴读最终符号误差，用三套颜色同时编码带点虚线与对应的水平实线。",
+          "revise": "拉开横轴前两个紧邻的候选数标签，将水平线数值放在右轴内侧并与虚线错开，保留底端零位，防止将两类误差按同一刻度读取。"
+        }
+      }
+    },
+    {
+      "id": "c07e4cb72f33",
+      "title": "Training Generalizable Collaborative Agents via Strategic Risk Aversion",
+      "authors": "Chengrui Qu, Yizhou Zhang, Nicolas Lanzetti, Eric Mazumdar",
+      "rank": "Oral",
+      "sha256": "b9676677ad9a2643dd553a09c7b5e4e6ee44787d83755c8960161c000fbefb5e",
+      "sourcePdfSha256": "872e534739d5e648da9e4687f68e1c4daf30ee48c2c2334d5d3dd56c1e0e9d04",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.21515",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/c07e4cb72f33.png",
+      "paper": "https://arxiv.org/abs/2602.21515",
+      "conference": "https://neurips.cc/virtual/2026/oral/151686",
+      "pdf": "https://arxiv.org/pdf/2602.21515#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "风险厌恶下的效用峰与合作分支",
+          "analysis": "两图共用风险厌恶程度横轴。左侧蓝色效用曲线先升后降，末端空心圆区分端点；右侧合作概率的上下分支汇合，双向箭头标出固定位置的差距。",
+          "draw": "以风险厌恶参数为两图共同横轴，左图用三条水平参考线衬托均衡效用峰值，右图画合作概率中支与上下弯支，用竖向双箭头量出分支间隔。",
+          "revise": "把左侧分式刻度的行距拉开，保留末点白心及参考线位置，右图将差距符号挪到箭身一侧，确认双箭头连接上下支且中支连续穿过汇合点。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "metrics",
+  "page": 10,
+  "pages": 15,
+  "next": "data/agent/metrics/11.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "92dd02c83b73",
+      "title": "DPIAgent: Divide, Protocol, Isolate for Agentic Reproduction Test Generation",
+      "authors": "Hao Liu, Steven Liu, Xin Zhang, Jane Luo, Yu Kang, Jie Wu, Fangkai Yang, Yangyu Huang, Pengfei Gao, Scarlett Li, and Yan Lu",
+      "rank": "Poster",
+      "sha256": "e4d07e8615e43c378a19713be4cb77fb4741d812a841803b5978cd291abea881",
+      "sourcePdfSha256": "3f35f97b391551e3d7c5c4f6ad80e26a898f958ce7dae33c2070529286f9d27e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2608.23341",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/92dd02c83b73.png",
+      "paper": "https://arxiv.org/abs/2608.23341",
+      "conference": "https://neurips.cc/virtual/2026/poster/150275",
+      "pdf": "https://arxiv.org/pdf/2608.23341#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "GPT-5-Mini SWE-Agent Claude-Opus-4.5",
+      "content": {
+        "zh-CN": {
+          "heading": "三种骨干模型的成功率与步数差",
+          "analysis": "左右两图用蓝色交叉纹和绿色实填表示加入 DPI 前后。每对柱顶都附误差棒与跨柱括号，左图绿字写成功率增量，右图棕红字写步数减量。",
+          "draw": "按相同模型顺序并排画两组配对柱图，一幅展示成功率，一幅展示智能体步数。括号置于较高误差棒上方，写带符号的差值，图下标明指标优劣方向。",
+          "revise": "左图突出纵轴从 50% 起算的刻度，右图保留零基线。让每个差值括号横跨同组柱心，避开误差棒顶帽，特别为右图最高一组留出上边距。"
+        }
+      }
+    },
+    {
+      "id": "197487ca3aa3",
+      "title": "Solving Inequality Proofs with Large Language Models",
+      "authors": "Pan Lu, Jiayi Sheng, Luna Lyu, Jikai Jin, Tony Xia, Alex Gu, James Zou",
+      "rank": "Spotlight",
+      "sha256": "4a6c4e3e9a999de443127221693cc7dacf88af7a5986305b3daac42845dd3b25",
+      "sourcePdfSha256": "a70ff55ea725929cd8da7de1bf3003020e599ec6fb0f15e51cb6e819b380e990",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.07927",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/197487ca3aa3.png",
+      "paper": "https://arxiv.org/abs/2506.07927",
+      "conference": "https://neurips.cc/virtual/2025/poster/121573",
+      "pdf": "https://arxiv.org/pdf/2506.07927#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Gemini 2.5 Pro Grok 3 mini DeepSeek-R1",
+      "content": {
+        "zh-CN": {
+          "heading": "四类模型答对与完整证明的差距",
+          "analysis": "四幅分组柱图按推理或聊天、闭源或开源划分模型。每组深浅柱分别表示答案正确率和整体正确率，红色下箭头与差值把两种判分标准的落差标在柱旁。",
+          "draw": "按各类别模型数量分配四个面板宽度，紫蓝绿红分组，组内以同色深浅绘制两项正确率。每柱上标实测值，从深柱顶引红箭头指向浅柱数值。",
+          "revise": "加宽最后两栏，避免较长模型名称连读。将红色差值与浅柱上方黑字错开，统一各面板百分比刻度的垂直位置，低矮柱也要保留精确高度。"
+        }
+      }
+    },
+    {
+      "id": "db447a7526b3",
+      "title": "In Good GRACES: Principled Teacher Selection for Knowledge Distillation",
+      "authors": "Abhishek Panigrahi, Bingbin Liu, Sadhika Malladi, Sham Kakade, Surbhi Goel",
+      "rank": "Poster",
+      "sha256": "176f2b97acf29aaa6d6f5cf36e67482e5bd6f8a64d508c3b4c916790458a2345",
+      "sourcePdfSha256": "074130ba52b0444950f0634b56f32242e194667c3103e9517c336df792e2a4b0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.02833",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/db447a7526b3.png",
+      "paper": "https://arxiv.org/abs/2511.02833",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007624",
+      "pdf": "https://arxiv.org/pdf/2511.02833#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "教师选择分数的相关性与遗憾值",
+          "analysis": "左图在四种评分方法下成对排列绿蓝柱，对照两项任务的秩相关。右图改按教师家族分组，以四种柱色比较性能遗憾，纵轴箭头提示两项指标方向相反。",
+          "draw": "将两幅柱图并置，左边横轴列教师评分方法、颜色区分任务，右边横轴列教师家族、颜色区分评分方法。柱顶保留小数，并在纵轴标题加优劣方向箭头。",
+          "revise": "增大两图间距，为右图竖排标题留白。将首组接近等高的四个数值上下错开，保证末组贴近零线的橙粉短柱仍可分辨，两幅图例各留在本图内。"
+        }
+      }
+    },
+    {
+      "id": "bd6c0ab9459d",
+      "title": "Gambling-Based Confidence Sequences for Bounded Random Vectors",
+      "authors": "Jongha Jon Ryu, Gregory W. Wornell",
+      "rank": "Spotlight",
+      "sha256": "964b5e02a086d88d763b6b02d34e9c4f941de19ead4f6d69793fe741e5501448",
+      "sourcePdfSha256": "554582bab89da348768fe4cae3c0becb59abcc4c21e5330bc6844087a8e69f68",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/bd6c0ab9459d.png",
+      "paper": "https://proceedings.mlr.press/v235/ryu24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33151",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Sanov Sison-Glaz",
+      "content": {
+        "zh-CN": {
+          "heading": "六种类别分布下的置信集体积与覆盖",
+          "analysis": "六列用不同均值向量作标题，三行依次画相对体积、相对基准的体积比和逐时覆盖率。实虚线区分时间一致性，中排红色水平线突出比值为一的位置。",
+          "draw": "按类别均值分布排六列时间曲线，各列共用体积、体积比与覆盖率三层刻度。中排只展开两种组合方法对红色基准的比值，右侧统一列出方法及线型。",
+          "revise": "给分数向量标题增加横向间隔，保持每行纵轴范围一致。将红色单位比值线置于蓝棕曲线下方，保留下排虚线离开可视范围时的断口与原始波动。"
+        }
+      }
+    },
+    {
+      "id": "8e34a954ad68",
+      "title": "TabArena: A Living Benchmark for Machine Learning on Tabular Data",
+      "authors": "Nick Erickson and Lennart Purucker and Andrej Tschalzev and David Holzmüller and Prateek Mutalik Desai and David Salinas and Frank Hutter",
+      "rank": "Spotlight",
+      "sha256": "c69f25f54d695bd06111c63b507d318a571253603a4e0d8a45c96920aa2a1104",
+      "sourcePdfSha256": "8853fd1a1eb09ee7c25bf6f48a194a8e718103774d39af5bcc402b2c41a735e5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.16791",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/8e34a954ad68.png",
+      "paper": "https://arxiv.org/abs/2506.16791",
+      "conference": "https://neurips.cc/virtual/2025/poster/121499",
+      "pdf": "https://arxiv.org/pdf/2506.16791#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Default Linear ExtraTrees",
+      "content": {
+        "zh-CN": {
+          "heading": "三层嵌套柱展示表格模型排名",
+          "analysis": "每个模型位置用宽绿、中橙、窄蓝三层覆盖柱表示集成、调参与默认设置，同色竖线标出误差。上方黑虚线给出参考系统分数，模型名分两排错列。",
+          "draw": "沿模型轴使用同心不同宽度的覆盖柱，以纵轴绝对位置读取各配置的评分。每层顶部配同色误差线，横贯图面的黑虚线标参考系统与时间预算。",
+          "revise": "增加纵轴顶部余量，露出最右侧绿色误差线的末端，并拉开相邻模型名与指向箭头的间距。保留非零纵轴起点及仅出现单色柱的模型，勿补造配置。"
+        }
+      }
+    },
+    {
+      "id": "edcc67786dcc",
+      "title": "On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes",
+      "authors": "Rishabh Agarwal, Nino Vieillard, Yongchao Zhou, Piotr Stanczyk, Sabela Ramos, Matthieu Geist, Olivier Bachem",
+      "rank": "Poster",
+      "sha256": "46cff67b3883b7ee827daf0a9de29374051dc47736055b4cc8106bc5eeea5ca2",
+      "sourcePdfSha256": "a81c71fa0cd15506642092790d854347f030c29ee1d6aa643b55aa51348e6869",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.13649",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/edcc67786dcc.png",
+      "paper": "https://arxiv.org/abs/2306.13649",
+      "conference": "https://iclr.cc/virtual/2024/poster/19484",
+      "pdf": "https://arxiv.org/pdf/2306.13649#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "T5-Small T5-Base T5-Large",
+      "content": {
+        "zh-CN": {
+          "heading": "三项任务随学生规模变化的蒸馏曲线",
+          "analysis": "摘要、翻译和推理三栏共享学生规模横轴，纵轴采用各任务指标。绿色星形实线突出在线策略蒸馏，三条虚线表示对照，灰色点划线标教师表现。",
+          "draw": "横排三项任务，在每个学生模型名下加参数量。用圆、方、菱形虚线对照绿色星标实线，横置教师参考线并沿用已有增幅标注，顶部共享方法图例。",
+          "revise": "将图例色块改为与曲线一致的点形和线段，让浅蓝菱形与深蓝方形易辨。右栏末端绿星压在教师线附近，调整图层顺序使两者可见，保留原始高度。"
+        }
+      }
+    },
+    {
+      "id": "0b87eec49689",
+      "title": "Efficiently Aligning Draft Models via Parameter- and Data-Efficient Adaptation",
+      "authors": "Luxi Lin, Zhihang Lin, Zhanpeng Zeng, Yuhao Chen, Qingyu Zhang, Jixiang Luo, Xuelong Li, Rongrong Ji",
+      "rank": "Poster",
+      "sha256": "41bb444d20f2677f21f6db632113e14dfa63c5c05d95473187a9b6a1f97025f0",
+      "sourcePdfSha256": "4e7c9353bc298bae05133e27ff58993bd1948d7d3d71dc1964f2ebc4e8f0e5a4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.09527",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/0b87eec49689.png",
+      "paper": "https://arxiv.org/abs/2603.09527",
+      "conference": "https://neurips.cc/virtual/2026/poster/153042",
+      "pdf": "https://arxiv.org/pdf/2603.09527#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "草稿与目标配对的接受长度差",
+          "analysis": "四根杏色柱分别表示不同草稿与目标模型组合，柱顶直接给出平均接受长度。第二根低柱两侧各有一支双头箭头，用带符号差值标明相邻变化。",
+          "draw": "按草稿模型指向目标模型的写法排列四项配对，纵轴从零起画同色柱。由前三根柱顶向间隙伸出短横线，以双头箭头和有符号差值标出下降与回升，第四柱独立标值。",
+          "revise": "增大配对名称中下标与箭头的间距，让差值文字以白底断开纵向标线。核对左右两支箭头都从第二柱高度出发，分别对齐第一、第三柱顶，避免延伸至第四柱。"
+        }
+      }
+    },
+    {
+      "id": "f5ebf0d05b8c",
+      "title": "MMTok: Multimodal Coverage Maximization for Efficient Inference of VLMs",
+      "authors": "Sixun Dong, Juhua Hu, Mian Zhang, Ming Yin, Yanjie Fu, Qi Qian",
+      "rank": "Poster",
+      "sha256": "a470f89d4105f9c67a0eea9d28283785a6ef00f592c7c38bc1ba9ea5c818f70f",
+      "sourcePdfSha256": "706b0792bfff8edce3e6b69e66fd4924baa840970110e7a4fcea6d347f2a34da",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2508.18264",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/f5ebf0d05b8c.png",
+      "paper": "https://arxiv.org/abs/2508.18264",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010447",
+      "pdf": "https://arxiv.org/pdf/2508.18264#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "词元预算折线与跨架构分区雷达",
+          "analysis": "左侧四张折线图按预算递减排列，横向虚线标示保留率参照和各自零词元基线。右侧雷达以蓝色虚线划分模型架构，各扇区再沿不同预算展开。",
+          "draw": "左边将四个基准排成二乘二小图，用红圆、蓝三角和青方块标示方法，叠加两条保留率参照线和任务基线。右边以模型划分雷达扇区，外圈标预算并补入十字测点。",
+          "revise": "把雷达图的模型名沿圆周向外移，错开右侧预算标签与环形刻度。保留各扇区原有刻度范围及百分比预算，在左图将红色基线数值与数据折线分开。"
+        }
+      }
+    }
+  ]
+}

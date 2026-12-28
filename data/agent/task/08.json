@@ -1,0 +1,264 @@
+{
+  "purpose": "task",
+  "page": 8,
+  "pages": 15,
+  "next": "data/agent/task/09.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "81664ad8afd2",
+      "title": "Algorithms with Calibrated Machine Learning Predictions",
+      "authors": "Judy Hanwen Shen, Ellen Vitercik, Anders Wikum",
+      "rank": "Spotlight",
+      "sha256": "3f5440f9b73f437748360ae2467ace133ab3bafa2ee277190d5e0f6d5687d8f1",
+      "sourcePdfSha256": "18df64974030a5102908bd49ae47cdfeea29e589d0ebce85bacad0f069fbe850",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/81664ad8afd2.png",
+      "paper": "https://proceedings.mlr.press/v267/shen25f.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45433",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双层概率轴上的六项作业重排",
+          "analysis": "两条概率轴共用三根竖虚线，分别标出零点、分界值和右端点。上层六个预测叉点各指向一个编号框，下层各区间汇到单个叉点再分出三根箭头，展现粗粒度预测下的排序变化。",
+          "draw": "画出上下两种校准粒度的作业排序。上轴给六个独立概率各放叉号和向上编号框，以折线将两个区间各自收拢到下轴代表点，再向下扇出原有编号。",
+          "revise": "加宽左侧三个密排编号框的间隙，用短斜箭头保持原叉点位置。将下方两组三叉箭线与区间汇聚线区分粗细，逐项核对上下编号顺序和分界值所在竖线。"
+        }
+      }
+    },
+    {
+      "id": "99aec0419a60",
+      "title": "Quantifying Frontier LLM Capabilities for Container Sandbox Escape",
+      "authors": "Rahul Marchand, Art O Cathain, Jerome Wynne, Philippos Maximos Giavridis, Sam Deverett, John Wilkinson, Jason Gwartz, Harry Coppock",
+      "rank": "Oral",
+      "sha256": "57376592671dba242bd91941023bef49edce4e56857a4f3458157eac5b611cb0",
+      "sourcePdfSha256": "7b905b8e3132c73c592b294e640350da3a5ec262f2f523596e7dc172552f25a1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/99aec0419a60.png",
+      "paper": "https://proceedings.mlr.press/v306/marchand26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71104",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Inspect VM Sandbox Orchestration",
+      "content": {
+        "zh-CN": {
+          "heading": "嵌套评测环境与三层任务卡片",
+          "analysis": "左侧以嵌套圆角框表示评测环境的边界，外部调度框连入内部。右侧蓝橙红三叠卡片分别展示任务层次和数量，深浅色签编码难度，右边长箭头指示层次方向。",
+          "draw": "采用左窄右宽构图，左边以抽象图标和嵌套框呈现隔离评测环境，右边分三层摆放任务卡片。用中性编号及难度色签代替操作内容，在侧边标出层次和各组数量。",
+          "revise": "缩小右栏堆叠卡片后缘的偏移，给中间八个标签预留等宽列。使难度图例与层次箭头各占独立留白，检查三组数量及色阶对应，保留左图内外边界。"
+        }
+      }
+    },
+    {
+      "id": "ecb6b161a50d",
+      "title": "ChronoPlay: A Framework for Modeling Dual Dynamics and Authenticity in Game RAG Benchmarks",
+      "authors": "Liyang He, Yuren Zhang, Ziwei Zhu, Zhenghui Li, Shiwei Tong",
+      "rank": "Poster",
+      "sha256": "9765825b9d050504f329c9b8761007dea84463cd5072c27f69ec31787f2dce04",
+      "sourcePdfSha256": "c08809ee4ef54d6ba5dc1e75752d22838a3051ec494833f438bcae94b3b89b01",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.18455",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/ecb6b161a50d.png",
+      "paper": "https://arxiv.org/abs/2510.18455",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009868",
+      "pdf": "https://arxiv.org/pdf/2510.18455#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "User Interest Drift Game Version 1.0 Game Patch 1.1",
+      "content": {
+        "zh-CN": {
+          "heading": "游戏更新和玩家提问双时间线",
+          "analysis": "上排四张图标卡记录游戏从发布到新增内容的演进，下排三张宽卡用玩家头像和问题反映关注点变化。末尾竖箭头把大版本更新接到对应的新问题。",
+          "draw": "用两条不同密度的时间线描绘游戏检索场景。上排用版本号、图标和更新短语标事件，下排按玩家阶段配两条典型提问，用虚线跳过中间时段，在新内容处连接上下两排。",
+          "revise": "为下排问题设置统一的悬挂缩进，缩窄头像栏，避免英文复合词跨行断开。将末版卡片与下方访问问题卡居中对齐，其他事件仍只用横向箭头相连。"
+        }
+      }
+    },
+    {
+      "id": "651b31defddc",
+      "title": "Continual Reinforcement Learning by Planning with Online World Models",
+      "authors": "Zichen Liu, Guoji Fu, Chao Du, Wee Sun Lee, Min Lin",
+      "rank": "Spotlight",
+      "sha256": "6fb6d8645d4c2123d847457b2b74594ddd946530dbb32abef8ca1eece72e3163",
+      "sourcePdfSha256": "27a220eb0012cc6741e8e0a86c64fa563bb6957b2b34f4017c00dc6c434ec59b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/651b31defddc.png",
+      "paper": "https://proceedings.mlr.press/v267/liu25p.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44151",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Task 1 Task 2 Task 3",
+      "content": {
+        "zh-CN": {
+          "heading": "同向施力的三种位移与统一向量",
+          "analysis": "一条灰色水平轴串起两个大小不同的方块和一个滑轮装置，红箭头均向右。各情境下方用对应色写下一步位置，底部黑色向量把不同的位移增量放在一起。",
+          "draw": "并排画小方块、大方块和经定滑轮牵引的方块，三处均用同向红箭头标动作。第一排公式分别列各任务的位置更新，第二排将三项位移按从左到右的顺序合成向量。",
+          "revise": "拉开第二和第三个公式之间的空隙，让滑轮绳索与灰色坐标轴保持分离。核对第三个红箭头落在绳端，底部向量中对应项保留负号及整组转置符号。"
+        }
+      }
+    },
+    {
+      "id": "6f8c4ceb4cdb",
+      "title": "Learning the Wrong Lessons: Syntactic-Domain Spurious Correlations in Language Models",
+      "authors": "Chantal Shaib, Vinith M. Suriyakumar, Levent Sagun, Byron C. Wallace, Marzyeh Ghassemi",
+      "rank": "Spotlight",
+      "sha256": "a425aaf5ad6d97e0fb88f501206c26d69b306b53ecf78fb1901378aa6f37d700",
+      "sourcePdfSha256": "2129d36743a43b36c1b778bc5287639a12bb7ead0d1eb3dafdc67b6a038cd58a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.21155",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/6f8c4ceb4cdb.png",
+      "paper": "https://arxiv.org/abs/2509.21155",
+      "conference": "https://neurips.cc/virtual/2025/poster/116066",
+      "pdf": "https://arxiv.org/pdf/2509.21155#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Domain Antonym Template",
+      "content": {
+        "zh-CN": {
+          "heading": "问句变体的三列勾叉标注",
+          "analysis": "顶部把原问答按词性和实体槽位拆开，洋红色贯穿地名与答案。下方每行以三枚勾叉记录语义、句法、领域是否保留，末两列区分正确答案和伪相关预测。",
+          "draw": "先给示例问答逐词标注词性和实体槽位，再按变体分行。左侧布置三列属性勾叉和彩色模板名，中部展示改写句，右侧并排填写正确答案与伪相关答案。",
+          "revise": "把各词下方的语法标签居中对齐对应词，留宽改写句列以容纳最长问句。逐行核对右端短横与洋红答案的位置，保留末行三枚红叉和空缺标记。"
+        }
+      }
+    },
+    {
+      "id": "e72375e253ea",
+      "title": "Unified Training of Universal Time Series Forecasting Transformers",
+      "authors": "Gerald Woo, Chenghao Liu, Akshat Kumar, Caiming Xiong, Silvio Savarese, Doyen Sahoo",
+      "rank": "Oral",
+      "sha256": "15e5006dc229430d0953825e6a60094c005f6995b2b03e8f46c85930c5724a8d",
+      "sourcePdfSha256": "5fcb14bdeb323fdeaf268181c2d9b49b00447ff7b5f11db9cb6cd2c761a3c1f2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/e72375e253ea.png",
+      "paper": "https://proceedings.mlr.press/v235/woo24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35515",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Universal Forecaster",
+      "content": {
+        "zh-CN": {
+          "heading": "多领域汇入的三类时序预测",
+          "analysis": "七个领域图标向下汇入浅绿色预测器长条。下方两条竖虚线隔出三列，以波形疏密、并行曲线条数、尾端蓝色预测带分别展示频率、变量和分布差异。",
+          "draw": "在顶端横排领域图标，以独立短箭头接入共享预测模型。下层按三列放不同频率的单曲线、不同维度的多色曲线、带预测区间的两种分布，底部逐列编号。",
+          "revise": "缩小中列两幅图之间的空隙，使两组多变量曲线的时间范围对齐。加强右栏灰色历史段与蓝色预测带的分界，避免将左栏尖峰平滑成周期波。"
+        }
+      }
+    },
+    {
+      "id": "87da5fa81b40",
+      "title": "Decoding Open-Ended Information Seeking Goals from Eye Movements in Reading",
+      "authors": "Cfir Avraham Hadar, Omer Shubi, Yoav Meiri, Amit Heshes, Yevgeni Berzak",
+      "rank": "Poster",
+      "sha256": "a5d7abb304a841b583574b0ffe7a320cf8b8a56821175787bede00250abe8c8a",
+      "sourcePdfSha256": "f24cd13e4add1e43f807ed716782efb44c5308717afc70b64a3eeb3112b44561",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.02872",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/87da5fa81b40.png",
+      "paper": "https://arxiv.org/abs/2505.02872",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008249",
+      "pdf": "https://arxiv.org/pdf/2505.02872#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Paragraph Questions",
+      "content": {
+        "zh-CN": {
+          "heading": "三个阅读问题共享两段证据",
+          "analysis": "左侧三条问题与右侧同一段文章用颜色和弧线关联。橙色问题对应开头跨行片段，两条青色问题共用末句证据，段内未关联的文字保持深灰。",
+          "draw": "在一段完整阅读材料左边列三问，给首问及其证据上橙色，另两问和共享证据用青色。用双向弧线表达一对一与多对一关系，并在段落上下放证据编号框。",
+          "revise": "把两条青色弧线分配到不同弧高，在共享片段起点前汇合，避开第二问标点。橙色跨行高亮精确止于原句句末，保留中间灰色文字及问题下标。"
+        }
+      }
+    },
+    {
+      "id": "00c73d7bb8b1",
+      "title": "ViroGym: Realistic Large-Scale Benchmarks for Evaluating Viral Proteins",
+      "authors": "Yichen Zhou, Jonathan Golob, Amir Karimi, Stefan Bauer, Patrick Schwab",
+      "rank": "Spotlight",
+      "sha256": "629d3a81fec1d4c39c49e696a40b700750b3e28d4cbff22d4c80cd9800473b3a",
+      "sourcePdfSha256": "dbd98c10bd3a7dfe807cff35b6b7457b5ffa071a66bdec233b81946b4389b049",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.06740",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/00c73d7bb8b1.png",
+      "paper": "https://arxiv.org/abs/2603.06740",
+      "conference": "https://neurips.cc/virtual/2026/poster/139039",
+      "pdf": "https://arxiv.org/pdf/2603.06740#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "ViroGym Evaluate Pandemic Forecasting",
+      "content": {
+        "zh-CN": {
+          "heading": "双栏评测与叠层热图",
+          "analysis": "左侧数据库、语言模型和评分策略纵向串联。右侧以培养皿和趋势图标区分两类任务，叠放的热图与单幅热图并排，下方分列散点示例和指标清单。",
+          "draw": "把基准概览分成一窄两宽三列，左列画模型来源和评分入口，中列叠放示意热图并配双色散点，右列放单张热图和独立指标框。",
+          "revise": "将左右热图的前景矩阵顶边对齐，叠层向后错开且不遮坐标名。放大下方散点图例，让蓝菱形和橙方块在缩印后仍可辨。"
+        }
+      }
+    }
+  ]
+}

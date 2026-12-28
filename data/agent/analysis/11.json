@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 11,
+  "pages": 20,
+  "next": "data/agent/analysis/12.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "4caf090ac21b",
+      "title": "A Noise Sensitivity Exponent Controls Large Statistical-to-Computational Gaps in Single- and Multi-Index Models",
+      "authors": "Leonardo Defilippis, Florent Krzakala, Bruno Loureiro, Antoine Maillard",
+      "rank": "Spotlight",
+      "sha256": "da04e2a6f27a5c2662186330c1fb98622321b84d3fe6ff387b33d4290591fa29",
+      "sourcePdfSha256": "f7b87a61662714a04bd7afde4d7d9523f15d2106956bb9e03fa4f775fd5d3024",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/4caf090ac21b.png",
+      "paper": "https://proceedings.mlr.press/v306/defilippis26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64746",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双对数阈值曲线与幂律参照",
+          "analysis": "横轴用信噪比，纵轴用算法弱恢复阈值，双对数刻度容纳多个数量级。四色实线对应不同函数，两条黑虚线以负二次和负一次幂标出参照斜率。",
+          "draw": "在双对数坐标中按函数绘制四条阈值曲线，保留高信噪比一侧的弯折。于上下两组线旁各放一条幂律参考虚线，直接标指数，函数公式集中在右上角。",
+          "revise": "拉开红橙两线的明度差，将幂次标签贴近各自黑虚线且避开实线。逐项检查图例中的多项式阶数和系数，保留坐标轴的十进制幂刻度。"
+        }
+      }
+    },
+    {
+      "id": "c5e7407190d7",
+      "title": "An Efficient Recipe for Long Context Extension via Middle-Focused Positional Encoding",
+      "authors": "Tong Wu, Yanpeng Zhao, Zilong Zheng",
+      "rank": "Poster",
+      "sha256": "4892fe5cd40124b43b4fe3cd420221ba740ebf04a56ce2d9e2bb7dda12e7a658",
+      "sourcePdfSha256": "ca97fc52b5fe35cdbb25debe07ad024b963e677cf868c8bfe903aa3ff440c865",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.07138",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/c5e7407190d7.png",
+      "paper": "https://arxiv.org/abs/2406.07138",
+      "conference": "https://neurips.cc/virtual/2024/poster/94560",
+      "pdf": "https://arxiv.org/pdf/2406.07138#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "PoSE Ours Position of Key to Retrieve",
+      "content": {
+        "zh-CN": {
+          "heading": "两种插值下的检索位置低谷",
+          "analysis": "线性插值与另一种插值方案左右并列，蓝色虚线圆点和红色实线方块分别连接五个检索位置。首点重合，中间位置的落差可从同列点对读出。",
+          "draw": "将线性插值与 YaRN 分为左右两窗，横轴按五个关键内容位置等距布点，纵轴绘准确率。以圆点虚线和方块实线区分方法，在同位处垂直比较。",
+          "revise": "首个位置用略大的空心方框套住圆点，显出两条线共用的高点。把方法图例移到两窗外共用，保留两图不同的纵轴下限和各自最低点的位置。"
+        }
+      }
+    },
+    {
+      "id": "724cc9433c39",
+      "title": "Realistic Evaluation of Deep Partial-Label Learning Algorithms",
+      "authors": "Wei Wang and Dong-Dong Wu and Jindong Wang and Gang Niu and Min-Ling Zhang and Masashi Sugiyama",
+      "rank": "Spotlight",
+      "sha256": "7408c1d1356c5a663c8e12157dddc2bb3a24f0769916d45b3658641db6542dae",
+      "sourcePdfSha256": "c9dee1a66b6c7982404efa83ceb9600b4d952eb3bb7ae5feed3982771de1241a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.10184",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/724cc9433c39.png",
+      "paper": "https://arxiv.org/abs/2502.10184",
+      "conference": "https://iclr.cc/virtual/2025/poster/30321",
+      "pdf": "https://arxiv.org/pdf/2502.10184#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Validation Training Supervised",
+      "content": {
+        "zh-CN": {
+          "heading": "验证训练配对柱与跨论文斜率图",
+          "analysis": "左两幅用浅色柱和深色斜纹柱比较同一批普通标签的两种用途，柱顶附误差线。右两幅改用彩线连接两篇论文的准确率，呈现方法间排序变化。",
+          "draw": "按数据集横排四窗，前两窗逐算法成对绘制验证与训练准确率并加误差棒，后两窗以两条竖点线代表不同论文，在其间按方法连起相应结果。",
+          "revise": "提高柱图标题上沿留白，错开方法名和误差棒。统一右两图的线色与图例次序，增强浅黄和黄绿线的区分度，保留各自的准确率量程。"
+        }
+      }
+    },
+    {
+      "id": "03c78e766d5f",
+      "title": "Boosting Inference with Guided Reasoning: Stochastic Exploration for Recursive Models",
+      "authors": "Andrew Corbett, Archit Sood, Anna Tzatzopoulou, Sai-Aakash Ramesh, Tim Dodwell",
+      "rank": "Poster",
+      "sha256": "1c820111ce3e4b8382a7f48da5b6bf69c4c8bbf9b9ae2648851cfd48823f2e95",
+      "sourcePdfSha256": "252ccf2d2fe71e0ebeb08bf51155c4edd9e2ba062ad2dfbffe19cea41526522e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.25230",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/03c78e766d5f.png",
+      "paper": "https://arxiv.org/abs/2605.25230",
+      "conference": "https://neurips.cc/virtual/2026/poster/149759",
+      "pdf": "https://arxiv.org/pdf/2605.25230#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Unguided Deterministic TRM baseline Oracle particles",
+      "content": {
+        "zh-CN": {
+          "heading": "数独求解与失败恢复的并列折线",
+          "analysis": "左图展示全测试集逐步精确求解率，右图只看基线失败样本。细蓝线形成候选轨迹，红线与空心圆相邻，右侧两段竖箭头把同一步的探索和利用增量分开标明。",
+          "draw": "并列全样本求解率和失败样本恢复率，统一外层步数与百分比轴。用紫点、蓝虚线、红实线和黑色空心圆区别主方法，浅蓝细线铺出候选轨迹。右图在固定步数分段标注增益。",
+          "revise": "降低候选细线的饱和度，让黑色空心圆里的红线仍可见。将右图两支双箭头在无引导虚线处衔接，保持下段起于零基线，左图的参考虚线只留在全测试集面板。"
+        }
+      }
+    },
+    {
+      "id": "ada7ac057d42",
+      "title": "Scaling and context steer LLMs along the same computational path as the human brain",
+      "authors": "Joséphine Raugel, Stéphane d'Ascoli, Jérémy Rapin, Valentin Wyart, Jean-Rémi King",
+      "rank": "Spotlight",
+      "sha256": "3f7803bdc1dbee8a5a60faa9e0c2fed712e37eb7a882bca2806d8e28267f41fd",
+      "sourcePdfSha256": "2f86a29333d0a79c491c6beb15f4d9960f8ac609b1254e74073411d52f9bf6ac",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.01591",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/ada7ac057d42.png",
+      "paper": "https://arxiv.org/abs/2512.01591",
+      "conference": "https://neurips.cc/virtual/2025/poster/119932",
+      "pdf": "https://arxiv.org/pdf/2512.01591#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "脑磁信号与语言层峰时对齐",
+          "analysis": "左侧并置听觉刺激下的脑磁记录和同文本的模型层输出，蓝至红表示层深。右侧先画逐层时间相关曲线，再用同色散点比较峰值时刻与层深。",
+          "draw": "沿四个小面板串起脑磁波形、彩色网络层、时间对齐曲线和峰时回归。让音频与文本复用同一例句，将模型层颜色传递到曲线和散点，图顶列两种相关公式。",
+          "revise": "拉开模型输出维度与相关曲线纵轴的距离，降低回归灰带不透明度。逐层核对曲线峰值对应的散点横坐标，保留时间单位和末图的相关统计量。"
+        }
+      }
+    },
+    {
+      "id": "5e75bc691540",
+      "title": "Great Models Think Alike and this Undermines AI Oversight",
+      "authors": "Shashwat Goel, Joschka Strüber, Ilze Amanda Auzina, Karuna K Chandra, Ponnurangam Kumaraguru, Douwe Kiela, Ameya Prabhu, Matthias Bethge, Jonas Geiping",
+      "rank": "Spotlight",
+      "sha256": "d64d104371cf502a224173a756bc61efe2fb149b1feefe415e9e9d7bc95b1936",
+      "sourcePdfSha256": "f0f928cc199fb44241267f4e6269a2bb4e1607d787ecb9810ceaf589c144ee87",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/5e75bc691540.png",
+      "paper": "https://proceedings.mlr.press/v267/goel25b.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46528",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "模型相似性与监督偏差示意",
+          "analysis": "绿色上框用机器人及上升线表示能力与相似性关系，下方蓝框将评估和训练并列。蓝色斜线对照红色水平虚线，分别展示评分与收益的不同方向。",
+          "draw": "让上方相似性示意分出评审、标注两种监督场景。各场景左侧画角色和信息流，右侧画相似性横轴的概念图，评审分数向上、训练收益向下，红虚线表示各自参照。",
+          "revise": "减轻横跨分区标题的阴影，给下排纵轴名和角色图留出间距。把蓝线说明沿斜率排到线旁，避免盖住红色参照标签，保留三图横轴含义的差异。"
+        }
+      }
+    },
+    {
+      "id": "b652c6a90466",
+      "title": "Beyond Log Likelihood: Probability-Based Objectives for Supervised Fine-Tuning across the Model Capability Continuum",
+      "authors": "Gaotang Li, Ruizhong Qiu, Xiusi Chen, Heng Ji, Hanghang Tong",
+      "rank": "Spotlight",
+      "sha256": "83d38f29373d8444b3efb47f704dbc820220a6130f28318d8e05420483c85b7f",
+      "sourcePdfSha256": "1fbbbac5e5fef9d5622f73d723161a92e70426bcbe2ece0d04f10775174fcd35",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/b652c6a90466.png",
+      "paper": "https://proceedings.mlr.press/v306/li26ew.html",
+      "conference": "https://icml.cc/virtual/2026/poster/66554",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Avg. accuracy (%)",
+      "content": {
+        "zh-CN": {
+          "heading": "三种微调目标的横向准确率标尺",
+          "analysis": "每行左侧列出参数和损失公式，右侧空心圆标出平均准确率。绿色虚线穿过 NLL 基准，另两行用蓝色水平线延伸至圆点，旁注分数及相对增量。",
+          "draw": "把三种目标函数按参数顺序竖排，用淡色水平引线连接左轴与圆形测量点。为基准点单设绿色竖虚线，两个对比点的数值与括号内增量靠上排列。",
+          "revise": "让浅灰参数紧贴其下方公式并提高对比度。给首行圆点上方的数字留边，另两行数值靠点左侧排齐，保持基准虚线穿过绿色圆心。"
+        }
+      }
+    },
+    {
+      "id": "c0b5e783d47e",
+      "title": "Distilling What Matters: Confidence-Aware Selective Distillation for Large Language Models",
+      "authors": "Ayan Sengupta, Vaibhav Seth and Tanmoy Chakraborty",
+      "rank": "Poster",
+      "sha256": "482473a9c35cab363583efef16b1175890ebad65d261e2367c65eb6645b68dc9",
+      "sourcePdfSha256": "6ad05a064eae17a94813904a37ee4d57aa6f74a8578f1360cb166c98b52ae657",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.36734",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/c0b5e783d47e.png",
+      "paper": "https://arxiv.org/abs/2609.36734",
+      "conference": "https://neurips.cc/virtual/2026/poster/149862",
+      "pdf": "https://arxiv.org/pdf/2609.36734#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Teacher Student (Pre-KD) Student (Post-KD)",
+      "content": {
+        "zh-CN": {
+          "heading": "蒸馏前后不确定性与置信度分组",
+          "analysis": "左图叠放教师与蒸馏前后学生的密度曲线，中图用带误差棒的柱子按师生置信度关系分组。右图单看学生占优组，以散点和拟合带表示一致性与表现变化。",
+          "draw": "从左到右安排 BALD 密度、三组性能差柱图和一致性散点。密度图空白处列两次 KS 距离，柱图标零线，末图用红点、灰色带和虚线拟合并标相关系数。",
+          "revise": "调淡左图填充色，露出重叠的峰线，分开中图三组公式与下方文字。将右图相关性说明移出点云范围，显露左上极端点，保留误差棒跨零的部分。"
+        }
+      }
+    }
+  ]
+}

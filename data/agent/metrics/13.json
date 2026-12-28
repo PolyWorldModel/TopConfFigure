@@ -1,0 +1,264 @@
+{
+  "purpose": "metrics",
+  "page": 13,
+  "pages": 15,
+  "next": "data/agent/metrics/14.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "f510e0312fb2",
+      "title": "Normalized Architectures are Natively 4-Bit",
+      "authors": "Maxim Fishman, Brian Chmiel, Ron Banner, Daniel Soudry, Boris Ginsburg",
+      "rank": "Poster",
+      "sha256": "c6cc9b0759e9691a0a9a161060d6ef6f82e95eb873a2c36556aabdfbbf53a44c",
+      "sourcePdfSha256": "75d8199b7b9fe362c54b2dbaa0e4ede70f59fb46dd5495dd4ee71319628e7173",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.06067",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/f510e0312fb2.png",
+      "paper": "https://arxiv.org/abs/2605.06067",
+      "conference": "https://neurips.cc/virtual/2026/poster/151008",
+      "pdf": "https://arxiv.org/pdf/2605.06067#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "nGPT Layer Same for both models",
+      "content": {
+        "zh-CN": {
+          "heading": "矩阵乘法分阶段与逐层信噪比",
+          "analysis": "左图四组红绿柱从权重、激活、乘积排至求和，竖虚线隔开末组并用向上箭头标示变化。右图逐层连接两组测点，用浅色带和居中文字量化线间差距。",
+          "draw": "用分组柱拆解低比特矩阵乘法的各阶段信噪比，在前三组上方加括线，末组标出各自增量。旁边绘制按层排列的点积信噪比折线，填充两线间区域并标明分贝差。",
+          "revise": "把两幅图中压住柱体和折线的图例合并移至顶部，将第三、第四组长公式分行对齐。保留前三组各自的柱顶读数，区分末组增量与右图跨模型差值。"
+        }
+      }
+    },
+    {
+      "id": "01d01ff0e353",
+      "title": "Delta Attention: Fast and Accurate Sparse Attention Inference by Delta Correction",
+      "authors": "Jeffrey Willette, Heejun Lee, Sung Ju Hwang",
+      "rank": "Poster",
+      "sha256": "dd939f8cbf30e4b4958db191f4b10124ef4f34dec2c8e627b459feb4c00224f9",
+      "sourcePdfSha256": "aa0edfb62cd3fa0dfaf9e957d02a7f39fc0da4c2d5f70c36c515c708ef3352a3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.11254",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/01d01ff0e353.png",
+      "paper": "https://arxiv.org/abs/2505.11254",
+      "conference": "https://neurips.cc/virtual/2025/poster/118545",
+      "pdf": "https://arxiv.org/pdf/2505.11254#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Flash Attention Streaming LLM MInference",
+      "content": {
+        "zh-CN": {
+          "heading": "长上下文子任务的校正前后柱对",
+          "analysis": "六个子任务各以灰柱作参照，随后按绿蓝紫分成三对。浅色实柱与深色斜纹柱分别表示原方法和加入Δ校正的结果，柱顶数字补足接近零或满分时的差异。",
+          "draw": "将长上下文测评的各子集横向分组，每组先画全注意力灰柱，再按三种稀疏方法放置同色实柱与斜纹柱。用百分比纵轴，逐柱标示原始得分，零值也在基线注明。",
+          "revise": "加宽前两组相邻柱顶数字的间隙，对连续满分标签采用轻微交错排布。减细白色斜纹，保留接近零的短柱及最后一组中校正柱低于原柱的真实次序。"
+        }
+      }
+    },
+    {
+      "id": "4b35075f8989",
+      "title": "Re-ranking Reasoning Context with Tree Search Makes Large Vision-Language Models Stronger",
+      "authors": "Qi Yang, Chenghao Zhang, Lubin Fan, Kun Ding, Jieping Ye, Shiming Xiang",
+      "rank": "Spotlight",
+      "sha256": "d42c98e52025d6a3b7cec0b1a7c3ae963e34a14535d0d19f2037ffbe6d38d505",
+      "sourcePdfSha256": "7b8e727cd2f2607eb1d4d442cb01416449c1afc9def53b3ba71a84f6e2b20957",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/4b35075f8989.png",
+      "paper": "https://proceedings.mlr.press/v267/yang25at.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46017",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Qwen2-VL (2B) Qwen2-VL (7B) InternVL-2 (8B)",
+      "content": {
+        "zh-CN": {
+          "heading": "三组模型的四种推理准确率",
+          "analysis": "横轴按三个模型及参数规模分组，浅黄、绿、蓝、橙四柱对应四种策略。每根柱顶直接写出平均准确率，最右橙柱以粗体数字突出。",
+          "draw": "绘制三组四柱的准确率图，图例在上沿按柱序横排。每组依次安排零样本、上下文学习、检索增强和树搜索重排，统一保留一位小数，橙柱数值加粗。",
+          "revise": "在纵轴百分之三十起点处加醒目的截断提示，避免按柱长误读比例。给前两根相近的柱顶数字留横向间隙，复核三组数据与模型规模标签对应。"
+        }
+      }
+    },
+    {
+      "id": "0b6aa38555bd",
+      "title": "Dual-Stage Value-Guided Inference with Margin-Based Reward Adjustment for Fast and Faithful VLM Captioning",
+      "authors": "Ankan Deria, Adinath Madhavrao Dukre, Feilong Tang, Sara Atito, Sudipta Roy, Muhammad Awais, Muhammad Haris Khan, Imran Razzak",
+      "rank": "Poster",
+      "sha256": "d022897a38d4f19da495e5ce30f31b4dd0cf50f780cc44fe964ffdb87027c1b2",
+      "sourcePdfSha256": "ca3a21addb5c4a7528dfe443220989896e13b139d03ebb93c9abf1df8659d705",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.15649",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/0b6aa38555bd.png",
+      "paper": "https://arxiv.org/abs/2506.15649",
+      "conference": "https://neurips.cc/virtual/2025/poster/118599",
+      "pdf": "https://arxiv.org/pdf/2506.15649#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "人工和模型裁判的胜平负横条",
+          "analysis": "左右面板各列四种对手，采用相同的行序。绿色胜出、浅蓝平局与红色落败拼成等长横条，段内百分数让读者能对照两类裁判对同一组描述的判断。",
+          "draw": "为人工评审和模型评审各画四条百分比堆叠横条，固定主方法视角与对手次序。按胜、平、负分段，段内居中标值，左右子图标题明确评审来源。",
+          "revise": "合并两处重复图例，将腾出的空间用于放大行标签。右图最窄的红段用紧凑数字排版，检查平局仍独立占段，所有百分数逐项对应原裁判和对手。"
+        }
+      }
+    },
+    {
+      "id": "1e09b81251c4",
+      "title": "SDP-CROWN: Efficient Bound Propagation for Neural Network Verification with Tightness of Semidefinite Programming",
+      "authors": "Hong-Ming Chiu, Hao Chen, Huan Zhang, Richard Y. Zhang",
+      "rank": "Spotlight",
+      "sha256": "2686dcd89f9e3897990f61676e6a3b03a7f39b658266d1ea0c5e924dea9a376f",
+      "sourcePdfSha256": "af8006b45aeedbcca011e4c952c5c335125ba805a28b0bfc5e949c60f0d9d315",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/1e09b81251c4.png",
+      "paper": "https://proceedings.mlr.press/v267/chiu25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46410",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "红蓝端帽标出验证精度差距",
+          "analysis": "五种验证方法沿横轴排开，红色横帽都在同一上界，蓝帽落在各自的验证准确率处。黑竖线的长短让读者直接看到每种方法离上界有多远。",
+          "draw": "在百分比纵轴上为五种算法各画一根黑线，红帽标出共同的准确率上界，蓝帽标出已验证准确率；数字分别贴在两端外侧，末组名称加粗。",
+          "revise": "给接近零的三个蓝色读数预留轴下空间，压低网格对比度。右端方法两帽间距最窄，保持数值朝外并核对红帽仍与其余四组齐平。"
+        }
+      }
+    },
+    {
+      "id": "c9e4ce5b5c91",
+      "title": "Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces",
+      "authors": "Mike A. Merrill, Alexander G. Shaw, Nicholas Carlini, Boxuan Li, Harsh Raj, Ivan Bercovich, Lin Shi, Jeong Yeon Shin, Thomas Walshe, E. Kelly Buchanan, Junhong Shen, Guanghao Ye, Haowei Lin, Jason Poulos, Maoyu Wang, Marianna Nezhurina, Jenia Jitsev, Di Lu, Orfeas Menis Mastromichalakis, Zhiwei Xu, Zizhao Chen, Yue Liu, Robert Zhang, Leon Liangyu Chen, Anurag Kashyap, Jan-Lucas Uslu, Jeffrey Li, Jianbo Wu, Minghao Yan, Song Bian, Vedang Sharma, Ke Sun, Steven Dillmann, Akshay Anand, Andrew Lanpouthakoun, Bardia Koopah, Changran Hu, Etash Guha, Gabriel H. S. Dreiman, Jiacheng Zhu, Karl Krauth, Li Zhong, Niklas Muennighoff, Robert Amanfu, Shangyin Tan, Shreyas Pimpalgaonkar, Tushar Aggarwal, Xiangning Lin, Xin Lan, Xuandong Zhao, Yiqing Liang, Yuanli Wang, Zilong Wang, Changzhi Zhou, David Heineman, Hange Liu, Harsh Trivedi, John Yang, Junhong Lin, Manish Shetty, Michael Yang, Nabil Omi, Negin Raoof, Shanda Li, Terry Yue Zhuo, Wuwei Lin, Yiwei Dai, Yuxin Wang, Wenhao Chai, Shang Zhou, Dariush Wahdany, Ziyu She, Jiaming Hu, Zhikang Dong, Yuxuan Zhu, Sasha Cui, Ahson Saiyed, Arinbjörn Kolbeinsson, Jesse Hu, Christopher Michael Rytting, Ryan Marten, Yixin Wang, Alex Dimakis, Andy Konwinski, Ludwig Schmidt",
+      "rank": "Poster",
+      "sha256": "82f9eef58ff09a26c06007ec66fb7b45293375ee948588bd708cda7c4b104c7a",
+      "sourcePdfSha256": "4430e04a507b2442bb7b24a88899b750948fa0a6b3bbc33a8d541d6d4debcc1e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.11868",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/c9e4ce5b5c91.png",
+      "paper": "https://arxiv.org/abs/2601.11868",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008736",
+      "pdf": "https://arxiv.org/pdf/2601.11868#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Resolution Rate GPT-5.2 (Codex CLI) GPT-5 (Codex CLI)",
+      "content": {
+        "zh-CN": {
+          "heading": "终端任务解决率排序与置信区间",
+          "analysis": "浅蓝横条从上到下按任务解决率递减，左侧把模型与对应智能体框架写在同一行。条端的黑线横跨估计值，方便辨别相近排名的置信区间是否重合。",
+          "draw": "按终端任务解决率降序绘制水平条形图，模型名后用括号标明选用的智能体框架。以零为起点，每隔十个百分点设一道浅竖线，条端覆盖黑色95%置信区间。",
+          "revise": "给最长的模型与框架组合留足左栏宽度，框架名用次级灰色。删除贯穿条身的横向点线，保留纵向参考线，让黑色区间与浅蓝条末端的交点清楚可辨。"
+        }
+      }
+    },
+    {
+      "id": "3196ea3e7182",
+      "title": "How RL Unlocks the Aha Moment in Geometric Interleaved Reasoning",
+      "authors": "Xiangxiang Zhang, Caijun Jia, Siyuan Li, He Dingyu, Xiya Xiong, Zheng Sun, Honghao He, Yuchen Wu, Bihui Yu, Linzhuang Sun, Cheng Tan, Jingxuan Wei",
+      "rank": "Spotlight",
+      "sha256": "9c07b2d66f97103e5b5cfaa848ba77c49a1013d398ab62e71b211d8d1d2a5553",
+      "sourcePdfSha256": "01b93a83d9443bcfbeeed946e54065b08c7f7aef9be28e5d7a7a98ae632af9ef",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/3196ea3e7182.png",
+      "paper": "https://proceedings.mlr.press/v306/zhang26bt.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64817",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "SFT-Text only Tri. Trigonometry SFT-Interleaved",
+      "content": {
+        "zh-CN": {
+          "heading": "五类几何子任务的三色分组柱",
+          "analysis": "五组数学子任务各有三根蓝色系柱，顶部图例把颜色对应到纯文本监督、交错监督与交错强化学习。第三根柱顶加粗的数字便于横向跟踪同一训练方式。",
+          "draw": "按三角、函数图像、指数对数幂函数等五类子任务分组，分别绘制三种训练方式的百分比柱。用浅蓝、中蓝和青蓝固定组内顺序，第三根柱的数据标签采用深色粗体。",
+          "revise": "为等高或接近的前两根柱错开数字基线，尤其留意首组和末组的连读问题。缩短水平虚网格，增大组间空隙，保留第三组首尾同高的真实对应关系。"
+        }
+      }
+    },
+    {
+      "id": "8103a099e712",
+      "title": "HypoSpace: A Diagnostic Benchmark for Set-Valued Hypothesis Generation under Underdetermination and Sublinear Coverage Bounds",
+      "authors": "Tingting Chen, Beibei Lin, Zifeng Yuan, Qiran Zou, Hongyu He, Anirudh Goyal, Yew-Soon Ong, Dianbo Liu",
+      "rank": "Spotlight",
+      "sha256": "1091852e94d18beb6490c763a7a06ad64d63959fa010d1edf127c5eb65ff6afb",
+      "sourcePdfSha256": "078915deedcfc1fb039b7bb7d2f486e16677fdcae4f8d89dc0d90b955fc95e6c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/8103a099e712.png",
+      "paper": "https://proceedings.mlr.press/v306/chen26bz.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64104",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Observations Observation Space",
+      "content": {
+        "zh-CN": {
+          "heading": "假设空间诊断与分难度恢复率",
+          "analysis": "左图用绿、黄、橙方块区分新颖有效、重复有效和无效假设，下方另列尚未发现的部分。三张公式卡定义诊断指标，右图只展开恢复率，比较七个模型在三档难度下的表现。",
+          "draw": "左侧从观测框引出模型和候选序列，用彩块、灰块及斜纹区分生成结果和假设空间；下列有效性、唯一性、恢复率公式。右侧按难度由低到高绘制恢复率分组柱。",
+          "revise": "把右图首组两根等高柱的数值左右错开，扩大模型图例和柱顶之间的间隙。左下恢复率卡与右侧纵轴沿用同一缩写，核对其分母是可行假设总量。"
+        }
+      }
+    }
+  ]
+}

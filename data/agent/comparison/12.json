@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 12,
+  "pages": 32,
+  "next": "data/agent/comparison/13.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "0fecd948b0d0",
+      "title": "Towards Meta-Pruning via Optimal Transport",
+      "authors": "Alexander Theus, Olin Geimer, Friedrich Wicke, Thomas Hofmann, Sotiris Anagnostidis, Sidak Pal Singh",
+      "rank": "Spotlight",
+      "sha256": "dfc8804fc3cca7420db653f95e3233a6bac53fee0c83808ed8fe829112fe83b3",
+      "sourcePdfSha256": "e6b831d16f0409f009fdb3bcf8ea95ed8ec4288bf48e5fef6630b74172b632c0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.07839",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/0fecd948b0d0.png",
+      "paper": "https://arxiv.org/abs/2402.07839",
+      "conference": "https://iclr.cc/virtual/2024/poster/17651",
+      "pdf": "https://arxiv.org/pdf/2402.07839#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "example network of neuron pairings complete group",
+      "content": {
+        "zh-CN": {
+          "heading": "跨层神经元成组剪枝四阶段",
+          "analysis": "四幅小网络保持相同层次，先用灰弧标出跨层连接，再用红色残段展示逐层剪枝的断裂。后两幅把神经元配成橙蓝绿三组，移除蓝组后留下完整的橙绿路径。",
+          "draw": "绘制四联神经网络示意，用细直线表示层间边，粗弧箭头通往加法节点。从原始网络和单层剪枝失配转到三色跨层配对，最后同时移除蓝色组涉及的节点与边。",
+          "revise": "把粗弧的箭头停在加法圆圈外缘，减淡交叉细线，给第二幅红色悬空线段留出断口。末幅橙绿两组维持原有纵向位置，勿将蓝组删除后的空隙压平。"
+        }
+      }
+    },
+    {
+      "id": "b4fe13e313ff",
+      "title": "Motion Forecasting in Continuous Driving",
+      "authors": "Nan Song, Bozhou Zhang, Xiatian Zhu and Li Zhang",
+      "rank": "Spotlight",
+      "sha256": "dfabf0ce7d5305c813adb95f3f8a769055b6abd51e710e62911afc8e816b678f",
+      "sourcePdfSha256": "886ded8ed17387ee164108e1819e83e148080c8144c2e8392b81892fa9ce91d8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.06007",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/b4fe13e313ff.png",
+      "paper": "https://arxiv.org/abs/2410.06007",
+      "conference": "https://neurips.cc/virtual/2024/poster/96638",
+      "pdf": "https://arxiv.org/pdf/2410.06007#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "invisible current visible",
+      "content": {
+        "zh-CN": {
+          "heading": "连续驾驶特征与遮挡行人预测",
+          "analysis": "左侧四个时刻由下向上排列，红框单选当前场景，黄框逐步纳入历史，方块传递流特征。右侧两幅俯视道路用实线和虚线行人对应可见与被遮挡状态。",
+          "draw": "左半幅并排画独立预测与历史递推的四行特征阵列，以蓝圆和黄方块区分场景与流特征。右半幅重画同一路口的历史和当前画面，用红色虚箭头与金色实箭头比较车辆预测。",
+          "revise": "将历史与当前两幅车道的斑马线对齐，给当前行人的虚线外轮廓留边。放大重合处两种轨迹箭头的线型差异，保留金色预测终点与红色终点的距离，以及左图自下而上的时序。"
+        }
+      }
+    },
+    {
+      "id": "8fbdc0e62d73",
+      "title": "VersaPRM: Multi-Domain Process Reward Model via Synthetic Reasoning Data",
+      "authors": "Thomas Zeng, Shuibai Zhang, Shutong Wu, Christian Classen, Daewon Chae, Ethan Ewer, Minjae Lee, Heeju Kim, Wonjun Kang, Jackson Kunde, Ying Fan, Jungtaek Kim, Hyung Il Koo, Kannan Ramchandran, Dimitris Papailiopoulos, Kangwook Lee",
+      "rank": "Oral",
+      "sha256": "83bedf668b32c61ece377fb8e43614c775c1c704639c73141f7781efd8cf6fa7",
+      "sourcePdfSha256": "a8ae2ce0a95ada538234c0707ca2a3ee2e497610b19ded5a6a6be45ac91b1591",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/8fbdc0e62d73.png",
+      "paper": "https://proceedings.mlr.press/v267/zeng25h.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44223",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Math Philosophy Biology",
+      "content": {
+        "zh-CN": {
+          "heading": "数学与多领域过程奖励模型对照",
+          "analysis": "上下虚框分别展示数学和多领域奖励模型，蓝橙齿轮经各自推理模块连到四领域增益柱图。中部跨行微调路径表明模型的继承关系，另一枚灰齿轮连接两路生成过程。",
+          "draw": "以两条横向流程比较过程奖励模型。上排用数学标注数据微调基础模型，下排将多领域题目经自动标注接入二次微调。两排共享生成模型，右端按相同学科顺序画使用奖励模型前后的准确率差。",
+          "revise": "把跨两行的微调云朵和生成器齿轮安放在虚框预留缺口内，单独标清上下箭头。两张增益图统一柱宽与纵轴尺度，保留小幅正增益上方原有的叉号和准确数值。"
+        }
+      }
+    },
+    {
+      "id": "7d678ef50ab0",
+      "title": "Spiking Transformer: Introducing Accurate Addition-Only Spiking Self-Attention for Transformer",
+      "authors": "Yufei Guo, Xiaode Liu, Yuanpei Chen, Weihang Peng, Yuhan Zhang, Zhe Ma",
+      "rank": "Poster",
+      "sha256": "486cabde7ee9283730bdfb9694c28048897d5700302d8bd0c65e9237901f1825",
+      "sourcePdfSha256": "9d7b411f4704e7a3b0d560542d0c1b8f056903b6bafe616b90c243685262df29",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.00226",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/7d678ef50ab0.png",
+      "paper": "https://arxiv.org/abs/2503.00226",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33151",
+      "pdf": "https://arxiv.org/pdf/2503.00226#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Softmax ReLU Linear",
+      "content": {
+        "zh-CN": {
+          "heading": "三种自注意力的脉冲激活分支",
+          "analysis": "三栏都用橙灰蓝竖条表示查询、键和值。左栏保留缩放与归一化，中栏三路都画二值脉冲，右栏分别接二值脉冲、线性整流和三值脉冲，底部圆形图例说明激活函数。",
+          "draw": "并排画常规注意力、二值脉冲注意力与混合脉冲注意力，三路投影逐列对齐。用小坐标圆展示各自激活函数，在竖条上叠加对应脉冲，按每种结构保留乘法、缩放与归一化节点。",
+          "revise": "对齐中、右两栏激活函数图标与三路竖条，右栏键分支保持灰色无脉冲，值分支区分正负脉冲，核对三种圆形图例的阶跃与折线形状。"
+        }
+      }
+    },
+    {
+      "id": "9f8a414e296f",
+      "title": "DeAR: Fine-Grained VLM Adaptation by Decomposing Attention Head Roles",
+      "authors": "Yiming Ma, Hongkun Yang, Lionel Z. Wang, Bin Chen, Weizhi Xian, Jianzhi Teng",
+      "rank": "Poster",
+      "sha256": "e371a67bf700ea1c1dd4730e317df7473b695de08c32eb409e3861a4eb44d6d8",
+      "sourcePdfSha256": "38d06de158b0dfaf9a51cb36f36a4175acddb6622f5e3f689a59420afa4c5e5a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.01111",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/9f8a414e296f.png",
+      "paper": "https://arxiv.org/abs/2603.01111",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/37792",
+      "pdf": "https://arxiv.org/pdf/2603.01111#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Token Patch Tokens",
+      "content": {
+        "zh-CN": {
+          "heading": "属性词元与角色掩码的注意力对照",
+          "analysis": "两块虚线圆框比较同一层同一注意力头。左侧插入词元与原有词元共处，右侧把末两格改为独立属性词元，灰色掩码覆盖注意力区底端，突出受限的交互范围。",
+          "draw": "固定第九层第零头，左右分别画传统提示学习与角色掩码。输入用浅绿分类格、浅蓝图块格和末尾新增格组成竖列，右图用两根箭头标出属性格，在头内底部插入灰色遮罩。",
+          "revise": "拉开右边属性标签发出的两条短箭头，使其各指一格。将灰色遮罩顶边与原词元交互区分开，彩色注意力弧线停在遮罩上方，保持两边输出竖列总长度一致。"
+        }
+      }
+    },
+    {
+      "id": "a1ed0a343787",
+      "title": "Differential learning kinetics govern the transition from memorization to generalization during in-context learning",
+      "authors": "Alex Nguyen, Gautam Reddy",
+      "rank": "Spotlight",
+      "sha256": "10ddfe0d0609b3c8d9bfc9473d15186f38a532d65f7d3d393b5d731e39b7729a",
+      "sourcePdfSha256": "49144ae276328df580ccf4a7ce747620919d28558b127a972c1f47f9689155b3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.00104",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/a1ed0a343787.png",
+      "paper": "https://arxiv.org/abs/2412.00104",
+      "conference": "https://iclr.cc/virtual/2025/poster/30172",
+      "pdf": "https://arxiv.org/pdf/2412.00104#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "kinetics",
+      "content": {
+        "zh-CN": {
+          "heading": "双势阱中的两种学习路径",
+          "analysis": "两列分别画容量受限和学习速率差异两种假设，右缘向下的箭头表示数据多样性增加。蓝虚线从绿点出发，左列只有一条去向，右列分向两侧。",
+          "draw": "排成两行两列的势能示意图，每格都在左右谷底标出权重内学习与上下文学习。左列改变两谷相对深度，右列画宽台地及长短不同的双向路径。",
+          "revise": "给两列标题预留同样高度，使首行曲线对齐。缩短右边的多样性箭头以免碰到谷底文字，保留右列橙蓝点在斜坡、平台或谷底的原有位置。"
+        }
+      }
+    },
+    {
+      "id": "d5cc15e291e0",
+      "title": "An Information-Theoretic Framework For Optimizing Experimental Design To Distinguish Probabilistic Neural Codes",
+      "authors": "Po-Chen Kuo, Edgar Y. Walker",
+      "rank": "Poster",
+      "sha256": "ae5797c2eada52b2aecee8270433dd143c53e64872da5467aee6ff0e5d335ed2",
+      "sourcePdfSha256": "c04bec69d6c5b6df084e6674f1edf098e551c93fdccbd944ab36248ebdcc5b05",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.01387",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/d5cc15e291e0.png",
+      "paper": "https://arxiv.org/abs/2603.01387",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008381",
+      "pdf": "https://arxiv.org/pdf/2603.01387#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "脑区放大窗对照两种概率编码",
+          "analysis": "相同条纹刺激沿绿箭头进入两幅脑区轮廓，蓝色先验在不同位置汇入。右侧圆窗将神经放电与分布曲线配对，显示初级视觉皮层所编码对象的差异。",
+          "draw": "复制两套刺激、脑区和决策示意，分别把先验汇入下游节点或初级视觉区。用绿色绘似然，洋红色绘后验，在视觉区旁以锥形放大窗连接脉冲栅格和分布图。",
+          "revise": "压低放大锥的填色浓度，让视觉区轮廓与汇入箭头仍可辨。两组圆窗上下对齐，逐一核对先验箭头终点、视觉区节点颜色与上方分布名称。"
+        }
+      }
+    },
+    {
+      "id": "5b862abf5e00",
+      "title": "From Shortcut to Induction Head: How Data Diversity Shapes Algorithm Selection in Transformers",
+      "authors": "Ryotaro Kawata, Yujin Song, Alberto Bietti, Naoki Nishikawa, Taiji Suzuki, Samuel Vaiter, Denny Wu",
+      "rank": "Spotlight",
+      "sha256": "274b6aa407bae10602b69ff1e1e980df1284f96aaad8b4c161486b6798bb8acb",
+      "sourcePdfSha256": "3da375aa80edf75d6d6c3c8ba1e24f7c96e5a766ce708918b4c78100733c977a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.18634",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/5b862abf5e00.png",
+      "paper": "https://arxiv.org/abs/2512.18634",
+      "conference": "https://neurips.cc/virtual/2025/poster/116174",
+      "pdf": "https://arxiv.org/pdf/2512.18634#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Pretraining Data OOD Test Data",
+      "content": {
+        "zh-CN": {
+          "heading": "等长与变长序列中的复制策略",
+          "analysis": "左右两列以括号标明干扰片段等长或不等长。中排按固定位置取词，右侧出现红叉；下排先用长箭头匹配触发词，再以弧线指向相邻绿格。",
+          "draw": "用分格长条并列预训练和分布外测试序列，顶行展示长度关系。下方分别画位置匹配和触发词匹配，绿色填入命中格，红叉标记偏离目标的位置。",
+          "revise": "将长度括号端点对齐干扰片段边界，强化右列不等号斜线。下排长箭头应落在前一个触发词，短弧再跨一格，避免把两个动作都画到绿色答案格。"
+        }
+      }
+    }
+  ]
+}

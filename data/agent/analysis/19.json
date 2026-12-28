@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 19,
+  "pages": 20,
+  "next": "data/agent/analysis/20.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "a139d8ae76df",
+      "title": "Teaching Transformers to Solve Combinatorial Problems through Efficient Trial & Error",
+      "authors": "Panagiotis Giannoulis, Yorgos Pantis, Christos Tzamos",
+      "rank": "Poster",
+      "sha256": "9f8d1b410a6a9e3845216fb2c8932ebffc98ae0650896acfd1b746416c2317aa",
+      "sourcePdfSha256": "8a607dc26d4a1f7827b9b59435ea2d0e3290d4fa2e9b78afec48acf693932e5c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.22023",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/a139d8ae76df.png",
+      "paper": "https://arxiv.org/abs/2509.22023",
+      "conference": "https://neurips.cc/virtual/2025/poster/118478",
+      "pdf": "https://arxiv.org/pdf/2509.22023#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Causal Transformer Recurrent",
+      "content": {
+        "zh-CN": {
+          "heading": "数独整盘准确率与重训增量",
+          "analysis": "六根柱以不同颜色区分模型，中间蓝橙两柱的实色段和斜纹顶段分别交代原成绩与重训提升。末两根绿柱通过下方括号成组，与百分之百虚线近距离对照。",
+          "draw": "按方法排六根整盘准确率柱，在重训的两种模型上用原色描边和白底斜纹叠加提升部分，分界内侧与柱顶分别标值。末两柱同绿并加组括号，满分处画虚线。",
+          "revise": "在非零起点的纵轴底部加明确刻度，保留柱高间原有差异。把最后两根柱的粗体数值上提避开满分线，斜纹只覆盖原值到重训值之间的部分。"
+        }
+      }
+    },
+    {
+      "id": "e0676be13d08",
+      "title": "Position: Stop Chasing the C-index when Evaluating Survival Analysis Models",
+      "authors": "Christian Marius Lillelund, Shi-Ang Qi, Russell Greiner, Christian Fischer Pedersen",
+      "rank": "Spotlight",
+      "sha256": "0defdb13f6d02cfe993ec21a37497d958a7a6eb932531a0005987350f59885e1",
+      "sourcePdfSha256": "3e2fd879c993bb5198e9ef10cb3041394024faaa37d7e4fbaba40259f5a9df94",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/e0676be13d08.png",
+      "paper": "https://proceedings.mlr.press/v306/lillelund26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/67098",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Discrimination Calibration No metric",
+      "content": {
+        "zh-CN": {
+          "heading": "生存分析指标的论文计数柱图",
+          "analysis": "横轴逐项列出评价指标，蓝、橙、绿三段分别聚合区分度、误差与校准指标，末端灰柱表示未报告指标的论文。右上图例借高低柱之间的空白解释分组。",
+          "draw": "以论文数为纵轴，从零起画等宽单柱，按评价维度连续排列各项指标。把多指标论文分别计入所报各项，类别名称倾斜置于下方，右上放四色分组图例。",
+          "revise": "为最高蓝柱扩充顶部留白，增加底部边距容纳较长的加权评分名称。刻度标签统一右对齐，确保绿色短柱仍从零线起画，末端灰柱单独对应无指标类别。"
+        }
+      }
+    },
+    {
+      "id": "496f8f5a9ba0",
+      "title": "Transformer Block Coupling and its Correlation with Generalization in LLMs",
+      "authors": "Murdock Aubry, Haoming Meng, Anton Sugolov, Vardan Papyan",
+      "rank": "Poster",
+      "sha256": "929afd2daa2c1c3a65f8a884391c288a5f1bd037a1c03427c7b1b622f273ef33",
+      "sourcePdfSha256": "2f7666da7d0e685931a239cd44124b773743fd9cb3a951aadf7d79d6514fd6e0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.07810",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/496f8f5a9ba0.png",
+      "paper": "https://arxiv.org/abs/2407.07810",
+      "conference": "https://iclr.cc/virtual/2025/poster/28555",
+      "pdf": "https://arxiv.org/pdf/2407.07810#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "耦合度回归与三阶段弦图",
+          "analysis": "上排左图将各模型的耦合度与基准分数配对，右图用蓝黑线追踪两种规模的训练过程。下排三个同序圆环用弦的深浅展示不同检查点的块间联系。",
+          "draw": "以两幅统计图搭配三幅等径弦图。散点旁标模型名并叠加回归直线，训练折线用对数横轴，底排固定块编号和角位置，依次绘出三个检查点的耦合强度。",
+          "revise": "将散点图右上角堆叠的模型名沿空白区分层排开，以细引线回指原点。三个圆环沿用相同蓝色强度映射，避免单独加深首图而放大早期耦合。"
+        }
+      }
+    },
+    {
+      "id": "b9bf3b1f4f5d",
+      "title": "Transformers Can Learn Temporal Difference Methods for In-Context Reinforcement Learning",
+      "authors": "Jiuqi Wang, Ethan Blaser, Hadi Daneshmand, Shangtong Zhang",
+      "rank": "Poster",
+      "sha256": "7f350372aeba279422f771d724754f7707372f0e02f9b6e8fccfe4c9c0963dde",
+      "sourcePdfSha256": "46dbbaa2c6f2783e653a5b7b2cb163438d3b250fc68f57ec1a69c4a1876d36a9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.13861",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/b9bf3b1f4f5d.png",
+      "paper": "https://arxiv.org/abs/2405.13861",
+      "conference": "https://iclr.cc/virtual/2025/poster/29736",
+      "pdf": "https://arxiv.org/pdf/2405.13861#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "MSVE output Context Length (t)",
+      "content": {
+        "zh-CN": {
+          "heading": "上下文长度误差曲线与估值公式",
+          "analysis": "左侧蓝色误差曲线带浅色包络，随上下文加长先陡降后趋缓。右侧用下括号分别标出状态动作奖励序列及查询、输出估值，模型名标在映射箭头上。",
+          "draw": "将均方价值误差对上下文长度的带状折线放在左侧，右侧横排输入序列、查询状态和估值映射。用长短两道下括号区分模型输入及输出，末端列出近似目标。",
+          "revise": "把误差轴标题移近刻度，减轻网格线以突出尾段窄色带。右式加长模型箭头，检查长括号包含查询状态、短括号只覆盖估值，近似目标单独保留。"
+        }
+      }
+    },
+    {
+      "id": "fd002bcf128a",
+      "title": "True Zero-Shot Inference of Dynamical Systems Preserving Long-Term Statistics",
+      "authors": "Christoph Jürgen Hemmer, Daniel Durstewitz",
+      "rank": "Poster",
+      "sha256": "875ea95f1f339d3d3d2f19ed427579feabdf8d38b5c810fa63c3889f2f5b18a5",
+      "sourcePdfSha256": "e7d93cf63282f6aa3ed096a7bac39773ed5abe349e9c130b463acead832a62d6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.13192",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/fd002bcf128a.png",
+      "paper": "https://arxiv.org/abs/2505.13192",
+      "conference": "https://neurips.cc/virtual/2025/poster/118041",
+      "pdf": "https://arxiv.org/pdf/2505.13192#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双模型时序、吸引子与功率谱",
+          "analysis": "上下两条圆角框分别展示两种模型，深色上下文后叠画红色预测与灰色真值。中央吸引子和右侧三条功率谱延续配色，末端勾叉概括对照。",
+          "draw": "把两种动力系统预测模型排成两行，每行依次展示三通道时序续写、吸引子几何和逐通道功率谱。红色预测覆盖灰色参照，结论置于行末并配勾叉。",
+          "revise": "将灰色真值线略微加粗，红色预测线适度透明，让上排重合段仍露出参照。上下文分界按列对齐，核对下排吸引子偏移和谱峰差异未因缩放而消失。"
+        }
+      }
+    },
+    {
+      "id": "904bb76ce595",
+      "title": "Prototype-guided Bilateral Alignment Multimodal Federated Learning",
+      "authors": "Tianchi Liao, Lele Fu, Sheng Huang, Qing Hu, Hong-Ning Dai, Chuan Chen",
+      "rank": "Spotlight",
+      "sha256": "82de064681b0bc5d1f0fe9a712e87da792a75935a7dbbb53938abc6de4673691",
+      "sourcePdfSha256": "bdd0398ef4051ac1999c03be76cd1242bc5acd92c332c38f0a9724eece7ab8bc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/904bb76ce595.png",
+      "paper": "https://proceedings.mlr.press/v306/liao26b.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63069",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Encoders Local Feature",
+      "content": {
+        "zh-CN": {
+          "heading": "多模态客户端的原型漂移对照",
+          "analysis": "左半以三组小图说明异质来源，再画客户端与服务器的原型交换。右半上排对照两个特征空间，下排用叉号标出聚合原型，并列本地与聚合训练曲线。",
+          "draw": "先画数据分布、编码器形状和模态数量三种差异，再画客户端分层结构。右边用二乘二面板排列双端散点、聚合后位置和准确率曲线，用不同点形识别原型。",
+          "revise": "提高右下方两条训练曲线的颜色对比，给右上图的轴端刻度补足边距。淡化左下散点背景，使星形本地原型与叉形聚合原型清楚分离，保持类别配色。"
+        }
+      }
+    },
+    {
+      "id": "da8dac4c9a2f",
+      "title": "Scaling Law for Quantization-Aware Training",
+      "authors": "Mengzhao Chen, Chaoyi Zhang, Jing Liu, Yutao Zeng, Zeyue Xue, Zhiheng Liu, Yunshui Li, Jin Ma, Jie Huang, Zhou Xun, Ping Luo",
+      "rank": "Spotlight",
+      "sha256": "bf535e85d24e98570b4afd6cf394dc44ace8c48e8b0f5a31526afe328924d276",
+      "sourcePdfSha256": "aea80ebb3673c4dcb54a21ba0b903924d408d705955e364bfde01dcbd08f25a1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/da8dac4c9a2f.png",
+      "paper": "https://proceedings.mlr.press/v306/chen26gl.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62561",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Model Size",
+      "content": {
+        "zh-CN": {
+          "heading": "双粒度量化误差等值线",
+          "analysis": "并排两图共用模型规模与训练词元数的双对数坐标，分别对应两种量化分组大小。斜向等值线从暖色排到深紫，数值顺着线段倾斜，方便横向追踪同一误差。",
+          "draw": "在相同双对数坐标范围绘制两幅量化误差等值线，分组大小写在标题中。用统一连续色阶编码误差，在每条斜线上断开短段嵌入数值，轴刻度标明数量级。",
+          "revise": "加深右图左上角最浅的黄色线，略向下移动靠近上框的等值标签。保持两图相同误差对应同一色阶，沿原曲线调整字位，不改变线与坐标轴的交点。"
+        }
+      }
+    },
+    {
+      "id": "1c608de66404",
+      "title": "Self-Distillation Enables Continual Learning",
+      "authors": "Idan Shenfeld, Mehul Damani, Jonas Hübotter, Pulkit Agrawal",
+      "rank": "Spotlight",
+      "sha256": "7c71e4f61c48e4f2d6effd319ed7e6c16cedf995cb7e3f75b0c964d7d5791cdc",
+      "sourcePdfSha256": "d8f9a4c18af5e0a606336ab5398953bb5f3041d3d22bfc8599199e8c2625fe00",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/1c608de66404.png",
+      "paper": "https://proceedings.mlr.press/v306/shenfeld26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61434",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "On-policy learning leads to be3er performance on both new and prior tasks",
+      "content": {
+        "zh-CN": {
+          "heading": "新旧任务平面上的双向微调箭头",
+          "analysis": "灰色基础点向右分出蓝橙两支渐变箭头，蓝色近乎水平，橙色明显下斜。横轴记录新任务准确率，纵轴显示旧任务表现，白色说明框分别贴着两条路径。",
+          "draw": "用二维任务表现图比较两种微调方式，在同一灰色基点引出蓝色近水平箭头和橙色斜向下箭头。终点附方法名，用短注释分别说明同策略学习与离策略学习的表现。",
+          "revise": "把两块白底注释移到各自箭杆旁的空白区，让渐变连线从头到尾连续。为右侧方法名留出边距，保留蓝色终点略低于基础点的实际纵向差异。"
+        }
+      }
+    }
+  ]
+}

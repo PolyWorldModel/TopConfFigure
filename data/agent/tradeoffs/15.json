@@ -1,0 +1,264 @@
+{
+  "purpose": "tradeoffs",
+  "page": 15,
+  "pages": 19,
+  "next": "data/agent/tradeoffs/16.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "e171bcc5eb04",
+      "title": "Simple and Fast Distillation of Diffusion Models",
+      "authors": "Zhenyu Zhou, Defang Chen, Can Wang, Chun Chen, Siwei Lyu",
+      "rank": "Poster",
+      "sha256": "c58418b4c2d51f9b9ea934cda912d4d84b2b2f815ec469f7bdbe7a4935e694a2",
+      "sourcePdfSha256": "f3cfcd9da4601f199b7a7119b29f491d02e366c8115aa090406ac055871e5eb2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.19681",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/e171bcc5eb04.png",
+      "paper": "https://arxiv.org/abs/2409.19681",
+      "conference": "https://neurips.cc/virtual/2024/poster/96231",
+      "pdf": "https://arxiv.org/pdf/2409.19681#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "扩散加速的时间分区散点",
+          "analysis": "横轴用对数刻度呈现平移后的微调时长，纵轴为FID。虚线界定求解器、本文方法与蒸馏方法所在区域，星形点旁的NFE显示不同函数评估次数。",
+          "draw": "以统一增加一小时后的微调耗时作对数横轴，按方法分配点形和颜色，旁标NFE。用淡蓝区强调星标方法，浅橙区容纳两类对照，顶部排双栏图例。",
+          "revise": "把左缘密集的NFE标签上下错开，用引线明确归属。将时间平移说明贴近横轴，保持虚线分界和数据点的对应关系，检查右下两个叉号可分辨。"
+        }
+      }
+    },
+    {
+      "id": "c098fd6b29fe",
+      "title": "Structured Unrestricted-Rank Matrices for Parameter Efficient Finetuning",
+      "authors": "Arijit Sehanobish, Avinava Dubey, Krzysztof Choromanski, Somnath Basu Roy Chowdhury, Deepali Jain, Vikas Sindhwani, Snigdha Chaturvedi",
+      "rank": "Poster",
+      "sha256": "80a776eb4ff5673ee4aa61661ef4c08411a2e1a6999f531160118d7e8cb2764f",
+      "sourcePdfSha256": "01adce40030ae0509de6d8e3d86b6e726c0896d9c81a317fbfddbfdd252a849b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.17740",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/c098fd6b29fe.png",
+      "paper": "https://arxiv.org/abs/2406.17740",
+      "conference": "https://neurips.cc/virtual/2024/poster/95515",
+      "pdf": "https://arxiv.org/pdf/2406.17740#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Toeplitz Full Fine-tuning Attention",
+      "content": {
+        "zh-CN": {
+          "heading": "矩阵逼近误差与微调参数权衡",
+          "analysis": "左侧四个箱线图各叠加十次试验散点，显示不同矩阵结构的逼近误差。右侧按准确率和参数量标记微调方法，横轴对数刻度向右递减，虚线圈出右上聚簇。",
+          "draw": "左栏按低秩、克罗内克积、循环及托普利茨矩阵画带原始样本的箱线图。右栏用反向对数参数轴排各微调方法的准确率，形状区分方法并直接标名。",
+          "revise": "收紧左图上方空白，让四个矩阵名称互不相接。为右上虚圈内的叠点增加局部放大图，保留原坐标及参数向右减少的刻度，勿将同簇点合并。"
+        }
+      }
+    },
+    {
+      "id": "1523bf6ae483",
+      "title": "Scaling Attention via Feature Sparsity",
+      "authors": "Yan Xie, Tiansheng Wen, Tangda Huang, Bo Chen, Chenyu You, Stefanie Jegelka, Yifei Wang",
+      "rank": "Poster",
+      "sha256": "13422e83496a384f0f78fd5c30a1e8f1870c0305321b72ce62bf2ce8e7af7839",
+      "sourcePdfSha256": "7ade17dad84b8dfe29d250d6222252ffa085a5040cf53bf6d89a0a83ca737cfa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.22300",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/1523bf6ae483.png",
+      "paper": "https://arxiv.org/abs/2603.22300",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009189",
+      "pdf": "https://arxiv.org/pdf/2603.22300#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "困惑度折线与双轴开销柱组",
+          "analysis": "左图以蓝色空心圆和粉色星点对照不同上下文长度下的验证困惑度。右图沿用方法配色，以实色和斜纹并列区分计算量与缓存，分别读取左右纵轴。",
+          "draw": "左侧按实际上下文长度连接各方法的测量点，右侧按基准及激活维度从大到小分组。为每组画一对同色柱，计算量用纯色，缓存用斜纹，各自配置数轴。",
+          "revise": "把右图图例拆成方法色标与指标纹样两组，在两侧轴标题旁各加对应纹样。保留缓存轴从0.5起算的刻度，左图横轴继续标示上下文长度。"
+        }
+      }
+    },
+    {
+      "id": "0541863a6ca0",
+      "title": "Efficient Dictionary Learning with Switch Sparse Autoencoders",
+      "authors": "Anish Mudide and Joshua Engels and Eric J. Michaud and Max Tegmark and Christian Schroeder de Witt",
+      "rank": "Poster",
+      "sha256": "5446af88dbc5d72e409277a04e2c0df384ac87465f0882b52fc0c9e4d4b8f120",
+      "sourcePdfSha256": "9042cb0366993820266849dad1df7f60059aa470320ce4c8db45ff6c546b3322",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.08201",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/0541863a6ca0.png",
+      "paper": "https://arxiv.org/abs/2410.08201",
+      "conference": "https://iclr.cc/virtual/2025/poster/28604",
+      "pdf": "https://arxiv.org/pdf/2410.08201#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Dense SAE (TopK)",
+      "content": {
+        "zh-CN": {
+          "heading": "双横轴视角下的自编码重构误差",
+          "analysis": "左右共享对数重构误差刻度，左图按计算量叠放多条带尖峰的训练轨迹，右图按参数量连接离散测量点。紫方块与橙红星形区分稠密模型和两档专家配置。",
+          "draw": "并排制作两幅双对数图，以一致的纵轴比较重构误差。左侧按FLOPs绘出各规模完整训练曲线，右侧按参数量汇总收敛点，同一配置跨图同色，共用右上角图例。",
+          "revise": "降低左图密集曲线的线宽，保留突刺和平台；右图仅弱化次刻度网格，给两档专家的星点加不同描边。两图纵轴均明确标出千倍量级，避免误读。"
+        }
+      }
+    },
+    {
+      "id": "b9af84dd98a9",
+      "title": "RAPID: Long-Context Inference with Retrieval-Augmented Speculative Decoding",
+      "authors": "Guanzheng Chen, Qilong Feng, Jinjie Ni, Xin Li, Michael Qizhe Shieh",
+      "rank": "Spotlight",
+      "sha256": "7945e4870790dcff008478c918ff786801fd8c50f0afdc494ea94b9235ac21c7",
+      "sourcePdfSha256": "ff39e9a605d8a90bf0fa7fb7db3f0ad2699d2443834839e6a01b48105f7e2098",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/b9af84dd98a9.png",
+      "paper": "https://proceedings.mlr.press/v267/chen25s.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46343",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "检索长度翻倍时的精度与吞吐量",
+          "analysis": "蓝色圆点对应左轴准确率，红色方点对应右轴吞吐量，实虚线区分两种模型规模。等距横轴按倍增长度排列，蓝实线在32K处的下探格外醒目。",
+          "draw": "横轴按检索上下文长度的二次幂排布，双纵轴分别跟随蓝色性能线与红色吞吐线。用实线表达小模型、虚线表达大模型，首尾点旁标数值，顶端横排图例。",
+          "revise": "简化双轴叠出的两套横向网格，保留一套浅参考线。把128K附近的蓝字和红字分别向图内移，避免贴边；保留32K的深谷和两条红线各自的端点。"
+        }
+      }
+    },
+    {
+      "id": "dd2436671b9e",
+      "title": "SketchThinker-R1: Towards Efficient Sketch-Style Reasoning in Large Multimodal Models",
+      "authors": "Ruiyang Zhang, Dongzhan Zhou, Zhedong Zheng",
+      "rank": "Poster",
+      "sha256": "0deaeeb64ce5e976ae7c47bfd6702c6d5c2811a66fcb6dca6d75ec0acd5e11ba",
+      "sourcePdfSha256": "01f0788ef6ac097e33257d1071acdfcdce9d746d67b895d01b4e7d9a3ea24a27",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.02825",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/dd2436671b9e.png",
+      "paper": "https://arxiv.org/abs/2601.02825",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008806",
+      "pdf": "https://arxiv.org/pdf/2601.02825#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四格对照答题精度与思考开销",
+          "analysis": "上排在四个基准上分别画绿色准确率柱和蓝色思考词元柱，以增量和向下箭头标注差异。下排沿用两套深浅色，追踪奖励与平均回答长度的训练波动。",
+          "draw": "把最终测评与训练过程排成上下两行。左列用深浅绿比较准确率及奖励曲线，右列用深浅蓝比较词元开销及回答长度。柱顶分别标百分点变化和节省比例，箭头止于较矮柱。",
+          "revise": "将右上图例抬至柱组之外，给各节省百分数留一行高度。下排加深浅色曲线并保持两图步数对齐，原始波动和上排准确率与成本的不同单位都需保留。"
+        }
+      }
+    },
+    {
+      "id": "7d3cdf0c8f4b",
+      "title": "RLEF: Grounding Code LLMs in Execution Feedback with Reinforcement Learning",
+      "authors": "Jonas Gehring, Kunhao Zheng, Jade Copet, Vegard Mella, Taco Cohen, Gabriel Synnaeve",
+      "rank": "Spotlight",
+      "sha256": "29aa4fa6299bf2a2684e7b2478125818fc882624b661d16f38d3b3af9b955d42",
+      "sourcePdfSha256": "a10ebcbed5d0b27a192fd7e0d2a83cd7eab40921b2486c16540b6fe4fdb07077",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/7d3cdf0c8f4b.png",
+      "paper": "https://proceedings.mlr.press/v267/gehring25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45358",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Sample Budget (k) AlphaCodium GPT-3.5 AlphaCodium GPT-4",
+      "content": {
+        "zh-CN": {
+          "heading": "对数采样预算下的解题率参照点",
+          "analysis": "验证集与测试集并列，橙蓝折线分别追踪两种模型规模的解题率。黑色圆点、加号及星号标注既有方法，底部图例将模型曲线与参照点类别分开。",
+          "draw": "按验证和测试拆为两幅预算曲线图，横轴使用对数采样量，纵轴为解题率。在对应预算位置叠加通用模型、提示方法和领域适配结果，直接注名并标出估计值。",
+          "revise": "把测试图靠近蓝线的黑色加号置于折线上层并加白色细边，分散两处长方法名。保留各图独立的纵轴刻度及验证图星号旁的估计说明。"
+        }
+      }
+    },
+    {
+      "id": "257d759c8c26",
+      "title": "Speculative Speculative Decoding",
+      "authors": "Tanishq Kumar, Tri Dao, Avner May",
+      "rank": "Poster",
+      "sha256": "e9d50c817ff417dac78ecbd90d3d7f934f675c8e4e266f13d52d67e2a6bf3243",
+      "sourcePdfSha256": "c0f15af2623e24a547717b2f635360aad0385438c958cf9df14703ce120d6236",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.03251",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/257d759c8c26.png",
+      "paper": "https://arxiv.org/abs/2603.03251",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008711",
+      "pdf": "https://arxiv.org/pdf/2603.03251#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Speculate Draft Verify",
+      "content": {
+        "zh-CN": {
+          "heading": "推测解码并行时序与词元吞吐量",
+          "analysis": "左边纵向箭头串起草拟、验证和再次草拟，中部目标与草拟双列间有双向消息，彩点树标出预测命中路径。右边以三组柱和倍数读出解码吞吐量。",
+          "draw": "用向下的时间线描绘普通推测解码，在旁边画并行验证与预测两条泳道，以横箭头表示消息交换，分支树突出成功路径。最右接三种解码模式的吞吐柱组及相对倍数。",
+          "revise": "收窄粗黑时间箭头，为中间往返的词元圆点留足上下空间。加粗树中命中路径并移开说明引线，右图保留前两组各双柱、最后一组仅蓝柱的实际测量结构。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 10,
+  "pages": 20,
+  "next": "data/agent/architecture/11.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "a630f102735d",
+      "title": "From Mechanistic Interpretability to Mechanistic Biology: Training, Evaluating, and Interpreting Sparse Autoencoders on Protein Language Models",
+      "authors": "Etowah Adams, Liam Bai, Minji Lee, Yiyang Yu, Mohammed Alquraishi",
+      "rank": "Spotlight",
+      "sha256": "cffe3c4f9f277df3ace1acd7123c41d920dc70413d02a2c0737e86913292e981",
+      "sourcePdfSha256": "cf3326a7c0dcfce98a6e66c5fd63891e2ebaaaf93e1f963dd8329f169cfedc37",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/a630f102735d.png",
+      "paper": "https://proceedings.mlr.press/v267/adams25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43465",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "稀疏特征色条贯穿三栏解释",
+          "analysis": "左栏从层堆栈引出绿蓝编解码器，中间的红白条显示稀疏表示。中栏把高亮格与结构、序列示例并置，右栏将红色激活条与蓝色探针系数条按行对照。",
+          "draw": "将模型层、特征展示和探针读出横排为三栏。用红白竖格作为贯穿全图的特征索引，在中栏接局部高亮示意，末栏并排蓝色权重格，以细引线标注示例与未知项。",
+          "revise": "加大中栏示例与右栏输入框的水平间距，放大编解码器内的小字。统一右栏两条竖格的高度和起点，让对应色格对齐，保留未解释项旁的问号。"
+        }
+      }
+    },
+    {
+      "id": "b6635d642469",
+      "title": "Adaptive Policy Backbone via Shared Network",
+      "authors": "Bumgeun Park, Donghwan Lee",
+      "rank": "Spotlight",
+      "sha256": "f7c5006a2d21ceb3ede5e2d6ec4a5f0a972f309c63d7b10bb554455e5f7af891",
+      "sourcePdfSha256": "4423b1ca6329413ce768931f4c275684083bd33add37071e5a15d1ef998ae944",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/b6635d642469.png",
+      "paper": "https://proceedings.mlr.press/v306/park26i.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64704",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "对称任务层围绕共享骨干",
+          "analysis": "四列蓝色全连接节点构成中央骨干，两侧以绿色、红色和紫色窄框成对表示任务专属层。虚线从多组任务汇向中央，竖向省略号表示省去的任务或节点。",
+          "draw": "以共享骨干为中心，画四列浅蓝节点和层间全连接细线。左右镜像放置多组任务专属层，同一任务两端同色，以粗虚线汇接骨干，在省略的层内节点和任务间分别留竖点。",
+          "revise": "降低骨干内部交叉线的黑度，把任务虚线端点移离节点列的省略号。左右任务框按中心线成对校齐，保留虚实线差异，不给无方向连线擅加箭头。"
+        }
+      }
+    },
+    {
+      "id": "628fe525992f",
+      "title": "BAM! Just Like That: Simple and Efficient Parameter Upcycling for Mixture of Experts",
+      "authors": "Qizhen Zhang, Nikolas Gritsch, Dwaraknath Gnaneshwar, Simon Guo, David Cairuz, Bharat Venkitesh, Jakob Foerster, Phil Blunsom, Sebastian Ruder, Ahmet Ustun, Acyr Locatelli",
+      "rank": "Poster",
+      "sha256": "dbc33eb27abcc14d4034bccd964e53bce90d60000e6eb4c8881ffbe80d86e1a5",
+      "sourcePdfSha256": "55941cd98553b2d5179d00dcad7abc857a22e3e25b0a47145fcb6ec2728730f5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.08274",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/628fe525992f.png",
+      "paper": "https://arxiv.org/abs/2408.08274",
+      "conference": "https://neurips.cc/virtual/2024/poster/96205",
+      "pdf": "https://arxiv.org/pdf/2408.08274#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "稠密分支汇成双路专家层",
+          "analysis": "米色种子模型向中间多个数据域分支，蓝粉模块代表各自继续预训练的副本。右侧按颜色把注意力与前馈专家分别归组，白色路由器和渐变归一化层区分参数来源。",
+          "draw": "左置带残差线的稠密种子块，中部把数据圆柱与同色模型副本配对，省略中间域。右侧大框并排放注意力和前馈两组专家，沿用域色，分别配白色路由器并共接渐变归一化条。",
+          "revise": "将右侧注意力扇形连线铺开，前馈侧只保留原图选中的连接。拉开残差加号与边框间距，核对两组专家编号同色对应，白色初始化块与渐变合并块清晰可辨。"
+        }
+      }
+    },
+    {
+      "id": "a5eef6830b48",
+      "title": "Bootstrapping Top-down Information for Self-modulating Slot Attention",
+      "authors": "Dongwon Kim, Seoyeon Kim, Suha Kwak",
+      "rank": "Poster",
+      "sha256": "303bdfcf3737b1e09d3c2190595dcb5e6be8195b4f58b853b3ec456210f2c896",
+      "sourcePdfSha256": "5c8263cc49c3fa7b1bb02577db37b5cc2f1fb830667abe481e6c11415203568d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.01801",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/a5eef6830b48.png",
+      "paper": "https://arxiv.org/abs/2411.01801",
+      "conference": "https://neurips.cc/virtual/2024/poster/96618",
+      "pdf": "https://arxiv.org/pdf/2411.01801#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Attention Map Slot Attention Channel",
+      "content": {
+        "zh-CN": {
+          "heading": "槽注意力的通道与空间回馈",
+          "analysis": "左侧编码、槽注意力和解码沿竖向串联，弯箭头引出自顶向下的反馈。右侧浅绿区把码本量化和注意力图分为两支，依次调制下方输入值的通道和空间。",
+          "draw": "画出自下而上的重建主干，用扇形浅绿底放大槽向量回路。上排左放彩色码本与量化，右放分槽掩码。下排将输入立方体依次接两个乘法节点，分别从感知机和中心化模块引入控制量。",
+          "revise": "统一槽圆点与对应掩码边框的颜色顺序，给码本虚框和量化箭头之间留隙。两根下行线垂直对准各自乘号，确保先做通道调制，再做空间调制。"
+        }
+      }
+    },
+    {
+      "id": "b978be8d0a4f",
+      "title": "JoMA: Demystifying Multilayer Transformers via Joint Dynamics of MLP and Attention",
+      "authors": "Yuandong Tian, Yiping Wang, Zhenyu Zhang, Beidi Chen, Simon Du",
+      "rank": "Poster",
+      "sha256": "cb920e84bf85fcb1f4c55796239c0ab8d4fdd16eec433877a5a9a95ca59f8705",
+      "sourcePdfSha256": "3d88e8a9a584ccc9460e939b5ee59959d6248cbaa1543e2d8ab3cd28d292e0cb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.00535",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/b978be8d0a4f.png",
+      "paper": "https://arxiv.org/abs/2310.00535",
+      "conference": "https://iclr.cc/virtual/2024/poster/18857",
+      "pdf": "https://arxiv.org/pdf/2310.00535#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Modified attention JoMA",
+      "content": {
+        "zh-CN": {
+          "heading": "注意力与下层感知机合并",
+          "analysis": "主图以粗箭头连接变换前后的多层结构，绿色注意力和深蓝下层被橙色块替代，上层与非线性位置不变。右图沿单层数据流展开残差相加及公式。",
+          "draw": "从下往上画首层和末层，用点线绕接省略层。在变换后以等高橙块覆盖原注意力及下层感知机的范围，另辟窄栏放大原始单层，逐节点标出运算结果。",
+          "revise": "使变换前后两排灰色激活条对齐，给跨层点线单独留槽。右侧把残差支路接到加号左端，逐项移开挤在竖箭头旁的上下标，保留原向量记号。"
+        }
+      }
+    },
+    {
+      "id": "d55440386c70",
+      "title": "Graph Adaptive Autoregressive Moving Average Models",
+      "authors": "Moshe Eliasof, Alessio Gravina, Andrea Ceni, Claudio Gallicchio, Davide Bacciu, Carola-Bibiane Schönlieb",
+      "rank": "Spotlight",
+      "sha256": "46dd04b1ca59da00e50fe99ff5a017577751ad3332facd915998ce11d3466f52",
+      "sourcePdfSha256": "f38cb081868c08ac78d547b5dad84db9fe9af3e66b4f1c4c98dee75a8f8d71cd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/d55440386c70.png",
+      "paper": "https://proceedings.mlr.press/v267/eliasof25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45132",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双序列递推与图网络更新",
+          "analysis": "蓝框分列初始特征与残差序列，上下两组弧线分别表示自回归和移动平均项。灰底放大一个递推块，底部大括号将其接回多块串联结构。",
+          "draw": "将两组时间索引按列对齐，以深浅弧线区分相邻递推步骤，并标注两类系数。灰底区域用虚线串起图网络和更新节点，向下缩写为带激活函数的多块网络。",
+          "revise": "把两组系数标在各自弧线的最高处，错开指向相邻特征框的箭头。略加深灰底内的图网络虚线，核对上一时刻与当前时刻残差的连线落点。"
+        }
+      }
+    },
+    {
+      "id": "bc78e4486e52",
+      "title": "DARNet: Dual Attention Refinement Network with Spatiotemporal Construction for Auditory Attention Detection",
+      "authors": "Sheng Yan, Cunhang fan, Hongyu Zhang, Xiaoke Yang, Jianhua Tao, and Zhao Lv",
+      "rank": "Poster",
+      "sha256": "dcf4e09ebd4ff63b069ae7e40c2259617e23aaebaadaa8f86739df65f0dab90d",
+      "sourcePdfSha256": "8bc03cc42b180f2e30895b2dc3afb9411cafe46e21ec7573ebdf2a15c2ca5258",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.11181",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/bc78e4486e52.png",
+      "paper": "https://arxiv.org/abs/2410.11181",
+      "conference": "https://neurips.cc/virtual/2024/poster/93956",
+      "pdf": "https://arxiv.org/pdf/2410.11181#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "脑电双重注意力与多尺度融合",
+          "analysis": "上层从脑电波形向右展开两次卷积，下层反向通过位置相加和两级注意力。两种时间尺度的紫色特征分别池化，左端拼接后输出两个标签。",
+          "draw": "照蛇形阅读顺序布置脑电分类网络。上排用蓝色透视片画时空构建，右端向下接位置编码，下排从右向左重复两组查询、键、值与细化模块，分支池化后拼接。",
+          "revise": "将第一层特征引线抬到注意力框上方，为两块紫色特征的时间长度各留标签位。确认两路池化前分支独立，图例中逐元素加号和拼接圆标保持可区分。"
+        }
+      }
+    },
+    {
+      "id": "9decc9d76d9c",
+      "title": "Gridded Transformer Neural Processes for Spatio-Temporal Data",
+      "authors": "Matthew Ashman, Cristiana Diaconu, Eric Langezaal, Adrian Weller, Richard E Turner",
+      "rank": "Spotlight",
+      "sha256": "4750c52ede9c2bedf521ade55ecdeef0b41b47031d35e32bbe05b88992c45b0e",
+      "sourcePdfSha256": "d6afc62664dabe58ab9cef1c1d15a5c69fe4376887f714200d19adcfef11eb9d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/9decc9d76d9c.png",
+      "paper": "https://proceedings.mlr.press/v267/ashman25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45467",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "不规则观测到网格预测分布",
+          "analysis": "蓝色虚框内散点原位变成方形标记，红区将信息投到规则网格并由方块变为菱形。下排倒向读取，绿色叉号经解码变成目标位置上的分布曲线。",
+          "draw": "沿回折路径画时空预测，先将不规则观测逐点编码，再生成规则网格上的伪标记并加工。右下叠加目标叉号，向左解码为绿色方块和密度峰，左下配置形状图例。",
+          "revise": "收细蓝红绿交界处的双重虚线，让右侧上下两张网格严格对齐。逐点比对绿色叉号、方块与密度峰的空间位置，留足上下两排集合公式的下标间距。"
+        }
+      }
+    }
+  ]
+}

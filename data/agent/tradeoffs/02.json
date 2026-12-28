@@ -1,0 +1,264 @@
+{
+  "purpose": "tradeoffs",
+  "page": 2,
+  "pages": 19,
+  "next": "data/agent/tradeoffs/03.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "9ea1949ca291",
+      "title": "Gaia2: Benchmarking LLM Agents on Dynamic and  Asynchronous Environments",
+      "authors": "Romain Froger, Pierre Andrews, Matteo Bettini, Amar Budhiraja, Ricardo Silveira Cabral, Virginie Do, Emilien Garreau, Jean-Baptiste Gaya, Hugo Laurençon, Maxime Lecanu, Kunal Malkan, Dheeraj Mekala, Pierre Ménard, Gerard Moreno-Torres Bertran, Ulyana Piterbarg, Mikhail Plekhanov, Mathieu Rita, Andrey Rusakov, Vladislav Vorotilov, Mengjue Wang, Ian Yu, Amine Benhalloum, Grégoire Mialon, Thomas Scialom",
+      "rank": "Oral",
+      "sha256": "e6d468bb25b38f05047a3d75d9a077d72e222655123eaa00822ffe53e15ef31a",
+      "sourcePdfSha256": "d777d8a33f9a646ac982aa845071775424c404759d208c14bdd9ea488a27ab67",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.11964",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/9ea1949ca291.png",
+      "paper": "https://arxiv.org/abs/2602.11964",
+      "conference": "https://iclr.cc/virtual/2026/poster/10011091",
+      "pdf": "https://arxiv.org/pdf/2602.11964#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "GPT-5 (minimal) GPT-5 (low) GPT-5 (high)",
+      "content": {
+        "zh-CN": {
+          "heading": "预算对数轴上的多模型平台段",
+          "analysis": "多条带圆点的折线沿单场景预算对数轴展开，浅色带围绕各自的通过率。模型名称贴在曲线右端，读者可沿水平平台对比预算增加后的变化。",
+          "draw": "以美元预算为横轴、首次通过率为纵轴，按落点绘制各模型的折线与同色半透明带。在绘图区右侧留出名称栏，以线尾直接标识不同模型及推理档位。",
+          "revise": "将右端高度接近的灰、紫、绿标签用短折线引出并上下错开，几档绿色增加明度差。保留一美元附近的曲线交叉顺序及各平台起点。"
+        }
+      }
+    },
+    {
+      "id": "8964a44bfcff",
+      "title": "OpenMathInstruct-1: A 1.8 Million Math Instruction Tuning Dataset",
+      "authors": "Shubham Toshniwal, Ivan Moshkov, Sean Narenthiran, Daria Gitman, Fei Jia, Igor Gitman",
+      "rank": "Oral",
+      "sha256": "abb4ec242aaf5f4f5b090e186b3dd97761b1d492937722df089eea867121f529",
+      "sourcePdfSha256": "bd7eaf2bcbf3d971a33ba0e4e625c1162be98a65cfe2b1d84ad79d32925c3ed5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.10176",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/8964a44bfcff.png",
+      "paper": "https://arxiv.org/abs/2402.10176",
+      "conference": "https://neurips.cc/virtual/2024/oral/98022",
+      "pdf": "https://arxiv.org/pdf/2402.10176#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "解答采样覆盖率与双基准线",
+          "analysis": "红圆代表 GSM8K，蓝三角代表 MATH。随每题采样数增加，两组覆盖率先快后慢地上升，末点只有红线越过同色的 GPT-4 参照虚线。",
+          "draw": "在线性横轴上按实际采样数落点，纵轴显示覆盖百分比。红色圆点线与蓝色三角线分别连接两组结果，用同色虚线横贯各自基准高度并注明参照采样数。",
+          "revise": "给接近百分之百的红线增加上边距，移开与红色基准线贴近的文字。两条同名基准标签改用各自线色，保留左侧低采样区不等距的密集点位。"
+        }
+      }
+    },
+    {
+      "id": "852ac61d9160",
+      "title": "Compact SO(3) Equivariant Atomistic Foundation Models via Structural Pruning",
+      "authors": "Chen Wang, Siyu Hu, Guangming Tan, Weile Jia",
+      "rank": "Oral",
+      "sha256": "98d7f0e8eb66024f65373fe9a6ad5e7bd1825a28848f5c6bdc7904e6edc52dda",
+      "sourcePdfSha256": "d0f5c0b82a537cd46015e06998f201ac1018d5c007bd2002799f976425bbbfbb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.08885",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/852ac61d9160.png",
+      "paper": "https://arxiv.org/abs/2605.08885",
+      "conference": "https://neurips.cc/virtual/2026/oral/154866",
+      "pdf": "https://arxiv.org/pdf/2605.08885#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Pruning From Scratch",
+      "content": {
+        "zh-CN": {
+          "heading": "剪枝前后训练成本气泡对照",
+          "analysis": "横轴为训练样本成本，纵轴为每原子能量误差。橙色从头训练和蓝色剪枝气泡以面积提示参数规模，两条向左斜箭头连接同等级模型。",
+          "draw": "在浅灰网格上布置两色气泡，按参数量缩放面积并标出模型等级。只为具备对应关系的等级连线，从橙点指向蓝点，沿箭身标注训练成本的缩减倍数。",
+          "revise": "将两条箭头终点停在蓝色等级标签外，倍数文字与箭身保持平行。补足气泡大小代表参数量的图例说明，右下单独的橙色等级保持无配对状态。"
+        }
+      }
+    },
+    {
+      "id": "379b6ef10e30",
+      "title": "PV-Tuning: Beyond Straight-Through Estimation for Extreme LLM Compression",
+      "authors": "Vladimir Malinovskii, Denis Mazur, Ivan Ilin, Denis Kuznedelev, Konstantin Burlachenko, Kai Yi, Dan Alistarh, Peter Richtarik",
+      "rank": "Oral",
+      "sha256": "38510e667481ded95a336a2fafc609c785ca8672f8670379237242abf408cc01",
+      "sourcePdfSha256": "91c3276e330d154ad73e136138f774ae3633e2c4db57b9bb40192a3483e46ebd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.14852",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/379b6ef10e30.png",
+      "paper": "https://arxiv.org/abs/2405.14852",
+      "conference": "https://neurips.cc/virtual/2024/oral/97970",
+      "pdf": "https://arxiv.org/pdf/2405.14852#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Model size (GiB) AQLM",
+      "content": {
+        "zh-CN": {
+          "heading": "量化模型体积与双指标折线",
+          "analysis": "两幅图以相同的倍增刻度表示模型体积，金、橙红、绿色线分别连接三种量化方法的测点。左图读取困惑度，右图读取平均零样本准确率。",
+          "draw": "将量化模型的体积作为共用对数横轴，单位标 GiB。左图绘制语料困惑度，右图绘制零样本准确率，三种方法各自按实际文件大小连接三个圆形测点。",
+          "revise": "为金色和橙红色曲线换用不同点形，尤其拉开右端几乎重合的标记轮廓。两图共用图例并保留测点横坐标的细小差别，勿强行吸附到整数刻度。"
+        }
+      }
+    },
+    {
+      "id": "a438959cccde",
+      "title": "Data Selection via Optimal Control for Language Models",
+      "authors": "Yuxian Gu, Li Dong, Hongning Wang, Yaru Hao, Qingxiu Dong, Furu Wei, Minlie Huang",
+      "rank": "Oral",
+      "sha256": "6c12e0c509dcb40cb97e8b94cfe0da0c3079e30f3b8e4c4b3fd329bf4f0d1ed5",
+      "sourcePdfSha256": "1e1034af812293a4a410e2016d360d60e2b6cb4a2f9322e959711b51904f7a4d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.07064",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/a438959cccde.png",
+      "paper": "https://arxiv.org/abs/2410.07064",
+      "conference": "https://iclr.cc/virtual/2025/oral/31812",
+      "pdf": "https://arxiv.org/pdf/2410.07064#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Model Size Redpajama PDS (Ours)",
+      "content": {
+        "zh-CN": {
+          "heading": "等准确率横箭头与双尺度曲线",
+          "analysis": "两图均用橙蓝圆点线表示两种数据选择方案，左图横轴为计算量，右图换成模型规模。红色水平双向虚箭头在左图连接相近准确率的两个测点。",
+          "draw": "以九项任务的平均准确率为纵轴，并列固定模型下的算力曲线与四种模型规模下的结果。用较大的橙点突出待比较方案，左图在相同准确率处标出计算量倍数。",
+          "revise": "将红色倍数说明移到双向虚箭头下方的空白处，缩小箭头尖使两端测点可见。左右图对齐准确率刻度，保留计算量的科学计数单位及规模轴原间距。"
+        }
+      }
+    },
+    {
+      "id": "48e3c11c850b",
+      "title": "Light3R-SfM: Towards Feed-forward Structure-from-Motion",
+      "authors": "Sven Elflein, Qunjie Zhou, Sérgio Agostinho and Laura Leal-Taixé",
+      "rank": "Highlight",
+      "sha256": "ee0c0f3d97d6409823b64092272e4513493326fb12029d12e752dca4114dd5ca",
+      "sourcePdfSha256": "295f78ebecb54cf333bf375b5573278a8f11661f203973dc950c91870b25ab79",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2501.14914",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/48e3c11c850b.png",
+      "paper": "https://arxiv.org/abs/2501.14914",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/32660",
+      "pdf": "https://arxiv.org/pdf/2501.14914#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "SfM method GLOMAP MASt3R-SfM",
+      "content": {
+        "zh-CN": {
+          "heading": "变径连点比较配准速度与误差",
+          "analysis": "横轴用向下箭头提示误差越小越好，纵轴用向上箭头表示每秒配准帧数。彩色折线按方法分组，点径和右侧黑圆图例对应图像集规模。",
+          "draw": "在速度与轨迹误差平面中绘制各方法的多规模测点，按规模连接同色圆点。右上留两段图例，依次说明方法颜色和四档图像数量。",
+          "revise": "给靠近横轴的蓝绿紫圆点加细白边，在空白处嵌入低速区放大窗。放大窗沿用原有颜色和点径映射，主轴的十次幂倍率保留。"
+        }
+      }
+    },
+    {
+      "id": "73dd53642696",
+      "title": "Faster Cascades via Speculative Decoding",
+      "authors": "Harikrishna Narasimhan, Wittawat Jitkrittum, Ankit Singh Rawat, Seungyeon Kim, Neha Gupta, Aditya Krishna Menon, Sanjiv Kumar",
+      "rank": "Oral",
+      "sha256": "e567f4a154fa54bf63b6bc09fb96bfbd675daf522bb19a4d48fef6c2e6d1a1f3",
+      "sourcePdfSha256": "63dcb837f8160dff809c1d27144e3d2ed5d3713b2b78591e51c97d0ddafc70c6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.19261",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/73dd53642696.png",
+      "paper": "https://arxiv.org/abs/2405.19261",
+      "conference": "https://iclr.cc/virtual/2025/poster/27888",
+      "pdf": "https://arxiv.org/pdf/2405.19261#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "SpecDecoding",
+      "content": {
+        "zh-CN": {
+          "heading": "大模型转交比例与两项生成质量",
+          "analysis": "并排两图以转交次数占生成词元数的比例为横轴，分别记录翻译与摘要质量。蓝色圆点线和橙色虚线跨越全程，绿色方块标出推测解码。",
+          "draw": "用同一横轴范围展示两种生成任务，左轴标 BLEU，右图标 ROUGE-2。按转交比例画级联与理想规则的曲线，单独标出推测解码点和大模型水平参照。",
+          "revise": "缩小重复图例占宽并让两图的底边对齐，把绿色方块放在灰色参考线之上。检查比例为零和一时两套规则的端点仍落在原有分数上。"
+        }
+      }
+    },
+    {
+      "id": "6c703981bd1a",
+      "title": "Query Lower Bounds for Diffusion Sampling",
+      "authors": "Zhiyang Xun, Eric Price",
+      "rank": "Oral",
+      "sha256": "8af88387ecb094ba8468251ceec177901d0e64f6f6dd418dde493f88003b3c90",
+      "sourcePdfSha256": "5ebd0c954f422b6e5ed12cf1e05a207a3c0b0909d006c99f7fda1b32c77e7e7d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.10857",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/6c703981bd1a.png",
+      "paper": "https://arxiv.org/abs/2604.10857",
+      "conference": "https://neurips.cc/virtual/2026/poster/151581",
+      "pdf": "https://arxiv.org/pdf/2604.10857#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "polylog(d) Theorem 1.3 poly(d)",
+      "content": {
+        "zh-CN": {
+          "heading": "查询复杂度数轴上的上下界",
+          "analysis": "横向双箭头按查询量由少到多排列复杂度阶。左端灰叉、红色短竖线和三个蓝点区分不同标记，轴下的定理编号与分组文献分别对准对应量级。",
+          "draw": "用一根定性数轴排列多对数、平方根、线性、平方和多项式查询阶。红色刻线标出给定下界并附定理号，已有上界以蓝点标注，相关文献按量级分行居中。",
+          "revise": "为线性阶下方的多行文献单独留足宽度，降低绿色亮度以增强白底对比。保留上下界符号上的波浪号，灰叉始终对准多对数刻度。"
+        }
+      }
+    }
+  ]
+}

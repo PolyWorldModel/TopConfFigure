@@ -1,0 +1,264 @@
+{
+  "purpose": "tradeoffs",
+  "page": 9,
+  "pages": 19,
+  "next": "data/agent/tradeoffs/10.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "0aee64c1c61a",
+      "title": "Adjusting Model Size in Continual Gaussian Processes: How Big is Big Enough?",
+      "authors": "Guiomar Pescador-Barrios, Sarah Lucie Filippi, Mark Van Der Wilk",
+      "rank": "Spotlight",
+      "sha256": "683a532f67d51495de4951d5aad80784ba6486452c24068eb0a7e7dd57dafb63",
+      "sourcePdfSha256": "62d04635ed4938cd96358cd2563002f6ae3cd955cfbfa63bf2bbc9bf7e539a0a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/0aee64c1c61a.png",
+      "paper": "https://proceedings.mlr.press/v267/pescador-barrios25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46194",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Batch VIPS Exact GP Mean",
+      "content": {
+        "zh-CN": {
+          "heading": "三类输入采样与诱导点数量轨迹",
+          "analysis": "上排灰色均值曲线覆以深蓝、浅蓝和红色叉点，分别标示过去、当前与未来批次。下排紫色加号折线逐列对应上方场景，呈现持续增加、趋平和后段跃升三种形状。",
+          "draw": "以三列展示输入范围扩展、均匀抽样和局部密集伴离群样本。上图按批次给观测叉点着色，下图用共同纵轴画逐批选取的诱导点数，底部共享一行图例。",
+          "revise": "缩小第三列中央密集的叉点，维持离群点的原位，略微加深灰色均值线。上排各自保留输入范围，下排统一批次刻度，避免把上下横轴强行对应。"
+        }
+      }
+    },
+    {
+      "id": "88c64bc5d99c",
+      "title": "ReFT: Representation Finetuning for Language Models",
+      "authors": "Zhengxuan Wu and Aryaman Arora and Zheng Wang and Atticus Geiger and Dan Jurafsky and Christopher D. Manning and Christopher Potts",
+      "rank": "Spotlight",
+      "sha256": "5b150d22a62fb3079f59c4bd9d9462cd8a07f27deb3e1e12bc5c6567c41ef4e3",
+      "sourcePdfSha256": "0a05f0a333aaa5a660fcd04ebe773904a880168480990dd5e42ab5e0ec56e32b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.03592",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/88c64bc5d99c.png",
+      "paper": "https://arxiv.org/abs/2404.03592",
+      "conference": "https://neurips.cc/virtual/2024/poster/94174",
+      "pdf": "https://arxiv.org/pdf/2404.03592#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四组基准中的参数占比与性能散点",
+          "analysis": "黑底标签将九幅散点分成常识、指令微调、算术和语言理解四组。左下坐标示意统一阅读方向，红、青、绿点旁直接写方法名，横轴按对数展示参数百分比。",
+          "draw": "按任务分组、按骨干模型分小图展示微调开销和表现。灰底白网格上用红色标表征微调、青色标其他高效方法、绿色标全量微调，逐点短注，组标题置于框角。",
+          "revise": "给常识组第二格和语言理解组的密集名称加短引线，减淡外框投影，提高青色小字对比度。保留各任务实际分数刻度及全量微调点对应的百分比位置。"
+        }
+      }
+    },
+    {
+      "id": "458017034b45",
+      "title": "Resolving Discrepancies in Compute-Optimal Scaling of Language Models",
+      "authors": "Tomer Porian, Mitchell Wortsman, Jenia Jitsev, Ludwig Schmidt, Yair Carmon",
+      "rank": "Spotlight",
+      "sha256": "9196978262a80006842180d2a822d92f6bce81c56a16f93983f18ee81dff93df",
+      "sourcePdfSha256": "d47e3792ae67a30f4b53ada4d89d22c36185afafedeceaeefecee1c9d4520ac0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.19146",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/458017034b45.png",
+      "paper": "https://arxiv.org/abs/2406.19146",
+      "conference": "https://neurips.cc/virtual/2024/poster/96646",
+      "pdf": "https://arxiv.org/pdf/2406.19146#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Observations Kaplan law Optimizer tuning (no decay)",
+      "content": {
+        "zh-CN": {
+          "heading": "五幅算力幂律拟合的分叉比较",
+          "analysis": "上排由紫、蓝、橙三幅拟合图串联，橙图分别引向下排两种设置。各图用带误差棒的圆点和同色虚线呈现观测与拟合，黑灰参考线贯穿五组比较。",
+          "draw": "用上三下二布局比较算力预算与最优模型规模的双对数拟合。前三级依次相连，第三级分叉至两种调整，左下空位解释误差棒和两条参考律，图内列参数区间。",
+          "revise": "把过粗的跨图黑箭头改为留白中的细折线，避开对数刻度及橙图低值端。保留从第三幅独立通往下排两幅的分叉，逐图核准参数估计和区间配色。"
+        }
+      }
+    },
+    {
+      "id": "30226b4789ef",
+      "title": "MoDES: Accelerating Mixture-of-Experts Multimodal Large Language Models via Dynamic Expert Skipping",
+      "authors": "Yushi Huang, Zining Wang, Zhihang Yuan, Yifu Ding, Ruihao Gong, Jinyang Guo, Xianglong Liu, Jun Zhang",
+      "rank": "Poster",
+      "sha256": "8cbc4d83cfa6f74d025cc1e92a289d61fb50f2f2dcf233d8cc092f1e1b8f6268",
+      "sourcePdfSha256": "1b9a4223e9e18b146102560e02fdebd8631b49de3ea582235f41ddc1dbc73c6b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.15690",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/30226b4789ef.png",
+      "paper": "https://arxiv.org/abs/2511.15690",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/37515",
+      "pdf": "https://arxiv.org/pdf/2511.15690#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "专家跳过比例与红箭头性能差",
+          "analysis": "两幅图各在三个跳过比例上比较五种方法，蓝色空心圆线位于上方。红箭头从对照点指向蓝点，顶部红字标差值，两图横轴的比例取值有所不同。",
+          "draw": "为两个模型分设跳过比例与平均表现折线图，固定五种线色和空心点形。在每档比例上以红色竖箭头连接目标点和指定对照点，差值置顶，两栏使用各自采样值。",
+          "revise": "把遮盖左下轨迹的大图例合并移到面板外，为最高蓝点和红字保留上边距。核对每根红箭头的下端与实际比较对象重合，左右两栏的比例刻度独立排布。"
+        }
+      }
+    },
+    {
+      "id": "29f70e69b9f6",
+      "title": "Holistically Evaluating the Environmental Impact of Creating Language Models",
+      "authors": "Jacob Morrison, Clara Na, Jared Fernandez, Tim Dettmers, Emma Strubell, Jesse Dodge",
+      "rank": "Spotlight",
+      "sha256": "1a2067e8b9b08fd1a251d91155fe8c1521a821f9166391f99b1a66e3b626b8b7",
+      "sourcePdfSha256": "529a6deadaa1580657d686a56b049620a6cb05b035d2d237ba73a48441118972",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.05804",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/29f70e69b9f6.png",
+      "paper": "https://arxiv.org/abs/2503.05804",
+      "conference": "https://iclr.cc/virtual/2025/poster/31271",
+      "pdf": "https://arxiv.org/pdf/2503.05804#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "OLMo 1B OLMo 2 7B OLMo 2 13B",
+      "content": {
+        "zh-CN": {
+          "heading": "模型训练碳排与耗水双对数散点",
+          "analysis": "七枚等大彩色圆点从左下向右上分布，双对数坐标同时容纳不同量级的碳排与耗水。模型名就近标注，靠右边界的两枚圆点把名称置于左侧。",
+          "draw": "以碳排放吨当量为横轴、耗水千升为纵轴，在双对数坐标上为每次训练画等大圆点。采用紫蓝绿黄配色，圆旁直接标模型名称，靠边点向图内排字。",
+          "revise": "给左下与右上极值圆点各留半个字宽的内边距，拉开中部相邻模型标签。保留两轴十次幂刻度、碳当量下标和耗水单位，不用圆面积重复表达规模。"
+        }
+      }
+    },
+    {
+      "id": "5a474992fbad",
+      "title": "SparseTSF: Modeling Long-term Time Series Forecasting with *1k* Parameters",
+      "authors": "Shengsheng Lin, Weiwei Lin, Wentai Wu, Haojun Chen, Junjie Yang",
+      "rank": "Oral",
+      "sha256": "8e0a846c4887f39104247fe0588d13805f30985fb475107b6d70cd2efbdf2f4e",
+      "sourcePdfSha256": "9f6b2587f0ed6329f5e8e569993714e78246edde48462d8599ec1716d4f63d33",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/5a474992fbad.png",
+      "paper": "https://proceedings.mlr.press/v235/lin24n.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35571",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "I n f o r m A u t o f o r m F E D f o r m",
+      "content": {
+        "zh-CN": {
+          "heading": "对数参数轴上的八模型误差散点",
+          "analysis": "横轴按数量级展开参数量，纵轴表示预测均方误差。橙色倒三角远在左侧，和右方多种模型处于相近高度，左上图例按年份列出各标记。",
+          "draw": "在同一预测时长下比较模型大小与误差，用对数横轴配线性纵轴。八种模型各用独立形状和颜色，本方法置为橙色倒三角，在图例中加粗名称。",
+          "revise": "加深浅黄方块与亮绿星形的边缘，让千万参数附近的相邻点易于区分。收紧纵轴小数点两侧空隙，保留对数次刻度和各点原始横纵位置。"
+        }
+      }
+    },
+    {
+      "id": "37b3674f4bca",
+      "title": "PhaseWin Search Framework Enable Efficient Object-Level Interpretation",
+      "authors": "Zihan Gu, Ruoyu Chen, Junchi Zhang, Yue Hu, Hua Zhang, Xiaochun Cao",
+      "rank": "Poster",
+      "sha256": "ff6feeda31df7773be5478c554c2ffcdba1a8fe26fcc08d27f8d8643c2af86f5",
+      "sourcePdfSha256": "c226d3c5e3efb018861e82600ee512232774ddb1b9e4168495392543ab758ad7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.10914",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/37b3674f4bca.png",
+      "paper": "https://arxiv.org/abs/2511.10914",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/38945",
+      "pdf": "https://arxiv.org/pdf/2511.10914#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "PhaseWin Sub-region Number Greedy (VPS)",
+      "content": {
+        "zh-CN": {
+          "heading": "前向次数柱线与插入得分散点",
+          "analysis": "窄幅左图以蓝橙柱和同色折线展示子区域数量与前向次数。右图把计算开销与插入曲线下面积置于两轴，三种底色和点形区分方法，粉框强调一个搜索点。",
+          "draw": "将开销随分区数的变化放在左侧柱线图，右侧绘开销与解释忠实度的散点。用圆、方、三角对应梯度、扰动和搜索方法，在低开销搜索点旁放单独标注。",
+          "revise": "把右图相邻绿色三角的名称分置上下，用短引线指回各点。收起压到上边框的粉色说明，保留其所指方法，左图千倍倍率靠近纵轴顶端并与面板字母错开。"
+        }
+      }
+    },
+    {
+      "id": "39c978f692c4",
+      "title": "DASH: Deterministic Attention Scheduling for High-throughput Reproducible LLM Training",
+      "authors": "Xinwei Qiang, Hongmin Chen, Shixuan Sun, Jingwen Leng, Xin Liu, Minyi Guo",
+      "rank": "Poster",
+      "sha256": "a4437fa70715d38debb42e141952336e25442e0448b2cbc4c0c1d8a3058fa97f",
+      "sourcePdfSha256": "8b4a54729a60102310af621c4389c13ba34b8e17efcd804aeb4e8992cbff988e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.21824",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/39c978f692c4.png",
+      "paper": "https://arxiv.org/abs/2601.21824",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008616",
+      "pdf": "https://arxiv.org/pdf/2601.21824#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Global Reduction Backward Local",
+      "content": {
+        "zh-CN": {
+          "heading": "注意力归约路径与吞吐量落差",
+          "analysis": "左侧分块矩阵用纵蓝横红箭头区分局部和全局归约，中间上下对比原子汇聚与屏障顺序。右侧四根红柱借百分百基线展示不同掩码和头维度下的归一化吞吐量。",
+          "draw": "按计算分块、跨处理器归约、吞吐对比排成三栏。在方格外紧贴两组缓冲区，中间画多路汇聚与带屏障的顺序路径，最右为两类掩码各放两根标值柱。",
+          "revise": "将左侧竖排说明移到纵箭一侧，给中栏红色屏障弧线留出独立高度。右栏保留虚线基准及柱顶原百分数，避免把归一化吞吐量误写为降幅。"
+        }
+      }
+    }
+  ]
+}

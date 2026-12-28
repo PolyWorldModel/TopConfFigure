@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 16,
+  "pages": 20,
+  "next": "data/agent/architecture/17.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "6103608df448",
+      "title": "Progressive Memory Transformer: Memory-Aware Attention for Time-Series",
+      "authors": "Tord Sture Stangeland, Andreas Köhler, Steffen Mæland, Adín Ramíres Rivera",
+      "rank": "Poster",
+      "sha256": "6e330506df1a10cb8e5ee92f6e56b9d82b1b86105ac37fb508cd46837f9a800a",
+      "sourcePdfSha256": "6a94ddd1ef3c1ad348d9e908de8fc413d9753f084a02e4469237143dc6ffc2e3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.31351",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/6103608df448.png",
+      "paper": "https://arxiv.org/abs/2609.31351",
+      "conference": "https://neurips.cc/virtual/2026/poster/150202",
+      "pdf": "https://arxiv.org/pdf/2609.31351#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Representation Signal High",
+      "content": {
+        "zh-CN": {
+          "heading": "三层时间树叠加扩张感受野",
+          "analysis": "底部双色信号对应低层方格，向上经分叉线聚合成中高层节点。橙黄半透明区域示意感受野扩大，粉色圆点与水平箭头贯穿状态传递并连接右端读出。",
+          "draw": "沿时间轴排布信号与三级表示，逐层减少方格密度，以灰线连接局部子树。将状态圆叠在方格右上角，用粉色箭头通向两级读出，在左端嵌套着色感受野。",
+          "revise": "抬高顶部表示和状态的引线文字，分别将端点落到方格与粉圆。降低中高层背景灰度，保留两层感受野的独立轮廓，并逐列检查低层方格与信号分段。"
+        }
+      }
+    },
+    {
+      "id": "6574d9c3af38",
+      "title": "HELIX: Hybrid Encoding with Learnable Identity and Cross-dimensional Synthesis for Time Series Imputation",
+      "authors": "Fengming Zhang, Wenjie Du, Huan Zhang, Ke Yu, Shen Qu",
+      "rank": "Spotlight",
+      "sha256": "043afd42fc2bd90432ccfe3a0f407c2729fe71a6713d89320312e70c98b34ab7",
+      "sourcePdfSha256": "cb48bdb8cbc85d2b8d4dfe7f7e65116a698e234f8763578aa0c90ec55c40ed4f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/6574d9c3af38.png",
+      "paper": "https://proceedings.mlr.press/v306/zhang26ak.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65249",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Hybrid Encoding Value Sinusoidal",
+      "content": {
+        "zh-CN": {
+          "heading": "双路交叉注意力与嵌入放大图",
+          "analysis": "左栏从底部输入一路上行至输出，右下四色拼条展开嵌入成分。右上两条通路先并行处理时间和特征，再交换注意力类型，最终汇入黄色平均节点。",
+          "draw": "以竖直主干交代时序插补过程，向右引出两幅详图。下图把数值、位置编码、特征标识和掩码接成向量，上图以紫粉交替的两排注意力模块表现先并行后交叉的顺序。",
+          "revise": "把右上两阶段的标题与各列居中，浅灰分区框再淡一档，突出进入平均节点的虚线旁路。左侧多层融合的两路回接线分开走，保留初始表示与各层表示的区别。"
+        }
+      }
+    },
+    {
+      "id": "2cebec52a574",
+      "title": "Federated Granger Causality Learning For Interdependent Clients With State Space Representation",
+      "authors": "Ayush Mohanty, Nazal Mohamed, Paritosh Ramanan and Nagi Gebraeel",
+      "rank": "Poster",
+      "sha256": "9f67b0d736bdbb4c44275cd836ffa9d330fefd750ece3bba86907511a44830fb",
+      "sourcePdfSha256": "bccb7e005a0b214c5eb7a1e1931654dbba135e239a5ccc9cbc1c33cecc0089c5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2501.13890",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/2cebec52a574.png",
+      "paper": "https://arxiv.org/abs/2501.13890",
+      "conference": "https://iclr.cc/virtual/2025/poster/30056",
+      "pdf": "https://arxiv.org/pdf/2501.13890#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "联邦状态上传与跨端因果环",
+          "analysis": "左侧两组数据库指向测量间的依赖说明，中部绿色客户端内嵌本地模型和学习函数。成对斜线把低维状态与损失梯度分向传递，右侧有向环展示跨端因果关系。",
+          "draw": "把高维测量、增强客户端和服务器从左至右分列。上下两端各画蓝色模型与橙色函数，双向分线标注上传状态、返回梯度，服务器内部用椭圆节点和有向边表达格兰杰因果。",
+          "revise": "增大客户端与服务器间的横向间距，把低维状态和梯度标签放在各自箭杆外侧。服务器内节点省略段用细点线连接，保留三条因果边的方向，减轻框体阴影。"
+        }
+      }
+    },
+    {
+      "id": "599c0835d10d",
+      "title": "Self-supervised Masked Graph Autoencoder via Structure-aware Curriculum",
+      "authors": "Haoyang Li, Xin Wang, Zeyang Zhang, Zongyuan Wu, Linxin Xiao, Wenwu Zhu",
+      "rank": "Spotlight",
+      "sha256": "d7380b41bdfdb704084853311b9413cdf976fbbce1ec29055a97c2a012963053",
+      "sourcePdfSha256": "082bb395a78ade733e24668a80d65e4f2d4e8ed647a81197fbfd6cb4972fb942",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/599c0835d10d.png",
+      "paper": "https://proceedings.mlr.press/v267/li25ct.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46366",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Scheduler Input Graph encoder",
+      "content": {
+        "zh-CN": {
+          "heading": "由易到难选边与图重建回路",
+          "analysis": "左上用逐渐加粗的红边展示课程进度，右上将按难度和随机选出的边并成金色掩码集。下方自右向左经过图编码、互相关解码和重建，虚线把结果连回原图。",
+          "draw": "固定示例图的节点位置，左上画残差赋分、排序和逐阶段选边，右上画分配比例控制的两种选边分支。合并后的掩码向下送入自编码器，底行反向排布各层与重建图。",
+          "revise": "调整残差图数字的偏移，避免边权压线；为红色难度边、蓝色随机边和金色并集补一组紧凑图例。逐边核对掩码并集和底行输入图中虚边的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "e1806d663163",
+      "title": "Forgetting Transformer: Softmax Attention with a Forget Gate",
+      "authors": "Zhixuan Lin, Evgenii Nikishin, Xu Owen He, Aaron Courville",
+      "rank": "Poster",
+      "sha256": "5b74c34dd9d83ed2d5494fc46033e3b2918486f5f3bf544dcef6b9d2f3e83e11",
+      "sourcePdfSha256": "2fc4dd0218ebc4526ade425145f8216751ca9416fa3814da7f582a0612c416a9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.02130",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/e1806d663163.png",
+      "paper": "https://arxiv.org/abs/2503.02130",
+      "conference": "https://iclr.cc/virtual/2025/poster/28268",
+      "pdf": "https://arxiv.org/pdf/2503.02130#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "RMSNorm Linear ShiftLinear",
+      "content": {
+        "zh-CN": {
+          "heading": "遗忘注意力层的双门控支路",
+          "analysis": "左边自下而上的残差块串起注意力与前馈模块，右边放大注意力层。橙色长条接收查询、键、值和遗忘门，最右侧门控支路绕过长条，在输出线性层前逐元素相乘。",
+          "draw": "左侧画两段带归一化的残差结构，右侧从同一输入底线展开五条投影路径。查询和键各接逐头归一化，遗忘门接入橙色注意力条，另一门在归一化输出处相乘。",
+          "revise": "为查询、键、值和遗忘因子各留等宽标注槽，键值两支保留移位线性层。拉开两枚激活符号与交叉连线，用清晰的加号和乘号区分左侧残差与右侧门控。"
+        }
+      }
+    },
+    {
+      "id": "da6bd5144e95",
+      "title": "SynEVO: A neuro-inspired spatiotemporal evolutional framework for cross-domain adaptation",
+      "authors": "Jiayue Liu, Zhongchao Yi, Zhengyang Zhou, Qihe Huang, Kuo Yang, Xu Wang, Yang Wang",
+      "rank": "Spotlight",
+      "sha256": "4565b2014a25949e9dd826d647093aeeaa05c62d04ab13355a0b3dbf312cf493",
+      "sourcePdfSha256": "78faa2dda0b32a2c00aa880b90cc129f54c6f8e616340d037b73ebf58aebbf80",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/da6bd5144e95.png",
+      "paper": "https://proceedings.mlr.press/v267/liu25co.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45354",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "SynEVO group 1 group 2",
+      "content": {
+        "zh-CN": {
+          "heading": "课程重排与双学习器动态耦合",
+          "analysis": "蓝色虚框把流程分成样本重排、互补学习与动态耦合三层。中层环状样本组分别接向稳定性和对比损失，底层引入新样本的梯度，右边展示新域适应。",
+          "draw": "从时间域和任务域的两叠样本卡开始，顶层按梯度将样本由易到难重排。中层以环状容器连接左右学习器，底层将新样本梯度与两路模块的接入判断送入动态耦合器。",
+          "revise": "给中层环形箭头和两侧损失回路分配独立留白，放大容器与提取器标签。将右侧信息共享说明改成横排，保留新域任务向下进入适应模型的箭头方向。"
+        }
+      }
+    },
+    {
+      "id": "6f771e6bc9c1",
+      "title": "FAME: Adaptive Functional Attention with Expert Routing for Function-on-Function Regression",
+      "authors": "Yifei Gao, Yong Chen, Chen Zhang",
+      "rank": "Poster",
+      "sha256": "e0d285c03e5fda4da511a639da06027e37fad21e5820fb7cb0b50c98eea787ac",
+      "sourcePdfSha256": "c1a3cb71f0bf0b6f4c7d6d6fc9c62e0f1898a1c761fc1c313928cccb4ed163ed",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.00621",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/6f771e6bc9c1.png",
+      "paper": "https://arxiv.org/abs/2510.00621",
+      "conference": "https://neurips.cc/virtual/2025/poster/116925",
+      "pdf": "https://arxiv.org/pdf/2510.00621#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Backward NCDE Forward NCDE Learnable Router",
+      "content": {
+        "zh-CN": {
+          "heading": "专家路由与双向连续注意力详图",
+          "analysis": "右栏从输入函数向上经过路由、专家加权、连续注意力和解码。虚线把紫色注意力层引到左侧，展开不规则采样、双向受控微分方程轨迹以及查询、键、值函数。",
+          "draw": "右侧用纵向主干绘制函数回归架构，分层画专家权重、乘积和汇总节点。左侧放大单维路径，用反向黄虚线和正向紫实线连接采样时刻，上方按投影矩阵颜色绘制三条函数曲线。",
+          "revise": "将左下时间下标分层排开，保留不等距的观测点；让双向轨迹的求和节点与各自时刻对齐。缩淡层叠外框，区分指向详图的虚线和右侧专家权重的点划线。"
+        }
+      }
+    },
+    {
+      "id": "1ca4546e47d7",
+      "title": "TabFlex: Scaling Tabular Learning to Millions with Linear Attention",
+      "authors": "Yuchen Zeng, Tuan Dinh, Wonjun Kang, Andreas C Mueller",
+      "rank": "Spotlight",
+      "sha256": "d8c28f4bbb2c92f37590bf5cb446df628d394d815a7fd5c0a0c80e34b8162698",
+      "sourcePdfSha256": "904063cac2a33c6cf6f27b5504c17cd407982c53a26d8cc280aca8c27fd25f3b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/1ca4546e47d7.png",
+      "paper": "https://proceedings.mlr.press/v267/zeng25b.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44649",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Input Feature Projection Label Prediction",
+      "content": {
+        "zh-CN": {
+          "heading": "训练与测试样本共用注意力层",
+          "analysis": "浅绿带标签样本与粉色测试样本分行投影，中间虚框把注意力和逐行感知机圈成重复单元。右栏只在粉色行接出预测头，说明一次前向如何产生多条预测。",
+          "draw": "按表格行并列绘制带标签样本和待测特征，逐行接入感知机。用纵向注意力块汇集连接，将它和后续投影框成重复层，仅给测试行连上粉色预测标签。",
+          "revise": "降低投影层与注意力块之间交叉细线的对比度，突出箭头落点。留出虚框顶端的重复次数，逐行对齐测试输入与预测下标，保留训练行右侧空白。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "purpose": "convergence",
+  "page": 1,
+  "pages": 14,
+  "next": "data/agent/convergence/02.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "901ccd127de3",
+      "title": "Signal and Noise: A Framework for Reducing Uncertainty in Language Model Evaluation",
+      "authors": "David Heineman, Valentin Hofmann, Ian Magnusson, Yuling Gu, Noah A. Smith, Hannaneh Hajishirzi, Kyle Lo, Jesse Dodge",
+      "rank": "Spotlight",
+      "sha256": "f71bcd392a95ebe1a9c8e689ad008d90c61acb68fe17a700558b076d2a72b223",
+      "sourcePdfSha256": "e1b9a9c0b522da747376d49536a98dd8cd6090704fb20a1caf4646c4c4cd5b6e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2508.13144",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/901ccd127de3.png",
+      "paper": "https://arxiv.org/abs/2508.13144",
+      "conference": "https://neurips.cc/virtual/2025/poster/115712",
+      "pdf": "https://arxiv.org/pdf/2508.13144#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": true,
+      "keywords": "Compute signal noise",
+      "content": {
+        "zh-CN": {
+          "heading": "如何区分训练噪声和最终差距？",
+          "analysis": "三个面板都用细线表现多条训练轨迹，右侧括号强调终点差距，右下角小窗单独展示波动。读者能分别看清两种变化。\n\n横轴是计算量。比较时要看实际刻度和局部窗的量程，不凭曲线看上去有多陡来判断。",
+          "draw": "参考《Signal and Noise: A Framework for Reducing Uncertainty in Language Model Evaluation》的 Figure 1，只使用我的材料。让每个实验条件占一列，统一方法编码。主图展示全过程，局部窗放大有记录的波动区间，用端点标记说明比较位置。不添加重复整图标题。按最终栏宽校验文字，交付可编辑源和论文用矢量图。",
+          "revise": "对照《Signal and Noise: A Framework for Reducing Uncertainty in Language Model Evaluation》的 Figure 1，检查我的图。检查局部窗和原始序列能否一一对应，标清尺度。挪开遮住曲线的图例，不重算平滑值或裁掉波动。锁定正文、图注和数据，只提交可编辑候选稿。"
+        },
+        "en": {
+          "heading": "Training noise or a gap at the end?",
+          "analysis": "Thin lines show many training runs in each panel. A right-hand bracket marks the gap at the end, while an inset isolates short-term fluctuations. The horizontal axis measures compute. Read its ticks and the inset scales before judging a trend.",
+          "draw": "Give each condition a column and reuse the same series encoding. Show the full trajectory in the main chart and a recorded interval in the inset. Mark the endpoints being compared. Check type size at column width and provide editable and vector files.",
+          "revise": "Match each inset to the underlying sequence and label its scale. Move legends off the curves. Keep the original smoothing window and observed variation, along with the manuscript and caption."
+        },
+        "ja": {
+          "heading": "学習中の揺れと最終的な差を分ける",
+          "analysis": "三つのパネルで細線が多数の学習過程を示す。右端の括弧は最終値の差、右下の挿入図は短期の変動を表す。横軸は計算量なので、傾きだけで判断せず目盛と拡大範囲を確認する。",
+          "draw": "条件ごとに一列を使い、各手法の表示を統一する。主図で全過程を、挿入図で記録済みの一部分を示し、比較する終点に印を付ける。掲載幅で確認し、編集用とベクターの両形式を用意する。",
+          "revise": "拡大区間を元の系列と対応させ、尺度を明記する。凡例を曲線から離し、平滑化の窓幅を変えたり変動部分を切り落としたりしない。本文と図注は変更しない。"
+        },
+        "ko": {
+          "heading": "학습 잡음과 최종 격차를 구분하는 법",
+          "analysis": "세 패널의 가는 선은 여러 학습 궤적이다. 오른쪽 괄호는 마지막 지점의 차이를, 아래 확대도는 짧은 구간의 변동을 보여 준다. 가로축은 연산량이므로 기울기만 보지 말고 눈금과 확대 범위도 확인해야 한다.",
+          "draw": "조건별로 열을 나누고 각 방법의 표시를 통일하세요. 주 그래프에는 전체 경로를, 확대도에는 실제 기록된 구간을 넣고 비교할 끝점을 표시하세요. 논문 단 너비에서 점검한 편집용 파일과 벡터 그림을 제공하세요.",
+          "revise": "확대도와 원본 시계열을 대조하고 축척을 적으세요. 범례를 곡선 밖으로 옮기되 평활화 구간을 바꾸거나 변동을 잘라 내지 마세요. 본문과 캡션도 유지하세요."
+        }
+      }
+    },
+    {
+      "id": "185eada54de2",
+      "title": "1000 Layer Networks for Self-Supervised RL: Scaling Depth Can Enable New Goal-Reaching Capabilities",
+      "authors": "Kevin Wang, Ishaan Javali, Michał Bortkiewicz, Tomasz Trzciński, Benjamin Eysenbach",
+      "rank": "Oral",
+      "sha256": "eea3e1c715cc4132094b7585ad0852824936aa4f598c01ecb734340ad24dca17",
+      "sourcePdfSha256": "94ba961e7379a143ceab773c4c5097289875d0d4679dd8e2259a6bef94a512f5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.14858",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/185eada54de2.png",
+      "paper": "https://arxiv.org/abs/2503.14858",
+      "conference": "https://neurips.cc/virtual/2025/oral/130278",
+      "pdf": "https://arxiv.org/pdf/2503.14858#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Env step (M) Arm Push Easy Arm Push Hard",
+      "content": {
+        "zh-CN": {
+          "heading": "十项控制任务的网络深度曲线",
+          "analysis": "两行五列分别展示移动、迷宫和机械臂任务，五档蓝色由浅入深表示网络深度。每格单独设置环境步数范围，阴影保留不同曲线的波动信息。",
+          "draw": "为十个目标到达任务各绘一张训练曲线，横轴以百万环境步计，纵轴为处于目标位置的时间。由浅蓝至深蓝映射五档深度，底部通栏放一条公共图例。",
+          "revise": "给最浅的深度曲线加深轮廓，在噪声大的迷宫面板降低色带不透明度。保留各任务不同的训练终点和尖峰，让底部图例与横轴标题分开。"
+        }
+      }
+    },
+    {
+      "id": "b0ac1fa4cf5e",
+      "title": "Arrows of Time for Large Language Models",
+      "authors": "Vassilis Papadopoulos, Jérémie Wenger, Clément Hongler",
+      "rank": "Oral",
+      "sha256": "cfbea1eeaddab3e1b398f512f9924359ced48b5334110242cc419a2b91fa4d80",
+      "sourcePdfSha256": "623e1087f993ec6780ad5f705b9c70cec73a6af225c8c9c970d75d1870abde80",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/b0ac1fa4cf5e.png",
+      "paper": "https://proceedings.mlr.press/v235/papadopoulos24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35521",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双语正反向损失与法语训练插图",
+          "analysis": "主图用洋红和绿色区分英语、法语，实虚线表示正反方向，多次同步跃升可沿样本数对读。右上插图单独呈现法语训练初段，两条绿线沿用主图线型。",
+          "draw": "画出两种语言、两个方向的验证损失轨迹，以颜色和虚实交叉编码。利用曲线上方空白另嵌法语训练损失，独立设置初期样本范围与纵轴刻度，图例放在左下。",
+          "revise": "给内嵌图补上法语训练损失的短标题，明确它与主图验证指标的区别。左下图例稍下移以免挡住绿实线，保留早期截显范围和各次突升的真实位置。"
+        }
+      }
+    },
+    {
+      "id": "451af1f042ab",
+      "title": "The emergence of sparse attention: impact of data distribution and benefits of repetition",
+      "authors": "Nicolas Zucchet, Francesco d'Angelo, Andrew K. Lampinen, Stephanie C.Y. Chan",
+      "rank": "Oral",
+      "sha256": "7796c7fc52f2cad4d076897016a20807fffeeb2859509c86baf4bfc804548241",
+      "sourcePdfSha256": "7ad0c9e583697e00044f3c3cef7793c9ad8b91e2eba5b553acf1ad6df0c6d39d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.17863",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/451af1f042ab.png",
+      "paper": "https://arxiv.org/abs/2505.17863",
+      "conference": "https://neurips.cc/virtual/2025/oral/130289",
+      "pdf": "https://arxiv.org/pdf/2505.17863#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "time In-context repetition Cross-sample repetition",
+      "content": {
+        "zh-CN": {
+          "heading": "重复词元与损失骤降平台",
+          "analysis": "左侧彩色方块按单位置、上下文内重复和跨样本重复分层，末位箭头指向输出。右侧两张时间曲线下方，以多组散点和拟合线刻画平台长度。",
+          "draw": "将同一个相关词元在序列内与跨行重复的情况分开画，用相同深色标出复现位置。右上并列损失及参数轨迹，右下按序列长度分色绘制平台时长与维度的双对数关系。",
+          "revise": "加深左侧说明与下方拟合公式的灰字，拉开浅青色组的亮度差。保留三条损失曲线的骤降时间及参数图的水平虚线，不把陡转折拟合成平滑过渡。"
+        }
+      }
+    },
+    {
+      "id": "b35f4fb66738",
+      "title": "Challenges in Training PINNs: A Loss Landscape Perspective",
+      "authors": "Pratik Rathore, Weimu Lei, Zachary Frangella, Lu Lu, Madeleine Udell",
+      "rank": "Oral",
+      "sha256": "e211643317f5a79a8484244365c7ee21ffc8db2cec41b181144809b4e56f1bef",
+      "sourcePdfSha256": "9c4d6741961f9fd97d92c9a20fbcb34a853a08776cfffc19f05da31520c5611b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/b35f4fb66738.png",
+      "paper": "https://proceedings.mlr.press/v235/rathore24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35472",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Adam L-BFGS Iterations",
+      "content": {
+        "zh-CN": {
+          "heading": "波动方程损失与末段虚线",
+          "analysis": "对数纵轴把几个数量级的损失放在同一视窗。蓝色实线保留频繁尖峰，橙色曲线沿下方延伸至末期，随后一小段粉色虚线从橙线末端继续下降。",
+          "draw": "以 Wave、β=5 为题绘制迭代损失图，蓝色保留 Adam 轨迹，橙色展示 L-BFGS 阶段，再以粉色虚线接续 NNCG。三项图例在图下横排。",
+          "revise": "稍加粗四万步之后的粉色虚线，突出它与橙线相接处的变化。保留蓝色尖峰的频率和幅度，勿对原始损失做平滑。"
+        }
+      }
+    },
+    {
+      "id": "7c0032addbce",
+      "title": "Emergence in non-neural models: grokking modular arithmetic via average gradient outer product",
+      "authors": "Neil Rohit Mallinar, Daniel Beaglehole, Libin Zhu, Adityanarayanan Radhakrishnan, Parthe Pandit, Mikhail Belkin",
+      "rank": "Oral",
+      "sha256": "363435daa7068843916d0fbcb64f06bc3ab1e55088d5bb4f2490af83606de7ba",
+      "sourcePdfSha256": "ae9abfc59707f3be2c7ab6ee14f002150b29611e7de9eac9945b14bde1f25310",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/7c0032addbce.png",
+      "paper": "https://proceedings.mlr.press/v267/mallinar25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46553",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "square",
+      "featured": false,
+      "keywords": "RFM Iterations",
+      "content": {
+        "zh-CN": {
+          "heading": "训练测试曲线与四帧特征矩阵",
+          "analysis": "两行折线共用迭代轴，红虚线与绿实线分别显示训练、测试的准确率和平方损失。下方四张热图经虚线连接到不同迭代位置，显出对角块和条纹变化。",
+          "draw": "从上到下排列准确率、带断轴的平方损失和四幅特征矩阵快照。保持训练与测试线型一致，用斜虚线将快照接到相应迭代，每幅矩阵下单列自身的色标。",
+          "revise": "将共用横轴标题移出虚线引导区，放大损失图两侧断轴符号。对齐四张矩阵的边界及色条，保留各帧不同数值范围和条纹朝向。"
+        }
+      }
+    },
+    {
+      "id": "0ef79d7d1b87",
+      "title": "Compressible Dynamics in Deep Overparameterized Low-Rank Learning & Adaptation",
+      "authors": "Can Yaras, Peng Wang, Laura Balzano, Qing Qu",
+      "rank": "Oral",
+      "sha256": "8fc003908d885a9929e8337d03c6df14778d91cb1907481e5bfc6e56a7818000",
+      "sourcePdfSha256": "f287012fdcd7f27270c3da07c0106662fa3f09115eb66ed3ea68cffdcf6ece60",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/0ef79d7d1b87.png",
+      "paper": "https://proceedings.mlr.press/v235/yaras24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35449",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "并排折线拆解深度和宽度",
+          "analysis": "两幅图以宽度为共同横轴。左图橙线逐渐抬升，蓝线贴近零，右图单列蓝线和波动带，呈现收敛所需迭代次数的变化。",
+          "draw": "把恢复误差与收敛迭代数分放两栏，宽度刻度左右对齐。蓝橙区分两种分解深度，在有波动数据的曲线两侧铺同色浅带。",
+          "revise": "抬高左图零线与底框的间距，让深度三的水平线可见。左轴科学计数因子和右轴迭代倍数分别靠紧轴题，右栏仅保留实测系列。"
+        }
+      }
+    },
+    {
+      "id": "7539fe105498",
+      "title": "Why Diffusion Models Don’t Memorize:  The Role of Implicit Dynamical Regularization in Training",
+      "authors": "Tony Bonnaire, Raphaël Urfin, Giulio Biroli, Marc Mézard",
+      "rank": "Oral",
+      "sha256": "182e301c438f21fe0b164529d0387f11a6fc9965522d8aac6495bd6e979cc3c0",
+      "sourcePdfSha256": "86767a6fa0129b383638a3eb82e1c97e707118290f36ff195b1cdbd69e2b776f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.17638",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/7539fe105498.png",
+      "paper": "https://arxiv.org/abs/2505.17638",
+      "conference": "https://neurips.cc/virtual/2025/oral/130314",
+      "pdf": "https://arxiv.org/pdf/2505.17638#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Generalization regime Memorization",
+      "content": {
+        "zh-CN": {
+          "heading": "训练时间窗与正则化分区",
+          "analysis": "左侧蓝线下降、红线上升，底部双箭头标示泛化时间窗，顶部插入三组得分函数。右侧在参数量和数据量平面上用虚实边界划分机制。",
+          "draw": "将训练历程和机制分区组成双图。以双色纵轴区分逆质量与记忆比例，在两处特征时间之间标出量级，右图用浅红底界定记忆区，绿底上再画虚线。",
+          "revise": "将左上三组函数快照等宽排开，图例留在曲线下方。右图公式标签沿各自边界放置并远离上框，保留实线与虚线的不同含义。"
+        }
+      }
+    }
+  ]
+}

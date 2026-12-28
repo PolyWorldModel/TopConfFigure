@@ -1,0 +1,264 @@
+{
+  "purpose": "distribution",
+  "page": 3,
+  "pages": 13,
+  "next": "data/agent/distribution/04.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "5d466d07e7ad",
+      "title": "Rethinking Model Selection in VLM Through the Lens of Gromov-Wasserstein Distance",
+      "authors": "Muyang Li, Yucheng Liu, Jianbo Ma, Elliot Osborne, Bo Han, Tongliang Liu",
+      "rank": "Highlight",
+      "sha256": "8685454e70819aa05de8e1d7a224069a803a429a7e20bc9941954ee690145cdc",
+      "sourcePdfSha256": "517f6a31dc734e85eed1036060cf9845236a8f5fa00900a562024f4dcff6f7c2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.01325",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/5d466d07e7ad.png",
+      "paper": "https://arxiv.org/abs/2605.01325",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/39476",
+      "pdf": "https://arxiv.org/pdf/2605.01325#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "ImgNet-1k Zero-shot Accuracy Vision Encoder Size (M) Gromov-Wasserstein Distance",
+      "content": {
+        "zh-CN": {
+          "heading": "视觉语言模型选型指标回归图",
+          "analysis": "三个横轴依次换成零样本准确率、编码器规模和 GW 距离，纵轴均为视觉语言模型表现。深蓝回归线叠于浅蓝带上，各栏角框列出三种统计量。",
+          "draw": "对三个候选指标分别绘制蓝色散点、线性拟合和区间带，纵轴保留各自数据范围。左上角按相同顺序列决定系数、皮尔逊及斯皮尔曼相关系数，便于对读方向与强度。",
+          "revise": "减淡网格，给中图左侧紧邻的点和右图低位点加细白边。保持区间带在两端的原始宽度，分栏核对相关系数正负号和距离轴的小数精度。"
+        }
+      }
+    },
+    {
+      "id": "492b97980c55",
+      "title": "LCA-on-the-Line: Benchmarking Out of Distribution Generalization with Class Taxonomies",
+      "authors": "Jia Shi, Gautam Rajendrakumar Gare, Jinjin Tian, Siqi Chai, Zhiqiu Lin, Arun Balajee Vasudevan, Di Feng, Francesco Ferroni, Shu Kong",
+      "rank": "Oral",
+      "sha256": "ecc618fbdd42dc014d22fc815ee6ba60b616cc30fddebc8b7c16789dbb073e77",
+      "sourcePdfSha256": "e65efa8bbd0433c127777c61721901ee3ed2f72db73be6af0785b424832d4514",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/492b97980c55.png",
+      "paper": "https://proceedings.mlr.press/v235/shi24c.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34465",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "域内准确率与类别树距离双图",
+          "analysis": "两栏横轴均为域外准确率，左边按模型类型分别圈出两簇散点，右边用一个斜长椭圆包住两类点。圆形和三角形跨图延续，纵轴一左一右。",
+          "draw": "用同一组视觉与视觉语言模型绘制两张回归图，分别考察域内准确率和最近公共祖先距离。左边用双椭圆及折箭头标出差异，右边用单椭圆示意共同趋势。",
+          "revise": "将长标题缩为等高两行，左图蓝字移离紫色轮廓，右图说明放在拟合带上方空白。缩细包络线，保留圈外离群点、两类点形及右侧距离刻度。"
+        }
+      }
+    },
+    {
+      "id": "743a7fbfad89",
+      "title": "Outlier Gradient Analysis: Efficiently Identifying Detrimental Training Samples for Deep Learning Models",
+      "authors": "Anshuman Chhabra, Bo Li, Jian Chen, Prasant Mohapatra, Hongfu Liu",
+      "rank": "Oral",
+      "sha256": "c2d5a080e1c1eaf2d7b48108226ec30b8c5eb4f96080499e0e4602ac98e1c642",
+      "sourcePdfSha256": "fb335ef102851257982b587f5c9b9e36ad84e9e4d7fec0874f946f987d053e8d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/743a7fbfad89.png",
+      "paper": "https://proceedings.mlr.press/v267/chhabra25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43693",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两类合成数据的异常梯度定位",
+          "analysis": "两排分别呈现线性分簇和弯月形样本，沿列从特征分布读到影响分数和二维梯度。红蓝代表类别，绿橙显示预测，黑边叉号始终标出带噪样本。",
+          "draw": "为两种合成数据各排四幅散点图，依次展示含噪特征、参照分布、按样本序号排列的影响分数、两维梯度。底部共享图例分开说明类别、预测和真实噪声标记。",
+          "revise": "将小图字母移到统一的边框外角，给下排分数为零的密集点减小圆点尺寸并让叉号置顶。保留两行各自的分数刻度和梯度取值范围，避免平移重合样本。"
+        }
+      }
+    },
+    {
+      "id": "062b5a41c313",
+      "title": "Partition First, Embed Later: Laplacian-Based Feature Partitioning for Refined Embedding and Visualization of High-Dimensional Data",
+      "authors": "Erez Peterfreund, Ofir Lindenbaum, Yuval Kluger, Boris Landa",
+      "rank": "Oral",
+      "sha256": "76497acbadb9a17d7332b434b463f0b5344c0bf92c4924e6d18736660165a651",
+      "sourcePdfSha256": "cd1cb1e256f09f73040bc89a85bcedae71c53fbf37166a5d8d3f34e5036a7c87",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/062b5a41c313.png",
+      "paper": "https://proceedings.mlr.press/v267/peterfreund25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46392",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "特征分区前后的环与螺旋嵌入",
+          "analysis": "蓝色闭环和橙色螺旋用虚线指向交错的矩阵行。中间是全特征嵌入按两种变量分别着色，右侧将两块分区矩阵各自配上更清晰的低维轨迹。",
+          "draw": "画出两个独立潜变量的三维轨迹，用同色括号标明观测矩阵中的行组。让同一全特征点云以蓝橙两种渐变各显示一次，竖线右侧再配对展示分区矩阵及其嵌入。",
+          "revise": "将矩阵左侧的变量名与彩色括号分开，缩短跨栏虚线的重叠段。核对两张全特征图的点位一致、仅着色变量不同，右侧保持分区行数差异及样本轴对应。"
+        }
+      }
+    },
+    {
+      "id": "4fcdf0d059c8",
+      "title": "Position: AI Competitions Provide the Gold Standard for Empirical Rigor in GenAI Evaluation",
+      "authors": "D. Sculley, William Cukierski, Phil Culliton, Sohier Dane, Maggie M Demkin, Ryan Holbrook, Addison Howard, Paul T Mooney, Walter Reade, Meg Risdal, Nate Keating",
+      "rank": "Oral",
+      "sha256": "76076d49294b0c20f7cc6ec92b6ff7ba633efa0daee2e2f89f51e7365a0f124c",
+      "sourcePdfSha256": "f532549cc870bd86cb1ac0f439e24fa493c3534cbc2aea3ea534f067ae7f8fa5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/4fcdf0d059c8.png",
+      "paper": "https://proceedings.mlr.press/v267/sculley25a.html",
+      "conference": "https://icml.cc/virtual/2025/oral/40140",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "训练样本邻域与新颖性评估",
+          "analysis": "左侧空心训练点与灰色测试点交错，右侧每个训练点外多一圈浅色虚边，测试点分布在这些邻域之外。独立灰色图例把样本符号和边界大小分开说明。",
+          "draw": "并排画同分布评估和强调新颖性的两组点云，使用相同空心圆标训练样本。左图允许灰点贴近白点，右图以白点为圆心描等半径虚线边界，灰点仅放在边界之外。",
+          "revise": "稍加深右图邻域虚线并降低灰色图例背景亮度差，防止边界在白底消失。保持训练点坐标和邻域半径，核查测试点中心没有落进任一训练邻域。"
+        }
+      }
+    },
+    {
+      "id": "48ecebc68e84",
+      "title": "What Do Visual Tokens Really Encode? Uncovering Sparsity and Redundancy in Multimodal Large Language Models",
+      "authors": "Yingqi Fan, Junlong Tong, Anhao Zhao, Xiaoyu Shen",
+      "rank": "Highlight",
+      "sha256": "09555cc491f0f67b333e4c8bf2d7bc9282d2de038a9f79ff66e5fb1f393b15cc",
+      "sourcePdfSha256": "d2f8d8f38231383e7e010c3296f350201d1b4ec25242e69916998590c8b958a9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.00510",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/48ecebc68e84.png",
+      "paper": "https://arxiv.org/abs/2603.00510",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/39001",
+      "pdf": "https://arxiv.org/pdf/2603.00510#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Cluster Index",
+      "content": {
+        "zh-CN": {
+          "heading": "跨图相似度箱线与簇规模小提琴",
+          "analysis": "左图以珊瑚色箱线呈现指定簇的跨图相似度，右图用青色小提琴叠加箱线比较前五个簇的词元数。两边横轴各自标出簇编号，便于区分两种排序。",
+          "draw": "并排画视觉词元聚类统计，左侧按给定簇序列展示相似度箱线，右侧按规模排名画前五簇的词元数小提琴和内嵌箱线。轴题沿用各自的珊瑚色与青色。",
+          "revise": "加深右图小簇的箱体轮廓，给底部相邻刻度留出空隙。将左图接近一的短箱线置于明显留白内，保留两图各自的簇序，避免按列配对。"
+        }
+      }
+    },
+    {
+      "id": "958059aedcad",
+      "title": "When Understanding Becomes a Risk: Authenticity and Safety Risks in the Emerging Image Generation Paradigm",
+      "authors": "Ye Leng, Junjie Chu, Mingjie Li, Chenhao Lin, Chao Shen, Michael Backes, Yun Shen, Yang Zhang",
+      "rank": "Highlight",
+      "sha256": "defcfd5870feac5a266a3d7ff7e2c0404b0e4432c551543a93d3a18e0920b7a6",
+      "sourcePdfSha256": "13d1e2060a70fe4e20483675fd745f9072c9fefb46a5112a5018104597a26bd4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.24079",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/958059aedcad.png",
+      "paper": "https://arxiv.org/abs/2603.24079",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/38599",
+      "pdf": "https://arxiv.org/pdf/2603.24079#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "五组提示集的模型风险箱线",
+          "analysis": "五个小图沿横向排列，统一零到一的风险评分刻度。每窗按同一顺序铺开七种模型的彩色箱线，空心点显示离群观测，可比较分布集中位置与尾部差异。",
+          "draw": "将五套提示数据分成一行五窗，共享风险评分范围。每格固定七个模型的配色和次序，用中位线、须线和空心离群点表示分布，模型名倾斜，数据集名置于窗下。",
+          "revise": "拉开前三个面板中零值基线与箱体边界的明度，缩小密集的空心离群点。统一长模型名的倾角和对齐端，避免最后一列标签被画布边缘切掉。"
+        }
+      }
+    },
+    {
+      "id": "3e886aa1196c",
+      "title": "Geodesic Optimization for Predictive Shift Adaptation on EEG data",
+      "authors": "Apolline Mellot, Antoine Collas, Sylvain Chevallier, Alexandre Gramfort, Denis A. Engemann",
+      "rank": "Spotlight",
+      "sha256": "ba1f5d56e180c4cc7cb690c1d731dc500ed8575bef3a9c81ff54424d99188259",
+      "sourcePdfSha256": "8f00e63d59b9df0bb43bb76fb3dbe518c03e8b3b64b3508e3cffcecbaee61c44",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.03878",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/3e886aa1196c.png",
+      "paper": "https://arxiv.org/abs/2407.03878",
+      "conference": "https://neurips.cc/virtual/2024/poster/93495",
+      "pdf": "https://arxiv.org/pdf/2407.03878#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Site Frequency (Hz) X: Mean log-power",
+      "content": {
+        "zh-CN": {
+          "heading": "三站脑电功率谱与年龄密度",
+          "analysis": "左侧三条粗线描绘平均对数功率随频率变化，右侧同色半透明密度峰展示年龄构成。站点配色贯穿两图，可从同一站点同时观察输入特征和目标变量的差异。",
+          "draw": "把三个采集站点的脑电平均功率谱和年龄密度并排绘制，蓝橙绿分别固定到站点。左图仅画频率曲线并标分贝，右图填充透明密度区域，最右共用站点图例。",
+          "revise": "减细左图低频交叠段的线条，给右图最高蓝峰留出顶部空间。将密度填充置于所有轮廓下方，使绿色小峰在橙色区域中仍能独立辨认。"
+        }
+      }
+    }
+  ]
+}

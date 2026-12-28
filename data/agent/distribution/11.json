@@ -1,0 +1,264 @@
+{
+  "purpose": "distribution",
+  "page": 11,
+  "pages": 13,
+  "next": "data/agent/distribution/12.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "b34e736cd9fb",
+      "title": "Sparse is Enough in Fine-tuning Pre-trained Large Language Models",
+      "authors": "Weixi Song, Zuchao Li, Lefei Zhang, Hai Zhao, Bo Du",
+      "rank": "Spotlight",
+      "sha256": "48ead8195cceb73d16916aaf72015952274a424ab2d26e4d8950f2639d747909",
+      "sourcePdfSha256": "012968adf90e192b0fc67254620a9bcb965f5a3117e3f7907d6295d0e5ea6ea4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/b34e736cd9fb.png",
+      "paper": "https://proceedings.mlr.press/v235/song24e.html",
+      "conference": "https://icml.cc/virtual/2024/poster/35168",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三条曲线示意先验向后验集中",
+          "analysis": "两条橙色竖点线界定中间区域，外侧标出语言表达能力不足的假设。青色随机先验近乎平坦，红色预训练先验较宽，蓝色后验峰更窄且偏右。",
+          "draw": "在同一假设空间上画出近水平的随机先验、宽峰预训练先验和偏右的尖峰后验。用同色词标直接标识曲线，橙色点线分隔两端的弱表达区域，不添加定量刻度。",
+          "revise": "将青色标签上移避开左侧竖点线，把红色标签稍向左移以露出蓝线上升段。保持两峰相对位置、尾部相交关系以及边界外的两处说明。"
+        }
+      }
+    },
+    {
+      "id": "503e2c8bad07",
+      "title": "VertiBench: Advancing Feature Distribution Diversity in Vertical Federated Learning Benchmarks",
+      "authors": "Zhaomin Wu, Junyi Hou, Bingsheng He",
+      "rank": "Poster",
+      "sha256": "11e26b08c12c08eef546dd5e1d1656cfa23911bdf1b0f6a640b227790d7b93f7",
+      "sourcePdfSha256": "a0982cc9ef7bf6bde1132307f8eabc9271160918756f32797e883780f26c60e4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2307.02040",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/503e2c8bad07.png",
+      "paper": "https://arxiv.org/abs/2307.02040",
+      "conference": "https://iclr.cc/virtual/2024/poster/18132",
+      "pdf": "https://arxiv.org/pdf/2307.02040#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "纵向联邦流程与数据覆盖范围",
+          "analysis": "左图用部署箭头连接工程师评测和多方数据持有者。右图以对数横轴表示各方重要性平衡，绿圆、蓝方与红三角分布在对应的半透明范围内。",
+          "draw": "将基准评测到实际部署的流程放在左半幅，在右半幅以重要性平衡和跨方相关性为坐标，叠加三个数据来源的散点与范围底色，图例分列区域和点形。",
+          "revise": "给散点图上下边界增加显示余量，让相关性为零的蓝色方点和为一的绿色圆点完整露出。淡化重叠底色，保持横轴对数间距和三类区域原始边界。"
+        }
+      }
+    },
+    {
+      "id": "535466c78960",
+      "title": "Hedging on the frontier: Learning new tasks with few samples",
+      "authors": "Tobias Wegel, Federico Di Gennaro, Geelon So, Fanny Yang",
+      "rank": "Spotlight",
+      "sha256": "bac5e2e54793fec19900b938895929b4964c18b2657979133db58c6d7c979334",
+      "sourcePdfSha256": "3259e3abb5044c484af4af04d93705ba2c231e5a64b14c002ff7b6f089e1d570",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/535466c78960.png",
+      "paper": "https://proceedings.mlr.press/v306/wegel26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64858",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "coding Flash Opus 4.5-T",
+      "content": {
+        "zh-CN": {
+          "heading": "双任务风险前沿上的创作优选点",
+          "analysis": "横纵轴分别为编程和数学风险，点形表示模型家族，绿到红映射创意写作风险。深色虚线串起左下方三个前沿点，金色空圈突出其中的写作优选模型。",
+          "draw": "在编程与数学风险平面上用菱形、加号、圆和叉区分四个模型家族。右边配低绿高红的写作风险色条，淡化非前沿点，前沿三点直接署名并给优选点套金圈。",
+          "revise": "让金圈与内部加号之间露出一圈白隙，虚线止于点标边缘。适度加深背景点轮廓，保持填色与右侧风险色标一致，避免把透明度差异误读为风险差别。"
+        }
+      }
+    },
+    {
+      "id": "67818569b0c6",
+      "title": "Going Beyond Feature Similarity: Effective Dataset distillation based on Class-aware Conditional Mutual Information",
+      "authors": "Xinhao Zhong, Bin Chen, Hao Fang, Xulin Gu, Shu-Tao Xia, En-Hui Yang",
+      "rank": "Poster",
+      "sha256": "feeeea4f1ecc90638efbcdd2242ca770c239603b68e79de31c76b88ef748ec99",
+      "sourcePdfSha256": "4479a0254091e4eebd6c7827cbab8ec8916a3b5038761a519f63c709f16f2a7f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.09945",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/67818569b0c6.png",
+      "paper": "https://arxiv.org/abs/2412.09945",
+      "conference": "https://iclr.cc/virtual/2025/poster/31237",
+      "pdf": "https://arxiv.org/pdf/2412.09945#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Feature Space Probability Space",
+      "content": {
+        "zh-CN": {
+          "heading": "条件互信息约束前后的双空间点云",
+          "analysis": "竖虚线将无约束和有约束两组数据分开，每组依次呈现特征空间与概率空间。同一类始终用同一颜色，右端概率图中的紧密小簇尤其便于辨认。",
+          "draw": "横向排四幅散点图，在两种条件下重复特征投影与概率投影。让同类样本跨图沿用原色，组名置于每对图下方，居中竖虚线仅分隔两种约束条件。",
+          "revise": "将中央虚线移到两组留白的正中，避开左组概率图的末位刻度。加深白底上的黄色小点，保留各图原坐标范围和重叠程度，避免人为拉开类别。"
+        }
+      }
+    },
+    {
+      "id": "d4d2110d3ce6",
+      "title": "Sink vs. diagonal patterns as mechanisms for attention switch and oversmoothing prevention",
+      "authors": "Peter Súkeník, Cristina López Amado, Christoph H. Lampert, Marco Mondelli",
+      "rank": "Poster",
+      "sha256": "060baecf96332bf21fca03e40d2f49a3c942fdb751ec2188ef00969d9d1bf704",
+      "sourcePdfSha256": "078f394581bf136161ac9ca90d15e30c0131756c0c49ad3219c51dbada54ba05",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.08453",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/d4d2110d3ce6.png",
+      "paper": "https://arxiv.org/abs/2605.08453",
+      "conference": "https://neurips.cc/virtual/2026/poster/153161",
+      "pdf": "https://arxiv.org/pdf/2605.08453#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Layer Gemma Llama-3.1",
+      "content": {
+        "zh-CN": {
+          "heading": "逐层词元与序列起点的相似度箱图",
+          "analysis": "横向长图按层并排放蓝橙绿箱线，红色水平线分出正负相似度。三个模型的箱列随各自层数结束，细须保留了从最小值到最大值的跨度。",
+          "draw": "沿层号排列多模型箱线图，以词元嵌入相对序列起始符的余弦相似度为纵轴。不同模型在层内固定左右次序，须线延至真实极值，叠加零值参照线。",
+          "revise": "把红色零线压到箱体后方，给箱中位线和极值端帽加深描边。末段仅显示仍有该层的模型，保持逐层间距与颜色对应，避免把缺失层补成零。"
+        }
+      }
+    },
+    {
+      "id": "c0d81b30a733",
+      "title": "Learning Randomized Reductions",
+      "authors": "Ferhat Erata, Orr Paradise, Thanos Typaldos, Timos Antonopoulos, Thanhvu Nguyen, Shafi Goldwasser, Ruzica Piskac",
+      "rank": "Spotlight",
+      "sha256": "ae384ad8c3623a40276b28fc3fe58fbafd33aed05db3a4932096610761c83777",
+      "sourcePdfSha256": "fb06beaa5c4556619772274560a608ac309279241a977a675c64692a901ce82c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/c0d81b30a733.png",
+      "paper": "https://proceedings.mlr.press/v306/erata26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62376",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "f(x + r)(f(r)",
+      "content": {
+        "zh-CN": {
+          "heading": "近似激活函数与多组查询点",
+          "analysis": "左侧灰底代码用蓝色突出类型和关键字，右侧深色曲线描出激活函数。每条竖虚线上排列不同形状的查询点，左上公式框将曲线与这些样本的关系放在一起。",
+          "draw": "把带行号的近似函数实现放在左侧，右侧画平滑的 S 形激活曲线，在抽样横坐标处加竖向参考线，以三角、圆、方、星区分不同查询，图上方横列图例。",
+          "revise": "提高左侧蓝色代码的对比度，将右图公式框移离紫色星点并降低参考线明度。曲线饱和区使用空心标记露出重合的点，保持同一组查询的横坐标不偏移。"
+        }
+      }
+    },
+    {
+      "id": "44f837217aea",
+      "title": "Learning to Discover at Test Time",
+      "authors": "Mert Yuksekgonul, Daniel Koceja, Xinhao Li, Federico Bianchi, Jed Mccaleb, Xiaolong Wang, Jan Kautz, Yejin Choi, James Zou, Carlos Guestrin, Yu Sun",
+      "rank": "Spotlight",
+      "sha256": "6e85d4321f6d47a726ef6a3c849bda7223506e83f981326e3952216c3ee01516",
+      "sourcePdfSha256": "0a893773a6047009f79ecb5e1a57fbbe178ecfbc75858b825059e8c1f180ca6c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/44f837217aea.png",
+      "paper": "https://proceedings.mlr.press/v306/yuksekgonul26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65888",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Best Human TTT-Discover Best-of-N",
+      "content": {
+        "zh-CN": {
+          "heading": "测试时训练的蓝色速度峰列",
+          "analysis": "轴线左慢右快，灰色采样分布与初始蓝峰重合。后续策略的蓝峰沿轴展开，黑色虚线标人类和采样基准，最右蓝虚线点出方法最佳值。",
+          "draw": "在一条向右加速的运行时间轴上叠绘采样基线及四轮策略密度。峰上标策略下标，宽峰内部放内核优化方式，垂直虚线配微秒数展示关键纪录。",
+          "revise": "初始双峰的灰填充调淡，露出蓝色轮廓。将最右两条纪录的标签分层错开，保留蓝黑线色对应和朝右耗时递减的读轴方向。"
+        }
+      }
+    },
+    {
+      "id": "e17834820fef",
+      "title": "LongPO: Long Context Self-Evolution of Large Language Models through Short-to-Long Preference Optimization",
+      "authors": "Guanzheng Chen, Xin Li, Michael Qizhe Shieh, Lidong Bing",
+      "rank": "Poster",
+      "sha256": "71803eb9fb3ec2bfc1c4aa07d1b58f53d2c2090c83d6e170fdf824c22d8eeb10",
+      "sourcePdfSha256": "11702dff00cc9d819ac412909ada86134569c35f13f31299145d31f44d28e514",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.13922",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/e17834820fef.png",
+      "paper": "https://arxiv.org/abs/2502.13922",
+      "conference": "https://iclr.cc/virtual/2025/poster/28247",
+      "pdf": "https://arxiv.org/pdf/2502.13922#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "GPT-4-128K GLM-4-9B-Chat-128K GLM-4-9B-Chat-1M",
+      "content": {
+        "zh-CN": {
+          "heading": "长短上下文得分与竖向差值",
+          "analysis": "横轴短上下文、纵轴长上下文，彩色圆点直接标模型名。右侧蓝点引出灰色十字基准，左边两枚不同横坐标的点用水平虚线和竖箭头标纵向增量。",
+          "draw": "将各模型画在长短上下文双指标平面，保留完整上下文长度后缀。以参照模型的双轴投影作灰虚线，给同系列两点另画短水平辅助线和标注差值的黑色竖箭头。",
+          "revise": "扩展顶部内边距并错开红橙两点的长名称，将棕点标签放到灰横线下方。左侧增量箭头对准两条水平投影，保留红紫点原有的横向偏移。"
+        }
+      }
+    }
+  ]
+}

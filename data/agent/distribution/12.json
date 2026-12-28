@@ -1,0 +1,264 @@
+{
+  "purpose": "distribution",
+  "page": 12,
+  "pages": 13,
+  "next": "data/agent/distribution/13.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "042dd4ea077d",
+      "title": "Mini-batch Coresets for Memory-efficient Language Model Training on Data Mixtures",
+      "authors": "Dang Nguyen, Wenhan Yang, Rathul Anand, Yu Yang, Baharan Mirzasoleiman",
+      "rank": "Poster",
+      "sha256": "e151f2920e60fad7458cf46d20c2dc18fe6e5b74413318d45f826c76b2e941ae",
+      "sourcePdfSha256": "98884b6705c779c20ee04ff018b2766ca70ea9f167388e895af418310c481aea",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.19580",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/042dd4ea077d.png",
+      "paper": "https://arxiv.org/abs/2407.19580",
+      "conference": "https://iclr.cc/virtual/2025/poster/29123",
+      "pdf": "https://arxiv.org/pdf/2407.19580#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三簇抽样中的代表点偏移",
+          "analysis": "左图是完整数据，中右图是两次抽样。蓝绿密集簇和紫色稀疏簇对应三个虚线邻域，红点标中心样本，右下红点与邻域的相对位置随抽样改变。",
+          "draw": "按全量和两次随机样本横排三个散点框，用蓝绿紫编码来源，红点标各轮实际选中的三个中心样本。给稀疏来源的虚线邻域加水平半径与希腊字母标注。",
+          "revise": "将三个相同图例合为顶部一排，增加红点符号说明。让半径文字离开红点，特别保留末图落在右下虚圈外的代表样本，勿把它移回圆心。"
+        }
+      }
+    },
+    {
+      "id": "b26d6ad859bf",
+      "title": "MIRA: A Score for Conditional Distribution Accuracy and Model Comparison",
+      "authors": "Sammy Nasser Sharief, Justine Zeghal, Gabriel Missael Barco, Pablo Lemos, Yashar Hezaveh, Laurence Perreault-Levasseur",
+      "rank": "Spotlight",
+      "sha256": "18567445e53712f756d9bc256b0625afa9507f45e77387a22a863a2926e0ab66",
+      "sourcePdfSha256": "050e27e9272bdd914285f2d70c49759ca43fc7afc4e15ecacb9e21d09b5d6362",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/b26d6ad859bf.png",
+      "paper": "https://proceedings.mlr.press/v306/sharief26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61301",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三次随机取域的条件分布计数",
+          "analysis": "三栏展示不同随机种子下的取样。橙点和十字确定橙色区域，左上角记录区内蓝点数及暗红星是否入区。前两栏星号在区外，第三栏入区，计数随之变为一。",
+          "draw": "为三次取样各画一幅无刻度二维分布图，叠放两组密度轮廓及橙色随机区域。用圆点表示区域中心、十字标半径终点、星号标目标样本，底部统一列符号说明。",
+          "revise": "将橙色区域放到样本标记下层，提升十字与星号的对比度。给第三栏左上角的计数留出白底，逐栏核对星号是否入区和蓝点数，保留底部四项图例。"
+        }
+      }
+    },
+    {
+      "id": "1c733b95a552",
+      "title": "Ravan: Multi-Head Low-Rank Adaptation for Federated Fine-Tuning",
+      "authors": "Arian Raje, Baris Askin, Divyansh Jhunjhunwala, Gauri Joshi",
+      "rank": "Poster",
+      "sha256": "de89a66d0741165a299d7c38f447ca91bb007be929f1030c297f04e67ec3bbcb",
+      "sourcePdfSha256": "7740cae940ae05c8d15b0b0f893da6d11d616488aefd8533c4d848ae05094f1c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.05568",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/1c733b95a552.png",
+      "paper": "https://arxiv.org/abs/2506.05568",
+      "conference": "https://neurips.cc/virtual/2025/poster/116689",
+      "pdf": "https://arxiv.org/pdf/2506.05568#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两组权重更新奇异值的截尾小提琴图",
+          "analysis": "两幅小提琴图分别对应两个数据集，蓝绿红依次区分集中训练和两种联邦设置。对数纵轴配合中位横线展示谱值分布，平底体现只取最大六十四项。",
+          "draw": "对两个数据集分别提取权重更新的前六十四个奇异值，在对数纵轴上并列画三种训练条件的小提琴图。密度轮廓截在实测端点，内部标出中位线与极值。",
+          "revise": "把较长的联邦客户端标签拆成两行，腾出相邻类别间距。保留每把小提琴各自的平直下界与细尖上尾，避免自动核密度延伸补出未展示的小奇异值。"
+        }
+      }
+    },
+    {
+      "id": "9a5d8f0ebf46",
+      "title": "Partially Observed Trajectory Inference using Optimal Transport and a Dynamics Prior",
+      "authors": "Anming Gu, Edward Chien, and Kristjan Greenewald",
+      "rank": "Poster",
+      "sha256": "72755bada70c459f4d79f098f2a8280fbae02649650138144b693c5434edcc0f",
+      "sourcePdfSha256": "5b594997a2339960fcef4434cd7e17de08a7df52205d77a55b0441c7f9bfde90",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.07475",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/9a5d8f0ebf46.png",
+      "paper": "https://arxiv.org/abs/2406.07475",
+      "conference": "https://iclr.cc/virtual/2025/poster/30243",
+      "pdf": "https://arxiv.org/pdf/2406.07475#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "恒速粒子的位置重建与速度点云",
+          "analysis": "五幅散点图按二、二、一分组，左组展示真实位置与速度，中组以彩色点簇和灰线比较两种重建，最右单独呈现其中一种方法估计的逐粒子速度。",
+          "draw": "把粒子轨迹实验排成五联图，位置点按时刻由紫渐变到黄，两种重建均沿用这组颜色。以细灰线标出重建路径，另用两张独立点云分别展示真实速度与估计速度。",
+          "revise": "加深位置图里偏浅的黄色点，适度减淡密集的灰色轨迹线。两张重建图保持相同的位置取景，速度图各自标清实际刻度范围，避免把速度点误连为轨迹。"
+        }
+      }
+    },
+    {
+      "id": "bb9e6cbccef3",
+      "title": "Perceptrons and Localization of Attention’s Mean-Field Landscape",
+      "authors": "Antonio Álvarez-López, Borjan Geshkovski, Domènec Ruiz-Balet",
+      "rank": "Spotlight",
+      "sha256": "bfa4dae9bd4a7af297f74e59cb28fbe6458e9ac8165c8363164a60e236ed7231",
+      "sourcePdfSha256": "79a71b8f8d41135564d697bd1a834b80c1157854906b8b717647a2e0c8afd199",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/bb9e6cbccef3.png",
+      "paper": "https://proceedings.mlr.press/v306/alvarez-lopez26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61319",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "圆周粒子聚集与能量演化",
+          "analysis": "上排三个圆周直方图叠着相同的青橙灰背景，蓝色径向柱从环周铺开转为几处尖峰。下方粉色无感知机对照仍呈环状，旁边同色能量线与蓝线并列。",
+          "draw": "按初始、中间、末态横排三个单位圆，将粒子频数沿圆周向外画成蓝柱，固定内部景观方向。下排放粉色对照圆环和横跨两列的对数时间能量图。",
+          "revise": "三个圆用同一圆心高度和半径，顶端及左下长柱外预留空白。减淡背景分区边缘，保持尖峰角度与柱长，能量图上缘加留白使粉色水平线脱离边框。"
+        }
+      }
+    },
+    {
+      "id": "6acc386e2d18",
+      "title": "Position: the Stochastic Parrot in the Coal Mine. Model Collapse is a Threat to Low-Resource Communities",
+      "authors": "Devon Jarvis, Richard Klein, Benjamin Rosman, Steven James, Stefano Sarao Mannelli",
+      "rank": "Spotlight",
+      "sha256": "7fb49c6837aa9d5126c805f7ddcb988d53e1f1c77944be50b4ba1a2fe629c1be",
+      "sourcePdfSha256": "e10f8757a3a17c2acd1c7963b470be44b3424028911b0a78ce4eee1b9e0af437",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/6acc386e2d18.png",
+      "paper": "https://proceedings.mlr.press/v306/jarvis26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/67136",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "English Swedish Log Perplexity",
+      "content": {
+        "zh-CN": {
+          "heading": "七种语言的对数困惑度叠图",
+          "analysis": "两幅上下排列的频数直方图都以对数困惑度为横轴，同色细柱对应同一语言。红色峰群居左，多组蓝紫和浅绿色分布交错，稀疏右尾延伸至远端。",
+          "draw": "按两组条件绘制上下对齐的七语言直方图，以统一横轴范围和频数刻度比较峰位。每种语言使用固定半透明颜色，共用分箱边界，在右上留出图例空间。",
+          "revise": "把较暗的灰紫直方柱调成半透明并配细边，使多语种覆盖区仍能辨认各组峰形。淡化横向网格，检查两图低频长尾未被截掉，保留原始频数。"
+        }
+      }
+    },
+    {
+      "id": "62de2813005a",
+      "title": "Provable Bounds for the Learnability of Sample-Compressible Families from Noisy Samples",
+      "authors": "Arefe Boushehrian, Amir Najafi",
+      "rank": "Spotlight",
+      "sha256": "ca94e56057a5523bdde544931076fb823fe4282bc86fde266983361010b43c70",
+      "sourcePdfSha256": "1c686d32a0b63763526e1a613878f11ef55e0c531c5c938684bce124a60a876c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/62de2813005a.png",
+      "paper": "https://proceedings.mlr.press/v306/boushehrian26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62572",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "高斯曲线下的对称采样窗口",
+          "analysis": "黑色钟形曲线下方有两条灰色窄带，分别围绕均值减、加一个标准差的位置。双向箭头标出相同带宽，横轴上的半透明圆点显示样本在窗口内外的位置。",
+          "draw": "绘制一条标有均值和方差的高斯密度曲线，在均值两侧各一个标准差处填充宽为二倍ε的灰带，顶边贴合曲线。沿横轴按原样本位置排布半透明圆点。",
+          "revise": "将带宽文字置于双向箭头下方居中，避免与底部样本及轴标相碰。使两条阴影以对应刻度为中心，保留重叠样本的原横坐标，不为美观移动散点。"
+        }
+      }
+    },
+    {
+      "id": "e7fef0542b88",
+      "title": "SmoothSpike: Spiking Transformer with Learnable Hadamard Transformation",
+      "authors": "Zijian Zhou, Wenjie Wei, Yu Liang, Jialin Li, Ammar Belatreche, Honglin Cao, Shuai Wang, Malu Zhang, Yang Yang, Haizhou Li",
+      "rank": "Spotlight",
+      "sha256": "0cbf704b9020201d7c7c3b73639c863ec59078aa4b08df7e9351bbab4fcbb987",
+      "sourcePdfSha256": "985224f5bdc839b5834445a3638ec61c9f4c2732138f448d22d77acbec262e7c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/e7fef0542b88.png",
+      "paper": "https://proceedings.mlr.press/v306/zhou26ax.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63665",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "脉冲饱和尖峰与长尾放大窗",
+          "analysis": "左侧两图按神经元编号叠画红蓝尖峰，框选局部并标出饱和率。右侧两幅紫色直方图另设小窗放大稀疏的右尾，便于观察饱和单元的激活值跨度。",
+          "draw": "把两组样本的饱和与未饱和激活值分别画成红蓝竖线，配局部索引放大窗。紧接着画对应的饱和值分布，用虚线框和向上箭头串起直方图尾段与独立比例尺的小窗。",
+          "revise": "将左侧放大窗的顶边略向下挪开零值密集带，增大窗内刻度字。右侧尾部放大窗标清各自的纵轴量级，不要把两组不同的横轴上限或极值注记合并。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "task",
+  "page": 12,
+  "pages": 15,
+  "next": "data/agent/task/13.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "1ce48692e211",
+      "title": "Position: We Can’t Understand AI Using our Existing Vocabulary",
+      "authors": "John Hewitt, Robert Geirhos, Been Kim",
+      "rank": "Spotlight",
+      "sha256": "b4420ab2707a085031d157405ce3557918440e214d8ba9f4267dfc5e7abf3250",
+      "sourcePdfSha256": "e6873baee038e095475e51e4ea98f904e99f51547e6dc6abb333b4df1e50e195",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/1ce48692e211.png",
+      "paper": "https://proceedings.mlr.press/v267/hewitt25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/40128",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "几何图形演示人机概念错位",
+          "analysis": "左右两列用相交的矩形和三角形代表机器与人的概念，红框中并置紫色矩形和橙色三角形。向下的箭头展示双方引入对方词汇后，底部出现共同图形。",
+          "draw": "用两列半透明色块表现不同概念系统，中央红框放一对难以对应的形状和问号。沿左右下箭头各引入来自对方的形状，再用双向箭头连接更新后的组合。",
+          "revise": "将两列词汇旁的小图标与文字垂直居中，保证橙色三角形和紫色矩形在上下两排方向一致。给底部双向箭头留出净空，保留叠色形成的交集。"
+        }
+      }
+    },
+    {
+      "id": "954b07b4bef7",
+      "title": "Understanding Catastrophic Forgetting in Language Models via Implicit Inference",
+      "authors": "Suhas Kotha, Jacob Mitchell Springer, Aditi Raghunathan",
+      "rank": "Poster",
+      "sha256": "998648be2546d25f55d64f02dd225c0e9b357a0d0658f69152e2902d40fed2ba",
+      "sourcePdfSha256": "c87972f214fd8c4dbeb3f3a5324df55685d69ebe8168f8dd4e6bfba1606c2b73",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2309.10105",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/954b07b4bef7.png",
+      "paper": "https://arxiv.org/abs/2309.10105",
+      "conference": "https://iclr.cc/virtual/2024/poster/18492",
+      "pdf": "https://arxiv.org/pdf/2309.10105#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "橙蓝任务域与共轭提示往返",
+          "analysis": "三列重复橙色不规则区域和蓝色圆域，黑点标出同一提示。中排用双色条显示任务权重变化，末列绿色箭头把提示移出蓝域，输出端另有逆变换箭头。",
+          "draw": "按全任务预训练、单任务微调、共轭提示排成三列。每列分数据位置、任务组合、输出三层，橙蓝颜色贯穿区域与公式；最后一列在提示和输出处分别标正变换与逆变换。",
+          "revise": "统一三幅橙色轮廓与原提示黑点的位置，保留首列蓝域渐变。将末列绿色变换名移离圆边，放大新提示的撇号和输出逆变换的负指数，避免误认作同一变量。"
+        }
+      }
+    },
+    {
+      "id": "2cd2cedf6110",
+      "title": "Sparse and Structured Hopfield Networks",
+      "authors": "Saul José Rodrigues Dos Santos, Vlad Niculae, Daniel C Mcnamee, Andre Martins",
+      "rank": "Spotlight",
+      "sha256": "b1943d947c45bf6da09e340b25c69d3ed6987b2f8698ce0640e18620aa9432af",
+      "sourcePdfSha256": "e81a1cba5b011ae8eb7111934512c577b0c9ccc6c88b976f35a9cf937d853de7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/2cd2cedf6110.png",
+      "paper": "https://proceedings.mlr.press/v235/santos24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34155",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "半遮数字检索单例与连续片段",
+          "analysis": "左侧四行六列黑底手写数字构成记忆库，竖虚线右侧对照完整目标与遮去上半部的输入。四支箭头分别指向单个数字、多个同类笔迹及连续数字片段。",
+          "draw": "用黑底白字排出有序数字记忆库，中栏叠放完整与半遮的八。将两种稀疏检索各画为单张结果，两种子集检索分别展示三种八的笔迹与相邻的七八九。",
+          "revise": "收细四支黑箭头，使视觉重点回到检索出的笔迹。统一结果缩略图尺寸并保留像素边缘，检查连续子集的顺序和记忆库一致，同类子集保留三种不同写法。"
+        }
+      }
+    },
+    {
+      "id": "c06f341725b6",
+      "title": "Time Weaver: A Conditional Time Series Generation Model",
+      "authors": "Sai Shankar Narasimhan, Shubhankar Agarwal, Oguzhan Akcin, Sujay Sanghavi, Sandeep P. Chinchali",
+      "rank": "Spotlight",
+      "sha256": "cb4b5bd81a067dec6d2d06cab487d1c87e1855b8a6179ab28b68ea5700f5cf53",
+      "sourcePdfSha256": "9dd0a9ea49bab7bca9c34eb561fa493e35733f38eaeecc9db0728b8c1d5e17b2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/c06f341725b6.png",
+      "paper": "https://proceedings.mlr.press/v235/narasimhan24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33847",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Time Weaver",
+      "content": {
+        "zh-CN": {
+          "heading": "降水和时地条件生成空气质量曲线",
+          "analysis": "左上绿色小曲线提供降水信息，左下地点和月份作为另一组条件，黄色线汇入中央模型。右图叠画蓝色真实序列与红色生成序列，峰顶和尾段的差异尤其清楚。",
+          "draw": "把降水时间序列及地点、月份装入上下两个黄边输入框，用折线箭头送进时序生成器。右侧放大空气质量曲线，红蓝共用时间轴，在图下写明真实和生成序列。",
+          "revise": "加深输入框通向模型的黄色箭头，保持两条独立入口。右图减淡面积填充，给真实曲线加入细小间隔标记，使峰后交会处仍可追踪两条线，保留尾段平台。"
+        }
+      }
+    },
+    {
+      "id": "e502114ca320",
+      "title": "How can embedding models bind concepts?",
+      "authors": "Arnas Uselis, Darina Koishigarina, Seong Joon Oh",
+      "rank": "Spotlight",
+      "sha256": "9cd15a30a48aaa2e2defe6f084c3d0da43018fd4e105f7868e27954a68a4d7df",
+      "sourcePdfSha256": "17b88854068e0f50c97ce343592a4299003dcf327c6a52c1c322eadee017191b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/e502114ca320.png",
+      "paper": "https://proceedings.mlr.press/v306/uselis26b.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61962",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "颜色形状绑定与两种识别标准",
+          "analysis": "左上九宫格穷举颜色与形状的配对，右上把示例场景拆为红方块和蓝圆。下排两张相似度表分别列属性与完整对象，红圆和蓝方块说明已出现的属性也能组成缺席对象。",
+          "draw": "用三色三形的矩阵定义概念空间，再挑含两个物体的场景并向下分解。底部左右表共用场景图，分别列出现和缺席的属性、对象及相似度，加入交换颜色后的干扰组合。",
+          "revise": "给上下图中的红方块与蓝圆统一尺寸和色值，形状概念保持空心、组合对象保持实心。将两张表的在场分界线拉齐，核实交换颜色的两个对象都在缺席栏。"
+        }
+      }
+    },
+    {
+      "id": "0ad460b57e79",
+      "title": "GPUDrive: Data-driven, multi-agent driving simulation at 1 million FPS",
+      "authors": "Saman Kazemkhani, Aarav Pandya, Daphne Cornelisse, Brennan Shacklett, Eugene Vinitsky",
+      "rank": "Poster",
+      "sha256": "3b9857c97cbfe9e8764882b0cc22f1b33a5b061329af687d4f4a895f25a4170e",
+      "sourcePdfSha256": "49b76ab9db485aed77af12bfe0833e0bda5001033c3053f7168a2b2c5d5c8f33",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.01584",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/0ad460b57e79.png",
+      "paper": "https://arxiv.org/abs/2408.01584",
+      "conference": "https://iclr.cc/virtual/2025/poster/30404",
+      "pdf": "https://arxiv.org/pdf/2408.01584#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Agent view Simulator state",
+      "content": {
+        "zh-CN": {
+          "heading": "驾驶场景俯视图与自车圆形视野",
+          "analysis": "三列分别配对道路全景与单车观测，上排蓝色车体和虚圈标记受控车辆及其目标。下排以蓝色自车为中心，将周边车辆画为橙色轮廓，车道方向随相对坐标系旋转。",
+          "draw": "制作三列两行的驾驶仿真示例。上排展示路口、多车道和转向场景的俯视状态，下排截取每个场景的圆形自车视野，让蓝色车头统一向右，以轮廓框和箭头标示邻车及道路。",
+          "revise": "加深圆形视野中的细车道线和目标虚圈，降低外围圆框的存在感。在上排对应自车旁加小标记，逐列按旋转后的相对方位核对路口朝向、邻车和目标位置。"
+        }
+      }
+    },
+    {
+      "id": "61906c287d75",
+      "title": "What Will My Model Forget? Forecasting Forgotten Examples in Language Model Refinement",
+      "authors": "Xisen Jin, Xiang Ren",
+      "rank": "Spotlight",
+      "sha256": "46174c2a4627a9b7c3a8f606f86974e6883acdb6fd5e247d0cfba37403110cc2",
+      "sourcePdfSha256": "9e50df21e5c1c4a9c645e97bd0e6456937344665f05ee3dd6cf9b7cae199cadc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/61906c287d75.png",
+      "paper": "https://proceedings.mlr.press/v235/jin24d.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33612",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Correcting Prediction Errors",
+      "content": {
+        "zh-CN": {
+          "heading": "纠正一题与遗忘另一题的并列案例",
+          "analysis": "左侧桃色框呈现待修正的选择题，右侧蓝框展示预训练中的复述判断。黄色答案带都用删除线标旧预测，红色错误答案从左栏箭头前换到右栏箭头后。",
+          "draw": "选一条修正成功的样例和一条受影响的旧样例，左右铺不同浅底色。题面下放等高答案条，划掉旧输出，用箭头接新输出，只将判断错误的一端标红。",
+          "revise": "适当抬高两栏标题上方的留白，压细删除线以免穿过字母后难辨。右栏思考图标与判断结果拉开距离，检查红字标的是错误、删除线标的是旧值。"
+        }
+      }
+    },
+    {
+      "id": "c33bab9aac5e",
+      "title": "Sequential Membership Inference Attacks",
+      "authors": "Thomas Michel, Debabrota Basu, Emilie Kaufmann",
+      "rank": "Poster",
+      "sha256": "19eee85fa6a210b0dd4845787d70f18eca28544dd30c75ac71bda37acb5003f1",
+      "sourcePdfSha256": "0a2c14ffec891696c49555d9bcd3aa2e6bf0ce7bbaf5f0890a8bb31e800b7dbb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.16596",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/c33bab9aac5e.png",
+      "paper": "https://arxiv.org/abs/2602.16596",
+      "conference": "https://neurips.cc/virtual/2026/poster/149251",
+      "pdf": "https://arxiv.org/pdf/2602.16596#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Mechanism Crafter",
+      "content": {
+        "zh-CN": {
+          "heading": "时序发布与双假设观察图",
+          "analysis": "双层虚框界定机制及其外层角色，青绿色突出特定时刻和条件分支。各步输出向下汇入同一观察条，最右端并列列出样本是否出现的两种假设。",
+          "draw": "将时序隐私评估画成抽象示意图，上排按时间排列机制方框，仅高亮指定时刻。用竖线把各步可见输出引至下方观察栏，再连到并列的双假设说明框。",
+          "revise": "拉开嵌套虚框下沿与观察栏之间的距离，让输出下标完整显露。将青色条件标记对准相应时刻的输入边，检查两个假设标签和时间符号对应原图。"
+        }
+      }
+    }
+  ]
+}

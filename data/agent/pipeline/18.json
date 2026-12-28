@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 18,
+  "pages": 26,
+  "next": "data/agent/pipeline/19.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "3aeb8b0187a8",
+      "title": "DRPBench: Evaluating LLMs in Concurrent Code Comprehension via Fine-grained Data Race Prediction",
+      "authors": "Yuqi Guo, Siwei Wei, Yan Cai",
+      "rank": "Spotlight",
+      "sha256": "13b2ca2da15a5866467c704e25d5b85edee9798aaf7815f13c41b5852d8affec",
+      "sourcePdfSha256": "0b0017dc96e6a2c3222e7d1ba426fc4fb1f1684f7bbfba5b2a023fa4434c9f85",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/3aeb8b0187a8.png",
+      "paper": "https://proceedings.mlr.press/v306/guo26z.html",
+      "conference": "https://icml.cc/virtual/2026/poster/66181",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Line Openai-o3-mini GPT-4o",
+      "content": {
+        "zh-CN": {
+          "heading": "并发代码竞态的双人复核表",
+          "analysis": "淡紫区的带行号代码分送模型、分析工具与三名标注者，结果经加号节点汇合。粉色区把两位复核者的判断并列表达，分歧项以橙色讨论字样引出结论。",
+          "draw": "左半摆放代码片段及多来源标注分支，将候选汇入复核阶段。右半按共享变量与行号对列出两人判断，用红绿字显示去留，表下单列最终结构化标注。",
+          "revise": "加大左侧行号与代码的字距，将三个合并节点分行对准人工标注箭头。右表保留两个独立意见列，把讨论后的判定右对齐，逐项对应底部保留记录。"
+        }
+      }
+    },
+    {
+      "id": "27693fb2dcd8",
+      "title": "RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval",
+      "authors": "Parth Sarthi, Salman Abdullah, Aditi Tuli, Shubh Khanna, Anna Goldie, Christopher D. Manning",
+      "rank": "Poster",
+      "sha256": "483b36b997403fe68c810929e74615ef30d023c84cb4cdba5c0010e0510d8408",
+      "sourcePdfSha256": "01319e2e6e6ecfd504ee1bbda41d023f9e060bd3505ab3c161baa1d6d696cf75",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2401.18059",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/27693fb2dcd8.png",
+      "paper": "https://arxiv.org/abs/2401.18059",
+      "conference": "https://iclr.cc/virtual/2024/poster/19034",
+      "pdf": "https://arxiv.org/pdf/2401.18059#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "nodes 2 and 3 Text Embedding Text chunks",
+      "content": {
+        "zh-CN": {
+          "heading": "文本块聚类生成摘要树",
+          "analysis": "左栏画出从叶到根的编号节点，中栏放大一层构造过程，彩色文本块可同时出现在多个簇中。右栏沿虚线展开八号节点的子节点、摘要和嵌入。",
+          "draw": "用两次放大讲解递归摘要检索，先展示完整树，再将五个文本块按颜色放入可重叠的簇，各簇向上生成一个父摘要，最后把选中父节点拆成字段卡片。",
+          "revise": "减轻节点投影并加深底层细连线，分开交叉处的汇入端点。核对重复入簇的文本块沿用同色，右侧八号卡片的子节点仍对应中栏二号与三号。"
+        }
+      }
+    },
+    {
+      "id": "dea51586ef31",
+      "title": "Monte Carlo Tree Diffusion for System 2 Planning",
+      "authors": "Jaesik Yoon, Hyeonseo Cho, Doojin Baek, Yoshua Bengio, Sungjin Ahn",
+      "rank": "Spotlight",
+      "sha256": "23460a2b4e790505f01c31337bb7f77ce32c11c63c4a2a66ad237a6a6652a8f8",
+      "sourcePdfSha256": "f8e605f943857f33870f4fc3528edfe81fd85832c47abdaa00b8927b96fcb5fc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/dea51586ef31.png",
+      "paper": "https://proceedings.mlr.press/v267/yoon25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44944",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "树搜索四步与扩散网格",
+          "analysis": "左侧四棵局部树沿相同去噪深度展示选择、扩展、模拟和回传，圆内轨迹逐渐清晰。右侧将规划跨度横置、去噪纵置，用方格和箭头重述前几步。",
+          "draw": "把一轮树扩散规划画成双视角。左边逐步突出已选节点、新分支、快速去噪轨迹和向上更新路径，边旁写引导标记。右边用二维格点标明对应的规划与去噪位置。",
+          "revise": "把左图引导标签从斜边略移开，拉开模拟向下箭头和回传向上箭头的明暗差异。右图错开灰色候选格与黑框主路径，保持虚框新节点的深度对齐。"
+        }
+      }
+    },
+    {
+      "id": "031a9ae74577",
+      "title": "From Patches to Trajectories: Privileged Process Supervision for Software-Engineering Agents",
+      "authors": "Murong Ma, Tianyu Chen, Yun Lin, Shuai Lu, Qinglin Zhu, Yeyun Gong, Zhiyong Huang, Peng Cheng, Yan Lu, and Jin Song Dong",
+      "rank": "Poster",
+      "sha256": "cb11d02c9a08a6e61820031664835b81053c88f5e0705be98ad99eed4b76e830",
+      "sourcePdfSha256": "5563230ea434556499b831d3fea3c8320a487b1b2457dde10da6982a368bb7e7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.21996",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/031a9ae74577.png",
+      "paper": "https://arxiv.org/abs/2605.21996",
+      "conference": "https://neurips.cc/virtual/2026/poster/150388",
+      "pdf": "https://arxiv.org/pdf/2605.21996#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Process Routing Agent edges into a DAG",
+      "content": {
+        "zh-CN": {
+          "heading": "补丁蒸馏与轨迹筛选双栏图",
+          "analysis": "蓝栏先由提议者和批评者精简节点，再连成含蓝椭圆和橙方框的先决图。绿栏将特权指导与可见历史分开，候选经筛选后回写轨迹。",
+          "draw": "用左窄右宽的双色分区讲解补丁到轨迹的转换。左下展开事实与产物组成的有向图，右上并排特权管理器和受限求解器，下接评审、候选池和双目标选择。",
+          "revise": "把右侧绿色回写虚线独立留在候选池旁，拉开紫色接受和拒绝分支的标记。保留实线控制流、虚线数据流，检查先决图只在特权区域出现。"
+        }
+      }
+    },
+    {
+      "id": "f56807ed9ae3",
+      "title": "Vgent: Graph-based Retrieval-Reasoning-Augmented Generation For Long Video Understanding",
+      "authors": "Xiaoqian Shen, Wenxuan Zhang, Jun Chen, Mohamed Elhoseiny",
+      "rank": "Spotlight",
+      "sha256": "65efd5fb89b4935a0e64ffdc6968874a653a337b9ae504b6081499c1153d6469",
+      "sourcePdfSha256": "0a2a9e1e5685e767a1339ddc840af3366e07e1a9bc7b179de38d4f55b22777ad",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.14032",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/f56807ed9ae3.png",
+      "paper": "https://arxiv.org/abs/2510.14032",
+      "conference": "https://neurips.cc/virtual/2025/poster/119823",
+      "pdf": "https://arxiv.org/pdf/2510.14032#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Reasoning Graph-based Retrieval Clip1",
+      "content": {
+        "zh-CN": {
+          "heading": "长视频片段图检索与实体筛选",
+          "analysis": "左边把视频拆成编号片段，下面给出餐盘位置问题。右边从实体连边图提取候选，以物品图标矩阵细筛，再把问题、推理和保留片段并排送入视频语言模型。",
+          "draw": "用胶片图标引出分段视频与选择题，给片段配绿色编号。右半按构图、图检索和结构化细化排布，以餐盘等物品构成片段索引表，底部用通栏模型承接三类输入。",
+          "revise": "让实体矩阵每列正对一个候选编号，拉开推理文字和左向箭头的距离。核对筛后编号仍能追溯至候选列，保留左侧答案底色与右侧片段标识的区别。"
+        }
+      }
+    },
+    {
+      "id": "ca864d8e2d22",
+      "title": "Inference-Time Refinement Closes the Synthetic-Real Gap in Tabular Diffusion",
+      "authors": "Eugenio Lomurno, Filippo Balzarini, Francesco Benelle, Francesca Pia Panaccione, Matteo Matteucci",
+      "rank": "Poster",
+      "sha256": "3d05e678ff0d560378e3d6103d1e2a27c4c271ef0c8e833406c038d4d57b42b5",
+      "sourcePdfSha256": "7a06613cf1c2023ea5d9713b57b6ddfa062c6180d12816db4a52a9b5bb915dea",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.06261",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/ca864d8e2d22.png",
+      "paper": "https://arxiv.org/abs/2605.06261",
+      "conference": "https://neurips.cc/virtual/2026/poster/151371",
+      "pdf": "https://arxiv.org/pdf/2605.06261#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双向距离引导与两路候选筛选",
+          "analysis": "左侧噪声点集与真实表格分两路进入中间叠卡，蓝紫曲面和橙框公式解释距离引导。右侧候选经两路采样汇入效用比较，最后输出绿色表格。",
+          "draw": "按超采样、双向 Chamfer 距离引导、精筛三阶段布图。用点集与表格区分输入，叠卡内画映射后两批样本的距离示意，右侧上下排原始与教师处理后的候选并接入比较框。",
+          "revise": "放大底部图例第二列，使噪声批次的下标 T 与真实批次的下标 r 清晰可辨。保留点集与表格图标，将上下两路采样箭头对齐效用比较框。"
+        }
+      }
+    },
+    {
+      "id": "2c555340c4b2",
+      "title": "On the Guidance of Flow Matching",
+      "authors": "Ruiqi Feng, Chenglei Yu, Wenhao Deng, Peiyan Hu, Tailin Wu",
+      "rank": "Spotlight",
+      "sha256": "f2b29d3242946a1824f32671f2b76353d831fe79562513570094889325e376a1",
+      "sourcePdfSha256": "f9baf27c6096c1a019f67917a1ec2e843960c369c5b07d3a2b7d11bafea7d9fd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/2c555340c4b2.png",
+      "paper": "https://proceedings.mlr.press/v267/feng25s.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44016",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Training-free Diffusion LGD-MC",
+      "content": {
+        "zh-CN": {
+          "heading": "流匹配引导公式的分支谱系",
+          "analysis": "顶部通式向下分出多种引导方法，红箭头表示近似，金箭头标注假设。底排蓝框借双向灰虚线连接等价方法，右端四个灰框收纳训练损失。",
+          "draw": "用顶层通式统领多路推导，黄绿框分别放难直接求解或需训练的方法与免训练方法。沿分支标明假设和近似，把相关扩散方法放在底排，训练损失独列于右。",
+          "revise": "拆开顶部共线的红金箭头，给高斯与仿射条件留单独注释带。灰色等价线保留双箭头，尤其核查右下绕行至上层的路径不与黑色损失分支相接。"
+        }
+      }
+    },
+    {
+      "id": "78862c106987",
+      "title": "Proximal Causal Inference With Text Data",
+      "authors": "Jacob M. Chen, Rohit Bhattacharya, Katherine A. Keith",
+      "rank": "Poster",
+      "sha256": "9d7dbf0166612ebd19f1a530b262b7ca82bf70fab8d400beb3d68755571c2905",
+      "sourcePdfSha256": "31250c68374f4e74f470d78e9dd1fc70f195e0b6d54d6aceff4743b201bfce34",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2401.06687",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/78862c106987.png",
+      "paper": "https://arxiv.org/abs/2401.06687",
+      "conference": "https://neurips.cc/virtual/2024/poster/95623",
+      "pdf": "https://arxiv.org/pdf/2401.06687#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "metadata Proximal Echocardiogram",
+      "content": {
+        "zh-CN": {
+          "heading": "双路文本代理与筛查分叉",
+          "analysis": "左端病例文档筛选后分成上下两类，分别经过语言模型产生两个代理变量。斜箭头汇入放大镜旁的筛查条件，红叉和绿勾分出停止与进入估计的路径。",
+          "draw": "横排处理前文本的筛选、元数据拆分、双模型提取与代理检验，灰箭头内标步骤号。用上方通用符号和下方斜体案例对应，末端将通过路径接到因果图和估计式。",
+          "revise": "错开两路靠近放大镜的斜箭头，使代理字母与步骤号分离。放大右上因果图，给通过后转向估计的箭头多留横距，红叉支路仍在检验处终止。"
+        }
+      }
+    }
+  ]
+}

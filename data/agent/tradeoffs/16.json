@@ -1,0 +1,264 @@
+{
+  "purpose": "tradeoffs",
+  "page": 16,
+  "pages": 19,
+  "next": "data/agent/tradeoffs/17.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "2effad22d13b",
+      "title": "ResQ: Mixed-Precision Quantization of Large Language Models with Low-Rank Residuals",
+      "authors": "Utkarsh Saxena, Sayeh Sharify, Kaushik Roy, Xin Wang",
+      "rank": "Spotlight",
+      "sha256": "becccd4bf85f10bcc0689c52367874f302e87e134c436d49eccbeeaa5049eb49",
+      "sourcePdfSha256": "1fcda27afc3b871d9442463f66bc958db9677ec010eb46f5b2254e1975125fba",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/2effad22d13b.png",
+      "paper": "https://proceedings.mlr.press/v267/saxena25b.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46466",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "ResQ Quantizer Activation",
+      "content": {
+        "zh-CN": {
+          "heading": "三路量化矩阵配逐层信噪比",
+          "analysis": "左侧三行以相同灰圆阵列起步，符号大小表示幅值，蓝橙方块区分量化精度。右侧上下两幅折线图分别呈现注意力层和前馈层的信噪比。",
+          "draw": "将异常通道检测、随机旋转和子空间投影分三行演示，每行从原激活过渡到变换结果和量化方格。右侧放两幅共用方法图例的逐层曲线，区分两类网络层。",
+          "revise": "在矩阵区单独补充符号大小与蓝橙精度图例，和折线图的方法色分开。下移第三行投影箭头，给分块公式留空，核对高精度列仍位于最右两列。"
+        }
+      }
+    },
+    {
+      "id": "a550ed55c2c5",
+      "title": "EddyFormer: Accelerated Neural Simulations of Three-Dimensional Turbulence at Scale",
+      "authors": "Yiheng Du, Aditi S. Krishnapriyan",
+      "rank": "Poster",
+      "sha256": "09cd942bdbf1a86f60f01d0a2045cdb53d5665472e024ddb6fa213acbd07a468",
+      "sourcePdfSha256": "37b4f81cbb2343c333baa13e95794398a2a751f00a1a3951d9213c6973e099de",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.24173",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/a550ed55c2c5.png",
+      "paper": "https://arxiv.org/abs/2510.24173",
+      "conference": "https://neurips.cc/virtual/2025/poster/117152",
+      "pdf": "https://arxiv.org/pdf/2510.24173#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双立方体对照涡量和模拟耗时",
+          "analysis": "相同视角的透明立方体并排展示数值解与模型预测，蓝青色涡丝间可见局部暖色区域。顶部比较模拟耗时，下方标出各自的二范数误差，右端共用色标。",
+          "draw": "用同一相机和体渲染参数并列呈现同一时刻的湍流涡量幅值，保留细线立方体边界。将秒数放在各图上方，方法名与误差配在下方，共享一条纵向色带。",
+          "revise": "弱化遮挡内部涡丝的后侧框线，在色标旁标明涡量幅值。保持两幅图的色阶和透明度映射一致，复核耗时及相对参考解的误差没有跨栏错配。"
+        }
+      }
+    },
+    {
+      "id": "1a7812b2c391",
+      "title": "Efficient Multi-bit Quantization Network Training via Weight Bias Correction and Bit-wise Coreset Sampling",
+      "authors": "Jinhee Kim, Jae Jun An, Kang Eun Jeon, Jong Hwan Ko",
+      "rank": "Poster",
+      "sha256": "b0a4f811dec7b53688afa7f53b350f8a809b4d044f33e8760f1c9092319b652a",
+      "sourcePdfSha256": "bfbc16726da0216f1b4d2850d09b2b2d4eb2c9f0b4078a986ff7543028085182",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.20673",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/1a7812b2c391.png",
+      "paper": "https://arxiv.org/abs/2510.20673",
+      "conference": "https://neurips.cc/virtual/2025/poster/117708",
+      "pdf": "https://arxiv.org/pdf/2510.20673#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Dedicated Precision Ours",
+      "content": {
+        "zh-CN": {
+          "heading": "三条时间轨对比多比特训练",
+          "analysis": "横向时间轴下依次排专用训练、任意精度训练和所提方案。橙框与青框区分训练和校准位宽，底行彩色子集分流到不同位宽，红色回指箭头标明耗时差距。",
+          "draw": "将三种量化训练流程按时间自上而下对照。顶行用断轴压缩重复训练，中行把共享训练与校准分区，底行从全量数据分出按位宽选取的核心集，末端接适配条。",
+          "revise": "把两条红色策略引线错层排布，避免压住核心集数据条。用独立色块解释训练、校准、适配与位宽边框的区别，保持时间缩减箭头两端距原流程终点对齐。"
+        }
+      }
+    },
+    {
+      "id": "f48dc0650ad7",
+      "title": "When should we prefer Decision Transformers for Offline Reinforcement Learning?",
+      "authors": "Prajjwal Bhargava, Rohan Chitnis, Alborz Geramifard, Shagun Sodhani, Amy Zhang",
+      "rank": "Poster",
+      "sha256": "a7dc3fe178bbcbe093a208b4d70741ae6e00d29f21691eda722c780161f834a2",
+      "sourcePdfSha256": "5454a76b9e384312a431e01e159f0e1c33fdb464bd3d0ec7f11c0abc6b022836",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.14550",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/f48dc0650ad7.png",
+      "paper": "https://arxiv.org/abs/2305.14550",
+      "conference": "https://iclr.cc/virtual/2024/poster/17519",
+      "pdf": "https://arxiv.org/pdf/2305.14550#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "CQL-best DT-best BC-best",
+      "content": {
+        "zh-CN": {
+          "heading": "优劣轨迹子集的训练回报曲线",
+          "analysis": "两图分别展示回放与专家数据，橙方、蓝三角、绿圆对应三种算法，实虚线区分优先取高回报或低回报样本。横轴为训练集比例，左右纵轴量程不同。",
+          "draw": "并排绘制两类离线强化学习数据上的平均归一化回报，按实际百分比排定采样点。每种算法共用颜色和点形，以实虚线区分选样顺序，并叠加半透明波动带。",
+          "revise": "将左端密集的比例刻度交错排布，把曲线直标移到阴影较浅处。保持两幅图各自的纵轴范围，核对全量数据端点处同算法实虚线重合，勿人为错开。"
+        }
+      }
+    },
+    {
+      "id": "298949800700",
+      "title": "ZeroFlow: Scalable Scene Flow via Distillation",
+      "authors": "Kyle Vedder, Neehar Peri, Nathaniel Chodosh, Ishan Khatri, Eric Eaton, Dinesh Jayaraman, Yang Liu, Deva Ramanan, James Hays",
+      "rank": "Poster",
+      "sha256": "db18003a9512b5f359efd5c99e7c1a955b429591443fd622ca0d32b01778722c",
+      "sourcePdfSha256": "1273ae6df3cf5f3979cc73d22cdb7fde3714d9dc1ad9e6638b11819dd10a4f6f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.10424",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/298949800700.png",
+      "paper": "https://arxiv.org/abs/2305.10424",
+      "conference": "https://iclr.cc/virtual/2024/poster/19064",
+      "pdf": "https://arxiv.org/pdf/2305.10424#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Runtime (ms) Real Time at 10Hz ZeroFlow 1x (Full)",
+      "content": {
+        "zh-CN": {
+          "heading": "实时阴影区内的场景流误差散点",
+          "analysis": "横轴用对数时间容纳跨度很大的方法，左侧淡蓝底划出十赫兹实时区。红点与黑点、叉号并列，点旁注明方法及点云规模，灰箭头指向更快且误差更低的左下方。",
+          "draw": "在场景流误差与运行毫秒数的散点图中，把实时门槛左侧铺浅蓝底。红圆点突出蒸馏模型各版本，给有时间范围的数据画水平须线，方法名后附完整或采样点云规模。",
+          "revise": "对重叠的两种加大模型用空心红圈叠黑叉，标签一上一下拉开，不移动观测坐标。左下密集标签可用短引线错排，保留实时区边界和原始时间须线。"
+        }
+      }
+    },
+    {
+      "id": "5be4af5f0059",
+      "title": "Scaling Trends in Language Model Robustness",
+      "authors": "Nikolaus H. R. Howe, Ian R. Mckenzie, Oskar John Hollinsworth, Michał Zając, Tom Tseng, Aaron David Tucker, Pierre-Luc Bacon, Adam Gleave",
+      "rank": "Spotlight",
+      "sha256": "a069b6ac38063f5897adb4071eddc9df55509d519f20f80cafe78d0ff851333e",
+      "sourcePdfSha256": "f80c1bd4c1ef30bf8ac7fce41e6b51e3512a0ca3fc8d0cecef1d5547b9e77cce",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/5be4af5f0059.png",
+      "paper": "https://proceedings.mlr.press/v267/howe25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43784",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Adversarial Training Compute Target Attack Success Rate 2%",
+      "content": {
+        "zh-CN": {
+          "heading": "固定成功率下的双对数算力曲线",
+          "analysis": "横纵轴分别表示对抗训练开销和单样本评测开销，均相对预训练算力归一化。紫至黄绿的折线区分参数规模，灰色平行虚线提供单位斜率参照。",
+          "draw": "固定图题中的目标成功率，在双对数坐标中绘制各参数规模的算力关系。用连续色阶排列九组折线与同色半透明带，在背景铺设斜率为一的平行虚线。",
+          "revise": "降低叠加色带的不透明度，把单位斜率说明贴到一条空闲灰虚线旁。右下图例按参数量递增排列，保留两轴不同的归一化口径和每条曲线各自的终点。"
+        }
+      }
+    },
+    {
+      "id": "147260d8b76d",
+      "title": "SCALECUA : Scaling Computer Use Agents with Verifiable Task Synthesis and Efficient Online RL",
+      "authors": "Bowen Lv, Xiao Liu, Yanyu Ren, Hanyu Lai, Bohao Jing, Hanchen Zhang, Yanxiao Zhao, Shuntian Yao, Jie Tang, Yuxiao Dong",
+      "rank": "Poster",
+      "sha256": "395c74caf8618e7e6dae10c056b4c0a2550af7505607bd8c9e24f6e01ac3365f",
+      "sourcePdfSha256": "46f0c88c555639b2c79e4eedac666986f5c7f349cad1cf9443a9d6bd107a2b50",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.11185",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/147260d8b76d.png",
+      "paper": "https://arxiv.org/abs/2607.11185",
+      "conference": "https://neurips.cc/virtual/2026/poster/150846",
+      "pdf": "https://arxiv.org/pdf/2607.11185#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "ScaleCUA Start Point EvoCUA-32B (56.7)",
+      "content": {
+        "zh-CN": {
+          "heading": "模型成功率与合成任务扩量折线",
+          "analysis": "左图四根灰柱衬托蓝色目标模型，右图把同一成功率放在合成任务数量轴上，以蓝线连接各规模观测。三道灰虚线定位参照方法，末端金星呼应左图蓝柱。",
+          "draw": "左侧用柱顶百分比比较五个模型的桌面任务成功率，右侧按合成任务实际数量间距标点。用蓝线从起始圆点连至金星，对应基线各画一条带方法名的水平虚线。",
+          "revise": "给柱下斜排模型名分配足够间距，将右图三条基线标签错开蓝点。保留两图纵轴下限的差异，左图蓝柱与右图金星均标出成功率 68.7%。"
+        }
+      }
+    },
+    {
+      "id": "cf73108615c2",
+      "title": "ShadowKV: KV Cache in Shadows for High-Throughput Long-Context LLM Inference",
+      "authors": "Hanshi Sun, Li-Wen Chang, Wenlei Bao, Size Zheng, Ningxin Zheng, Xin Liu, Harry Dong, Yuejie Chi, Beidi Chen",
+      "rank": "Spotlight",
+      "sha256": "f6391843f9b9764ffe905d02105ae225a4cc73b1df9c1efdc15ce6521c285f91",
+      "sourcePdfSha256": "bf255242e6b60c67a8c926e23c2a0ae89c91ec0f5b81c3ddd08fa967c42dc6b1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/cf73108615c2.png",
+      "paper": "https://proceedings.mlr.press/v267/sun25b.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44053",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "缓存预算递减与理论等效带宽",
+          "analysis": "横轴从左到右逐步削减缓存预算，绿色星线、橙色三角线和粉色方点比较长上下文准确率。顶部三枚带宽标签用同色箭头和竖线落到预算轴上。",
+          "draw": "用从大到小的稀疏缓存预算作横轴，以星形和三角折线比较两种缓存策略，静态缓存只标实测方点。图顶列三档理论等效带宽，分别用黑蓝红引线标出对应位置。",
+          "revise": "把左下图例移到横轴下，露出黑色参考线。减细竖向点划线并置于数据点后层，保持蓝线和相邻粉色方点的位置差，勿把带宽标记吸附到最近采样点。"
+        }
+      }
+    }
+  ]
+}

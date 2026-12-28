@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 20,
+  "pages": 24,
+  "next": "data/agent/geometry/21.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "bfa7227304a0",
+      "title": "Representing Molecules as Random Walks Over Interpretable Grammars",
+      "authors": "Michael Sun, Minghao Guo, Weize Yuan, Veronika Thost, Crystal Elaine Owens, Aristotle Franklin Grosz, Sharvaa Selvan, Katelyn Zhou, Hassan Mohiuddin, Benjamin J Pedretti, Zachary P Smith, Jie Chen, Wojciech Matusik",
+      "rank": "Spotlight",
+      "sha256": "0b88e3e29c17aed5586ad2e15ffcd1bd5feb8ce6217fa7b268faaa11d5e70674",
+      "sourcePdfSha256": "711d5920091b0e529b89070b7eadec24d678c0165e36c954c11249a10770ecd1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/bfa7227304a0.png",
+      "paper": "https://proceedings.mlr.press/v235/sun24c.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33427",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "分子片段与环形随机游走图",
+          "analysis": "左栏从结构式提取彩框片段，底部编号箭头标出游走顺序。中央圆环以灰线铺陈可连接关系，彩色路径和放大圆展示具体片段，右栏给出其他组合。",
+          "draw": "把单个分子、片段图与随机游走自上而下排列，中央绘制共享的环形图谱。各节点外接结构式放大圆，用黑红分别表示主体与连接上下文，右列补充拼接例。",
+          "revise": "降低中央灰色候选边的对比度，给往返彩色路径分配平行弧线，将步号移离交叉点。核对左下起终点、重复访问的编号与中央蓝色路径完全对应。"
+        }
+      }
+    },
+    {
+      "id": "d8440173788e",
+      "title": "Second-Order Uncertainty Quantification: A Distance-Based Approach",
+      "authors": "Yusuf Sale, Viktor Bengs, Michele Caprio, Eyke Hüllermeier",
+      "rank": "Spotlight",
+      "sha256": "3bef23555eada6d7999cd9234ad4ffaeca80faa0b31130120315a577d4813a46",
+      "sourcePdfSha256": "0d32fc3af7a763852f27f4018866cca6cade929a81fd5c1f500881d0ada32abd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/d8440173788e.png",
+      "paper": "https://proceedings.mlr.press/v235/sale24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33918",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "概率单纯形上的三种预测表示",
+          "analysis": "三个等大的概率单纯形依次出现顶点蓝点、带三条分线的内部点与蓝色密度等高线。右上角用勾叉分别标明能否表达偶然不确定性和认知不确定性。",
+          "draw": "横排同一三分类单纯形，按确定性、概率、二阶预测依次画顶点、内部概率点和连续密度。边旁固定类别标记，右上列出AU与EU的勾叉组合，底部对齐映射式。",
+          "revise": "缩小勾叉并与两行缩写对齐，给中图三条分线旁的概率标签留白。保留左图点在顶角、右图密度在三角形内的不同含义，不把轮廓中心另画成样本点。"
+        }
+      }
+    },
+    {
+      "id": "ebff46f37c4d",
+      "title": "On the Construction and Implications of Low-Loss Valleys in LoRA-based Bayesian Inference",
+      "authors": "Daniel Dold, Emanuel Sommer, Julius Kobialka, Oliver Dürr and David Rügamer",
+      "rank": "Poster",
+      "sha256": "fbceb12278efc026dabaeb5098450f62f726153822cda5c7a7ee8b21d57656ed",
+      "sourcePdfSha256": "b0d84f2676f901bf9af2116ea35a923ff74a1ef60ba8bf6e3569cbd778b0bcee",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.29580",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/ebff46f37c4d.png",
+      "paper": "https://arxiv.org/abs/2605.29580",
+      "conference": "https://neurips.cc/virtual/2026/poster/151532",
+      "pdf": "https://arxiv.org/pdf/2605.29580#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "queryL+1 valueL queryL",
+      "content": {
+        "zh-CN": {
+          "heading": "低秩适配曲线与热图采样位置",
+          "analysis": "左侧叠卡展示低秩矩阵与冻结权重并行相加，中列三格比较后验表示。右下绿曲线穿过三个彩色锚点，虚线将锚点和段内采样位置连到上方热图。",
+          "draw": "从低秩适配层切入，中央以单点、椭圆和离散点概括三种近似。右下用三个锚点拼接两段曲线，区分圆形控制柄与方形曲上点，向上投影至热图对应的五列。",
+          "revise": "给中央三条后验公式留足上下间距，降低热图列框的线宽。核对绿色虚线连接曲上方点而非淡绿控制柄，保留红色B行及三处锚点颜色与编号。"
+        }
+      }
+    },
+    {
+      "id": "38512181bca4",
+      "title": "Understanding Certified Training with Interval Bound Propagation",
+      "authors": "Yuhao Mao, Mark Niklas Müller, Marc Fischer, Martin Vechev",
+      "rank": "Poster",
+      "sha256": "3e983d435751a1ddda9599223f80cf2096e788577c83a8ff5d279744a7cc9a3d",
+      "sourcePdfSha256": "81b678d7df01721888343976fd688e676a0380b85d7d7b96222a8e91dfeef086",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.10426",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/38512181bca4.png",
+      "paper": "https://arxiv.org/abs/2306.10426",
+      "conference": "https://iclr.cc/virtual/2024/poster/18118",
+      "pdf": "https://arxiv.org/pdf/2306.10426#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Optimal BOX Decision boundary IBP BOX",
+      "content": {
+        "zh-CN": {
+          "heading": "精确传播多边形与两层包围盒",
+          "analysis": "四块灰底面板依次展示输入方形、仿射变换、整流和输出。蓝色多边形外套绿色矩形与黑色虚框，末图用斜线标决策边界，黑红叉标出具体与松弛极值。",
+          "draw": "横向追踪二维输入集合穿过单层网络的几何变化，各步下方排对应变换式。用蓝色填实际可达域、浅绿填最优矩形、虚线描区间传播边界，输出端引线逐一命名。",
+          "revise": "拉宽最后一格，将决策边界的引线与坐标箭头分开。减细黑色虚框，保留前几步框线重合的部分；末格红叉落在松弛框角，黑叉仍落在真实可达域。"
+        }
+      }
+    },
+    {
+      "id": "f3c34bb6c1db",
+      "title": "Distribution-Aligned Decoding for Efficient LLM Task Adaptation",
+      "authors": "Senkang Hu, Xudong Han, Jinqi Jiang, Yihang Tao, Zihan Fang, Yong Dai, Sam Tak Wu Kwong, Yuguang Fang",
+      "rank": "Poster",
+      "sha256": "c09ac48466e98f8f087e1c632e4da0489e2359649985972df5c6e0327a92f285",
+      "sourcePdfSha256": "85d059d5fc0980c503443e60d961b671ed624efaa00a59c007e9ec1d6c1d1709",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.15888",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/f3c34bb6c1db.png",
+      "paper": "https://arxiv.org/abs/2509.15888",
+      "conference": "https://neurips.cc/virtual/2025/poster/118795",
+      "pdf": "https://arxiv.org/pdf/2509.15888#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双坐标图展示分布引导方向",
+          "analysis": "灰、绿、蓝三支向量在两幅图中共用原点和端点布局。左图红点线从预训练分布指向热启动分布，右图将引导方向移至绿色端点，朝蓝星延伸。",
+          "draw": "并排画两套等比例无刻度坐标，三个分布以半透明虚线圆标记，目标加蓝星。左侧用括弧点明方向的构造，右侧从热启动位置画出红色解码箭头。",
+          "revise": "把预训练分布标签移离纵轴，将绿色文字置于斜线右下的空隙。红点线上方留足倾斜标签空间，保留右图箭头与蓝色目标之间的距离。"
+        }
+      }
+    },
+    {
+      "id": "eb9a68873d9b",
+      "title": "Unraveling the Key Components of OOD Generalization via Diversification",
+      "authors": "Harold Benoit, Liangze Jiang, Andrei Atanov, Oğuzhan Fatih Kar, Mattia Rigotti, Amir Zamir",
+      "rank": "Poster",
+      "sha256": "b341e86865ae6c8a25218c1fce2a2bd32b28c0123c370144098fa741c886afab",
+      "sourcePdfSha256": "92767965123321709a7a9cd921a90c8c4dfdf5308bcc4b4871223eb290723ac8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2312.16313",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/eb9a68873d9b.png",
+      "paper": "https://arxiv.org/abs/2312.16313",
+      "conference": "https://iclr.cc/virtual/2024/poster/18844",
+      "pdf": "https://arxiv.org/pdf/2312.16313#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三幅散点图辨析决策边界变化",
+          "analysis": "蓝三角和红圆点位置固定，灰方块表示未标注样本。中图改变灰点分布并转动粉色边界，右图恢复原有点阵、改变两条边界，分开呈现数据和算法的作用。",
+          "draw": "横排原始数据、未标注样本变化、算法变化三幅方框图。用青色和粉色直线标识两个假设，在每条线上画短法向箭头，锁定有标签的两簇点作为对照。",
+          "revise": "拉开中、右两幅底部题名的间距，把右图两个假设标签向内收以免贴边。核对原图和算法变化图的灰点逐个重合，勿随边界旋转样本。"
+        }
+      }
+    },
+    {
+      "id": "d4257adef514",
+      "title": "Exponential Topology-enabled Scalable Communication in Multi-agent Reinforcement Learning",
+      "authors": "Xinran Li, Xiaolu Wang, Chenjia Bai, Jun Zhang",
+      "rank": "Poster",
+      "sha256": "252a2727fec736a017f40c84b7c35e4e2c5198c3c734ff27b92295c983b37557",
+      "sourcePdfSha256": "65a503c0b4c583c855d773666fbc11d3feb6f269f05e736819495a3592d4ae65",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.19717",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/d4257adef514.png",
+      "paper": "https://arxiv.org/abs/2502.19717",
+      "conference": "https://iclr.cc/virtual/2025/poster/30519",
+      "pdf": "https://arxiv.org/pdf/2502.19717#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "八节点指数通信的三相轮换",
+          "analysis": "左图合并所有有向连接，右边三幅环形图按时间余数拆开。节点零发出的黑箭头依次指向一、二、四号节点，其余边置灰，便于追踪通信对象变化。",
+          "draw": "固定零至七号节点的环形位置，先画静态指数图，再按三个连续相位分解为单伙伴通信。每幅上方写时间表达式，突出零号节点的出边并保留其余有向边。",
+          "revise": "略加深灰色箭头，末相位对向连线做微小平移以显出两个箭头。统一四个环的半径，核查三个时刻从零号发出的边合起来恰好对应左图三条黑边。"
+        }
+      }
+    },
+    {
+      "id": "53b8b59200e3",
+      "title": "Gradient Flow Through Diagram Expansions: Learning Regimes and Explicit Solutions",
+      "authors": "Dmitry Yarotsky, Eugene Golikov, Yaroslav Gusev",
+      "rank": "Spotlight",
+      "sha256": "c50cba08582419bf53e50b0aa581ac9ff1e92de474d1f3dd53714d477907dc5c",
+      "sourcePdfSha256": "d6494cdb0902692ed606bd543a847adb21a0089a8789d39bc28a9cee06530c8e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/53b8b59200e3.png",
+      "paper": "https://proceedings.mlr.press/v306/yarotsky26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65650",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双色节点与多重边的十二幅图式",
+          "analysis": "两排各六幅小图以橙黄方块和青圆区分节点类型。上排用三色边、曲边和虚线超边展示构型，下排扩展到环、星形与黑色多重边结构。",
+          "draw": "将十二种图式按字母排成两行，方形节点代表H类，圆形节点代表p类。用红绿蓝弧线分离多条边，为一般目标加虚线椭圆，末两图保留黑色平行边。",
+          "revise": "把各子图编号移到各自左上角，避免环形图的编号被看作节点。逐对核对平行弧线的条数与端点，交叉处不要新增节点，保留虚线椭圆内的三个青圆。"
+        }
+      }
+    }
+  ]
+}

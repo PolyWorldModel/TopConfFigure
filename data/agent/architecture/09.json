@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 9,
+  "pages": 20,
+  "next": "data/agent/architecture/10.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "4b6cedcea68b",
+      "title": "EquiformerV2: Improved Equivariant Transformer for Scaling to Higher-Degree Representations",
+      "authors": "Yi-Lun Liao, Brandon Wood, Abhishek Das, Tess Smidt",
+      "rank": "Poster",
+      "sha256": "b5df095c40e14660269cefeea9dff465a627122d4d4f74469412d266e73ac891",
+      "sourcePdfSha256": "b6100110d9b4a65aa220f2e13f955975f86ff153cd2e8b401ca6db750b622a29",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.12059",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/4b6cedcea68b.png",
+      "paper": "https://arxiv.org/abs/2306.12059",
+      "conference": "https://iclr.cc/virtual/2024/poster/17903",
+      "pdf": "https://arxiv.org/pdf/2306.12059#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "等变网络三处模块的新旧对照",
+          "analysis": "左侧总览用色块标明重复网络中的子模块，中间展开注意力，右侧上下展开嵌入和前馈层。红虚框圈出旧算子，跨栏虚箭头对应到新版的红边模块。",
+          "draw": "先绘输入三维图到输出头的纵向骨架，再按绿色、粉色、蓝色角标拆出注意力、嵌入和前馈子图。每对左旧右新，用红色标注卷积、激活和归一化的替换位置。",
+          "revise": "扩大注意力新旧框间距，给四条红虚箭头各分一条注释带。将模块内部的黑色残差支路与替换引线分开，复核旋转及逆旋转算子的上下标和连接次序。"
+        }
+      }
+    },
+    {
+      "id": "f877520ecce9",
+      "title": "NV-Embed: Improved Techniques for Training LLMs as Generalist Embedding Models",
+      "authors": "Chankyu Lee, Rajarshi Roy, Mengyao Xu, Jonathan Raiman, Mohammad Shoeybi, Bryan Catanzaro, Wei Ping",
+      "rank": "Spotlight",
+      "sha256": "233bef7faaf1ab906e85313957b7c6a1095c949f0361ac2cc3b30a35a11f3f1a",
+      "sourcePdfSha256": "58bda2b2942be6f1776d26b9db903333029e4d38433361b405c95e58a8216938",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.17428",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/f877520ecce9.png",
+      "paper": "https://arxiv.org/abs/2405.17428",
+      "conference": "https://iclr.cc/virtual/2025/poster/28505",
+      "pdf": "https://arxiv.org/pdf/2405.17428#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "潜在数组驱动的交叉注意力",
+          "analysis": "下排从词元嵌入经双向解码器进入潜在注意力块，虚线引到上方放大图。浅蓝数组分出键和值，深蓝模型输出提供查询，两处蓝虚框展示矩阵乘法结果。",
+          "draw": "用下层总览和上层放大图说明嵌入网络。把潜在数组分流至 V 与 K，解码器输出送至 Q，以不同色矩阵画出两次乘法及中间的归一化，末端接感知机和均值池化。",
+          "revise": "给橙色和红色矩阵的虚框增加内边距，在两处乘法旁配小型运算符。调整键矩阵与值矩阵的垂直对齐，按格数核查内维匹配，保持归一化位于两次乘法之间。"
+        }
+      }
+    },
+    {
+      "id": "747f21ab988c",
+      "title": "Elucidating the Design Space of Multimodal Protein Language Models",
+      "authors": "Cheng-Yen Hsieh, Xinyou Wang, Daiheng Zhang, Dongyu Xue, Fei Ye, Shujian Huang, Zaixiang Zheng, Quanquan Gu",
+      "rank": "Spotlight",
+      "sha256": "061e9e3d342bd2279c3e1123ddfd2d20959719d72edc2cb0404600c7edf79825",
+      "sourcePdfSha256": "1859694450169d5714954daeb762352fcf00baec7b2554be469854011728bcd5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/747f21ab988c.png",
+      "paper": "https://proceedings.mlr.press/v267/hsieh25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44312",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "struct decoder encoder",
+      "content": {
+        "zh-CN": {
+          "heading": "蛋白质结构标记与多路表示对照",
+          "analysis": "左侧用彩带结构和绿色格子说明连续表示与离散标记之间的转换。右侧多幅局部图并列不同表示方案，下方蓝色方阵与粉色序列区分成对信息和单项信息。",
+          "draw": "把已有蛋白质模型插图整理为分区对照图，沿用 A、B、C 分组及各子编号。彩带缩略图与绿色标记行成对放置，以蓝色方阵和粉色条带区分不同表示形式。",
+          "revise": "给右侧三幅子图留出连续的标题区，避免中下方 C 区标题与 B 区混读。放大离散标记中的微小字符，保持原图淡灰部件、实线和虚线各自的视觉层级。"
+        }
+      }
+    },
+    {
+      "id": "99edc3d1615a",
+      "title": "A Factorized Low-Rank RNN Framework for Uncovering Independent Neural Latent Dynamics and Connectivity",
+      "authors": "Chengrui Li, Yunmiao Wang, Yule Wang, Weihan Li, Dieter Jaeger, Anqi Wu",
+      "rank": "Spotlight",
+      "sha256": "27a7d81d0aca1da72d8edf978d58fc2610c9344516ae4039de607183c8052579",
+      "sourcePdfSha256": "8d433c6764d142b60de8dbece3e14ea3770307579dc419e6710b3fd3fbd3a6ab",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/99edc3d1615a.png",
+      "paper": "https://proceedings.mlr.press/v306/li26ha.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64097",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "G independent groups conn",
+      "content": {
+        "zh-CN": {
+          "heading": "低秩循环网络分组与后验矩阵",
+          "analysis": "左侧神经信号经历史卷积与分块编码得到蓝橙两组潜轨迹，再由同色解码块重建。右侧下三角矩阵用绿色边缘密度和红点蓝等高线呈现组内外关系。",
+          "draw": "从多道时序信号画到分行编码矩阵，再连向独立轨迹与分列解码矩阵，配同色低秩连接分解。右侧按四个潜变量排成下三角分布图，在空角放分组独立公式。",
+          "revise": "将右侧分组名称贴近各自组内的联合密度图，给公式留出独立空角。核查编码器蓝橙行分别连向对应解码列，保持组间独立与组内不独立的符号差异。"
+        }
+      }
+    },
+    {
+      "id": "f881b5e67cd6",
+      "title": "An Efficient Memory Module for Graph Few-Shot Class-Incremental Learning",
+      "authors": "Dong Li, Aijia Zhang, Junqi Gao, Biqing Qi",
+      "rank": "Poster",
+      "sha256": "091b2c2ee8fc79f8eee5b1d709027d59d14af62c5ea9c0baca8a7413cfd51961",
+      "sourcePdfSha256": "b62c38ef7eb36695928a79f435a74257c8ddbe7aab08eaa751fd80a371f4be6e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.06659",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/f881b5e67cd6.png",
+      "paper": "https://arxiv.org/abs/2411.06659",
+      "conference": "https://neurips.cc/virtual/2024/poster/94314",
+      "pdf": "https://arxiv.org/pdf/2411.06659#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "GNN Encoder Classifier Prototype",
+      "content": {
+        "zh-CN": {
+          "heading": "图类别原型存储与记忆回传",
+          "analysis": "顶栏图编码器一路连分类器，一路下接局部图交互。左下球面点群与彩色向量表示类别原型，点线汇入右侧存储器，两根蓝箭头指示新知更新与记忆保持。",
+          "draw": "用通栏绘制图编码到分类的主路径，下方左右划分结构化记忆和自适应表示。以局部子图、球面原型、向量列和圆柱依次连接，双向分列标注两项损失。",
+          "revise": "移开压住中间匹配点线的文字，拉宽向量与存储器之间的间隔。按三角、星形和倒三角追踪原型对应关系，保持蓝色上下箭头各自所指的损失路径。"
+        }
+      }
+    },
+    {
+      "id": "31d7d7da6180",
+      "title": "GARLIC: Graph Attention-based Relational Learning of Multivariate Time Series in Intensive Care",
+      "authors": "Ruirui Wang, Yanke Li, Manuel Günther, Diego Paez-Granados",
+      "rank": "Poster",
+      "sha256": "01c407b927840245f0eba24460b9b19f6cdbf8bd9e0c45771b70e6ad0ccf08dc",
+      "sourcePdfSha256": "5b49d0656cb4d711bcd977daa52211655c22e4a58ca6ea966351e9c521b7851d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2608.10969",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/31d7d7da6180.png",
+      "paper": "https://arxiv.org/abs/2608.10969",
+      "conference": "https://iclr.cc/virtual/2026/poster/10011543",
+      "pdf": "https://arxiv.org/pdf/2608.10969#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Prediction Attention Self-Attention",
+      "content": {
+        "zh-CN": {
+          "heading": "时滞图消息与双向解释路径",
+          "analysis": "两道竖虚线分开潜在特征建模、时滞图消息传递和跨维序列注意力。彩色行追踪不同信号，黑箭头通往预测与重建，宽青箭头回指解释计算，红色标记各项损失。",
+          "draw": "左栏用有空缺的多色时间格表示不规则观测，插补后分行编码。中栏叠放时间窗口并连接信号关系图，右栏向上接注意力和循环单元，向右接重建解码，另用青色回箭头汇集解释。",
+          "revise": "加宽中栏小图区域，使多色节点间的双向箭头分得开。缩淡解释路径的渐变底，让图损失、分类损失和重建损失各自贴近对应模块，保持信号行颜色跨栏一致。"
+        }
+      }
+    },
+    {
+      "id": "46985f4c48b5",
+      "title": "Adaptive Memory Retention in Dynamic Graphs",
+      "authors": "Fabrizio De Castelli, Alessio Gravina, Moshe Eliasof, Carola-Bibiane Schönlieb, Davide Bacciu",
+      "rank": "Spotlight",
+      "sha256": "09fd093352b17a5828bb12daef4f0a14ee376038c1898cbcf20e98918ee59668",
+      "sourcePdfSha256": "d0f7872ab675c8533c519c3ad99e7896bfa87534753c401d89b1aa906bc3867c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/46985f4c48b5.png",
+      "paper": "https://proceedings.mlr.press/v306/de-castelli26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/60730",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "动态图脉冲更新与通道褪色",
+          "analysis": "左图沿时间排开图快照，米色脉冲算子上叠蓝色连续流模块，弯箭头跨时刻传递状态。中部展开两种计算，右图用彩色方块深浅变化表达各通道耗散。",
+          "draw": "以横轴时间、纵轴欧拉步数铺开连续两次图更新，每次从脉冲模块向上串联连续流。用虚线引到中间上下两幅算子详图，右侧在同一时间轴上对照前后两组通道色块。",
+          "revise": "将连续流与脉冲模块的引线分别接到对应详图边缘，拉开跨时刻弧线与步进虚线。右侧两组立体色块保持相同视角和通道次序，只保留原有明度差异。"
+        }
+      }
+    },
+    {
+      "id": "838999b99abc",
+      "title": "B'MOJO: Hybrid State Space Realizations of Foundation Models with Eidetic and Fading Memory",
+      "authors": "Luca Zancato, Arjun Seshadri, Yonatan Dukler, Aditya Golatkar, Yantao Shen, Benjamin Bowman, Matthew Trager, Alessandro Achille, Stefano Soatto",
+      "rank": "Poster",
+      "sha256": "a396188282eb689751eb8d8823a6bf033ca7c328738612a944537dd61ed8fd35",
+      "sourcePdfSha256": "476cb37412c4133f9ebeb82f076c1457dd47a30a0900d20d04bec0558d8992f8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.06324",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/838999b99abc.png",
+      "paper": "https://arxiv.org/abs/2407.06324",
+      "conference": "https://neurips.cc/virtual/2024/poster/95153",
+      "pdf": "https://arxiv.org/pdf/2407.06324#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Eidetic Memory Fading Memory Summary of the",
+      "content": {
+        "zh-CN": {
+          "heading": "双记忆汇入滑窗注意力",
+          "analysis": "左侧自下而上展示输入、状态空间模型和新息筛选如何提供两类记忆。右侧把历史选中的词元、远期摘要和近期词元排成一行，上方斜带与蓝叉展示访问位置。",
+          "draw": "用左右两幅说明混合记忆层。左图将蓝色保真记忆、粉色衰减记忆与当前输入装入虚线框，接橙色滑窗注意力。右图展开历史筛选与状态摘要，配斜带矩阵和远端叉号。",
+          "revise": "把右下三段词元说明各自居中换行，加宽粉色摘要块以容纳上下标。让矩阵内的远期蓝叉保持离散，勿与连续蓝色窗口带连成一片。"
+        }
+      }
+    }
+  ]
+}

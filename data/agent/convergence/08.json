@@ -1,0 +1,264 @@
+{
+  "purpose": "convergence",
+  "page": 8,
+  "pages": 14,
+  "next": "data/agent/convergence/09.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "671aacdc2857",
+      "title": "Egalitarian Gradient Descent: A Simple Approach to Accelerated Grokking",
+      "authors": "Ali Saheb Pasand, Elvis Dohmatob",
+      "rank": "Poster",
+      "sha256": "2e1e3e20d7f2ddfae733a7a7dbe2a357be8e939940efa5cc575392ba68e2f42e",
+      "sourcePdfSha256": "93ba53d71c34b5c4e0452640abc840659bc2d35b7bccd062f127d6b70e19d7c3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.04930",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/671aacdc2857.png",
+      "paper": "https://arxiv.org/abs/2510.04930",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006751",
+      "pdf": "https://arxiv.org/pdf/2510.04930#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Epoch",
+      "content": {
+        "zh-CN": {
+          "heading": "模加法训练与泛化跃迁间隔",
+          "analysis": "三栏按模数递增排列，用对数训练轮次容纳长时间平台。三种优化方法以颜色区分，虚线训练和实线测试的上升段之间的水平距离显示泛化延迟。",
+          "draw": "为三种模数的加法任务绘制共享准确率轴的小图。每种优化器配一组同色虚实曲线，横轴以十的幂标记轮次，保留低准确率平台和跃迁后贴近满分的区段。",
+          "revise": "在顶部颜色图例旁补上训练虚线与测试实线的短样例，降低对数轴次刻度密度。不要人为错开重合的满分平台，核实各色曲线陡升处的原始轮次。"
+        }
+      }
+    },
+    {
+      "id": "34c445418e81",
+      "title": "FairTune: Optimizing Parameter Efficient Fine Tuning for Fairness in Medical Image Analysis",
+      "authors": "Raman Dutt, Ondrej Bohdal, Sotirios A. Tsaftaris, Timothy Hospedales",
+      "rank": "Poster",
+      "sha256": "c1ccad30271c067da9cc009e9f5cf598d37b447aa5a84a2fb3bf0fde2b743877",
+      "sourcePdfSha256": "ca3bcfeb61dea7b4e11feadfa0e29a4a0ebcf5c870188f883f0d040f5f6d1cb4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.05055",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/34c445418e81.png",
+      "paper": "https://arxiv.org/abs/2310.05055",
+      "conference": "https://iclr.cc/virtual/2024/poster/19237",
+      "pdf": "https://arxiv.org/pdf/2310.05055#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Epoch Train AUC Train Best AUC",
+      "content": {
+        "zh-CN": {
+          "heading": "训练与验证中的群体曲线分化",
+          "analysis": "左侧三条训练曲线很快贴近上缘，右侧验证曲线随轮次分开。蓝色总体、橙色最佳组和绿色最差组贯穿两图，便于追踪验证后期的组间距离。",
+          "draw": "左右共用训练轮次及 AUC 范围，各绘总体与两个极端子群的表现。保持同一群体跨图同色，左边呈现训练平台，右边保留逐轮验证波动和回升段。",
+          "revise": "将训练、验证移至各图标题，三种群体合用底部图例。给重合的训练曲线加入稀疏错位点标，不挪动数据；右图绿色曲线低谷和反弹处保留折线原貌。"
+        }
+      }
+    },
+    {
+      "id": "c7a80fe1933d",
+      "title": "(Doubly) Exponential Lower Bounds for Follow the Regularized Leader in Potential Games",
+      "authors": "Ioannis Anagnostides, Ioannis Panageas, Nikolas Patris, Tuomas Sandholm",
+      "rank": "Spotlight",
+      "sha256": "28117143c2e0ef9893fba1420463cb3d403b5de2b0602c06bb140a0e685dabec",
+      "sourcePdfSha256": "3339dcfe4ad88bf932165dd464b2b89490e9665287e78e45e60ceb2c8b343df1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/c7a80fe1933d.png",
+      "paper": "https://proceedings.mlr.press/v306/anagnostides26b.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61971",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Iteration t Entropic Euclidean",
+      "content": {
+        "zh-CN": {
+          "heading": "纳什差距尖谷与势函数阶跃",
+          "analysis": "左图以对数纵轴表现纳什差距的短暂下探，右图在相同迭代位置画出势函数平台与跃升。四类正则项由颜色和虚实线共同编码，便于对齐跳变的先后。",
+          "draw": "将四种 FTRL 正则项的纳什差距和势函数并排绘制，横轴共享迭代步。差距用对数刻度，势函数用线性刻度，沿用相同线型标识以比较尖谷和台阶出现的位置。",
+          "revise": "适当加粗点线并调整虚线间距，让多条重合平台仍可分辨。保留左图绿色深谷和蓝色窄谷的原有宽度，右图的竖直跃迁与左图按同一时间刻度对齐。"
+        }
+      }
+    },
+    {
+      "id": "c3e0a3130bd5",
+      "title": "PiKE: Adaptive Data Mixing for Large-Scale Multi-Task Learning Under Low Gradient Conflicts",
+      "authors": "Zeman Li, Yuan Deng, Peilin Zhong, Meisam Razaviyayn, Vahab Mirrokni",
+      "rank": "Spotlight",
+      "sha256": "7635291bd46ab90bc68a1e146d850e4649d37c82e9a066758e811a1e2908fd5d",
+      "sourcePdfSha256": "f58780e5d0c492ada7a837644490bcf9eea8de7b06943198ca5f4db6813a4880",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.06244",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/c3e0a3130bd5.png",
+      "paper": "https://arxiv.org/abs/2502.06244",
+      "conference": "https://neurips.cc/virtual/2025/poster/115247",
+      "pdf": "https://arxiv.org/pdf/2502.06244#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "PiKE faster DoReMi",
+      "content": {
+        "zh-CN": {
+          "heading": "数据混合策略的步数与精度增益",
+          "analysis": "两幅曲线共用千步横轴，蓝线贯穿不同任务组合。左图横虚线标等精度所需步数，竖虚线标末端差异，右图单箭头指向多领域训练的最终蓝点。",
+          "draw": "分别为双语和六领域预训练画四条准确率折线，以蓝色突出自适应混合方法。左图在基线末值处画水平步数区间与竖直精度区间，右图在终点旁标相对提升。",
+          "revise": "右移左图外框，为末端竖括号和百分比留空；右图顶部加留白，防止箭头贴边。按面板保留绿色与紫色各自的基线名称，区分相对增幅与准确率百分点。"
+        }
+      }
+    },
+    {
+      "id": "9c3736bf9f50",
+      "title": "On the Optimization and Generalization of Two-layer Transformers with Sign Gradient Descent",
+      "authors": "Bingrui Li, Wei Huang, Andi Han, Zhanpeng Zhou, Taiji Suzuki, Jun Zhu, Jianfei Chen",
+      "rank": "Spotlight",
+      "sha256": "c137312a5d45b9315ddcb905c987aca68c1acde2eaeaec05c907ee446e309b4a",
+      "sourcePdfSha256": "5719d5d5bed5129f0792c070e04b3b12709d8ee4e9f8dac5ac093917d510a125",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.04870",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/9c3736bf9f50.png",
+      "paper": "https://arxiv.org/abs/2410.04870",
+      "conference": "https://iclr.cc/virtual/2025/poster/30719",
+      "pdf": "https://arxiv.org/pdf/2410.04870#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Steps",
+      "content": {
+        "zh-CN": {
+          "heading": "五窗追踪注意力分阶段演化",
+          "analysis": "五个窄窗从值向量、键噪声转到查询与键，再到两组软最大权重。竖虚线切分训练阶段，底部长图例用红绿线型区分符号和向量类型。",
+          "draw": "横排五幅训练轨迹，按相邻阶段各取时间窗，标出零基线和阶段界线。将查询与键的正负轨迹分别画成点划线与实线，末窗以橙棕线束表示权重变化。",
+          "revise": "加宽第四窗，错开左端密集的步数标签，保留各窗独立时间范围。底部公式图例按变量分列，逐项对应红绿实线和点划线，避免把阶段线混入图例。"
+        }
+      }
+    },
+    {
+      "id": "f242fab676fe",
+      "title": "FAPO: Flawed-Aware Policy Optimization for Efficient and Reliable Reasoning",
+      "authors": "Yuyang Ding, Chi Zhang, Juntao Li, Haibin Lin, Min Zhang",
+      "rank": "Poster",
+      "sha256": "befb5dfab8d5412c569c45ce602d849ad165062458dfc0febfe3a41c2baa90ce",
+      "sourcePdfSha256": "43570f6c06f0dc6ba9c076ce73cb3ba0dc2780a1d1eb9d4bfc3cbc811953b9a8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.22543",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/f242fab676fe.png",
+      "paper": "https://arxiv.org/abs/2510.22543",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007861",
+      "pdf": "https://arxiv.org/pdf/2510.22543#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Training Steps Baseline-7B FAPO-7B (Ours)",
+      "content": {
+        "zh-CN": {
+          "heading": "缺陷正例率与三项评测轨迹",
+          "analysis": "首图用两条起伏曲线呈现缺陷正例占比，后三图分别跟踪评测成绩。蓝紫圆点对应各自的参考水平，虚线间的上箭头读出分差，旁注平均词元数。",
+          "draw": "画四联训练步数折线图，浅蓝指基线，粗紫指新方法。把比例曲线放最左，后三幅在各自标记点画水平虚线并标注差距，用同色文字记录平均词元数。",
+          "revise": "给最右图的紫色标注和峰值留出间隙，缩短差值箭头两端与虚线的空隙。检查前两图和后两图的模型规模标签，保留各自的平均次数与横轴范围。"
+        }
+      }
+    },
+    {
+      "id": "1a229da3fda8",
+      "title": "Beyond Implicit Bias: The Insignificance of SGD Noise in Online Learning",
+      "authors": "Nikhil Vyas, Depen Morwani, Rosie Zhao, Gal Kaplun, Sham M. Kakade, Boaz Barak",
+      "rank": "Spotlight",
+      "sha256": "2e0b85cdb1ede0ca99ab6de25b906d54ec6c767295758b2d3e81a5b2e05beacd",
+      "sourcePdfSha256": "7ea648e0e1ff2f2ba372c059bfb308b3e8f9ad7fff634bcfd6c402a0ee7f1b04",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/1a229da3fda8.png",
+      "paper": "https://proceedings.mlr.press/v235/vyas24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34042",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "performance",
+      "content": {
+        "zh-CN": {
+          "heading": "离线与在线学习的噪声对照",
+          "analysis": "左右两图以相同颜色标出三种批量大小，离线用虚线、在线用实线。左图箭头落在红色平台，右图指向蓝色下沿，突出两种学习方式下的排序变化。",
+          "draw": "并排绘制离线早停损失和在线损失，共用训练步数刻度与纵轴数值范围。以蓝紫红映射低中高噪声，在两侧各用一条细箭头指明后期最低的曲线。",
+          "revise": "调淡底色与网格，拉开右侧蓝紫线的明度差。把右图注释向下移以缩短引线，检查箭头仍落在蓝线上，左侧保留早停平台及红线穿越位置。"
+        }
+      }
+    },
+    {
+      "id": "377afdf863fc",
+      "title": "By Tying Embeddings You Are Assuming the Distributional Hypothesis",
+      "authors": "Francesco Bertolotti, Walter Cazzola",
+      "rank": "Spotlight",
+      "sha256": "bafabc2794e290b58477bbc70088b77aabd91d8732ada4e6289119c37b3953c1",
+      "sourcePdfSha256": "98f9731a1b533d334a049e170826e18686c282573ea833df56523cc4d06b212d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/377afdf863fc.png",
+      "paper": "https://proceedings.mlr.press/v235/bertolotti24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/32648",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "step embedding pairs",
+      "content": {
+        "zh-CN": {
+          "heading": "权重共享前后的嵌入距离",
+          "analysis": "从上到下分别画未共享的输入嵌入、输出嵌入和共享嵌入。分布假设成立时，红线在三图中均趋近零。假设不成立时，紫线只在首图趋近零。",
+          "draw": "纵向排列三幅训练曲线，依次标出未共享输入、未共享输出和共享权重。横轴为步数，纵轴为欧氏距离，用紫红两色区分分布假设是否成立，叠加同色置信带。",
+          "revise": "将前两幅的长图注提前换行，给末词留足右边距。统一三幅训练步数的刻度位置，图例中写明紫红两组的含义，保留后两幅紫线平台的高度差。"
+        }
+      }
+    }
+  ]
+}

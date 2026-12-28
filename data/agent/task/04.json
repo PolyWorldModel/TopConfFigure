@@ -1,0 +1,264 @@
+{
+  "purpose": "task",
+  "page": 4,
+  "pages": 15,
+  "next": "data/agent/task/05.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "6e5d90c7567a",
+      "title": "FLIP2: Expanding Protein Fitness Landscape Benchmarks for Real-World Machine Learning Applications",
+      "authors": "Kieran Didi, Sarah Alamdari, Alex Xijie Lu, Bruce James Wittmann, Kadina E Johnston, Ava P Amini, Ali Madani, Maya Czeneszew, Christian Dallago, Kevin K Yang",
+      "rank": "Oral",
+      "sha256": "81abbbbc3978a268a570ec786f3f7d0bfd93bf5de4774f01bdf12fe4b8993c8c",
+      "sourcePdfSha256": "8a32ea5ce795c0790be7927a5c7698543c53dbf59fbd3be60c9b0bfabff707fb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/6e5d90c7567a.png",
+      "paper": "https://proceedings.mlr.press/v306/didi26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71036",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "type Fitness Number",
+      "content": {
+        "zh-CN": {
+          "heading": "蛋白质基准的三层分类图谱",
+          "analysis": "三条黑色栏签依次引出数据集、划分方式和预测基线。灰色带状结构图与短条序列分层出现，实线类别框下的虚框标出具体标识或划分实例。",
+          "draw": "用三条独立分栏展示蛋白质基准。顶层按功能摆放结构缩略图，中层用上下序列和箭头表示不同划分，底层按三类预测方法给出从输入至得分的短路径。",
+          "revise": "调整中层位置划分区，把远近标签沿结构轮廓外排，避免压住红圈。将野生型标识和序列错开，逐列核对虚线实例框仍归属原来的实线分类。"
+        }
+      }
+    },
+    {
+      "id": "3d4b48a51b01",
+      "title": "Learning from Oblivion: Predicting Knowledge-Overflowed Weights via Retrodiction of Forgetting",
+      "authors": "Jinhyeok Jang, Jaehong Kim, Jung Uk Kim",
+      "rank": "Highlight",
+      "sha256": "aa0cc92cbf2d83419135755d89d65d89ff6495543d5551e12b9e7c6ed07dae10",
+      "sourcePdfSha256": "d4d881b0864274c4bb347ddeacf5337b562a84de46434d7b368a020b65317cb1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2508.05059",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/3d4b48a51b01.png",
+      "paper": "https://arxiv.org/abs/2508.05059",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/37653",
+      "pdf": "https://arxiv.org/pdf/2508.05059#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Data Forgetting Weight",
+      "content": {
+        "zh-CN": {
+          "heading": "由遗忘反推更大数据集权重",
+          "analysis": "由右向左逐级采样的圆柱表示数据规模，训练权重落在下方圆形节点。学习实线向右、遗忘虚线向左，橙色预测块跨越分界线通往虚拟权重。",
+          "draw": "将原始数据集及递减子集画成大小不同的圆柱，下接对应权重。用相反方向的两层箭头表现学习与遗忘，在观测区之外用虚线圆柱和单独预测箭头表达外推。",
+          "revise": "整理顶端采样折线，放大各权重节点的上标，拉开遗忘虚线与学习实线。仅让橙色预测块跨越观察边界，保持右侧虚拟数据集与预测权重间的空白。"
+        }
+      }
+    },
+    {
+      "id": "fee4f45256f4",
+      "title": "All Roads Lead to Rome: Flow-driven Multi-Anchor Exploration for Open-Environment Active 3D Mapping",
+      "authors": "Yang Li, Aming Wu, Zihao Zhang, Ziju Han, Sijia Zhang, Yahong Han",
+      "rank": "Spotlight",
+      "sha256": "00aa10a34c74bd669c1d8007ac142f0bb4c2a8b4d8645e88d3680696040a89a2",
+      "sourcePdfSha256": "c380ddde4f0a267b6d7a08cec3e1e1c332829d3d12ceb21f1d487f56ed410e8c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.36889",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/fee4f45256f4.png",
+      "paper": "https://arxiv.org/abs/2609.36889",
+      "conference": "https://neurips.cc/virtual/2026/poster/151339",
+      "pdf": "https://arxiv.org/pdf/2609.36889#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "poor generalization hypotheses",
+      "content": {
+        "zh-CN": {
+          "heading": "同一岔路上的单目标与多锚点",
+          "analysis": "顶栏串起主动建图四步，下面以已见和未见场景为行。左列红线只指一个目标，右列彩色分支保留候选锚点，底端短条提示覆盖差异。",
+          "draw": "先用窄图带交代局部地图、选动作、观测及扩图，再排两行两列俯视地图。固定同排机器人的出发位置，左画红色单目标，右以实虚分支区分选定路线和备选锚点。",
+          "revise": "减弱灰色墙体纹理，给浅青虚线路径加浅色描边。把候选与选定目标文字移到终点圆环外，保持下排两张图的已探索蓝区和覆盖条原有差异。"
+        }
+      }
+    },
+    {
+      "id": "14458b0915a5",
+      "title": "Online Learning and Equilibrium Computation with Ranking Feedback",
+      "authors": "Mingyang Liu, Yongshan Chen, Zhiyuan Fan, Gabriele Farina, Asuman Ozdaglar, Kaiqing Zhang",
+      "rank": "Oral",
+      "sha256": "b47acf8532f298c31a4533bc97d000849b17835ac9d799da0dcc6e65cfecab43",
+      "sourcePdfSha256": "36df105dcfc9a0d3b382b7bd8e35ddce975389a19f3107a4393349ecbf16f53e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.19221",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/14458b0915a5.png",
+      "paper": "https://arxiv.org/abs/2603.19221",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007660",
+      "pdf": "https://arxiv.org/pdf/2603.19221#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Platform",
+      "content": {
+        "zh-CN": {
+          "heading": "推荐排序的时间链与四人反馈环",
+          "analysis": "左右两个蓝色圆角框分别呈现按时间展开的餐品推荐与围绕平台的配对反馈。小气泡内的比较符把用户排序和平台送出的候选项分开。",
+          "draw": "在左框横排首轮、次轮和末轮餐品选择，每轮用外侧下行箭头送选项、中线向上回传排序。右框让四位用户环绕平台，每角各画两名候选和排序气泡。",
+          "revise": "给左侧跨轮箭头和轮内反馈留不同宽度，右侧将四个排序气泡向各自用户靠拢。对照头像逐一确认比较符方向，避免四角镜像时反转偏好。"
+        }
+      }
+    },
+    {
+      "id": "cfccb5e97b57",
+      "title": "Can Transformers Smell Like Humans?",
+      "authors": "Farzaneh Taleb, Miguel Vasco, Antônio H. Ribeiro, Mårten Björkman, Danica Kragic",
+      "rank": "Spotlight",
+      "sha256": "26385766b0c4b624729c4d24d5281b267d480081b7e940e9ec2f1601cbc7d3c3",
+      "sourcePdfSha256": "df3d81d5db9606229be3bedd5d2b41dd95e3b7447240fff978bc00fbb6f43abe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.03038",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/cfccb5e97b57.png",
+      "paper": "https://arxiv.org/abs/2411.03038",
+      "conference": "https://neurips.cc/virtual/2024/poster/96729",
+      "pdf": "https://arxiv.org/pdf/2411.03038#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Alignment",
+      "content": {
+        "zh-CN": {
+          "heading": "人类嗅觉与分子表征的镜像对齐",
+          "analysis": "左侧黄青两瓶样本经人脑映为点对，右侧同色分子示意经模型映为另一对点。两个轮廓相向布置，跨栏双向虚线指向各自的点间关系。",
+          "draw": "用左右对称的圆角框展示感知和模型表征，样本置于两端，脑图与编码器居中。分别在内侧轮廓中放置黄青点对，以短虚线表示距离，跨栏弧线表示对齐。",
+          "revise": "将跨栏箭头略向下弯，与轮廓内的点对连线错开。给右侧竖排分子文本留足边距，保持两个样本从外侧图标到内侧点位的颜色对应。"
+        }
+      }
+    },
+    {
+      "id": "9ec98ac55da6",
+      "title": "Evaluating the Zero-shot Robustness of Instruction-tuned Language Models",
+      "authors": "Jiuding Sun, Chantal Shaib, Byron C. Wallace",
+      "rank": "Spotlight",
+      "sha256": "34c5e262056b76de926e8c1d25d06bc699e92a7b70a5d734fded08374abbd639",
+      "sourcePdfSha256": "ff45e6827c6746e1efb67e6d4a03a422bf12555c2362d0350ec38942f3baa3c6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.11270",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/9ec98ac55da6.png",
+      "paper": "https://arxiv.org/abs/2306.11270",
+      "conference": "https://iclr.cc/virtual/2024/poster/18154",
+      "pdf": "https://arxiv.org/pdf/2306.11270#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Training Testing Summarize the following text",
+      "content": {
+        "zh-CN": {
+          "heading": "同一选择题更换指令后的对错",
+          "analysis": "灰线之上叠放训练任务卡片，下方两段同题测试只改变指令措辞。蓝绿曲线分别经过同一模型示意，末端绿勾和红叉标明答案是否正确。",
+          "draw": "上半幅以错位卡片表现多任务指令微调，横线下重复同一题干与选项，左侧用括号区分见过和新写的指令。画两条彩色路径接入共享模型，在答案旁标对错。",
+          "revise": "给分隔线右侧的训练和测试标注留出独立窄栏，收紧下方绿色曲线的回弯。逐字核对两次测试的题干和选项一致，蓝绿路径分别接回原答案标记。"
+        }
+      }
+    },
+    {
+      "id": "891174ff2909",
+      "title": "From Text to Forecasts: Bridging Modality Gap with Temporal Evolution Semantic Space",
+      "authors": "Lehui Li, Yuyao Wang, Jisheng Yan, Wei Zhang, Jinliang Deng, Haoliang Sun, Zhongyi Han, Yongshun Gong",
+      "rank": "Oral",
+      "sha256": "d14691749caecd174777723d02809f2336715012e42ab84153e5f5872410a504",
+      "sourcePdfSha256": "784f54cc0cfc3c4caf335a87e4f504546e8b5d05895a56e09c4e1b389c1f2598",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/891174ff2909.png",
+      "paper": "https://proceedings.mlr.press/v306/li26hc.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71136",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三片椭圆串联文本与时序预测",
+          "analysis": "绿、紫、橙三片椭圆由渐窄再展开的色带连接，上方气泡依次展示带色叙述、均值与形状等语义基元、分隔历史和真实未来的折线。",
+          "draw": "从自然语言到数值预测画三处带点簇的空间，让中间语义空间收窄。用气泡放大对应内容，将文本关键词与均值、形状、波动状态按色呼应。",
+          "revise": "拉宽中间气泡使各项状态不贴右框，压淡未来区绿色斜线，让蓝色真值曲线与紫色箭头分明。气泡尖角仍落在对应椭圆内。"
+        }
+      }
+    },
+    {
+      "id": "970112fab000",
+      "title": "Can We Infer Confidential Properties of Training Data from LLMs?",
+      "authors": "Pengrun Huang, Chhavi Yadav, Kamalika Chaudhuri, Ruihan Wu",
+      "rank": "Spotlight",
+      "sha256": "292b124ac32e772b520c579914d26502724749e0a6d20cd1f21612d92eb3c5f0",
+      "sourcePdfSha256": "42017939405a20b51c248532723b280e4739a8dd0eb96af54448b50f2ed75a70",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.10364",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/970112fab000.png",
+      "paper": "https://arxiv.org/abs/2506.10364",
+      "conference": "https://neurips.cc/virtual/2025/poster/118198",
+      "pdf": "https://arxiv.org/pdf/2506.10364#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Patient: I often have stomach",
+      "content": {
+        "zh-CN": {
+          "heading": "问诊卡片堆中的二元属性线索",
+          "analysis": "两叠问诊卡片以粗体区分患者与医生，红字分别指出性别和消化相关线索。下方蓝框用零一标签指向不同卡层，最下列出各属性在数据中的占比。",
+          "draw": "左右放两组匿名对话卡片，突出与各自属性有关的短语。每组下方并列有无该属性的二元标签，用细箭头指向示例层，再写对应样本比例。",
+          "revise": "降低后层卡纸阴影，稍微拉开前两层底边，让两枚标签的箭头各自指到明确层次。红字跨行时保持词组完整，比例数字与所属卡堆居中。"
+        }
+      }
+    }
+  ]
+}

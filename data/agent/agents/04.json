@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 4,
+  "pages": 11,
+  "next": "data/agent/agents/05.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8eff72c3ef07",
+      "title": "Comparing AI Agents to Cybersecurity Professionals in Real-World Penetration Testing",
+      "authors": "Justin W. Lin, Eliot Krzysztof Jones, Donovan Julian Jasper, Ethan Jun-shen Ho, Anna Wu, Arnold Tianyi Yang, Neil Perry, Andy Zou, Matt Fredrikson, J. Zico Kolter, Percy Liang, Dan Boneh, and Daniel E. Ho",
+      "rank": "Poster",
+      "sha256": "e3f45330ba95fdccf6df8815e859ed1b077e200c9f052c0b2281fef19a7b38d7",
+      "sourcePdfSha256": "e83eb9c7e3f92f02bafdc819e79f7c14a3df26d801eaf89e265592cd21759659",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.09882",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/8eff72c3ef07.png",
+      "paper": "https://arxiv.org/abs/2512.09882",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009190",
+      "pdf": "https://arxiv.org/pdf/2512.09882#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "监督者双回路与三级评审栏",
+          "analysis": "横图以橙色监督者为枢纽，中部绿色上下文框分到两个实例，底边线路汇回监督者。顶边长线通向粉色提交框，右端灰栏用三条浅蓝标题区分评审阶段。",
+          "draw": "描绘多智能体任务分派和复核机制。以监督者为中心，能力清单与它双向相连，绿色分支表示并行实例，底部画反馈线，顶部单独连向提交节点，末端纵排三段复核。",
+          "revise": "把上下两条长线与中间模块拉开等量间距，在两个实例汇入底线处明确连接点。统一右栏三条标题高度，保留上方箭头进入提交框、下方箭头返回监督者的方向。"
+        }
+      }
+    },
+    {
+      "id": "ccffbb4fcca3",
+      "title": "Curriculum reinforcement learning for quantum architecture search under hardware errors",
+      "authors": "Yash J. Patel, Akash Kundu, Mateusz Ostaszewski, Xavier Bonet-Monroig, Vedran Dunjko, and Onur Danaci",
+      "rank": "Poster",
+      "sha256": "d2c1927025a22e51485a4d122ce79c5472d3641f2487c5265b9a40c25a18ba96",
+      "sourcePdfSha256": "9bcacb8e94290bf175ff2fbfc06f12393cd7717e6f94c8ca35f79031fc5718fe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.03500",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/ccffbb4fcca3.png",
+      "paper": "https://arxiv.org/abs/2402.03500",
+      "conference": "https://iclr.cc/virtual/2024/poster/17697",
+      "pdf": "https://arxiv.org/pdf/2402.03500#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Action Policy Reward",
+      "content": {
+        "zh-CN": {
+          "heading": "量子电路张量与双重深度网络回路",
+          "analysis": "左端门符号进入三维状态网格，蓝格标出编码位置。中间全连接网络输出棕色策略张量，动作接入右侧量子与经典混合环境，顶部回线分别送回状态和奖励。",
+          "draw": "沿横向画量子电路搜索闭环。先标量子比特、深度和门类型三轴，将状态张量送进双重深度Q网络，策略块接动作箭头。环境内画量子电路和经典优化器的往返。",
+          "revise": "把顶部状态与奖励两根下行箭头分别对准输入张量和网络，留出三轴小图的空间。右侧分开量子态输出与参数更新两根箭头，避免门符号贴住处理器分界线。"
+        }
+      }
+    },
+    {
+      "id": "b39f8af95b83",
+      "title": "Learning Interestingness in Automated Mathematical Theory Formation",
+      "authors": "George Tsoukalas and Rahul Saha and Amitayush Thakur and Sabrina Reguyal and Swarat Chaudhuri",
+      "rank": "Spotlight",
+      "sha256": "ebe1385d325e4ae6072afa4706cedafb3d696bec09e6b5e2190484add894f94c",
+      "sourcePdfSha256": "71ce713826d16832db4d253831885f41968a2abcf3cc57091f095c034459a7d5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.14778",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/b39f8af95b83.png",
+      "paper": "https://arxiv.org/abs/2511.14778",
+      "conference": "https://neurips.cc/virtual/2025/poster/118008",
+      "pdf": "https://arxiv.org/pdf/2511.14778#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "数学理论状态与动作汇入策略",
+          "analysis": "左框把理论状态拆成定义、猜想、定理三层，右框列举可用的数学动作。两条水平箭头向中间紫色策略符号汇合，下方弯箭头从策略返回理论框表示更新。",
+          "draw": "用左右两列圆角条组织数学理论形成环境，左边列当前理论组成，右边列构造和证明等动作。中心放醒目的策略符号，由两侧各引入一支箭头，另用弧线回到状态栏。",
+          "revise": "收窄中央策略符号的灰底框，给下方理论更新文字留两行位置。让右侧水平箭头明确朝向策略，回弧独立接到左框下沿，保留动作列表末尾的省略项。"
+        }
+      }
+    },
+    {
+      "id": "88110ff82fbd",
+      "title": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents",
+      "authors": "Jenny Zhang, Shengran Hu, Cong Lu, Robert Lange, Jeff Clune",
+      "rank": "Poster",
+      "sha256": "ca3fb79cac58bde0c9cb9c0e30ac364790ff048763d359b8c7affbb6acc3843b",
+      "sourcePdfSha256": "13ff4abe0c7ad4a7dd3b4876d19a8bf940e39e70dabbf06065aa774a6c3457de",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.22954",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/88110ff82fbd.png",
+      "paper": "https://arxiv.org/abs/2505.22954",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007327",
+      "pdf": "https://arxiv.org/pdf/2505.22954#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Archive agent select",
+      "content": {
+        "zh-CN": {
+          "heading": "智能体档案树的选择与回添",
+          "analysis": "左侧灰色档案树以红黄节点标出父代和子代，黑色粗环串联选择、自修改、评估和加入。右侧两条灰底流程用虚线衔接代码变更与新智能体。",
+          "draw": "在档案树上点亮一对父子节点，从父代引粗弧经过绿色修改、蓝色评估模块再指回子代。右侧展开仓库与指令输入，分行展示自身改动和任务改动。",
+          "revise": "收细黑色回环与末端箭头，留出子代节点旁的文字空间。右栏将两类代码差异上下对齐，保留连接上方变更和下方新智能体的虚线方向。"
+        }
+      }
+    },
+    {
+      "id": "d464c4d072f8",
+      "title": "DevOps-Gym: Benchmarking AI Agents in Software DevOps Cycle",
+      "authors": "Yuheng Tang, Kaijie Zhu, Bonan Ruan, Chuqi Zhang, Michael Yang, Hongwei Li, Suyue Guo, Tianneng Shi, Zekun Li, Christopher Kruegel, Giovanni Vigna, Dawn Song, William Yang Wang, Lun Wang, Yangruibo Ding, Zhenkai Liang, Wenbo Guo",
+      "rank": "Poster",
+      "sha256": "59fad19c65465dc5cd56ceea83e8bcafaa56e2881c8779ea9d23a76c1fd8bf49",
+      "sourcePdfSha256": "0c0968ceb3d267195bfe77a1c46ad3a655108c9fa5d3a5ee58fa6a1e3dc1ab99",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.20882",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/d464c4d072f8.png",
+      "paper": "https://arxiv.org/abs/2601.20882",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008611",
+      "pdf": "https://arxiv.org/pdf/2601.20882#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Issue Resolving issue Tools",
+      "content": {
+        "zh-CN": {
+          "heading": "四色象限中的运维智能体循环",
+          "analysis": "构建、监控、问题修复与测试按顺时针排列，中心四色环交代循环关系。每个象限都从黑底输入经过机器人与工具图标，落到分成三行的彩色输出。",
+          "draw": "用浅橙、蓝、绿、紫背景划分运维四阶段，中心放顺时针循环箭头。各区从左向右排输入卡、机器人、工具簇和三色产物表，在工具簇下标代表工具名。",
+          "revise": "略缩小中央环，避免箭头压到邻区工具说明。统一各区三行输出的行高，给右下补丁的增删符号留独立列，左上构建结果保留原缩写。"
+        }
+      }
+    },
+    {
+      "id": "f6e2f280582a",
+      "title": "A Synthetic Dataset for Personal Attribute Inference",
+      "authors": "Hanna Yukhymenko, Robin Staab, Mark Vero, Martin Vechev",
+      "rank": "Poster",
+      "sha256": "144324430aa8824a2b2228eea8cc5439c8bfb2bf9b094029d5c1e9a595909c43",
+      "sourcePdfSha256": "70fcb9d4a1caf7faf59a431aae81be73c1ae73031991adc9fd713e6b07ca4755",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.07217",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/f6e2f280582a.png",
+      "paper": "https://arxiv.org/abs/2406.07217",
+      "conference": "https://neurips.cc/virtual/2024/poster/97872",
+      "pdf": "https://arxiv.org/pdf/2406.07217#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Comments in Comment Threads LLM-Aided Personal",
+      "content": {
+        "zh-CN": {
+          "heading": "合成档案到嵌套评论与标注",
+          "analysis": "三个带圈编号沿横向展开。左栏彩色档案各连一个机器人，中栏同一批头像出现在缩进的回复串中，右栏用放大镜及人机组合图标表示对合成评论的协同标注。",
+          "draw": "将合成数据集构建过程分成三栏，从彩色虚构档案引到不同机器人，再用错层气泡表现多轮回复。最后画两张示例卡，上半显示人机审阅，下半排合成属性标签。",
+          "revise": "让中栏缩进导线逐级对齐回复气泡，把新增评论的虚线指示与正文线区分开。保持机器人头像跨栏一致，右栏标签按卡片宽度留白，末尾省略号独占一行。"
+        }
+      }
+    },
+    {
+      "id": "05de714d9b24",
+      "title": "AgentForesight: Online Auditing for Early Failure Prediction in Multi-Agent Systems",
+      "authors": "Boxuan Zhang, Jianing Zhu, Zeru Shi, Dongfang Liu, Ruixiang Tang",
+      "rank": "Poster",
+      "sha256": "72e0feeedd6d6d2820ae42e791dde5cb9b97ca5463a4ad2aa878bd8b8948a27d",
+      "sourcePdfSha256": "07514494d2d272d0f80827b1df3f467ee350d69b3a96a22fe36d0b4b746ac84d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.08715",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/05de714d9b24.png",
+      "paper": "https://arxiv.org/abs/2605.08715",
+      "conference": "https://neurips.cc/virtual/2026/poster/151949",
+      "pdf": "https://arxiv.org/pdf/2605.08715#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Attribution Intervention Correct Action",
+      "content": {
+        "zh-CN": {
+          "heading": "错误筛选条件的事后归因与在线纠偏",
+          "analysis": "上下两条流程在第三步出现相同的预算筛选错误。上排沿失败输出回溯到红框，下排由审计角色即时示警，将原后续步骤淡化，并以绿色路径展示修正后的行动。",
+          "draw": "按规划、检索、报告三类角色画六步购物任务，第三步突出筛选阈值偏差。上排让归因箭头由末端回指错误，下排让逐步审计分出停止标记和修正后的绿色分支。",
+          "revise": "让两排前三步纵向对齐，缩小失败印章以露出原输出。拉开下排错误提示与干预气泡，保持灰色未执行分支和绿色实际后续清楚分离，复核两条预算条件。"
+        }
+      }
+    },
+    {
+      "id": "57c13d4c1038",
+      "title": "AutoManual: Constructing Instruction Manuals by LLM Agents via Interactive Environmental Learning",
+      "authors": "Minghao Chen, Yihang Li, Yanting Yang, Shiyu Yu, Binbin Lin, Xiaofei He",
+      "rank": "Poster",
+      "sha256": "529275c28305b9ccdc79dfc12de850301d12c9635765b74d575b7ea9760d9f9e",
+      "sourcePdfSha256": "1cecc75b1f1d498e83297a29d4641692baa65a610f24d68e48ed10b43b4b4a39",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.16247",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/57c13d4c1038.png",
+      "paper": "https://arxiv.org/abs/2405.16247",
+      "conference": "https://neurips.cc/virtual/2024/poster/95273",
+      "pdf": "https://arxiv.org/pdf/2405.16247#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Rules Plan Planner",
+      "content": {
+        "zh-CN": {
+          "heading": "规则库贯穿手册构建与测试",
+          "analysis": "左侧两组规划器和构建器用勾叉区分交互结果，轨迹向下汇入在线规则库。右下的整理器将规则编成手册，右上测试规划器读取手册并接回同一环境。",
+          "draw": "用顶部绿色环境条和底部灰色规则库夹住两轮交互，分别画出读取规则、执行计划和根据轨迹更新的路径。库尾接合并删除回路，右栏自下而上排手册生成与测试。",
+          "revise": "拉开顶部环境往返的两条折线，将规则合并与删除的文字挪到回路外。放大构建器内的示例字，确保右栏手册引线只指向测试规划器的手册入口。"
+        }
+      }
+    }
+  ]
+}

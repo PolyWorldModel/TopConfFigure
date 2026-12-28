@@ -1,0 +1,264 @@
+{
+  "purpose": "convergence",
+  "page": 11,
+  "pages": 14,
+  "next": "data/agent/convergence/12.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "d5f143eb5b4c",
+      "title": "Not All Wrong is Bad: Using Adversarial Examples for Unlearning",
+      "authors": "Ali Ebrahimpour-Boroojeny, Hari Sundaram, Varun Chandrasekaran",
+      "rank": "Spotlight",
+      "sha256": "5ef62f327b0d473deaeb16429e6d6866cb6b250d70fcdfb19d14dfb5621dc893",
+      "sourcePdfSha256": "95f9aa8dae917ac82ec1a58e32d3d9c7b7c3099868fbb2e3a7ccaae97f866c2d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/d5f143eb5b4c.png",
+      "paper": "https://proceedings.mlr.press/v267/ebrahimpour-boroojeny25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46097",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三组微调下的准确率分流",
+          "analysis": "三幅折线图沿轮次横排，六种微调方式从同一高点出发。蓝实线和橙虚线停在上方，红点划线在不同面板落到截然不同的高度。",
+          "draw": "横向铺开三种微调数据组合，按真实轮次连接六组测试准确率。为相近轨迹搭配不同虚线节奏，把共用图例放到最右侧，保留开头的急跌。",
+          "revise": "加宽右侧图例留白，给紫、棕两条点线配不同形状的稀疏标记，特别检查第三幅近零处的红紫重合段，别为分开曲线改动数值。"
+        }
+      }
+    },
+    {
+      "id": "5fc68a00ba70",
+      "title": "Physics of Language Models: Part 3.1, Knowledge Storage and Extraction",
+      "authors": "Zeyuan Allen-Zhu, Yuanzhi Li",
+      "rank": "Spotlight",
+      "sha256": "52b3cea40f99609b39bc47baa0b9aecf58759b9c8908f90961636146f026d7d2",
+      "sourcePdfSha256": "f4489c3a6fd6144c1d5d4961280ce40179401436891bded4cc7406ceb07761c6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/5fc68a00ba70.png",
+      "paper": "https://proceedings.mlr.press/v235/allen-zhu24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34955",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "baseline bioS single bioR single",
+      "content": {
+        "zh-CN": {
+          "heading": "属性热表与两组训练曲线",
+          "analysis": "左边三行热表以空列分隔平均分与各属性得分，右边两幅训练图用蓝红区分分布内外，虚实线区分任务，黑线单列分布外生成准确率。",
+          "draw": "左下排带数值的属性准确率热表，将均值与属性列分隔。右侧并列两套数据的训练历程，共用准确率范围，分别按各自轮次绘出四条首词曲线和黑色生成曲线。",
+          "revise": "抬高左侧热表并错开倾斜属性名，调整深浅底色上的数字反差。两幅曲线共用一套外置图例，注意各自横轴终点不同，别把后期蓝线重叠画成一条。"
+        }
+      }
+    },
+    {
+      "id": "e9b5ae7f8415",
+      "title": "Dataset Distillation via Knowledge Distillation: Towards Efficient Self-Supervised Pre-training of Deep Networks",
+      "authors": "Siddharth Joshi, Jiayi Ni and Baharan Mirzasoleiman",
+      "rank": "Poster",
+      "sha256": "1f38cca06bfaee5eff38c8aaccf917e267318beb6194c24c3432904389e47c82",
+      "sourcePdfSha256": "9f63b61e0c1d6bb13c94f4f10456bf69ec9a1861573ccc4dd6ed04caf17f7d62",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.02116",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/e9b5ae7f8415.png",
+      "paper": "https://arxiv.org/abs/2410.02116",
+      "conference": "https://iclr.cc/virtual/2025/poster/29070",
+      "pdf": "https://arxiv.org/pdf/2410.02116#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Iterations Matching Trajectories) v/s Distillation Iterations",
+      "content": {
+        "zh-CN": {
+          "heading": "轨迹方差与蒸馏过程三联图",
+          "analysis": "左图以带圆点的折线描出终点权重方差随轨迹长度的变化，中图和右图改按蒸馏迭代绘制损失与合成图像变化。三种训练配置始终沿用蓝、橙、绿配色。",
+          "draw": "以三联图比较监督、自监督和增大批次的自监督配置。左图采用整点轨迹长度与小数方差，后两图对齐蒸馏轮次，分别保留损失波动与像素平均变化的尺度。",
+          "revise": "将三处图例合并到面板之外，移除覆盖中图橙线尾段的半透明框。给左轴小数预留宽度，保持中图绿色高频波动和右图近零蓝线可辨。"
+        }
+      }
+    },
+    {
+      "id": "6bff646699be",
+      "title": "Efficiently Training Time-to-First-Spike Spiking Neural Networks from Scratch",
+      "authors": "Kaiwei Che, Zhengyu Ma, Yifan Huang, Peng Xue, Li Yuan, Wei Fang, Yonghong Tian",
+      "rank": "Spotlight",
+      "sha256": "9a05a6a582ef63caf589194bd3d09ccc74521a970207f92893e35f618125255b",
+      "sourcePdfSha256": "7121abc38296f88d1bd8e96f09e69d5959ae2f624cff001b9ba3c564d419c434",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/6bff646699be.png",
+      "paper": "https://proceedings.mlr.press/v306/che26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/66489",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Kaiming init ETTFS-init Post-synaptic current",
+      "content": {
+        "zh-CN": {
+          "heading": "逐层电流山脊图与训练表现",
+          "analysis": "上排蓝色和暖色山脊图按层排列突触后电流分布，逐行标均值和方差。下排左图追踪准确率随轮次变化，右图按数据集比较不同方案的平均推理时间步。",
+          "draw": "用四格组织初始化实验，上排共享电流横轴，分冷暖色逐层叠画分布并注统计量。下排分别画三条训练曲线和四组推理步数柱，为两个实验单独设图例。",
+          "revise": "将暖色分布上的统计量移到等宽右栏，避免压住长尾。扩大右下数据集标签间隔，保持两列山脊的层号对齐，训练曲线和推理柱图的方案名分别核对。"
+        }
+      }
+    },
+    {
+      "id": "b014f22a48e9",
+      "title": "Sophia: A Scalable Stochastic Second-order Optimizer for Language Model Pre-training",
+      "authors": "Hong Liu, Zhiyuan Li, David Hall, Percy Liang, Tengyu Ma",
+      "rank": "Poster",
+      "sha256": "6e709d2d3d5d7379b8ef14b0816d1f4af8a1d6899631ce0f7ddf6081c69adcb9",
+      "sourcePdfSha256": "176e26b9c32bfcc36b1db9affba822d2389ee7f83d4dbea2cf2c5bfe44ca72fd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.14342",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/b014f22a48e9.png",
+      "paper": "https://arxiv.org/abs/2305.14342",
+      "conference": "https://iclr.cc/virtual/2024/poster/19488",
+      "pdf": "https://arxiv.org/pdf/2305.14342#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "AdamW Number of Steps Compute / exaFLOPs",
+      "content": {
+        "zh-CN": {
+          "heading": "等损失箭头连接训练与规模曲线",
+          "analysis": "前三格以黑、绿、蓝曲线比较验证损失随计算量或训练步数的变化，灰色水平箭头跨接等损失位置。右下转为模型规模折线，箭头改为指向更大参数量。",
+          "draw": "将三个模型的训练损失与一张规模关系图组成四格。计算量、训练步数及模型参数分别标单位，以统一方法配色，在同一损失水平画横箭头比较所需资源。",
+          "revise": "加大右上图过小的步数刻度，把加速文字移离底部横轴。保留左下仅有的两条曲线，区分训练图向左与规模图向右的箭头，防止等损失比较方向颠倒。"
+        }
+      }
+    },
+    {
+      "id": "78370065a2d8",
+      "title": "Refined Coreset Selection: Towards Minimal Coreset Size under Model Performance Constraints",
+      "authors": "Xiaobo Xia, Jiale Liu, Shaokun Zhang, Qingyun Wu, Hongxin Wei, Tongliang Liu",
+      "rank": "Spotlight",
+      "sha256": "18477cfd02a4953cfaa089f1e9e1bcba94c62c81701855ab5d1c5df296104df4",
+      "sourcePdfSha256": "52e046a2a966d97efdba88ab518e30b197c1363c8c60140bd2d2fa54c31f7793",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/78370065a2d8.png",
+      "paper": "https://proceedings.mlr.press/v235/xia24b.html",
+      "conference": "https://icml.cc/virtual/2024/poster/32663",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Iterations of the outer loop",
+      "content": {
+        "zh-CN": {
+          "heading": "四种核心集规模的双目标轨迹",
+          "analysis": "四宫格按列区分两个目标，按行比较两种优化设置。四种点形颜色对应预设规模，右列上排曲线分层，下排则在初段骤降后挤入低值区。",
+          "draw": "将两套核心集优化过程上下排布，各行并画两个目标随外层迭代的轨迹。固定四种规模的颜色和标记，分别保留两行实际迭代跨度及左下早期尖峰。",
+          "revise": "减小上下排之间的空白，放大刻度与目标下标。右下图用局部放大窗展示骤降后的轨迹，框出原区间并保留完整首段，避免把两行横轴强制对齐。"
+        }
+      }
+    },
+    {
+      "id": "d8ef43c6eae3",
+      "title": "To Grok or not to Grok: Disentangling Generalization and Memorization on Corrupted Algorithmic Datasets",
+      "authors": "Darshil Doshi, Aritra Das, Tianyu He, Andrey Gromov",
+      "rank": "Poster",
+      "sha256": "18885f773911eefc36e2c44e81b95e095927749b329aae7a477ced54f510e59d",
+      "sourcePdfSha256": "c113790bc5c93c5312d212a0bba0e37c1f5774d2b08e11b95891d4069fbadfea",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.13061",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/d8ef43c6eae3.png",
+      "paper": "https://arxiv.org/abs/2310.13061",
+      "conference": "https://iclr.cc/virtual/2024/poster/18529",
+      "pdf": "https://arxiv.org/pdf/2310.13061#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "train test steps",
+      "content": {
+        "zh-CN": {
+          "heading": "训练测试曲线的三种反转形态",
+          "analysis": "三幅图共享准确率百分比刻度，蓝线为训练，橙线为测试。左图两线最终贴近，中右两图交叉后蓝线回落到不同高度，呈现部分与完全反转的差别。",
+          "draw": "横向排列共存、部分反转、完全反转三种训练过程，保留各自的步数跨度。用同一纵轴范围对照蓝橙两线的爬升先后、相交时机及后期平台。",
+          "revise": "将三个重复图例合并到下方，略加粗曲线并用线型辅助区分左图的重合平台。保留中图训练线回升后的细小波动，勿将左图更长的训练步数压成统一刻度。"
+        }
+      }
+    },
+    {
+      "id": "6016fdc6d902",
+      "title": "Two-stage LLM Fine-tuning with Less Specialization and More Generalization",
+      "authors": "Yihan Wang, Si Si, Daliang Li, Michal Lukasik, Felix Yu, Cho-Jui Hsieh, Inderjit S Dhillon, Sanjiv Kumar",
+      "rank": "Poster",
+      "sha256": "5a6d58ec83a30f27a37926a4ff0ea07c657fe946c2b2dc2c2a47af3c783877de",
+      "sourcePdfSha256": "7377167856f7c104d2c11c0b0c359fda0869304c498b6ceebdbf6571b15b1511",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2211.00635",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/6016fdc6d902.png",
+      "paper": "https://arxiv.org/abs/2211.00635",
+      "conference": "https://iclr.cc/virtual/2024/poster/17786",
+      "pdf": "https://arxiv.org/pdf/2211.00635#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Fine-tune steps",
+      "content": {
+        "zh-CN": {
+          "heading": "微调准确率与单样本问答双轴线",
+          "analysis": "蓝色实线按左轴记录RTE准确率，粉橙两条虚线按右轴读取问答精确匹配率。三线共用微调步数，便于对照平台期与两条虚线同时陡降的位置。",
+          "draw": "以微调步数为共同横轴，主任务准确率用蓝色实线绑定左轴，两套单样本问答的精确匹配率用不同颜色的虚线绑定右轴。将两类图例分置对应轴旁。",
+          "revise": "上移右侧图例，露出蓝线末段的小幅变化。给两条问答线增加疏密不同的短划，在接近零的尾段仍可识别；保持左右轴各自的刻度范围和零点。"
+        }
+      }
+    }
+  ]
+}

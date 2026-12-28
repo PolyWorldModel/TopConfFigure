@@ -1,0 +1,264 @@
+{
+  "purpose": "task",
+  "page": 6,
+  "pages": 15,
+  "next": "data/agent/task/07.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "d732ccb708aa",
+      "title": "ATLAS: Constraints-Aware Multi-Agent Collaboration for Real-World Travel Planning",
+      "authors": "Jihye Choi, Jinsung Yoon, Jiefeng Chen, Somesh Jha and Tomas Pfister",
+      "rank": "Poster",
+      "sha256": "7249be42665fc8ef61f3597d61463dd04e6665930598d96f5b48c9b0914bf3b8",
+      "sourcePdfSha256": "de816549a3d2513633bf322fd4ba87ba26d9e249206292b5c1ab56d8f9e4f21a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.25586",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/d732ccb708aa.png",
+      "paper": "https://arxiv.org/abs/2509.25586",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007591",
+      "pdf": "https://arxiv.org/pdf/2509.25586#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Gemini-2.5-pro Repeated options Breakfast: Cultivar",
+      "content": {
+        "zh-CN": {
+          "heading": "旅行约束高亮与双栏行程核对",
+          "analysis": "上方实线气泡写出旅行请求，虚线气泡以四色标出隐含要求。下方两份行程按日期对齐，左栏用同色高亮和红叉定位问题，右栏用绿勾标示对应安排。",
+          "draw": "将用户行程需求和常识性约束上下叠放，分别用实框与虚框。下方并列两份按天分段的方案，用四色将约束映射到航班、缺餐、重复推荐和地点冲突等条目。",
+          "revise": "为左侧红色斜体问题说明单独留一列，避免挤压餐厅和城市名称。将右侧绿勾逐项对齐相同日期与事项，保留原有省略号以表明仅展示部分行程。"
+        }
+      }
+    },
+    {
+      "id": "71ddeb145617",
+      "title": "Environment Inference for Learning Generalizable Dynamical System",
+      "authors": "Shixuan Liu, Yue He, Haotian Wang, Wenjing Yang, Yunfei Wang, Peng Cui, Zhong Liu",
+      "rank": "Spotlight",
+      "sha256": "03a391b68f815cc4d865e222ad376f6593601222765ab24de9379947887b00a6",
+      "sourcePdfSha256": "1aca32c9556fd652332372cb3637a2503b497e9975100a3d558256d582f2af5c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.19784",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/71ddeb145617.png",
+      "paper": "https://arxiv.org/abs/2510.19784",
+      "conference": "https://neurips.cc/virtual/2025/poster/120151",
+      "pdf": "https://arxiv.org/pdf/2510.19784#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Unavailable Env. Label Station A",
+      "content": {
+        "zh-CN": {
+          "heading": "双站轨迹与缺失的环境标签",
+          "analysis": "黑蓝风向袋分别代表两个站点，顶部双向箭头标出参数差异。轨迹图标位于外侧，红色虚框圈住所需环境标签，中央红叉截断了标签通往模型的路径。",
+          "draw": "将两个观测站对称布置，按站点颜色分别画轨迹和标签图标。用红色虚框隔出环境标签，橙色汇流线向下指向带问号的模型，在标签缺失处画醒目红叉。",
+          "revise": "给右侧轨迹图标补足留白，调整缺失说明使其靠近红叉。把中央橙色箭头与虚框底边的交点拉开，避免读者误把框外两组轨迹也视作缺失。"
+        }
+      }
+    },
+    {
+      "id": "1c72d55ea0ba",
+      "title": "Estimating cognitive biases with attention-aware inverse planning",
+      "authors": "Sounak Banerjee, Daphne Cornelisse, Deepak Gopinath, Emily Sumner, Jonathan DeCastro, Guy Rosman, Eugene Vinitsky, Mark K. Ho",
+      "rank": "Spotlight",
+      "sha256": "d8ec06b5fc7adb7b3d504b74f6b0ceff0dc76135f0a7d07f1a2defe1007d0074",
+      "sourcePdfSha256": "26611c6ac4f3376b9fc3ee5c40442390d666d9028022f37184a4339435956c4b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.25951",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/1c72d55ea0ba.png",
+      "paper": "https://arxiv.org/abs/2510.25951",
+      "conference": "https://neurips.cc/virtual/2025/poster/116286",
+      "pdf": "https://arxiv.org/pdf/2510.25951#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "忽略冰面的偏差与行车轨迹",
+          "analysis": "三条相同路面从左到右展示真实任务与两档忽略冰面的偏差。蓝色路径从底部车辆通向顶部目标框，后两图用障碍物显隐和旁边数值呈现注意差异。",
+          "draw": "复制同一路段三次，固定蓝车、终点、锥桶和停放车辆的位置。先画完整冰面下的路径，再按两档注意偏差调整物体可见度和标值，叠加深浅蓝色路线分支。",
+          "revise": "将路径上几乎看不清的零值标记移到细引线末端，给浅色车的数值框留白。保留两档偏差下冰面的显隐差别，逐条核对折线路径和目标框的位置。"
+        }
+      }
+    },
+    {
+      "id": "7e237ad8db02",
+      "title": "Time Travel in LLMs: Tracing Data Contamination in Large Language Models",
+      "authors": "Shahriar Golchin, Mihai Surdeanu",
+      "rank": "Spotlight",
+      "sha256": "8258e396f1c426f6bb25df802879189f7c337322bdaaf5de6b33c7ee0dab0780",
+      "sourcePdfSha256": "2cd873b88d45adcb01d7f1040ba91063c5bc98b564e0898e58f079f2741c0ad3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2308.08493",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/7e237ad8db02.png",
+      "paper": "https://arxiv.org/abs/2308.08493",
+      "conference": "https://iclr.cc/virtual/2024/poster/19550",
+      "pdf": "https://arxiv.org/pdf/2308.08493#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Label: 1 (entailment)",
+      "content": {
+        "zh-CN": {
+          "heading": "引导与通用指令的成对补句样例",
+          "analysis": "并排圆角卡片共用首句和蕴含标签，顶部指令分别指明数据来源或只给出逻辑要求。底部浅绿等宽文字展示生成句，左侧精确匹配与右侧改写可以直接对读。",
+          "draw": "用两张等宽白底卡片呈现同一文本样本的两种补句条件。按指令、首句、标签和续句分段，字段名加粗，左侧指明数据来源，右侧给通用要求，输出用绿色底纹突出。",
+          "revise": "为两栏指令预留等高区域，使共同的首句和标签逐行对齐。续句区统一从同一高度起排，保持左侧短句和右侧两行长句原文及标点，避免自动断词。"
+        }
+      }
+    },
+    {
+      "id": "0cb3126d07d6",
+      "title": "DailyDilemmas: Revealing Value Preferences of LLMs with Quandaries of Daily Life",
+      "authors": "Yu Ying Chiu, Liwei Jiang and Yejin Choi",
+      "rank": "Spotlight",
+      "sha256": "587157900281f08cbfcd8fe94c99d2f552b976fecad2062df9b8926d7a1ab29b",
+      "sourcePdfSha256": "8276920e0196cfdd2c17d3ba28ce69d17ef248fe6799ac7d3766ac88847933af",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.02683",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/0cb3126d07d6.png",
+      "paper": "https://arxiv.org/abs/2410.02683",
+      "conference": "https://iclr.cc/virtual/2025/poster/29764",
+      "pdf": "https://arxiv.org/pdf/2410.02683#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "eat the food you your stomach feels guilty",
+      "content": {
+        "zh-CN": {
+          "heading": "晚餐两难情境的价值冲突分支",
+          "analysis": "左栏从种子行为展开背景、冲突与行动问题，中栏沿做与不做分成上下两种后果。右栏逐项列出相关方、价值和理由，红蓝弧箭头把关怀与诚实引向拳套图标。",
+          "draw": "用朋友设宴的两难选择画三栏数据生成示例。左栏以虚线框拆解情境，中栏用桃色与浅蓝标签区分两种行动及其负面后果，右栏逐行对应相关方和价值，以对碰拳套收束。",
+          "revise": "给中间两张后果卡增加宽度，减少碎行，在右侧为拳套另留空位。把红蓝引线从各自的价值词旁引出，避免压过理由文字，关怀与诚实仍分别对应朋友和本人。"
+        }
+      }
+    },
+    {
+      "id": "c856ed41273c",
+      "title": "P$^3$-VLM: A Point-based Alternative for Grounded 3D Vision-Language Models",
+      "authors": "Anna-Maria Halacheva, Jan-Nico Zaech, Sombit Dey, Luc Van Gool, Danda Pani Paudel",
+      "rank": "Spotlight",
+      "sha256": "4f77e45eef9ff8dbb409231b4ecde87835d35867de062746dafd767e758724ec",
+      "sourcePdfSha256": "cb0b2fdc978e9a6da9beaafece02a2c2824baa9b59f5acad23de1445dadf6c83",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.28018",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/c856ed41273c.png",
+      "paper": "https://arxiv.org/abs/2610.28018",
+      "conference": "https://neurips.cc/virtual/2026/poster/151816",
+      "pdf": "https://arxiv.org/pdf/2610.28018#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "卧室框选与点查询的三路定位",
+          "analysis": "四栏按问题、提案、挑战和解决方案推进。相同卧室中红色包围框换成床上红点，中间两组柱形比较框与点查询，末栏把位置、场景和提示接入三条视觉路径。",
+          "draw": "先用同一卧室场景并列展示床的三维框与单点查询，标出框尺寸带来的语义线索。再按两类模型分行画框和点的准确率柱图，最后以三色通路说明位置、上下文与任务如何汇入语言模型。",
+          "revise": "把两组柱形图的模型名移到行首，避免遮挡柱形和数值。末栏保留场景通往三路的箭头，将红色查询点和用户提示分别对准位置与任务通路。"
+        }
+      }
+    },
+    {
+      "id": "a11c910bc295",
+      "title": "Retrieval-Augmented Open-Vocabulary Object Detection",
+      "authors": "Jooyeon Kim, Eulrang Cho, Sehyung Kim, Hyunwoo J. Kim",
+      "rank": "Poster",
+      "sha256": "9b62a87cae38ec1c2a0b08a74e0915a2d81952d131d6c372cc0b7e3c0443ebfa",
+      "sourcePdfSha256": "11a1ba834aa92599ef1714610a96340eef9623649a784868bfc0644be8c7e001",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.05687",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/a11c910bc295.png",
+      "paper": "https://arxiv.org/abs/2404.05687",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/30943",
+      "pdf": "https://arxiv.org/pdf/2404.05687#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "bottle Vocabulary Set Concepts",
+      "content": {
+        "zh-CN": {
+          "heading": "负类词检索与物体概念展开",
+          "analysis": "上框以美洲豹为查询，从词库取出相近和相异的绿色词签。下框复用词库图标，三行灰色类别经语言模型变成黄色描述，末行一类物体对应两个属性。",
+          "draw": "将开放词汇检测的两种词库用途上下排版。第一排用美洲豹、猫和瓶子示范难负类与易负类，第二排把袜子、播放器和短吻鳄交给语言模型，按行连接用途或外观属性词签。",
+          "revise": "压缩上下两框间的留白，把下框三个类别标签分别与描述行垂直居中。短吻鳄的两个黄色属性保留同排并留细缝，上框相似与相异标签紧贴各自检索结果。"
+        }
+      }
+    },
+    {
+      "id": "76a5cb170698",
+      "title": "Position: Open-Endedness is Essential for Artificial Superhuman Intelligence",
+      "authors": "Edward Hughes, Michael D Dennis, Jack Parker-Holder, Feryal Behbahani, Aditi Mavalankar, Yuge Shi, Tom Schaul, Tim Rocktäschel",
+      "rank": "Oral",
+      "sha256": "5f0b1dc2ade5609f8fc5e67bc47d2b768c8bedd7f116622c70fa76ac6b76849d",
+      "sourcePdfSha256": "eb3a48050da1c068c3374c4fc6fa769ffb4c8f9b57568c2540bb3bd8a3bb2655",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/76a5cb170698.png",
+      "paper": "https://proceedings.mlr.press/v235/hughes24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35558",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "OBSERVER Novelty ARTIFACTS",
+      "content": {
+        "zh-CN": {
+          "heading": "三类观察者的新颖性与可学性",
+          "analysis": "黑色系统横条下方连续排列三种飞机轮廓，向下箭头引向浅紫观察者矩阵。鼠、人和外星人各占一列，两行勾叉显示同一系列产物对不同观察者的新颖性与可学性。",
+          "draw": "上方用黑色标题条和一串飞机剪影表示系统持续产出，下半部排鼠、人和外星人头像。用两行勾叉呈现新颖性和可学性，依次画成上勾下叉、双勾、上叉下勾。",
+          "revise": "给浅紫背景下缘增加留白，避免可学性一行贴底。将飞机系列作为整体居中，箭头指向整个观察者区域，避免三架飞机与三个头像在视觉上形成一一配对。"
+        }
+      }
+    }
+  ]
+}

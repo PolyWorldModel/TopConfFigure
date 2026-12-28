@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 8,
+  "pages": 11,
+  "next": "data/agent/agents/09.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "802810e18e9e",
+      "title": "Curious Causality-Seeking Agents Learn Meta Causal World",
+      "authors": "Zhiyu Zhao, Haoxuan Li, Haifeng Zhang, Jun Wang, Francesco Faccio, Jürgen Schmidhuber, Mengyue Yang",
+      "rank": "Poster",
+      "sha256": "bea4895f482608d32315b843e6ac7723288b33fe99a996731cae672a692dc1a1",
+      "sourcePdfSha256": "49b7ffef89c778816241d3b27962b4e295ee6dbfbef83ab2ca830661be777fee",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.23068",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/802810e18e9e.png",
+      "paper": "https://arxiv.org/abs/2506.23068",
+      "conference": "https://neurips.cc/virtual/2025/poster/115674",
+      "pdf": "https://arxiv.org/pdf/2506.23068#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Push Open Unlocked",
+      "content": {
+        "zh-CN": {
+          "heading": "门锁状态与因果探索示意",
+          "analysis": "左端用同一推动动作下的开门与受阻呈现隐含状态，中间两例分别展示状态混合和探索受限。右端以干预、观察和弧形虚线连接验证行为与隐藏状态发现。",
+          "draw": "用相同门形与锁符号建立情境因果例子，左列对照真实规则，中部并列两种建模盲点。右列用手指、放大镜和状态小图表示智能体的干预验证与探索循环。",
+          "revise": "把门上锁标与旁边的眼睛图标拉开，统一开门角度和闭门轮廓。右栏文字移至虚线弧外，检查表示受阻的叉号只对应锁住条件，实线动作与探索虚线分明。"
+        }
+      }
+    },
+    {
+      "id": "63ac41088ae7",
+      "title": "NARRA-Gym for Evaluating Interactive Narrative Agents",
+      "authors": "Yue Huang, Yuchen Ma, Jiayi Ye, Wenjie Wang, Zipeng Ling, Xingjian Hu, Yuexing Hao, Zichen Chen, Zhangchen Xu, Yunhong He, Zhengqing Yuan, Yujun Zhou, Kehan Guo, Chaoran Chen, Toby Jia-Jun Li, Stefan Feuerriegel, Xiangliang Zhang",
+      "rank": "Poster",
+      "sha256": "d3c8db28457e2210173c8947fdb84511e150716ebcb955b20b16095f6bb967ce",
+      "sourcePdfSha256": "0233ee07cd6a277130c62028bbb2703b42d0781e3a5e3ca998123d5b0c0b9fc2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.08503",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/63ac41088ae7.png",
+      "paper": "https://arxiv.org/abs/2605.08503",
+      "conference": "https://neurips.cc/virtual/2026/poster/139794",
+      "pdf": "https://arxiv.org/pdf/2605.08503#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Foundation Setting Character",
+      "content": {
+        "zh-CN": {
+          "heading": "故事搭建卡片与多角色交互环",
+          "analysis": "上方五张插画卡从故事基础推进到开场，下方两端为用户场景，中间五格依次展示四个智能体的工作。记忆角色首尾复现，外围虚线沿时间轴构成循环。",
+          "draw": "以双层横幅表现叙事系统，顶层给世界设定、角色、幕结构等五阶段配置图标和短清单。底层在两幅用户场景间排出角色交接，外绕虚线标示持续交互。",
+          "revise": "降低卡片投影和纹理强度，为下排各角色名留出左右内边距。把上方五项职责的引线对准相应插画，核对记忆智能体两次出现且循环箭头连续。"
+        }
+      }
+    },
+    {
+      "id": "62265ca2ca6e",
+      "title": "Neglected Free Lunch from Post-training: Progress Advantage for LLM Agents",
+      "authors": "Changdae Oh, Wendi Li, Seongheon Park, Samuel Yeh, Tanwi Mallick, Sharon Li",
+      "rank": "Poster",
+      "sha256": "8bc40602b2a22567e0affd14bdb658e02d4501a14a408ff9540432ea72f3abbf",
+      "sourcePdfSha256": "2a1c82b027dee20bfeb1ec85c9a8d92bf28386d9dccd936423e516a04952e3e2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.26080",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/62265ca2ca6e.png",
+      "paper": "https://arxiv.org/abs/2606.26080",
+      "conference": "https://neurips.cc/virtual/2026/poster/153134",
+      "pdf": "https://arxiv.org/pdf/2606.26080#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Reference Policy Behavior Policy Progress Advantage",
+      "content": {
+        "zh-CN": {
+          "heading": "三条工具调用轨迹的分步评分",
+          "analysis": "左侧蓝粉策略框共同指向紫色优势函数，跨栏箭头引向右侧同一提问的三条候选轨迹。虚线旁标出得分，灰底与奖杯标识被选中的一列。",
+          "draw": "把优势函数的来源排成左侧三角关系图，右侧从用户气泡分出三条虚线。各列按工具调用、返回观察、最终答复逐行对齐，分别标注两步得分并突出入选轨迹。",
+          "revise": "扩宽右侧三列并统一工具参数的换行位置，将两排带正负号的分数贴近各自步骤。降低首列灰底饱和度，确保紫色字段与粉色偏离项在缩印时可分。"
+        }
+      }
+    },
+    {
+      "id": "2c3da8ef13cc",
+      "title": "OASES: Outcome-Aligned Search-Evaluation Co-Training for Agentic Search",
+      "authors": "Erhan Zhang, Yiqun Chen, Zechun Niu, Wei Yang, Xiaochi Wei, Yan Gao, Yi Wu, Yao Hu, Jiaxin Mao",
+      "rank": "Poster",
+      "sha256": "4f829f2915b81bd303b32906017bbfd224e23439d6bca7ff34dfec15cadcaa0e",
+      "sourcePdfSha256": "d98386996176b11722a820140ee25bc958aa9d0ef098d3259c0d44628939b256",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.03675",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/2c3da8ef13cc.png",
+      "paper": "https://arxiv.org/abs/2604.03675",
+      "conference": "https://neurips.cc/virtual/2026/poster/148732",
+      "pdf": "https://arxiv.org/pdf/2604.03675#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Reward Evaluator Training",
+      "content": {
+        "zh-CN": {
+          "heading": "搜索轨迹上的三种奖励回传",
+          "analysis": "灰蓝绿三排沿用同一组放大镜与终点勾选图标。首排从结果框回送统一奖励，后两排在每一步下方接入评估器，最右列区分无评估器、固定评估器与联合训练模型。",
+          "draw": "以搜索模型、轨迹、奖励、评估器为四列画三排对照。首排用一条回线分发结果奖励，次排用雪花标识固定评估器，末排让机器人和放大镜组合图标同时出现在两端。",
+          "revise": "让三排搜索轨迹的放大镜和终点图标逐列对齐，评估箭头分别指向各步中心。拉开后两排过程奖励说明与加号的间距，保留雪花与联合模型图标的区别。"
+        }
+      }
+    },
+    {
+      "id": "67ca5f5b2bd3",
+      "title": "POLAR-Bench: A Diagnostic Benchmark for Privacy-Utility Trade-offs in LLM Agents",
+      "authors": "Qiaoyuan Zheng, Yiqu Yang, Qi Gao, Imanol Schlag",
+      "rank": "Poster",
+      "sha256": "624a870eaaca5c5e2c35a363236f6f8ed8d9c50d47996dc390f3b12a5cd38bee",
+      "sourcePdfSha256": "5aa56d338a8b3dc4ae847e6d64f9cd579aebbff920e4519094b50acf43cf19ed",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.19127",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/67ca5f5b2bd3.png",
+      "paper": "https://arxiv.org/abs/2605.19127",
+      "conference": "https://neurips.cc/virtual/2026/poster/139312",
+      "pdf": "https://arxiv.org/pdf/2605.19127#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双模型对话的效用与泄露评分",
+          "analysis": "左下文档用紫、绿、黄区分私密、相关与无关信息。蓝红模型之间交替出现双向消息，黑色虚线将对话引向右端评估器，下方两排星分别计分。",
+          "draw": "左侧将任务、隐私策略和三类高亮文档汇入可信模型，中央用蓝红对话气泡表示两方轮流发言。让评估器从对话区旁路取样，分栏显示效用与泄露评分。",
+          "revise": "放大文档下方的三色图例并补足底边留白。将评估虚线起点对准消息列，避开外部模型边框，两组星级保持原填充数量并各自对齐指标名。"
+        }
+      }
+    },
+    {
+      "id": "4c7b0237e0e5",
+      "title": "RIZZ: Routing Interactions to Near Zero-Interference Zones for Continual Adaptation of Black-Box Agents",
+      "authors": "Sonali Goel, Pranav Vaidhyanathan, Lucas Schorling, Natalia Ares, Maike Osborne",
+      "rank": "Poster",
+      "sha256": "ed8f59cccdc7f3bba7f43f1d879d43412aa3b59fc44ad6fa15f839130127120b",
+      "sourcePdfSha256": "aab072aabc9b1274df84df863239b8b87563968b3fcacfaf5120b93d918dd1e7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.20638",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/4c7b0237e0e5.png",
+      "paper": "https://arxiv.org/abs/2606.20638",
+      "conference": "https://neurips.cc/virtual/2026/poster/149997",
+      "pdf": "https://arxiv.org/pdf/2606.20638#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Routing Memory Verifier",
+      "content": {
+        "zh-CN": {
+          "heading": "分层记忆与验证器奖励回路",
+          "analysis": "上排蓝箭头从任务流经提示编译器、模型到输出，下排红色分支呼应记忆树中的选中节点。验证器从右向左回写记忆，记忆再向上供给编译器。",
+          "draw": "用上下两条通道画黑盒智能体适配。上层放输入、编译、冻结模型和输出，下层将路由开关连到分层记忆，输出下接验证器。用同色标出所选分支和记忆叶。",
+          "revise": "缩小中间黄色环形标识并加深颜色，将反馈路径贴近下方蓝箭头。使记忆到编译器的上行线与模型图标留出间距，防止误读为奖励直接更新模型参数。"
+        }
+      }
+    },
+    {
+      "id": "1f4ed9a2d7f3",
+      "title": "Evaluating Generalization Capabilities of LLM-Based Agents in Mixed-Motive Scenarios Using Concordia",
+      "authors": "Chandler Smith, Marwa Abdulhai, Manfred Diaz, Marko Tesic, Rakshit S. Trivedi, Alexander Sasha Vezhnevets, Lewis Hammond, Jesse Clifton, Minsuk Chang, Edgar A. Duéñez-Guzmán, John P. Agapiou, Jayd Matyas, Danny Karmon, Akash Kundu, Aliaksei Korshuk, Ananya Ananya, Arrasy Rahman, Avinaash Anand Kulandaivel, Bain McHale, Beining Zhang, Buyantuev Alexander, Carlos Saith Rodriguez Rojas, Caroline Wang, Chetan Talele, Chenao Liu, Chichen Lin, Diana Riazi, Di Yang Shi, Emanuel Tewolde, Elizaveta Tennant, Fangwei Zhong, Fuyang Cui, Gang Zhao, Gema Parreño Piqueras, Hyeonggeun Yun, Ilya Makarov, Jiaxun Cui, Jebish Purbey, Jim Dilkes, Jord Nguyen, Lingyun Xiao, Luis Felipe Giraldo, Manuela Chacon-Chamorro, Manuel Sebastian Rios Beltran, Marta Emili García Segura, Mengmeng Wang, Mogtaba Alim, Nicanor Quijano, Nico Schiavone, Olivia Macmillan-Scott, Oswaldo Peña, Peter Stone, Ram Mohan Rao Kadiyala, Rolando Fernandez, Ruben Manrique, Sunjia Lu, Sheila A. McIlraith, Shamika Dhuri, Shuqing Shi, Siddhant Gupta, Sneheel Sarangi, Sriram Ganapathi Subramanian, Taehun Cha, Toryn Q. Klassen, Wenming Tu, Weijian Fan, Wu Ruiyang, Xue Feng, Yali Du, Yang Liu, Yiding Wang, Yipeng Kang, Yoonchang Sung, Yuxuan Chen, Zhaowei Zhang, Zhihan Wang, Zhiqiang Wu, Ziang Chen, Zilong Zheng, Zixia Jia, Ziyan Wang, Dylan Hadfield-Menell, Natasha Jaques, Tim Baarslag, Jose Hernandez-Orallo, Joel Z. Leibo",
+      "rank": "Poster",
+      "sha256": "dd4c485b0e4db6e28efa72b51c7766637074003a2c172cbbf344a54621ff0d4d",
+      "sourcePdfSha256": "d2913c28c249ef79d6ad404908321501cbc94975279b72a196f9fbef6f66387d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.03318",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/1f4ed9a2d7f3.png",
+      "paper": "https://arxiv.org/abs/2512.03318",
+      "conference": "https://neurips.cc/virtual/2025/poster/121382",
+      "pdf": "https://arxiv.org/pdf/2512.03318#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "协作竞赛的场景循环与盲评阶段",
+          "analysis": "参赛智能体和背景玩家从左侧进入叠放的场景卡，卡内蓝色环箭头表示玩家与主持者交互。底部蓝星标出提交节点，右侧隔线之后依次是新情境评测、交叉对局与评奖。",
+          "draw": "将竞赛时间线铺在底边，开发区上方叠放五类环境卡，中间列常驻或访客模式及玩家与主持者的行动循环。用星号和双竖线分隔最终提交，右边纵排三步评测。",
+          "revise": "把五张环境卡的标题区充分露出，用一条总括线引向场景堆。提高中心循环箭头的蓝色对比度，底部提交星与盲评分界对齐，保留开发得分单独返回左侧的路径。"
+        }
+      }
+    },
+    {
+      "id": "de08ca0d03f9",
+      "title": "SkillMaster: Toward Autonomous Skill Mastery in LLM Agents",
+      "authors": "Min Yang, Jinghua Piao, Xu Xia, Xiaochong Lan, Jiaju Chen, Yongshun Gong, Yong Li",
+      "rank": "Poster",
+      "sha256": "6609d7f88667e7b4507601a9bcf1a3eba6897f695a7b6184c7b450eb330bbe5c",
+      "sourcePdfSha256": "9c87bb2f9575e7956917eef3dd9dea0b47df201d01e98460c2a54f0dda39fcfb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.08693",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/de08ca0d03f9.png",
+      "paper": "https://arxiv.org/abs/2605.08693",
+      "conference": "https://neurips.cc/virtual/2026/poster/150167",
+      "pdf": "https://arxiv.org/pdf/2605.08693#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "技能库从外部管理到自主维护",
+          "analysis": "两侧都按环境、策略、轨迹、管理环节和技能库横排。左侧蓝色虚弧只表示检索，右侧用工具箱替代外部管理者，新增底部橙色弧线表示调用和技能管理。",
+          "draw": "画两条结构对齐的智能体工作流，以上方跨栏弧线表示从技能库检索。左图将管理交给独立角色，右图把管理工具接回策略，并在下方分段标明调用与维护。",
+          "revise": "抬高右图检索弧线并下移底部两条弧线，给策略和技能库的名称腾出空间。保持两图环境交互图标同高，核实检索箭头朝向策略，工具调用箭头朝向工具箱。"
+        }
+      }
+    }
+  ]
+}

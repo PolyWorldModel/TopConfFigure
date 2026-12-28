@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 21,
+  "pages": 26,
+  "next": "data/agent/pipeline/22.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "c164bb7cc913",
+      "title": "FlexRank: Nested Low-Rank Knowledge Decomposition for Adaptive Model Deployment",
+      "authors": "Riccardo Zaccone, Stefanos Laskaridis, Marco Ciccone, Samuel Horváth",
+      "rank": "Spotlight",
+      "sha256": "3983b2f278ff0c2f5b4db150994dc11d1e67593c617ebba655918b541ba18570",
+      "sourcePdfSha256": "9c83f4d935017b177e839f8c14ca6e43e18a8600f50f098692c46686a7d9871b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/c164bb7cc913.png",
+      "paper": "https://proceedings.mlr.press/v306/zaccone26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65469",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Base Model Layer Decomposition Layer 3",
+      "content": {
+        "zh-CN": {
+          "heading": "逐层分解到嵌套子模型蒸馏",
+          "analysis": "下方黑色编号将横图分为三步。左端三色层拆为成对横竖条，中段四个子模型以包含符号串联，右侧冻结教师沿虚箭头指导同样嵌套的蓝色模型组。",
+          "draw": "沿横向绘制低秩分解、子模型选取和知识整合。用条片数编码每层保留的分量，在首段下方配矩阵分解小图，后两段重复四档子模型的布局，用虚线标教师指导。",
+          "revise": "放大模型间的包含符号，让每层横条和竖条数量对应。把教师的虚弧与底部实心推进箭头错开，蒸馏后的蓝色组沿用前一组各档分量数量与排列次序。"
+        }
+      }
+    },
+    {
+      "id": "6097575c2f0a",
+      "title": "Derivative-Free Guidance in Continuous and Discrete Diffusion Models with Soft Value-based Decoding",
+      "authors": "Xiner Li, Yulai Zhao, Chenyu Wang, Gabriele Scalia, Gokcen Eraslan, Surag Nair, Tommaso Biancalani, Shuiwang Ji, Aviv Regev, Sergey Levine, Masatoshi Uehara",
+      "rank": "Poster",
+      "sha256": "7fbc98dbccb5b6931c584e0bb82aa6b1e60e7a61b5bf204b3e5015094718f0ac",
+      "sourcePdfSha256": "e864d08cd7118a8a6af88db82887f96917f9a51750219ff32d81e2e2bbc2b048",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.08252",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/6097575c2f0a.png",
+      "paper": "https://arxiv.org/abs/2408.08252",
+      "conference": "https://neurips.cc/virtual/2025/poster/119789",
+      "pdf": "https://arxiv.org/pdf/2408.08252#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Translational efficiency",
+      "content": {
+        "zh-CN": {
+          "heading": "离散扩散中的候选状态放大框",
+          "analysis": "左列由灰色掩码格逐步过渡到多色序列，右上红色引线框放大其中一步。三个候选并排标分，中央黄箭头和浅黄圆底突出所选项，下方两色箭头指向终点评分。",
+          "draw": "为离散状态序列画纵向时间轴，用定宽灰格和色格区分未知与已显现位置。选一处转移引出宽幅细框，在框内并排候选及观测分数，以黄色突出选中分支，灰色表示其余分支。",
+          "revise": "把放大框尖端对准两行状态之间的箭头，扩大三个分数与格条的间距。加深浅黄底上的中央数字，保留红色估计箭头与黑色终点箭头各自的起点。"
+        }
+      }
+    },
+    {
+      "id": "70c6592d641e",
+      "title": "Unscrambling disease progression at scale: fast inference of event permutations with optimal transport",
+      "authors": "Peter A. Wijeratne, Daniel C. Alexander",
+      "rank": "Poster",
+      "sha256": "d751dfb700ec442b1eb3013e4b554003974f71c01e2a6d747c6d8231029921a0",
+      "sourcePdfSha256": "5bcd47361d3406c15d868eb00ba11a138176db7a762c07559c9fa9a38736a5dd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.14388",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/70c6592d641e.png",
+      "paper": "https://arxiv.org/abs/2410.14388",
+      "conference": "https://neurips.cc/virtual/2024/poster/95076",
+      "pdf": "https://arxiv.org/pdf/2410.14388#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "灰阶快照推断事件排列矩阵",
+          "analysis": "左侧用错落灰条表示个体快照，中间四排直方图和拟合曲线关联两张似然表，随后循环更新方阵。右栏把最终排列矩阵与读出的事件序列上下配对。",
+          "draw": "分三区画出四特征事件模型，先展示不同个体的灰度观测列，再将每个特征的拟合分布连到两类概率表。顶部写变分目标，迭代区与最终四阶排列矩阵分栏。",
+          "revise": "为两条跨越直方图的引线开辟独立间隙，将个体与特征下标贴近对应表边。加深最终矩阵中表示事件顺序的格子，逐行核对下方序列与深色位置。"
+        }
+      }
+    },
+    {
+      "id": "5af9a8716dc8",
+      "title": "StackSight: Unveiling WebAssembly through Large Language Models and Neurosymbolic Chain-of-Thought Decompilation",
+      "authors": "Weike Fang, Zhejian Zhou, Junzhou He, Weihang Wang",
+      "rank": "Spotlight",
+      "sha256": "69d0c2363b0e3a718d45f8bb7e49c3715ead80d205536276056a844e029b6f1d",
+      "sourcePdfSha256": "05491e0d4320330efe509d2fbf794110a28a8a5a8dba09c888205223d8a18888",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/5af9a8716dc8.png",
+      "paper": "https://proceedings.mlr.press/v235/fang24e.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33412",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Stack Code Visualization",
+      "content": {
+        "zh-CN": {
+          "heading": "栈可视化与三步反编译分支",
+          "analysis": "青色文件图标和栈符号经加号组成提示输入，中央圆角框按编号排列变量语义恢复、自然语言概括与反编译。右侧分出摘要和代码，只有代码连向测试。",
+          "draw": "用横向图标链表示从文本代码到栈可视化的过程。将三项语义处理步骤纵排在中央大框中，向右分叉成文档摘要与程序文件，并单独连接程序文件和测试清单。",
+          "revise": "统一两枚文本文件图标的大小，拉开栈符号与提示箭头上的文字。把中央编号对准每项文字中线，保持摘要支路终止于文档，测试箭头只从下支引出。"
+        }
+      }
+    },
+    {
+      "id": "644e9102b85a",
+      "title": "Robust ML Auditing using Prior Knowledge",
+      "authors": "Jade Garcia Bourrée, Augustin Godinot, Sayan Biswas, Anne-Marie Kermarrec, Erwan Le Merrer, Gilles Tredan, Martijn De Vos, Milos Vujasinovic",
+      "rank": "Spotlight",
+      "sha256": "f1f13878b07eb3a658abce9e01f10eee85d1f84bc3bf870655f60e198599777e",
+      "sourcePdfSha256": "442697b23c35a9822352e4ce6df407620fb3259a2c74ca5ff7c8ba64e09a45f8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/644e9102b85a.png",
+      "paper": "https://proceedings.mlr.press/v267/garcia-bourree25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46156",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Platform Auditor Users",
+      "content": {
+        "zh-CN": {
+          "heading": "三段审计时序中的平台响应",
+          "analysis": "灰色点线分出审计前、中、后三段。上层平台和用户以双向箭头交换查询与绿色响应，下层面对审计员时改用酒红响应，蓝色圈号标明生成、变更与比较。",
+          "draw": "把平台固定在左列，用户和审计员分居右列上下两层。以相反方向的平行箭头区分请求和响应，沿三段时序标出审计集生成、响应差异与先验比较。",
+          "revise": "拉宽左侧平台间的弧线通道，将第二步公式框移离阶段标题。给右下先验集合符号留独立位置，避免比较框遮住审计员，并核对两组响应下标。"
+        }
+      }
+    },
+    {
+      "id": "36fc4875f7e5",
+      "title": "YaRN: Efficient Context Window Extension of Large Language Models",
+      "authors": "Bowen Peng, Jeffrey Quesnelle, Honglu Fan, Enrico Shippole",
+      "rank": "Poster",
+      "sha256": "28fd0bbb714af5760265a8862f0b56b68f0125591d806fe08cda9975765916a1",
+      "sourcePdfSha256": "e7c0268a796138460c6ba2f67a7cba5bd922c401aea94c1fcd09c4b76b883c85",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2309.00071",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/36fc4875f7e5.png",
+      "paper": "https://arxiv.org/abs/2309.00071",
+      "conference": "https://iclr.cc/virtual/2024/poster/17499",
+      "pdf": "https://arxiv.org/pdf/2309.00071#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双分支插值汇入注意力温度缩放",
+          "analysis": "旋转位置编码向上、下分出两条插值路径。上路以空心实线箭头标出按维度应用斜坡函数，下路以虚线贡献分维缩放思路，汇合后再进行注意力温度缩放。",
+          "draw": "从旋转位置编码分叉至位置插值和感知神经切线核的插值方法，分别以实线变换和虚线启发汇入分段插值。最后用水平箭头标出温度缩放并接到目标方法。",
+          "revise": "将两条斜箭头旁的小字分别贴近对应线段，放大虚线间隔使启发关系可辨。把末段温度缩放说明排成两行，并保持汇合节点与终点同高。"
+        }
+      }
+    },
+    {
+      "id": "44ee26d960c3",
+      "title": "RustMizan: A Compilable, Contamination-Aware Benchmarking Framework for Rust Vulnerabilities",
+      "authors": "Tarek Elsayed, Shiping Yang, Eunsong Koh, Sanika Goyal, Vincent Huang, Paul Ngo, Nathan Young, Mohammad Omidvar Tehrani, Alvyn Kang, Arnell Kang, Zeyu Chen, Angélica Moreira, Xuan Feng, Angel X. Chang, Nick Sumner, Steven Y. Ko",
+      "rank": "Poster",
+      "sha256": "c4f6d2383627f67c24146e3a08b2cec32af65a3c2b27535562eacaaead05fd97",
+      "sourcePdfSha256": "df351514903f93f6079ef38085cb52afc2bbfdf20846337036ef86c1afb79735",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.04729",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/44ee26d960c3.png",
+      "paper": "https://arxiv.org/abs/2607.04729",
+      "conference": "https://neurips.cc/virtual/2026/poster/139253",
+      "pdf": "https://arxiv.org/pdf/2607.04729#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Vulnerability Benign Malignant",
+      "content": {
+        "zh-CN": {
+          "heading": "可编译样本到智能体评估的三栏图",
+          "analysis": "蓝栏将样本整理为包、文件和函数三个层级，橙栏复用图标展示变体处理前后，绿栏以回路表示推理、行动和观察。两侧底部的对应图标串起标注与评估指标。",
+          "draw": "设计蓝橙绿三栏评估框架。左栏按层级摆放数据集和任务标注，中栏用分叉与汇合表示三类变体，右栏自上而下放智能体、交互界面、推理循环及四项指标。",
+          "revise": "放大绿色指标区的双行小字，为函数和行级指标各留一列。按左栏标注的图标顺序对齐右栏四项指标，确保回箭头仍从观察端返回推理端。"
+        }
+      }
+    },
+    {
+      "id": "805fa0172f88",
+      "title": "The Alignment Auditor: A Bayesian Framework for Verifying and Refining LLM Objectives",
+      "authors": "Matthieu Bou, Nyal Patel, Arjun Jagota, Satyapriya Krishna, Sonali Parbhoo",
+      "rank": "Poster",
+      "sha256": "0599593b313eba88f6ee3da1b90e85d0f3135fe9cbee5e6a3e04d7f8556bd403",
+      "sourcePdfSha256": "67805c733cc03c17486982607ed1cb898ce1465acee319c1104ed51f68b7686c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.06096",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/805fa0172f88.png",
+      "paper": "https://arxiv.org/abs/2510.06096",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010873",
+      "pdf": "https://arxiv.org/pdf/2510.06096#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Posterior Sample from distribution to",
+      "content": {
+        "zh-CN": {
+          "heading": "奖励后验收缩与策略验证三阶段",
+          "analysis": "左框结合分布曲线和变分族内部的优化路径解释后验恢复。中框逐轮展示蓝色后验变窄，右框再以抽样箭头和向下的强化学习步骤，把奖励推断接到策略验证。",
+          "draw": "以三个编号圆角框展示对齐审计。左框叠画先验、似然、后验及变分近似，中框沿横向展开各轮推断和后验收缩，右框从末轮后验抽样得到奖励并向下接策略检验。",
+          "revise": "给中框的轮间回折箭头留单独通道，末轮前的省略连接保留虚线。左侧优化路径与分布间的散度箭头分层排布，右侧强化学习箭头内文字改横排以便缩印阅读。"
+        }
+      }
+    }
+  ]
+}

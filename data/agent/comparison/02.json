@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 2,
+  "pages": 32,
+  "next": "data/agent/comparison/03.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "6a83bb6af5fa",
+      "title": "AlphaEdit: Null-Space Constrained Knowledge Editing for Language Models",
+      "authors": "Junfeng Fang, Houcheng Jiang, Kun Wang, Yunshan Ma, Shi Jie, Xiang Wang, Xiangnan He, Tat-seng Chua",
+      "rank": "Oral",
+      "sha256": "4ad3b05d660492176f07f92a542350cc89637a400147ba1f1019816c4adf8f9f",
+      "sourcePdfSha256": "1b99c31b28f5e5e069f111beaf286258092bd0fac1e81ff9bacbd936259736cc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.02355",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/6a83bb6af5fa.png",
+      "paper": "https://arxiv.org/abs/2410.02355",
+      "conference": "https://iclr.cc/virtual/2025/poster/30202",
+      "pdf": "https://arxiv.org/pdf/2410.02355#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "知识编辑投影与表示漂移",
+          "analysis": "粉蓝两栏上部对照带权优化与零空间投影，下方在同一坐标范围叠放编辑前后的隐藏表示。左栏粉色三角与绿点错开，底部输出框列出两种异常现象。",
+          "draw": "左右分别展示传统编辑和零空间约束编辑，先用小网络图标表达权重加法与投影，再以等尺度散点比较前后表示。下沿单列原有输出示例及遗忘、退化标签。",
+          "revise": "上移左侧散点区的红色漂移提示，避免压住右下边框。将右栏投影弧线与文字分离，保留各栏独立的编辑前后图例，底部浅粉区继续关联传统方法。"
+        }
+      }
+    },
+    {
+      "id": "623e15230247",
+      "title": "BioX-Bridge: Model Bridging for Unsupervised Cross-Modal Knowledge Transfer across Biosignals",
+      "authors": "Chenqi Li, Yu Liu, Timothy Denison, Tingting Zhu",
+      "rank": "Oral",
+      "sha256": "810475dc4c5fa29b6db041940157f805d90833befe52e51c0ea2a26a1ffd79b2",
+      "sourcePdfSha256": "bab484761a786f5d33a576e76e7a3f9076583746cca3075cbd7329aca20b7526",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.02276",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/623e15230247.png",
+      "paper": "https://arxiv.org/abs/2510.02276",
+      "conference": "https://iclr.cc/virtual/2026/oral/10011869",
+      "pdf": "https://arxiv.org/pdf/2510.02276#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Layer 1 Layer 2 Layer 3",
+      "content": {
+        "zh-CN": {
+          "heading": "生理信号跨模态迁移的三种接法",
+          "analysis": "三列重复蓝紫三层网络，左列在波形间比较，中列在输出特征间比较，右列由桥形模块连接中间层。红色连线定位损失，火焰和雪花说明哪些部分参与训练。",
+          "draw": "以两种颜色的波形代表两种生理模态，横排数据翻译、知识蒸馏和模型桥接三种结构。各自标出损失比较位置，第三列让桥接模块从蓝塔首层接入紫塔末层。",
+          "revise": "为左列回折输入线和右列桥接线各留出走线槽，黑色单向传递线与红色损失线分开。右列只在桥上保留火焰，两座网络的冻结标志不要随布局移动而换位。"
+        }
+      }
+    },
+    {
+      "id": "8fb3bf152fd9",
+      "title": "APT: Adaptive Pruning and Tuning Pretrained Language Models for Efficient Training and Inference",
+      "authors": "Bowen Zhao, Hannaneh Hajishirzi, Qingqing Cao",
+      "rank": "Oral",
+      "sha256": "9ec7c23d2d758134ffbbf5d01371d0b7cf8b634eaae3903375bbdacd68df39ec",
+      "sourcePdfSha256": "79122944cc5561a88cb1eee3cf7ba1145fb584dd1a61ad069a66588ab5101b12",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/8fb3bf152fd9.png",
+      "paper": "https://proceedings.mlr.press/v235/zhao24g.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35453",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "rapt",
+      "content": {
+        "zh-CN": {
+          "heading": "适配器沙漏的裁宽与增秩",
+          "analysis": "左右各有蓝色冻结权重与橙色低秩支路，底部输入在顶部相加。右图用虚边和浅色条显示输入输出裁减，沙漏腰部变宽表现适配器秩的调整。",
+          "draw": "用两个尖端相对的梯形表现低秩矩阵，旁置等高的冻结参数块。并排画常规与自适应方案，在后者两侧以淡色虚边保留原尺寸，双向橙箭头标出瓶颈宽度。",
+          "revise": "将右图黄色向量、蓝色权重和梯形外沿的裁减区对齐，强化实边与旧轮廓的差别。两个秩标注放在各自腰部中央，保持自适应支路变宽的相对关系。"
+        }
+      }
+    },
+    {
+      "id": "d7f89ff3f7ff",
+      "title": "Agent Security is a Systems Problem",
+      "authors": "Mihai Christodorescu and Earlence Fernandes and Ashish Hooda and Somesh Jha and Johann Rehberger and Kamalika Chaudhuri and Xiaohan Fu and Khawaja Shams and Guy Amir and Jihye Choi and Sarthak Choudhary and Nils Palumbo and Andrey Labunets and Nishit V. Pandya",
+      "rank": "Oral",
+      "sha256": "f5471def70d2f733cd56569cdddcb899138a5794b1cfeb9a5a58633b5ed9a35d",
+      "sourcePdfSha256": "f3f55e458e14ff8ea31b17e085510ba5c11792a0ae41673ff88523db79ba4d28",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.18991",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/d7f89ff3f7ff.png",
+      "paper": "https://arxiv.org/abs/2605.18991",
+      "conference": "https://neurips.cc/virtual/2026/poster/140106",
+      "pdf": "https://arxiv.org/pdf/2605.18991#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "安全边界上的锁与授权检查",
+          "analysis": "手绘云朵和带盾牌的服务器分居锯齿边界上下，黄色挂锁标明请求和回应经过的位置。右下方独立箭头从可信计算基指向策略册，表示权限检查。",
+          "draw": "用铅笔排线画一条横向锯齿安全边界，中央嵌黄锁。上置带问号的云，下置带盾牌的服务器，以相反方向的箭头连接，再从服务器向右引出权限核查和规则手册。",
+          "revise": "减淡挂锁背后的锯齿排线，给上下两对短箭头留下完整箭尖。把策略核查说明排在水平箭头下方，确保只有竖直请求和回应穿越安全边界。"
+        }
+      }
+    },
+    {
+      "id": "c2aabe45d321",
+      "title": "AI Engram: In Search of Memory Traces in Artificial Intelligence",
+      "authors": "Jea Kwon, Dong-Kyum Kim, Jiwon Kim, Yonghyun Kim, Woong Kook, Meeyoung Cha",
+      "rank": "Oral",
+      "sha256": "3c3a0e8eb465108a5dd29443ff6e477fe91e2cfca723247e6a8481c26e4dcd59",
+      "sourcePdfSha256": "ab9873150b385aca3f5613c702dabf0024a46b7958784304cc28344af2883605",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/c2aabe45d321.png",
+      "paper": "https://proceedings.mlr.press/v306/kwon26b.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71045",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "记忆痕迹四项判据与参数分解",
+          "analysis": "左侧四格用正负样本、激活通路和两幅黄灰反色图解释特异性、再激活、充分性与必要性。右侧灰度参数矩阵沿粗箭头拆成多张错叠的彩色痕迹矩阵。",
+          "draw": "将四项记忆判据装入浅灰圆角区，上排画目标样本与网络高亮通路，下排用同形反色图配加减表达式。右边从单张参数网格向下引出多张类别记忆网格。",
+          "revise": "为再激活区域的青色箭头和虚框增加对比度，保持黄色通路连续。底排两幅示意严格对齐形状与反色区域，核对下方一个加号、一个减号和参数下标。"
+        }
+      }
+    },
+    {
+      "id": "5b2a1105c04e",
+      "title": "Discount Model Search for Quality Diversity Optimization in High-Dimensional Measure Spaces",
+      "authors": "Bryon Tjanaka, Henry Chen, Matthew C. Fontaine, Stefanos Nikolaidis",
+      "rank": "Oral",
+      "sha256": "4340157bacfaa545c712937e23c52bbf514563568a0525ea7f42a3f364789b60",
+      "sourcePdfSha256": "a17b7ef7d3d42667860285924d645ab8640571558ba7975af43df834ceced2be",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.01082",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/5b2a1105c04e.png",
+      "paper": "https://arxiv.org/abs/2601.01082",
+      "conference": "https://iclr.cc/virtual/2026/oral/10007612",
+      "pdf": "https://arxiv.org/pdf/2601.01082#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Cell 1 Cell 2 Cell 3",
+      "content": {
+        "zh-CN": {
+          "heading": "阶梯与平滑折扣的同格比较",
+          "analysis": "前两幅固定黑色目标虚线和两个候选点，用橙色双箭头突出蓝色折扣函数从阶梯换成曲线后改进量的差别。右图另画两种维度下的独立格数。",
+          "draw": "在两个相同分格坐标中把候选点都放进第二格。左画分段常数，右画平滑下降曲线，分别标出两段垂直差值。旁置按迭代次数统计格数的双折线。",
+          "revise": "使两图的格界、候选点和目标线逐一对齐，橙色箭头稍离黑色投影线，并准确触及蓝线。右图保留初期窄峰与圆点、菱形的原始位置。"
+        }
+      }
+    },
+    {
+      "id": "88b3ffaaee0f",
+      "title": "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?",
+      "authors": "Yang Yue, Zhiqi Chen, Rui Lu, Andrew Zhao, Zhaokai Wang, Yang Yue, Shiji Song, Gao Huang",
+      "rank": "Oral",
+      "sha256": "bf27f9e5f6540a1265dc5bf75ee182b176ce5533e7adebf0a4a230f16ba93076",
+      "sourcePdfSha256": "76139ea0ba0e9155569c7aa7b8153502f6a5b23fed717af0ca9934ec9d764f9a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.13837",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/88b3ffaaee0f.png",
+      "paper": "https://arxiv.org/abs/2504.13837",
+      "conference": "https://neurips.cc/virtual/2025/oral/130319",
+      "pdf": "https://arxiv.org/pdf/2504.13837#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Reduced Scope of Reasoning Capacity Problem A",
+      "content": {
+        "zh-CN": {
+          "heading": "两道题的采样树与覆盖率曲线",
+          "analysis": "左右树按模型分列，上下两题显示高概率黑枝与低概率灰枝的重排，绿色正奖励帮助定位正确分支。右侧多条三角标记曲线追踪样本数增加时的覆盖率。",
+          "draw": "为两道题各画一对拓扑一致的搜索树，只改变分支深浅并在叶端标奖励。两行之间分别用绿字和红字说明差异，右侧按倍增样本量排各训练阶段的覆盖率。",
+          "revise": "提高浅灰树枝和淡绿色奖励的印刷可见度，仍让黑枝最突出。横向扩展右图以分开末端两枚三位数刻度，移动图例避开黑色折线中段。"
+        }
+      }
+    },
+    {
+      "id": "c9db67bdfb1a",
+      "title": "Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models",
+      "authors": "Marianne Arriola, Aaron Gokaslan, Justin T. Chiu, Zhihan Yang, Zhixuan Qi, Jiaqi Han, Subham Sekhar Sahoo, Volodymyr Kuleshov",
+      "rank": "Oral",
+      "sha256": "5d04dd1257a7cf8cc95b890a2258cffd1ba5dcff14efd1577f9e8e6acbe2772a",
+      "sourcePdfSha256": "d57ae21f556a9c1d5d5a95b2067d3232933be2d421b484bea7cc2b39b980ce92",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.09573",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/c9db67bdfb1a.png",
+      "paper": "https://arxiv.org/abs/2503.09573",
+      "conference": "https://iclr.cc/virtual/2025/oral/31749",
+      "pdf": "https://arxiv.org/pdf/2503.09573#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "KV caching Generation steps Lower quality",
+      "content": {
+        "zh-CN": {
+          "heading": "逐词填充与分块生成的高亮轨迹",
+          "analysis": "三行方法各展示三个向下推进的文本快照。淡黄背景依次只照亮新增词、覆盖整句或逐块右移，横排勾叉让读者同时核对质量、长度、缓存和并行能力。",
+          "draw": "把自回归、扩散与块扩散上下排开，用等宽文本逐步展示生成过程。让活动区域分别呈单词阶梯、整句长条、接续短块，方法名右侧并列四项能力标记。",
+          "revise": "按词位对齐同一方法内的三行文本，保留尚未填入的空位。重点校正底行黄色块的起点，使已完成前缀保持白底，并让四列勾叉上下对齐。"
+        }
+      }
+    }
+  ]
+}

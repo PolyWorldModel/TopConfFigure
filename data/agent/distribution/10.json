@@ -1,0 +1,264 @@
+{
+  "purpose": "distribution",
+  "page": 10,
+  "pages": 13,
+  "next": "data/agent/distribution/11.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "72398f6be4b4",
+      "title": "Estimating Tail Risks in Language Model Output Distributions",
+      "authors": "Rico Angell, Raghav Singhal, Zachary Horvitz, Zhou Yu, Rajesh Ranganath, Kathleen Mckeown, He He",
+      "rank": "Spotlight",
+      "sha256": "c5f7a104194b294f077bac93348a8b0ec6fd9686bbecd9f14957bdcd38263127",
+      "sourcePdfSha256": "99149fd71850bf5de6cd9be211f0c8f6a3202aa83f5e5bc027eaba3c4934701c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/72398f6be4b4.png",
+      "paper": "https://proceedings.mlr.press/v306/angell26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64785",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "尾部风险与重要性采样示意",
+          "analysis": "上框将蓝色目标分布和红色提议分布叠画，竖线右侧染淡红，黑边小片强调目标分布的风险尾部。下框用同色概率符号连接原概率与加权期望。",
+          "draw": "以中性条件符号代替具体输入，绘制双峰目标分布和偏向风险区的提议分布。用阈值线划分风险区域，从尾部积分面积引线至下方重要性采样等式。",
+          "revise": "把阈值附近的说明移离基线，单独用斜线纹理突出蓝色曲线在风险区内的面积。保留公式的蓝色分子和红色分母，核对引线没有误指整块红色区域。"
+        }
+      }
+    },
+    {
+      "id": "c14a88d20580",
+      "title": "Relaxing the Accurate Imputation Assumption in Doubly Robust Learning for Debiased Collaborative Filtering",
+      "authors": "Haoxuan Li, Chunyuan Zheng, Shuyi Wang, Kunhan Wu, Eric Wang, Peng Wu, Zhi Geng, Xu Chen, Xiao-Hua Zhou",
+      "rank": "Spotlight",
+      "sha256": "bb6e001371ed0ff29374deef57dff25bf519b752d4eefcb76b5fa57866c37d83",
+      "sourcePdfSha256": "0b6277224b773745fd17571a66cae346c14f91b5f7e184489108c088e0bc8b06",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/c14a88d20580.png",
+      "paper": "https://proceedings.mlr.press/v235/li24cq.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34268",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "用户与物品两侧的插补误差",
+          "analysis": "两张概率直方图分别按用户与物品汇总插补评分的平均绝对误差。薄荷绿和珊瑚色半透明相叠，左图两峰分开，右图珊瑚色在零附近出现窄高柱。",
+          "draw": "令横轴为插补评分的平均绝对误差，纵轴为各箱概率，按用户侧和物品侧并排画两法的重叠直方图。统一配色，图例分别放在远离峰顶的一侧。",
+          "revise": "把两幅长横轴标题拆成侧别与指标两行，给右图零值高柱上方留白。保持原分箱及各图纵轴标尺，用细色边界辨认两种直方图的重叠处。"
+        }
+      }
+    },
+    {
+      "id": "8196451ac1a7",
+      "title": "Sample-efficient evidence estimation of score based priors for model selection",
+      "authors": "Frederic Wang, Katherine L. Bouman",
+      "rank": "Poster",
+      "sha256": "9a7de65879cf37c999fc541ac6a3ac087ef715772b1c3545f5d3cb401f0ccab3",
+      "sourcePdfSha256": "d43b87b8dd358aaf6c7a71957d746aab046e09a3f0bae5dd8d2ac86f80bb4a5d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.20549",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/8196451ac1a7.png",
+      "paper": "https://arxiv.org/abs/2602.20549",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010469",
+      "pdf": "https://arxiv.org/pdf/2602.20549#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两档噪声下的似然得分方向",
+          "analysis": "四格以左右区分分布内外，上下区分扩散时间大小。灰底轮廓叠加红色条件分布和蓝色似然区，上排紫箭从条件均值指向样本，下排绿箭从样本发出。",
+          "draw": "复制同一先验轮廓铺成四格，右列将蓝色似然区域移出主体，下排收紧红色条件分布。用黑点和两色向量示意高低噪声估计量，左缘画扩散时间递减箭头。",
+          "revise": "移开左下密集的样本符号和绿箭注记，细化分布边线以显露重叠区域。核对紫箭终止于黑点、绿箭起自黑点，右下红蓝区域保持分离。"
+        }
+      }
+    },
+    {
+      "id": "3ba86580d047",
+      "title": "FOCUS & RePAIR: Mitigating Text Degeneration via Token-Level Guidance For Pruned Large Language Models",
+      "authors": "Junyoung Lee, Sehyeon Park, Shinhyoung Jang, Seonha Ryu, Hojeong Kim, Hyunsei Lee, Il Hong Suh, Yeseong Kim",
+      "rank": "Spotlight",
+      "sha256": "161f9eccb9cf189b5a4e7040b12b13ffb4dab70e74b590bf4568a5e7f811d0ed",
+      "sourcePdfSha256": "2cd4153ed5c50558954d9f58f2f75da61f4e44d1ef0c0ecc882238951c0eae9a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/3ba86580d047.png",
+      "paper": "https://proceedings.mlr.press/v306/lee26bb.html",
+      "conference": "https://icml.cc/virtual/2026/poster/66464",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Student Teacher Token Index",
+      "content": {
+        "zh-CN": {
+          "heading": "双峰教师与单峰学生概率曲线",
+          "analysis": "橙线在两个相隔较远的词元位置形成尖峰，中间降至接近零。绿色学生曲线只有一个较低的宽峰，跨越橙线的谷底，直观展示正向KL下的模式平均。",
+          "draw": "以词元索引为横轴、概率为纵轴，将教师的双峰分布与学生的宽单峰近似叠画在一套坐标上。用橙绿实线和稀疏水平网格，右上角空白区放图例。",
+          "revise": "减轻粗黑轴字和图例边框的视觉重量，给横轴末端的三位数刻度增留右边距。保留学生峰偏左的位置、下降尾部和教师两峰之间的低谷。"
+        }
+      }
+    },
+    {
+      "id": "8ccc2bc3bcee",
+      "title": "Robust and Conjugate Gaussian Process Regression",
+      "authors": "Matias Altamirano, Francois-Xavier Briol, Jeremias Knoblauch",
+      "rank": "Spotlight",
+      "sha256": "37979402b77983d1f7ecfcba6ed8cf5dceb1c2b40c1ef2fda7fdea45194bf20e",
+      "sourcePdfSha256": "4513ac00e920bd68436460a77bd037b924d456786da2e4b8c1536aeb0be2c397",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/8ccc2bc3bcee.png",
+      "paper": "https://proceedings.mlr.press/v235/altamirano24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34974",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "RCGP Data Outliers",
+      "content": {
+        "zh-CN": {
+          "heading": "离群红叉下的两条回归线",
+          "analysis": "灰色观测点沿黑色虚线起伏，红叉散落在主曲线上下。蓝色预测线大体贴近真值，绿色曲线在下方红叉密集处出现多次偏折。",
+          "draw": "在同一坐标系叠放模拟观测与两种高斯过程的预测均值，真值用黑虚线，常规与稳健估计分用绿蓝实线。将离群点画成醒目的红叉，顶部空白区放双列图例。",
+          "revise": "缩小常规观测的灰点并提高透明度，让黑虚线在与蓝线重叠处仍有间断可辨。略减绿线宽度，保留中段的深谷和右侧高峰附近的全部红叉。"
+        }
+      }
+    },
+    {
+      "id": "9fc8baf96f7a",
+      "title": "Flex-Forcing: Towards a Unified Autoregressive and Bidirectional Video Diffusion Model",
+      "authors": "Xinyin Ma, Julius Berner, Chao Liu, Arash Vahdat, Weili Nie, Xinchao Wang",
+      "rank": "Spotlight",
+      "sha256": "a5831a2aa211bcd8a2d84620ead5142c33e54fd4f7b8cb41b05603d5fd88ec0e",
+      "sourcePdfSha256": "37ec623073e8524a7824f528245fd3956992d1ae7022318de1b3198a48ad7432",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/9fc8baf96f7a.png",
+      "paper": "https://proceedings.mlr.press/v306/ma26b.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65566",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "视频帧率与质量散点的虚线连线",
+          "analysis": "青绿、蓝、粉三簇圆点表示不同函数评估次数，灰色粗虚线串起带配置名的点。左侧星号配合横纵辅助线，给出自强制基线的帧率和质量坐标。",
+          "draw": "以硬件实测帧率与VBench分数为双轴，将不同NFE的生成配置着色成三组散点。用星号和浅灰十字线定位基准，仅连接选定配置，并在点旁写明分配方案。",
+          "revise": "将右端两条配置名一上一下错开并向画内移，给重合的粉色点加细轮廓。降低连点灰虚线的粗细，使基准横线和选定配置的中心仍能准确定位。"
+        }
+      }
+    },
+    {
+      "id": "3784e84a2100",
+      "title": "Sequential Neural Score Estimation: Likelihood-Free Inference with Conditional Score Based Diffusion Models",
+      "authors": "Louis Sharrock, Jack Simons, Song Liu, Mark Beaumont",
+      "rank": "Spotlight",
+      "sha256": "d8fe65ac17e0483a90b8d809bf657d24cee4bbc9bd0d845b31c05dd04ea62737",
+      "sourcePdfSha256": "4161e45352ce3a8a247dce0841c2a90f0445653872b9616ca1954ebfaa81a57c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/3784e84a2100.png",
+      "paper": "https://proceedings.mlr.press/v235/sharrock24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34826",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双月后验到高斯云的双向扩散",
+          "analysis": "七幅黑色散点从分离的双月形逐渐扩散为近圆形点云。上方粗箭头由左指右，下方带条件得分项的箭头反向，两端方框分别给出目标后验与参考分布。",
+          "draw": "用等尺寸无刻度方格串起双月样本在多个扩散时刻的截面。上方绘正向方程及右箭头，下方将反向方程嵌入左箭头，在圆圈内标出两过程各自的起止时间变量。",
+          "revise": "减轻上下箭杆与端点圆圈的黑度，为反向公式的梯度项留足宽度。早期两团散点保持原有位置与稀密，检查下方带横线变量的时间下标按从右到左读取。"
+        }
+      }
+    },
+    {
+      "id": "e72efaf2a064",
+      "title": "Relational Invariant Learning for Robust Solvation Free Energy Prediction",
+      "authors": "Yeyun Chen",
+      "rank": "Spotlight",
+      "sha256": "26c354c9ff522e29f2d76903a99a167c7bc2be786a44476bbaad2d57a8e00531",
+      "sourcePdfSha256": "55f495bedda5f64a7bbe87bc1d127e679b832ae8cbe3436c47d223def8211ffd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/e72efaf2a064.png",
+      "paper": "https://proceedings.mlr.press/v267/chen25ct.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43578",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Dielectric constant substructure Solvent",
+      "content": {
+        "zh-CN": {
+          "heading": "介电常数轴串联分子图与分布",
+          "analysis": "左侧蓝粉渐变轴横穿两组分布，竖线强调溶剂间隔，上下分列伪相关与分子相互作用。右侧两排小提琴图分别按介电常数区间和溶剂类别展开。",
+          "draw": "左区沿介电常数轴放置两种溶剂的直方图与结构式，上接相关因素，下接相互作用示意。右区竖排两种分组的小提琴图，各自标注溶剂化能刻度。",
+          "revise": "加深结构式附近的浅色作用箭头，将关系标签移离原子符号。右上图保留无分布轮廓的区间，右下图为长尾留足纵向空间，勿将两套纵轴强行统一。"
+        }
+      }
+    }
+  ]
+}

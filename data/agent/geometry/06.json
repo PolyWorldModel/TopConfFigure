@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 6,
+  "pages": 24,
+  "next": "data/agent/geometry/07.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "fec07d4c951c",
+      "title": "Lagrangian Flow Networks for Conservation Laws",
+      "authors": "F. Arend Torres, Marcello Massimo Negri, Marco Inversi, Jonathan Aellen, Volker Roth",
+      "rank": "Spotlight",
+      "sha256": "acff5efbf86dca3e5b328b2f27c378f78ea26c75dcc201ff130cd8b718cd9c33",
+      "sourcePdfSha256": "a3f649420f4d1cda107618928a6f6d2c8c9f8f017138769b6443ade7925a6488",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.16846",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/fec07d4c951c.png",
+      "paper": "https://arxiv.org/abs/2305.16846",
+      "conference": "https://iclr.cc/virtual/2024/poster/18767",
+      "pdf": "https://arxiv.org/pdf/2305.16846#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三层密度切片间的流体轨迹",
+          "analysis": "左边蓝色高斯热图表示基准密度，右边沿时间轴叠放三张形变网格。蓝斑标密度，淡紫箭头示速度，跨层红线追踪流体微团的位置变化。",
+          "draw": "左侧保留二维基准分布，右侧以斜视方式叠放不同时刻的网格切片。逐层绘制密度斑与速度场，用红色细曲线串联对应微团，外侧标正逆变换。",
+          "revise": "提高淡紫向量与灰网格之间的反差，让红轨迹在切片前后有明确遮挡关系。把最右侧实弧和点弧稍拉开，核对正向与逆向公式的箭头归属。"
+        }
+      }
+    },
+    {
+      "id": "f1f89a4eab39",
+      "title": "Characterizing the Expressivity of Fixed-Precision Transformer Language Models",
+      "authors": "Jiaoda Li, Ryan Cotterell",
+      "rank": "Spotlight",
+      "sha256": "60c172f03a3b4af6a88afedebdc18c8ca311e286f36e4d9fc81452044502d05f",
+      "sourcePdfSha256": "14184fbf85924042ac2e4ea36c1dda33901c8ee56ab4a06710f7418978390f7e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.23623",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/f1f89a4eab39.png",
+      "paper": "https://arxiv.org/abs/2505.23623",
+      "conference": "https://neurips.cc/virtual/2025/poster/120165",
+      "pdf": "https://arxiv.org/pdf/2505.23623#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "PODFA monoid left-deterministic",
+      "content": {
+        "zh-CN": {
+          "heading": "红黑有向边串联定理与引理",
+          "analysis": "左侧三种形式表示以黑色双向边组成三角形，中央加粗的时序逻辑符号连接左右。红边旁沿线排印定理或引理编号，标明论文新增的推导关系。",
+          "draw": "用无框数学节点构建定理关系图，左边安排已有等价关系，右边区分变换器和变换器语言模型。新结果用红边表示，沿每条边写出对应定理编号。",
+          "revise": "加宽最右竖边与定理编号的间隙，移开中央两条斜线端点旁的文字。逐条保留单向和双向箭头，核准逻辑符号中的上标、方括号与关系符。"
+        }
+      }
+    },
+    {
+      "id": "3e7226297f14",
+      "title": "ECLipsE: Efficient Compositional Lipschitz Constant Estimation for Deep Neural Networks",
+      "authors": "Yuezhu Xu, S. Sivaranjani",
+      "rank": "Spotlight",
+      "sha256": "0d8382d076ee2e79c9de309538ee6635d73fe5d3cf487a531bef06e54c97c578",
+      "sourcePdfSha256": "6fed9017f76e44b1d3711b6e52994323bcb90d429da5d6d8dd9dd473fdecec42",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.04375",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/3e7226297f14.png",
+      "paper": "https://arxiv.org/abs/2404.04375",
+      "conference": "https://neurips.cc/virtual/2024/poster/96554",
+      "pdf": "https://arxiv.org/pdf/2404.04375#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "系数跨越一时的椭圆包含关系",
+          "analysis": "两幅同心椭圆图以系数大于一或小于一分栏。绿色区域从外圈变为内圈，粉色范围与倾斜蓝椭圆叠合，彩色点线标出各方向的边界距离。",
+          "draw": "从公共中心绘制水平绿、粉椭圆和倾斜的蓝椭圆，使两栏绿色轮廓的内外位置随条件改变。沿坐标方向和斜方向加点线箭头，矩阵表达式贴近对应色域。",
+          "revise": "将左图较长的矩阵项分行放进绿色留白，右图向量符号避开蓝粉轮廓接近处。提高点线箭头对比度，检查各射线端点仍在相应边界上。"
+        }
+      }
+    },
+    {
+      "id": "42db2d3fc3d0",
+      "title": "LSEnet: Lorentz Structural Entropy Neural Network for Deep Graph Clustering",
+      "authors": "Li Sun, Zhenhao Huang, Hao Peng, Yujie Wang, Chunyang Liu, Philip S. Yu",
+      "rank": "Oral",
+      "sha256": "23054763b47f2f7c096aaf2d5d8cfb1351fa697a6d3123b915dd02b6c5df4397",
+      "sourcePdfSha256": "5c0f233e5e3ae5f5b63ef65e197cd491823ce8c3ab9fda0b68dc7602bd8c0d2d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/42db2d3fc3d0.png",
+      "paper": "https://proceedings.mlr.press/v235/sun24g.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35538",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "LSEnet Graph Hyperbolic partitioning tree",
+      "content": {
+        "zh-CN": {
+          "heading": "编号图节点到双曲分区树",
+          "analysis": "左边十个浅蓝节点以直边相连，中间模型箭头指向淡黄圆盘。右侧相同编号移至树叶，弯曲边把它们接到彩色内部节点，中心灰点联结左右子树。",
+          "draw": "将原始图和双曲树放在模型名称箭头两端。左侧保留节点编号与邻接，右侧沿圆周分布蓝色叶子，用平滑曲线向内逐层合并，以不同色点区分分支。",
+          "revise": "加深叶节点的浅蓝填色，给圆盘上方的编号留足白边。沿左右两图逐个核对零至九各出现一次，彩色内部节点不加编号，弧线与白字错开。"
+        }
+      }
+    },
+    {
+      "id": "2f961b4f2acf",
+      "title": "Softmax Transformers are Turing-Complete",
+      "authors": "Hongjian Jiang, Michael Hahn, Georg Zetzsche, Anthony Widjaja Lin",
+      "rank": "Oral",
+      "sha256": "11385452a610bb25a9daa5eff1f426ff05f667a49970c960b8781986242ac6bc",
+      "sourcePdfSha256": "ac6cb51c33ff37f87f1554ca9817ca8265a7c97bb3292c4e83bcdf57633491ee",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.20038",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/2f961b4f2acf.png",
+      "paper": "https://arxiv.org/abs/2511.20038",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010578",
+      "pdf": "https://arxiv.org/pdf/2511.20038#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "start",
+      "content": {
+        "zh-CN": {
+          "heading": "双计数器的自环与停机边",
+          "analysis": "起始箭头从左侧进入单圈状态，顶端自环标出正值条件和计数变化。横向长箭头携带零值条件，直接通向右端双圈状态。",
+          "draw": "排一张横向双计数器状态图。让起始边进入左节点，正值分支向上回环并标注更新向量，零值分支在两节点之间水平展开，终态画成同心双圈。",
+          "revise": "为自环标签留出独立的顶边间距，调低横边标注使其与自环公式分层。保留两个转移编号、条件及有序数对中的负号，箭头尖端紧贴外圈。"
+        }
+      }
+    },
+    {
+      "id": "b652b47511bb",
+      "title": "Evaluating the World Model Implicit in a Generative Model",
+      "authors": "Keyon Vafa, Justin Y. Chen, Ashesh Rambachan, Jon Kleinberg, Sendhil Mullainathan",
+      "rank": "Spotlight",
+      "sha256": "fac90e5e3a875806718bd86d4d39a52ff16a94459ab6ed5d3cad8de5076463d4",
+      "sourcePdfSha256": "36b330af8f170f6f195dc7fead4da7b9cfd77a318576475bdbd1b5c7e0475dfc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.03689",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/b652b47511bb.png",
+      "paper": "https://arxiv.org/abs/2406.03689",
+      "conference": "https://neurips.cc/virtual/2024/poster/94550",
+      "pdf": "https://arxiv.org/pdf/2406.03689#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Interior Myhill-Nerode Boundary Valid for",
+      "content": {
+        "zh-CN": {
+          "heading": "双色序列树与两局连棋",
+          "analysis": "左框由下向上展开序列树，红蓝半圆共存表示对两个状态都有效，绿弧标示边界。右框并排两块紫底棋盘，以不同棋子排布给出状态实例。",
+          "draw": "在左框画由根向上分叉的序列树，用纯红、纯蓝、双色和空心圆表示两状态下的有效性，叠加绿色边界曲线。右框按原始局面逐格画两张等尺寸连棋盘。",
+          "revise": "细化经过节点的绿色弧线，让双色圆的分界仍可辨识。将状态色图例限制在树图下方，棋盘保持红黑棋子与白色空位，逐列比对两盘落子高度。"
+        }
+      }
+    },
+    {
+      "id": "3dbd01435622",
+      "title": "GOLD: Geometric Optimized Latent Diffusion for Structure-Aware RNA Inverse Folding",
+      "authors": "Qi Si and Xuyang Liu and Penglei Wang and Shuo Su and Limei Han and Mengzhu Li and Xin Guo and Yuan Qi and Yuan Cheng",
+      "rank": "Spotlight",
+      "sha256": "0758c1ed95ef0af9e96e9fbd72ba168995601c15b4d5e135d6019a8b92ac9523",
+      "sourcePdfSha256": "8490af316514c78d3ddc9e4690ec15d5fb9f0692223c2c9053032b15c4c6bcc6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.22992",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/3dbd01435622.png",
+      "paper": "https://arxiv.org/abs/2610.22992",
+      "conference": "https://neurips.cc/virtual/2026/poster/153434",
+      "pdf": "https://arxiv.org/pdf/2610.22992#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "clash",
+      "content": {
+        "zh-CN": {
+          "heading": "核糖核酸扭转角局部放大",
+          "analysis": "左侧灰色链状全貌以橙圈选取局部，蓝线引至右侧球棍放大图。粉蓝两处碱基各有橙色外轮廓，红色角标与黄色双箭头提示扭转和空间邻近关系。",
+          "draw": "在白底左侧放原始核糖核酸整体结构，沿选区两端引线到圆角放大窗。保留灰色骨架和粉蓝碱基球棍，逐处标出糖苷扭转角，在相邻轮廓间标注潜在碰撞。",
+          "revise": "放大扭转角符号与连接原子的小字，将黄色提示移至两轮廓间隙上方。核查两条红色角标各自贴合原图所示键位，保持球棍方向和局部选区不变。"
+        }
+      }
+    },
+    {
+      "id": "f45c89193898",
+      "title": "The Complexity of Two-Team Polymatrix Games with Independent Adversaries",
+      "authors": "Alexandros Hollender, Gilbert Maystre and Sai Ganesh Nagarajan",
+      "rank": "Oral",
+      "sha256": "cfd18c1ca6caac7bca037e39ba7ba6f4364cc3b38d13ddf089a951606931c865",
+      "sourcePdfSha256": "345b7f3a9b47023c1363992aaa101e63fc6e5a94a1d51631432fa9e64fecdbee",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.07398",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/f45c89193898.png",
+      "paper": "https://arxiv.org/abs/2409.07398",
+      "conference": "https://iclr.cc/virtual/2025/oral/31908",
+      "pdf": "https://arxiv.org/pdf/2409.07398#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "square",
+      "featured": false,
+      "keywords": "TFNP PPAD",
+      "content": {
+        "zh-CN": {
+          "heading": "全搜索问题类的菱形包含图",
+          "analysis": "底部的 P 经竖箭头指向 CLS，再向左上与右上分出两条灰箭头，分别经过 PLS 和 PPAD 汇入 TFNP。左右等高的排布便于追踪两条包含链。",
+          "draw": "在白底上居中排列 P、CLS 与顶层 TFNP，把 PLS 和 PPAD 分放在中间层两侧。用五条灰色箭头从较小类指向包含它的类，保留菱形内部空白。",
+          "revise": "以中轴校准上下三个缩写，按文字实际宽度调整四根斜箭头与字母的间隙。确认底端竖箭头朝上，两侧类别之间保持无连边。"
+        }
+      }
+    }
+  ]
+}

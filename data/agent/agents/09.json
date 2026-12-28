@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 9,
+  "pages": 11,
+  "next": "data/agent/agents/10.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "c0975b2f9de1",
+      "title": "When Does Divide and Conquer Work for Long Context LLM? A Noise Decomposition Framework",
+      "authors": "Zhen Xu, Shang Zhu, Jue Wang, Junlin Wang, Ben Athiwaratkun, Chi Wang, James Zou, Ce Zhang",
+      "rank": "Poster",
+      "sha256": "50b1450b92e854f308336238a2aae25b4d614a16202691a7a6b6c05989da10b7",
+      "sourcePdfSha256": "d23106b0267afeb7032426c299f62122ea0a115538560de8d9bd22a560eabdc9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.16411",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/c0975b2f9de1.png",
+      "paper": "https://arxiv.org/abs/2506.16411",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008392",
+      "pdf": "https://arxiv.org/pdf/2506.16411#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "长文分治中的局部候选与全局排序",
+          "analysis": "上路把长文拆给多个执行者，再交管理者汇总。下路规划器同时连向两类角色，右栏三张文字卡用加粗词组说明全局次小值与分块最小两项的关系。",
+          "draw": "用上下两路区分文档分发和任务规划。上排从多页文档连到并行执行者及管理者，下排将原问题交给规划器，右侧按原任务、局部任务、汇总任务分卡说明。",
+          "revise": "给执行者旁的局部任务气泡多留一行，避免碰到汇总括号。右栏仅突出与数量和排序有关的词，核对每块交出两项、汇总取第二小项的角色分工。"
+        }
+      }
+    },
+    {
+      "id": "078125de9051",
+      "title": "GUI Exploration Lab: Enhancing Screen Navigation in Agents via Multi-Turn Reinforcement Learning",
+      "authors": "Haolong Yan, Yeqing Shen, Xin Huang, Jia Wang, Kaijun Tan, Zhixuan Liang, Hongxin Li, Zheng Ge, Osamu Yoshie, Si Li, Xiangyu Zhang, Daxin Jiang",
+      "rank": "Poster",
+      "sha256": "c680d743341c1c6055d13ffc25acd25281e9095f4fc1bedf674a81b095430eb7",
+      "sourcePdfSha256": "be37b095732ae4f72f19241141e4bf3d6f1949b52cf8772cfee98c442d6f1d7a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.02423",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/078125de9051.png",
+      "paper": "https://arxiv.org/abs/2512.02423",
+      "conference": "https://neurips.cc/virtual/2025/poster/117497",
+      "pdf": "https://arxiv.org/pdf/2512.02423#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "C. SFT Memorize E. MT-RL Explore Start Page",
+      "content": {
+        "zh-CN": {
+          "heading": "页面跳转绕行与导航树探索",
+          "analysis": "上排以点击手势串起五张页面，绿箭与红色回弧区分前进路径和绕行，右上将其映射到导航树。下排固定分散的节点对，逐格增加泛化和探索连接。",
+          "draw": "从起点到目标画一串界面卡片，把点击步骤标在按钮附近。右侧用同色定位标记压缩成导航树，下排三图在相同节点布局上分别表示记忆、泛化和多轮探索。",
+          "revise": "移开第三张页面上相邻的步骤文字和手势图标，保留绕到第四页再返回的红色弧线。增粗树图中的回退虚线，核对起终点色标与下方探索图一致。"
+        }
+      }
+    },
+    {
+      "id": "ddf288eb6833",
+      "title": "Interactive Speculative Planning: Enhance Agent Efficiency through Co-design of System and User Interface",
+      "authors": "Wenyue Hua, Mengting Wan, Shashank Vadrevu, Ryan Nadel, Yongfeng Zhang, and Chi Wang",
+      "rank": "Poster",
+      "sha256": "e0561de60149bfb8da383d522ba3159457a695bb6ab739d2ed29821f6776fb40",
+      "sourcePdfSha256": "0d320a050baede9a90ac1cbe485f322d13531e3210c4e8cb58ea17eb5d4a94de",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.00079",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/ddf288eb6833.png",
+      "paper": "https://arxiv.org/abs/2410.00079",
+      "conference": "https://iclr.cc/virtual/2025/poster/30539",
+      "pdf": "https://arxiv.org/pdf/2410.00079#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "Handle Mechanism target agent",
+      "content": {
+        "zh-CN": {
+          "heading": "用户介入推测规划的双向界面",
+          "analysis": "顶框内两类智能体围绕齿轮交互，错位色条表示并行规划。右侧长箭头把结果重排成底部清单，左侧回传介入信息，手形标出用户参与的具体一步。",
+          "draw": "按规划器、用户、界面三层组织画面，顶部两机器人之间画双向弧箭和交叠任务条。底部清单用勾与手指标进度，外围两条长箭分别表示重排下发和主动交互回传。",
+          "revise": "将长箭旁的说明贴近各自箭杆，用户旁的查询、交互和进度文字分别靠近短箭。统一任务条和清单的条目次序，把手指与末项基线对齐，区别于已完成的绿勾。"
+        }
+      }
+    },
+    {
+      "id": "e5ec855a9bc7",
+      "title": "InvestESG: A multi-agent reinforcement learning benchmark for studying climate investment as a social dilemma",
+      "authors": "Xiaoxuan Hou, Jiayi Yuan, Joel Z. Leibo, Natasha Jaques",
+      "rank": "Poster",
+      "sha256": "588ec1860c61be8d28d474d50d2f558a3626fab98ac2bae9c75d537fe3e5b10c",
+      "sourcePdfSha256": "7e1a2432edbe3f9a27f34e874dadf8de64c681719bce91976d22787bef1fb98e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.09856",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/e5ec855a9bc7.png",
+      "paper": "https://arxiv.org/abs/2411.09856",
+      "conference": "https://iclr.cc/virtual/2025/poster/31135",
+      "pdf": "https://arxiv.org/pdf/2411.09856#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "企业两类投入与评分反馈",
+          "analysis": "左侧投资者将资金交给中央企业，实线分向减排和漂绿两类投入。虚线把两条路径引回上方评分表盘，另一条从政府指向披露环节，只有减排线通往地球。",
+          "draw": "采用图标式因果图，底部由投资者、工厂、树林和宣传图标构成资金路径，右端放地球。上方安排评分表盘与政府，用弯虚线和不同数量的加号表达评分反馈。",
+          "revise": "将树林与宣传图标上下拉开，给通往地球的实线留出独立通道。两条评分虚线改用不同弧高，保留各自的加号数量，政府披露箭头单独落到表盘上方。"
+        }
+      }
+    },
+    {
+      "id": "221d7f43978e",
+      "title": "MF-LLM: Simulating Population Decision Dynamics via a Mean-Field Large Language Model Framework",
+      "authors": "Qirui Mi, Mengyue Yang, Xiangning Yu, Zhiyu Zhao, Cheng Deng, Bo An, Haifeng Zhang, Xu Chen, Jun Wang",
+      "rank": "Poster",
+      "sha256": "644b21dedee1c696f7834538ea68b3747cbf0730eb9fdb7f500468ed68bd29ff",
+      "sourcePdfSha256": "4ec54bc4a19579ad0abaed53dd5d3225176737456db722f2e35f889a05f15ea7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.21582",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/221d7f43978e.png",
+      "paper": "https://arxiv.org/abs/2504.21582",
+      "conference": "https://neurips.cc/virtual/2025/poster/116242",
+      "pdf": "https://arxiv.org/pdf/2504.21582#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Mean Field Mean Field Model Update",
+      "content": {
+        "zh-CN": {
+          "heading": "个体决策与群体信号的时序反馈",
+          "analysis": "上方三组人物沿时间推进，彩色虚线和对话框将个体发言连到传播趋势。下方蓝色策略模型生成行动，绿色平均场模型更新群体信号，底部紫色六边形沿回路传到下一步。",
+          "draw": "画一条事件触发的群体时间线，在三个时刻放人物、发言和跨时刻虚线，右端附真实与预测趋势。下方以圆、三角、六边形编码状态、行动和平均场，连接两个语言模型形成反馈。",
+          "revise": "把上下层之间的虚线移开时刻下标，并将群体信号回箭放在两个公式框之间。缩小机器人对话气泡，扩大右上趋势图，让实测线与多种预测线的起始位置清楚可辨。"
+        }
+      }
+    },
+    {
+      "id": "84c75babc4f8",
+      "title": "MLRC-Bench: Can Language Agents Solve Machine Learning Research Challenges?",
+      "authors": "Yunxiang Zhang, Muhammad Khalifa, Shitanshu Bhushan, Grant D Murphy, Lajanugen Logeswaran, Jaekyeom Kim, Moontae Lee, Honglak Lee, Lu Wang",
+      "rank": "Poster",
+      "sha256": "ec1fd186e09c753e58aab672bb2ce5575e925d5019bbab507de9a39224095c46",
+      "sourcePdfSha256": "51439da5b513aff3a78f6cc93f99238a019ee3c9a4f3d88ef1d24e2975e1252b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.09702",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/84c75babc4f8.png",
+      "paper": "https://arxiv.org/abs/2504.09702",
+      "conference": "https://neurips.cc/virtual/2025/poster/121415",
+      "pdf": "https://arxiv.org/pdf/2504.09702#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Effectiveness Simplicity Efficiency",
+      "content": {
+        "zh-CN": {
+          "heading": "竞赛任务卡与双路评分",
+          "analysis": "左侧蓝边叠卡盛放任务、人类思路和初始代码，底部灰箭头经语言智能体指向实现。右边分出绿色客观评分与经思路解释的红色主观评价。",
+          "draw": "画出多场竞赛共用的任务包，在文件树旁区分只读和不可读权限。把智能体实现放在右下，向上分接评分器和解释器，顶端用小散点图提出两类评价的相关性问题。",
+          "revise": "给两条上行箭头各留独立窄栏，避免解释器名称压住实现框线。沿客观评分外围保留灰虚线边界，让红色主观评价仍明确处在基准之外。"
+        }
+      }
+    },
+    {
+      "id": "45a71460fff0",
+      "title": "MLZero: A Multi-Agent System for End-to-end Machine Learning Automation",
+      "authors": "Haoyang Fang, Boran Han, Nick Erickson, Xiyuan Zhang, Su Zhou, Anirudh Dagar, Jiani Zhang, Ali Caner Turkmen, Cuixiong Hu, Huzefa Rangwala, Ying Nian Wu, Bernie Wang, George Karypis",
+      "rank": "Poster",
+      "sha256": "de41c39819b7c4ce2c3a36c39eddb5a488a83b0c7c84b3d645afb49573d92352",
+      "sourcePdfSha256": "379864eb1c159f7ee8e5dec4c3f576d07d3e4bfe4b6d9c174c3169dbf99f439e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.13941",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/45a71460fff0.png",
+      "paper": "https://arxiv.org/abs/2505.13941",
+      "conference": "https://neurips.cc/virtual/2025/poster/119504",
+      "pdf": "https://arxiv.org/pdf/2505.13941#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Perception Memory Output",
+      "content": {
+        "zh-CN": {
+          "heading": "感知记忆与迭代编码协作图",
+          "analysis": "底部横线串联查询、自动处理和输出三站。中段粉色面板左放感知，右上放记忆，右下以图标串起代码执行与反馈，机器人标示各专职智能体。",
+          "draw": "从数据文件夹和可选指令起笔，中央用感知大框紧邻上下堆放的记忆与迭代生成框。围绕循环箭头布置分工机器人，右端分别画可用模型和预测结果。",
+          "revise": "为任务理解、库选择两枚机器人加宽间隔并把名称各排两行。将反馈区日志与指标图标下的文字分隔清楚，保留记忆和执行两层的位置关系。"
+        }
+      }
+    },
+    {
+      "id": "231a10aaf477",
+      "title": "When Debate Helps: Proposal Supply and Verification-Aware Readout in Multi-Agent Reasoning",
+      "authors": "Zihao Zhao, Tunyu Zhang, Haizhou Shi, Yusong Zhao, Xinxi Zhang, Hao Wang",
+      "rank": "Poster",
+      "sha256": "15a5dc0303773ac7ce4c650c67b8893bcb194a41ee5a01bc5f88a85b1d469c67",
+      "sourcePdfSha256": "d83ef3aed6d362643d16970bb06f0bc395119233d80fcd004f59217be9fbf96f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.04686",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/231a10aaf477.png",
+      "paper": "https://arxiv.org/abs/2610.04686",
+      "conference": "https://neurips.cc/virtual/2026/poster/154779",
+      "pdf": "https://arxiv.org/pdf/2610.04686#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "投票与辩论的问题覆盖区",
+          "analysis": "左列半透明圆表示各智能体能提出正确答案的范围，上排重叠、下排分散。中列对照一次投票和多轮互联，右列实色区域给出最终答对的范围。",
+          "draw": "将问题空间画成四个等大的虚线圆，左列展示候选覆盖，右列展示深色读出区。中间上排用并列投票卡，下排用三层互联卡，以勾叉连回对应结果。",
+          "revise": "细化多轮互联的黑线，让绿色连接突出。错开从末排三张答对卡片通向右侧勾号的绿弧，保留投票结果的小块蓝区和辩论结果的大片橙区。"
+        }
+      }
+    }
+  ]
+}

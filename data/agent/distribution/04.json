@@ -1,0 +1,264 @@
+{
+  "purpose": "distribution",
+  "page": 4,
+  "pages": 13,
+  "next": "data/agent/distribution/05.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "97eb36a21128",
+      "title": "A Derandomization Framework for Structure Discovery: Applications in Neural Networks and Beyond",
+      "authors": "Nikos Tsikouras, Yorgos Pantis, Ioannis Mitliagkas, Christos Tzamos",
+      "rank": "Poster",
+      "sha256": "59b827feba6d5c98b67836cb5bd20f47d1fa6991d4c9d0481e3e1d1e666ec725",
+      "sourcePdfSha256": "d8525e802b7a7e16cb0e846418a2b27609b4a9495f5caed6b31becdbed607426",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.19382",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/97eb36a21128.png",
+      "paper": "https://arxiv.org/abs/2510.19382",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008374",
+      "pdf": "https://arxiv.org/pdf/2510.19382#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "正负最优权重向零收拢",
+          "analysis": "横轴为正则化参数，蓝色散点记录每次求得的最优权重。零值红虚线把正负解分开，左端上下两支较为分散，右端的点逐渐密集于零线附近。",
+          "draw": "用独立蓝点展示各正则化参数下的全局最优权重，纵轴同时容纳正负值。以细红虚线横贯零点，让上下分支和近零散点的分布均可观察，保留原始采样位置。",
+          "revise": "将红色基线移到散点下层，适当减小点径并增加透明度，露出右侧接近零的细微偏差。保留左侧零线附近的孤立点，勿镜像补点或连接成连续分支。"
+        }
+      }
+    },
+    {
+      "id": "fb6f09838a29",
+      "title": "Statistical Query Hardness of Multiclass Linear Classification with Random Classification Noise",
+      "authors": "Ilias Diakonikolas, Mingchen Ma, Lisheng Ren, Christos Tzamos",
+      "rank": "Oral",
+      "sha256": "3ad4cc8146be308764c869aa877b5efd72e17b6f8a42b85fea2cd9890f5764fa",
+      "sourcePdfSha256": "8569dfdd8e15941f561b2a9f9c8b51c03c9281facae00b8db757976c2877de64",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/fb6f09838a29.png",
+      "paper": "https://proceedings.mlr.press/v267/diakonikolas25f.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45937",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "交错概率密度柱与三条判别多项式",
+          "analysis": "红蓝窄柱在原点两侧交错排列，外围轮廓逐渐重叠。红蓝多项式在中央区间反复穿越，绿色曲线横跨全域，横轴用 δ 的倍数提示区间位置。",
+          "draw": "共用一条以 δ 标度的横轴，叠画两组半透明窄密度柱和三条判别多项式。把零点置中，红蓝沿用分布配色，第三条用绿色，图例分列填充样块和细线。",
+          "revise": "将横轴数字下移至独立刻度带，避免正负两倍 δ 附近的陡峭曲线盖住符号。给红蓝重叠柱加不同边线纹理，底部越界的曲线以边界标记说明显示范围。"
+        }
+      }
+    },
+    {
+      "id": "bd59c53ef7c2",
+      "title": "AP-OOD: Attention Pooling for Out-of- Distribution Detection",
+      "authors": "Claus Hofmann, Christian Huber, Bernhard Lehner, Daniel Klotz, Sepp Hochreiter, Werner Zellinger",
+      "rank": "Poster",
+      "sha256": "520dd56a594b1402150d2a3bb690932d7d7e3b1de8476ed5ed522900ae5d40f9",
+      "sourcePdfSha256": "9efd552c636de384603d258e0f6d046c45160c59e2252c5150e48a64b775a2f1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.06031",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/bd59c53ef7c2.png",
+      "paper": "https://arxiv.org/abs/2602.06031",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008255",
+      "pdf": "https://arxiv.org/pdf/2602.06031#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "交叉序列取均值后的距离重叠",
+          "analysis": "左图两类成对词元分别沿两条对角线连接，组成蓝橙交叉。中图用叉号显示两类均值都聚在原点，右图重叠的马氏距离直方图配红叉提示区分困难。",
+          "draw": "先在平面四角画两类样本簇，连接同序列的对角端点。第二幅沿用相同坐标，去掉连线并加均值叉号。末幅用共用分箱叠画两类均值池化后的距离频数。",
+          "revise": "降低左图交叉线束的不透明度，给端点描细白边。中图均值符号改为叉和加号以便辨认，右图为两组直方柱叠加彩色轮廓，保留远端稀疏分箱。"
+        }
+      }
+    },
+    {
+      "id": "10a3385bf2c7",
+      "title": "Neural Collapse meets Differential Privacy: Curious behaviors of NoisyGD with Near-Perfect Representation Learning",
+      "authors": "Chendi Wang, Yuqing Zhu, Weijie J Su, Yu-Xiang Wang",
+      "rank": "Oral",
+      "sha256": "50f192081b2f3b86128ea8ee14c84c7cf67cd7361855509bc0d51edd90efaab6",
+      "sourcePdfSha256": "46633846de24279e6be7b20ba5df176a3e338e53a0763b0b6c2b84a19c1883a8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/10a3385bf2c7.png",
+      "paper": "https://proceedings.mlr.press/v235/wang24cu.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35564",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三类特征点云沿三叉方向收拢",
+          "analysis": "四个无坐标小景从左到右记录训练过程。红青等色的三叉线段从错开逐渐靠拢，散在周围的小球也向三个端点集中，末幅只见紧密重叠的端点组。",
+          "draw": "横排四个训练快照，每幅以共同中心连接三类特征方向，样本画成细小半透明球，方向端点用大球。沿时间顺序保留各帧离散程度和端点偏转角度。",
+          "revise": "拉开前两幅快照之间的距离，避免相邻点云混在一起。减弱端点高光，用细边线显示末幅红青方向的贴合处，不挪动点云来人为制造间隔。"
+        }
+      }
+    },
+    {
+      "id": "72dc76029a19",
+      "title": "Suitability Filter: A Statistical Framework for Classifier Evaluation in Real-World Deployment Settings",
+      "authors": "Angéline Pouget, Mohammad Yaghini, Stephan Rabanser, Nicolas Papernot",
+      "rank": "Oral",
+      "sha256": "95e0b2290ca8543c34e5a7a271ac1cb90d594a426362844f2f89c65b7c7082d0",
+      "sourcePdfSha256": "f6f19d886267fb1c656fa82f70e3bc04dc7afad7a70510351504944882adbe83",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/72dc76029a19.png",
+      "paper": "https://proceedings.mlr.press/v267/pouget25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45090",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "SUITABLE Test Data SUITABLE User Data",
+      "content": {
+        "zh-CN": {
+          "heading": "预测正确概率密度与容忍区间",
+          "analysis": "红、蓝、绿曲线展示不同数据上的预测正确概率分布，同色竖虚线给出各自均值。蓝线均值左侧的浅黄带用双向箭头标出允许的下降幅度。",
+          "draw": "以样本预测正确概率为横轴，叠画测试集和两种用户数据的密度曲线。用三段浅色背景区分适用性范围，从测试均值向左量出容忍宽度 m。",
+          "revise": "把图例拆成曲线与底色两组，降低背景饱和度，让红绿曲线交叉处更清楚。将橙色双箭头端点分别对齐红黄分界和蓝色均值线。"
+        }
+      }
+    },
+    {
+      "id": "cc1222fd42db",
+      "title": "BALM: A Model-Agnostic Framework for Balanced Multimodal Learning under Imbalanced Missing Rates",
+      "authors": "Phuong-Anh Nguyen, Tien Anh Pham, Duc-Trong Le, Cam-Van Thi Nguyen",
+      "rank": "Poster",
+      "sha256": "30977574729665eb0c6f663b9a115e7c1e4a683d663fb736e1c475d0562cda43",
+      "sourcePdfSha256": "a0cb3211374a1d1e50676655f92dca6908c3d44b090b2638f9b6c219317a37dd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.19718",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/cc1222fd42db.png",
+      "paper": "https://arxiv.org/abs/2603.19718",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/36168",
+      "pdf": "https://arxiv.org/pdf/2603.19718#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三模态缺失率并排直方图",
+          "analysis": "蓝、绿、黄三幅直方图使用相同的横轴刻度，均在共享缺失率附近形成峰群。细柱边线保留相邻分箱的起伏，便于横向查看各模态的离散程度。",
+          "draw": "在共享缺失率为 0.5 的条件下，将三种模态的实际缺失率分别绘成等宽直方图。采用一致分箱和横轴范围，淡蓝、浅绿和金黄实填，标题置于各图正中。",
+          "revise": "给横轴补上共用的缺失率说明，以细灰线标示 0.5 参考位置。减弱柱边线、扩大刻度文字与图框的间距，保留各箱原始高度和局部峰形。"
+        }
+      }
+    },
+    {
+      "id": "a1c1c223dcc4",
+      "title": "Beyond Heuristic Prompting: A Concept-Guided Bayesian Framework for Zero-Shot Image Recognition",
+      "authors": "Hui Liu, Kecheng Chen, Jialiang Wang, Xianming Liu, Wenya Wang, Haoliang Li",
+      "rank": "Poster",
+      "sha256": "372bf10f1ca90dad10885974ec78c6dd3fe21ba2b715dfb789472efaf121786d",
+      "sourcePdfSha256": "62f46803e5a2c4547a158dacc89f86fd2789dd79d1e79bfb49e07c1bb71a1f9e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.07911",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/a1c1c223dcc4.png",
+      "paper": "https://arxiv.org/abs/2603.07911",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/36752",
+      "pdf": "https://arxiv.org/pdf/2603.07911#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两类提示相似度的正态分位图",
+          "analysis": "同一批大白鲨图像分别匹配大白鲨和豪猪提示，左右用蓝点呈现样本分位数，红线给出正态参照。右图高分位处明显上翘，左上角小框列出分布统计量。",
+          "draw": "把同类与异类提示的相似度各画成一张正态 Q–Q 图，共用理论分位数横轴。叠加各自红色参考线，左上用不同浅色框列出均值、极值、偏度和峰度。",
+          "revise": "缩小中段重叠蓝点，保留两端离散点形状，尤其让豪猪面板上尾转折清晰可见。统计框内数值按小数点对齐，两图仍使用各自样本分位刻度。"
+        }
+      }
+    },
+    {
+      "id": "9ec61bb455a9",
+      "title": "Control-oriented Clustering of Visual Latent Representation",
+      "authors": "Han Qi, Haocheng Yin, Heng Yang",
+      "rank": "Spotlight",
+      "sha256": "bcfc7248a02b0d4c343820ab32566af8cdcc60a1d77cb6d9119986e9c77232a0",
+      "sourcePdfSha256": "550c92a35ec686855ba56f79c82ad7679c12eb4a49b60ae84b969ae9409aaca6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.05063",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/9ec61bb455a9.png",
+      "paper": "https://arxiv.org/abs/2410.05063",
+      "conference": "https://iclr.cc/virtual/2025/poster/28302",
+      "pdf": "https://arxiv.org/pdf/2410.05063#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Epoch 0 Epoch 10 Epoch 20",
+      "content": {
+        "zh-CN": {
+          "heading": "三类特征点云与均值夹角演化",
+          "analysis": "五个训练时点横向排开，彩色点云上叠有从共同中心出发的黑色向量，星标落在各类均值处。蓝、红两条数字带分别记录向量长度和两两夹角。",
+          "draw": "选取五个非等间隔训练轮次，依次绘出全局中心化后的三类特征散点。用星标和黑线连接类别均值与中心，在每幅图下对齐三项长度和三组角度。",
+          "revise": "提高绿色均值星标的对比度，避免与右下角密集点云混在一起。为两行数字带增设长度和夹角行名，保持类别顺序、角度单位及每列轮次对应关系。"
+        }
+      }
+    }
+  ]
+}

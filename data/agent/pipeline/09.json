@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 9,
+  "pages": 26,
+  "next": "data/agent/pipeline/10.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "5bebd4c42936",
+      "title": "Non-asymptotic Approximation Error Bounds of Parameterized Quantum Circuits",
+      "authors": "Zhan Yu, Qiuhao Chen, Yuling Jiao, Yinan Li, Xiliang Lu, Xin Wang, Jerry Zhijian Yang",
+      "rank": "Spotlight",
+      "sha256": "d9ab89d29d198463e11aceca5b26d66491d5bad8efcefd21f94cc11aed2f3667",
+      "sourcePdfSha256": "f96e605eecda1d308a2df6f2a0cfce4f5d2a33eed4ab863ecaaa39bdede2281e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.07528",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/5bebd4c42936.png",
+      "paper": "https://arxiv.org/abs/2310.07528",
+      "conference": "https://neurips.cc/virtual/2024/poster/94787",
+      "pdf": "https://arxiv.org/pdf/2310.07528#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Input Localization",
+      "content": {
+        "zh-CN": {
+          "heading": "量子电路逼近曲线的两条路径",
+          "analysis": "上排在多层电路里反复编码输入，右端叠画蓝色近似曲线与橙色原函数。下排增加分段定位和受控门，输入输出图用相同虚框指向局部区间。",
+          "draw": "左右各布置两张等尺度函数图，中间用叠层矩形画酉算子的线性组合。上排虚线连接输入与三次编码，下排补入定位、测量和编号控制门，突出同一区间的逼近细节。",
+          "revise": "加深叠层电路的浅蓝引线，给测量符号与右向箭头留出间距。沿下排核对定位虚框的两个端点，使其在输入和输出图中对应相同区间，保留控制门的编号顺序。"
+        }
+      }
+    },
+    {
+      "id": "569de8867fd5",
+      "title": "Denoising as Path Planning: Training-Free Acceleration of Diffusion Models with DPCache",
+      "authors": "Bowen Cui, Yuanbin Wang, Huajiang Xu, Biaolong Chen, Aixi Zhang, Hao Jiang, Zhengzheng Jin, Xu Liu, Pipei Huang",
+      "rank": "Poster",
+      "sha256": "eeccedc15f80eb07387b5c452d39c436d82d4e284da01306a2f7f9d4560ad46b",
+      "sourcePdfSha256": "2ae50709ab24047fc9f8537bc0d2c8c78c4ca74210cee6786a0958f6507405b4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.22654",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/569de8867fd5.png",
+      "paper": "https://arxiv.org/abs/2602.22654",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/36824",
+      "pdf": "https://arxiv.org/pdf/2602.22654#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Calibration Trajectory deviation Noise",
+      "content": {
+        "zh-CN": {
+          "heading": "斜纹面积对照三种去噪路径",
+          "analysis": "两条上方路径用红斜纹填出计算轨迹对蓝色原轨迹的偏离。下方由校准得到调度序列，路径间改用绿色斜纹，空实心圆分别标出缓存步与计算步。",
+          "draw": "将固定调度和局部自适应并排放在上方，下方画校准样本、调度路线与全局路径。三图复用同一蓝色参考轨迹，粉色实虚线区分计算和缓存区段，偏差区域填斜纹。",
+          "revise": "降低两端弧形光晕，收紧斜纹到蓝粉两线之间。重点核对交叉处填充边界、空心节点与虚线路段的对应，图例中同时展示两种偏差填色。"
+        }
+      }
+    },
+    {
+      "id": "1b375470f5b9",
+      "title": "Text Embedding is Not All You Need: Attention Control for Text-to-Image Semantic Alignment with Text Self-Attention Maps",
+      "authors": "Jeeyung Kim, Erfan Esmaeili, Qiang Qiu",
+      "rank": "Poster",
+      "sha256": "9ffcea4a7ef4a1e0af7d5a73080b152b487e0136a2338387d4a242239fc78b4f",
+      "sourcePdfSha256": "34eb7771cc6dcb47bfb5759251f1013eafadeaa5c654696f9fef6054be0f7a43",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.15236",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/1b375470f5b9.png",
+      "paper": "https://arxiv.org/abs/2411.15236",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/34195",
+      "pdf": "https://arxiv.org/pdf/2411.15236#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双注意力矩阵引导潜变量更新",
+          "analysis": "上方灰度注意力图经虚箭头指向蓝色相似度矩阵，底部文本编码器引出红色自注意力矩阵。两者的距离梯度在左侧接入潜变量更新，再进入去噪网络。",
+          "draw": "以横向去噪网络为中心，下接文本编码器，上接词元注意力小图。左侧叠放蓝红下三角矩阵，用同色公式符号说明比较项，并将修正量连到当前潜变量的加法节点。",
+          "revise": "把右上角标注从灰度图上移，曲线端点清楚落在待比较的两个词元图上。给左边梯度公式留白，核对负号、时间下标与蓝红矩阵字母的一致性。"
+        }
+      }
+    },
+    {
+      "id": "5ed0a21d44f6",
+      "title": "PrE-Text: Training Language Models on Private Federated Data in the Age of LLMs",
+      "authors": "Charlie Hou, Akshat Shrivastava, Hongyuan Zhan, Rylan Conway, Trang Le, Adithya Sagar, Giulia Fanti, Daniel Lazar",
+      "rank": "Oral",
+      "sha256": "073eed710941daa32adcab8ee3c1d1fa9a1451b00120ebe10513a61abe5abd46",
+      "sourcePdfSha256": "183eba118d5aa0a27bc797cd418fe26751ab269f70d52c5be744bab096b1fb49",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/5ed0a21d44f6.png",
+      "paper": "https://proceedings.mlr.press/v235/hou24c.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35578",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "迭代种子采集与单次文本扩增",
+          "analysis": "多层错开的外框表示多轮采集，客户端直方图经加噪和安全聚合传至服务器，筛选、采样和变体生成组成回路。右侧独立小框汇集各轮种子做扩增。",
+          "draw": "用叠页表现联邦数据迭代，左侧客户端分开画私有数据与合成样本，中央合并直方图，右侧服务器标出阈值和回传箭头。再从各页引线至单次种子扩增框。",
+          "revise": "把服务器下发样本的弧线与客户端回传直方图的连线分开，缩短聚合框附近的空行。核对带波浪号的中间样本和下一轮种子下标，保持最右扩增框在循环之外。"
+        }
+      }
+    },
+    {
+      "id": "5b83e02639a9",
+      "title": "GUARD: Constructing Realistic Two-Player Matrix and Security Games for Benchmarking Game-Theoretic Algorithms",
+      "authors": "Noah Krever, Jakub Černý, Moïse Blanchard, Christian Kroer",
+      "rank": "Spotlight",
+      "sha256": "7db7fbe99339981386c8cbf9b9e737db7f756115b080ac6a5d6f4591ba904dea",
+      "sourcePdfSha256": "98e42e1341ce144d3fc5e27500f77e4732e573598b19313c9a41cce81d568f77",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.14547",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/5b83e02639a9.png",
+      "paper": "https://arxiv.org/abs/2505.14547",
+      "conference": "https://neurips.cc/virtual/2025/poster/121861",
+      "pdf": "https://arxiv.org/pdf/2505.14547#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "GUARD Exporter Trials",
+      "content": {
+        "zh-CN": {
+          "heading": "嵌套博弈类与求解评测分支",
+          "analysis": "左下绿色数据卡以横箭头接入蓝色嵌套类框，向下粗箭头说明继承次序。生成的博弈实例分别进入导出器与求解器，紫框汇总试验评测。",
+          "draw": "将多源数据、博弈类继承、实例生成和求解评测从左至右布置。用嵌套框表现图博弈、安全博弈及领域特例，实例分两路接格式导出和内置求解，外部框架列在下方。",
+          "revise": "收小左侧标题所占空间，扩大实例格式与求解器面板。把两条求解输入线分层布置，继承粗箭头留在类框外，核查导出器与试验模块各自的输入来源。"
+        }
+      }
+    },
+    {
+      "id": "48fcbe0e576f",
+      "title": "ActionPiece: Contextually Tokenizing Action Sequences for Generative Recommendation",
+      "authors": "Yupeng Hou, Jianmo Ni, Zhankui He, Noveen Sachdeva, Wang-Cheng Kang, Ed H. Chi, Julian Mcauley, Derek Zhiyuan Cheng",
+      "rank": "Spotlight",
+      "sha256": "13fab94f6b66ff0a1df72a759cae4451297befac298cb4a21f263c1aaed0e43f",
+      "sourcePdfSha256": "85557badec4c3323341ca81a5b67511a40ef0cf239d9bcb3cc4266389e5928f2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/48fcbe0e576f.png",
+      "paper": "https://proceedings.mlr.press/v267/hou25f.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44439",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Action Token unordered",
+      "content": {
+        "zh-CN": {
+          "heading": "同一动作序列的两种特征分词",
+          "analysis": "顶部四个商品图标对应四色无序特征集，左边弧形箭头引出两种切分。每行特征块与下方词元编号垂直对齐，第二种切分中同一块可跨越相邻颜色。",
+          "draw": "把动作时间顺序与动作内部无序特征分开表达，商品之间用箭头，特征编号放在各自色带内。下方并列两套分段及词元序列，跨动作片段保留两种底色。",
+          "revise": "给两行分段增加上方空白，圈号移到对应块左上角，避免盖住特征编号。逐列核对混色片段只对应一个词元，保留两处相同圈号和各自的特征组合。"
+        }
+      }
+    },
+    {
+      "id": "97c45c01ecc7",
+      "title": "An Efficient Membership Inference Attack for the Diffusion Model by Proximal Initialization",
+      "authors": "Fei Kong, Jinhao Duan, RuiPeng Ma, Hengtao Shen, Xiaofeng Zhu, Xiaoshuang Shi, Kaidi Xu",
+      "rank": "Poster",
+      "sha256": "e9c7a8b8e2f10dc14e521a13e7fbd1af002e1c710fef687974d328bf2b23afd8",
+      "sourcePdfSha256": "c9b128e1d330f387b93cd0d01e67bde64e1585d064a8ee9f05230b08272f8de6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.18355",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/97c45c01ecc7.png",
+      "paper": "https://arxiv.org/abs/2305.18355",
+      "conference": "https://iclr.cc/virtual/2024/poster/17681",
+      "pdf": "https://arxiv.org/pdf/2305.18355#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Threshold Target model member",
+      "content": {
+        "zh-CN": {
+          "heading": "双样本路径与阈值判别示意",
+          "analysis": "浅绿与米色方块分上下两路穿过同一浅黄模型框，内部彩色薄片排成对称结构。外沿回线与中间输出线分层，右侧以竖列、灰框和分叉呈现度量及判别。",
+          "draw": "绘制面向隐私评估的概念图，将两类示例用不同色块编码，模型内部仅保留对称层片示意。右边分区展示输出、汇总度量与判别标签，用一致底色追踪样本类别。",
+          "revise": "将蓝色输出注释置于上下线束中央，给希腊字母下标留白。把外侧回折线与黄色模型虚框拉开距离，统一两类方块的透视角，检查底部两个分类文字未碰边。"
+        }
+      }
+    },
+    {
+      "id": "4cd245d6fc95",
+      "title": "Adaptive Learn-then-Test: Statistically Valid and Efficient Hyperparameter Selection",
+      "authors": "Matteo Zecchin, Sangwoo Park, Osvaldo Simeone",
+      "rank": "Spotlight",
+      "sha256": "0777ead6b12c945ad38d07a9f02a54dba170fabefc408434cd68b02062ebdcff",
+      "sourcePdfSha256": "6f1b0396474cd778df9b6ce2b71b6a0d3a1bf7a74910b553c62f9e743af0163d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/4cd245d6fc95.png",
+      "paper": "https://proceedings.mlr.press/v267/zecchin25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45663",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "电影推荐提示词的分轮筛选与定选",
+          "analysis": "三个灰色圆角框从左到右展示候选提示词生成、分轮交互筛选与校准后择优。框间以集合符号承接候选范围，右侧绿色柱图在最高柱上标出最终选择。",
+          "draw": "以电影推荐为例画离散超参数选择流程。左边让模型文件分出多条候选句，中间沿时间轴排列各轮子集和双向交互，右边对可靠子集画准则柱图，输出单一参数。",
+          "revise": "增大左框候选句的字号并适当加宽文本条，给框间集合表达式预留完整宽度。把右框选择符号垂直对准目标柱，区分可靠集合的帽记与最终单个参数的帽记。"
+        }
+      }
+    }
+  ]
+}

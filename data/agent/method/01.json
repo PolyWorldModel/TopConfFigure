@@ -1,0 +1,202 @@
+{
+  "purpose": "method",
+  "page": 1,
+  "pages": 1,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "layers",
+      "title": "Layer-Condensed KV Cache for Efficient Inference of Large Language Models",
+      "authors": "Haoyi Wu, Kewei Tu",
+      "rank": "Special",
+      "sha256": "f151b30571fa20a3e92ae6006fb69ed6aa83d474d00ac91aeacd69a20cae3092",
+      "sourcePdfSha256": "e9d2900043803b83fe80fb1a84a34030f99741ae595922d2318e07e5cff05b43",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/layers.png",
+      "paper": "https://aclanthology.org/2024.acl-long.602",
+      "conference": "https://aclanthology.org/2024.acl-long.602/",
+      "pdf": "https://aclanthology.org/2024.acl-long.602.pdf#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "架构对照",
+      "content": {
+        "zh-CN": {
+          "heading": "两种架构，差别在哪条边？",
+          "analysis": "左右两幅把同一个词元放在同一列，把同一层放在同一行。两侧的蓝、绿、黄沿列重复，眼睛不用重新辨认节点，能直接对照下层节点接收的连线。\n\n横向依赖有特定含义。按原图注，a → b 表示 b 的查询使用 a 的键和值。把箭头当成普通的执行顺序会读反这张图。",
+          "draw": "请根据我的基线与新方法画并排结构图。先列出两者共有的节点和各自的依赖边。锁定共有节点的位置、大小、颜色，只改变有依据的连线。为每种箭头写一句可核对的含义，把长解释放在图注建议里。交付可编辑 SVG。",
+          "revise": "把我图里两侧同名节点对齐到相同网格，保持原标签、边集合和箭头方向。只移动节点和弯折点，错开交叉线。逐条比对起点和终点，再指出读者最先应该看到的那一处差异。正文与图注不动。"
+        }
+      }
+    },
+    {
+      "id": "experts",
+      "title": "Not All Experts are Equal: Efficient Expert Pruning and Skipping for Mixture-of-Experts Large Language Models",
+      "authors": "Xudong Lu, Qi Liu, Yuhui Xu, Aojun Zhou, Siyuan Huang, Bo Zhang, Junchi Yan, Hongsheng Li",
+      "rank": "Special",
+      "sha256": "c7f5b7aa48f0fa1cbdbabc93beb6232bcdacd5d98b72a2597b36e8cebdb2141c",
+      "sourcePdfSha256": "c073572ea5d630b1f69d276574f5516916a5fd642ee4cbe4d1b1fe00b51c707d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/experts.png",
+      "paper": "https://aclanthology.org/2024.acl-long.334",
+      "conference": "https://aclanthology.org/2024.acl-long.334/",
+      "pdf": "https://aclanthology.org/2024.acl-long.334.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "ACL",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "架构路由",
+      "content": {
+        "zh-CN": {
+          "heading": "八条候选路径，怎样突出两条？",
+          "analysis": "左边是路由器，中间八个等高横条构成候选集，右边两条实线收束到同一输出。珊瑚色连接路由器与入选项，浅蓝色保留其余专家的位置。\n\n先数实线，再看权重。读者可以从右向左追到两个被选专家。浅底白字在缩印时偏弱，自己的图可改用深色字和额外描边。",
+          "draw": "请把我的路由过程画成“选择器、候选集、汇合点”三列。从材料读取候选数和本例选中数，逐行对齐候选与权重。所有候选都要可见，只有实际入选的路径连到汇合点。用强调色和实线双重标记，输出分层 SVG。",
+          "revise": "保留原图所有候选、权重和跳连。压低未选项的底色，提升小字对比度，让汇合线在输出前分开进入。转成灰度后沿输出反查，能否只靠线条找到全部入选项？不要把未选画成已删除。只改图。"
+        }
+      }
+    },
+    {
+      "id": "pruning",
+      "title": "Attention Score is not All You Need for Token Importance Indicator in KV Cache Reduction: Value Also Matters",
+      "authors": "Zhiyu Guo, Hidetaka Kamigaito, Taro Watanabe",
+      "rank": "Special",
+      "sha256": "0092c302fd44159f2127929b1684e7b0cd4cef23fb0d8dfc78b315bd8c5f6293",
+      "sourcePdfSha256": "da30a1bf1b4c70de8af1cd3d528344c60df4f5d8a264142ed51399f29ef429b7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "EMNLP",
+      "year": 2024,
+      "image": "gallery/pruning.png",
+      "paper": "https://aclanthology.org/2024.emnlp-main.1178",
+      "conference": "https://aclanthology.org/2024.emnlp-main.1178/",
+      "pdf": "https://aclanthology.org/2024.emnlp-main.1178.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "ACL",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "流程图剪枝",
+      "content": {
+        "zh-CN": {
+          "heading": "一个元素为什么被删？",
+          "analysis": "上方黄色向量、下方粉色键与中间词元按列对齐。右侧把两个分量汇成分数，最上方虚线再把结果带回左边。读者沿虚线就能找到被删的那一列。\n\n红叉同时落在键和值上，蓝色虚框圈住同一词元。这里的红叉表达成对移除，不能简化成只删一个数值。",
+          "draw": "请从我的材料中选取一个有完整依据的筛选例子。输入对象按列排，每一列对齐其属性。把评分过程放右侧，用一条回指线从决策结果连到受影响对象，并标清保留或移除。没有实例数值时用符号。交付可编辑 SVG。",
+          "revise": "检查我图中输入列、分数列和最终标记是否指向同一对象。对齐错位的外框，把回指线移到矩阵外侧，让运算符与箭头分离。不要改数值、排序或选择结果。若三者矛盾，列出位置，保留原意待核。"
+        }
+      }
+    },
+    {
+      "id": "phases",
+      "title": "ChunkAttention: Efficient Self-Attention with Prefix-Aware KV Cache and Two-Phase Partition",
+      "authors": "Lu Ye, Ze Tao, Yong Huang, Yang Li",
+      "rank": "Special",
+      "sha256": "a3e7a7cc5ab52200eeb6dee1410ac2520c8bf3c3fcc78ab079b5c737f5ad6740",
+      "sourcePdfSha256": "60ffa86c2c9ed3d0ba92190f743ca7c19f521befda9f039a844a1cfc45069e0b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/phases.png",
+      "paper": "https://aclanthology.org/2024.acl-long.623",
+      "conference": "https://aclanthology.org/2024.acl-long.623/",
+      "pdf": "https://aclanthology.org/2024.acl-long.623.pdf#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "ACL",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "流程图阶段",
+      "content": {
+        "zh-CN": {
+          "heading": "两阶段计算如何交接？",
+          "analysis": "左端树和索引表解释数据来自哪里。两个上括号划分按块与按序列处理的阶段，底部虚框集中存放中间结果。视线先横读阶段，再沿下方路径看结果如何复用。\n\n全图接近黑白，层级由括号、虚框和实线承担。树、表和算子共享下标，省去了多条跨图连线。适合有明确索引关系的过程。",
+          "draw": "请把我的两阶段算法画成横向通栏图。左端放输入索引，中部和右侧各用一个括号标阶段。共享结果只画一次，标明谁写入、谁读取。相同对象全程使用原下标。先给出中间量的生产者和消费者，再交付可编辑矢量图。",
+          "revise": "把我图中同一个中间量的多处副本归到共享区域，保留所有读写方向。不要合并名字相似但下标不同的变量。给算子和注释留间隔，在最终栏宽检查上下标，沿一条输入追踪到最终输出。只改图。"
+        }
+      }
+    },
+    {
+      "id": "verify",
+      "title": "Draft & Verify: Lossless Large Language Model Acceleration via Self-Speculative Decoding",
+      "authors": "Jun Zhang, Jue Wang, Huan Li, Lidan Shou, Ke Chen, Gang Chen, Sharad Mehrotra",
+      "rank": "Special",
+      "sha256": "4a0a63ed7807667d232c2ea7319255ed6633fbc49dee5fdceda695e92ebfd7a4",
+      "sourcePdfSha256": "66cfd86ab84c8a453131806c27969aad1bc63c89376cf798bee7e3650ae7fd25",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/verify.png",
+      "paper": "https://aclanthology.org/2024.acl-long.607",
+      "conference": "https://aclanthology.org/2024.acl-long.607/",
+      "pdf": "https://aclanthology.org/2024.acl-long.607.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "时序图生成",
+      "content": {
+        "zh-CN": {
+          "heading": "多轮生成时，哪一步发生了回退？",
+          "analysis": "左边用一个窄列交代模型路径，右边每轮占一行。灰色前缀压低旧信息，绿字、带删除线的红字和蓝字分别指向接受、拒绝与验证预测。每行新增部分形成阶梯。\n\n红色删除线保留失败痕迹，下一行的上下文能检验这一轮到底留下了什么。若只展示终稿，读者无法重建回退过程。",
+          "draw": "请根据我提供的真实逐轮记录绘制过程图。每轮一行，重复前缀左对齐并淡化。用不同字形标出保留、撤回和新增内容。左侧只画一次共有流程，右侧配一个短图例。不要虚构中间步骤。交付文字可单独修改的 SVG。",
+          "revise": "把我图里多次出现的流程框合并为一列，保留每轮原始内容及顺序。给撤回项加删除线，让它在灰度下也能识别。核对每行被保留的内容是否进入下一行，对不上就报告轮次，不改记录或正文。"
+        }
+      }
+    },
+    {
+      "id": "sampling",
+      "title": "SpecHub: Provable Acceleration to Multi-Draft Speculative Decoding",
+      "authors": "Ryan Sun, Tianyi Zhou, Xun Chen, Lichao Sun",
+      "rank": "Special",
+      "sha256": "ffab012169bf0df899d8392ddb01a38394ba2be6fce4c1e0df50e4aa0434daca",
+      "sourcePdfSha256": "522e8c1d09ab02c961e00e0ad75f0b1b0208af02b417e179620b07e220f70651",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "EMNLP",
+      "year": 2024,
+      "image": "gallery/sampling.png",
+      "paper": "https://aclanthology.org/2024.emnlp-main.1148",
+      "conference": "https://aclanthology.org/2024.emnlp-main.1148/",
+      "pdf": "https://aclanthology.org/2024.emnlp-main.1148.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 3",
+      "version": "ACL",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "柱状图概率",
+      "content": {
+        "zh-CN": {
+          "heading": "两个分布为什么能共用一部分？",
+          "analysis": "两组柱子共用横坐标。蓝色和红色表示各自高出的部分，紫色从零起画到两者中较低的一边。黑叉和黄星把读者的注意力从整体分布引向具体采样位置。\n\n紫色高度是逐点最小值。把两组数据直接堆叠会得到总和，改变图意。图中的交集规则比配色更值得借鉴。",
+          "draw": "请按我的两组同口径分布画重叠柱图。先对齐类别和计量单位，再将每个类别较小的值画成公共底段，上方只画各自超出部分。图例注明交集定义。只有提供了实际样本时才标注样本点。交付绘图脚本和矢量图。",
+          "revise": "检查我图中的重叠色是否能从数据复算。将透明叠色换成明确的交集色，保留两组原始柱高、轴范围和样本位置。抽查两组大小关系相反的类别，分别还原两边数值。缺数据时只标出疑点，不估读重画。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 10,
+  "pages": 19,
+  "next": "data/agent/inference/11.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "3e9c9933d781",
+      "title": "Automated Formal Proofs of Combinatorial Identities via Wilf–Zeilberger Guidance and LLMs",
+      "authors": "Beibei Xiong, Hangyu Lv, Junqi Liu, Yisen Wang, Shaoshi Chen, Jianlin Wang, Zhengfeng Yang, Lihong Zhi",
+      "rank": "Spotlight",
+      "sha256": "92d1b060e3ef4fec03257a47c4ff68e01908c7790f78138ce611578e9cb1230b",
+      "sourcePdfSha256": "153e7353abbb9330ee134090ac03befb3355ae43d36f60a1d6ec4c986d853582",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/3e9c9933d781.png",
+      "paper": "https://proceedings.mlr.press/v306/xiong26i.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63340",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "WZ Proof Sketch Seed Dataset WZ-Prover",
+      "content": {
+        "zh-CN": {
+          "heading": "符号分解与证明验证回路",
+          "analysis": "浅蓝区用菱形判断组合恒等式能否分解，子目标与未覆盖项汇到同一任务池。浅粉区从种子集冷启动，验证后以绿勾和红虚线区分训练与留存。",
+          "draw": "将证明系统分成符号处理和模型训练两区。适用路径展开证明草图与子目标，另一条绕到未覆盖项。任务池右接证明器，下置候选证明、验证关口和两条回流路径。",
+          "revise": "为左下绕行箭头与子目标边框留间距，突出两类任务共享入口。右下验证符号加深，红色留存虚线回到任务池，带绿勾的通过支路回到证明器，避免交叉。"
+        }
+      }
+    },
+    {
+      "id": "63ff80ac4cef",
+      "title": "Leftover Lunch: Advantage-based Offline Reinforcement Learning for Language Models",
+      "authors": "Ashutosh Baheti, Ximing Lu, Faeze Brahman, Ronan Le Bras, Maarten Sap, Mark Riedl",
+      "rank": "Poster",
+      "sha256": "3c080b2ea127e491d4c5964dcb470f400347d711e07c5b94a8e9ba31b8effb03",
+      "sourcePdfSha256": "71d890a5d28d2d0b8c116b9c339745a9e8464548fc9efa9a5ce417f091694709",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.14718",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/63ff80ac4cef.png",
+      "paper": "https://arxiv.org/abs/2305.14718",
+      "conference": "https://iclr.cc/virtual/2024/poster/18408",
+      "pdf": "https://arxiv.org/pdf/2305.14718#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "正优势筛选与奖励小提琴图",
+          "analysis": "训练数据分流至监督学习和离线强化学习，参考策略通过虚线回馈。中间三把小提琴分别画奖励、价值和正优势，右侧红蓝分布单独比较测试奖励。",
+          "draw": "横向铺开带编号的训练和评测流程，上方先得到红色参考策略。下方用三幅同尺度小提琴图连接奖励与优势估计，旁放黄色重要性权重公式，右端对照两策略测试分布。",
+          "revise": "将下方优势公式与小提琴底端分开，减淡外框投影。把参考策略虚线引到权重框上沿，保持右侧两种策略色块与评测小提琴的顺序、颜色和中位标记一致。"
+        }
+      }
+    },
+    {
+      "id": "7b80a7a1f70d",
+      "title": "DigiRL: Training In-The-Wild Device-Control Agents with Autonomous Reinforcement Learning",
+      "authors": "Hao Bai, Yifei Zhou, Mert Cemri, Jiayi Pan, Alane Suhr, Sergey Levine, Aviral Kumar",
+      "rank": "Poster",
+      "sha256": "17bf50f62f32f5f4a55f025703504f46b4cb9e81a5e982082a8afcc4250902da",
+      "sourcePdfSha256": "edab3b139eeb083a80ce129ac8a37d44c72141f7ce615b9cc5e4951c39eec614",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.11896",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/7b80a7a1f70d.png",
+      "paper": "https://arxiv.org/abs/2406.11896",
+      "conference": "https://neurips.cc/virtual/2024/poster/96658",
+      "pdf": "https://arxiv.org/pdf/2406.11896#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "手机操作模型的两阶段强化学习",
+          "analysis": "左上虚线框交代预训练来源，左下用已有手机轨迹串起两版模型。右栏沿灰箭头逐步执行任务，蓝色回线把自动评估的奖惩送回在线模型。",
+          "draw": "把模型起点和离线微调叠放在左侧，复用网络节点与手机序列图标。右侧从任务卡向下画执行、轨迹、评估与红叉绿钩，再沿右缘向上接回模型。",
+          "revise": "减淡任务卡的多层阴影，放大两处手机缩略图。让右栏每句说明与对应流程图标水平对齐，蓝色回箭头只指向在线模型，避开任务卡。"
+        }
+      }
+    },
+    {
+      "id": "da50640cfc63",
+      "title": "Hierarchy-of-Groups Policy Optimization for Long-Horizon Agentic Tasks",
+      "authors": "Shuo He, Lang Feng, Qi Wei, Xin Cheng, Lei Feng, Bo An",
+      "rank": "Poster",
+      "sha256": "76d8b31ac7d813727a4e51cb6bdc06ff287900ab402cdea74e2d1ab9dc4856e7",
+      "sourcePdfSha256": "dbae02b6f87b4122ac271bd449218a0daedf8deed1bdab3e83584ec275ccd5fb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.22817",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/da50640cfc63.png",
+      "paper": "https://arxiv.org/abs/2602.22817",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009347",
+      "pdf": "https://arxiv.org/pdf/2602.22817#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Trajectory-level group advantage",
+      "content": {
+        "zh-CN": {
+          "heading": "轨迹与单步分组的优势估计",
+          "analysis": "左半用火焰和遮罩标出整轨迹与逐步优化的位置。右上两条轨迹以不同颜色区分中间状态，右下将整组奖励和不同历史下的末步奖励分别连到优势项。",
+          "draw": "先画整条序列和带记忆的分步序列，再把两条示例轨迹横排。下方拆为两组估计框，用紫色标末步、异色保留历史分歧，红框突出两类优势值。",
+          "revise": "增大轨迹公式上下标和虚框之间的净空。把两行历史状态、末步动作奖励与优势值按轨迹编号对齐，分开双向关联箭头和指向估计值的单箭头。"
+        }
+      }
+    },
+    {
+      "id": "8b0b975f0d82",
+      "title": "Diffusion fine-tuning with Rewarded Moment Matching Distillation",
+      "authors": "Alexis Jacq, Guillaume Couairon, Valentin De Bortoli, Quentin Berthet, Arnaud Doucet, Romuald Elie",
+      "rank": "Poster",
+      "sha256": "5a01d9b145f7a92d94c079f8baab64e53df9060176c30dc7c32917fb97d8e87e",
+      "sourcePdfSha256": "43a90af91595133ff160c1ace4938e4a3f1a4f0914bbcc9099a3202e6acc69be",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.30414",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/8b0b975f0d82.png",
+      "paper": "https://arxiv.org/abs/2606.30414",
+      "conference": "https://neurips.cc/virtual/2026/poster/150176",
+      "pdf": "https://arxiv.org/pdf/2606.30414#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Reward sampling using",
+      "content": {
+        "zh-CN": {
+          "heading": "重加噪样本的三路蒸馏损失",
+          "analysis": "上路从纯噪声采样并重加噪，蓝色冻结分支和酒红色学生分支并行预测。下路虚线引出条件样本用于矩匹配，三块橙色损失框汇集各自的输入。",
+          "draw": "横排纯噪声、学生样本和带噪样本，分成雪花与火焰两条预测支路。下移条件采样及师生矩估计，在右缘竖排 L2、奖励、MMD，用断链标注停止梯度处。",
+          "revise": "把条件分布公式放在下方虚线的独立留白区，断链符号避开箭头。梳理右侧汇线，确保冻结预测接入 L2，两条矩估计接入 MMD，学生预测仍连三项损失。"
+        }
+      }
+    },
+    {
+      "id": "1935d4ef5a5c",
+      "title": "Don't Pay Attention, PLANT It: Pretraining Attention via Learning-to-Rank",
+      "authors": "Debjyoti Saha Roy, Byron C. Wallace and Javed A. Aslam",
+      "rank": "Poster",
+      "sha256": "613df30ec48862e0a874a4d33ddf5b764a45481c249bbb42d7b94ea33281ad23",
+      "sourcePdfSha256": "10f96b51371537c6a8a41cb016213ed83140bbdeb465e023c40e6e0e8db10936",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.23066",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/1935d4ef5a5c.png",
+      "paper": "https://arxiv.org/abs/2410.23066",
+      "conference": "https://neurips.cc/virtual/2026/poster/153443",
+      "pdf": "https://arxiv.org/pdf/2410.23066#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Madapt per label token pairs",
+      "content": {
+        "zh-CN": {
+          "heading": "外部注意力到词元对排序损失",
+          "analysis": "左边虚框内标签嵌入作查询，语言模型输出提供键和值。中间从五个词元中圈出一对，青色弧线与粉色折线分别联系排序惩罚和偏好概率，右侧按色合成目标。",
+          "draw": "把语言模型置于多头注意力虚框外，标出三路输入来源和按标签输出的分数矩阵。中栏放词元排序示例，双色标出一对位置，右栏并排写权重和对数概率并求和。",
+          "revise": "放大查询、键和值框中的维数，拉开三个输入框的间距。保持第二和第四个词元的索引与右侧目标公式一致，将底部按标签选取前 k 个词元的说明靠近排序框。"
+        }
+      }
+    },
+    {
+      "id": "6ca747ef874b",
+      "title": "Weak-to-Strong Preference Optimization: Stealing Reward from Weak Aligned Model",
+      "authors": "Wenhong Zhu, Zhiwei He, Xiaofeng Wang, Pengfei Liu, Rui Wang",
+      "rank": "Spotlight",
+      "sha256": "634faf18416a4bb03a39d2954b2784c752286f136b6ffdc914e5a0eab1d9e1b7",
+      "sourcePdfSha256": "799210cea065f99196cbf05206cb3bd745a2cab2d8695c5160fcb925175508fc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.18640",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/6ca747ef874b.png",
+      "paper": "https://arxiv.org/abs/2410.18640",
+      "conference": "https://iclr.cc/virtual/2025/poster/28894",
+      "pdf": "https://arxiv.org/pdf/2410.18640#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "强模型对齐的三种奖励来源",
+          "analysis": "强模型在横向主线上从灰色预训练状态过渡到蓝色监督微调和绿色对齐状态。上方两框分别用网络和偏好回答表示奖励，下方黄框并列弱模型对齐前后的状态。",
+          "draw": "用橙色长箭头贯穿强模型对齐阶段，在左端单独从数据气泡接入监督微调。上置 PPO 与 DPO 两张蓝卡，下置弱模型比较黄卡，从两侧向中央训练区送入信号。",
+          "revise": "降低中央纹理的对比度，并将橙色箭线置于神经网络图标底层。留出奖杯与回答框之间的空隙，保留弱模型两种颜色与上方强模型状态的一致映射。"
+        }
+      }
+    },
+    {
+      "id": "b55e64237ef6",
+      "title": "Federated Learning from Vision-Language Foundation Models: Theoretical Analysis and Method",
+      "authors": "Bikang Pan, Wei Huang, Ye Shi",
+      "rank": "Poster",
+      "sha256": "fdaf4e5fcde96d428cf8749b077f99ef000fecde356eb15799b8a05af298064b",
+      "sourcePdfSha256": "d11a63923c442c7ced4e51121b331a023a56c82214422569b976385522fd95f8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.19610",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/b55e64237ef6.png",
+      "paper": "https://arxiv.org/abs/2409.19610",
+      "conference": "https://neurips.cc/virtual/2024/poster/94723",
+      "pdf": "https://arxiv.org/pdf/2409.19610#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Text Encoder Feature",
+      "content": {
+        "zh-CN": {
+          "heading": "联邦双提示与信噪权衡曲线",
+          "analysis": "左侧服务器仅交换灰色全局提示，虚线放大一个客户端。中央雪花、火焰区分冻结编码器与可训练提示，右图红星在黑色曲线上标示混合方案。",
+          "draw": "从多客户端聚合图引出单端双编码器，灰色与蓝色提示共同进入文本支路。右侧以任务相关和无关分量为轴，沿全局到本地的曲线标出最优混合点。",
+          "revise": "将信号分解公式的红绿下括注分开排齐，移开红星旁的文字箭头，露出曲线和虚线交点。逐一检查服务器连线只标全局提示，保留本地颜色差异。"
+        }
+      }
+    }
+  ]
+}

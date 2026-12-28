@@ -1,0 +1,264 @@
+{
+  "purpose": "convergence",
+  "page": 9,
+  "pages": 14,
+  "next": "data/agent/convergence/10.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "9e02b43f567c",
+      "title": "Grokking as the transition from lazy to rich training dynamics",
+      "authors": "Tanishq Kumar, Blake Bordelon, Samuel J. Gershman, Cengiz Pehlevan",
+      "rank": "Poster",
+      "sha256": "41e3ade845df7986a9270dcf2cdd9991b8b44003445e95e1eaaf2dac8d3a0edc",
+      "sourcePdfSha256": "dcea3e477ab35167281ae310983a2a0ed8cd50b3fd725c8d6747aecd05bef348",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.06110",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/9e02b43f567c.png",
+      "paper": "https://arxiv.org/abs/2310.06110",
+      "conference": "https://iclr.cc/virtual/2024/poster/17515",
+      "pdf": "https://arxiv.org/pdf/2310.06110#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Epochs Network Train Loss Network Test Loss",
+      "content": {
+        "zh-CN": {
+          "heading": "顿悟训练的路径转向与损失滞后",
+          "analysis": "左图三色路径从同一起点出发，蓝线先沿平面再转向平面外。中央通过实虚线对比训练与测试损失，右图用双轴呈现核对齐度和参数范数的变化。",
+          "draw": "先以虚边平面示意惰性训练、特征学习与顿悟的参数轨迹，再并列两张对数轮次图，一张含训练测试损失与参考水平，另一张分左右轴绘制核对齐度和权重范数。",
+          "revise": "放大后两窗的对数刻度和细线图例，将右轴文字配成橙色以呼应虚线。保留左图蓝线与绿线共行后转折的几何关系，核对两条蓝色损失曲线的下降先后。"
+        }
+      }
+    },
+    {
+      "id": "c5139c631e9f",
+      "title": "Sharpness-Aware Minimization Efficiently Selects Flatter Minima Late In Training",
+      "authors": "Zhanpeng Zhou, Mingze Wang, Yuchen Mao, Bingrui Li, Junchi Yan",
+      "rank": "Spotlight",
+      "sha256": "be5e2eeb57f18ec0734c717562738f46cffa4a6ba8550040e087e5d4b492789a",
+      "sourcePdfSha256": "bb4c9ffa09104dfccefda941f68c13c9dd8a281d6381e4087673e5b4ff559f16",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.10373",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/c5139c631e9f.png",
+      "paper": "https://arxiv.org/abs/2410.10373",
+      "conference": "https://iclr.cc/virtual/2025/poster/29182",
+      "pdf": "https://arxiv.org/pdf/2410.10373#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Epoch SGD solution SAM solution",
+      "content": {
+        "zh-CN": {
+          "heading": "训练后期切换与损失谷轨迹",
+          "analysis": "左图蓝绿基线带有波动阴影，竖虚线处出现由蓝线分出的橙色切换曲线。右图用疏密不同的等高线呈现两个谷底，橙色点线经星号连接圆点与三角形。",
+          "draw": "并列训练误差图与损失等高图，用竖虚线标出从随机梯度下降切换到 SAM 的轮次，仅从切换点起画橙色曲线。右图用同色圆、星、三角及有向点线表现从窄谷到宽谷的路径。",
+          "revise": "把左图图例挪出切换虚线经过的区域，保留橙线与蓝线的衔接点。给右侧橙色文字加浅色底衬，移动两段箭头使其顺着点线指向星标再转向三角。"
+        }
+      }
+    },
+    {
+      "id": "7f4eae5e6ac3",
+      "title": "GradPruner: Gradient-guided Layer Pruning Enabling Efficient Fine-Tuning and Inference for LLMs",
+      "authors": "Wei Huang, Anda Cheng, Yinggui Wang",
+      "rank": "Poster",
+      "sha256": "19b5db76dc3cdda6973b546d9d10a707ecb3739e61d081ce95e10cdaed575c01",
+      "sourcePdfSha256": "8d887d6375511db3f4ab339ca34f4f52b380f82e4d59f8b9ae15a77455e7862b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.19503",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/7f4eae5e6ac3.png",
+      "paper": "https://arxiv.org/abs/2601.19503",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008556",
+      "pdf": "https://arxiv.org/pdf/2601.19503#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Training steps",
+      "content": {
+        "zh-CN": {
+          "heading": "双任务损失曲线的初段陡降",
+          "analysis": "左右两幅按训练步数绘制深浅红色损失轨迹，各用窄蓝框标出最初的快速下降区。右图后续仍有台阶变化，与左图较早贴近底部的走势形成对照。",
+          "draw": "将两个微调任务的损失曲线并排，分别按实际步数跨度与损失范围设刻度。叠加深浅两条原始轨迹，用贴合初期下降区的蓝色空框及斜引线，将陡降说明放在曲线上方。",
+          "revise": "把纵轴刻度数字改为水平排字，略微加深浅红轨迹。将蓝框左边与纵轴分离，检查框只罩住初始陡降，并保留右图后段两次台阶变化。"
+        }
+      }
+    },
+    {
+      "id": "2c9206fcdf3a",
+      "title": "Linear Log-Normal Attention with Unbiased Concentration",
+      "authors": "Yury Nahshan, Joseph Kampeas and Emir Haleva",
+      "rank": "Poster",
+      "sha256": "c23f0fd27b370a2b4342a7c05c3270edd34d1713f7b437cc637355632379ddca",
+      "sourcePdfSha256": "eab22cff2ab457e25e67dcedfcc156e2c32ebd056af13973a5b3dc51f4fe4919",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2311.13541",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/2c9206fcdf3a.png",
+      "paper": "https://arxiv.org/abs/2311.13541",
+      "conference": "https://iclr.cc/virtual/2024/poster/19414",
+      "pdf": "https://arxiv.org/pdf/2311.13541#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Step Layer",
+      "content": {
+        "zh-CN": {
+          "heading": "逐层温度、熵与谱隙轨迹",
+          "analysis": "三个面板沿训练步数对齐，八种颜色固定对应网络层。左图用对数刻度展示温度变化，中右两图分别画归一化熵与谱隙，便于追踪同层的早期骤变。",
+          "draw": "横排温度、归一化熵、谱隙三项训练记录，纵轴直接排数学定义。为八层分配固定颜色，第一图采用对数纵轴，后两图保持零至一范围，共用步数刻度。",
+          "revise": "把重复图例移至三图上方并按层号排列，露出中右图被遮住的高位曲线。适当减细重叠区线条，保留谱隙周期性尖峰及初期过渡，不做平滑改写。"
+        }
+      }
+    },
+    {
+      "id": "861903a79984",
+      "title": "BFTS: Thompson Sampling with Bayesian Additive Regression Trees",
+      "authors": "Ruizhe Deng, Bibhas Chakraborty, Ran Chen, Yan Shuo Tan",
+      "rank": "Spotlight",
+      "sha256": "7c0cda6378c64b737ad34eff44aa4ab389e07a14a3e59de762dc1d2f8994f781",
+      "sourcePdfSha256": "7ba6fc4ef8df66f5ad8aa9ed83d663afe64288c88d5443ae283bdc15b3851fb2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/861903a79984.png",
+      "paper": "https://proceedings.mlr.press/v306/deng26b.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63217",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四组合成基准的累积遗憾",
+          "analysis": "四格折线图按合成基准分面，横轴均为抽取次数，纵轴量程随任务变化。六色实线表示重复试验均值，随时间展开的同色阴影表示标准差。",
+          "draw": "把四个基准按两行两列展开，横轴统一至一万次抽取。逐方法绘制十二次重复的累积遗憾均值及上下一个标准差色带，纵轴按各任务范围独立标度。",
+          "revise": "将四处遮挡曲线的图例合并到图外，降低交叠色带的浓度，把均值线绘在最上层。上排贴近零轴的多条线可用局部放大窗展现，保留各自的误差范围。"
+        }
+      }
+    },
+    {
+      "id": "bcb9379fc9d1",
+      "title": "Tuning Frequency Bias of State Space Models",
+      "authors": "Annan Yu, Dongwei Lyu, Soon Hoe Lim, Michael W. Mahoney, N. Benjamin Erichson",
+      "rank": "Spotlight",
+      "sha256": "856884a80780334247581d93a709e2c1dda967bf44c339d118d2a0b205de2ceb",
+      "sourcePdfSha256": "aeacb99b56d499cdc0eece778fb73b16a4d681372e19d09827da33345981dbfb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.02035",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/bcb9379fc9d1.png",
+      "paper": "https://arxiv.org/abs/2410.02035",
+      "conference": "https://iclr.cc/virtual/2025/poster/27827",
+      "pdf": "https://arxiv.org/pdf/2410.02035#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Model Input Model Output a1 cos(x)",
+      "content": {
+        "zh-CN": {
+          "heading": "三频叠加波与振幅回归误差",
+          "analysis": "左端三条余弦波按频率从低到高叠放，合成为中间的黑色输入波形。输出振幅和右侧对数误差曲线沿用蓝、橙红、金三色，可逐项追踪拟合差异。",
+          "draw": "用虚线轮廓把三种频率分量汇入合成波，经过 SSM 方框后输出三维振幅估计。右边另画按训练轮次展开的平均误差，在对数纵轴上直接标出对应分量。",
+          "revise": "拉开橙红与金色的明度差，同时更新波形、向量和图例。把误差公式移到曲线旁的空白处，保留蓝线的局部尖峰与对数刻度。"
+        }
+      }
+    },
+    {
+      "id": "f322e05b4203",
+      "title": "How to train data-efficient LLMs",
+      "authors": "Noveen Sachdeva, Benjamin Coleman, Wang-Cheng Kang, Jianmo Ni, Lichan Hong, Ed H. Chi, James Caverlee, Julian McAuley, Derek Zhiyuan Cheng",
+      "rank": "Poster",
+      "sha256": "6b4d435d5973460f2affbfbc75e7ef2faf248242ffc6d081387f781eee7ce218",
+      "sourcePdfSha256": "e9b97105d1e1d03c4371dfa596f921eb5de5fcd67150e4bf2af52014c68095a0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.09668",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/f322e05b4203.png",
+      "paper": "https://arxiv.org/abs/2402.09668",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006561",
+      "pdf": "https://arxiv.org/pdf/2402.09668#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Full data Random Ask-LLM (XL)",
+      "content": {
+        "zh-CN": {
+          "heading": "三项预训练指标的加速标注",
+          "analysis": "三个小图都以训练词元量为横轴，蓝色菱形和珊瑚色加号分别追踪随机与筛选数据。黑虚线标全量基准，弯箭头把不同加速比例指向筛选曲线上的对应点。",
+          "draw": "按困惑度、GLUE 和 Super-GLUE 排成三联折线图，各设独立纵轴。用共用图例说明两条训练轨迹与水平基准，在各图靠近对应节点的位置放加速气泡。",
+          "revise": "缩短三条弯箭头，让尖端止于珊瑚色标记外缘，避免覆盖基准虚线。左图气泡留在曲线下侧，其余置顶，核对比例标注位置不随坐标轴缩放漂移。"
+        }
+      }
+    },
+    {
+      "id": "c4a6e3a07c3c",
+      "title": "Improving and Accelerating Offline RL in Large Discrete Action Spaces with Structured Policy Initialization",
+      "authors": "Matthew Landers, Taylor W. Killian, Thomas Hartvigsen, Afsaneh Doryab",
+      "rank": "Poster",
+      "sha256": "978bee6df29ba256eeaa3a182ef46cf2910d23c2920ca670afa4d80c59d5f097",
+      "sourcePdfSha256": "57ff8ea2056e6cab2716e1062e4dc57b47cd177a470b9441f87b2c967b10696c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.04441",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/c4a6e3a07c3c.png",
+      "paper": "https://arxiv.org/abs/2601.04441",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007151",
+      "pdf": "https://arxiv.org/pdf/2601.04441#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "SPIN Time in Minutes Factored IQL",
+      "content": {
+        "zh-CN": {
+          "heading": "预训练结束时的得分跃升",
+          "analysis": "深紫粗线在预训练完成的竖虚线处陡升，其余三条细线随分钟数逐渐逼近水平虚线。纵轴以 FIQL 渐近分数的百分比表示，让达到目标的时间可直接比较。",
+          "draw": "以实际训练分钟数为横轴画四条学习轨迹，加粗 SPIN 并保留起始平台和近垂直跃升。用两种虚线分别标预训练完成时刻与目标分数，右下空白放图例。",
+          "revise": "将预训练完成文字略向右上移，用短引线指向竖虚线底端。减淡水平参考线以露出后期蓝线的细小起伏，保持跃升时刻和各条曲线交点不变。"
+        }
+      }
+    }
+  ]
+}

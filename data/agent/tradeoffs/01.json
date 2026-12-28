@@ -1,0 +1,264 @@
+{
+  "purpose": "tradeoffs",
+  "page": 1,
+  "pages": 19,
+  "next": "data/agent/tradeoffs/02.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "3309807182a5",
+      "title": "OverLoCK: An Overview-first-Look-Closely-next ConvNet with Context-Mixing Dynamic Kernels",
+      "authors": "Meng Lou, Yizhou Yu",
+      "rank": "Oral",
+      "sha256": "fc6070394768fc32fd13be08282311de3988e1d204952a38a48ec5e376b110ed",
+      "sourcePdfSha256": "cd9d60031d5775b2db323ff36dd31b6bcbf76723d6d766368741070f66623461",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.20087",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/3309807182a5.png",
+      "paper": "https://arxiv.org/abs/2502.20087",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/oral/35285",
+      "pdf": "https://arxiv.org/pdf/2502.20087#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "红星主线贯穿视觉任务四格图",
+          "analysis": "虚线十字把分类、吞吐量权衡、检测和分割分成四格。红星实线跨面板标识同一骨干网络，其他方法采用不同点形和虚线，右上横轴从大到小。",
+          "draw": "先画两幅分类准确率图，分别对照计算量和反向排列的吞吐量。下排以计算量对照检测和分割指标，统一用红色星标连接目标系列，比较网络用细虚线。",
+          "revise": "减淡中央十字分隔线，把各格方法列表外移到对应面板侧边，保持各任务独有的参评名单。特别保留右上吞吐量从左至右递减的次序。"
+        }
+      }
+    },
+    {
+      "id": "efced2f3c411",
+      "title": "AdaSplash: Adaptive Sparse Flash Attention",
+      "authors": "Nuno Gonçalves, Marcos V Treviso, Andre Martins",
+      "rank": "Oral",
+      "sha256": "a0f9f68539aae44580700aea9de3f53f06baf1856bdf20a720df598fbad45ca0",
+      "sourcePdfSha256": "bcd53e0204ef06228be9f43760e3c4749c1dab0ba4a24630ed24680d5014d484",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/efced2f3c411.png",
+      "paper": "https://proceedings.mlr.press/v267/goncalves25a.html",
+      "conference": "https://icml.cc/virtual/2025/oral/47229",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "AdaSplash (Triton) FlashAttention-2 (CUDA) FlashAttention-2 (Triton)",
+      "content": {
+        "zh-CN": {
+          "heading": "稀疏注意力的双基准交点",
+          "analysis": "横轴按分块稀疏率递增，纵轴给出相对速度。紫色实线依次穿过绿色与棕色水平虚线，读者可据交点判断它何时超过两种基准实现。",
+          "draw": "在以十六乘十六块计的稀疏率坐标中，分别画出两种基准实现的水平虚线。用深紫折线连接自适应方法的测速点，左上角标明各自后端和归一化参照。",
+          "revise": "在紫线的实测折点加小圆点以区分采样和插值，减淡背景网格。保留棕色单位基准与绿色较低基准的高度，交叉位置不另标未经测量的精确阈值。"
+        }
+      }
+    },
+    {
+      "id": "0e02144960e0",
+      "title": "Efficient Unrolled Networks for Large-Scale 3D Inverse Problems",
+      "authors": "Romain Vo, Julián Tachella",
+      "rank": "Oral",
+      "sha256": "97bbd2e281340d7e14903e60fc4a0f51bd9f8dcd99f87c7d71c4ea73375ae766",
+      "sourcePdfSha256": "31c33c3a22dd8b52412bbf295509600ec59469da5cbf456043cb39b50611c7a5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.02141",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/0e02144960e0.png",
+      "paper": "https://arxiv.org/abs/2601.02141",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/oral/40269",
+      "pdf": "https://arxiv.org/pdf/2601.02141#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Memory Time Resolution (N3)",
+      "content": {
+        "zh-CN": {
+          "heading": "三维分辨率下的显存与耗时",
+          "analysis": "蓝橙绿区分两种数据一致性步骤和网络步骤，圆点虚线读左轴峰值显存，方点点线读右轴迭代时间。两根竖线标明对应数据集的分辨率位置。",
+          "draw": "横轴按倍增的体数据边长排列，左右轴分别标显存和每次迭代秒数。先为三类运算分色，再以圆点虚线和方点点线区别指标，叠加带竖排名称的数据集参考线。",
+          "revise": "向上留出少许边距，使绿色方点和圆点完整可辨。将两个竖排数据集名放在各自参考线旁的空隙中，保持两套纵轴及各方法不同的采样终点。"
+        }
+      }
+    },
+    {
+      "id": "8a83b47a8155",
+      "title": "Bridging Compute- and Data-Optimal Pretraining",
+      "authors": "Tian Qin, Kimia Hamidieh, David Alvarez-Melis",
+      "rank": "Oral",
+      "sha256": "02c6c391d6cae500511b7e53ad7827b7b569a2403bdf696a009452710ea87f36",
+      "sourcePdfSha256": "55387299b712a6118331eafcdb04c96edd3fac73a4a306e4d3cda4330d02b357",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.25271",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/8a83b47a8155.png",
+      "paper": "https://arxiv.org/abs/2607.25271",
+      "conference": "https://neurips.cc/virtual/2026/oral/155351",
+      "pdf": "https://arxiv.org/pdf/2607.25271#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Fresh tokens D Compute-bound Data-bound",
+      "content": {
+        "zh-CN": {
+          "heading": "从新鲜词元到有效词元的缩放图",
+          "analysis": "左图黑红边界和绿色下界划出三类约束区，中图改用有效词元后散点贴近黑色曲线。右图以对角虚线为参照，彩色曲线展示总词元与有效词元的关系。",
+          "draw": "以三联图串起数据与计算缩放关系。前两格共用验证损失轴，依次按新鲜和有效词元作图。末格在双对数轴上画不同模型规模的饱和曲线，用点径编码词元参数比。",
+          "revise": "错开左下红色与棕色边界文字，给绿色下界单独留行。保持前两图损失刻度一致，右图两套图例避开彩色曲线群，黑色等值虚线维持原本斜率。"
+        }
+      }
+    },
+    {
+      "id": "bec2fff7f6ec",
+      "title": "Beyond Matryoshka: Revisiting Sparse Coding for Adaptive Representation",
+      "authors": "Tiansheng Wen, Yifei Wang, Zequn Zeng, Zhong Peng, Yudi Su, Xinyang Liu, Bo Chen, Hongwei Liu, Stefanie Jegelka, Chenyu You",
+      "rank": "Oral",
+      "sha256": "aa1dbce8057ac4c1822686497aae8d152b1be20b66898e2ee3120470a3c4f16f",
+      "sourcePdfSha256": "dd2397dd5e7dc48913ee8cedba29946c944000237c33c085e02e0923747d8c98",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/bec2fff7f6ec.png",
+      "paper": "https://proceedings.mlr.press/v267/wen25e.html",
+      "conference": "https://icml.cc/virtual/2025/oral/47166",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Sparse Dense Feature Dim",
+      "content": {
+        "zh-CN": {
+          "heading": "从稀疏格列到检索耗时对比",
+          "analysis": "左侧三条向量用黑格标零，区分缩短长度与保留稀疏位置。中图按批检索毫秒数比较准确率，右图把横轴换成训练所耗的 GPU 小时。",
+          "draw": "先画长密集、短密集和含零的稀疏向量，随后用星形、圆形和三角形区分检索曲线，虚线标明速度与精度比较区间。右端另排训练成本散点图。",
+          "revise": "把中图密集的图例向右下方收拢，给竖向增益标注让位。保留检索时间轴的非等距刻度，右图靠近零时长的三个点向右错开文字，圆心不动。"
+        }
+      }
+    },
+    {
+      "id": "003d502ec535",
+      "title": "Efficient LoFTR: Semi-Dense Local Feature Matching with Sparse-Like Speed",
+      "authors": "Yifan Wang, Xingyi He, Sida Peng, Dongli Tan, Xiaowei Zhou",
+      "rank": "Highlight",
+      "sha256": "bf9da6adb7839f10a74a74901c815638bae8478fe184444edcd405a710ed2719",
+      "sourcePdfSha256": "1487aba1aa1b474231083497363fbb92ac2cd754ad66e7f6399dcfc9a57ce6c1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.04765",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/003d502ec535.png",
+      "paper": "https://arxiv.org/abs/2403.04765",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31160",
+      "pdf": "https://arxiv.org/pdf/2403.04765#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Ours (Opt) AspanFormer LoFTR",
+      "content": {
+        "zh-CN": {
+          "heading": "匹配吞吐量与位姿精度的折中",
+          "analysis": "散点横向读每秒图像对数，纵向读位姿精度。红圆到红星的斜箭头标示优化前后的坐标变化，超出常规纵轴区间的方法以三角和括号读数另注。",
+          "draw": "构造速度与精度散点图，在横轴注明输入分辨率。相近基线用浅圆和短引线标名，重点方法用亮圆连至优化版星形；超出纵轴范围的点在边沿单独注值。",
+          "revise": "加大上下边距，让顶端三角和下端倒三角脱离轴箭头及刻度。用断轴提示突出两处括号值的特殊位置，灰色斜箭头止于红星外沿，避免压住星角。"
+        }
+      }
+    },
+    {
+      "id": "fb4e5ced7c4c",
+      "title": "Residual Primitive Fitting of 3D Shapes with SuperFrusta",
+      "authors": "Aditya Ganeshan, Matheus Gadelha, Thibault Groueix, Zhiqin Chen, Siddhartha Chaudhuri, Vladimir G. Kim, Wang Yifan, Daniel Ritchie",
+      "rank": "Oral",
+      "sha256": "c4857f074a39ef3f9b56c708d2c8d53e1c6692eb9b01ee5c9768780f10563431",
+      "sourcePdfSha256": "4c41ad54a3f130f53efb2039215df009d904fde4fe0374d1d7d55c31dac3ec60",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.09201",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/fb4e5ced7c4c.png",
+      "paper": "https://arxiv.org/abs/2512.09201",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/oral/40293",
+      "pdf": "https://arxiv.org/pdf/2512.09201#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "彩色基元装配与重建误差前沿",
+          "analysis": "左侧把摩托车、壶、梯子等彩色装配体与浅灰参照物穿插排布，便于观察部件接缝。右图用三色折线比较基元数量和重建误差，两轴都标有向下箭头。",
+          "draw": "让彩色三维装配占据约三分之二画幅，缩小同形灰色参照物放在旁边。余下空间绘制基元数与重建误差的折线散点，分方法连接各自的可用配置。",
+          "revise": "给浅蓝展示区和右图纵轴多留一条窄缝，避免零件轮廓碰到误差刻度。放大低误差段的刻度文字，维持非等距刻度和三条线各自的采样点。"
+        }
+      }
+    },
+    {
+      "id": "c7008c7f3804",
+      "title": "Rethinking Dataset Distillation: Hard Truths about Soft Labels",
+      "authors": "Priyam Dey, Aditya Sahdev, Sunny Bhati, Konda Reddy Mopuri, R. Venkatesh Babu",
+      "rank": "Oral",
+      "sha256": "cd6c02aec4520efb12cd966e72b9a6fb901a92c5b86ae273ca70d391a5999dd3",
+      "sourcePdfSha256": "77853e549c2e369f2477fe58cb14c2d6930a84d1bd73d1930f400f0c9b072ee2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.18811",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/c7008c7f3804.png",
+      "paper": "https://arxiv.org/abs/2604.18811",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/oral/40285",
+      "pdf": "https://arxiv.org/pdf/2604.18811#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "算力预算与标签设置下的误差前沿",
+          "analysis": "前两图共享算力横轴，以颜色标每类图像数、线型分样本选择方式。第三图改按样本量展示帕累托前沿，末图跨三种标签设置连线，并用红虚线标教师误差。",
+          "draw": "横向排四个误差视图，将两种标签条件的算力曲线合为同一子图组。接着以形状和色彩区分前沿分析中的设置与比例，最后按标签类别连接各方法并附教师基线。",
+          "revise": "给中间前沿图的倾斜刻度与红色说明留白，右端密集标记用空心外框区分。前两幅共享的算力轴标题居中，末幅教师虚线不要与三角形方法的虚线混色。"
+        }
+      }
+    }
+  ]
+}

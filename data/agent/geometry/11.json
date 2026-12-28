@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 11,
+  "pages": 24,
+  "next": "data/agent/geometry/12.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "cb01d22624c6",
+      "title": "Latent Policy Barrier: Learning Robust Visuomotor Policies by Staying In-Distribution",
+      "authors": "Zhanyi Sun, Shuran Song",
+      "rank": "Spotlight",
+      "sha256": "92437df61e99b5c5f33c8055aa6acabd8707be9d3b79bcb9efa02314fd8f3ff3",
+      "sourcePdfSha256": "7de436b0b011f7166db362360f9dfab861f1524d1a1346fffaae7a727450823d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2508.05941",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/cb01d22624c6.png",
+      "paper": "https://arxiv.org/abs/2508.05941",
+      "conference": "https://neurips.cc/virtual/2025/poster/119037",
+      "pdf": "https://arxiv.org/pdf/2508.05941#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Failure Suboptimal Policy rollout",
+      "content": {
+        "zh-CN": {
+          "heading": "两种策略纠偏路径与分布边界",
+          "analysis": "左图粉色扩展区包围橙色示范带，红点以点线连向操作者，灰线通向不同结局。右图蓝色覆盖区内，蓝箭头将偏离的状态带回橙色虚线边界内。",
+          "draw": "从同一起点到红星目标画两幅策略轨迹。左侧用人和手柄标交互纠偏，在粉色区域内保留失败分支。右侧以小型动力学网络配蓝色转向箭头，叠加橙色示范带和蓝色轨迹分布。",
+          "revise": "让右图蓝色箭头尖端与橙色状态点边缘分离，确保转向段接上后续灰线。左图的黑色点线避开次优路径标签，图例将三种区域填色与两类方向箭头分行对齐。"
+        }
+      }
+    },
+    {
+      "id": "51d092d4acc1",
+      "title": "Identifiable Exchangeable Mechanisms for Causal Structure and Representation Learning",
+      "authors": "Patrik Reizinger, Siyuan Guo, Ferenc Huszár, Bernhard Schölkopf, Wieland Brendel",
+      "rank": "Spotlight",
+      "sha256": "982ca18677e6ed49701990b8a07a1e2a028f10be1caa3d7d6be3153f4d089a9b",
+      "sourcePdfSha256": "4652ebc00e9a537a703530336b0df7a735094644b8fa3d4b75e8f9de932a24aa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.14302",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/51d092d4acc1.png",
+      "paper": "https://arxiv.org/abs/2406.14302",
+      "conference": "https://iclr.cc/virtual/2025/poster/28605",
+      "pdf": "https://arxiv.org/pdf/2406.14302#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "可交换机制的四栏因果节点图",
+          "analysis": "四栏从黑白总图转到三种特例，上下两组圆节点由中间参数框连接。红色突出不同特例的观测节点，蓝色与淡灰色区分内部变量，保留的箭头呈现依赖结构。",
+          "draw": "用四幅有向图展示统一机制及其在因果发现、独立成分分析和因果表示学习中的形式。固定上下两份样本布局，共享参数用方框，内部变量用小圆，各特例着色突出观测项。",
+          "revise": "加大大圆内变量的上下标，淡灰节点仍保留可读轮廓。逐栏检查中间参数指向上下样本的箭头，第二栏保留空出的观测区，第三栏不额外补画内部横向依赖。"
+        }
+      }
+    },
+    {
+      "id": "c847da5ca15e",
+      "title": "The Symmetries of Three-Layer ReLU Networks",
+      "authors": "Johanna Marie Gegenfurtner, Moritz Grillo and Guido Montúfar",
+      "rank": "Spotlight",
+      "sha256": "0100151f612028cda9b998f275ce6d8294d2c07a3f88cd9617ff74d6e49d5229",
+      "sourcePdfSha256": "6435b2a6c7b51d0b34ce3f625b8f2b6cd2450640b180ca7a4035cc41101af0bd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.18319",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/c847da5ca15e.png",
+      "paper": "https://arxiv.org/abs/2605.18319",
+      "conference": "https://neurips.cc/virtual/2026/poster/150294",
+      "pdf": "https://arxiv.org/pdf/2605.18319#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "折弯超平面与符号翻转",
+          "analysis": "左侧两方框固定橙色直线和蓝色折线，只改变蓝箭头朝向，绿色描边随之换段。右侧坐标系用黄色三角区和不同方向的法向箭头展示符号翻转。",
+          "draw": "并排画两幅相同的分段线性边界，沿蓝色折线两侧分别标出激活方向，给落在对应半空间的橙线加绿边。另立坐标系画区域与翻转示例。",
+          "revise": "将绿色线段加宽作底，细橙线贯穿其上，检查高亮端点精确落在蓝线或边框。右图拉开浅色翻转箭头和实色法向箭头的明度差。"
+        }
+      }
+    },
+    {
+      "id": "35b8fdcd2c83",
+      "title": "LayerDAG: A Layerwise Autoregressive Diffusion Model for Directed Acyclic Graph Generation",
+      "authors": "Mufei Li, Viraj Shitole, Eli Chien, Changhai Man, Zhaodong Wang, Srinivas Sridharan, Ying Zhang, Tushar Krishna, Pan Li",
+      "rank": "Spotlight",
+      "sha256": "631712f737b9f1e806472844948bdd467747c4a06ba28585342b2adfe719a495",
+      "sourcePdfSha256": "6ae7fb8ff399706338ecee37b20e6be5e46ffeda9784f3a18a18ff3ceee8ea06",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.02322",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/35b8fdcd2c83.png",
+      "paper": "https://arxiv.org/abs/2411.02322",
+      "conference": "https://iclr.cc/virtual/2025/poster/31518",
+      "pdf": "https://arxiv.org/pdf/2411.02322#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "edges dimension matching in matrix multiplications",
+      "content": {
+        "zh-CN": {
+          "heading": "计算依赖与分层二部图生成",
+          "analysis": "相同计算图在虚线两侧重复出现，左图以不同箭头说明矩阵维度、输入数和先后依赖。右图按层着色，与右方三段二部图边集及条件概率逐层对应。",
+          "draw": "用蓝色运算节点与浅绿尺寸框搭建注意力计算图。先圈出三类依赖，再复制拓扑给各层边上紫绿黄色，右侧以同色箭头图例串联逐层生成的条件分布。",
+          "revise": "增大矩阵维度栏和乘号节点之间的间隙，保持左侧假设连边为橙色虚线。为右侧条件概率另留行高，逐层检查图例色与进入该层的边色一致。"
+        }
+      }
+    },
+    {
+      "id": "9730eb4a9c46",
+      "title": "Understanding Sample Efficiency in Predictive Coding",
+      "authors": "Gaspard Oliviers and Elene Lominadze and Rafal Bogacz",
+      "rank": "Spotlight",
+      "sha256": "90a3b7f2e756685a4f6fe38b3a18c19f5a6180aac36f6a6b70135256408df30d",
+      "sourcePdfSha256": "fca42b48aaa0e675eaeeeeac01c4721140ca0faa7ab03d639cd8c73c9d5428fa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.11911",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/9730eb4a9c46.png",
+      "paper": "https://arxiv.org/abs/2605.11911",
+      "conference": "https://neurips.cc/virtual/2026/poster/155323",
+      "pdf": "https://arxiv.org/pdf/2605.11911#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "预测轨迹与目标对齐夹角",
+          "analysis": "左边单隐节点接出两个输出，中间在双输出平面画出橙蓝训练轨迹，灰虚线连接初值与目标。右图把同一位移拆成目标方向、预测更新方向和垂直干扰参照。",
+          "draw": "从含一个输入节点、一个隐节点和两个输出节点的线性网络出发，画出两种训练方式由同一黑点走向目标叉号的曲线。右栏沿用坐标，用红色残差箭头和两段圆弧说明夹角。",
+          "revise": "中图将初始化文字略向左移，让黑点和灰色理想路径露出。右图将橙蓝夹角弧设为不同半径，保留红箭水平向左、干扰虚箭垂直向下的关系。"
+        }
+      }
+    },
+    {
+      "id": "8e19e4844dff",
+      "title": "Delphic Offline Reinforcement Learning under Nonidentifiable Hidden Confounding",
+      "authors": "Alizée Pace, Hugo Yèche, Bernhard Schölkopf, Gunnar Rätsch, Guy Tennenholtz",
+      "rank": "Poster",
+      "sha256": "bf35025355d9132638b21178e54bb90f53cff394eafde9882b2118a9e556b6ab",
+      "sourcePdfSha256": "cae81c535cbf24767a15fbfe4edd376cd95e911aef41c4455207f7d6d2848fc2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.01157",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/8e19e4844dff.png",
+      "paper": "https://arxiv.org/abs/2306.01157",
+      "conference": "https://iclr.cc/virtual/2024/poster/17928",
+      "pdf": "https://arxiv.org/pdf/2306.01157#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "隐藏上下文引出的三色虚边",
+          "analysis": "状态在顶行沿黑箭头推进，粉色动作与浅蓝奖励分列下方。底部隐藏变量向三类节点发出黑、红、蓝虚线，与上方的实线依赖区分开来。",
+          "draw": "沿顶部横排三个相邻时刻的状态，在间隙下方分别放动作和奖励。用黑、红、蓝实线表示转移、策略与奖励关系，底部居中布置隐藏变量并用同色虚边扇出。",
+          "revise": "加深底部隐藏节点的灰色填充，外侧两条黑色虚弧向左右等距展开。使红虚线准确落在动作圆、蓝虚线落在奖励圆，并避开垂直黑虚线。"
+        }
+      }
+    },
+    {
+      "id": "6adb01f289fa",
+      "title": "Towards Hierarchy–Uniformity Equilibrium: Recovering Semantic Depth in Hypergraph Contrastive Learning",
+      "authors": "Ruiting Zhao, Ming Li, Lixin Cui, Lu Bai, Feilong Cao, Ke Lv, Pietro Lio",
+      "rank": "Oral",
+      "sha256": "30132f95714c9ac5f93fe5827116b3e8a35e28c68d0d76b1a1cc0bd1b3fd0c19",
+      "sourcePdfSha256": "fe4db6aeec63a64bf5e662dc8d293c920e4757447799004d6dbc6f6704dbc845",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/6adb01f289fa.png",
+      "paper": "https://proceedings.mlr.press/v306/zhao26x.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71162",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Pull Closer Theory (Left) Application(Right)",
+      "content": {
+        "zh-CN": {
+          "heading": "合著双圈与三层原型树",
+          "analysis": "上方两个相交圆交代四位作者的论文归属，向下分出两种组织方式。左侧箭头标记拉近和推远，右侧三角底纹逐层加深，节点纹理区分不同层级的原型。",
+          "draw": "先用蓝红相交圆画出两篇论文共享的作者，再将原人物图标复制到左下关系图和右下三层树。用实色根节点、深色中节点及斜纹叶节点表明语义深度。",
+          "revise": "把作者名从双圈边线上移开，保留共同作者在交集内。右树的层名与节点中心对齐，给依赖箭头和左侧双向排斥箭头设置不同箭头形状。"
+        }
+      }
+    },
+    {
+      "id": "6ac08ae5570f",
+      "title": "A Geometric Decomposition of Finite Games: Convergence vs. Recurrence under Exponential Weights",
+      "authors": "Davide Legacci, Panayotis Mertikopoulos, Bary Pradelski",
+      "rank": "Spotlight",
+      "sha256": "243a4854681d963f3c08ad4e3dde929ae9bcbb8c449a9f37bebce001beda2cd2",
+      "sourcePdfSha256": "acd7c579e0361069d8f842462562ced50bb2dfa75130053ea71c0f43fb819a24",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/6ac08ae5570f.png",
+      "paper": "https://proceedings.mlr.press/v235/legacci24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34881",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "正象限与单纯形中的度量球",
+          "analysis": "左侧正交虚线网格交点上布满紫色椭圆，右侧三角单纯形中椭圆沿斜边转向。中心十字定位每个度量球，形状随靠近不同边界而发生变化。",
+          "draw": "并置正象限四乘四格点与三角单纯形的分层格点，按 Shahshahani 度量绘出各点单位球的真实轴长和朝向，用浅紫填充并叠加中心十字。",
+          "revise": "保持两幅图各自的等比例坐标，减淡穿过椭圆的辅助虚线。逐一比对三角形两侧镜像位置的倾角，防止缩放时把边缘椭圆拉成圆形。"
+        }
+      }
+    }
+  ]
+}

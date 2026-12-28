@@ -1,0 +1,264 @@
+{
+  "purpose": "task",
+  "page": 11,
+  "pages": 15,
+  "next": "data/agent/task/12.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "70519163ae4c",
+      "title": "Sample Efficient Myopic Exploration Through Multitask Reinforcement Learning with Diverse Tasks",
+      "authors": "Ziping Xu, Zifan Xu, Runxuan Jiang, Peter Stone, Ambuj Tewari",
+      "rank": "Poster",
+      "sha256": "db0a66cff5b2da1b9561cc90e96eacfce5480399deafc898dfb878afdd5d2aa7",
+      "sourcePdfSha256": "1dde2c58d2c3676131a7917e51cb88ccfc4945ae9cdd48916a6c40fb92f6b986",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.01636",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/70519163ae4c.png",
+      "paper": "https://arxiv.org/abs/2403.01636",
+      "conference": "https://iclr.cc/virtual/2024/poster/18421",
+      "pdf": "https://arxiv.org/pdf/2403.01636#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "长廊网格中的单目标与多任务",
+          "analysis": "左图仅一条长廊，绿色三角起点与金星目标分处两端。右图将同长度长廊叠成多行，起点固定而目标依任务变化，横纵括号区分状态数和任务数。",
+          "draw": "用首三格、省略号和末两格简写长廊。左边给单任务终点加星并在下方标到达概率，右边展示首个、第二个及末个任务，逐行改变星号位置而保留共同起点。",
+          "revise": "将右侧各行横向断开的网格校到同一基线，统一金星尺寸与单元格内边距。横括号只量状态跨度，竖括号只标任务总数，保留概率指数。"
+        }
+      }
+    },
+    {
+      "id": "ea8df73efb76",
+      "title": "PYRREGULAR: A Unified Framework for Irregular Time Series, with Classification Benchmarks",
+      "authors": "Francesco Spinnato, Cristiano Landi",
+      "rank": "Poster",
+      "sha256": "1dcd96bc7a1529f096d07036199d2349c42ac49b04a728a664e32e7a7ac2f90b",
+      "sourcePdfSha256": "8799522a78596a1bf960024a50fb5c32894a5ab72a01c92a8c52382708bcc947",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.06047",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/ea8df73efb76.png",
+      "paper": "https://arxiv.org/abs/2505.06047",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007224",
+      "pdf": "https://arxiv.org/pdf/2505.06047#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "上下两路异步信号与共享时间索引",
+          "analysis": "两条蓝色折线分处上下两层，起止位置和采样间距均有差异。各自下方的蓝箭头标局部索引，灰色竖虚线贯穿两层，底部长箭头覆盖合并时间范围。",
+          "draw": "将异步采集的两路信号放入水平错开的浅蓝圆角框，按各自采样时刻排空心圆并折线连接。每路下画独立时间箭头，再以灰虚线和最下方总轴说明共享时间索引。",
+          "revise": "加深浅蓝色的索引文字，放大两路索引上方的单波浪号和总轴上方的双波浪号。减轻圆点阴影，保留各信号原有的不等采样间隔。"
+        }
+      }
+    },
+    {
+      "id": "fc912c1c4106",
+      "title": "Word-Level Emotional Expression Control in Zero-Shot Text-to-Speech Synthesis",
+      "authors": "Tianrui Wang, Haoyu Wang, Meng Ge, Cheng Gong, Chunyu Qiang, Ziyang Ma, Zikang Huang, Guanrou Yang, Xiaobao Wang, Eng Siong Chng, Xie Chen, Longbiao Wang, Jianwu Dang",
+      "rank": "Spotlight",
+      "sha256": "cae50de85de54396e6843ef1690f741c7d488ae5dbedb2ee27a4a7435b6c1d9b",
+      "sourcePdfSha256": "f2c26668cf930d4046d50e06995759f1e294b49800efb24c5ec04c2320cc7488",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.24629",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/fc912c1c4106.png",
+      "paper": "https://arxiv.org/abs/2509.24629",
+      "conference": "https://neurips.cc/virtual/2025/poster/117924",
+      "pdf": "https://arxiv.org/pdf/2509.24629#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Current Ours Target Text",
+      "content": {
+        "zh-CN": {
+          "heading": "同一句话的分段情绪与语速",
+          "analysis": "左列虚框分别收纳目标文本、情绪提示和速度控制。上方三条单色波形表示可选表达，下方则在一条波形中切换三色，并把表情与速度标到对应词段。",
+          "draw": "以一句话贯穿语音合成对照，左侧提供文本、三类情绪和速度序列。上路画三个互斥的单色波形，下路画一条分段波形，让每段的表情、速度和词组颜色相互呼应。",
+          "revise": "将下方波形和句子按同一词段边界对齐，速度图标居中压在各段上方。减淡左边交叠色块并明确输入范围，保留上路三种输出之间的选择关系。"
+        }
+      }
+    },
+    {
+      "id": "98c9ea0e8af9",
+      "title": "A Semantic Parsing Framework for End-to-End Time Normalization",
+      "authors": "Xin Su, Sungduk Yu, Phillip Howard, Steven Bethard",
+      "rank": "Poster",
+      "sha256": "925e00f8351b0b374081fc4c3b2291c860cda91a6b030bf140841d0bf5817b47",
+      "sourcePdfSha256": "ac958a14a8056785f5526974e665e3ddecfedaf13f8943f8b25b781babbf0587",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2507.06450",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/98c9ea0e8af9.png",
+      "paper": "https://arxiv.org/abs/2507.06450",
+      "conference": "https://neurips.cc/virtual/2025/poster/117253",
+      "pdf": "https://arxiv.org/pdf/2507.06450#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "星期并集的语义框与时间刻度",
+          "analysis": "上方三个绿框把星期一、连接词与星期五拆成独立语义单元，中央向两侧引出弧箭头。下方浅绿块标示各自重复日期，深绿一行按时间位置取并集。",
+          "draw": "把每周重复的两个日期与连接词排成三张分层标签卡，从中间并集操作引弧线至两端。下方画连续日刻度，按星期分两行放浅色日期块，第三行用深色合并全部位置。",
+          "revise": "拓宽中间卡片以容纳长属性名，让两侧圆点离开首尾字母。按日刻度重新校齐三行矩形，逐列核查深绿块与上方任一浅绿块同位，保留周期间距。"
+        }
+      }
+    },
+    {
+      "id": "c1b6edb4aef6",
+      "title": "Position: Understanding LLMs Requires More Than Statistical Generalization",
+      "authors": "Patrik Reizinger, Szilvia Ujváry, Anna Mészáros, Anna Kerekes, Wieland Brendel, Ferenc Huszár",
+      "rank": "Spotlight",
+      "sha256": "df6031cb177157631878000c4dbe56afddeb7c9ecb999216d82cdc34e7a8b2a4",
+      "sourcePdfSha256": "bd69225c1a7f6c071d2c3d07aadd385e2261ab7d04c8468789cc96678b86d800",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/c1b6edb4aef6.png",
+      "paper": "https://proceedings.mlr.press/v235/reizinger24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33038",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "distribution Prompt Completion",
+      "content": {
+        "zh-CN": {
+          "heading": "规则交集与分布外补全分歧",
+          "analysis": "左图两椭圆代表两条语法规则，交集中红色轮廓标出预训练分布。右图把分布内外提示各分给三个模型，用两列勾叉显示相同或不同的补全如何满足规则。",
+          "draw": "左侧叠放计数相等与顺序约束的集合，在交集内画嵌套分布线。右侧用两组提示各引三条异色箭头至补全字符串，再逐行用勾叉标记两条规则的满足情况。",
+          "revise": "加宽补全框和第一列勾叉的间隔，模型代号放在箭杆上方。上下两组三行采用等距基线，逐行按提示与补全拼接后的完整字符串核对两列符号。"
+        }
+      }
+    },
+    {
+      "id": "a72bcaa8715b",
+      "title": "Prospective Side Information for Latent MDPs",
+      "authors": "Jeongyeol Kwon, Yonathan Efroni, Shie Mannor, Constantine Caramanis",
+      "rank": "Spotlight",
+      "sha256": "7a81e123dc972599822938e41e9379eae34ed3db0c6128275f029fbf7e66eef3",
+      "sourcePdfSha256": "121d54a83f07e0b69d90040d803a015ec04595c3307433c753106641349b2d08",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/a72bcaa8715b.png",
+      "paper": "https://proceedings.mlr.press/v235/kwon24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33059",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "侧信息条件下的双链与直达路径",
+          "analysis": "上图探索动作后等概率进入难学链或参考链，两组状态共用中央终止节点，边旁分别写动作条件和概率。下图压缩为直达路径，用上下两行说明条件奖励。",
+          "draw": "上下展示两种侧信息情形。先从初态分出两条椭圆包围的状态链，给提前终止箭头标条件，链尾写奖励；再画利用动作直达终态的路径，上下分列匹配与失配奖励。",
+          "revise": "扩大中央终态与上下两链的距离，把分式、动作条件沿各自斜边外移。椭圆压在连线下层，核准两处二分之一与参考链逐步变化的转移概率。"
+        }
+      }
+    },
+    {
+      "id": "077069b3d95d",
+      "title": "RICE: Breaking Through the Training Bottlenecks of Reinforcement Learning with Explanation",
+      "authors": "Zelei Cheng, Xian Wu, Jiahao Yu, Sabrina Yang, Gang Wang, Xinyu Xing",
+      "rank": "Spotlight",
+      "sha256": "0769b2cea6b4c9c08dddc92557811bfe9d204bba54195d1af900fec7b352c567",
+      "sourcePdfSha256": "57b69d43ba754a7fa9efbf79a5681b70a53945e156b9610840e987a4c410ea43",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/077069b3d95d.png",
+      "paper": "https://proceedings.mlr.press/v235/cheng24j.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34129",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Initial state Critical state Explore trajectory",
+      "content": {
+        "zh-CN": {
+          "heading": "迷宫关键状态引出的探索轨迹",
+          "analysis": "三幅同构迷宫由黑箭头串接，蓝星始终固定在右侧。橙色旧轨迹在中图叠上绿色关键点与粉色初始点，末图再从这些点引出蓝线，呈现重置后的探索。",
+          "draw": "复用同一带隔墙的迷宫底图三次。第一幅勾出旧轨迹，第二幅标出选中的关键状态与初态，第三幅保留橙线并从所选点画蓝色探索路径，顶部统一图例。",
+          "revise": "减轻灰墙和外框的视觉重量，保留通道宽度。将最后一幅的状态点置于蓝线之上，分清靠近目标的蓝色圆端和星标，不把尚有间距的路径延长到目标。"
+        }
+      }
+    },
+    {
+      "id": "5905feb11ba4",
+      "title": "Position: Rethinking LLM Bias Probing Using Lessons from the Social Sciences",
+      "authors": "Kirsten Morehouse, Siddharth Swaroop, Weiwei Pan",
+      "rank": "Spotlight",
+      "sha256": "6f1a7eb9d6971859ae33abbd81e66306bb7f8cebc3a09402af52b9095651ec93",
+      "sourcePdfSha256": "ee642b32f7a980c7fb624d2bcf21eea9f2dc4e357ec078cbdc4efcaf4c50a752",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/5905feb11ba4.png",
+      "paper": "https://proceedings.mlr.press/v267/morehouse25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/40102",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "隐性与显性偏见的构念关联",
+          "analysis": "中间蓝绿虚线框代表两类偏见，灰色多线表现构念联系。上方彩色编号方块表示组成观念，同号可跨组出现，下方字母圆点表示研究各构念的探测工具。",
+          "draw": "将两种潜在构念并排置中，以灰色平行线相连。顶部从编号观念方块向下引箭，底部由两组字母圆点向上指向构念，左侧逐层解释形状含义。",
+          "revise": "把共享的三号和六号方块配色固定，给重复出现的观念保留各自箭头。将灰线压淡并缩短中央说明引线，避免与两侧进入构念的彩色箭头混读。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 10,
+  "pages": 11,
+  "next": "data/agent/agents/11.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "4e259a997855",
+      "title": "MASPOB: Bandit-Based Prompt Optimization for Multi-Agent Systems with Graph Neural Networks",
+      "authors": "Zhi Hong, Qian Zhang, Jiahang Sun, Zhiwei Shang, Mingze Kong, Xiangyi Wang, Yao Shu, Zhongxiang Dai",
+      "rank": "Spotlight",
+      "sha256": "cff59deb14c1c562ebc2f9c2ce4cd0a4019fecccc7cc8354362d542e002aec52",
+      "sourcePdfSha256": "e6113ec81919193def2be2ece52ad5f21fa541e7bee336962d029710fa0e4f9a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/4e259a997855.png",
+      "paper": "https://proceedings.mlr.press/v306/hong26l.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65791",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "提示搜索的探索利用与反馈环",
+          "analysis": "蓝栏把候选提示和智能体拓扑分别编码，青栏让探索分与预测分汇入置信上界。黄栏从下方执行向上反馈，经历史缓存更新模型和信息矩阵。",
+          "draw": "用蓝青黄三栏组织多智能体提示优化，中栏上排并列不确定性与图网络预测，下排用锁图标表示逐项搜索。选中提示向右送评测，参数更新从上方返回搜索栏。",
+          "revise": "为两条跨栏反向箭头各留标注空间，防止提示选择和参数更新混读。中栏将均值与不确定性符号分别贴在各自支路，保持中间解锁、两边固定。"
+        }
+      }
+    },
+    {
+      "id": "36c270d8ed2e",
+      "title": "Multi-agent cooperation through learning-aware policy gradients",
+      "authors": "Alexander Meulemans, Seijin Kobayashi, Johannes von Oswald, Nino Scherrer, Eric Elmoznino, Blake Richards, Guillaume Lajoie, Blaise Agüera y Arcas, João Sacramento",
+      "rank": "Poster",
+      "sha256": "c7611585c02fb5d4a443c4ce6874cd50a046fefca7876f83f1b572bef9cce647",
+      "sourcePdfSha256": "1658600ecede4b81d27ef088b1866d740ce2f4b539d9d4c4cf11a1ba4d99951e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.18636",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/36c270d8ed2e.png",
+      "paper": "https://arxiv.org/abs/2410.18636",
+      "conference": "https://iclr.cc/virtual/2025/poster/30261",
+      "pdf": "https://arxiv.org/pdf/2410.18636#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "T steps per inner-episode",
+      "content": {
+        "zh-CN": {
+          "heading": "并行回合网格与跨回合取用",
+          "analysis": "左图以灰度递进的网格展示并行轨迹，紫色虚框圈一整行，顶部放大单回合步格。右图用相同橙框标当前步，长短弧线区分回合内与跨回合信息。",
+          "draw": "左侧把并行轨迹数置于纵向括号，回合数沿横轴，放大一个回合标步数。右侧上下复用同一时间条，普通智能体仅接短弧，元智能体另从历史回合框引入长弧。",
+          "revise": "让顶部放大框的两条点线准确落到单个回合上，保留整行紫色虚框。右边两行橙色目标格上下对齐，把历史长弧放低以免与步内短弧交叠。"
+        }
+      }
+    },
+    {
+      "id": "0571a0459913",
+      "title": "MemoryBench: A Benchmark for Memory and Continual Learning in LLM Systems",
+      "authors": "Qingyao Ai, Yichen Tang, Changyue Wang, Jianming Long, Weihang Su, Yiqun Liu",
+      "rank": "Spotlight",
+      "sha256": "5fdcaca4784fa8f8e1458e9a6c5371c2b2b12d62635cf4145765578f9f6a0da2",
+      "sourcePdfSha256": "b6bdde073be3a3e4cbe553e10bb6ff11b93bb29574bc44f9dd8d20c8d37a42fb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/0571a0459913.png",
+      "paper": "https://proceedings.mlr.press/v306/ai26e.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64918",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Semantic Memory Episodic Memory Procedural Memory",
+      "content": {
+        "zh-CN": {
+          "heading": "对话反馈与三类记忆的嵌套关系",
+          "analysis": "左栏气泡呈现用户提问、模型作答和用户反馈，金色标题区分语言与动作反馈。右栏绿色虚框将语义和情节记忆归入陈述性记忆，程序性记忆单列在下。",
+          "draw": "用一次问答串起记忆类型。将文字纠正与评价图标放进同一反馈气泡，由气泡右侧引线至上下两层记忆区，上层并排放知识与用户经历，下层横排操作经验。",
+          "revise": "给反馈气泡右边的折线留出独立通道，让上箭头落在陈述性记忆外框，下箭头落在程序性记忆框。保留踩图标的深色选中态，适当提高其他图标的辨识度。"
+        }
+      }
+    },
+    {
+      "id": "40b730359983",
+      "title": "Shapley-Coop: Credit Assignment for Emergent Cooperation in Self-Interested LLM Agents",
+      "authors": "Yun Hua, Haosheng Chen, Shiqin Wang, Wenhao Li, Xiangfeng Wang, Jun Luo",
+      "rank": "Poster",
+      "sha256": "ce8bf3703ba52ca5ba2aefd365e23279a54a8002608f666637ed387820480a8e",
+      "sourcePdfSha256": "ec91ff25bd5b4572f18ff56b2cba9efb482ace4aef54fcacc49c88e05bbd3e23",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.07388",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/40b730359983.png",
+      "paper": "https://arxiv.org/abs/2506.07388",
+      "conference": "https://neurips.cc/virtual/2025/poster/118868",
+      "pdf": "https://arxiv.org/pdf/2506.07388#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "it for help How much money is How much I need to pay",
+      "content": {
+        "zh-CN": {
+          "heading": "密室门与拉杆的协作代价",
+          "analysis": "竖虚线把两机器人同处门左侧的场景和分处门、拉杆旁的场景隔开，脚下正负分值呈现代价与收益，思考气泡分别指出求助方和协助方的定价问题。",
+          "draw": "用绿、橙两台机器人演示密室协作，两幕重复蓝门和红拉杆。第二幕将橙机器人置于拉杆右边，在各自头顶安排报酬相关的思考泡，脚下注明对应得分。",
+          "revise": "将浅黄色正收益改成高对比的深金色，保留红色负值及正负号。两只思考泡按文字宽度扩边，泡尾分别指向绿、橙机器人，别与拉杆手柄相接。"
+        }
+      }
+    },
+    {
+      "id": "13bcae992f7f",
+      "title": "T1: A Tool-Oriented Conversational Dataset for Multi-Turn Agentic Planning",
+      "authors": "Amartya Chakraborty, Paresh Dashore, Nadia Bathaee, Anmol Jain, Anirban Das, Shi-Xiong Zhang, Sambit Sahu, Milind Naphade, Genta Indra Winata",
+      "rank": "Poster",
+      "sha256": "94f29e628e1009b92f3e010a312765fce569b131644f800eaf6ee20416b4cdb3",
+      "sourcePdfSha256": "3ae917de189e88f00a0595b6c997a23cb7ed12f42043f88838b65e858b288cde",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.16986",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/13bcae992f7f.png",
+      "paper": "https://arxiv.org/abs/2505.16986",
+      "conference": "https://neurips.cc/virtual/2025/poster/121458",
+      "pdf": "https://arxiv.org/pdf/2505.16986#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "旅行多轮对话与工具调用对照",
+          "analysis": "上排由带彩色槽位的对话模板、四类知识库和按领域分色的工具箱组成。横线下左列逐轮填入城市、晚数与偏好，右列对应询问、查询缓存和筛选等调用。",
+          "draw": "将旅行对话生成所需的模板、知识库圆筒和工具矩阵放在上方，下面按三轮对话排左右双栏。槽位与实例值沿用同色，右栏用等宽彩色文字区分函数和参数。",
+          "revise": "让每轮对话与对应调用卡共用上下边线，加宽中间通道以容纳调用箭头。检查两处目的地沿用同一橙色，工具箱底部的读缓存与写缓存仍各占一个按钮。"
+        }
+      }
+    },
+    {
+      "id": "d02c51ce5ff4",
+      "title": "The Lighthouse of Language: Enhancing LLM Agents via Critique-Guided Improvement",
+      "authors": "Ruihan Yang, Fanghua Ye, Jian Li, Siyu Yuan, Yikai Zhang, Zhaopeng Tu, Xiaolong Li, Deqing Yang",
+      "rank": "Poster",
+      "sha256": "abc2f221c83d418c35502cc7516023dd44cc66b22ac1c2788d6d24d82786a4fb",
+      "sourcePdfSha256": "111fcd49e453cf6be4ccffed2b3d3ae45549933b0925fd38863c9a1a495545d2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.16024",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/d02c51ce5ff4.png",
+      "paper": "https://arxiv.org/abs/2503.16024",
+      "conference": "https://neurips.cc/virtual/2025/poster/119238",
+      "pdf": "https://arxiv.org/pdf/2503.16024#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Action Refinement Overview of CGI Critique Generation",
+      "content": {
+        "zh-CN": {
+          "heading": "测温任务中的批评与动作修订",
+          "analysis": "中栏交替使用蓝色行动卡和黄绿色批评卡，展示从备选动作到修订动作的过程。左栏说明批评结构与专家蒸馏，右栏以两列样本和回线说明行动策略更新。",
+          "draw": "以测温任务为中央示例，从任务历史向下接候选动作、批评和修订结果，用机器人与动物头像标明角色。两翼分别展开批评者训练和两种行动者训练数据。",
+          "revise": "将中央弧箭移到卡片间隙，给关键动作下划线留足行距。右栏两种数据样本的输入输出标签分列对齐，沿外框走更新回线，避开右下角的筛选公式。"
+        }
+      }
+    },
+    {
+      "id": "2440ac06e83a",
+      "title": "Trajectory-Class-Aware Multi-Agent Reinforcement Learning",
+      "authors": "Hyungho Na, Kwanghyeon Lee, Sumin Lee, Il-Chul Moon",
+      "rank": "Poster",
+      "sha256": "e0a2adc3dcd3006852c692844e24e415a8ff8d2c642e140adcde461d559cc818",
+      "sourcePdfSha256": "7e3116c040f86c06a88b3926b1a5869990ee4cfd78ec8daa8e854f756354dda4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.01440",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/2440ac06e83a.png",
+      "paper": "https://arxiv.org/abs/2503.01440",
+      "conference": "https://iclr.cc/virtual/2025/poster/27954",
+      "pdf": "https://arxiv.org/pdf/2503.01440#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Clustering class Partial",
+      "content": {
+        "zh-CN": {
+          "heading": "轨迹聚类与双主体类别决策",
+          "analysis": "左侧用成组折线路径与标签列展示聚类，中间将局部观测送入深蓝预测器。右侧上下两幕以双色虚圈标出两名主体的观察范围，气泡显示各自判断。",
+          "draw": "用三栏串起轨迹分类决策。左栏把蓝起点、橙终点的轨迹集合映射到类别标签，中栏画单体预测器及标注样本，右栏分两幕画双主体、星标对象和类别气泡。",
+          "revise": "右栏把编号移近相应主体，将气泡尖端对准说话者，降低观察圈填色以显出重叠。区分上下两幕的星标位置，保留同一幕内双方相同的类别判断。"
+        }
+      }
+    },
+    {
+      "id": "686a0f8953a0",
+      "title": "eQMARL: Entangled Quantum Multi-Agent Reinforcement Learning for Distributed Cooperation over Quantum Channels",
+      "authors": "Alexander DeRieux, Walid Saad",
+      "rank": "Poster",
+      "sha256": "69ccec38b7c3c8fc056cbaa720bcad732dfe49c1f98977f7405ed946c14aba80",
+      "sourcePdfSha256": "e99c8eb77d2d4eb3ca19c8f735fbf6dd3a4abc816a98c2d936542b8b256ac9f5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.17486",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/686a0f8953a0.png",
+      "paper": "https://arxiv.org/abs/2405.17486",
+      "conference": "https://iclr.cc/virtual/2025/poster/29050",
+      "pdf": "https://arxiv.org/pdf/2405.17486#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "分布式量子评论器的双通道通信",
+          "analysis": "左侧灰框包括输入纠缠和联合测量，中间多个主体分别含紫色评论器与蓝色策略，右端地球代表环境。黑虚线串起量子通信，实线承载动作、奖励和观测。",
+          "draw": "以服务器、主体群、环境三栏画协作强化学习。橙色纠缠模块经虚线分发至各局部量子电路，再汇回联合测量。实线单列动作、奖励和观测，并标出评论器损失。",
+          "revise": "把主体上方的量子回传线与动作线拉开，交叉处保留跨线桥。对照三个环境通道逐一核实动作流向环境、观测和奖励流回主体，奖励分支仍接损失框。"
+        }
+      }
+    }
+  ]
+}

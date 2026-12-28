@@ -1,0 +1,264 @@
+{
+  "purpose": "convergence",
+  "page": 5,
+  "pages": 14,
+  "next": "data/agent/convergence/06.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "62a539dfe8d8",
+      "title": "Strategy Coopetition Explains the Emergence and Transience of In-Context Learning",
+      "authors": "Aaditya K Singh, Ted Moskovitz, Sara Dragutinović, Felix Hill, Stephanie C.Y. Chan, Andrew M Saxe",
+      "rank": "Oral",
+      "sha256": "55ddfc059786cb292ccdad57832cef796ca0657e0c83677b48fbd231fbd34e6c",
+      "sourcePdfSha256": "3a7abca7b1c690d23349ebec7c7720cbfa2dd73a08a78efa896280549c032122",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/62a539dfe8d8.png",
+      "paper": "https://proceedings.mlr.press/v267/singh25c.html",
+      "conference": "https://icml.cc/virtual/2025/oral/47206",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "CIWL context query",
+      "content": {
+        "zh-CN": {
+          "heading": "上下文策略的序列测试与双层路径",
+          "analysis": "左栏以手写符号和数字卡片展示训练、评估序列，中图用四色曲线和四条橙色竖线对照不同阶段。右栏两层灰带以蓝绿箭头追踪两种策略如何汇向输出。",
+          "draw": "将示例序列、准确率演化和注意力路径横排。首栏对齐上下文、查询和候选结果，中栏用颜色复用策略名并标出四个时刻，右栏在两层表示间画自环、跨位和汇合箭头。",
+          "revise": "加深左栏灰色评估行以免缩小后消失，给中图紧邻的阶段一和二编号留出间距。右栏第二层并行箭头错开少许，让蓝绿两路仍指向同一输出。"
+        }
+      }
+    },
+    {
+      "id": "4152c63d7104",
+      "title": "Non-Euclidean Gradient Descent Operates at the Edge of Stability",
+      "authors": "Rustem Islamov, Michael Crawshaw, Jeremy Cohen, Robert M. Gower",
+      "rank": "Oral",
+      "sha256": "3bb7dd807fab33cba78cd22403fa40652188e432b9c4416f11757f19aeaa5163",
+      "sourcePdfSha256": "f5472e257a4a9108b6a1f19424cc36b8a8a870fe51cccc76d9e796b52d34503d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/4152c63d7104.png",
+      "paper": "https://proceedings.mlr.press/v306/islamov26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71156",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两种网络的四列稳定性轨迹",
+          "analysis": "上下两行分别展示多层感知机与卷积网络。损失、梯度范数、方向光滑度和锐度各用一种色系，深浅对应学习率，后两列的水平点线标出稳定性阈值。",
+          "draw": "把两种网络的训练记录排成两行四列，横轴统一到迭代次数。灰、红、绿、蓝分别承载四个指标，每行按自身三档学习率分色阶，在后两列画出各档的 2/η。",
+          "revise": "在左边补上两种网络的行名，逐一把图例色条与学习率数值对齐。调细黑色阈值点线以露出附近波动，保留上下两行不同的学习率集合。"
+        }
+      }
+    },
+    {
+      "id": "2476fb98bb50",
+      "title": "Non-asymptotic implicit bias of logistic regression at early-stage gradient descent dynamics",
+      "authors": "Han Bao",
+      "rank": "Spotlight",
+      "sha256": "34fe1c9fea83942f0165fa21584382f3474009c7b3c8fbcdb1ab492c8980c02a",
+      "sourcePdfSha256": "18c3a83982674e8aab6e3be953762b428842f1ccca9dc0ef6af0a0a063e14f97",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2608.04382",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/2476fb98bb50.png",
+      "paper": "https://arxiv.org/abs/2608.04382",
+      "conference": "https://neurips.cc/virtual/2026/poster/152237",
+      "pdf": "https://arxiv.org/pdf/2608.04382#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Loss Landscape",
+      "content": {
+        "zh-CN": {
+          "heading": "两种间隔下的参数轨迹与损失地形",
+          "analysis": "左右两组对应不同训练间隔，各以三条时序图展示风险、参数范数和方向对齐度。蓝到绿的色序在损失等高图中重现，串起虚线圆上的方向变化。",
+          "draw": "并排画大、小间隔下的梯度下降过程，每组左边叠放三种时序指标，右边以紫黄等高色带表现二维损失，叠加虚线圆、随时间变色的点迹和两支方向箭头。",
+          "revise": "拉开右组等高图标题与色条的距离，给两组时间渐变提供共同的早晚标记。保持各自时间终点和损失色阶，避免将方向轨迹的虚线圆拉伸。"
+        }
+      }
+    },
+    {
+      "id": "ad9a74cf821e",
+      "title": "Retraining-Free Model Quantization via One-Shot Weight-Coupling Learning",
+      "authors": "Chen Tang, Yuan Meng, Jiacheng Jiang, Shuzhao Xie, Rongwei Lu, Xinzhu Ma, Zhi Wang, and Wenwu Zhu",
+      "rank": "Poster",
+      "sha256": "555ca81146fa930059f2557dc3798ae78f0b883bef4a0995538a0880bf9db921",
+      "sourcePdfSha256": "c5368c2547d07b34bee9beea5ee26723dc9a09af411ba56ffa646c3b610cbff2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2401.01543",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/ad9a74cf821e.png",
+      "paper": "https://arxiv.org/abs/2401.01543",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/30845",
+      "pdf": "https://arxiv.org/pdf/2401.01543#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "training step quantization bound quantized weight (4bits)",
+      "content": {
+        "zh-CN": {
+          "heading": "单一位宽与共享权重的量化波动",
+          "analysis": "前两图对照单独四位与二、四位共享时的实值和量化权重，红虚线给出量化边界。右图叠加三条归一化梯度曲线，局部小窗放大近乎水平的蓝线。",
+          "draw": "用共用训练步刻度的三联图，前两幅以蓝点线、橙叉线追踪实值与量化值，绿三角标目标。第三幅对照两种训练条件下的各位宽梯度，为微小波动增设放大窗。",
+          "revise": "把右图小窗的纵轴数字移离红色尖峰，为前两图的密集橙色跳变减细连线。分组放置权重与梯度图例，核对共享四位和独立四位的颜色归属。"
+        }
+      }
+    },
+    {
+      "id": "752f264dc9f3",
+      "title": "On the Convergence Rate of LoRA Gradient Descent",
+      "authors": "Siqiao Mu, Diego Klabjan",
+      "rank": "Oral",
+      "sha256": "5f5be61ef6239c6feabdac9fba6ef22c6a7e7fc222812af7103a9375e622ce56",
+      "sourcePdfSha256": "9d10b2d9e3f2df58cafb3312d10cd7d88d8cf2d0602ae5f7ea16168d7f093e15",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.18248",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/752f264dc9f3.png",
+      "paper": "https://arxiv.org/abs/2512.18248",
+      "conference": "https://icml.cc/virtual/2026/oral/71053",
+      "pdf": "https://arxiv.org/pdf/2512.18248#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "分段批损失与学习率轨迹",
+          "analysis": "前两栏以不同纵轴范围展示训练初段和后段的交叉熵损失，末栏对照全程学习率。三条固定水平线与自适应下降线、紫色密集波动共用同一组颜色。",
+          "draw": "将逻辑回归的批损失拆成早期与后期两幅折线图，注明各自移动平均窗口为十步和两百步。右栏画全程学习率，固定值用水平线，三种动态策略沿用损失图配色。",
+          "revise": "把分图字母移出起始陡降区，给两张损失图各标明步数范围和窗口。降低紫色学习率线的不透明度并将固定值线置顶，保留尖峰和前两图间未展示的步数间隔。"
+        }
+      }
+    },
+    {
+      "id": "6cabfa370a45",
+      "title": "On the Difficulty of Learning a Meta-network for Training Data Selection",
+      "authors": "Zilin Du, Junqi Zhao, Boyang Li",
+      "rank": "Oral",
+      "sha256": "f331513517cee4e39adc211dac4e26735f63549556d6ebc159fb7016d77ac65c",
+      "sourcePdfSha256": "e65674f37f7fa7a4515c541c67ff86d0b9e10ef8bc6b5188169d3dbf6d3829b0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/6cabfa370a45.png",
+      "paper": "https://proceedings.mlr.press/v306/du26u.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71144",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Batch size Selection Network Classification Network",
+      "content": {
+        "zh-CN": {
+          "heading": "批量大小与两类网络的梯度信噪比",
+          "analysis": "两个任务并排呈现批量大小变化下的梯度信噪比，纵轴为对数刻度。圆点实线和方块虚线分别表示选择网络与分类网络，蓝橙再区分训练早期和中期。",
+          "draw": "选两个数据任务并排成图，横轴按批量翻倍排列五档，纵轴采用对数梯度信噪比。将网络类型编码为点形与线型，将训练阶段编码为蓝橙色，在图下分组解码。",
+          "revise": "扩大两幅图的中缝，避免右侧低位指数刻度贴住左图。把分类网络图例样线改成与图中一致的方块虚线，阶段图例仅显示颜色，保留两个任务各自的对数范围。"
+        }
+      }
+    },
+    {
+      "id": "cbc90f1cc1b6",
+      "title": "Unlocking the Power of Representations in Long-term Novelty-based Exploration",
+      "authors": "Alaa Saade, Steven Kapturowski, Daniele Calandriello, Charles Blundell, Pablo Sprechmann, Leopoldo Sarra, Oliver Groth, Michal Valko, Bilal Piot",
+      "rank": "Spotlight",
+      "sha256": "3b078cffb77a6a08ffadd1fe14fa663592feecd7f075fec6241e8ca262c508cc",
+      "sourcePdfSha256": "c0f4696276288dcff01d482505b2f6d2e444dd610fa5cbac29195455111432a5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.01521",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/cbc90f1cc1b6.png",
+      "paper": "https://arxiv.org/abs/2305.01521",
+      "conference": "https://iclr.cc/virtual/2024/poster/18723",
+      "pdf": "https://arxiv.org/pdf/2305.01521#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "不同帧预算下的探索得分曲线",
+          "analysis": "横轴按十亿帧计，红线在画面左段快速上升并提前结束，紫线延伸至右边界且阴影较宽。两条同色半透明带随曲线起伏，右下图例利用了低得分空白区。",
+          "draw": "以环境帧数为横轴、八项任务的平均截顶归一化得分为纵轴，叠画红紫两种探索方法的实测轨迹。各用半透明同色带标出给定上下界，按各自观测帧数结束曲线。",
+          "revise": "将横轴角落的科学计数倍率并入单位，给紫色带的起止边界增留空间。图例略缩小并留在右下，保留红线较早结束的空白区域和紫线后半段的局部回落。"
+        }
+      }
+    },
+    {
+      "id": "6706cee511c2",
+      "title": "Fixed-Point RNNs: Interpolating from Diagonal to Dense",
+      "authors": "Sajad Movahedi, Felix Sarnthein, Nicola Muca Cirone, Antonio Orvieto",
+      "rank": "Spotlight",
+      "sha256": "c715fce51492fa55be4269e04b4a2e3fb2b56a5948420ed48ee8325b2a1161ff",
+      "sourcePdfSha256": "83e2b1d1a597dbeb1becd9b54a54b4c9aff9bf98ba6223ed3c64dbac408a3987",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.10799",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/6706cee511c2.png",
+      "paper": "https://arxiv.org/abs/2503.10799",
+      "conference": "https://neurips.cc/virtual/2025/poster/118641",
+      "pdf": "https://arxiv.org/pdf/2503.10799#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Sequence Length LSTM",
+      "content": {
+        "zh-CN": {
+          "heading": "定点迭代次数与序列长度泛化",
+          "analysis": "顶部绿蓝分段色条表示最大迭代次数，三种线型另编码参数值。粉色竖虚线标出训练长度，棕色与紫色基线直接写在线旁，曲线阴影展示不同长度处的波动。",
+          "draw": "画测试准确率随序列长度变化的折线族，顶部四段色条编码迭代上限，实线、长虚线和点线表示三档参数。训练长度十六处画粉色竖虚线，用棕紫两条参照曲线标出比较模型。",
+          "revise": "给粉色训练边界加独立短标签，避免与顶部色条的迭代上限十六混淆。把棕色基线文字移出左侧密集下降区，减淡重叠阴影，右下角仅保留线型对应的参数图例。"
+        }
+      }
+    }
+  ]
+}

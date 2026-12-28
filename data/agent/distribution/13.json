@@ -1,0 +1,109 @@
+{
+  "purpose": "distribution",
+  "page": 13,
+  "pages": 13,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "cff3cb8576d7",
+      "title": "The Assistant Axis: Situating and Stabilizing the Default Persona of Language Models",
+      "authors": "Christina Lu, Jack Gallagher, Jonathan Michala, Kyle Fish, Jack Lindsey",
+      "rank": "Spotlight",
+      "sha256": "04b3469ccf3ea13e99a3c218028bc06cb17bb069aea8e647ae8cb27320ec884a",
+      "sourcePdfSha256": "f4a84d8ef4157a7a783b0e428d78f7996c5db277bdde994343c993c155c96a6b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/cff3cb8576d7.png",
+      "paper": "https://proceedings.mlr.press/v306/lu26g.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61446",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "角色点云中的助手轴与多轮轨迹",
+          "analysis": "左侧三维角色点云由粉转蓝，虚线箭头指向星形助手位置。右侧沿用蓝红方向表示助手轴投影，两条对话轨迹与水平虚线参照相交或贴近，气泡关联具体轮次。",
+          "draw": "左栏用前三个主成分投影角色向量，标少数代表角色和通往助手星标的虚线方向。右栏改用轮次折线，在投影轴旁标出两个语义方向，以空心点连接回复示例。",
+          "revise": "把右侧回复气泡移出绘图区，用短引线接回被选中的空心点，补足末端轮次的刻度空间。左侧星标与邻近角色名错位摆放，让蓝色轴线穿过点云时保持可见。"
+        }
+      }
+    },
+    {
+      "id": "8bb09571c76c",
+      "title": "The Double-Edged Nature of the Rashomon Set for Trustworthy Machine Learning",
+      "authors": "Ethan Hsu, Harry Chen, Chudi Zhong, Lesia Semenova",
+      "rank": "Spotlight",
+      "sha256": "1571c9a4a6ee8c75dc660028168b5c9fa602e7a688e957395f04c314518c903c",
+      "sourcePdfSha256": "18aee688b962f7415a693c5d8aba8d4beb19107bb8c589a95b54cd7c9a13ae05",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/8bb09571c76c.png",
+      "paper": "https://proceedings.mlr.press/v306/hsu26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63208",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "模型数量渐变的隐私鲁棒散点",
+          "analysis": "横轴是重建误差，纵轴是对抗准确率。浅橙和粉红圆点聚在左上方，深色点向右下方延伸，右边的连续色条把点色对应到模型数量。",
+          "draw": "用一幅散点图呈现隐私和鲁棒性指标的联合分布，令每组模型占一个等径圆点。以深紫至浅橙映射模型数量，配独立竖色标，保留稠密簇与远离主体的点。",
+          "revise": "略缩小重叠圆点，给最浅色圆点加细边以区别白底。在左上角之外的空白区另放局部放大窗，标出对应范围，主图仍完整保留右下方孤立观测。"
+        }
+      }
+    },
+    {
+      "id": "dedc809f301e",
+      "title": "Welfare-Optimal Classification with Accuracy Auctions",
+      "authors": "Bana Sadi, Eden Saig, Nir Rosenfeld",
+      "rank": "Spotlight",
+      "sha256": "fd0b65a7b5bc0125de118518dfe3282a8bb419360d06009cf7fed7fc8ab10574",
+      "sourcePdfSha256": "51f7ba7f49badad0d334c4a1ac8b608e71aaa6944d01ab7382a89b6864dec4b9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/dedc809f301e.png",
+      "paper": "https://proceedings.mlr.press/v306/sadi26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64562",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Incentive-Compatible Payments",
+      "content": {
+        "zh-CN": {
+          "heading": "同一特征平面上的竞价与支付",
+          "analysis": "三幅图沿用相同二维特征坐标，首图以红蓝示类别、点径示出价。中图叠加得分底色与虚线边界，以绿橙区分预测结果，右图保留边界并仅用洋红点突出支付者。",
+          "draw": "按输入、学习分配、支付结果排三幅同范围散点图。第一幅编码标签和估值，第二幅用浅色等值区域及虚线表现分类器，末幅沿用相同背景，仅标支付样本与汇总数。",
+          "revise": "把中图底部的准确率和福利数值移到框外，与右图支付统计对齐。给红蓝点径补一行出价说明，减淡等值区填充，核对支付点与原始样本位置逐一对应。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "metrics",
+  "page": 15,
+  "pages": 15,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "41dd7d7348df",
+      "title": "Position: AI Lock-In Is in Progress, and We Must Be Prepared",
+      "authors": "Jaeho Kim, Seokhyun Lee, Jieun Lee, Changhee Lee",
+      "rank": "Spotlight",
+      "sha256": "e3ee3f7916ac6b7253d0966c14020b68aa48f76c275914c8a3979f8d857ed458",
+      "sourcePdfSha256": "56525e654339aee0ed50ea5e4d32fae2eb20d941dce1bfe84b94bfb6fc43fec1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/41dd7d7348df.png",
+      "paper": "https://proceedings.mlr.press/v306/kim26ce.html",
+      "conference": "https://icml.cc/virtual/2026/poster/67087",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "ChatGPT Launch StackOverflow",
+      "content": {
+        "zh-CN": {
+          "heading": "问答量与访问量双轴时间带",
+          "analysis": "深蓝面积对应左轴的提问数，粉色面积对应右轴的访问量，红色竖虚线标出服务上线时间。两条序列覆盖的年份不同，交叠区方便观察同期变化。",
+          "draw": "共享年份横轴，分别以千和十亿标注左右纵轴。深蓝圆点线与粉色方点线下铺半透明填色，在上线月份画红色竖虚线，日期写在左侧空白区。",
+          "revise": "将左右轴标题分别着成两条曲线的颜色，降低相交区填充浓度。保留深蓝序列较早结束的端点，红虚线严格对准上线月份，避免添加因果方向箭头。"
+        }
+      }
+    },
+    {
+      "id": "a4f4ad6c723a",
+      "title": "Speculative Knowledge Distillation: Bridging the Teacher-Student Gap Through Interleaved Sampling",
+      "authors": "Wenda Xu, Rujun Han, Zifeng Wang, Long T. Le, Dhruv Madeka, Lei Li, William Yang Wang, Rishabh Agarwal, Chen-Yu Lee, Tomas Pfister",
+      "rank": "Poster",
+      "sha256": "76f5dc2a8db60eae325d9a35e602cd9a3c1471d3942984ad81c8849d6af4aa2c",
+      "sourcePdfSha256": "670f8e2850a5818bcb4b85b36d4ba9d76135afaa33675eea5db62420547736b2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.11325",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/a4f4ad6c723a.png",
+      "paper": "https://arxiv.org/abs/2410.11325",
+      "conference": "https://iclr.cc/virtual/2025/poster/30392",
+      "pdf": "https://arxiv.org/pdf/2410.11325#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Summarization Gemma-2B Qwen2-0.5B",
+      "content": {
+        "zh-CN": {
+          "heading": "两组学生模型的六幅蒸馏柱图",
+          "analysis": "六幅窄柱图每三幅为一组，依次展示翻译、摘要与数学推理表现。顶部共享图例把三种蒸馏方法映射到蓝、橙、绿柱，各任务采用独立指标和纵轴范围。",
+          "draw": "横向排布两组同序任务图，每幅仅放三根蒸馏方法柱，模型名称贴在横轴下。翻译用COMET、摘要用ROUGE-L、数学题用准确率，颜色说明合并到上方。",
+          "revise": "增大第三与第四图间距以分开学生模型，给绿柱顶端增加少量留白。各图保留独立的非零纵轴起点及刻度精度，确认六组柱内的方法排序完全相同。"
+        }
+      }
+    },
+    {
+      "id": "08596d1efe87",
+      "title": "Toward Efficient Inference Attacks: Shadow Model Sharing via Mixture-of-Experts",
+      "authors": "Li Bai, Qingqing Ye, Xinwei Zhang, Sen Zhang, Zi Liang, Jianliang Xu, Haibo Hu",
+      "rank": "Poster",
+      "sha256": "03f53abb7b67756c6cbc05379510c7caea8ca40c0075a5e1bd85633946016cb1",
+      "sourcePdfSha256": "621d6370f8fbe23d1df5faa52a37ca13ff9d4ce33b90ec388c8e31e663fb45e0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.13451",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/08596d1efe87.png",
+      "paper": "https://arxiv.org/abs/2510.13451",
+      "conference": "https://neurips.cc/virtual/2025/poster/117180",
+      "pdf": "https://arxiv.org/pdf/2510.13451#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Conv-0.05 Conv-0.08",
+      "content": {
+        "zh-CN": {
+          "heading": "影子模型数量与四组折线",
+          "analysis": "横排四图都以影子模型数量为横轴，中间两图用重叠度与熵增益分解差异。第二图用两处断轴拉开紧邻曲线，末图改以线型区分训练子集数。",
+          "draw": "画四联折线图，依次展示性能、一致性、多样性和训练子集对比。前三图固定同一配置的颜色和点形，重叠度按三段纵轴排版，末图单列子集图例。",
+          "revise": "第二幅左侧加宽，错开断轴符号、刻度与竖排标题。将首幅遮住橙线的图例移到图外，保留各面板不同的横轴起点及末幅独立的线型含义。"
+        }
+      }
+    },
+    {
+      "id": "66ca03b54795",
+      "title": "Understanding Differential Transformer Unchains Pretrained Self-Attentions",
+      "authors": "Chaerin Kong, Jiho Jang, Nojun Kwak",
+      "rank": "Poster",
+      "sha256": "623d375baa3fd9636266d6d3e82b6fbe8a86be7c7b3d6fbbf8d18212dcec1ef0",
+      "sourcePdfSha256": "21241291ad53242b2cff6d6bdb5ad6841846676d2f211f9c6d72bde69bc9d408",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.16333",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/66ca03b54795.png",
+      "paper": "https://arxiv.org/abs/2505.16333",
+      "conference": "https://neurips.cc/virtual/2025/poster/117087",
+      "pdf": "https://arxiv.org/pdf/2505.16333#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "逐层注意力的四种相似性度量",
+          "analysis": "四张小图横向排列，前两张展示秩相关与皮尔逊相关，后两张展示散度与距离。绿色圆点和蓝色方块在各层并置，分别代表高分词元与全部词元。",
+          "draw": "为两组注意力分数绘制逐层对照，按秩相关、皮尔逊相关、JS散度、余弦距离分栏。每栏用绿色圆点线表示前百分之五词元，蓝色方点线覆盖全体。",
+          "revise": "横轴改用整数层号疏排刻度，让折点与实际层数对应。把重复图例合并至图外，仍给四张图独立纵轴，尤其保留首图绿色曲线跌至负值的区段。"
+        }
+      }
+    },
+    {
+      "id": "73890809c0bb",
+      "title": "Unlocking the Potential of Model Calibration in Federated Learning",
+      "authors": "Yun-Wei Chu, Dong-Jun Han, Seyyedali Hosseinalipour, Christopher Brinton",
+      "rank": "Poster",
+      "sha256": "9f8bd3e8a6a747d39dd805930de98293684d8797253638460426eab8ee1da175",
+      "sourcePdfSha256": "42e39f85001db3225e40cdf423fa8d9b33d733b7bc13d6e9799e3c2865d059e5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.04901",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/73890809c0bb.png",
+      "paper": "https://arxiv.org/abs/2409.04901",
+      "conference": "https://iclr.cc/virtual/2025/poster/29797",
+      "pdf": "https://arxiv.org/pdf/2409.04901#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "without calibration with DCA with NUCFL (ours)",
+      "content": {
+        "zh-CN": {
+          "heading": "集中与联邦训练的五幅校准图",
+          "analysis": "两幅集中训练图和三幅非独立同分布联邦图由点线分隔。各置信度箱中蓝柱给出准确率，红色点纹表示与校准对角线的差距，黄色标签突出误差。",
+          "draw": "画五张等比例可靠性图，对角虚线贯穿单位正方形。以蓝柱绘制分箱准确率，用红点纹填充柱顶至参照线的区间，按训练方式分成二加三两组并标注各自ECE。",
+          "revise": "统一黄色误差标签的字号与左边距，将对角虚线置于点纹上方。仔细保留蓝柱越过参照线时的重叠色块，核对各校准方法和误差值的列对应。"
+        }
+      }
+    },
+    {
+      "id": "9b2df5eb0ca6",
+      "title": "Ratio-Variance Regularized Policy Optimization",
+      "authors": "Yu Luo, Shuo Han, Yihan Hu, Lei Lv, Huaping Liu, Fuchun Sun, Jianye Hao, Dong Li",
+      "rank": "Spotlight",
+      "sha256": "c9e3b61dc7a6fc5fd5851b6f8b98ba7fb08e2300cfcbddd5f9160f734fa64640",
+      "sourcePdfSha256": "277703a2d18ecd798b7966b1dc67b315e326c6c12c198f0ffcfec6461b6505c0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/9b2df5eb0ca6.png",
+      "paper": "https://proceedings.mlr.press/v306/luo26h.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64454",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "R2VPO Fast Thinking (3) Slow Thinking (4)",
+      "content": {
+        "zh-CN": {
+          "heading": "快慢推理与机器人任务的增益柱",
+          "analysis": "横轴划分快推理、慢推理和机器人任务，紫蓝绿三柱对应不同策略。黑字给出平均分，前两组上方绿色百分数与最后一组蓝色增量采用不同单位。",
+          "draw": "画三组平均分柱图，横轴保留各组任务数量。组内依次排列基础、裁剪和正则化策略，柱顶分两层写黑色分值与彩色增益，在机器人组低基线处附随机策略说明。",
+          "revise": "把机器人组灰色说明移到低柱左上方，用短引线定位，避免跨入蓝柱。分开慢推理组两组相近数值，检查绿色增益保留百分号、蓝色增益保持绝对差值。"
+        }
+      }
+    },
+    {
+      "id": "fb93169ad4f8",
+      "title": "Reward and Guidance through Rubrics: Promoting Exploration to Improve Multi-Domain Reasoning",
+      "authors": "Baolong Bi, Shenghua Liu, Yiwei Wang, Siqian Tong, Lingrui Mei, Yuyao Ge, Yilong Xu, Jiafeng Guo, Xueqi Cheng",
+      "rank": "Spotlight",
+      "sha256": "1d5e5b211a1a17388134cf20d1303c0d919db68eeafb2f8d648933aac7cd3baa",
+      "sourcePdfSha256": "d5959a754d51b2c928d84272d9f8bd4c29c7c1f8e79256e4f4ce4d50503e1c6e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/fb93169ad4f8.png",
+      "paper": "https://proceedings.mlr.press/v306/bi26c.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65737",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "RGR-GRPO Base Outcome-GRPO",
+      "content": {
+        "zh-CN": {
+          "heading": "六领域增益雷达与多次采样表现",
+          "analysis": "左图从基线中心向六个领域展开四色多边形，右侧折线按倍增的采样次数展示科学推理表现。两图各有图例，右图仅为最上方和最下方曲线逐点标数。",
+          "draw": "并列绘制六轴领域增益雷达与科学基准通过率折线。雷达外圈写学科名并给代表性顶点标数，右图按采样数倍增排点，用菱形、三角、方形和圆形区分系列。",
+          "revise": "降低雷达填充透明色的叠加强度，把外圈数字与学科名分开。右图为最左与最右的数据标签增设边距，保持两图独立图例，避免把左图量表法当作右图基线。"
+        }
+      }
+    },
+    {
+      "id": "25a320c3a6cf",
+      "title": "Safety Alignment of LMs via Non-cooperative Games",
+      "authors": "Anselm Paulus, Ilia Kulikov, Brandon Amos, Rémi Munos, Ivan Evtimov, Kamalika Chaudhuri, Arman Zharmagambetov",
+      "rank": "Spotlight",
+      "sha256": "61015e95ebe24834bdd775436a90b2f1314b36a4ec8e8d2bc5563f1457569e67",
+      "sourcePdfSha256": "60aab4d0de13d2f3757c01b599aa9b4f4049d6e9e70f30187c6247d0c77328c8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/25a320c3a6cf.png",
+      "paper": "https://proceedings.mlr.press/v306/paulus26b.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65610",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Original Self-RedTeam AdvGame (ours)",
+      "content": {
+        "zh-CN": {
+          "heading": "效用与安全两区反向指标柱图",
+          "analysis": "六组柱共享纵轴，中线将三项效用与三项安全测试分开。上方升降箭头指出准确率和攻击成功率的优劣方向相反，蓝绿红三色在两侧复用。",
+          "draw": "横向排六个测试集，每组三柱对照原始模型及两种后训练方法。以竖虚线平分两类指标，在效用标题旁加上箭头、攻击成功率指标旁加下箭头，斜排长数据集名。",
+          "revise": "左上图例缩窄并避开第三组高柱，右侧标题明确下箭头对应攻击成功率。将两边长短不一的横轴标签按同一角度右对齐，确保近零的红柱仍可见。"
+        }
+      }
+    }
+  ]
+}

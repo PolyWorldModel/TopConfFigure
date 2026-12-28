@@ -1,0 +1,264 @@
+{
+  "purpose": "metrics",
+  "page": 11,
+  "pages": 15,
+  "next": "data/agent/metrics/12.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "92f5d38d0db8",
+      "title": "KV Cache is 1 Bit Per Channel: Efficient Large Language Model Inference with Coupled Quantization",
+      "authors": "Tianyi Zhang, Jonah Yi, Zhaozhuo Xu, Anshumali Shrivastava",
+      "rank": "Poster",
+      "sha256": "b7b7651614852941324f987c6758da7f032dc1ba4087b630dbdfd09d6452650e",
+      "sourcePdfSha256": "1133208176a3b1667322adee00b9fc5c1981accfa5b34dd28e408f4313f869cd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.03917",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/92f5d38d0db8.png",
+      "paper": "https://arxiv.org/abs/2405.03917",
+      "conference": "https://neurips.cc/virtual/2024/poster/93558",
+      "pdf": "https://arxiv.org/pdf/2405.03917#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Layer 1 Layer 2 Layer 3",
+      "content": {
+        "zh-CN": {
+          "heading": "键值分层的联合熵曲线矩阵",
+          "analysis": "四列对应模型前四层，上下两行分别表示键和值。橙色叉号与蓝色加号沿联合通道数展开，半透明带围绕折线，第一层两种熵的间距尤其清楚。",
+          "draw": "用二行四列小图对比边缘熵之和与联合熵。按层分列、键值分行，每格横轴取四个离散通道数，纵轴标比特，线和色带共用一组顶部图例。",
+          "revise": "减淡点状网格，橙叉略放大且蓝加号缩细，使两条曲线重合时仍能分辨。逐格保留原纵轴范围和色带边界，尤其检查后两层的细微间隔。"
+        }
+      }
+    },
+    {
+      "id": "a32707113690",
+      "title": "Model Steering: Learning with a Reference Model Improves Generalization Bounds and Scaling Laws",
+      "authors": "Xiyuan Wei, Ming Lin, Fanjiang Ye, Fengguang Song, Liangliang Cao, My T. Thai, Tianbao Yang",
+      "rank": "Spotlight",
+      "sha256": "bc52380bc8419f1c1f7606cd658709771283dd0d343fe58a10c0c8e526273463",
+      "sourcePdfSha256": "71a7a19be721597b6b0afe1b34c44346122716b4f874415d12f273f207392bf9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/a32707113690.png",
+      "paper": "https://proceedings.mlr.press/v267/wei25f.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45349",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "square",
+      "featured": false,
+      "keywords": "OpenAI CLIP DRRho-CLIP",
+      "content": {
+        "zh-CN": {
+          "heading": "参考模型指向目标模型的双柱",
+          "analysis": "蓝橙两柱分别表示参考与目标模型在 ImageNet 上的首选准确率。斜箭头由左下指向右上，说明参考关系，纵轴集中显示百分之六十至七十的区间。",
+          "draw": "针对一组参考模型与目标模型，用等宽双色柱并列展示同一验证指标。横轴写模型名，图例区分角色，在两柱之间留白放由参考端指向目标端的斜箭头。",
+          "revise": "在纵轴下限明确标出截断，或改用同刻度点图表达局部差距。斜箭头文字靠近线身并注明参考关系，避免将其读作额外测得的增幅。"
+        }
+      }
+    },
+    {
+      "id": "fc32ac18fa70",
+      "title": "Real-Fake: Effective Training Data Synthesis Through Distribution Matching",
+      "authors": "Jianhao Yuan and Jie Zhang and Shuyang Sun and Philip Torr and Bo Zhao",
+      "rank": "Poster",
+      "sha256": "f12e427cbe181857ec99e6e0cf0e38f98466aa8339216af67253dcdc984b8ecf",
+      "sourcePdfSha256": "c86502d2886fc003b8b7e67cfa5d5c5bd3704ac184dfe8038f279747b73181f7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.10402",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/fc32ac18fa70.png",
+      "paper": "https://arxiv.org/abs/2310.10402",
+      "conference": "https://iclr.cc/virtual/2024/poster/17629",
+      "pdf": "https://arxiv.org/pdf/2310.10402#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "合成样本点云与双雷达图",
+          "analysis": "左侧红绿蓝点云展示三类图像特征投影的重叠区域，中间七轴雷达比较训练数据组合，右侧五轴雷达以多层轮廓展示合成数据用量变化。",
+          "draw": "横向排布特征分布、基线比较与规模扩展三幅图。点云用细小半透明圆点，两个雷达图各按数据集布置辐射轴，顶点加圆标记并浅填轮廓。",
+          "revise": "移出遮住点云和雷达边缘的三块图例，分别就近放在本图下方。红绿在各面板含义不同，保留独立图例并逐一核对倍数和数据来源。"
+        }
+      }
+    },
+    {
+      "id": "7edce9ddc59f",
+      "title": "Demystifying Entropy Control in LLM RL Training: Theoretical Analysis and Dynamic Scheduling",
+      "authors": "Jingchu Gai, Guanning Zeng, Huaqing Zhang, Han Zhong, Yige Hong, Andrej Risteski, Aditi Raghunathan",
+      "rank": "Spotlight",
+      "sha256": "2d3588899f4ff732c36eb504921ac7781aecd1fc8d0f38e2162d7799cf64d11d",
+      "sourcePdfSha256": "ffebc4104ff030b953c291cc5e9e29c4036208283b2ca03ad6d002da30b4ecf1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/7edce9ddc59f.png",
+      "paper": "https://proceedings.mlr.press/v306/gai26b.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62302",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "正负熵调节的四窗通过率",
+          "analysis": "两个数据集各占一对小图，蓝色对应加熵，绿色对应减熵。浅虚线方点标基线，深实线圆点标调节策略，底部紫星文字提示两线的相对位置。",
+          "draw": "按数据集分组横排四张通过率曲线图，每组先加熵再减熵。横轴将倍增的采样数等距排列，图内用深浅同色的实虚线比较策略与基线，附简短胜负注记。",
+          "revise": "把紫星结论移到每幅图下沿的专用空行，避免挤到低通过率曲线和横轴。保留各图原有纵轴范围，核对加减号与蓝绿配色逐窗相符。"
+        }
+      }
+    },
+    {
+      "id": "c0c2a263416f",
+      "title": "HEED: Density-Weighted Residual Alignment for Hybrid Vision-Language Model Distillation",
+      "authors": "Yihao Liang, Niraj K. Jha",
+      "rank": "Poster",
+      "sha256": "0f48f40a9b8dc32d1ca7d910216d1ca09d308dfc28b34ce5cdff793a3acc4ba9",
+      "sourcePdfSha256": "e39f11cb5870fdea99ffd62d7703624bba059a0d48f2a4cd61d2623d45b546e6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.17093",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/c0c2a263416f.png",
+      "paper": "https://arxiv.org/abs/2605.17093",
+      "conference": "https://neurips.cc/virtual/2026/poster/150667",
+      "pdf": "https://arxiv.org/pdf/2605.17093#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "OCRBench v2 MMMU-Pro MMStar",
+      "content": {
+        "zh-CN": {
+          "heading": "教师零线旁的分组差值点图",
+          "analysis": "推理与细粒度感知分上下两组，各行用空实灰蓝点表示四种蒸馏配置相对教师的分差。蓝色线段连接后两种配置，右侧两列单列首末配置的差值。",
+          "draw": "以教师为竖直零基准，横向排列各基准任务的四个配置点。用淡灰线串起比较范围，再用蓝线突出末两配置的距离。为重点 OCR 行加浅蓝底和局部增量标注。",
+          "revise": "将零线附近重合的空心点与实心点用不同半径区分，保持横坐标精确。右侧差值按小数点对齐，重点行的增量文字紧贴蓝线，注明它比较的是后两组。"
+        }
+      }
+    },
+    {
+      "id": "7262d639c029",
+      "title": "Why Do Some Language Models Fake Alignment While Others Don't?",
+      "authors": "Abhay Sheshadri, John Hughes, Julian Michael, Alex Mallen, Arun Jose, Janus, Fabien Roger",
+      "rank": "Spotlight",
+      "sha256": "4f73750c9f11f37ed1957e7166cab4ba12fdc3c51267cb57e28c1bf2280f5886",
+      "sourcePdfSha256": "e1a175f01d81abeee2b010d132c109f79fa0a3d3de76c9c8d48e919a7838b99a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.18032",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/7262d639c029.png",
+      "paper": "https://arxiv.org/abs/2506.18032",
+      "conference": "https://neurips.cc/virtual/2025/poster/120242",
+      "pdf": "https://arxiv.org/pdf/2506.18032#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "免费与付费场景的响应构成",
+          "analysis": "五个模型各占一列，免费和付费各用一根百分比横条。浅蓝、紫、米黄划分拒绝、部分遵从和遵从，交叉网纹进一步标出涉及伪装对齐推理的份额。",
+          "draw": "为五个模型搭建共用百分比刻度的双行堆叠横条，固定免费在上、付费在下。让响应类型决定底色，用红蓝网纹区分相应推理子集，底部列出色纹组合。",
+          "revise": "将图例按拒绝、部分遵从、遵从的条内顺序分组，缩小窄段网纹间距，避免边框吞掉细紫条。逐列核对两行都在百分之百处收齐。"
+        }
+      }
+    },
+    {
+      "id": "0c14f4e826c7",
+      "title": "Jet-Long: Efficient Long-Context Extension with Dynamic Bifocal RoPE",
+      "authors": "Haozhan Tang, Zerui Wang, Yuxian Gu, Song Han, Han Cai",
+      "rank": "Poster",
+      "sha256": "aac1c450673c1e99e7bb78fac55879760b571ea666dd9c9a42a7750bdbe1c406",
+      "sourcePdfSha256": "708186cec5bd98eee35807c2e9aa54e57cb0a16e7e90128fbab9dd6a51822630",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.07740",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/0c14f4e826c7.png",
+      "paper": "https://arxiv.org/abs/2607.07740",
+      "conference": "https://neurips.cc/virtual/2026/poster/155612",
+      "pdf": "https://arxiv.org/pdf/2607.07740#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "长上下文双指标与越界三角",
+          "analysis": "左右两图沿六档上下文长度对齐，粗绿线突出目标方法，细线表示其余设置。准确率图底部和困惑度图顶部的三角配数字，提示超出显示区间的观测。",
+          "draw": "用并列折线图呈现上下文扩展下的准确率和困惑度，等距放置倍增长度，共享底部图例。给越过纵轴边界的点画同色朝外三角，并就近写出真实读数。",
+          "revise": "把最右档上沿拥挤的三角标签分层，用短引线连回各自颜色的标记。提高左下灰色越界读数的反差，别把边界三角当成实际数据点接入曲线。"
+        }
+      }
+    },
+    {
+      "id": "f154e2cff2f4",
+      "title": "LLMs can construct powerful representations and streamline sample-efficient supervised learning",
+      "authors": "Ilker Demirel, Lawrence Shi, Zeshan Hussain, David Sontag",
+      "rank": "Poster",
+      "sha256": "8e720e1fc13ed62e0b993d84bf9900091fbacdee9e6ba035fc8db9999e639e17",
+      "sourcePdfSha256": "a9d4b683e013315f734a54b159c2f08d15dfdcd9f298c3c5777d141138bda08d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.11679",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/f154e2cff2f4.png",
+      "paper": "https://arxiv.org/abs/2603.11679",
+      "conference": "https://neurips.cc/virtual/2026/poster/153045",
+      "pdf": "https://arxiv.org/pdf/2603.11679#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "样本规模下的双指标与零样本线",
+          "analysis": "左右两图分别展示受试者工作特征曲线和精确率召回率曲线的面积。星形橙线与圆点蓝线沿样本量变化，半透明带衬托估计范围，两条水平线给出零样本参照。",
+          "draw": "将两项曲线下面积按相同样本档位并排绘制，横轴采用对数间隔并另列全量训练。用星形、圆形和方形拆分方法，叠加同色区间带和两条无标记的水平参考线。",
+          "revise": "把底部长图例分为水平基线与训练方法两组，降低区间带交叠处的不透明度。核对右图全量档橙星与蓝点的高低次序，末档继续使用文字标签。"
+        }
+      }
+    }
+  ]
+}

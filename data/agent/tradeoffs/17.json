@@ -1,0 +1,264 @@
+{
+  "purpose": "tradeoffs",
+  "page": 17,
+  "pages": 19,
+  "next": "data/agent/tradeoffs/18.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "bb323f17e66d",
+      "title": "Training-Free Loosely Speculative Decoding: Accepting Semantically Correct Drafts Beyond Exact Match",
+      "authors": "Jinze Li, Yixing Xu, Guanchen Li, Shuo Yang, Jinfeng Xu, Xuanwu Yin, Dong Li, Edith C.H.Ngai and Emad Barsoum",
+      "rank": "Poster",
+      "sha256": "22a1a8e2b3bcdfe883dfaf01825d24dbadd5acfec7b18b3c8330a0ecdd805a2f",
+      "sourcePdfSha256": "46e2b80b0174c8b3ac8b46ccf26ac9986cb6314e861270b6d0297e4c80366443",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.22972",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/bb323f17e66d.png",
+      "paper": "https://arxiv.org/abs/2511.22972",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010178",
+      "pdf": "https://arxiv.org/pdf/2511.22972#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "MGSM NIAH REST",
+      "content": {
+        "zh-CN": {
+          "heading": "三种模型的域外解码加速柱组",
+          "analysis": "三个模型面板共用加速倍数纵轴，每幅都按相同次序列出三套域外数据。左图以斜纹柱和珊瑚柱成对比较，后两图扩展为四柱组，珊瑚色始终标记同一方法。",
+          "draw": "把三个模型的域外解码结果横排，左栏按每组两柱分配较窄宽度，另两栏各画三组四色柱。共享顶端方法图例和水平网格，每根柱顶直接标注加速倍数。",
+          "revise": "给右图最高柱上方的倍数标记多留一行空间，给中图相邻柱顶的数字加细微水平间隔。三图纵轴刻度同步调整，保持左图独有的斜纹基线及各自参比方法集合。"
+        }
+      }
+    },
+    {
+      "id": "e0690a80ebed",
+      "title": "INDUCTION: Finite-Structure Concept Synthesis in First-Order Logic",
+      "authors": "Serafim Batzoglou",
+      "rank": "Spotlight",
+      "sha256": "968af37e1f6999baee60c01a31e9c2d0c8e5932d18b1f335ab60596e7ea0e477",
+      "sourcePdfSha256": "aeaddd706178e12e05d8d57d23dfed571f30734257ca8d1d2e26309d82a65be5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/e0690a80ebed.png",
+      "paper": "https://proceedings.mlr.press/v306/batzoglou26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62004",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "gold Grok4 Gemini 3.5f",
+      "content": {
+        "zh-CN": {
+          "heading": "预算放宽下的准确率阶梯",
+          "analysis": "横轴表示预测相对标准答案多出的语法树预算，灰虚线强调两处额外预算。彩色阶梯的斜段与平台显示各模型在哪段预算内仍有准确率增益。",
+          "draw": "以语法树预算差为横轴、百分比准确率为纵轴，用多色折线保留每个模型的细小台阶。在标准预算及两处增量位置标出参照，便于定点比较。",
+          "revise": "把右下角长图例移至轴外，腾出较低平台的末段。给接近的红橙曲线补不同点标，淡化普通网格，保留预算虚线与顶部文字的一一对应。"
+        }
+      }
+    },
+    {
+      "id": "071c889b6a16",
+      "title": "Scaling Reasoning Efficiently via Relaxed On-Policy Distillation",
+      "authors": "Jongwoo Ko, Sara Abdali, Young Jin Kim, Tianyi Chen, Pashmina Cameron",
+      "rank": "Poster",
+      "sha256": "4b4cc4e0d915ee959f36e2e595662653b7d5b69acd5481d542b4c3707eadff63",
+      "sourcePdfSha256": "62cfabf1f7a308171bc0d6bfcc4083398b24d4c3c3f9bca70cd0ac970e1a2f9e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.11137",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/071c889b6a16.png",
+      "paper": "https://arxiv.org/abs/2603.11137",
+      "conference": "https://neurips.cc/virtual/2026/poster/150064",
+      "pdf": "https://arxiv.org/pdf/2603.11137#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Standard OPD REOPOLD ProRL",
+      "content": {
+        "zh-CN": {
+          "heading": "训练样本与推理耗时的横向差距",
+          "analysis": "左侧用红星和圆点对照训练样本量与准确率，右侧两图把横轴换成思考时间。三处向左虚箭头沿相近准确率水平标出可节省的资源。",
+          "draw": "左图用浅绿角区衬托高准确率、低用量的方案，后两图按任务画随耗时变化的通过率曲线。以点形区分模型规模、点大小示意并行数，水平标注效率倍率。",
+          "revise": "把左图拥挤在右边缘的基线名称向内引出，虚线箭头尖端与红星留出间隙。右侧两张小图各保留自己的并行数图例和时间尺度，勿共用倍率。"
+        }
+      }
+    },
+    {
+      "id": "28a3623e9bb3",
+      "title": "Selective Critique for Cost-Aware LLM Agents in Long-Horizon Decision Making",
+      "authors": "Heewon Park, Somin Im, Minhae Kwon",
+      "rank": "Poster",
+      "sha256": "f5b1dd380372af181d9468f99578739173314da99ecfa2772585b47a191db67a",
+      "sourcePdfSha256": "5eb6e702bf794a7b3684110e725850b745d4a5b6342bb38dbcfd2a9610ccb7d2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.07335",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/28a3623e9bb3.png",
+      "paper": "https://arxiv.org/abs/2610.07335",
+      "conference": "https://neurips.cc/virtual/2026/poster/155118",
+      "pdf": "https://arxiv.org/pdf/2610.07335#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "批评策略的效率柱与成功率线",
+          "analysis": "三根蓝柱以无批评策略为归一化基准，黑字标效率倍率。紫色空心点按右轴读取成功率，中间策略的低柱和高于首项的圆点突出两项指标的差别。",
+          "draw": "将无批评、持续批评和选择性批评依次置于横轴。用左轴画归一化词元效率柱，紫色右轴对应成功率折线，在柱顶写倍率，在圆点上方写百分数值。",
+          "revise": "给最高紫色圆点上方留出数字空间，首个点的标值移开斜线并加浅色衬底。保持柱底从零起，检查倍率标注与紫色右轴刻度没有混读。"
+        }
+      }
+    },
+    {
+      "id": "ad7eba4d0ea6",
+      "title": "SparDA: Sparse Decoupled Attention for Efficient Long-Context LLM Inference",
+      "authors": "Yaosheng Fu, Guangxuan Xiao, Xin Dong, Song Han, and Oreste Villa",
+      "rank": "Poster",
+      "sha256": "5d63a646ff492ab17d759db7947c87c637ce1cfeb491dc24542c3b7c5d268544",
+      "sourcePdfSha256": "62acec1524a2c554276dd8488bc3c7b7066de198b4c85e394880302912c58168",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.04511",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/ad7eba4d0ea6.png",
+      "paper": "https://arxiv.org/abs/2606.04511",
+      "conference": "https://neurips.cc/virtual/2026/poster/150897",
+      "pdf": "https://arxiv.org/pdf/2606.04511#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Sparse Attention Sparse SparDA",
+      "content": {
+        "zh-CN": {
+          "heading": "跨层预测选取与解码吞吐量",
+          "analysis": "左侧两组双层框比较查询分支，橙线表示当前查询，绿线跨层接到下一层选择器。右图用两条实线和水平虚线作为比较对象，红色双箭头各自跨越不同基线。",
+          "draw": "对照普通稀疏注意力和跨层预选机制，保留相同的黄色选择器与蓝色注意力块，另用绿色画提前一层的预测。右边按批大小绘吞吐量并标两组相对倍率。",
+          "revise": "将跨层预测实线与上下延伸的绿色虚线分开，避开层号。右图把两处倍率分别贴到红箭旁，检查短箭对照灰线、长箭对照蓝色虚线，端点均接绿线。"
+        }
+      }
+    },
+    {
+      "id": "e5a35adbe691",
+      "title": "Inference Optimal VLMs Need Fewer Visual Tokens and More Parameters",
+      "authors": "Kevin Y. Li, Sachin Goyal, Joao D. Semedo, J. Zico Kolter",
+      "rank": "Poster",
+      "sha256": "900dc0d33eca14e88b8bb0dbfa60392fdb8556bc23a28b91729bf18f200c9ece",
+      "sourcePdfSha256": "0292eccabc54179918bbbdf5ef26ba09307658060b306be3dd63189e9052ff66",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.03312",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/e5a35adbe691.png",
+      "paper": "https://arxiv.org/abs/2411.03312",
+      "conference": "https://iclr.cc/virtual/2025/poster/30880",
+      "pdf": "https://arxiv.org/pdf/2411.03312#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Optimal Scaling Params Pareto",
+      "content": {
+        "zh-CN": {
+          "heading": "两种推理成本下的误差前沿",
+          "analysis": "双图分别按仅计视觉词元和加入固定文本长度计算推理量。点大小编码视觉词元数，黄红色阶编码参数量，黑色点虚线穿过各组曲线附近，标识帕累托最优轨迹。",
+          "draw": "横排两种计算量口径下的对数横轴气泡图，纵轴为平均下游误差。各模型规模用固定色形配对，视觉词元越多点越大，叠加黑色帕累托前沿并列出缩放参数。",
+          "revise": "把两种成本公式移至分图标题，放宽横轴公式的右侧留白。将气泡图例与色条合并到共用边栏，保持两图各自的坐标范围，检查黑色前沿未遮住小点。"
+        }
+      }
+    },
+    {
+      "id": "f5a6702c4ec2",
+      "title": "MagicDec: Breaking the Latency-Throughput Tradeoff for Long Context Generation with Speculative Decoding",
+      "authors": "Ranajoy Sadhukhan, Jian Chen, Zhuoming Chen, Vashisth Tiwari, Ruihang Lai, Jinyuan Shi, Ian En-Hsu Yen, Avner May, Tianqi Chen, Beidi Chen",
+      "rank": "Poster",
+      "sha256": "e5d22177529f0a4bb0dbd6a8262958d83fba233e606b83387cb32473bd7a9a29",
+      "sourcePdfSha256": "a790569abe3000955becc89de7faecb613180a2e87131d3a34e2d114aa018ea5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.11049",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/f5a6702c4ec2.png",
+      "paper": "https://arxiv.org/abs/2408.11049",
+      "conference": "https://iclr.cc/virtual/2025/poster/30513",
+      "pdf": "https://arxiv.org/pdf/2408.11049#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Batch size Memory Ratio Parameter load",
+      "content": {
+        "zh-CN": {
+          "heading": "解码耗时、吞吐与接受率三联图",
+          "analysis": "左图按批大小堆叠五项耗时，中图用方点虚线和圆点实线比较延迟与吞吐。右图蓝色折线对照带模型对标签的橙星，横轴改为内存比例。",
+          "draw": "横排三张解码性能图，用分色堆叠柱拆解各批开销，以两种线型连接逐词元延迟和吞吐实测点，再画内存占比对接受率的曲线，其他模型配对用独立星号。",
+          "revise": "调低左图网格明度以显露柱顶薄层，中图图例移开最高圆点。右图将靠近纵轴的两个橙星标签错层排列，保留离散星点与连续蓝线的差别。"
+        }
+      }
+    },
+    {
+      "id": "f59b59b2504c",
+      "title": "MiniPLM: Knowledge Distillation for Pre-training Language Models",
+      "authors": "Yuxian Gu, Hao Zhou, Fandong Meng, Jie Zhou, Minlie Huang",
+      "rank": "Poster",
+      "sha256": "7075bff8d3c241b0936833f69cffc2b3b5898940b8e4abb7f1da0624d8c8c829",
+      "sourcePdfSha256": "e4c8824a2b2befa722dcf09caac1416421eb072b44a35d316f667062e28ab304",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.17215",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/f59b59b2504c.png",
+      "paper": "https://arxiv.org/abs/2410.17215",
+      "conference": "https://iclr.cc/virtual/2025/poster/28062",
+      "pdf": "https://arxiv.org/pdf/2410.17215#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Vanilla KD Student Model Size MiniPLM (Ours)",
+      "content": {
+        "zh-CN": {
+          "heading": "蒸馏缩放曲线与等精度横箭头",
+          "analysis": "绿实线与橙虚线分别追踪两种蒸馏方法，左图改变训练计算量，右图改变学生规模。红色双向箭头沿相同准确率水平标出算力倍率。",
+          "draw": "把平均准确率作为双图纵轴，左侧用计算量连续刻度，右侧用学生模型规模标点。两种方法复用实虚线和大小圆点，在左图两条曲线的等高位置标注横向倍率。",
+          "revise": "将红色倍率文字移到横箭头下方的空白处，使箭头尖端不遮末端橙点。保留计算量的科学计数单位和右图三个模型规模标签，勿统一两图纵轴起点。"
+        }
+      }
+    }
+  ]
+}

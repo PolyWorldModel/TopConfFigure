@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 22,
+  "pages": 24,
+  "next": "data/agent/geometry/23.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "e91543ab63a7",
+      "title": "L2G-NET: Local to Global Spectral Graph Neural Networks via Cauchy Factorizations",
+      "authors": "Samuel Fernandez, Eduardo Pavez, Antonio Ortega",
+      "rank": "Spotlight",
+      "sha256": "0de70a34764340700fd26429142ae508ee38b6fa69efc789ebd693f25f6c7de7",
+      "sourcePdfSha256": "163a8a2c61c24df0f4e32329ec7c18a997559f6e1b24ce9ba6af8133df6808b6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/e91543ab63a7.png",
+      "paper": "https://proceedings.mlr.press/v306/fernandez26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62060",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "分层桥边与局部到全局谱滤波",
+          "analysis": "上排从右侧八个基础图开始，逐级以绿、蓝、橙桥边完成合并。下排截取其中一支，把基础图傅里叶变换、局部滤波和柯西因子排成矩阵乘积。",
+          "draw": "将基础子图固定在右端，向左逐层补桥边，每层突出新加入的边。下排以彩色对角块和因子矩阵表现谱处理，在相应因子上方用小图显示合并后的连接状态。",
+          "revise": "放大矩阵上方的小图并居中对准对应阶段，保持上下两排同一子图的节点色。核对绿色与蓝色因子的下标层级，避免把右端输入向量当成滤波矩阵。"
+        }
+      }
+    },
+    {
+      "id": "2d3b25d3f1b7",
+      "title": "Learning in Structured Stackelberg Games",
+      "authors": "Maria Florina Balcan, Kiriaki Fragkia, Keegan Harris",
+      "rank": "Spotlight",
+      "sha256": "4585e3a1faa1600a783cd4f5b6bedb0b1de0f6e64782faac871d72b799bbbf28",
+      "sourcePdfSha256": "e65503154c20f287ea2fefaf6aa3a72eb44eef4e751ed8732fdb4c66836b92c4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/2d3b25d3f1b7.png",
+      "paper": "https://proceedings.mlr.press/v306/balcan26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63352",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "二层二叉树的路径一致假设",
+          "analysis": "根节点为二，左右子节点分别为一和三。每条斜边旁写函数标记，四个叶端的假设下标给出三元组，读者可沿任一根叶路径检查相应位置上的函数选择。",
+          "draw": "用黑色细线排一棵两层分叉树，内部节点只写输入编号，边旁用函数上标标示取值。叶端写出与整条路径相容的假设三元组，将编号、边值和假设分三个字号层级。",
+          "revise": "加宽左右子树的间隙，让中间两个函数上标各自靠近所属斜边。把四个三元组下标排在同一基线上，逐叶沿路径核对根节点对应第二位，下一层分别约束第一或第三位。"
+        }
+      }
+    },
+    {
+      "id": "4e85a490c980",
+      "title": "Learning Successor Features with Distributed Hebbian Temporal Memory",
+      "authors": "Evgenii Dzhivelikian, Petr Kuderov and Aleksandr I. Panov",
+      "rank": "Poster",
+      "sha256": "0eb9ae8eab87500bc1ffc4172d8860ae499e05bdc1d9509d7ef99158fb3607a4",
+      "sourcePdfSha256": "c7fbdfc05dce0d4e899d26b44f713b0f06fa4946ae36d0f501b363267243e66c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.13391",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/4e85a490c980.png",
+      "paper": "https://arxiv.org/abs/2310.13391",
+      "conference": "https://iclr.cc/virtual/2025/poster/27836",
+      "pdf": "https://arxiv.org/pdf/2310.13391#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "时序因子图与片段运算展开",
+          "analysis": "左半部三组相邻特征共享底部分类编码器，紫色圆对应输入特征，灰圆表示隐变量。右半部展开片段内的对数与求和，再经最大值及归一化输出。",
+          "draw": "用大小两级因子图解释时序记忆，先将三组上下文、方形因子与紫色特征按索引横排，再用虚线框放大单个片段的加权运算，右端细虚线联系特征与隐状态。",
+          "revise": "淡化灰圆投影并加深白色下标，使前后时刻可辨。将右图权重标注移到各自斜边的空白侧，保持求和、取最大值、软最大值的运算次序。"
+        }
+      }
+    },
+    {
+      "id": "86b1bb4a9cd7",
+      "title": "Tree-Guided Identify-Then-Exploit: A Unified Framework of Best Arm Identification and Regret Minimization for Dueling Bandits",
+      "authors": "Pu Wang, Yao-Xiang Ding",
+      "rank": "Poster",
+      "sha256": "3792e4d51383281fc3cec139923fbd407299847d4d8d757c1cb95cecc919a6f7",
+      "sourcePdfSha256": "2b87f1a37ca6e5da75c84b749b45aefefab383280de2cdbfea4ce620e6283335",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.01799",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/86b1bb4a9cd7.png",
+      "paper": "https://arxiv.org/abs/2606.01799",
+      "conference": "https://neurips.cc/virtual/2026/poster/148936",
+      "pdf": "https://arxiv.org/pdf/2606.01799#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "ancestor path sibling blocks level L",
+      "content": {
+        "zh-CN": {
+          "heading": "祖先路径旁的倍增兄弟块",
+          "analysis": "实线灰框从根向左下延伸至起始臂，每层向右分出蓝色虚框。兄弟块旁标出臂数，斜向大括号将各块合为除起始臂外的总数。",
+          "draw": "把树压缩成一条逐层偏左的祖先链，层号列在左边。每个祖先向右下分叉至同层兄弟块，以蓝色幂式写规模，用跨层括号引出求和恒等式。",
+          "revise": "拉开中上层相邻的实框和虚框，给蓝色规模指数留足上标空间。调整斜括号下端使其只包住兄弟块，保持底层单臂与起始臂分列。"
+        }
+      }
+    },
+    {
+      "id": "1cf85d5ea314",
+      "title": "Learning-to-Optimize via Deep Unfolded Flows",
+      "authors": "Augustinos D Saravanos, Oswin So, H M Sabbir Ahmad, Chuchu Fan",
+      "rank": "Spotlight",
+      "sha256": "d21f70f29424f8135de75cf7399108faa443bd1f54a59821fed1931975de22af",
+      "sourcePdfSha256": "afe805e27d5efa7b9ce4c3dbbed8a18c71f3c78547bd49a0b0c6eae0e5bf7e35",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/1cf85d5ea314.png",
+      "paper": "https://proceedings.mlr.press/v306/saravanos26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63176",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "Gradient-based Generative Modeling",
+      "content": {
+        "zh-CN": {
+          "heading": "优化范式交汇与谷地速度场",
+          "analysis": "上半图的粉圆以双向箭头连接两种优化方式及两类学习范式。下方三维曲面以紫黄示函数值，蓝箭头呈现速度场，四色散点区分迭代轮次。",
+          "draw": "上层围绕流优化器排左右两组概念框，下层绘制带细密起伏的漏斗状目标曲面。沿曲面放方向箭头和带白边的多轮采样点，右下嵌局部纹理放大图。",
+          "revise": "将局部曲面插图下移避开谷壁箭头，速度场蓝箭头改用深色细描边，与首轮蓝点的白边拉开区别。函数值色条与迭代图例保持独立。"
+        }
+      }
+    },
+    {
+      "id": "6171edfdd3cc",
+      "title": "Linear Causal Representation Learning by Topological Ordering, Pruning, and Disentanglement",
+      "authors": "Hao Chen, Lin Liu, Yu Guang Wang",
+      "rank": "Spotlight",
+      "sha256": "acc9359b773ee9765d3ce16f7fba0814ba5ca3b4883b114dde1a1893a0ab3986",
+      "sourcePdfSha256": "b0b3dc7633364089f182dc5233addcd12f58437d993a0bb1a11c33191a78504b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/6171edfdd3cc.png",
+      "paper": "https://proceedings.mlr.press/v306/chen26cj.html",
+      "conference": "https://icml.cc/virtual/2026/poster/66381",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Remove the causal causal edge noise variable",
+      "content": {
+        "zh-CN": {
+          "heading": "逐列消去隐因子的因果图",
+          "analysis": "三列重复上方因果图和下方混合映射，虚圈及点线标记已消去的节点和边。绿色折线从底部估计量返回列间，说明每次消去的因果效应。",
+          "draw": "顶端横排变量与边的符号说明，下方按三次状态固定节点坐标。将噪声、隐特征和观测分列连线，每步把消去项改为空心虚线，向右标出剩余项的投影符号。",
+          "revise": "加大右两列观测圆的直径以容纳投影上标，将绿色步骤说明置于列间专用空隙。保留消去节点原位置，使两次删边可沿同一行追踪。"
+        }
+      }
+    },
+    {
+      "id": "5caf83c066ca",
+      "title": "Multipole Attention for Efficient Long Context Reasoning",
+      "authors": "Coleman Hooper, Sebastian Zhao, Luca Manolache, Sehoon Kim, Michael W. Mahoney, Yakun Sophia Shao, Kurt Keutzer, Amir Gholami",
+      "rank": "Poster",
+      "sha256": "20573bc7906378b75bcd06369c6df2fd36f88fe6300fefc32299e3948dcda764",
+      "sourcePdfSha256": "b0d94eebc47553e39b7620d3e5bbdb81b9ad0a5c74b3e6e3782c81499c60b39f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.13059",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/5caf83c066ca.png",
+      "paper": "https://arxiv.org/abs/2506.13059",
+      "conference": "https://neurips.cc/virtual/2025/poster/119872",
+      "pdf": "https://arxiv.org/pdf/2506.13059#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Query Centroid",
+      "content": {
+        "zh-CN": {
+          "heading": "近键直连与远簇质心近似",
+          "analysis": "菱形平面前缘的红星是查询，左右蓝绿虚线弧指向近处圆点或远处四角星。越远的虚线椭圆覆盖越多灰点，表示以更粗的簇质心近似。",
+          "draw": "在倾斜平面上铺灰色键点，把查询放在前方中央。近邻逐点连细弧，远处用不同尺度的虚线椭圆成簇，让两侧弧线落在蓝绿两组对应的四角星质心上。",
+          "revise": "将红星附近的出射弧分开起笔，提高远处灰键与白底的对比。保留近处箭头落在圆点、远处落在四角星的区别，图例中明确两种星形的尖角数。"
+        }
+      }
+    },
+    {
+      "id": "acb1b7a917fa",
+      "title": "Manifold-Aware Perturbations for Constrained Generative Modeling",
+      "authors": "Katherine Keegan, Lars Ruthotto",
+      "rank": "Spotlight",
+      "sha256": "382bffea750375df283b7399480d345dc83801a1d705d1da2baedadebd1bec5c",
+      "sourcePdfSha256": "a75f5cf700267bb14d2c545afdc7d1f693ffa26b916637a55dc88a643b0cebba",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/acb1b7a917fa.png",
+      "paper": "https://proceedings.mlr.press/v306/keegan26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63710",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "直线与螺旋上的法向扰动投影",
+          "analysis": "两行分别展示直线和螺旋，五列从原始密度推进到两种噪声及各自投影。淡蓝点云表示扰动，橙色双向箭头显示局部法向，末两列列出密度误差。",
+          "draw": "按相同尺度复刻两种流形，首列和末两列用紫黄渐变表达曲线上密度。中间对照各向同性散点与仅沿法向的散点，后者附逐点转向的双箭头，投影下方写原误差。",
+          "revise": "增加末两列标题间距，将两行误差值分别对齐到投影图中心。沿螺旋逐个核对橙箭头垂直于局部切线，保持直线与螺旋各自的可达半径标注。"
+        }
+      }
+    }
+  ]
+}

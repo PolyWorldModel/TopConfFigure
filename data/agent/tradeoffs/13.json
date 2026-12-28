@@ -1,0 +1,264 @@
+{
+  "purpose": "tradeoffs",
+  "page": 13,
+  "pages": 19,
+  "next": "data/agent/tradeoffs/14.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "bed2d554db1b",
+      "title": "MatRIS: Toward Reliable and Efficient Pretrained Machine Learning Interatomic Potentials",
+      "authors": "Yuanchang Zhou, Siyu Hu, Xiangyu Zhang, Hongyu Wang, Guangming Tan, Weile Jia",
+      "rank": "Poster",
+      "sha256": "c18f6a58a79b69298b6731c9f1db3e93b25f436ecde5cfad428bdcf36fc419be",
+      "sourcePdfSha256": "d47070b2e356163f97255db1bb9745bf6575d37ec187b82059a38cfae19c943e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.02002",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/bed2d554db1b.png",
+      "paper": "https://arxiv.org/abs/2603.02002",
+      "conference": "https://iclr.cc/virtual/2026/poster/10011410",
+      "pdf": "https://arxiv.org/pdf/2603.02002#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Nequix eSEN-30M eqV2 S DeNS",
+      "content": {
+        "zh-CN": {
+          "heading": "训练成本与分数的星标气泡图",
+          "analysis": "横轴为训练所需的GPU天数，纵轴为F1分数，圆点大小反映参数规模。三颗星用红色虚线串联，灰箭头在不同基准与星标之间标出耗时倍数和分数差。",
+          "draw": "把原子势模型放在训练时间与F1平面上，用气泡面积编码参数数量。突出模型家族用大小递增的星标并标出规模，横向比较时间倍数，近竖向比较分数变化。",
+          "revise": "将星标旁的规模字母移到不遮挡虚线的位置，灰色倍数注记分别贴近对应横箭头。保持气泡中心坐标和面积映射不变，区分分数百分比与算力倍数。"
+        }
+      }
+    },
+    {
+      "id": "083fee1bda4a",
+      "title": "Estimating the expected output of wide random MLPs more efficiently than sampling",
+      "authors": "Wilson Wu, Victor Lecomte, Michael Winer, George Robinson, Jacob Hilton, Paul Christiano",
+      "rank": "Poster",
+      "sha256": "434f4cdfe9459e84e4d160b2a6e42854a93ac16183389493cbbedd5d5876f317",
+      "sourcePdfSha256": "691485fc5fbc87b698aad815b75b784d769c73065fc7b8a0cda57ce2148a7c04",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.05179",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/083fee1bda4a.png",
+      "paper": "https://arxiv.org/abs/2605.05179",
+      "conference": "https://neurips.cc/virtual/2026/poster/152169",
+      "pdf": "https://arxiv.org/pdf/2605.05179#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Cumulant propagation FLOPs Factorized",
+      "content": {
+        "zh-CN": {
+          "heading": "双对数误差散点与采样基线",
+          "analysis": "横轴按计算量、纵轴按方差归一化均方误差取对数。两种蓝色散点与一条向右下倾斜的黑色采样基线同图，右侧图例将传播算法与采样分组。",
+          "draw": "用双对数坐标比较随机网络输出均值的估计成本。将两种累积量传播算法画成不连线的深浅蓝点，以黑色斜线标示蒙特卡洛采样基线，图例分两层放在坐标外。",
+          "revise": "减淡主网格，用圆点和菱形进一步区分靠得较近的两组蓝点，同时更新图例符号。保留双对数刻度、黑线两端的计算量范围和采样图例的独立分组。"
+        }
+      }
+    },
+    {
+      "id": "3cd842444192",
+      "title": "Pushing Mixture of Experts to the Limit: Extremely Parameter Efficient MoE for Instruction Tuning",
+      "authors": "Ted Zadouri, Ahmet Üstün, Arash Ahmadian, Beyza Ermiş, Acyr Locatelli, Sara Hooker",
+      "rank": "Poster",
+      "sha256": "e2120c587b24810e91846fbb83ccdd686938df191ed04bc26725cf85107835e3",
+      "sourcePdfSha256": "d69900c4ffd9e8d6cecdf005f8e99c61900bfa4e8eb29eb06552756d4e06c4bc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2309.05444",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/3cd842444192.png",
+      "paper": "https://arxiv.org/abs/2309.05444",
+      "conference": "https://iclr.cc/virtual/2024/poster/19086",
+      "pdf": "https://arxiv.org/pdf/2309.05444#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Full fine-tuning Full Fine-Tuning LoRA",
+      "content": {
+        "zh-CN": {
+          "heading": "更新参数占比与基座规模双视图",
+          "analysis": "左图按更新比例放置形状各异的性能点，以黑色水平虚线参照全量微调。右图沿三档基座规模连接准确率，蓝星与黑叉可按相同规模直接对读。",
+          "draw": "围绕平均中位准确率画两种资源视角。左侧单独标出各适配方法在不同更新预算下的散点，右侧比较随基座参数量变化的三组曲线，保持全量微调的黑虚线与混合专家的蓝星。",
+          "revise": "把左图靠近基准线的蓝星说明向上移，橙色十字的标签向内收。右图中间规模的黑叉与蓝星采用空心叠画，保留两者实际高度差以及两图独立的纵轴范围。"
+        }
+      }
+    },
+    {
+      "id": "de1469eeac5d",
+      "title": "LotteryCodec: Searching the Implicit Representation in a Random Network for Low-Complexity Image Compression",
+      "authors": "Haotian Wu, Gongpu Chen, Pier Luigi Dragotti, Deniz Gunduz",
+      "rank": "Spotlight",
+      "sha256": "147452397464a6f56412d3a2dfcc2ece26de189344a74d4bda1937ba16341646",
+      "sourcePdfSha256": "c55ef9da1a025f06135c81d00b70b938a3687ea709247a16240ee0ac93a23396",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/de1469eeac5d.png",
+      "paper": "https://proceedings.mlr.press/v267/wu25e.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46198",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Better",
+      "content": {
+        "zh-CN": {
+          "heading": "解码复杂度与码率点列",
+          "analysis": "对数横轴拉开解码开销的数量级，零线标出编码基准。红圆点沿左下区域排成弧形，与蓝方块、橙五边形共同展示码率和开销的取舍。",
+          "draw": "在浅灰网格上绘制每像素计算量与相对码率散点，给三类编码器分配不同符号。用黑色水平虚线固定参考编码器，左下角加双指标改善方向箭头。",
+          "revise": "把压在零线上的 EVC-L 名称下移，用短引线连回蓝方块。给顶部橙点留出边距，左侧红点适当缩小以分清相邻配置，维持对数刻度。"
+        }
+      }
+    },
+    {
+      "id": "9807c071b712",
+      "title": "ReFusion: Improving Natural Language Understanding with Computation-Efficient Retrieval Representation Fusion",
+      "authors": "Shangyu Wu, Ying Xiong, Yufei Cui, Xue Liu, Buzhou Tang, Tei-Wei Kuo, Chun Jason Xue",
+      "rank": "Poster",
+      "sha256": "0068e00ee5f9105903ed396a79a6a9be6bb18b66719d5139ea7b4d79e2855900",
+      "sourcePdfSha256": "72d945d560637077a9124608b02b4e2c9eb61138429cd3b9bf3a0e1772b3b80f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2401.02993",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/9807c071b712.png",
+      "paper": "https://arxiv.org/abs/2401.02993",
+      "conference": "https://iclr.cc/virtual/2024/poster/18922",
+      "pdf": "https://arxiv.org/pdf/2401.02993#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "RF-add (acc) RC (acc) RC (flops)",
+      "content": {
+        "zh-CN": {
+          "heading": "检索条数跨越长度上限",
+          "analysis": "左侧成对柱描出单句和句对的长度增长，红线横标输入上限。右侧柱高读左轴准确率，蓝方点线与绿圆点线读右轴计算量，红色注释强调截断位置。",
+          "draw": "以检索数量为共同线索，左图画两种输入长度并横标编码器容量，右图叠放拼接与表示融合的准确率柱和计算量折线，注明截断后准确率变化的区间。",
+          "revise": "把右图截断说明移至柱顶空白，用引线指向末组黄柱。补充红色实线和虚线的含义，双轴标题与柱线图例就近配对，保留左图额外的零检索组。"
+        }
+      }
+    },
+    {
+      "id": "f5a71377e393",
+      "title": "Mixtures of Experts Unlock Parameter Scaling for Deep RL",
+      "authors": "Johan Samir Obando Ceron, Ghada Sokar, Timon Willi, Clare Lyle, Jesse Farebrother, Jakob Nicolaus Foerster, Gintare Karolina Dziugaite, Doina Precup, Pablo Samuel Castro",
+      "rank": "Spotlight",
+      "sha256": "2aa6adf00bf7821a815b1e1daf3d95aea68f95b79f046889e39813dc76a355eb",
+      "sourcePdfSha256": "073987163ffaa35797658bdafaf491d453abcfcd1411b66723953ad8a5eca625",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/f5a71377e393.png",
+      "paper": "https://proceedings.mlr.press/v235/obando-ceron24b.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33835",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Baseline Top1-MoE Number of experts",
+      "content": {
+        "zh-CN": {
+          "heading": "专家数扩展的上下双折线图",
+          "analysis": "上下两幅分别展示 DQN 和 Rainbow，共用专家数横轴。蓝、绿、粉三条带误差棒的曲线在两图沿用相同配色，便于比较方法次序随模型变化的情况。",
+          "draw": "为两种强化学习算法纵向排列带端帽误差棒的折线图，按专家数一、二、四、八的实际距离放点。中缝横排方法图例，左侧共享人类归一化得分指标名。",
+          "revise": "在上图专家数为二处给相邻蓝绿点改用圆形和空心方形，保持误差棒中心不偏移。给中缝图例留白，两图纵轴继续分别标值，避免跨图按高度比大小。"
+        }
+      }
+    },
+    {
+      "id": "be5ec61352b7",
+      "title": "General Agent Evaluation",
+      "authors": "Elron Bandel, Asaf Yehudai, Lilach Eden, Yehoshua Sagron, Yotam Perlitz, Elad Venezian, Natalia Razinkov, Natan Ergas, Shlomit Shachor Ifergan, Segev Shlomov, Michal Jacovi, Leshem Choshen, Liat Ein-Dor, Yoav Katz, Michal Shmueli-Scheuer",
+      "rank": "Poster",
+      "sha256": "1f460d4c517fa59b7ac8c08a73da0580c2aab1f4d44de1b2b110f272643da355",
+      "sourcePdfSha256": "e87eb020bc15c79a148934856c85caf0ffb0c0734a980db7185facbec548dca7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.22953",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/be5ec61352b7.png",
+      "paper": "https://arxiv.org/abs/2602.22953",
+      "conference": "https://neurips.cc/virtual/2026/poster/139415",
+      "pdf": "https://arxiv.org/pdf/2602.22953#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Agent OpenAI Solo Model",
+      "content": {
+        "zh-CN": {
+          "heading": "智能体成本散点与帕累托前沿",
+          "analysis": "单任务平均成本按对数横轴展开，纵轴为成功率。颜色区分底座模型，点形区分智能体，右下双图例拆解组合，灰色虚线勾出成本与表现的权衡边界。",
+          "draw": "用五种颜色和五种形状编码模型与智能体组合，在对数成本轴上逐点绘制成功率。加黑色细描边和稀疏网格，将帕累托前沿以灰虚线置于点层后方。",
+          "revise": "给左下密集点增加局部放大窗，保留原始坐标，避免星形被方形盖住。令前沿虚线在大标记两侧仍可辨，核对右上菱形及相邻星形与原图的位置关系。"
+        }
+      }
+    },
+    {
+      "id": "baf309c9a3d4",
+      "title": "BitStack: Any-Size Compression of Large Language Models in Variable Memory Environments",
+      "authors": "Xinghao Wang, Pengyu Wang, Bo Wang, Dong Zhang, Yunhua Zhou, Xipeng Qiu",
+      "rank": "Poster",
+      "sha256": "9e09384d9d8cf82c6cf04bc28a481cbb226b78acb2e2162e0fa04e3b1acf9631",
+      "sourcePdfSha256": "6d0d9cf031c1ebf13134000676138dc227f3c3d4caffb8b8004b15d00580930d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.23918",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/baf309c9a3d4.png",
+      "paper": "https://arxiv.org/abs/2410.23918",
+      "conference": "https://iclr.cc/virtual/2025/poster/28531",
+      "pdf": "https://arxiv.org/pdf/2410.23918#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "BitStack Memory (MB) AWQw4",
+      "content": {
+        "zh-CN": {
+          "heading": "手机内存示意与压缩性能曲线",
+          "analysis": "左边两部手机用文件夹数量与羊驼大小表现可用内存差异。右边紫色密集折线按内存展示零样本表现，绿色倒三角、蓝色正三角及紫星标出参考方法。",
+          "draw": "以同尺寸手机并列展示内存紧张与充足时的模型大小，旁接内存和零样本表现曲线。用紫色圆点连线表示动态压缩，三角朝向区分两类基线，颜色深浅编码位宽。",
+          "revise": "在低内存区给重叠的浅色三角加细描边，图例中的位宽下标适当放大。维持横轴非等距刻度和紫星实际落点，手机内的模型与文件夹仍呈反向大小关系。"
+        }
+      }
+    }
+  ]
+}

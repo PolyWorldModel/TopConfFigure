@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 14,
+  "pages": 20,
+  "next": "data/agent/analysis/15.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "bfc02299cac6",
+      "title": "Non-stationary Diffusion For Probabilistic Time Series Forecasting",
+      "authors": "Weiwei Ye, Zhuopeng Xu, Ning Gui",
+      "rank": "Spotlight",
+      "sha256": "64156481d5f3095fb29342aedca8cc6dd21b86c2c07c56ef3be64da92a9f585e",
+      "sourcePdfSha256": "70574fd39c560ad7252fb5f1c33206827e533a3e0e5caa5350d3c536b3dfb93c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/bfc02299cac6.png",
+      "paper": "https://proceedings.mlr.press/v267/ye25i.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44783",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Denoise",
+      "content": {
+        "zh-CN": {
+          "heading": "扩散端点分布与去噪预测区间",
+          "analysis": "三行依次改变端点分布的均值和方差形式。左列蓝带经粉色去噪箭头指向右列区间，黑线为真实序列，红色竖虚线标明训练与测试数据分界。",
+          "draw": "为三种扩散端点各画一行，左窄图展示蓝色分布带并注明正态参数，右宽图用半透明粉带包围预测区间，叠加同一黑色观测序列。中间用去噪箭头连接。",
+          "revise": "将蓝带公式图例缩入上方空白，避开底行后段的波峰。左右列按实际时间同步红色分界线，保留黑线局部越出粉带的情况以及区间边界的原始起伏。"
+        }
+      }
+    },
+    {
+      "id": "ddfa01224494",
+      "title": "Optimal Ridge Regularization for Out-of-Distribution Prediction",
+      "authors": "Pratik Patil, Jin-Hong Du, Ryan Tibshirani",
+      "rank": "Spotlight",
+      "sha256": "51dc4864a6cea34c144aed8eb28c4c862f0a19d56698afb593e25461dc8da270",
+      "sourcePdfSha256": "8fc4c521883b814990de934c66c62a8722781db2ac76309d9b49d8e6dbaa7309",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/ddfa01224494.png",
+      "paper": "https://proceedings.mlr.press/v235/patil24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33617",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Ridge penalty naive High SNR",
+      "content": {
+        "zh-CN": {
+          "heading": "高低信噪比下的岭风险极小点",
+          "analysis": "左右分别展示高低信噪比下风险随岭惩罚变化的曲线，橙红紫区分宽高比，白边星号标出极小点。两类竖线标记下界，可借零刻度辨认最优惩罚的正负。",
+          "draw": "左右并排绘制两种信噪比的风险曲线，共用岭惩罚横轴范围，各用独立风险刻度。按宽高比配三色实线和同色极小值星号，以点线和虚线分别标出两类下界。",
+          "revise": "把零点附近密集的橙色竖线细化，保持点线与虚线可辨。调整红蓝注释箭头使其各指原下界，核对左图橙星紧邻零点的位置和右图三颗星的横向次序。"
+        }
+      }
+    },
+    {
+      "id": "1e658d2eb868",
+      "title": "RAGChecker: A Fine-grained Framework for Diagnosing Retrieval-Augmented Generation",
+      "authors": "Dongyu Ru, Lin Qiu, Xiangkun Hu, Tianhang Zhang, Peng Shi, Shuaichen Chang, Cheng Jiayang, Cunxiang Wang, Shichao Sun, Huanyu Li, Zizhao Zhang, Binjie Wang, Jiarong Jiang, Tong He, Zhiguo Wang, Pengfei Liu, Yue Zhang, Zheng Zhang",
+      "rank": "Poster",
+      "sha256": "6d801fff9e70e79392eb70d1e765ea38d79ce7cb3f2b26c6b791f28b7baf7519",
+      "sourcePdfSha256": "1034bf8f0b909895540e093f2d42d6d81f1dfae51711fcf1b0379dc834c084c2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.08067",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/1e658d2eb868.png",
+      "paper": "https://arxiv.org/abs/2408.08067",
+      "conference": "https://neurips.cc/virtual/2024/poster/97761",
+      "pdf": "https://arxiv.org/pdf/2408.08067#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "用集合符号拆解检索生成指标",
+          "analysis": "上方韦恩图用三角、圆和叉区分遗漏、正确与错误陈述，绿黄纸片表示两类检索片段。下方三组指标直接复用这些符号，让每个分数的计数对象可追溯。",
+          "draw": "先画参考答案与模型回答的重叠椭圆，配两张含符号的检索纸片和统一图例。下半部左列分放总体、检索指标，右列排生成指标，把符号嵌入分式的计数范围中。",
+          "revise": "缩短上半部图例与指标卡之间的空白，加宽右栏长分式。用一致大小的纸片和蓝色符号排分子分母，特别区分蕴含与不蕴含的斜线及两侧计数竖线。"
+        }
+      }
+    },
+    {
+      "id": "dc2b199455ed",
+      "title": "Effective Reasoning Chains Reduce Intrinsic Dimensionality",
+      "authors": "Archiki Prasad, Mandar Joshi, Kenton Lee, Mohit Bansal, Peter Shaw",
+      "rank": "Spotlight",
+      "sha256": "ecd9031665ca2d0d67f97d4a65ae64f98b3e700c3e64dbdabbd751399a82a53b",
+      "sourcePdfSha256": "f978f8777ba7f9dff6cf13b1705980697d83a9521bc1dd69e07d8ee464356800",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/dc2b199455ed.png",
+      "paper": "https://proceedings.mlr.press/v306/prasad26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/60935",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Strategies Intrinsic dimension Different Reasoning",
+      "content": {
+        "zh-CN": {
+          "heading": "推理策略的阈值读数与泛化散点",
+          "analysis": "左栏同一道题展示三种回答方式，上排汇总微调和多组泛化评测。下排绿区以阈值交点读取内在维度，蓝区将维度与总体准确率配成散点，标出三个对应策略。",
+          "draw": "用三张异色答案卡引出训练数据，从同一入口分出泛化测试和参数扫描。下排左图在对数横轴上用水平阈值、红点和竖虚线示范读数，右图用同名标签定位策略散点。",
+          "revise": "减淡下排两条结论框的斜纹底色，缩短红色阈值标签的引线，避免遮挡曲线。右图左上角密集散点用外置标注，保持趋势线与点位独立可辨。"
+        }
+      }
+    },
+    {
+      "id": "afeb03f43f4a",
+      "title": "Rectified Decoupled Dataset Distillation: A Closer Look for Fair and Comprehensive Evaluation",
+      "authors": "Xinhao Zhong, Shuoyang Sun, Xulin Gu, Chenyang Zhu, Bin Chen, Yaowei Wang",
+      "rank": "Poster",
+      "sha256": "659a6358a62656d4066369e0e1277b91aaad2505f46c450b3808461b7ef15f1b",
+      "sourcePdfSha256": "f8f52dd05d8b1c4718a28dbb87f45041518add36a0de9ad4092821afe8e0910c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.19743",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/afeb03f43f4a.png",
+      "paper": "https://arxiv.org/abs/2509.19743",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009039",
+      "pdf": "https://arxiv.org/pdf/2509.19743#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Distillation Method Rectified SRe2L",
+      "content": {
+        "zh-CN": {
+          "heading": "双折线标出蒸馏增益差异",
+          "analysis": "粉色虚线连接原报准确率，蓝色实线连接统一条件下的复评结果。两组水平辅助线和竖向双箭头分别标出从首个方法到同一参照方法的增幅。",
+          "draw": "按蒸馏方法排列横轴，纵轴用验证准确率百分比。以带圆点的粉虚线和蓝实线叠画两套评估值，分别从首项与参照项引出水平线，用同色双箭头标注差值。",
+          "revise": "把首项处粉色箭杆向左微移，让蓝色起点完整露出。加深浅色差值文字，将辅助线改细，保留两组箭头各自的端点高度及原有百分比标法。"
+        }
+      }
+    },
+    {
+      "id": "9a39d4548ae8",
+      "title": "Efficient Diffusion Models under Nonconvex Equality and Inequality constraints via Landing",
+      "authors": "Kijung Jeon, Michael Muehlebach, Molei Tao",
+      "rank": "Spotlight",
+      "sha256": "bd85ad2abde24292112aea853f953c602bac55bc9a49f0c8a14329be3482fcb6",
+      "sourcePdfSha256": "ee8524122a1fbf1cbcbad3d56153f633a5fb90daf966c5b410adfec6def25d69",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/9a39d4548ae8.png",
+      "paper": "https://proceedings.mlr.press/v306/jeon26d.html",
+      "conference": "https://icml.cc/virtual/2026/poster/66143",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "OLLA RDDPM (OLLA-P) ULLA",
+      "content": {
+        "zh-CN": {
+          "heading": "轨迹长度曲线上的投影阈值",
+          "analysis": "横轴为轨迹长度，纵轴为平均分布距离。蓝绿圆点线在短轨迹处变化较快，红橙线上的大叉分别指出正向过程不再发生投影失败的最小长度。",
+          "draw": "固定总时间，用四种颜色按实测轨迹长度连接平均距离圆点。仅在有投影阈值的系列上叠画同色粗叉，旁注叉号含义，在右上空白处列方法名。",
+          "revise": "为红橙叉号加细白描边，并将其含义独列于图例下方。放大底部几条线交叠的区域做局部插图，保持各方法首个可用长度与阈值坐标不动。"
+        }
+      }
+    },
+    {
+      "id": "88f109a289c7",
+      "title": "Adaptive Stochastic Coefficients for Accelerating Diffusion Sampling",
+      "authors": "Ruoyu Wang, Beier Zhu, Junzhi Li, Liangyu Yuan, Chi Zhang",
+      "rank": "Poster",
+      "sha256": "9d27a129d81004e976a841554ef32e049ed537915eacfaaf45f1074d59c7ac8d",
+      "sourcePdfSha256": "f5d70df5bb06c3d5d12f7ac4513a0df22155073421a4871db8ba4596eb1c7db6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.23285",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/88f109a289c7.png",
+      "paper": "https://arxiv.org/abs/2510.23285",
+      "conference": "https://neurips.cc/virtual/2025/poster/119065",
+      "pdf": "https://arxiv.org/pdf/2510.23285#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "steps",
+      "content": {
+        "zh-CN": {
+          "heading": "三种采样误差的阶梯前沿",
+          "analysis": "三个并排面板从梯度误差、离散化误差读到总误差。各色水平平台和垂直落差展示不同随机系数下，随采样步数增加而更新的帕累托前沿。",
+          "draw": "按三种误差横排小图，横轴统一为采样步数，纵轴分别按距离范围定标。用红色表示零随机项，其他系数各用一色，以直角阶梯勾出前沿。",
+          "revise": "合并三份重复的随机系数图例，给近乎重合的红蓝平台加不同线型。三图垂直网格按步数对齐，保留各自纵轴精度和每次跳降的原始横坐标。"
+        }
+      }
+    },
+    {
+      "id": "0a326602f509",
+      "title": "PCEvolve: Private Contrastive Evolution for Synthetic Dataset Generation via Few-Shot Private Data and Generative APIs",
+      "authors": "Jianqing Zhang, Yang Liu, Jie Fu, Yang Hua, Tianyuan Zou, Jian Cao, Qiang Yang",
+      "rank": "Spotlight",
+      "sha256": "d98c20dfc22dd8f18d78194548e2af73138e8df48face39555c0aaa93cc96f3a",
+      "sourcePdfSha256": "075b8437a21f8a842c5f23cbaebb08cd70757b5237e59d517984f9d3183130cc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/0a326602f509.png",
+      "paper": "https://proceedings.mlr.press/v267/zhang25ay.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45741",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Synthetic Data Index",
+      "content": {
+        "zh-CN": {
+          "heading": "相似度票数中的稀疏红柱",
+          "analysis": "横轴铺开合成样本索引，蓝色噪声条散落在多个位置，仅两处红色投票段从基线升起。红段上方接续的蓝条显示同一索引中两种贡献的构成。",
+          "draw": "用细竖柱按原始索引排开合成样本，空位照留。将私有样本的相似度投票置为红色底段，同一位置的噪声用蓝色向上堆叠，纵轴标明票数。",
+          "revise": "为红色投票与蓝色噪声添小图例，调淡网格并留出最高柱的上边距。放大两处红蓝接缝的辨识度，避免把红段误读成相邻独立样本。"
+        }
+      }
+    }
+  ]
+}

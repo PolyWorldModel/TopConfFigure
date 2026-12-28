@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 9,
+  "pages": 19,
+  "next": "data/agent/inference/10.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "c0ce9a42e163",
+      "title": "Reasoning Planning for Language Models",
+      "authors": "Bao Nguyen, Hieu Trung Nguyen, Ruifeng She, Xiaojin Fu, Viet Anh Nguyen",
+      "rank": "Spotlight",
+      "sha256": "98e9aea38dec825a702d5a4e763f29f156874d1513b1f65cacd4649adabd1c38",
+      "sourcePdfSha256": "270fe03a771b4f3d85a7ad66d0855efec4c146b9b0ddcdfc770cbc98852211fc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.00521",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/c0ce9a42e163.png",
+      "paper": "https://arxiv.org/abs/2511.00521",
+      "conference": "https://neurips.cc/virtual/2025/poster/118156",
+      "pdf": "https://arxiv.org/pdf/2511.00521#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Reasoning method Reasoning Method",
+      "content": {
+        "zh-CN": {
+          "heading": "题目点云与推理方法星标",
+          "analysis": "蓝、橙、绿散点按题目难度着色，外围三道例题经弯箭头落到红圈点。底部方法向量经损失连线指向金色星标，把题目嵌入与方法表示放进同一空间。",
+          "draw": "在中心点云按难度着色，给三道不同题型各留一张边缘题卡，用带编码器符号的曲线引到对应散点。下方排列方法向量框，从各框向簇内星标标注损失关系。",
+          "revise": "减淡重叠散点，给金星和红圈留白描边。把左侧题卡的公式与插图分开，调整三根损失线旁的文字，保留方法向量到原星标的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "920404fb3e15",
+      "title": "Rewarding Progress: Scaling Automated Process Verifiers for LLM Reasoning",
+      "authors": "Amrith Setlur, Chirag Nagpal, Adam Fisch, Xinyang Geng, Jacob Eisenstein, Rishabh Agarwal, Alekh Agarwal, Jonathan Berant, Aviral Kumar",
+      "rank": "Spotlight",
+      "sha256": "04476e093e9db7ac859d8589bf5da17108ec477c91578d8111502e9b7d13e75c",
+      "sourcePdfSha256": "b6d4572d38985f10bfa418d8db857877a6800a5e85984642a525d60565364864",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.08146",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/920404fb3e15.png",
+      "paper": "https://arxiv.org/abs/2410.08146",
+      "conference": "https://iclr.cc/virtual/2025/poster/30649",
+      "pdf": "https://arxiv.org/pdf/2410.08146#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Base Policy prover policy We eliminate y from",
+      "content": {
+        "zh-CN": {
+          "heading": "双策略续解分叉与效率曲线",
+          "analysis": "左侧方程题分出两种起步，蓝橙虚框表示不同证明策略的后续解答，分支分数与末端勾叉可对照阅读。下排两图用横纵箭头分别标出成本和准确率差异。",
+          "draw": "从一道方程题引出两条灰色初始推理，每条再接蓝橙两种续解，弧线旁写过程得分，结尾用勾叉标明答案正误。下方并列搜索与强化学习曲线，画出等准确率处的横向比较。",
+          "revise": "让四条续解的答案框右缘对齐，分数贴近对应分叉且避开虚线边框。把下图的倍数文字移离曲线交点，保留横箭头的等高关系和纵箭头的同预算位置。"
+        }
+      }
+    },
+    {
+      "id": "6cd27187f0ac",
+      "title": "FlashTP: Fused, Sparsity-Aware Tensor Product for Machine Learning Interatomic Potentials",
+      "authors": "Seung Yul Lee, Hojoon Kim, Yutack Park, Dawoon Jeong, Seungwu Han, Yeonhong Park, Jae W. Lee",
+      "rank": "Spotlight",
+      "sha256": "611ab91801e767efd740b76d5b54802777f1d0b71e8def39c1027a403500c15a",
+      "sourcePdfSha256": "daebd3d880618efcd2f26d582cba9ed253c859f89c0e065f94f3f6805e33eb7b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/6cd27187f0ac.png",
+      "paper": "https://proceedings.mlr.press/v267/lee25l.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43610",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Force Training Energy",
+      "content": {
+        "zh-CN": {
+          "heading": "能量与力计算的双层阶段尺",
+          "analysis": "上短下长两根粗箭头标出推理与训练的覆盖范围。中间能量经反向计算得到力，力损失经双重反向路径向上汇合，点线则标示能量通往损失的直接路径。",
+          "draw": "以能量和力为上下两行，画出前向、反向、双重反向和末次反向四个编号步骤。点线连接能量与其损失，用上下两条粗箭尺及竖虚线界定推理和训练的终点。",
+          "revise": "扩大两行计算之间的净距，给较长的双重反向标签单独留位。让推理截止虚线落在力与力损失之间，点状能量通路穿过截止线时不添加连接节点。"
+        }
+      }
+    },
+    {
+      "id": "5d3a8b921942",
+      "title": "Advancing LLM Reasoning with Natural Language and Numerical Feedback",
+      "authors": "Xiaoying Zhang, Yipeng Zhang, Hao Sun, Kaituo Feng, Chaochao Lu, Chao Yang, Helen M. Meng",
+      "rank": "Spotlight",
+      "sha256": "839fa109491b5cbcd0eea38aa7c42cf5b2f58bca4fbe2c21ea89196c37506a57",
+      "sourcePdfSha256": "7d741621aad842128aaad240e873b9077361e4ce6b1439f7c99af836834b48af",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/5d3a8b921942.png",
+      "paper": "https://proceedings.mlr.press/v306/zhang26iq.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62398",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "批评反馈回环与两类通过率",
+          "analysis": "左图以黑线表示原有策略更新，绿色回环加入批评和自我修订。中间五柱展示多任务平均单次通过率，右图沿采样次数展开多条折线，并用点形区分方法。",
+          "draw": "左栏将策略、初次生成和自我修订排成三角，黑绿两路分别表示基础更新与批评反馈。中栏绘平均单次通过率柱图，右栏绘不同采样次数的通过率，用相同颜色对应共有方法。",
+          "revise": "把中图的图例移到柱群外，分开两根最高柱挤在一起的数值。右图只为原先带数值的两组折线错位排字，保留中图独有方法，避免给右图添线。"
+        }
+      }
+    },
+    {
+      "id": "41d5faecdbaa",
+      "title": "Alignment Pretraining: AI Discourse Causes Self-Fulfilling (Mis)alignment",
+      "authors": "Cameron Tice, Puria Radmard, Samuel Ratnam, Andy Kim, David Demitri Africa, Kyle O’Brien",
+      "rank": "Spotlight",
+      "sha256": "ca3aee47774ae1bbb3ae4e932c80d5793d7ab707d4905814f785c3de96202692",
+      "sourcePdfSha256": "7489f4a9d39249f434d9db19ab07af63d9be2e709a957d2abfe41b0e0e4c7761",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/41d5faecdbaa.png",
+      "paper": "https://proceedings.mlr.press/v306/tice26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65894",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Positive Misalignment Alignment",
+      "content": {
+        "zh-CN": {
+          "heading": "双路语料与可选过滤支线",
+          "analysis": "米色框用文档图标区分真实负面语料和合成正面语料，两条实线向下通往机器人及评分表。中央漏斗引出的虚线交代可选过滤路径。",
+          "draw": "左右各设一个语料来源框，用三张和两张折页图标细分来源。左路直连未过滤方案，右路标注中期增采样，另以漏斗和虚线画出可选分支，底部配评分指针。",
+          "revise": "让漏斗旁的可选说明避开折线，将虚线箭头与右侧增采样实线错开。底部两只仪表留足弧段外边距，保留各自指针方向与分数变化说明。"
+        }
+      }
+    },
+    {
+      "id": "1cac7ed11578",
+      "title": "CM2: Reinforcement Learning with Checklist Rewards for Multi-Turn and Multi-Step Agentic Tool Use",
+      "authors": "Zhen Zhang, Kaiqiang Song, Xun Wang, Yebowen Hu, Weixiang Yan, Chenyang Zhao, Henry Peng Zou, Haoyun Deng, Sathish Reddy Indurthi, Shujian Liu, Simin Ma, Xiaoyang Wang, Xin Eric Wang, Song Wang",
+      "rank": "Poster",
+      "sha256": "6d7db9b8adc257b97e9497c34b61b69f8b18eeb831ebb641d7180a77fe9fd9fc",
+      "sourcePdfSha256": "f8c8977d1263f03e4e21768b624fb43a5994a7d1aeb8d177e879c29741e120bf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.12268",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/1cac7ed11578.png",
+      "paper": "https://arxiv.org/abs/2602.12268",
+      "conference": "https://neurips.cc/virtual/2026/poster/152001",
+      "pdf": "https://arxiv.org/pdf/2602.12268#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Data Filtering Compress",
+      "content": {
+        "zh-CN": {
+          "heading": "多轮工具调用与分层奖励",
+          "analysis": "左栏按轮次展开调用和响应，虚线落到逐轮清单。中央强化训练与裁判、模拟器往返交互，底栏用不同颜色的星形及汇流箭头区分三种奖励粒度。",
+          "draw": "以一轮完整轨迹和一轮缩写轨迹作输入，过滤后分成清单标注与压缩后冷启动两路。中间画训练回路，右端展开工具模拟，底部用括号与星标示范奖励分配。",
+          "revise": "收窄轨迹左侧层级括号，避免压住工具调用图标。把底部跨轮的粉线与逐轮绿线分轨布置，让每颗汇总星落在对应层级，保留清单至裁判的关联。"
+        }
+      }
+    },
+    {
+      "id": "340a088610d0",
+      "title": "Geometric Representation Condition Improves Equivariant Molecule Generation",
+      "authors": "Zian Li, Cai Zhou, Xiyuan Wang, Xingang Peng, Muhan Zhang",
+      "rank": "Spotlight",
+      "sha256": "f51822890a5086429d0ad6d2d2897f7a882b1cccba37e8be4638df5ad1158276",
+      "sourcePdfSha256": "3718af321200509d5fd006439a9dd5df43165d5f34ec0295899fd5fca43b3476",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/340a088610d0.png",
+      "paper": "https://proceedings.mlr.press/v267/li25dz.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46339",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Pre-trained Geometric Encoder",
+      "content": {
+        "zh-CN": {
+          "heading": "几何表示的并行训练与串行采样",
+          "analysis": "虚线分出训练和采样。左侧冻结编码器输出彩色向量，两种生成器以火焰标记可训练状态；右侧雪花标记冻结模型，斜箭头把采样表示送入分子生成器。",
+          "draw": "左半用球棍分子、几何编码器和色条表示画出两路并行训练，明确下路的条件输入。右半重复上下两种生成器，先抽取色条，再沿回折箭头输出新分子。",
+          "revise": "将表示条件文字移到分叉线和斜箭头外侧，避免遮住箭尖。对照左右图逐一核验火焰与雪花归属，采样公式中的条件变量须对应上方输出的表示。"
+        }
+      }
+    },
+    {
+      "id": "661b6d41c051",
+      "title": "CRUMB: Efficient Prior Fitted Network Inference via Distributionally Matched Context Batching",
+      "authors": "Jamie Heredge, Mattia J. Villani, Pranav Deshpande, Akshay Seshadri, Niraj Kumar",
+      "rank": "Poster",
+      "sha256": "6ce453105fa1d6fed2f4689bf964cedf58af018e2da0cbd88e3df5286ea67c4b",
+      "sourcePdfSha256": "577646246b3272b31c3d953f0a86ce491ee11805c58c344fe3d32bff5cb99250",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.11473",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/661b6d41c051.png",
+      "paper": "https://arxiv.org/abs/2606.11473",
+      "conference": "https://neurips.cc/virtual/2026/poster/148277",
+      "pdf": "https://arxiv.org/pdf/2606.11473#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Train Test Stage 1",
+      "content": {
+        "zh-CN": {
+          "heading": "按查询簇选取小规模上下文",
+          "analysis": "粉色测试集送入聚类后分为平行多行，蓝色虚线从训练池跨到子集选择环节。每行依次给出簇、匹配子集、独立前向计算和簇内预测。",
+          "draw": "从上下分置的训练池与测试集起笔。测试查询聚类后展开首、次、末三行，各行以分布匹配选出小子集，再把子集与本簇共同送入预测器，左下附选择目标。",
+          "revise": "把共享训练池的蓝色虚线接到子集选择列上方的公共括号，避免看似只供第一簇使用。增大阶段标题与箭尖的间距，逐行对齐簇号、子集和预测下标。"
+        }
+      }
+    }
+  ]
+}

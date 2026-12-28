@@ -1,0 +1,264 @@
+{
+  "purpose": "convergence",
+  "page": 12,
+  "pages": 14,
+  "next": "data/agent/convergence/13.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "56cfc794388c",
+      "title": "Simplicial Embeddings Improve Sample Efficiency in Actor–Critic Agents",
+      "authors": "Johan Obando-Ceron, Walter Mayor, Samuel Lavoie, Scott Fujimoto, Aaron Courville, Pablo Samuel Castro",
+      "rank": "Poster",
+      "sha256": "5a97a66fd45ffe02cf01d1cfa3f2a6428cc279c13be62bff56cfab7dcbea6528",
+      "sourcePdfSha256": "3b7292b858c9b407741a28f8dd0b982981c1893f5e328b672622a3eb6bc992fb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.13704",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/56cfc794388c.png",
+      "paper": "https://arxiv.org/abs/2510.13704",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007604",
+      "pdf": "https://arxiv.org/pdf/2510.13704#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "周期换目标下的损失秩与休眠率",
+          "analysis": "横排三图共享训练进程与顶部图例，依次看损失、有效秩和休眠神经元占比。橙绿损失线呈周期回跳，另两图展示同色曲线在表示指标上的不同走势。",
+          "draw": "在对齐的三个时间窗里画固定目标、变化目标和加入SEM的训练曲线。分别用浅蓝、橙、绿贯穿三图，在纵轴名后加优劣方向箭头，保留周期切换附近的跳变。",
+          "revise": "将每隔二十轮的主网格线对齐，细化重叠的橙绿实线，让首段重合及后续分离都能辨认。为右图靠近零的蓝线留出下边距，休眠比例沿用百分数。"
+        }
+      }
+    },
+    {
+      "id": "0d68f2991442",
+      "title": "Efficient Off-Policy Learning for High-Dimensional Action Spaces",
+      "authors": "Fabian Otto, Philipp Becker, Ngo Anh Vien, Gerhard Neumann",
+      "rank": "Poster",
+      "sha256": "ad003d364f8bd0e092075294e855a94cee4c2aab2413a8e54553f82b8af0ae18",
+      "sourcePdfSha256": "2b2b0608db22d60d22db1e0d28e4874d142b4c4fcf9805497dd56600175620d5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.04453",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/0d68f2991442.png",
+      "paper": "https://arxiv.org/abs/2403.04453",
+      "conference": "https://iclr.cc/virtual/2025/poster/30118",
+      "pdf": "https://arxiv.org/pdf/2403.04453#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Vlearn Bellman Target Target Critic",
+      "content": {
+        "zh-CN": {
+          "heading": "重要性比率变化下的双损失谷底",
+          "analysis": "四格按重要性比率递减排列，蓝橙损失曲线由重合逐渐分离。两根固定的黑色竖线标识贝尔曼目标和目标评论家预测，最右蓝线沿零损失水平延伸。",
+          "draw": "统一四幅价值估计与损失图的视窗，将比率写在格顶。用蓝橙两色画两种损失，点线和短虚线标定两个固定参考值；首格让重合曲线交替显色，末格画出退化情形。",
+          "revise": "缩细两类黑色竖线并增加其点划差异，使橙色谷底贴近点线时仍可读。首格保留双色重合的标记方式，末格让零值蓝线与下边框之间保持留白。"
+        }
+      }
+    },
+    {
+      "id": "7587d5fdee8c",
+      "title": "Rapid Overfitting of Multi-Pass SGD in Stochastic Convex Optimization",
+      "authors": "Shira Vansover-Hager, Tomer Koren, Roi Livni",
+      "rank": "Spotlight",
+      "sha256": "bd0f143b7b6b4e893da0ec0c9106c560abf46026da66d30220ddf7e4b4475536",
+      "sourcePdfSha256": "e11100cf4b89edf9446ce9599ce5f645e3da364cbd8bcc83a5b778d162daf18d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/7587d5fdee8c.png",
+      "paper": "https://proceedings.mlr.press/v267/vansover-hager25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45321",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Number of Epochs",
+      "content": {
+        "zh-CN": {
+          "heading": "五种步长在首轮前后的总体损失",
+          "analysis": "横轴延伸至五轮，五色理论曲线在首轮附近呈现不同拐点。蓝橙线随后快速上扬并越出图顶，紫线在更靠右处形成较平坦的谷底，左上图例列出步长幂次。",
+          "draw": "以训练轮数为横轴绘制多遍随机梯度下降的总体损失理论示意，五条曲线分别对应常数步长与不同负幂步长。突出第一轮附近的转折，纵轴只表达原图给出的相对尺度。",
+          "revise": "将覆盖初期下降段的图例挪到图外，统一负指数排版，淡线提示首轮位置。保留蓝橙轨迹越出纵轴上限的趋势及紫线较晚出现的极小值，勿补造截断后的数据。"
+        }
+      }
+    },
+    {
+      "id": "bf91c41bdc56",
+      "title": "Wasserstein Gradient Boosting: A Framework for Distribution-Valued Supervised Learning",
+      "authors": "Takuo Matsubara",
+      "rank": "Poster",
+      "sha256": "857f9156517aa3e0a41b7a7641fbe314f142e2c71c118c3ac519d0286006853b",
+      "sourcePdfSha256": "d28aa0be9008ec67f953812eec6a224316b19d95207f1e538714938f9cab7d0a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.09536",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/bf91c41bdc56.png",
+      "paper": "https://arxiv.org/abs/2405.09536",
+      "conference": "https://neurips.cc/virtual/2024/poster/94373",
+      "pdf": "https://arxiv.org/pdf/2405.09536#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "红色粒子线逐步贴合分布带",
+          "analysis": "三张等尺度坐标图共享正弦起伏的淡蓝高概率区域。随弱学习器从零增至十五、一百，红色粒子线由平直密排转为沿波谷和波峰弯曲并展开。",
+          "draw": "固定输入与输出坐标范围，以淡蓝带绘制目标分布的百分之九十五高概率区域。并排叠加三个训练阶段的红色粒子轨迹，面板下方分别注明弱学习器数量。",
+          "revise": "减细首幅密排红线并保持三图线宽一致，让各条粒子轨迹间的白隙可辨。锁定蓝带的峰谷位置与宽度，保留末幅外侧粒子线同带边的实际间隙。"
+        }
+      }
+    },
+    {
+      "id": "365474620154",
+      "title": "Target Networks and Over-parameterization Stabilize Off-policy Bootstrapping with Function Approximation",
+      "authors": "Fengdi Che, Chenjun Xiao, Jincheng Mei, Bo Dai, Ramki Gummadi, Oscar A Ramirez, Christopher K Harris, A. Rupam Mahmood, Dale Schuurmans",
+      "rank": "Spotlight",
+      "sha256": "6beafa75782afb9f0e4535fd7105ca6f816177587485ebc382c261274b4afc87",
+      "sourcePdfSha256": "8aa888cb046e78b01463c6942270edf7b921bca378307860efc70b7f5b62b3c0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/365474620154.png",
+      "paper": "https://proceedings.mlr.press/v235/che24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34061",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Training Steps Baird RM",
+      "content": {
+        "zh-CN": {
+          "heading": "六种算法的最大值预测误差轨迹",
+          "analysis": "六张小图各用蓝线展示训练步数与最大值预测误差。左上时序差分曲线向极高数量级攀升，其他面板在不同步数落到零附近，分开设轴使震荡和下降过程可见。",
+          "draw": "把六种更新算法排成两行三列，训练步数按十次幂刻度展开。给发散的时序差分曲线独立纵轴，其余图保留零附近刻度和相同的误差范围，显示各自的回落时刻。",
+          "revise": "在左上角明确提示纵轴量级不同，疏开倾斜步数标签。给左下图越过纵轴上界的线段加出界标记，保留原来的尖谷位置，不补画范围外的峰值。"
+        }
+      }
+    },
+    {
+      "id": "37ba185add15",
+      "title": "HOBIT: Hardness Optimized Batch Sampling for InfoNCE Training",
+      "authors": "Himanshu Dutta, Lokesh Nagalapatti, Yashoteja Prabhu",
+      "rank": "Spotlight",
+      "sha256": "3385e7dfb47d594b10378583fa4c76a83a0fec0a832ef99f48d24ee7633bc596",
+      "sourcePdfSha256": "c9a428dd473384143b2023e149febf5426cab79f5a7e77a45a7686a5c19a3549",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/37ba185add15.png",
+      "paper": "https://proceedings.mlr.press/v306/dutta26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64085",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Epoch",
+      "content": {
+        "zh-CN": {
+          "heading": "批采样策略的损失与检索得分",
+          "analysis": "左右两图共用顶部四色图例和训练轮次，左侧损失低至贴轴的橙绿线，在右侧可沿相同颜色追踪验证排名得分。蓝红线不同的波动幅度在两图中都清晰可见。",
+          "draw": "用并排折线比较四种批采样策略，左边画训练损失，右边画验证集前十位平均倒数排名。固定蓝橙绿红四种方法色，让每条线止于该方法实际记录的轮次。",
+          "revise": "左图底部橙绿线几乎合并，可加一个仅放大低损失区的插图，按原数据标轴。右图红线保留逐轮锯齿，横向统一轮次刻度，避免把短曲线延长到整段。"
+        }
+      }
+    },
+    {
+      "id": "3265b7ae8421",
+      "title": "Variational Learning is Effective for Large Deep Networks",
+      "authors": "Yuesong Shen, Nico Daheim, Bai Cong, Peter Nickl, Gian Maria Marconi, Bazan Clement Emile Marcel Raoul, Rio Yokota, Iryna Gurevych, Daniel Cremers, Mohammad Emtiyaz Khan, Thomas Möllenhoff",
+      "rank": "Spotlight",
+      "sha256": "80663b791227c5019c4fb05885fecea3c61462f4ee58fc519a6f285ca459486e",
+      "sourcePdfSha256": "d194f3583144b313b455ecaf7fc6f4d3a910caf3cd4cba22b58e3bedcbcfb5a4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/3265b7ae8421.png",
+      "paper": "https://proceedings.mlr.press/v235/shen24b.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33590",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "IVON AdamW Mean predicted probability",
+      "content": {
+        "zh-CN": {
+          "heading": "红灰训练曲线与校准对角线",
+          "analysis": "左图按模型规模分三对困惑度曲线，中图跟踪分类误差，两图用箭头标训练耗时。右图延用红灰配色，以虚线对角线作为判断概率校准的参照。",
+          "draw": "并排画语言模型困惑度、图像分类误差和概率校准图。用红灰区分两个优化器，在前两图分别标同一耗时所对应的训练步，末图叠加理想校准线。",
+          "revise": "错开左右两色的耗时箭头，分别落在对应轨迹上。将模型规模移到末端空心点旁的留白区，缩小灰色校准虚线的线宽，使其能与灰色实线分辨。"
+        }
+      }
+    },
+    {
+      "id": "7d2a66ed65c0",
+      "title": "WIMLE: Uncertainty‑Aware World Models with IMLE for Sample‑Efficient Continuous Control",
+      "authors": "Mehran Aghabozorgi, Alireza Moazeni, Yanshu Zhang, Ke Li",
+      "rank": "Poster",
+      "sha256": "2ae03a283498330783c673e6d607ffa205728ceb4a35e8296eaa064e6b9e7fd6",
+      "sourcePdfSha256": "61acca1cc9115bcab66ee5bfdc5c7b5fb385d29097ae6f67413d50b975b3f732",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.14351",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/7d2a66ed65c0.png",
+      "paper": "https://arxiv.org/abs/2602.14351",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007519",
+      "pdf": "https://arxiv.org/pdf/2602.14351#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Humanoid-run (DMC) H1-slide-v0 (HumanoidBench) Myo-key-turn-hard (MyoSuite)",
+      "content": {
+        "zh-CN": {
+          "heading": "三项控制任务的等性能步数差",
+          "analysis": "三张学习曲线都以环境步数为横轴，蓝线和半透明带呈现主方法的四分位间均值及置信区间。横虚箭从基线末端回指蓝线达到同等表现的位置。",
+          "draw": "为三项连续控制任务分别画学习曲线与置信带，保留各自纵轴范围。沿基线终点对应的水平向左找主方法交点，在虚箭上方标注所需环境步数之比。",
+          "revise": "放大中图图例与刻度使之接近两侧字号。降低右图多个置信带重叠处的不透明度，在标注倍率后衬浅底，核对虚箭两端在同一性能高度。"
+        }
+      }
+    }
+  ]
+}

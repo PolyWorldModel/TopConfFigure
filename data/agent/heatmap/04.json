@@ -1,0 +1,264 @@
+{
+  "purpose": "heatmap",
+  "page": 4,
+  "pages": 6,
+  "next": "data/agent/heatmap/05.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "7c0d55f89a09",
+      "title": "Knowledge Localization: Mission Not Accomplished? Enter Query Localization!",
+      "authors": "Yuheng Chen, Pengfei Cao, Yubo Chen, Kang Liu, Jun Zhao",
+      "rank": "Spotlight",
+      "sha256": "c1bf255b0182a2347509e8a5675cea29e6a57e41c624b54fd4df7ea4e68fd6a0",
+      "sourcePdfSha256": "c1f5f11a68dc9c6da6bddaba2c29da881cffc43c7b2ed4dfc1b06f93b9fdb3b0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.14117",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/7c0d55f89a09.png",
+      "paper": "https://arxiv.org/abs/2405.14117",
+      "conference": "https://iclr.cc/virtual/2025/poster/28033",
+      "pdf": "https://arxiv.org/pdf/2405.14117#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "KC: Fact1 KI: Fact2 has the position of Shah",
+      "content": {
+        "zh-CN": {
+          "heading": "同一事实两种问法的神经元热图",
+          "analysis": "绿框与红框各包一对查询，顶部两行句子只替换关系表述。横向是神经元索引，纵向按网络层排列，深蓝高值格的位置可在同组两幅图之间直接追踪。",
+          "draw": "选取两条事实，各给出两种近邻问法。将四张分层激活热图排成一行，组内对齐层号和神经元索引，在右侧共置标明数量级的浅绿到深蓝色条。",
+          "revise": "在两组问句上方另设事实标题行，拉开组框与句子、色条倍率之间的空隙。保持第零层在底部，尤其不要裁掉右组底行的深蓝单元。"
+        }
+      }
+    },
+    {
+      "id": "c7d5c8007b49",
+      "title": "2D-OOB: Attributing Data Contribution Through Joint Valuation Framework",
+      "authors": "Yifan Sun, Jingyan Shen, Yongchan Kwon",
+      "rank": "Poster",
+      "sha256": "c74e8094458925748f37ae7062547f4b06ab2f6f35db9ba573dce7458bd96f44",
+      "sourcePdfSha256": "43e901c104b974e56ddaa4d0ab0b28ed8851a651c0d1d715ade4c87a8d4ad380",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.03572",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/c7d5c8007b49.png",
+      "paper": "https://arxiv.org/abs/2408.03572",
+      "conference": "https://neurips.cc/virtual/2024/poster/93216",
+      "pdf": "https://arxiv.org/pdf/2408.03572#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Income Experience Education",
+      "content": {
+        "zh-CN": {
+          "heading": "橙色整行与绿色单元格估值",
+          "analysis": "两张表共用五条记录与四个字段。左表一行一种橙色深浅，右表同一行可有多档绿色，蓝色虚框定位收入与教育列的两个低分单元格。",
+          "draw": "复制一份四列数据表做左右对照，左边以行分数铺连续橙底，右边按单元格分数分别填绿，颜色越深分数越高。仅在右表给两处低分值加蓝色虚框。",
+          "revise": "把黑色虚线网格改为细浅灰分隔线，给蓝框留出内缩距离。逐行比对两表数值，保留第三行收入的负号与第五行教育值，避免误当录入错误改掉。"
+        }
+      }
+    },
+    {
+      "id": "b78d99226f25",
+      "title": "A Dirac-Frenkel-Onsager principle: Instantaneous residual minimization with gauge momentum for nonlinear parametrizations of PDE solutions",
+      "authors": "Matteo Raviola, Benjamin Peherstorfer",
+      "rank": "Spotlight",
+      "sha256": "74723c9a245f176486c824570853043b5cfc2a4e72676618201a519e0f5889ef",
+      "sourcePdfSha256": "70cb3a23d080f865b4cd3f39d2817552c7c5ab89193c44fa0d32d2c0e87b4f1d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/b78d99226f25.png",
+      "paper": "https://proceedings.mlr.press/v306/raviola26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63088",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "heatmap",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Dirac-Frenkel (DF) Dirac-Frenkel-Onsager (ours)",
+      "content": {
+        "zh-CN": {
+          "heading": "波相撞时刻的五层时空对照",
+          "analysis": "三条时空热图按真值和两种解法纵排，黑色竖线锁定碰撞时刻。下方条件数与误差使用对数刻度，可沿同一时刻观察亮带分合和曲线突变。",
+          "draw": "将真值与两组模拟场铺成等宽热图，统一空间范围和颜色映射，在碰撞时间加垂直标记。下接两行共享时间轴的对数曲线，分别绘制条件数和平方可积范数误差。",
+          "revise": "把热图白底名称移至行外，露出左端入射波。收细碰撞标记并与下方尖峰中心对齐，复核中行碰撞后持续的亮带与上下两行分开的波峰。"
+        }
+      }
+    },
+    {
+      "id": "cef9ba8f4035",
+      "title": "HyperAttention: Long-context Attention in Near-Linear Time",
+      "authors": "Insu Han, Rajesh Jayaram, Amin Karbasi, Vahab Mirrokni, David P. Woodruff, Amir Zandieh",
+      "rank": "Poster",
+      "sha256": "5669d332e76b81dcd293179e13512e8044d24cc970c8a42185e5f89d3c3968be",
+      "sourcePdfSha256": "1763139db70c93d39fa6b810a5aff5a1d399678499f7b61bb2d04ebbf90e0df5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.05869",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/cef9ba8f4035.png",
+      "paper": "https://arxiv.org/abs/2310.05869",
+      "conference": "https://iclr.cc/virtual/2024/poster/19098",
+      "pdf": "https://arxiv.org/pdf/2310.05869#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "注意力重排与对角块回映",
+          "analysis": "三张粉色方阵依次展示原始注意力、行列重排和逆置换。中图的三个黑框沿对角线聚集，右图将同一批格子按原坐标分散勾边，显出掩码的来源。",
+          "draw": "把同一注意力矩阵画成三幅九阶方格图，保持浅粉至深粉色阶一致。按键与查询的置换重排各列与各行，圈出三个对角块，再经逆置换把块内格子映回原位。",
+          "revise": "拉开中图的键下标间距，减淡细网格并保留粗黑块边界。逐行核对右图的三个勾边格与中图对应块的位置，保持底色与左图同坐标单元一致。"
+        }
+      }
+    },
+    {
+      "id": "f1e4e5335c3f",
+      "title": "Hide & Seek: Transformer Symmetries Obscure Sharpness & Riemannian Geometry Finds It",
+      "authors": "Marvin F. Da Silva, Felix Dangel, Sageev Oore",
+      "rank": "Spotlight",
+      "sha256": "875a728450a29325c2018e10e037a8bfcb5d5e6867e699a1dc29ec3cb879b0c9",
+      "sourcePdfSha256": "945560b7c787f1817bb8463733e42f5dee9a2f5b88559eecc09dbc676a1c42e1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/f1e4e5335c3f.png",
+      "paper": "https://proceedings.mlr.press/v267/silva25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46431",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "损失与两种梯度范数等高线",
+          "analysis": "三幅参数平面用紫到黄的底色叠加等高线。中图欧氏梯度范数形成闭合椭圆，右图黎曼梯度范数的曲线沿坐标轴两侧展开，可与左图损失的形状对读。",
+          "draw": "在同一双参数范围横排损失、欧氏梯度范数、黎曼梯度范数。各面用颜色表示网格值，另叠由深至浅的等高线，左图边放刻度色条。",
+          "revise": "统一三幅参数平面的绘图区宽高，减淡密集白网格。保留中间闭合轮廓和两侧开放曲线的真实弯折，给色条刻度与中图边框留出间隙。"
+        }
+      }
+    },
+    {
+      "id": "987afacf6932",
+      "title": "LLM Maybe LongLM: SelfExtend LLM Context Window Without Tuning",
+      "authors": "Hongye Jin, Xiaotian Han, Jingfeng Yang, Zhimeng Jiang, Zirui Liu, Chia-Yuan Chang, Huiyuan Chen, Xia Hu",
+      "rank": "Spotlight",
+      "sha256": "66a42a6a3d2230013d3fbbf7bc3dc3aa73a26c4c3f90d2a7796e7604d0a57154",
+      "sourcePdfSha256": "cbeb0513803e4e7aea1469ccfb7e7fe04db9e6eaab0b4e46c330f2057103ca40",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/987afacf6932.png",
+      "paper": "https://proceedings.mlr.press/v235/jin24b.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33106",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "heatmap",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "分组前后相对位置的三角矩阵",
+          "analysis": "两幅八阶矩阵保留相同的因果遮罩。左下深灰角标出超出训练窗口的距离，中间整除箭头引向重复行列编号的蓝色矩阵，显示分组后的位置差。",
+          "draw": "以窗口五、序列八为例，先在下三角逐格写相对距离，橙色表示窗口内、深灰表示越界。再将行列位置分别整除二，按新编号之差填蓝色下三角，上三角留空。",
+          "revise": "增强深灰六格上的数字对比度，让整除符号居中悬在两图之间。核对右图轴标签成对重复，跨组边界的距离由新行列编号相减，不能直接把旧格值减半。"
+        }
+      }
+    },
+    {
+      "id": "2377a97bf60b",
+      "title": "Mitigating Object Hallucination via Concentric Causal Attention",
+      "authors": "Yun Xing, Yiheng Li, Ivan Laptev, Shijian Lu",
+      "rank": "Poster",
+      "sha256": "8c0267ccc7f1af80ea6cf63a1838e7f9958a290a4a43a87cc2c8373534cfac64",
+      "sourcePdfSha256": "fa8c1d329f7d3810164b7a5ac412ab61f5ce070eba8f053915612b0db8634630",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.15926",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/2377a97bf60b.png",
+      "paper": "https://arxiv.org/abs/2410.15926",
+      "conference": "https://neurips.cc/virtual/2024/poster/96152",
+      "pdf": "https://arxiv.org/pdf/2410.15926#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Instruction Vision Encoder Image",
+      "content": {
+        "zh-CN": {
+          "heading": "有无旋转位置编码的信息流热图",
+          "analysis": "左侧将视觉与文本令牌接成一列序列并标出位置编号。右侧两张方阵共用紫黄渐变色条，分别呈现无旋转编码时的边缘亮块和启用后的横向明暗带。",
+          "draw": "将图像编码投影、指令嵌入和旋转位置编码流程放在左侧，右侧并列有无 RoPE 的视觉到指令信息流方阵。以同一颜色范围映射强度，令每个令牌保留独立方格。",
+          "revise": "增宽底部令牌图例间隙，让视觉集合与指令集合的下标完整显露。热图按原网格无插值绘制，核对右图底行高亮及左图边缘亮点未被翻转或平滑。"
+        }
+      }
+    },
+    {
+      "id": "d3fd5fb98dca",
+      "title": "Block-Attention for Efficient Prefilling",
+      "authors": "Dongyang Ma, Yan Wang, and Lan Tian",
+      "rank": "Poster",
+      "sha256": "fe90091b0b896848b9ffdeaed8b6f4ab73edefb2e43d36f336808aac57361733",
+      "sourcePdfSha256": "ac7d51f465b8723c85e7bd3738ad54a4be00ee08277697f5c0acf7aa521e80ea",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.15355",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/d3fd5fb98dca.png",
+      "paper": "https://arxiv.org/abs/2409.15355",
+      "conference": "https://iclr.cc/virtual/2025/poster/30791",
+      "pdf": "https://arxiv.org/pdf/2409.15355#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Block0 Block1 Block2",
+      "content": {
+        "zh-CN": {
+          "heading": "分块文本对应的阶梯注意力掩码",
+          "analysis": "左侧系统段、文档与问题依次分框，空心箭头和大括号将各段对应到矩阵行。橙色下三角沿对角线分块排列，红框问题所对的末行横贯全部列。",
+          "draw": "左列用不同来源的文本块组成上下文，以红色描出末尾问题。右列画方格注意力掩码，在各块内部填橙色因果下三角，块间保持空白，最后一行单独填满。",
+          "revise": "将分块编号和大括号的中线对齐各自矩阵行组，减细黑色格线以显露橙色阶梯。保持中间省略段的独立单格及红色问题箭头与整行掩码的对应。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 8,
+  "pages": 20,
+  "next": "data/agent/analysis/09.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "a3c68e873d3c",
+      "title": "Position: Measure Dataset Diversity, Don't Just Claim It",
+      "authors": "Dora Zhao, Jerone Andrews, Orestis Papakyriakopoulos, Alice Xiang",
+      "rank": "Oral",
+      "sha256": "cb575f165d51098b9962f1be57f4a05ed62174474e93c7192a5200a182c9530c",
+      "sourcePdfSha256": "2230ad0faa6534535338203a16ca306de1d937a57802c9718176f10a347bc4e9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/a3c68e873d3c.png",
+      "paper": "https://proceedings.mlr.press/v235/zhao24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35476",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "数据多样性度量四阶段建议表",
+          "analysis": "深灰到浅紫的四段箭头依次列出概念界定、操作化、信度和效度。下方两行白色列表按阶段对齐，浅绿通栏与虚线外框将建议从待考虑的问题中分离出来。",
+          "draw": "以四段相扣箭头说明数据多样性如何从定义走向验证，各段放粗体名称和一行释义。下面按列列出常见问题，另以绿色背景包住对应的建议卡，列表在每张卡内独立编号。",
+          "revise": "统一四张问题卡的边框粗细，给两行列表标题设置相同字重。长条目采用悬挂缩进，箭头接缝处增加文字与斜边的距离，保持每列与所属阶段逐一对应。"
+        }
+      }
+    },
+    {
+      "id": "6ca6577ffe96",
+      "title": "Position: Near to Mid-term Risks and Opportunities of Open-Source Generative AI",
+      "authors": "Francisco Eiras, Aleksandar Petrov, Bertie Vidgen, Christian Schroeder De Witt, Fabio Pizzati, Katherine Elkins, Supratik Mukhopadhyay, Adel Bibi, Botos Csaba, Fabro Steibel, Fazl Barez, Genevieve Smith, Gianluca Guadagni, Jon Chun, Jordi Cabot, Joseph Marvin Imperial, Juan A. Nolazco-Flores, Lori Landay, Matthew Thomas Jackson, Paul Rottger, Philip Torr, Trevor Darrell, Yong Suk Lee, Jakob Nicolaus Foerster",
+      "rank": "Oral",
+      "sha256": "45f72202cda33ddadeb8ad11c76bd59b1ed40e0d88c3b60741ac5f0b41451157",
+      "sourcePdfSha256": "bde179e79d2b8f3f0345c6a75162eb90a9b50f958347c7577d907ee49010bb64",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/6ca6577ffe96.png",
+      "paper": "https://proceedings.mlr.press/v235/eiras24b.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34830",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Near-term Mid-term pace",
+      "content": {
+        "zh-CN": {
+          "heading": "生成能力三阶段与未来跃升",
+          "analysis": "灰色虚线表示当前进展速度，蓝绿橙三点标出近中远期。绿色弯箭头沿前段标记普及，橙色虚线从中期分出，竖向箭头展示同一时间位置的能力差距。",
+          "draw": "绘制无数值刻度的时间跨度与已实现能力关系图，以灰虚线表示当前趋势，绿色沿线箭头表示扩大采用。自中期节点引出橙色加速情境，远期用竖直箭头量出与基线的差别。",
+          "revise": "将中期标签的黑色引线移离绿色箭头尖端，扩大橙色说明和虚线的色差。竖向差距箭头上下端保持同一横坐标，保留概念图无具体年份和量值的表达。"
+        }
+      }
+    },
+    {
+      "id": "da644736f1fd",
+      "title": "On the Limits of LLM Adaptability: Impact of Model-Internalized Priors on Annotation Task Performance",
+      "authors": "Etienne Casanova, Rafal Kocielnik, R. Michael Alvarez",
+      "rank": "Oral",
+      "sha256": "502b140c4033c625865982ab303d35c41e147ef5dad5f96ab5c4c152b34b2a00",
+      "sourcePdfSha256": "5969a233fbd6cc33909f83abb4cf972c4c0b4f89e327cb597ced470e3014bf00",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/da644736f1fd.png",
+      "paper": "https://proceedings.mlr.press/v306/casanova26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71177",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Setup Task Familiarity Definition",
+      "content": {
+        "zh-CN": {
+          "heading": "零样本标注的三条研究问题",
+          "analysis": "左侧灰色竖框串联文本、模型与错误预测，从模型分出的虚线指向右侧蓝绿橙三行。各行按问题、定义或条件、示意图和发现排列，分别讨论熟悉度、纠错和定义错位。",
+          "draw": "以一个文本分类失误为入口，用三根虚线引出任务熟悉度、定义对齐后的纠错、定义错位三个问题。每行用相同列宽放研究问题、比较设置、趋势小图和要点，并用边框颜色区分行。",
+          "revise": "扩大左侧模型分叉处的留白，让三根虚线从同一点出发。对齐右栏三个发现标题，把第二行比例柱与置信度趋势图隔开，保持示意箭头无数值刻度，勿添加观测点。"
+        }
+      }
+    },
+    {
+      "id": "fc3ef86218fc",
+      "title": "Phase Kernel Lifts Capacity of Dense Associative Memory",
+      "authors": "Yifei Zhao, Ying Tang",
+      "rank": "Spotlight",
+      "sha256": "5c1110e97ca4d86fa536cdf061e045fbfb8a5381ead273648e8e40462b35b3ed",
+      "sourcePdfSha256": "0a65352b1932618e848a35e081ee4156322c36ca40ad188f414d582f3504b024",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.21493",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/fc3ef86218fc.png",
+      "paper": "https://arxiv.org/abs/2610.21493",
+      "conference": "https://neurips.cc/virtual/2026/poster/150371",
+      "pdf": "https://arxiv.org/pdf/2610.21493#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Stored Patterns S-Hop Kernel Mem Confusion",
+      "content": {
+        "zh-CN": {
+          "heading": "关联记忆能量盆地与容量对照",
+          "analysis": "左栏将存储模式分成灰蓝两条检索路径，中栏用上下两张带星标的能量等高图呈现盆地形态。右栏两幅柱图比较不同数据集的临界容量，以红色双箭头标示倍数界。",
+          "draw": "从同一组记忆模式引出线性核和非线性核的检索流程，中间画两张分别归一化的能量地形，标出相同的两个记忆点。右侧按数据集排列容量柱图，标注上界、下界及倍数关系。",
+          "revise": "给右上红柱数值与图标题增加间距，把倍数框移到柱间空白。注意两张图的红柱分别为等值和下界，蓝柱分别为上界和等值；中栏色标保留各自归一化含义。"
+        }
+      }
+    },
+    {
+      "id": "d8aae7dc0476",
+      "title": "Principled Preferential Bayesian Optimization",
+      "authors": "Wenjie Xu, Wenbin Wang, Yuning Jiang, Bratislav Svetozarevic, Colin Jones",
+      "rank": "Oral",
+      "sha256": "9047893a05fad35b233f63da349887a0b69fa86cbd581a385a84983c40806e93",
+      "sourcePdfSha256": "38275357ef22ceb417fffe933d534c7eb237076e286aa463cfd5ac0d752c7b6e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/d8aae7dc0476.png",
+      "paper": "https://proceedings.mlr.press/v235/xu24y.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33758",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "MLE function Ground Truth Confidence Range",
+      "content": {
+        "zh-CN": {
+          "heading": "样本递增下的估计曲线与置信带",
+          "analysis": "三幅图按五、十、十五个样本顺序横排。蓝色真值曲线始终不变，红色极大似然估计随样本改变，灰色置信范围的上下界在各位置呈现不同起伏。",
+          "draw": "在相同横纵范围内画三幅偏好估计图，分别以样本数为标题。先铺灰色置信区域，再叠加蓝色真值和红色估计折线，将三种元素合并为底部共享图例。",
+          "revise": "用灰色矩形替换图例中近乎不可见的细线，适当加粗红蓝曲线。保留估计的转折以及置信带局部平直边界，核对三幅图中蓝线的位置一致。"
+        }
+      }
+    },
+    {
+      "id": "e943add891cc",
+      "title": "TULIP: Transformer for Upsampling of LiDAR Point Clouds",
+      "authors": "Bin Yang, Patrick Pfreundschuh, Roland Siegwart, Marco Hutter, Peyman Moghadam, Vaishakh Patil",
+      "rank": "Poster",
+      "sha256": "07cc3129a48ac0e90b202987872c0559916d63f0e765825a2ee407f67cbc7fae",
+      "sourcePdfSha256": "38acd98dd48e1e23aa1018bcc0774efb780a6dbc08e8bb15cd618dc980ba33dd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2312.06733",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/e943add891cc.png",
+      "paper": "https://arxiv.org/abs/2312.06733",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/29364",
+      "pdf": "https://arxiv.org/pdf/2312.06733#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "雷达点云四联图与双色细节窗",
+          "analysis": "相同俯视角下，上排放稀疏输入与真值，下排放两种上采样结果。环状扫描线显示整体密度，红黄边框的局部窗则便于逐处核对车辆轮廓与杂点。",
+          "draw": "用二乘二白底画布展示同一帧激光雷达点云，锁定投影、点径和着色。按输入、真值、基线、所提方法排版，从两个目标位置各截一块等倍率细节放在右上。",
+          "revise": "统一四格内红窗和黄窗的尺寸与上下顺序，在真值图上加细引线指明取样处。逐格核准相同空间范围，避免加粗点迹或平滑处理遮住扫描线之间的空隙。"
+        }
+      }
+    },
+    {
+      "id": "0def6e66e5af",
+      "title": "Bayesian Attention Mechanism: A Probabilistic Framework for Positional Encoding and Context Length Extrapolation",
+      "authors": "Arthur S. Bianchessi, Yasmin C. Aguirre, Rodrigo C. Barros, Lucas S. Kupssinskü",
+      "rank": "Poster",
+      "sha256": "edcf317cab345d7629299598412df6469683da4971cb3694c98abe9e82ac8be2",
+      "sourcePdfSha256": "d2027ea3255305b170a292761eaff8573094519e6fe1f41f823c0535a64db80a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.22842",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/0def6e66e5af.png",
+      "paper": "https://arxiv.org/abs/2505.22842",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008400",
+      "pdf": "https://arxiv.org/pdf/2505.22842#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "查询词边界上的四种位置先验",
+          "analysis": "横轴逐词写出句子，灰色竖线穿过查询词，其右侧铺浅灰遮罩。红线在此骤降，绿线与粉线形成高低不同的尖峰，黑线则在查询位置附近形成平底谷。",
+          "draw": "以一句分词后的文本作横坐标，选定查询词并将未来区域染灰。叠加均匀因果先验、拉普拉斯先验和两种形参数曲线，让截断、尖峰与低谷对准同一词位。",
+          "revise": "将大图例移到绘图区外，露出灰区内黑线上升段与绿粉衰减段。把查询位置线压到曲线下方，确认红色阶跃仍落在原词位，灰底的起点与该线重合。"
+        }
+      }
+    },
+    {
+      "id": "8678721c36c2",
+      "title": "Exact Certification of (Graph) Neural Networks Against Label Poisoning",
+      "authors": "Mahalakshmi Sabanayagam and Lukas Gosch and Stephan Günnemann and Debarghya Ghoshdastidar",
+      "rank": "Spotlight",
+      "sha256": "e905620763e125bda4bd762d00bbab51d4ad4c0b762b1b60cb5db2cbd911d15b",
+      "sourcePdfSha256": "59cafc76beaf6b4dcd02beb0149710676763031d4500bcd7d9fdf76bc0993f5a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.00537",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/8678721c36c2.png",
+      "paper": "https://arxiv.org/abs/2412.00537",
+      "conference": "https://iclr.cc/virtual/2025/poster/29003",
+      "pdf": "https://arxiv.org/pdf/2412.00537#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "同一社交图上的稳健节点与认证路径",
+          "analysis": "左边三幅同构社交图以青绿标记标签状态，以黑点和橙红点区分翻转节点与不稳健预测，模型指标列于图顶。右框并列直接认证箭头与分步数学重述路径。",
+          "draw": "把原始社交网络和两种图模型的认证结果锁在同一节点布局上，各列顶部并排写普通与认证准确率。右半用浅金框示意证书的数学联系，分开直达与分步路径。",
+          "revise": "将首图四项图例移入独立左栏，避免文字碰到绿色节点。放大黑点和橙红点的描边差异，保留两图各自标记位置；右框上下两条双向联系与竖向推导箭头分层。"
+        }
+      }
+    }
+  ]
+}

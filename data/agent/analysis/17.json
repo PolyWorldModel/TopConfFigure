@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 17,
+  "pages": 20,
+  "next": "data/agent/analysis/18.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "4fbcca591613",
+      "title": "The Silent Hyperparameter: Quantifying the Impact of Inference Backends on LLM Reproducibility",
+      "authors": "David Pape, Jonathan Evertz, Lea Schönherr",
+      "rank": "Poster",
+      "sha256": "3b12c0029902303c789d676e1946f89062d9ad295236a5f1dfa9bf13f7a0ddd0",
+      "sourcePdfSha256": "bd9e522793859443a61100ee29fa7d7444511b0f1d0864196eb50e5981169609",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.19537",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/4fbcca591613.png",
+      "paper": "https://arxiv.org/abs/2605.19537",
+      "conference": "https://neurips.cc/virtual/2026/poster/155935",
+      "pdf": "https://arxiv.org/pdf/2605.19537#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Category Open-source Proprietary",
+      "content": {
+        "zh-CN": {
+          "heading": "推理引擎分类表与语言占比环",
+          "analysis": "左表按自托管、托管与路由分行，蓝橙底条衬出开源和专有数量，末列给出合计。右侧环心标明开源子集规模，扇区颜色与旁表的语言、计数和比例逐项相配。",
+          "draw": "用带底条的交叉表列出三类引擎的代码开放情况及行总数。右侧仅对开源引擎绘制主语言环图，在环心写样本量，并附同色方块、语言名、计数和占比三列数据。",
+          "revise": "将底条与粗体数字分层，避免较短色条的右端切过数字。环图和语言表之间保留醒目的开源范围说明，逐项核对扇区配色与计数，分母取开源列总和。"
+        }
+      }
+    },
+    {
+      "id": "f6573b1c6b17",
+      "title": "LLM Strategic Reasoning: Agentic Study through Behavioral Game Theory",
+      "authors": "Jingru Jia, Zehua Yuan, Junhao Pan, Paul E. McNamara, Deming Chen",
+      "rank": "Poster",
+      "sha256": "212078d5ad38d24d6b85bd3456a9cf60ef5f1b6fa67243287c43883c2e13ffa0",
+      "sourcePdfSha256": "02c7cafb02d9e1f4499c88abc136a0e580ed61c2da1d4bcd33bcaee2e4919ddf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.20432",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/f6573b1c6b17.png",
+      "paper": "https://arxiv.org/abs/2502.20432",
+      "conference": "https://neurips.cc/virtual/2025/poster/117505",
+      "pdf": "https://arxiv.org/pdf/2502.20432#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "矩阵博弈选择与推理深度估计",
+          "analysis": "左栏区分完全和不完全信息博弈，中央用收益矩阵、选择记录和频率串起回答采集。右上将行为模型与群体拟合并置，右下公平性分析和估计结果一起指向输出区。",
+          "draw": "以策略博弈库为入口，画收益矩阵如何经智能体回答形成选择频率。上方接期望效用、随机选择和群体拟合模块，右下独立放人口特征回归，底栏汇总分析并回连智能体。",
+          "revise": "将矩阵数量说明向右收进采集框，避免首位数字压住虚线。把中央智能体旁的记录箭头与下方训练回箭错开，输出区用分栏呈现决策模式、内部推理和部署诊断。"
+        }
+      }
+    },
+    {
+      "id": "8d3f75ff0307",
+      "title": "am-ELO: A Stable Framework for Arena-based LLM Evaluation",
+      "authors": "Zirui Liu, Jiatong Li, Yan Zhuang, Qi Liu, Shuanghong Shen, Jie Ouyang, Mingyue Cheng, Shijin Wang",
+      "rank": "Spotlight",
+      "sha256": "34822dd8b53690a94577fb597eaf20e5edb064058853bbe4a5bde60f354e002e",
+      "sourcePdfSha256": "fda68905515dd7b7202896399200c3fbf9eeb645fc8fb32ea142e08db471635a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/8d3f75ff0307.png",
+      "paper": "https://proceedings.mlr.press/v267/liu25ak.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45944",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "wiz-13b koala-13b vicuna-7b",
+      "content": {
+        "zh-CN": {
+          "heading": "评审人评分线与模型波动区间",
+          "analysis": "五个模型上方的灰块表示评分标准差范围，带帽细线伸向最高和最低分。四位标注者用不同颜色和线型跨模型连线，可分辨个体估分相对总体波动的位置。",
+          "draw": "以模型名为横轴、等级分为纵轴，将标准差画成灰色竖块，极值范围画成有端帽的线段。在相同横坐标上叠加四条个人评分轨迹，使用实线、点线和不同虚线区分。",
+          "revise": "移出贴近第二组上端帽的图例，把最右侧过浅的极值线加深。为灰块和端帽各加一个释义样例，保留原标准差和极值范围，避免沿用四分位箱线图的解释。"
+        }
+      }
+    },
+    {
+      "id": "bfefed21cb52",
+      "title": "scSSL-Bench: Benchmarking Self-Supervised Learning for Single-Cell Data",
+      "authors": "Olga Ovcharenko, Florian Barkmann, Philip Toma, Imant Daunhawer, Julia E Vogt, Sebastian Schelter, Valentina Boeva",
+      "rank": "Spotlight",
+      "sha256": "7ce46ac17f2d8ab8aae3f7a369ee9415379e9ac32debf8400b785551bc739caf",
+      "sourcePdfSha256": "5cb6851714e045571c048e8090f35d7b1339b93b689ffde125a9aeb86c014782",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/bfefed21cb52.png",
+      "paper": "https://proceedings.mlr.press/v267/ovcharenko25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44286",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "create two views of embeddings",
+      "content": {
+        "zh-CN": {
+          "heading": "单细胞表征基准的六种增强",
+          "analysis": "左侧用青粉叠片表示不同批次的细胞与基因矩阵，中间按类别列出学习方法并配六幅增强小图。右侧三行分别以符号重排、问号和缺失模态卡片表示评估任务。",
+          "draw": "将单细胞基准整理为输入、表征和评估三栏，给矩阵标明细胞、基因与批次方向。中间上排分类列方法，下排用六格展示视图变化，右边以三组前后图概括下游任务。",
+          "revise": "放宽通用学习方法栏，避免跨行的算法名被看成两项。统一各小图的批次颜色及细胞类型形状，缩小灰色说明气泡的尖角，给右侧三项任务的纵标题留出间距。"
+        }
+      }
+    },
+    {
+      "id": "e881fce310c8",
+      "title": "TraceML: What Auto-Research Agents Miss in Long-Horizon ML Development",
+      "authors": "Jiarui Yan, Weiwei Sun, Sijie Li, Wenhan Li, Yiming Yang",
+      "rank": "Poster",
+      "sha256": "8e0f248c1320d8001c99129b3a5194ab66f52e4d5feb374c35ca36f84c0b51dd",
+      "sourcePdfSha256": "3f2763466f19a44bc49d54163297413d39673c756bf7e60907c8d2a0519006ed",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2608.26086",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/e881fce310c8.png",
+      "paper": "https://arxiv.org/abs/2608.26086",
+      "conference": "https://neurips.cc/virtual/2026/poster/139211",
+      "pdf": "https://arxiv.org/pdf/2608.26086#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Codex MLEvolve humans",
+      "content": {
+        "zh-CN": {
+          "heading": "竞赛得分阶梯与编辑构成",
+          "analysis": "左侧四幅阶梯线记录两个智能体与两位高排名选手的历史最佳百分位，线下色条逐次标出编辑动作。右侧百分比堆叠条按另一套粗分类汇总四组编辑构成。",
+          "draw": "按两行两列画竞赛轨迹，保留各自运行时长，在阶梯终点写百分位，底部用密集色带标逐次改动。右边单列四组横向百分比堆叠条，分别为逐次动作与汇总类别设置图例。",
+          "revise": "在两张选手轨迹图上保留个人编号，右侧汇总条标明人群范围。智能体横轴用小时，选手横轴用天，图例分别贴近八类逐次动作色带和四类汇总条。"
+        }
+      }
+    },
+    {
+      "id": "040fbf231093",
+      "title": "LoCA: Location-Aware Cosine Adaptation for Parameter-Efficient Fine-Tuning",
+      "authors": "Zhekai Du, Yinjie Min, Jingjing Li, Ke Lu, Changliang Zou, Liuhua Peng, Tingjin Chu, Mingming Gong",
+      "rank": "Poster",
+      "sha256": "28e4d50f554c441de9f24631f6c550155a9c8da40383769f1519388a2cfd8788",
+      "sourcePdfSha256": "cad7b24ba79bd3e316069b3e93a2050c4582c525496ad5fd7875542bb89d9172",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.06820",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/040fbf231093.png",
+      "paper": "https://arxiv.org/abs/2502.06820",
+      "conference": "https://iclr.cc/virtual/2025/poster/31017",
+      "pdf": "https://arxiv.org/pdf/2502.06820#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "p-values Query Value",
+      "content": {
+        "zh-CN": {
+          "heading": "权重增量分布与谱密度三联图",
+          "analysis": "左图在重叠直方图上描高斯拟合，中图按层配对查询和值投影的检验柱，右图用红线叠加经验谱密度。两端标题点明使用不同层。",
+          "draw": "用等宽三联图展开权重增量分析。第21层显示两组直方与高斯线，中间逐层比较检验概率，第4层按特征值画双组谱密度并加红色理论拟合线。",
+          "revise": "减淡左图重叠柱填色，让峰顶两条拟合线可分。显露中图纵轴的非零起点，右图保留两轴科学计数倍率，将三段底部标题缩到各自图宽内。"
+        }
+      }
+    },
+    {
+      "id": "232fbec76e28",
+      "title": "Local Redundancy: An Information-Theoretic Measure of Plasticity from Synthetic Memorization",
+      "authors": "Jiaxuan Cheng",
+      "rank": "Spotlight",
+      "sha256": "71efaec41392c532b63ae3e93e2ad022f4edcbec727c0e0336a5ba0806932418",
+      "sourcePdfSha256": "0db2d5439abdd169d30a5dc6f21d593ab6ae887da916f827025b2809a192ee1e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/232fbec76e28.png",
+      "paper": "https://proceedings.mlr.press/v306/cheng26i.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61007",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Information Radius Memorization Local",
+      "content": {
+        "zh-CN": {
+          "heading": "可塑性半径、梯度下界与相关性",
+          "analysis": "左图以蓝色大圆和红色小圆对照信息半径，中图在不规则灰域中区分梯度方向和半径并附下界式。右图用蓝柱突出局部冗余，灰柱配误差棒作比较。",
+          "draw": "将可塑性几何解释、计算下界与未来任务相关性横排。先画圆心出发的长短箭头，再在可达区域内区分实线梯度和棕色虚半径，最后绘带数值和误差棒的五柱图。",
+          "revise": "将小红圆上方的半径公式抬离边缘，避开红色边界点。中图让梯度延长线与记忆样本同向，右图各数字距误差棒顶端等高留白，保留百分比单位。"
+        }
+      }
+    },
+    {
+      "id": "e289826d441c",
+      "title": "RefLoRA: Refactored Low-Rank Adaptation for Efficient Fine-Tuning of Large Models",
+      "authors": "Yilang Zhang, Bingcong Li, Georgios B. Giannakis",
+      "rank": "Poster",
+      "sha256": "cf0abd4003a7607e0c519707f34d38042fa2ce10aeda935399d313f557cc72f5",
+      "sourcePdfSha256": "e3ff630879d081cd46d8b8b0b62ecdb2b33e1672e90ca3423c9d532bc5f797c7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.18877",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/e289826d441c.png",
+      "paper": "https://arxiv.org/abs/2505.18877",
+      "conference": "https://neurips.cc/virtual/2025/poster/115034",
+      "pdf": "https://arxiv.org/pdf/2505.18877#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两种重构矩阵下的损失与上界",
+          "analysis": "左右图在同一步长轴上用蓝绿实线表示损失、橙红虚线表示对应上界。零步长的黑点提供共同参照，便于辨认左图绿线的突降和右图的平滑过渡。",
+          "draw": "选两种低秩重构矩阵并列画损失随步长变化的曲线，各叠加原方法和重构方法的上界。两栏等比例取景，标出零步长共同起点，在图下写明矩阵条件。",
+          "revise": "将重复图例挪至两栏上方，露出蓝色曲线右升段。缩小零点黑标记并给其加浅色边缘，保留左图近零处垂直落差及右图红虚线的圆滑谷底。"
+        }
+      }
+    }
+  ]
+}

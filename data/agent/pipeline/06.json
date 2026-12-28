@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 6,
+  "pages": 26,
+  "next": "data/agent/pipeline/07.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "78d0da0a8060",
+      "title": "FedSelect: Personalized Federated Learning with Customized Selection of Parameters for Fine-Tuning",
+      "authors": "Rishub Tamirisa, Chulin Xie, Wenxuan Bao, Andy Zhou, Ron Arel, Aviv Shamsian",
+      "rank": "Poster",
+      "sha256": "0801e9cfaf88a564df8638a464a89f09da950ba12894783a4b360f7ad0f7eda8",
+      "sourcePdfSha256": "19e8e21116e3362b022f73fc932f8edfca331cfc1b146d79294b05d10454e5c2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.02478",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/78d0da0a8060.png",
+      "paper": "https://arxiv.org/abs/2404.02478",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31662",
+      "pdf": "https://arxiv.org/pdf/2404.02478#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "联邦个性化参数分区与广播",
+          "analysis": "首末客户端上下并行，黑色主线汇聚后广播，红色支路将各自的黑白分区掩码直接带到下一轮。相同拓扑的彩色节点和加号让参数变化可逐位追踪。",
+          "draw": "以两个客户端代表多端更新，先从选择器分出带加号的网络和黑白掩码，再让共享参数汇入粉色聚合图。广播后跨过轮次虚线，分别与本地红色支路会合。",
+          "revise": "减少顶部图例与阶段标题间空白，放大浅色节点内的加号。红线跨过黑色聚合线处留出小断口表示无连接，核对上下两端掩码各自抵达对应的新网络。"
+        }
+      }
+    },
+    {
+      "id": "98a985ce6a0e",
+      "title": "MuSR: Testing the Limits of Chain-of-thought with Multistep Soft Reasoning",
+      "authors": "Zayne Sprague, Xi Ye, Kaj Bostrom, Swarat Chaudhuri, Greg Durrett",
+      "rank": "Spotlight",
+      "sha256": "51edeec769e266390487fbcaee3a8e89853fa746461d9052932b7d936c0b74d8",
+      "sourcePdfSha256": "ba92c00a0179abacd65cbae2de4254c41cf3dd82d82d26ec02e4ee8be054265f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.16049",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/98a985ce6a0e.png",
+      "paper": "https://arxiv.org/abs/2310.16049",
+      "conference": "https://iclr.cc/virtual/2024/poster/18015",
+      "pdf": "https://arxiv.org/pdf/2310.16049#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Gold facts valid Fact: Emily stole",
+      "content": {
+        "zh-CN": {
+          "heading": "从事实树生成推理测验故事",
+          "analysis": "上排蓝、绿、紫三栏依次容纳事实清单、分层推理树和逐段叙事回路。树上的白框事实被引到右栏，底部杏色横带再将故事片段交给待测模型。",
+          "draw": "让基础事实从左侧列表接入中央树，用节点层级分开结论、动机、事实和常识。只引出被选中的事实进入右侧生成框，以双向箭头连接验证卡，底部展示成文测验。",
+          "revise": "收窄中栏树干的横向空隙，让事实框文字少换行。右侧循环说明移至验证卡旁并减小字号。保持常识节点与可观察事实的底色区别及实际引出的两条连线。"
+        }
+      }
+    },
+    {
+      "id": "e055e3b8155a",
+      "title": "Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs in Language Models",
+      "authors": "Samuel Marks, Can Rager, Eric J. Michaud, Yonatan Belinkov, David Bau, Aaron Mueller",
+      "rank": "Oral",
+      "sha256": "5dde20bd4a7fbe5b9f56e4f6eac06a2ec297124fe138b37544c7bd53d10e7e68",
+      "sourcePdfSha256": "3c29685e89b0e24d24026a565b7ce474d75522b0c5f14a983d645cb548cd3ac6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.19647",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/e055e3b8155a.png",
+      "paper": "https://arxiv.org/abs/2403.19647",
+      "conference": "https://iclr.cc/virtual/2025/oral/31874",
+      "pdf": "https://arxiv.org/pdf/2403.19647#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Classification Data Data Contrastive Pairs",
+      "content": {
+        "zh-CN": {
+          "heading": "稀疏特征回路的发现、解释与调试",
+          "analysis": "左侧三类数据卡以红字标出目标词。右侧连续三幅小图复用相同有向拓扑，蓝色空节点逐步填入语义图标，末图红叉指出可选消融的两处特征。",
+          "draw": "把对比句、分类样本及自动发现的行为叠排成输入块。向右依次画未标注回路、带图标的解释回路和可选调试回路，固定节点坐标，用红叉标记选择移除的特征。",
+          "revise": "略减圆角外框粗细，拉开相邻节点以露出向上箭头。把末图两个叉号贴在对应节点右缘，避免盖住语义图标，同时保留每个阶段的章节索引。"
+        }
+      }
+    },
+    {
+      "id": "25ba2709c667",
+      "title": "Energy-based Epistemic Uncertainty for Graph Neural Networks",
+      "authors": "Dominik Fuchsgruber, Tom Wollschläger, Stephan Günnemann",
+      "rank": "Spotlight",
+      "sha256": "0dfdd9bfe12c65eefd140aca33bebbcec4ab9fb25150440bc7ec2dd60945eb1a",
+      "sourcePdfSha256": "edcf7abb329c9000bcb9abb65ac83090a9aabd9478c8801985f357ae3a0a5fcf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.04043",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/25ba2709c667.png",
+      "paper": "https://arxiv.org/abs/2406.04043",
+      "conference": "https://neurips.cc/virtual/2024/poster/96491",
+      "pdf": "https://arxiv.org/pdf/2406.04043#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Graph Diffusion Uncertainty",
+      "content": {
+        "zh-CN": {
+          "heading": "三路图能量与不确定性汇合",
+          "analysis": "左侧异常节点配红色虚线放大圈，中部三行小柱图展示群组、局部和独立能量的计算。红色括号将三张节点图合入右侧深浅不同的红色网络。",
+          "draw": "从含未知节点的图引出共享模型，群组行先做软最小再扩散，局部行交换两步，独立行画高斯正则与软最小。三路沿用同一节点布局，最后汇合着色。",
+          "revise": "给红色扩散箭头和灰色软最小箭头留出统一的标注高度，拉开右端括号与竖排文字。对照中间两行核实操作顺序相反，放大圈连线仍指向原节点。"
+        }
+      }
+    },
+    {
+      "id": "6c25433b674c",
+      "title": "Compress to Impress: Efficient LLM Adaptation Using a Single Gradient Step on 100 Samples",
+      "authors": "Shiva Sreeram, Alaa Maalouf, Pratyusha Sharma, Daniela Rus",
+      "rank": "Spotlight",
+      "sha256": "a1f230d32b06a98d0159553af9b1036534540bcf1628655e886235a186beb8ca",
+      "sourcePdfSha256": "923eca4c2c8402f9fcef9ffa81eb02820b9705867f56e8346bae4c59e357e9e3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.20800",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/6c25433b674c.png",
+      "paper": "https://arxiv.org/abs/2510.20800",
+      "conference": "https://neurips.cc/virtual/2025/poster/115583",
+      "pdf": "https://arxiv.org/pdf/2510.20800#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "subspace multiple subspaces",
+      "content": {
+        "zh-CN": {
+          "heading": "梯度筛选与分簇低秩压缩",
+          "analysis": "细竖线分隔梯度搜索、分簇压缩、小样本评估和结果示意。中间用上下两幅点云对应单个与多个子空间，右侧星形标记概括多种候选方案。",
+          "draw": "横向组织权重压缩流程，左列画奇异值梯度正负柱和候选层，中列对照整体分解与分簇后逐块分解，接入校准集筛选，末列用时间和准确率示意候选位置。",
+          "revise": "放大左栏梯度标注及中栏分解矩阵的下标，四组分块与大括号一一对齐。末列沿用圆点、方块和星形区分三类结果，保留无刻度的示意坐标。"
+        }
+      }
+    },
+    {
+      "id": "dad71572dd99",
+      "title": "SPDMark: Selective Parameter Displacement for Robust Video Watermarking",
+      "authors": "Samar Fares, Nurbek Tastan, Karthik Nandakumar",
+      "rank": "Highlight",
+      "sha256": "de87cbe2a6cbf042d7d280e4d95605177a31a22fdd0551c0320ebb0e898ea65c",
+      "sourcePdfSha256": "e36b654e73a237ee3c3fae9633a796daefc81181ec7564144a420a3bf98106ec",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.12090",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/dad71572dd99.png",
+      "paper": "https://arxiv.org/abs/2512.12090",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/36283",
+      "pdf": "https://arxiv.org/pdf/2512.12090#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Frame Layer",
+      "content": {
+        "zh-CN": {
+          "heading": "逐帧水印掩码与分层参数",
+          "analysis": "一排青黑渐变帧中，第 t 帧以红虚线展开。下方左侧由钥匙符号导出二值矩阵，右侧各层堆叠红蓝参数片，深蓝片的位置随上方位串而变。",
+          "draw": "先用首帧、次帧、中间帧和末帧构成时间序列，再放大中间帧的处理。将帧消息映射成掩码，在第一、第二和末层分别标掩码行，叠放参数片展示选中位置。",
+          "revise": "将各层斜排的参数集合式移到图块内独立留白区，增大深蓝片上的火苗与雪花符号。确保红虚线只从第 t 帧引出，并逐层核对位串和着色位置。"
+        }
+      }
+    },
+    {
+      "id": "176882ece60c",
+      "title": "Mind Your Margin and Boundary: Are Your Distilled Datasets Truly Robust?",
+      "authors": "Muquan Li, Yingyi Ma, Yihong Huang, Hang Gou, Ke Qin, Ming Li, Yuan-Fang Li, Tao He",
+      "rank": "Oral",
+      "sha256": "ae418ca25aa413d5062bf0aa2c518fdab6a9cdc0086936e8cfa7d1b68bc8fbc0",
+      "sourcePdfSha256": "86811d0fe55280ae37aacf37a510b53ee9da1bebc2c42038d042a57c1a7c481f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/176882ece60c.png",
+      "paper": "https://proceedings.mlr.press/v306/li26ec.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71143",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Decision Smallest Robust",
+      "content": {
+        "zh-CN": {
+          "heading": "小间隔风险与类间分离双路径",
+          "analysis": "左侧大圆内用红色同心区域和蓝色边界示意两类问题，黄色虚箭头分别通向右边的扰动评分与对比学习框，底部记忆队列连接合成数据叠页。",
+          "draw": "把鲁棒性与准确率坐标放进问题示意区，以红短线标最小间隔、不同点形标决策边界附近的类别。分别引向排序条和类间关系示意，下方画类别均衡队列及合成集输出。",
+          "revise": "缩短穿过坐标注释的黄色引线，为红色间隔标记和蓝色双箭头留白。右栏分开两条虚框路径，核查上方评分通向对抗样本，下方队列通向合成数据。"
+        }
+      }
+    },
+    {
+      "id": "47a2417b9eaf",
+      "title": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+      "authors": "Jay Shah, Ganesh Bikshandi, Ying Zhang, Vijay Thakkar, Pradeep Ramani, Tri Dao",
+      "rank": "Spotlight",
+      "sha256": "0fe8ced2868ab06cd96803faac89a60d0849462bd8e3a609e7159dcaec250db6",
+      "sourcePdfSha256": "3d05ca102802e6b8ebbae5181efe777b7d258cd75e2fe9cca209efd2f5e6c6cb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.08608",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/47a2417b9eaf.png",
+      "paper": "https://arxiv.org/abs/2407.08608",
+      "conference": "https://neurips.cc/virtual/2024/poster/93328",
+      "pdf": "https://arxiv.org/pdf/2407.08608#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双线程束组的交错计算时序",
+          "analysis": "两条水平轨道沿时间轴错开排列矩阵乘法和归一化操作，粉、杏、绿分别对应不同迭代。竖虚线贯穿两行，便于沿同一时段查看跨组重叠与空档。",
+          "draw": "为两个线程束组绘制上下时间带，按实际调度依次放置两次矩阵乘法及其间的软最大值运算。同一迭代共享底色，让一组的归一化与另一组矩阵乘法纵向对齐。",
+          "revise": "统一任务块文字的垂直居中位置，竖虚线在块边缘处减淡以免遮盖实线。保留各行起始错位和中间白色空档，逐列检查同色任务跨空档仍属同一迭代。"
+        }
+      }
+    }
+  ]
+}

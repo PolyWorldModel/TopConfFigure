@@ -1,0 +1,264 @@
+{
+  "purpose": "convergence",
+  "page": 4,
+  "pages": 14,
+  "next": "data/agent/convergence/05.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8cf161ffe68a",
+      "title": "Orthogonal Subspace Decomposition for Generalizable AI-Generated Image Detection",
+      "authors": "Zhiyuan Yan, Jiangming Wang, Peng Jin, Ke-Yue Zhang, Chengchun Liu, Shen Chen, Taiping Yao, Shouhong Ding, Baoyuan Wu, Li Yuan",
+      "rank": "Oral",
+      "sha256": "df36c6e06264cb2eb1ddc7ebe2f6fdc4e32ceb8ff8888b38951bb51665c3272e",
+      "sourcePdfSha256": "474355a69f2e30a35d2449bcd5fcfa3b6bda095d0f46f8f91e790a6b013a17a7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/8cf161ffe68a.png",
+      "paper": "https://proceedings.mlr.press/v267/yan25b.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45843",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Fake Loss Real Loss Test AUC",
+      "content": {
+        "zh-CN": {
+          "heading": "真假样本损失与测试曲线双轴图",
+          "analysis": "蓝红圆点分别刻画假样本与真样本损失，灰方点沿右轴表示测试 AUC。左端蓝色阴影和竖向虚箭头突出早期差距，绿色圆圈另标测试曲线峰值。",
+          "draw": "按迭代次数叠绘两条交叉熵损失与一条测试指标曲线，左右纵轴分题标注。为最初一段加浅色背景，在同轮的红蓝点间画差距箭头，用半透明绿圈标最佳灰点。",
+          "revise": "为贴近零线的蓝点留出下边距，把早期倍数注释移到虚箭头旁的空白处。减淡绿色圆盘以显出方形峰值，核对灰线读取右轴、红蓝线读取左轴。"
+        }
+      }
+    },
+    {
+      "id": "55fc8bc7cac5",
+      "title": "TROLL: Trust Regions Improve Reinforcement Learning for Large Language Models",
+      "authors": "Philipp Becker, Niklas Freymuth, Serge Thilges, Fabian Otto, Gerhard Neumann",
+      "rank": "Oral",
+      "sha256": "8681e43cb240837c43c9efb85d6ae37742640dcf145acfbaa29da7dbb2404817",
+      "sourcePdfSha256": "3513d58d623889851afe2e93ce7d95bfe67231bc99cf95126d1701d85a472d20",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.03817",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/55fc8bc7cac5.png",
+      "paper": "https://arxiv.org/abs/2510.03817",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008998",
+      "pdf": "https://arxiv.org/pdf/2510.03817#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "TROLL Clip Wallclock Time (h)",
+      "content": {
+        "zh-CN": {
+          "heading": "策略投影三角形与成功率曲线",
+          "analysis": "左侧三个图标占据概率三角形的顶点，绿线把蓝色菱形连到黑色信赖域边界。右侧两张时间曲线以深色实虚线区分方法，浅色轨迹显示局部起伏。",
+          "draw": "把三类词元概率画成带渐变的三角形，圈出旧策略附近的信赖域，标出候选点及投影点。旁排两幅按实际小时数统计的成功率曲线，实线和虚线共用图例。",
+          "revise": "收小三角形顶端图标以免碰到公式，给绿色投影点加白边，使其与黑圈清楚分离。右侧共享线型说明但保留两图独立时间范围及浅色原轨迹。"
+        }
+      }
+    },
+    {
+      "id": "1c2840165071",
+      "title": "Fearless Stochasticity in Expectation Propagation",
+      "authors": "Jonathan So, Richard E. Turner",
+      "rank": "Spotlight",
+      "sha256": "40fc6769e06a69ed5e284c86acb3f46a4208a3e68851b5ba757482709995d506",
+      "sourcePdfSha256": "79e0b529e32ddb9a1397ee7b8115a4a35588e19c11b0ba1da59280c7d4c2278b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.01801",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/1c2840165071.png",
+      "paper": "https://arxiv.org/abs/2406.01801",
+      "conference": "https://neurips.cc/virtual/2024/poster/96720",
+      "pdf": "https://arxiv.org/pdf/2406.01801#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Step size EP (naive) EP (debiased)",
+      "content": {
+        "zh-CN": {
+          "heading": "步长对单次偏差与采样进展的影响",
+          "analysis": "左图在双对数轴上展示每百次采样的预期下降量，右图用线性步长与对数纵轴显示单次更新偏差。下方两排图例分别解释算法颜色和采样数线型。",
+          "draw": "为四种期望传播方法分配青蓝绿橙四色，用点线、虚线和实线表示三档蒙特卡洛采样量。并排绘制步长与进展、偏差的关系，单样本曲线只画支持该更新的变体。",
+          "revise": "加大重合绿橙线的虚实节距差异，右图留出靠近单位步长时急升的曲线空间。核对左图步长轴取对数、右图从零线性展开，保留各线原有终止位置。"
+        }
+      }
+    },
+    {
+      "id": "870d1ce09dfc",
+      "title": "Adam Exploits $\\ell_\\infty$-geometry of Loss Landscape via Coordinate-wise Adaptivity",
+      "authors": "Shuo Xie, Mohamad Amin Mohamadi, Zhiyuan Li",
+      "rank": "Spotlight",
+      "sha256": "6fe6d3ecfb35dd96670961b058da89e065d4cb74809142ca1cbf7b1a61d58959",
+      "sourcePdfSha256": "3d768e497a762feedf9d313ad8aa75f953c868cb21a24e215e121687d0005b98",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.08198",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/870d1ce09dfc.png",
+      "paper": "https://arxiv.org/abs/2410.08198",
+      "conference": "https://iclr.cc/virtual/2025/poster/29751",
+      "pdf": "https://arxiv.org/pdf/2410.08198#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Adam AdaSGD Rotated Adam",
+      "content": {
+        "zh-CN": {
+          "heading": "训练评估双窗中的旋转效应",
+          "analysis": "训练与评估两图使用相同的非等距数值刻度，低损失区的细微差别被展开。蓝绿区分原始与旋转后的优化条件，红线在早期的尖峰可跨图定位。",
+          "draw": "并排绘训练和评估损失随迭代变化的四条曲线，蓝绿分别标记原始与旋转条件下的同一优化器，橙红为其他对照。两图沿用相同纵轴变换，展示后期损失差距。",
+          "revise": "将重复图例合并到两窗上方，弱化密集水平网格。按原变换设置纵轴标签，核对早期红线尖峰的迭代位置及蓝橙线末段波动，避免平滑处理。"
+        }
+      }
+    },
+    {
+      "id": "636f2876043c",
+      "title": "Scaling Collapse Reveals Universal Dynamics in Compute-Optimally Trained Neural Networks",
+      "authors": "Shikai Qiu, Lechao Xiao, Andrew Gordon Wilson, Jeffrey Pennington, Atish Agarwala",
+      "rank": "Oral",
+      "sha256": "f180569c00f4c69bf672c7c5fab81ab60fd8230ee41c3f3beeaaefa2688559fa",
+      "sourcePdfSha256": "0b0b57cdb15689777392dc746f52a528e66776a3532f3452fc4d73b6271330eb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/636f2876043c.png",
+      "paper": "https://proceedings.mlr.press/v267/qiu25j.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45865",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Compute (PetaFLOPs) Normalized Compute Width",
+      "content": {
+        "zh-CN": {
+          "heading": "算力归一化前后的损失曲线重合",
+          "analysis": "上排依次呈现损失端点拟合、按宽度着色的归一化曲线和偏差与噪声的比较。下排以六张小图拆分学习率调度，再将观测结果与虚线预测对读。",
+          "draw": "搭建两行三列的训练分析图，首格沿红色终点画黑色拟合线，中格将各宽度曲线归一至共同终点。左下嵌六种调度，余下格分别呈现偏差、噪声和预测。",
+          "revise": "将下排中图的调度图例移到图外，给六个小窗的公式标题留足行距。保留上排右图纵轴和末图双轴的对数刻度，区分噪声虚线与理论预测虚线各自的图例。"
+        }
+      }
+    },
+    {
+      "id": "00a978572e38",
+      "title": "Stable Neural Stochastic Differential Equations in Analyzing Irregular Time Series Data",
+      "authors": "YongKyung Oh, Dong-Young Lim, Sungil Kim",
+      "rank": "Spotlight",
+      "sha256": "8192298c2e0eaf3791cd309a0045501986059fbda576deee1be2f7d7abf0f6cc",
+      "sourcePdfSha256": "6978aa2939f56ce88649ed2e6a6f0674005d787b66cada026be1b5cec5dbed3f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.14989",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/00a978572e38.png",
+      "paper": "https://arxiv.org/abs/2402.14989",
+      "conference": "https://iclr.cc/virtual/2024/poster/19462",
+      "pdf": "https://arxiv.org/pdf/2402.14989#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Epoch",
+      "content": {
+        "zh-CN": {
+          "heading": "六种扩散函数的测试损失轨迹",
+          "analysis": "六条彩线从相近位置出发，蓝线近乎水平，橙线先降后升，红绿等曲线在下方频繁交叉。右侧六行公式与各线对应，便于比较训练进程中的波动。",
+          "draw": "将同一缺失率下六种神经随机微分方程的测试损失逐轮画在同一轴上，保留每轮原始起伏。用右侧带序号的公式图例区分幂函数、可学习参数和依赖状态的扩散项。",
+          "revise": "在红绿高频交叉处使用间隔空心标记区分曲线，蓝色水平线减少点标密度。适当放大右侧公式的上下标，核对各项的时间参数与状态变量没有互换。"
+        }
+      }
+    },
+    {
+      "id": "89045da0efec",
+      "title": "On the Scalability of Diffusion-based Text-to-Image Generation",
+      "authors": "Hao Li, Yang Zou, Ying Wang, Orchid Majumder, Yusheng Xie, R. Manmatha, Ashwin Swaminathan, Zhuowen Tu, Stefano Ermon, Stefano Soatto",
+      "rank": "Poster",
+      "sha256": "0a4602d80a6c6ccbcc0097fa974d6c72512eb9092c04ea3663dee1119323f1da",
+      "sourcePdfSha256": "eddf32e7790016b21d67e8717a5ee4e5648d089042bd41ce7bf50c8bf33db459",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.02883",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/89045da0efec.png",
+      "paper": "https://arxiv.org/abs/2404.02883",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31151",
+      "pdf": "https://arxiv.org/pdf/2404.02883#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Training Steps",
+      "content": {
+        "zh-CN": {
+          "heading": "骨干规模与数据扩充下的对齐曲线",
+          "analysis": "四条带圆点的折线共用训练步数横轴。蓝橙绿三条线对应同一数据集的不同骨干，绿色与红色又构成同骨干的数据规模对照，线端停在各自最后测点。",
+          "draw": "按实测步数绘制四组文本图像对齐得分，在标题列出共有的分辨率和训练设置。图例同时写明骨干规模与数据来源，使读者能分别比较换骨干和扩充数据的影响。",
+          "revise": "为起步处接近重叠的蓝橙点换用空心圆与实心方块，横轴按万步缩写。把长图例压到下方留白，保留橙线和红线各自提前结束的位置，不延伸缺测段。"
+        }
+      }
+    },
+    {
+      "id": "4c43c8b41097",
+      "title": "Sudden Drops in the Loss: Syntax Acquisition, Phase Transitions, and Simplicity Bias in MLMs",
+      "authors": "Angelica Chen, Ravid Shwartz-Ziv, Kyunghyun Cho, Matthew L. Leavitt, Naomi Saphra",
+      "rank": "Spotlight",
+      "sha256": "753a9c22e2c0aa54ec8f586baba0e18a0b14403e9303be71ae7b4e24ea763ae3",
+      "sourcePdfSha256": "7974e45c9ff95a8bbfa6fe8af58c5b264e576cfb3ea56cbc99b2e5e98b21d344",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2309.07311",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/4c43c8b41097.png",
+      "paper": "https://arxiv.org/abs/2309.07311",
+      "conference": "https://iclr.cc/virtual/2024/poster/18825",
+      "pdf": "https://arxiv.org/pdf/2309.07311#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Step",
+      "content": {
+        "zh-CN": {
+          "heading": "损失骤降前后的句法双起点",
+          "analysis": "三幅图以相同训练步数并排呈现损失、句法依存得分与语法准确率。不同深浅的线表示三次运行，三角与圆点把结构和能力出现的时刻投到各指标上。",
+          "draw": "在共用横轴尺度的三联图里分别画训练损失、UAS 和平均 BLiMP 准确率。为每次运行固定颜色，按各自检测到的两类起点叠加三角与圆点，在有区间的面板铺透明带。",
+          "revise": "为中图陡升处和右图转折前的标记加白色描边，并配一组小型形状图例。降低右图多层色带的遮挡，用局部放大展示相邻起点，保持它们在三图的横坐标一致。"
+        }
+      }
+    }
+  ]
+}

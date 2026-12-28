@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 8,
+  "pages": 24,
+  "next": "data/agent/geometry/09.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "f9d263993da4",
+      "title": "Roll the dice & look before you leap: Going beyond the creative limits of next-token prediction",
+      "authors": "Vaishnavh Nagarajan, Chen Henry Wu, Charles Ding, Aditi Raghunathan",
+      "rank": "Oral",
+      "sha256": "2fecc5cc3c800a3a2900a2478581c9d0612584894ab706bfaa93d6b78125b06c",
+      "sourcePdfSha256": "39759a88690b6f596a395b64edf7e23029b04a81720908aecfe2d4981efe2e94",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/f9d263993da4.png",
+      "paper": "https://proceedings.mlr.press/v267/nagarajan25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45769",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "共享父节点与闭合三角发现",
+          "analysis": "左右两框上方先列要生成的节点序列。左图用橙色有向边标明两个子节点同属一个父节点，右图以橙色无向边闭合三角，黑色邻边提供其余已知关系。",
+          "draw": "并置两种从既有关系中发现组合的任务。左边用方框父节点和圆形子节点画有向树枝，右边以圆点构成无向网络。仅给目标关系涂橙色，并在各框上方列出对应三元组。",
+          "revise": "拉开左图相邻的子节点，使两条橙色箭头都能落在圆周上。右图保留三条橙边的无向样式，核对两侧三元组的字母顺序、大小写及对应顶点。"
+        }
+      }
+    },
+    {
+      "id": "0c803cd26e17",
+      "title": "MOS-Attack: A Scalable Multi-objective Adversarial Attack Framework",
+      "authors": "Ping Guo, Cheng Gong, Xi Lin, Fei Liu, Zhichao Lu, Qingfu Zhang, Zhenkun Wang",
+      "rank": "Poster",
+      "sha256": "eddbfbe22a7da3a793976cf076a9447f79211d5583849d9de162cb7d5b0fd58e",
+      "sourcePdfSha256": "2c7704abed4b012c7828349c15d1f4bdc17f6b9dadf7ce42be01fe08d9ed8965",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2501.07251",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/0c803cd26e17.png",
+      "paper": "https://arxiv.org/abs/2501.07251",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33923",
+      "pdf": "https://arxiv.org/pdf/2501.07251#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Pareto Front Solution Weight Vector",
+      "content": {
+        "zh-CN": {
+          "heading": "帕累托前沿与两种集合优化轨迹",
+          "analysis": "三幅双目标坐标图沿用同一条黑色前沿。左图浅蓝射线分指多个红叉，后两图用粉叉标出虚拟解，绿色等高线的转角与黑色轨迹的曲折度可相互参照。",
+          "draw": "在等大的三套目标轴上重绘同一前沿，先画从原点指向多个解的权向量，再并排展示直角和圆角等高线，用细箭头串起后两幅各自的迭代位置。",
+          "revise": "将遮住前沿中段的图例统一移到三图下方，红叉与粉叉加深明度差。将后两图左上角的短箭头轨迹做局部放大，勿平滑掉原有往返轨迹。"
+        }
+      }
+    },
+    {
+      "id": "ffded5f55c9d",
+      "title": "MorphGrower: A Synchronized Layer-by-layer Growing Approach for Plausible Neuronal Morphology Generation",
+      "authors": "Nianzu Yang, Kaipeng Zeng, Haotian Lu, Yexin Wu, Zexin Yuan, Danni Chen, Shengdian Jiang, Jiaxiang Wu, Yimin Wang, Junchi Yan",
+      "rank": "Oral",
+      "sha256": "df78dea796521507ad16e2c2ed5ae920b0c037bb6e55f896ff44c1e9fc0f8780",
+      "sourcePdfSha256": "89866e34ef4f8cf9f261a0aba54bfb17ad815a7caa2455053e0523c29d68a9e7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/ffded5f55c9d.png",
+      "paper": "https://proceedings.mlr.press/v235/yang24ak.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33736",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "branch Branch View compartment",
+      "content": {
+        "zh-CN": {
+          "heading": "神经元从采样节点到分支层级",
+          "analysis": "米色面板以紫色胞体为中心展开树突，用绿点和粉点区分分支内节点与端点或分叉。灰色面板把胞体置顶，以箭头标出连续两层的跨度。",
+          "draw": "左边画不规则伸展的神经元树，用三段半透明色块分别标出相邻节点间隔、整段分支和胞体相连分支。右边将分支抽象成分层树，沿右缘标明起始层号。",
+          "revise": "将左图蓝色间隔标注向下移，避免挡住两个绿色端点。把右图层号转为横排，双向箭头仍以胞体和相邻两排粉色节点的高度为界。"
+        }
+      }
+    },
+    {
+      "id": "76567b791352",
+      "title": "Identifying Equivalent Training Dynamics",
+      "authors": "William T. Redman, Juan M. Bello-Rivas, Maria Fonoberova, Ryan Mohr, Ioannis G. Kevrekidis, Igor Mezić",
+      "rank": "Spotlight",
+      "sha256": "a3bba44dad590221738e301ea65ab3a0a069d18e8dc1e6894c6ab15d7d6070a8",
+      "sourcePdfSha256": "df9b56ee29820453f728bb3398f96c7215a93d4113bbaff614bfc71543dab845",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2302.09160",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/76567b791352.png",
+      "paper": "https://arxiv.org/abs/2302.09160",
+      "conference": "https://neurips.cc/virtual/2024/poster/94485",
+      "pdf": "https://arxiv.org/pdf/2302.09160#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "动力系统提升与谱点重合示意",
+          "analysis": "左下的非线性轨迹由向上箭头连接函数空间。右上用橙、绿、蓝框分别展示特征值、特征函数和模态，右下叠合两套谱点并列出共轭关系式。",
+          "draw": "用左侧纵向视线表现从状态空间到函数空间的提升。右上按分解公式里的三种颜色画复平面、函数曲线和灰阶向量，右下将两套谱标记与两条时间轨迹并置。",
+          "revise": "把两个复平面的虚线单位圆保持正圆，重叠谱点改用空心蓝圆套橙三角，中心坐标保持原值。让公式各彩色下标清晰可读，灰度条紧邻模态列。"
+        }
+      }
+    },
+    {
+      "id": "a897341d66b0",
+      "title": "Learning Discrete Riemannian Metrics for Physical Fields with Cochain-Frame Equivariance",
+      "authors": "Dongzhe Zheng, Christine Allen-Blanchette",
+      "rank": "Spotlight",
+      "sha256": "918e301f118b3e1201f797ccae2b8bb05250b2c81d9645c40cc22f4401c27fe5",
+      "sourcePdfSha256": "03e75616a0a2add1f30f6d1fa1e50fa2b3f8588c0669e829e63b0a188601db33",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2608.14556",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/a897341d66b0.png",
+      "paper": "https://arxiv.org/abs/2608.14556",
+      "conference": "https://neurips.cc/virtual/2026/poster/150499",
+      "pdf": "https://arxiv.org/pdf/2608.14556#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三色余链标架的双路径交换图",
+          "analysis": "四个相同三角网格组成方形路径，顶点圆点、边上短条与面内小三角分别表示通道。横向黑箭头变换标架，纵向红箭头施加网络层，两路汇于右下等式。",
+          "draw": "复制四份同一双三角网格，用三色圆点、短条和小三角附着于顶点、边和面。上下两行标右乘转置矩阵，两列标层映射，用淡黄色衬底突出右下交换等式。",
+          "revise": "锁定四个网格的顶点和连边坐标，让变换只体现在通道标记上。加大浅色下排与白底的明度差，扩出右下等式边距，核对两条路径的转置符号。"
+        }
+      }
+    },
+    {
+      "id": "8f386369f733",
+      "title": "Nash Equilibria in Games with Playerwise Concave Coupling Constraints: Existence and Computation",
+      "authors": "Philip Jordan, Maryam Kamgarpour",
+      "rank": "Oral",
+      "sha256": "e05c7e35c51e905297e0d6e3c3a97e1b0adc5b1f65881c776565c339ed09a540",
+      "sourcePdfSha256": "897de88bf18bbc1c77dfe6d80ed20c811e9ba6014a9d1ffe3b6a20c0eafa80b0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/8f386369f733.png",
+      "paper": "https://proceedings.mlr.press/v306/jordan26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71185",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "单位方框内的对角可行域与截面",
+          "analysis": "两个单位方框都用点线标出中分位置。左图淡蓝区域占据一对对角方块，蓝色竖虚线指示固定横坐标的截面。右图同侧区域由两组弯曲边界夹出。",
+          "draw": "并列两个等比例单位正方形，以浅蓝填充满足约束的部分。左图用直边围出对角块并标出一个条件截面，右图用原约束给出的成对曲线形成两片彼此分离的区域。",
+          "revise": "将左图蓝色截面注释放在水平中线之上，虚线两端严格落在方框下沿与中线。右图加细中央参考点线，保留曲边和参考线间的窄白隙，避免误画成相交。"
+        }
+      }
+    },
+    {
+      "id": "ea1527f62473",
+      "title": "TRAM: Bridging Trust Regions and Sharpness Aware Minimization",
+      "authors": "Tom Sherborne, Naomi Saphra, Pradeep Dasigi, Hao Peng",
+      "rank": "Spotlight",
+      "sha256": "ced07ea6eaf79c541b5a6cf5769084825235a8b78b980f75babfb2fd0387eeb6",
+      "sourcePdfSha256": "4f4cb87725439758bfb04837143b0d6b6daa80328d7ffba8fc5e5a053bac1c38",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.03646",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/ea1527f62473.png",
+      "paper": "https://arxiv.org/abs/2310.03646",
+      "conference": "https://iclr.cc/virtual/2024/poster/17953",
+      "pdf": "https://arxiv.org/pdf/2310.03646#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "TRAM ASAM Trust region",
+      "content": {
+        "zh-CN": {
+          "heading": "从函数信赖域到参数上升步",
+          "analysis": "左图用绿色椭圆和星标描绘函数空间中的信赖域，箭头标出尺度 d。右图在蓝色曲线上选两个菱形起点，用红、绿邻域和上升箭头对照两种扰动。",
+          "draw": "用竖虚线隔开函数空间和参数空间。左侧在倾斜椭圆内从星标向边缘量出 d，右侧画三条损失轮廓，在蓝线上分别叠加 ASAM 红椭圆与按 d 缩放的绿色邻域。",
+          "revise": "降低两处半透明邻域的填充强度，使蓝色曲线和黑菱形不被遮住。错开左侧约束引线与椭圆边缘，核对红绿上升箭头分别从原来的起点出发。"
+        }
+      }
+    },
+    {
+      "id": "cb9ed6c86506",
+      "title": "Efficient Fairness-Performance Pareto Front Computation",
+      "authors": "Mark Kozdoba, Binyamin Perets and Shie Mannor",
+      "rank": "Spotlight",
+      "sha256": "52079de03c65a9797febf9dc56f45b4403a9dcc6dfb9f6441addc34834b18d23",
+      "sourcePdfSha256": "3466ba352f5d73b769559c82f3a547de2eac664b73644ecaad1151407860d576",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.17643",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/cb9ed6c86506.png",
+      "paper": "https://arxiv.org/abs/2409.17643",
+      "conference": "https://neurips.cc/virtual/2025/poster/119813",
+      "pdf": "https://arxiv.org/pdf/2409.17643#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两组输入映向共享表示空间",
+          "analysis": "两侧点云椭圆代表不同群体，红绿半透明锥形带指向中央表示空间。两条实箭头汇于同一个 z，灰引线把输入、映射与表示上的条件概率分开标注。",
+          "draw": "水平放置两个人群点云和中央表示点云，分别从左右样本画出红、绿映射范围。在交叠处标记共享表示，向下引出各条件概率，并将按群体求和的公式居中。",
+          "revise": "把中央 z 略微上移，让两支箭头仍在同一点相遇。用细白线分出左侧 u 和 u′ 对应的红色区域，拉开底部求和下标与边缘的距离。"
+        }
+      }
+    }
+  ]
+}

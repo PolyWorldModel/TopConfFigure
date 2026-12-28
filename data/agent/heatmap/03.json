@@ -1,0 +1,264 @@
+{
+  "purpose": "heatmap",
+  "page": 3,
+  "pages": 6,
+  "next": "data/agent/heatmap/04.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "1a6ec416c8e3",
+      "title": "POET-X: Memory-efficient LLM Training by Scaling Orthogonal Transformation",
+      "authors": "Zeju Qiu, Lixin Liu, Adrian Weller, Han Shi, Weiyang Liu",
+      "rank": "Oral",
+      "sha256": "9ddc14fbb5058ff1a8b18e9b73f867a733d09d210d9b0e6e0707d32f703f28a1",
+      "sourcePdfSha256": "5adc8214f83c611180dd8582011a075dbda22f9c605dcc4bc80f430f1396c0e3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/1a6ec416c8e3.png",
+      "paper": "https://proceedings.mlr.press/v306/qiu26o.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71112",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "heatmap",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双量程展示权重更新覆盖",
+          "analysis": "并列方阵分别表现全随机与块随机更新，左图蓝绿底可见纵横条纹，右图接近均匀黄色。两支色条上限不同，需分开读取更新次数。",
+          "draw": "逐格绘制两种策略下的权重更新次数，保持方阵尺寸和行列顺序相同。各用一支由紫至黄的色条，左侧范围为零到四十，右侧范围为零到二百。",
+          "revise": "降低单元格白色网线的亮度，避免右图出现过强棋盘纹。把更新次数单位分别写在两根色条上方，突出各自上限，避免将同一黄色读作相同次数。"
+        }
+      }
+    },
+    {
+      "id": "0d739403b8cf",
+      "title": "Recursively Trained Diffusion Models: Limiting Collapse Distribution and Spectral Characterization",
+      "authors": "Naïl B. Khelifa, Richard E. Turner, Ramji Venkataramanan",
+      "rank": "Spotlight",
+      "sha256": "ff7fb77bdf31cf772f24cc97e861c6ee45374efdf8ff3651504fe7aa12bd5411",
+      "sourcePdfSha256": "d2a24680fba6e62a63a4ed2fcf29ade2922c59676a7c457abd2d4a01a5b08404",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.13796",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/0d739403b8cf.png",
+      "paper": "https://arxiv.org/abs/2606.13796",
+      "conference": "https://neurips.cc/virtual/2026/poster/152379",
+      "pdf": "https://arxiv.org/pdf/2606.13796#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "pdata",
+      "content": {
+        "zh-CN": {
+          "heading": "四幅厄米特系数谱的红蓝棋格",
+          "analysis": "首幅为数据分布的二维系数谱，后三幅按参数递增排列。两轴表示不同坐标上的多项式次数，共用色条把零映为灰色，红蓝交替区域的浓淡可直接横向比较。",
+          "draw": "横排原始谱和三种参数下的极限分布谱，每个次数组合对应一格。保持第一维自下向上增加，采用零点居中的蓝灰红发散色阶，仅在最右设置统一系数色条。",
+          "revise": "扩大相邻矩阵边界刻度之间的距离，并将参数标题对准各自方阵。关闭像素插值，逐图沿用相同正负色限，保留低参数面板接近灰色的弱系数差异。"
+        }
+      }
+    },
+    {
+      "id": "dc8f224e6733",
+      "title": "Pretrained Vision-Language-Action Models are Surprisingly Resistant to Forgetting in Continual Learning",
+      "authors": "Huihan Liu, Changyeon Kim, Bo Liu, Minghuan Liu, Yuke Zhu",
+      "rank": "Oral",
+      "sha256": "40d0bfb134650f97db60ed325c1649ccdae9cc3f86c5647eb617de8bc07a4416",
+      "sourcePdfSha256": "aa319e6f87a6e351e7dacc63d2a1a5850bdde99f7f9d2f356c274fa9b3a39ecc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/dc8f224e6733.png",
+      "paper": "https://proceedings.mlr.press/v306/liu26bu.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71117",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "heatmap",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Task index j",
+      "content": {
+        "zh-CN": {
+          "heading": "四组任务的双行下三角成功率",
+          "analysis": "两行比较不同策略模型，四列对应任务套件。每格沿检查点向下、按任务编号向右展开，下三角内数字与黄绿蓝色阶共同给出成功率，沿列可追踪旧任务表现。",
+          "draw": "画两行四列的持续学习矩阵，行标题为模型，列标题为任务套件。每幅仅填已学任务对应的下三角及主对角线，格内写两位小数，共用右侧零到一的色条。",
+          "revise": "将未评测的上三角统一设为浅灰留空，确保与淡黄零值格有明显区别。依据背景亮度切换数字黑白色，核查首行首格、末行十格以及检查点向下递增的顺序。"
+        }
+      }
+    },
+    {
+      "id": "b6e198e49c5b",
+      "title": "Attention Satisfies: A Constraint-Satisfaction Lens on Factual Errors of Language Models",
+      "authors": "Mert Yuksekgonul, Varun Chandrasekaran, Erik Jones, Suriya Gunasekar, Ranjita Naik, Hamid Palangi, Ece Kamar, Besmira Nushi",
+      "rank": "Poster",
+      "sha256": "4b19ef4e8979f92b5b22059f1598448eb86c7f596029c2662509d922cebf28f7",
+      "sourcePdfSha256": "768756369721aebdaa8074fffdcf8cde81b13bd48a55c487c614f506b2b0329f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2309.15098",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/b6e198e49c5b.png",
+      "paper": "https://arxiv.org/abs/2309.15098",
+      "conference": "https://iclr.cc/virtual/2024/poster/18138",
+      "pdf": "https://arxiv.org/pdf/2309.15098#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "won the award directed by Spielberg not directed by Pendragon",
+      "content": {
+        "zh-CN": {
+          "heading": "双约束问答的三幅注意力热图",
+          "analysis": "顶部问句用括号圈出导演和奖项两个约束。下方三图按词元行、模型层列展示蓝色注意力强度，红蓝虚框和勾叉分别标示各约束的满足情况，便于逐项对读。",
+          "draw": "在问题模板上标两个约束，再并列展示全满足、部分满足和均未满足的回答。将约束词所在行用灰底衬出，在蓝色注意力矩阵外叠加按判定分色的虚框和简短批注。",
+          "revise": "把遮住矩阵的浅黄判定框移至各图右侧留白处，用细引线接回对应词段。依分词长度分别调整框高，核查中图第一项红叉、第二项蓝勾，保持热度配色独立。"
+        }
+      }
+    },
+    {
+      "id": "809d8689e03b",
+      "title": "High-order Equivariant Flow Matching for Density Functional Theory Hamiltonian Prediction",
+      "authors": "Seongsu Kim, Nayoung Kim, Dongwoo Kim, Sungsoo Ahn",
+      "rank": "Spotlight",
+      "sha256": "59ddc3304ba90af9c685747d4c117fc1af30c790aca16df5dc7b5cb47d6aee44",
+      "sourcePdfSha256": "469fe3aa61fcda641ff1b033827bb1b7f9e76c25d1f4908b1ac6bf768cba09b0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.18817",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/809d8689e03b.png",
+      "paper": "https://arxiv.org/abs/2505.18817",
+      "conference": "https://neurips.cc/virtual/2025/poster/116571",
+      "pdf": "https://arxiv.org/pdf/2505.18817#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Density SCF / DFT Acceleration",
+      "content": {
+        "zh-CN": {
+          "heading": "两种矩阵先验与流匹配演化",
+          "analysis": "左侧两块方形热图上下对比初始分布，中部由分子图引出四张倾斜矩阵。红蓝色块随时间呈现分块变化，右端箭头把末态矩阵接到密度图和方程。",
+          "draw": "在窄栏中上下展示两种先验热图，中间按时间排四幅同角度矩阵，用顶部公式箭头标示初态、向量场与终态。末端以分子密度示意连接下方计算方程。",
+          "revise": "统一四幅透视热图的外框角度及分块线粗细，将起止时刻放在首尾矩阵中心下方。为右侧轨道能量下标留出横向空间，保留左栏两种先验的独立编号。"
+        }
+      }
+    },
+    {
+      "id": "01d45016d7c0",
+      "title": "Robust Harmful Features Under Jailbreak Attacks: Mechanistic Evidence from Attention Head Specialization in Large Language Models",
+      "authors": "Yanchen Yin, Dongqi Han, Linghui Li",
+      "rank": "Oral",
+      "sha256": "26406c8b8eb8089fc676870d1b314c527944bfbf366b79e8dddc7de44704c6f6",
+      "sourcePdfSha256": "8815c59665c4bef47b19d9afb33384e4637bc7fad3d7561b8ad735fe08d2376b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/01d45016d7c0.png",
+      "paper": "https://proceedings.mlr.press/v306/yin26b.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71105",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "heatmap",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Harmful Attack Component Index (Heads + MLP)",
+      "content": {
+        "zh-CN": {
+          "heading": "两类输入下逐层组件激活热图",
+          "analysis": "两幅方阵横向排列，纵向逐层、横向按注意力头及多层感知机编号。零附近为灰色，红蓝分别指示正负激活，等范围色条便于在两种输入间核对同一格。",
+          "draw": "为两组输入绘制逐层组件激活矩阵，层号自上而下递增，组件索引从左至右。采用以零为中心的蓝灰红发散色带，两幅图共享上下限并各自附紧凑色标。",
+          "revise": "拉开相邻组件编号，改为间隔显示主刻度并保留每格的细刻线。使两张热图的中部层行严格等高，色条零点对齐，勿平滑孤立的深色单元格。"
+        }
+      }
+    },
+    {
+      "id": "f21d251371bd",
+      "title": "CoPINN: Cognitive Physics-Informed Neural Networks",
+      "authors": "Siyuan Duan, Wenyuan Wu, Peng Hu, Zhenwen Ren, Dezhong Peng, Yuan Sun",
+      "rank": "Spotlight",
+      "sha256": "70acf4d980a2cf6ddc4ec994425246c3a2080519bada5ab7a4faa84fab138d94",
+      "sourcePdfSha256": "a962efd8d8472f531ab1077b8892558db2f4e8ef3d878473ae9010f07e93327e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/f21d251371bd.png",
+      "paper": "https://proceedings.mlr.press/v267/duan25b.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46458",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "heatmap",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "SPINN CoPINN (Ours)",
+      "content": {
+        "zh-CN": {
+          "heading": "两行立方误差场和边界切片",
+          "analysis": "两种模型上下排列，每行从三维绝对误差场依次切到边界面和中心截面。蓝白红色带在两行对应不同数值范围，需要结合局部色标读取规则亮斑与边缘热点。",
+          "draw": "将两套方程预测误差排成两行三列。左列画同视角立方体，中列以y等于负一截取边界，右列以y等于零截取中心，统一平面坐标方向，逐图附绝对误差色条。",
+          "revise": "增大色条刻度字号，并把每行量程放在模型名附近，提醒读者上下同色的误差量级不同。对齐两行切片边界，保留下排边缘的局部红点，不做平滑插值。"
+        }
+      }
+    },
+    {
+      "id": "8a05d60caae7",
+      "title": "TAS-LoRA: Transformer Architecture Search with Mixture-of-LoRA Experts",
+      "authors": "Jeimin Jeon, Hyunju Lee, Bumsub Ham",
+      "rank": "Poster",
+      "sha256": "6ff721a7ef46ab4198b2dfb054aa67fa1f8ea68af2a8436ed001a9f8b026eaa3",
+      "sourcePdfSha256": "8e7b5a544b82a0b2b3ffccf7a1803886287cd7ffe8301fd79d414cca4235b09b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.07256",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/8a05d60caae7.png",
+      "paper": "https://arxiv.org/abs/2605.07256",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/39251",
+      "pdf": "https://arxiv.org/pdf/2605.07256#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Subnet Index",
+      "content": {
+        "zh-CN": {
+          "heading": "四种训练策略的子网相似度",
+          "analysis": "四张六阶对称矩阵横向排列，右端共用蓝白红色条。红色单位对角线固定视觉参照，读者可沿非对角区域比较不同训练策略下子网特征的相似程度。",
+          "draw": "每种训练策略取六个子网，把倒数第二层特征的平均余弦相似度写入对称矩阵。四图采用相同的编号方向和颜色区间，在每格标两位小数。",
+          "revise": "将四组格子调至等宽等高，放大最右侧色条刻度，按底色亮度切换黑白数字。逐图核对镜像单元一致、主对角值均为一，避免各图独立缩放。"
+        }
+      }
+    }
+  ]
+}

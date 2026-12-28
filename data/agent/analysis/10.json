@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 10,
+  "pages": 20,
+  "next": "data/agent/analysis/11.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "e5c0f89f7af9",
+      "title": "MedChain: Bridging the Gap Between LLM Agents and Clinical Practice with Interactive Sequence",
+      "authors": "Jie Liu, Wenxuan Wang, Zizhan Ma, Guolin Huang, Yihang SU, Kao-Jung Chang, Wenting Chen, Haoliang Li, Linlin Shen, Michael Lyu",
+      "rank": "Spotlight",
+      "sha256": "f2f011195119b8d635b74522d0ffdbe381ea183293cbb4f062b72d9919c31b1d",
+      "sourcePdfSha256": "3d9a32e83219bcdb89f7738f07363a6bf56b381a2623a8b0e8ea48523cd70583",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.01605",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/e5c0f89f7af9.png",
+      "paper": "https://arxiv.org/abs/2412.01605",
+      "conference": "https://neurips.cc/virtual/2025/poster/121580",
+      "pdf": "https://arxiv.org/pdf/2412.01605#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Initial Treatment MedChain-Agent",
+      "content": {
+        "zh-CN": {
+          "heading": "五阶段连续正确病例数追踪",
+          "analysis": "初始病例和五个临床阶段组成六组柱，八条同色折线串起各模型剩余成功样本数。顶部嵌表列出逐项计数，黄绿色柱顶大字突出其中一条完整路径。",
+          "draw": "从统一病例总数出发，在转诊、问诊、检查、诊断、治疗各阶段画连续正确病例数。按模型配色叠加分组柱与折线，上方配同色数表，重点模型逐阶段标值。",
+          "revise": "将嵌表上移到独立留白带，弱化首尾人物图标，防止遮住早期折线。保持折点位于各组中心，重点数字对准黄绿色柱顶，并与表中对应行逐格核对。"
+        }
+      }
+    },
+    {
+      "id": "7458231cd02b",
+      "title": "Diffusion-based Adversarial Purification from the Perspective of the Frequency Domain",
+      "authors": "Gaozheng Pei, Ke Ma, Yingfei Sun, Qianqian Xu, Qingming Huang",
+      "rank": "Spotlight",
+      "sha256": "8a469b27aada279361a77ddf003d8773499832a292c0029d1fdd2e513a1959d3",
+      "sourcePdfSha256": "77c2fa4d3389027087a53a190e1667367a5bad972649f7afbdf0fd41ee94b7a9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/7458231cd02b.png",
+      "paper": "https://proceedings.mlr.press/v267/pei25b.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46096",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "幅度与相位的四格频差曲线",
+          "analysis": "两列分别看幅度谱与相位谱，两行对应不同数据集。四种条件在各格沿用相同线色，左下高频端的尖峰与右上局部骤降在细网格中清晰可辨。",
+          "draw": "用数据集作行、频谱分量作列绘制频域差异，横轴随行设置频率上限，纵轴按格独立标度。将四条细折线叠加，让高频段保留原始锯齿细节。",
+          "revise": "合并重复图例以腾出边角空间，给左下红色尖峰留出顶边余量。检查右上多条曲线的窄谷仍落在原频点，勿为强化整体趋势抹平波动。"
+        }
+      }
+    },
+    {
+      "id": "53c248dd21c0",
+      "title": "ModHiFi: Identifying High Fidelity predictive components for Model Modification",
+      "authors": "Dhruva Kashyap, Chaitanya Murti, Pranav K Nayak, Tanay Narshana, Chiranjib Bhattacharyya",
+      "rank": "Spotlight",
+      "sha256": "f30beeb87a6c8623b6601be3d85dd7a21aeb8d67205d8374ec4133e3c1c8cb29",
+      "sourcePdfSha256": "0f0ca474998e71f34416a6fd46b1942d0b1ce07c1d6956fa873afd50bc01c241",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.19566",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/53c248dd21c0.png",
+      "paper": "https://arxiv.org/abs/2511.19566",
+      "conference": "https://neurips.cc/virtual/2025/poster/116304",
+      "pdf": "https://arxiv.org/pdf/2511.19566#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四个模型层的子集保真度曲线",
+          "analysis": "四张小图按模型与数据集横排，层名放在各自上沿。蓝线从小子集向右上方延伸，第一图密集起伏，后三图较平滑，各自横轴的取值上限不同。",
+          "draw": "用四幅等宽坐标图展示随机抽样所得最高保真度与子集大小的关系，统一纵轴，独立设置各层横轴。图上标具体层名，图下配模型和数据集组合。",
+          "revise": "缩小过大的底部组合名，留空间给横轴子集大小和共用纵轴含义。四幅绘图区上下对齐，首图使用更细实线呈现原始起伏，勿将波动画成置信带。"
+        }
+      }
+    },
+    {
+      "id": "7cb98018954a",
+      "title": "f-Differential Privacy Filters: Validity and Approximate Solutions",
+      "authors": "Long Tran, Antti Koskela, Ossi Räisä, Antti Honkela",
+      "rank": "Spotlight",
+      "sha256": "f33a9aed8446ee28714b835ba00f15e4688accb98ec17ae592357886993b38ee",
+      "sourcePdfSha256": "5c9858291b0c918649c500402ceaef93a67703b389976878fa39fe9b6966a951",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.06756",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/7cb98018954a.png",
+      "paper": "https://arxiv.org/abs/2602.06756",
+      "conference": "https://neurips.cc/virtual/2026/poster/156133",
+      "pdf": "https://arxiv.org/pdf/2602.06756#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "sym(fB)",
+      "content": {
+        "zh-CN": {
+          "heading": "四幅权衡曲线中的交叉细节",
+          "analysis": "四幅图共用零至一的横纵刻度，从红蓝基础曲线过渡到带黑色参照的组合曲线，后两幅用洋红色标出自适应项及其对称化形式，细小交叉集中在中段。",
+          "draw": "从左到右画基础、组合、自适应组合与对称化四种情形，横轴为 α，纵轴为函数值。在各图右上写对应公式图例，后两图沿用黑色参照与洋红色比较线。",
+          "revise": "让末图近纵轴的陡降段与轴线保持视觉间隔，为黑色和洋红色近重合区域添局部放大窗。核对图例中的组合算子、条件上标和对称化括号。"
+        }
+      }
+    },
+    {
+      "id": "8e5c57e3681b",
+      "title": "Option-aware Temporally Abstracted Value for Offline Goal-Conditioned Reinforcement Learning",
+      "authors": "Hongjoon Ahn, Heewoong Choi, Jisu Han, and Taesup Moon",
+      "rank": "Spotlight",
+      "sha256": "ec3c1f88a33d764da7ee4a1c114f8cca5aeec0ddce1ab32e835db5c34d8f5731",
+      "sourcePdfSha256": "4d5858f6033d6f11f81a9395213965f7a5b86f1c99907329823675b2ae0ea73a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.12737",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/8e5c57e3681b.png",
+      "paper": "https://arxiv.org/abs/2505.12737",
+      "conference": "https://neurips.cc/virtual/2025/poster/116719",
+      "pdf": "https://arxiv.org/pdf/2505.12737#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "AntMaze HumanoidMaze explore",
+      "content": {
+        "zh-CN": {
+          "heading": "两类迷宫中的高层策略替换",
+          "analysis": "竖虚线和冷暖底色分开两类迷宫，各任务下蓝灰双柱共用成功率轴。两行横标分写规模与任务，便于在低层策略固定时比较两种高层决策。",
+          "draw": "以迷宫环境分成左右两区，每区安排四组成功率双柱，浅蓝代表学习策略，灰色代表理想高层策略，柱顶带误差棒。将规模着色置于任务名上方。",
+          "revise": "压低分区底色和中央虚线的视觉权重，增大顶部图例中的 OS 上标。为接近零的蓝柱留清晰描边，同时扩展上缘空白，完整显示最高柱的误差棒。"
+        }
+      }
+    },
+    {
+      "id": "57ca1399b387",
+      "title": "Asymptotics of feature learning in two-layer networks after one gradient-step",
+      "authors": "Hugo Cui, Luca Pesce, Yatin Dandi, Florent Krzakala, Yue Lu, Lenka Zdeborova, Bruno Loureiro",
+      "rank": "Spotlight",
+      "sha256": "20842e039bb3e63ee0712d45d8493ff1ccd835d0c89b8554557550aa34230572",
+      "sourcePdfSha256": "ae8b00846dab5007cb4d376921449cd1b5bf0386bddf9aedc07a7ba02356ec96",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/57ca1399b387.png",
+      "paper": "https://proceedings.mlr.press/v235/cui24d.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34572",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "不同初值下的特征响应曲线",
+          "analysis": "五种初值以深蓝到橙色的点线展开，在原点附近交会。黑色虚线勾勒参照响应，两端的弯曲、趋平与直线延伸展示了各估计函数的形状差异。",
+          "draw": "以投影坐标为横轴绘制五组函数估计，按初值递增由冷色过渡到暖色，用圆点标采样位置。叠加黑色虚线参照曲线，把参数图例放在左上空白区。",
+          "revise": "给深蓝直线穿出上下边框处留出提示，避免误读为终点。缩小原点附近密集圆点，保持黑虚线可辨，并核对橙线两端轻微越过参照平台的形状。"
+        }
+      }
+    },
+    {
+      "id": "8908d9f86dd3",
+      "title": "A Unified Framework for Adversary-Aware Differential Privacy Bounds",
+      "authors": "Marika Swanberg, Meenatchi Sundaram Muthu Selva Annamalai, Jamie Hayes, Borja Balle, and Adam Smith",
+      "rank": "Poster",
+      "sha256": "8934158f372e4a4351850028246bd363bce4da1ad1035a394b5e4a871a7f3f33",
+      "sourcePdfSha256": "f0e5182ba11e26ed3202ef84342c2424e11313c8382225f1a57cbc20edf307a1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2507.08158",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/8908d9f86dd3.png",
+      "paper": "https://arxiv.org/abs/2507.08158",
+      "conference": "https://neurips.cc/virtual/2026/poster/153636",
+      "pdf": "https://arxiv.org/pdf/2507.08158#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Prior success probability",
+      "content": {
+        "zh-CN": {
+          "heading": "三档隐私参数的概率界对照",
+          "analysis": "三幅等宽小图共用后验概率纵轴，依次改变隐私参数。灰虚线标出先验与后验相等的位置，蓝线、红星与暗红线展示三套界在不同先验处的相对位置。",
+          "draw": "以先验成功概率为横轴、后验概率为纵轴，按三个 μ 值横排方形坐标框。叠放两条连续界线及红星离散估计，共享顶部图例与灰色等值对角线。",
+          "revise": "收窄左侧留白，三项图例对准整组横轴的中心。放大红星并使其位于蓝线上层，给最右图近零处的陡升段与纵轴之间留出间隙。"
+        }
+      }
+    },
+    {
+      "id": "a92bd4ee533f",
+      "title": "A Constrained Optimization Perspective of Unrolled Transformers",
+      "authors": "Javier Porras-Valenzuela, Samar Hadou, Alejandro Ribeiro",
+      "rank": "Spotlight",
+      "sha256": "fadd768c244bd7529cdd44c7aa199e322c4e88c5069cf5a82201aa2221f03601",
+      "sourcePdfSha256": "869dfba75b840f444db379b565bdb457c50bf144eeb51f2ab04470d2434f975c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/a92bd4ee533f.png",
+      "paper": "https://proceedings.mlr.press/v306/porras-valenzuela26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63050",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Layer Constrained Unconstrained",
+      "content": {
+        "zh-CN": {
+          "heading": "逐层损失与扰动准确率双图",
+          "analysis": "蓝色实线和橙色虚线贯穿两个面板。左图按层展示损失的局部起伏，右图按扰动强度展开准确率，纵轴旁的反向箭头提示两项指标的优劣方向。",
+          "draw": "左侧逐层标点连出测试损失，右侧按实际扰动水平绘制准确率。两图共享蓝实线与橙虚线图例，各自纵轴标明越低越好或越高越好。",
+          "revise": "减少白边圆点对重叠线段的遮挡，尤其保留右图低扰动区的双线痕迹。核查左图橙线骤降后反弹和蓝线的小幅回升，避免平滑抹掉局部变化。"
+        }
+      }
+    }
+  ]
+}

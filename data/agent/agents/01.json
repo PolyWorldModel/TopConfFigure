@@ -1,0 +1,282 @@
+{
+  "purpose": "agents",
+  "page": 1,
+  "pages": 11,
+  "next": "data/agent/agents/02.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "1b8702bf7a9c",
+      "title": "STAR-PólyaMath: Multi-Agent Reasoning under Persistent Meta-Strategic Supervision",
+      "authors": "Jiaao Wu, Xian Zhang, Hanzhang Liu, Sophia Zhang, Fan Yang, Yinpeng Dong",
+      "rank": "Spotlight",
+      "sha256": "33fd647dce32ca35e4b5ca4409e031bc9e7ed97d0cc3a1735263ef4ef7110c6d",
+      "sourcePdfSha256": "3762a5e221d79039040c568df4e8472a4d333df5d5156dd63806565edebdb607",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.19338",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/1b8702bf7a9c.png",
+      "paper": "https://arxiv.org/abs/2605.19338",
+      "conference": "https://neurips.cc/virtual/2026/poster/150935",
+      "pdf": "https://arxiv.org/pdf/2605.19338#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": true,
+      "keywords": "Re-plan Verifier Reasoner",
+      "content": {
+        "zh-CN": {
+          "heading": "长流程里的回退箭头放在哪里？",
+          "analysis": "从问题到解答的实线主路径居中，橙色虚线放在外围，中央挑战循环只连接推理与验证角色。顶部策略层与底部重规划入口互相呼应。\n\n先后顺序和控制关系共用同一张图，边缘空间专门留给跨阶段跳转。读者可沿成功与失败路径各走一次。",
+          "draw": "参考《STAR-PólyaMath: Multi-Agent Reasoning under Persistent Meta-Strategic Supervision》的 Figure 1，只使用我的材料。先画我的正常执行主线，再把局部校验放在所属阶段内部。将跨阶段的重试放在外圈，明确触发条件、返回节点和退出结果。不添加重复整图标题。按最终栏宽校验文字，交付可编辑源和论文用矢量图。",
+          "revise": "对照《STAR-PólyaMath: Multi-Agent Reasoning under Persistent Meta-Strategic Supervision》的 Figure 1，检查我的图。把穿过主路径的回退线移到外缘。逐条追踪成功、重试和终止条件，核对每个失败出口是否与原方法一致。锁定正文、图注和数据，只提交可编辑候选稿。"
+        },
+        "en": {
+          "heading": "Where should retries go in a long workflow?",
+          "analysis": "A solid central path runs from problem to solution. Orange dashed paths return around the edges, while the inner challenge loop connects reasoning and verification. The strategy layer above and replanning below separate control flow from the main sequence.",
+          "draw": "Draw the normal path first. Keep local verification inside its stage. Route cross-stage retries along the perimeter and identify each trigger, destination and exit. Omit a duplicate heading and export editable source and a vector figure.",
+          "revise": "Move return paths away from the central route. Follow success, retry and termination separately, verifying every failure exit against the method. Preserve the manuscript, caption and data."
+        },
+        "ja": {
+          "heading": "長い処理で戻り矢印をどこに通すか",
+          "analysis": "問題から解答へ向かう主経路を中央に置き、橙の破線を外側に回す。内側のループは推論役と検証役を結ぶ。上の戦略層と下の再計画を分け、制御と実行順を読み分けられる。",
+          "draw": "正常経路を先に描き、局所的な検証は該当段階の内側に収める。段階をまたぐ再試行は外周に通し、きっかけ、戻り先、終了条件を記す。編集用データとベクター図を出力する。",
+          "revise": "戻り線を主経路から離し、成功、再試行、終了の各経路を別々にたどる。失敗時の出口を手法の説明と照合し、本文、キャプション、データを変えない。"
+        },
+        "ko": {
+          "heading": "긴 작업 흐름에서 재시도 화살표를 배치하는 법",
+          "analysis": "문제에서 해답으로 이어지는 주 경로를 중앙에 두고 주황색 점선은 바깥으로 돌린다. 안쪽 고리는 추론과 검증 담당을 잇는다. 위쪽 전략과 아래쪽 재계획을 나누어 제어 관계와 실행 순서를 구별한다.",
+          "draw": "정상 실행 경로를 먼저 그리고 각 검증 단계는 해당 구역 안에 두세요. 여러 단계에 걸친 재시도는 외곽을 따라 연결하고 발생 조건, 복귀 지점, 종료 결과를 적으세요. 편집 원본과 벡터 그림을 제공하세요.",
+          "revise": "주 경로를 가로지르는 복귀선을 외곽으로 옮기세요. 성공, 재시도, 종료 경로를 따로 추적하며 실패 시 이동하는 지점을 원래 방법과 대조하세요. 본문, 캡션, 데이터는 바꾸지 마세요."
+        }
+      }
+    },
+    {
+      "id": "083404fc581c",
+      "title": "APS: Bias-Controlled Adaptive Prototype Simulation for Population-Scale LLM Agents",
+      "authors": "Quan Zheng, Yan Gao, Shaobin He, Haoxiang Guan, Yuanhe Tian, Jie Feng, Ming Wang, Shuxin Zheng and Zhen Liu",
+      "rank": "Oral",
+      "sha256": "9b0b32004edb7753a55eaf67459cdac450221b7f3e3ee27e4436a2f917f6ee40",
+      "sourcePdfSha256": "c8b0e73a45920f58d5492fa90530452b5f4f0634db5e431061f371df07054ed4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.27419",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/083404fc581c.png",
+      "paper": "https://arxiv.org/abs/2605.27419",
+      "conference": "https://neurips.cc/virtual/2026/poster/149524",
+      "pdf": "https://arxiv.org/pdf/2605.27419#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "audit agents audit agent cross-stratum",
+      "content": {
+        "zh-CN": {
+          "heading": "分层原型传播与审计回路",
+          "analysis": "蓝框把输入、仿真主循环、输出和偏差控制分成四区。中部不同大小的点群里蓝箭头从原型向外辐射，紫虚线表示跨层上下文，红圈和绿圈标出两类特殊个体。",
+          "draw": "上边横排画像、前态、事件与邻居摘要。主体用轮廓包围不同规模的群体，分开画层内传播和跨层上下文，再以三色线接模型调用框。右列排状态和分布，底部画偏差控制。",
+          "revise": "将紫色跨层虚线绕开原型的蓝色辐射线，放大左下角代理类型图例。保留红色单例与绿色审计的路径区别，避免把跨层上下文画成普通个体之间的直接传播。"
+        }
+      }
+    },
+    {
+      "id": "3ed7487527fb",
+      "title": "CAD-SIGNet: CAD Language Inference from Point Clouds using Layer-wise Sketch Instance Guided Attention",
+      "authors": "Mohammad Sadil Khan, Elona Dupont, Sk Aziz Ali, Kseniya Cherenkova, Anis Kacem, Djamila Aouada",
+      "rank": "Highlight",
+      "sha256": "4b8b9c913bb46a28dae60f78907ec9e0e534b7e0d227e05c7c0e1e974f95ac83",
+      "sourcePdfSha256": "b8c2b5a76b84f011c77cbd84559461105136369c09e95cb68e306dbcf2ae7fa6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.17678",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/3ed7487527fb.png",
+      "paper": "https://arxiv.org/abs/2402.17678",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/30538",
+      "pdf": "https://arxiv.org/pdf/2402.17678#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Input point cloud CAD-SIGNet Input",
+      "content": {
+        "zh-CN": {
+          "heading": "点云到草图分支的建模交互",
+          "analysis": "左侧紫红虚框分别展示完整建模历史和用户提供底板后的补全。右侧绿框从点云分叉到两个草图平面，再分出四幅草图和对应实体，手形光标标出用户选择。",
+          "draw": "用青色点云贯穿三种建模模式。左上逐步显示拉伸，左下以加号合入用户几何体。右半用两级括号连接平面、草图与最终零件，红色标出候选截面和拉伸方向。",
+          "revise": "让右侧四行草图与三维结果逐行居中，光标略微移离孔位轮廓，保持两个平面各接两条分支。缩小左下加号，给底板和点云留出间距。"
+        }
+      }
+    },
+    {
+      "id": "464d4686c321",
+      "title": "ARIA: Training Language Agents with Intention-driven Reward Aggregation",
+      "authors": "Ruihan Yang, Yikai Zhang, Aili Chen, Xintao Wang, Siyu Yuan, Jiangjie Chen, Deqing Yang, Yanghua Xiao",
+      "rank": "Spotlight",
+      "sha256": "a7a2f91dce5978fc834561d8d0f82fd1d1f45d43d4176135b6d17ec4cd2bf00f",
+      "sourcePdfSha256": "e2eed7c13b9e523f3f68fa89b4a249def3da3049b1c877540efca3c1f91e5f5c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.00539",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/464d4686c321.png",
+      "paper": "https://arxiv.org/abs/2506.00539",
+      "conference": "https://neurips.cc/virtual/2025/poster/116879",
+      "pdf": "https://arxiv.org/pdf/2506.00539#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Aggregated Rewards Offline REINFORCE Advantage",
+      "content": {
+        "zh-CN": {
+          "heading": "议价对话投影到意图奖励空间",
+          "analysis": "左栏两名智能体交替议价，着色短语和弧形箭头对应中间的意图簇。下方把相同历史的轨迹并列聚合，右栏沿奖励与优势的关系读到策略更新。",
+          "draw": "从双人议价气泡中标亮关键短语，用三种颜色对应意图空间的椭圆簇。簇下列出共享历史的动作观测序列，经平均奖励连到右侧离线策略目标。",
+          "revise": "把语义投影文字移到蓝色弧线上方，避开对话框和散点边界。奖励区加宽括号内间距，逐项检查动作与观测下标、颜色及平均箭头落点。"
+        }
+      }
+    },
+    {
+      "id": "fddac4a90ce5",
+      "title": "Self-Programmed Execution for Language-Model Agents",
+      "authors": "Luke J. O'Connor",
+      "rank": "Oral",
+      "sha256": "7c9e571bcda3986dd009614193c1365ff379e81923e39539a7cda67ba41f55bf",
+      "sourcePdfSha256": "e5d4be68ee3f86c4f42d60cbb553dd1d4fd46de0e88054f939a73c5137cd4321",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.06898",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/fddac4a90ce5.png",
+      "paper": "https://arxiv.org/abs/2605.06898",
+      "conference": "https://neurips.cc/virtual/2026/oral/155632",
+      "pdf": "https://arxiv.org/pdf/2605.06898#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "harness runtime Input Output",
+      "content": {
+        "zh-CN": {
+          "heading": "虚线运行环境里的三种控制循环",
+          "analysis": "三栏依次对照 ReAct、RLM 与 SPE。蓝框表示框架代码，黄框表示模型给出的指令或代码，回环从跨框往返变为框内自循环，灰虚线均围住运行环境。",
+          "draw": "让三种智能体架构从同高输入向下流到输出。前两栏分置框架逻辑与模型指令或程序，回边返回蓝框；第三栏将职责放进单个黄色程序框，沿右侧画自环。",
+          "revise": "加深虚线下方的运行环境标签，将三列输出框拉到同一水平线。保留中栏与左栏黄色框标题的区别，确保第三栏回边仍在外部运行环境内闭合。"
+        }
+      }
+    },
+    {
+      "id": "9d77ae26a2dc",
+      "title": "Automatically Learning Hybrid Digital Twins of Dynamical Systems",
+      "authors": "Samuel Holt and Tennison Liu and Mihaela van der Schaar",
+      "rank": "Spotlight",
+      "sha256": "6bcdd5e63cf8bab9d10af3cc92245f0cf277b414c1bfbc25d10ae4a861b94854",
+      "sourcePdfSha256": "d9636b58c6df905a4b24976a5903b35f4eb45128fcbf5db8efd7cbb1d2ee9c5a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.23691",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/9d77ae26a2dc.png",
+      "paper": "https://arxiv.org/abs/2410.23691",
+      "conference": "https://neurips.cc/virtual/2024/poster/95103",
+      "pdf": "https://arxiv.org/pdf/2410.23691#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Modeling Context Evaluation",
+      "content": {
+        "zh-CN": {
+          "heading": "数字孪生双智能体演化回路",
+          "analysis": "上排建模智能体读取上一代反馈、优选模型和建模背景，右侧依次优化和评估，下排反向箭头把更新后的模型池送往评估智能体生成反馈。",
+          "draw": "用顺时针回路说明数字孪生迭代，绿色标两位智能体，蓝框装优选模型池，浅黄框装背景，右边上下分列参数优化和验证损失，公式注明代次。",
+          "revise": "放宽右侧优化框的公式区域，统一上下模型池的上下标字号，让更新箭头上的说明与下方公式分离，复核训练集和验证集分属优化与评估。"
+        }
+      }
+    },
+    {
+      "id": "208e553a01e8",
+      "title": "AutoToM: Scaling Model-based Mental Inference via Automated Agent Modeling",
+      "authors": "Zhining Zhang, Chuanyang Jin, Mung Yao Jia, Shunchi Zhang, Tianmin Shu",
+      "rank": "Spotlight",
+      "sha256": "2a40b51358c1b0a7e8e29d22ed17afb5dcbc21c7afd4a07d046e2f2d682850dc",
+      "sourcePdfSha256": "28a5e9477604b89ddf6179cd5f6468f5cfe2109c3d16ad9a1702e8e9f6fbd88c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.15676",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/208e553a01e8.png",
+      "paper": "https://arxiv.org/abs/2502.15676",
+      "conference": "https://neurips.cc/virtual/2025/poster/116018",
+      "pdf": "https://arxiv.org/pdf/2502.15676#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Agent Models Bayesian Inference Adjusted",
+      "content": {
+        "zh-CN": {
+          "heading": "双时刻心智图与贝叶斯调整环",
+          "analysis": "问题和信息提取占左列，中列把淡灰初始图与彩色调整图叠排，新增目标节点指向动作。右列抽取假设并推断，底部虚线将效用反馈给模型调整。",
+          "draw": "把故事中的观测和动作映到两层时间图。中间上下对照调整前后的状态、观察、信念、动作依赖，右侧展开假设采样与后验，底部设置返修和输出两条路径。",
+          "revise": "提高灰色初始图的文字反差并与下图按变量对齐。把两条蓝色采样虚线分别引到对应假设框，检查新增目标节点仅连向两行的动作变量。"
+        }
+      }
+    },
+    {
+      "id": "05eb6be525a2",
+      "title": "MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering",
+      "authors": "Jun Shern Chan, Neil Chowdhury, Oliver Jaffe, James Aung, Dane Sherburn, Evan Mays, Giulio Starace, Kevin Liu, Leon Maksin, Tejal Patwardhan, Lilian Weng, Aleksander Mądry",
+      "rank": "Oral",
+      "sha256": "530757918a3b1a45aad7aec94db87cc7a0c46cc50cda7df887b53ea6e643c7f3",
+      "sourcePdfSha256": "1dab9a33edeab25ea359c4d6857d03512ccd47ed5782631031cfe8dcbebe7988",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.07095",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/05eb6be525a2.png",
+      "paper": "https://arxiv.org/abs/2410.07095",
+      "conference": "https://iclr.cc/virtual/2025/poster/30860",
+      "pdf": "https://arxiv.org/pdf/2410.07095#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "离线竞赛卡片与提交评分回路",
+          "analysis": "绿区用层叠卡片列出题目、数据文件和排行榜，右侧紫色区表现智能体内部工作。两个黑色编号串联任务发放与文件回传，左下以分数和奖牌收尾。",
+          "draw": "把离线竞赛环境画成绿色卡片堆，前卡展示说明、文件清单和榜单。右列虚框内安排训练、测试和提交，粗箭头送回本地评分器，同时引入竞赛信息。",
+          "revise": "缩小两枚黑色圆形序号以突出箭头方向，拉开数据文件名之间的间距。核对回传文件只接评分器，将最终奖牌与榜单里的示例奖牌分区显示。"
+        }
+      }
+    }
+  ]
+}

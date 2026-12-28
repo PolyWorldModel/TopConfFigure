@@ -1,0 +1,264 @@
+{
+  "purpose": "metrics",
+  "page": 9,
+  "pages": 15,
+  "next": "data/agent/metrics/10.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "3634f34625cd",
+      "title": "RegMix: Data Mixture as Regression for Language Model Pre-training",
+      "authors": "Qian Liu, Xiaosen Zheng, Niklas Muennighoff, Guangtao Zeng, Longxu Dou, Tianyu Pang, Jing Jiang, Min Lin",
+      "rank": "Spotlight",
+      "sha256": "f4470a2f1a26ccc311208970d27413a5f6760b9dd74d181da61ed156c7725199",
+      "sourcePdfSha256": "a492660731597c8eac0d2d8b59cc6b3a3fd317db024b16385eb28e888e42a3a4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.01492",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/3634f34625cd.png",
+      "paper": "https://arxiv.org/abs/2407.01492",
+      "conference": "https://iclr.cc/virtual/2025/poster/30960",
+      "pdf": "https://arxiv.org/pdf/2407.01492#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "RegMix Human Winogrande",
+      "content": {
+        "zh-CN": {
+          "heading": "十二项任务的预训练规模曲线",
+          "analysis": "三行四列小图共用四档训练词元量，紫方点和橙圆点区分回归配比与人工配比。各任务纵轴独立，便于查看双线接近、发生交叉或差距扩大的位置。",
+          "draw": "为十二项任务各绘一幅双折线图，按四档训练词元量对齐横轴。固定两种数据配比方法的颜色和标记，行首注明百分比性能，标题逐一写任务名。",
+          "revise": "合并重复图例并移至阵列外，给两端测点留横向余量。检查社交问答图的橙点完整露出，科学问答图的近重合与其他任务中的交叉保持原数据次序。"
+        }
+      }
+    },
+    {
+      "id": "ed821d4c4e3c",
+      "title": "Attention Alignment Between Humans and Vision-Language Models",
+      "authors": "Isaac R. Christian, Udith Haputhanthrige, Hanna Hornfeld, Declan Campbell, Samuel Nastase, Taylor Webb, Michael Graziano",
+      "rank": "Poster",
+      "sha256": "0a3db3fe0bfb7dba232d08813738a7912410f07c2a591e94fa159d6b11395cb6",
+      "sourcePdfSha256": "e25457fcbf6da8ac6dd73fb48781ad816e65dc91b03ea4ab40636e91bdc42c47",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.17410",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/ed821d4c4e3c.png",
+      "paper": "https://arxiv.org/abs/2606.17410",
+      "conference": "https://neurips.cc/virtual/2026/poster/155371",
+      "pdf": "https://arxiv.org/pdf/2606.17410#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双任务上限与跨任务相关性",
+          "analysis": "前两幅并列比较描述和社交任务，用同色柱追踪四种模型，虚线标出人类上限。第三幅换为跨任务相关系数，额外的深灰柱给出人类参照。",
+          "draw": "横排三幅带误差线的柱图，前两幅共用人类上限百分比刻度并对齐百分之百虚线。末幅改用相关系数刻度，沿用四种模型顺序，在末尾补入灰色人类柱。",
+          "revise": "增加第二、三幅间距，给相关系数轴标题留独立空间。将上限文字放到虚线上方，统一斜排模型名的角度，勿把前两图的百分比基准延伸到第三图。"
+        }
+      }
+    },
+    {
+      "id": "e6a1828895e7",
+      "title": "Reinforcement Learning for Out-of-Distribution Reasoning in LLMs: An Empirical Study on Diagnosis-Related Group Coding",
+      "authors": "Hanyin Wang, Zhenbang Wu, Gururaj Kolar, Hariprasad Korsapati, Brian Bartlett, Bryan Hull, Jimeng Sun",
+      "rank": "Spotlight",
+      "sha256": "b3da24d7b53479e5ba959c27ba1a0ddeffd10c3ac829fb6198ca028a36eab358",
+      "sourcePdfSha256": "2ff52ca6fa11f4d09c244489c5b4457da75776b403a3165cacce8c8be390ab04",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.21908",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/e6a1828895e7.png",
+      "paper": "https://arxiv.org/abs/2505.21908",
+      "conference": "https://neurips.cc/virtual/2025/poster/120291",
+      "pdf": "https://arxiv.org/pdf/2505.21908#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "GRPO Classification Model DRG-Sapphire (ours)",
+      "content": {
+        "zh-CN": {
+          "heading": "编码准确率排序与样本规模曲线",
+          "analysis": "左图按准确率从低到高排七根柱，柱色区分模型，斜纹另标模型类型。右图把监督微调样本量写成二的幂，用绿橙两线比较训练方式，竖虚线标出数据配比。",
+          "draw": "在左栏画带柱顶数值的排序柱图，分别列出模型色卡与类型纹样图例。右栏以对数样本量为横轴，用带圆点的两条折线展示微调和强化学习准确率，在指定占比处放竖虚线。",
+          "revise": "给左图最矮的柱留出清晰描边，将两组图例分开对齐。右图配比虚线置于圆点下层，保留两条曲线各自的末端样本位置，勿强行吸附到最近的幂次刻度。"
+        }
+      }
+    },
+    {
+      "id": "cc938f9b5a48",
+      "title": "Right Question is Already Half the Answer: Fully Unsupervised LLM Reasoning Incentivization",
+      "authors": "Qingyang Zhang, Haitao Wu, Changqing Zhang, Peilin Zhao, Yatao Bian",
+      "rank": "Spotlight",
+      "sha256": "216dd8dbe63644406016550f6607f36fd673438f6f4cddf8716de668f9dbc88b",
+      "sourcePdfSha256": "bc2e4abbc62ef8d30d9ad51c6bb6c9c075083b383cd435225c01c011960dfd7a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.05812",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/cc938f9b5a48.png",
+      "paper": "https://arxiv.org/abs/2504.05812",
+      "conference": "https://neurips.cc/virtual/2025/poster/116408",
+      "pdf": "https://arxiv.org/pdf/2504.05812#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "七组准确率双柱与增益标注",
+          "analysis": "七个基准名称斜排在横轴下，每组蓝色基线柱与橙色方法柱紧邻。带加号的差值悬在各组上方，既能比较绝对准确率，也能逐组读取提升幅度。",
+          "draw": "按原顺序排七组并列柱，共用从零开始的准确率轴。左蓝右橙表示基础模型和优化方法，在各组较高柱顶上方居中放带正号的增量，右上角留双色图例。",
+          "revise": "扩展上边距以完整容纳第一组增量，适当错开相邻长名称的文字边界。让所有差值与对应柱组中心对齐，保留原有小数位，避免把差值当成柱顶准确率。"
+        }
+      }
+    },
+    {
+      "id": "873a67887c6e",
+      "title": "Robust Graph Condensation via Classification Complexity Mitigation",
+      "authors": "Jiayi Luo, Qingyun Sun, Beining Yang, Haonan Yuan, Xingcheng Fu, Yanbiao Ma, Jianxin Li, Philip S. Yu",
+      "rank": "Spotlight",
+      "sha256": "afdd8c8008465c0c86c693cebb93c72ae408ce77e9e65c866fe0c67b53efb2b4",
+      "sourcePdfSha256": "75c941cab8e2d0ba8c00d0605792517edb95277c43a3c44fa737ac481795ea21",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.26451",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/873a67887c6e.png",
+      "paper": "https://arxiv.org/abs/2510.26451",
+      "conference": "https://neurips.cc/virtual/2025/poster/115436",
+      "pdf": "https://arxiv.org/pdf/2510.26451#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "GCond Original Graph Condensed Graph",
+      "content": {
+        "zh-CN": {
+          "heading": "扰动曲线与图压缩复杂度三联柱",
+          "analysis": "左侧三条虚线比较扰动率变化时的准确率，中间带误差线的柱图对照四种配置。右侧三幅小图共享星纹、点纹和空心圆纹，分别读取量纲不同的复杂度指标。",
+          "draw": "从左到右排扰动响应折线、四种骨干配置的准确率柱图和三幅复杂度小图。用不同标记区分左侧三条虚线，右侧按原图、压缩图及带星号条件排列纹理柱，各自标出实测值。",
+          "revise": "把折线图例移出下降曲线经过的区域，增大中图配置名与括号标记的行距。右侧三图统一纹理密度，保留独立纵轴及图例中的星号限定，避免混淆两种压缩图。"
+        }
+      }
+    },
+    {
+      "id": "a2d8100f670a",
+      "title": "Is attention required for ICL? Exploring the Relationship Between Model Architecture and In-Context Learning Ability",
+      "authors": "Ivan Lee, Nan Jiang, Taylor Berg-Kirkpatrick",
+      "rank": "Poster",
+      "sha256": "26bd114f6caf1833a2bdfdf7ffedeb9e6c9c98edb29c032ba883b82f77f2d71c",
+      "sourcePdfSha256": "248d407eff672375cb85fd9b21677d5b5ca1449d707335069cbdc3838c6b8f7d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.08049",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/a2d8100f670a.png",
+      "paper": "https://arxiv.org/abs/2310.08049",
+      "conference": "https://iclr.cc/virtual/2024/poster/18661",
+      "pdf": "https://arxiv.org/pdf/2310.08049#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "九宫格对照上下文外推表现",
+          "analysis": "三行分别展示联想回忆、线性回归和多类分类，每行从左向右提升任务难度。不同架构以色形和线型编码，黑竖虚线标出训练所见的查询位置上界。",
+          "draw": "按任务和难度组成三乘三折线矩阵，横轴以二的幂表示查询位置，上下两行画准确率，中行画均方误差。每行上方列架构图例，在所有面板相同查询位置竖画训练边界。",
+          "revise": "给长图例两端加留白，强化同色架构间的点形与虚实差异。对齐各图训练边界所在刻度，保留回归各列原有误差上限和越界线段方向，勿把截出坐标范围的线补成平台。"
+        }
+      }
+    },
+    {
+      "id": "fb9fa0087ecc",
+      "title": "GuidedSampling: Steering LLMs Towards Diverse Candidate Solutions at Inference-Time",
+      "authors": "Divij Handa, Mihir Parmar, Aswin RRV, Md Nayem Uddin, Hamid Palangi, Chitta Baral",
+      "rank": "Poster",
+      "sha256": "4f2e361ec07bbcdb8d7712ac3559de7546778fa14ae9e4819bd2784200289ab4",
+      "sourcePdfSha256": "d3e4d2b5966ae88edc1ab949806122a29e46c5ad81e51d8a79677a081478774d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.03777",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/fb9fa0087ecc.png",
+      "paper": "https://arxiv.org/abs/2510.03777",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009336",
+      "pdf": "https://arxiv.org/pdf/2510.03777#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "MATH Diamond HumanEval",
+      "content": {
+        "zh-CN": {
+          "heading": "四项测试的采样增益横条",
+          "analysis": "四行横条先用蓝段表示重复采样得分，橙段接续到引导采样结果。条尾粗体带加号的标注独立展示增幅，可分开读取起点和终点。",
+          "draw": "按测试集逐行画从零起始的蓝色基线条，直接在右端续接橙色增量。横轴以百分数表示通过率，增幅标签贴近总条长末端，图例利用最短一行右侧的空白。",
+          "revise": "扩大右边距以容纳最长两条的加号标签。把换行的测试集名称垂直居中，弱化穿过色块的网格，核对橙段长度对应增量、蓝橙总长对应最终得分。"
+        }
+      }
+    },
+    {
+      "id": "32c7ff422d48",
+      "title": "DsDm: Model-Aware Dataset Selection with Datamodels",
+      "authors": "Logan Engstrom, Axel Feldmann, Aleksander Madry",
+      "rank": "Spotlight",
+      "sha256": "5806870c1c169e976a506d23df98c1a49bce7434be08281c64e4cda5a3cdbca4",
+      "sourcePdfSha256": "5025dbc19cc5298ae09e4a9841216aecfc7f3941ab6c2871a8df3ec74eb43827",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/32c7ff422d48.png",
+      "paper": "https://proceedings.mlr.press/v235/engstrom24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34510",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "SQuAD CS-Algorithms DsDm",
+      "content": {
+        "zh-CN": {
+          "heading": "数据筛选比例与双预算基线",
+          "analysis": "四项任务共用数据选择比例横轴，纵轴各自标出对数概率。三组带点曲线与红色实线、虚线同框，方便按任务比较筛选方案及两档随机训练预算。",
+          "draw": "按两行两列排任务，统一横轴比例与方法配色，给折线圆点描白边。用红实线配半透明带表示常规随机参照，另以红虚线标出高算力参照，右侧放共享图例。",
+          "revise": "给接近零比例的密集点增设局部放大窗，尤其留意右下图三组起点的重叠。分别保留每个任务的负值刻度和两档红线的原始相对位置。"
+        }
+      }
+    }
+  ]
+}

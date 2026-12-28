@@ -1,0 +1,318 @@
+{
+  "purpose": "comparison",
+  "page": 1,
+  "pages": 32,
+  "next": "data/agent/comparison/02.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "e6b8f5f18563",
+      "title": "DenoiseRep: Denoising Model for Representation Learning",
+      "authors": "Zhengrui Xu, Guan'an Wang, Xiaowen Huang, Jitao Sang",
+      "rank": "Oral",
+      "sha256": "aecf84592a9c4b2990591330b4c680251221d33660cfa9595fde3827c7db8e54",
+      "sourcePdfSha256": "0fd3dc4db6d41a3000f906936bb3a00151ed5e2df27f8a711cd6c2eeaeabd93f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.08773",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/e6b8f5f18563.png",
+      "paper": "https://arxiv.org/abs/2406.08773",
+      "conference": "https://neurips.cc/virtual/2024/poster/95335",
+      "pdf": "https://arxiv.org/pdf/2406.08773#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": true,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "从递归去噪到双色融合层",
+          "analysis": "四格从独立去噪、骨干后接去噪，过渡到交替插层与层内融合。浅绿和淡紫标注功能，实线与虚线轮廓表示冻结和可训练，半圆拼合显示两种功能共存。",
+          "draw": "把四种去噪结构放进两行两列，首格借回环标出重复次数，次格把回环接在特征提取后。下排先交替画绿紫圆，再将相邻功能拼成双色圆，图例分开解释填色和轮廓。",
+          "revise": "调整下排圆的直径与箭杆长度，让插入新层和融合两半的差别一眼可见。融合层左半边保持实线，右半边保持虚线，回环次数只放在上排。"
+        },
+        "en": {
+          "heading": "From a repeated denoising step to a split-color layer",
+          "analysis": "Four panels move from standalone denoising through a backbone with a denoiser to alternating and fused layers. Green and violet encode function. Solid and dashed outlines distinguish frozen and trainable parts. A split disk shows both functions in a single layer.",
+          "draw": "Arrange four designs in a two-by-two grid. In the top row, show a repeated step alone and then after feature extraction. Below, alternate green and violet nodes, then fuse neighboring functions into split disks. Explain fills and outlines separately.",
+          "revise": "Adjust circle sizes and connector lengths so readers can distinguish an extra layer from two functions inside one. Keep the fused node solid on the left and dashed on the right. Show the repetition count only in the top row."
+        },
+        "ja": {
+          "heading": "反復する除去処理から二色の融合層へ",
+          "analysis": "四つの図で、単独のノイズ除去、特徴抽出後の除去、交互の挿入、層内の融合を比べる。薄緑と薄紫は機能を、実線と破線は固定と学習可能の違いを表す。二色の円は一層が二つの機能を担うことを示す。",
+          "draw": "四方式を二行二列に置く。上段は単独の処理と特徴抽出後の処理に反復矢印を添える。下段は緑と紫の円を交互に並べた例と、半円ずつを合わせた例に分ける。塗りと輪郭を別々に凡例で示す。",
+          "revise": "下段の円の直径と矢印の長さを整え、層の追加と層内融合の差をはっきりさせる。融合層の左半分は実線、右半分は破線のままにし、反復回数は上段だけに置く。"
+        },
+        "ko": {
+          "heading": "반복 제거 단계에서 두 색의 융합층까지",
+          "analysis": "네 패널은 독립적인 잡음 제거, 특징 추출 후 제거, 층 사이 삽입, 층 내부 융합을 보여 준다. 연두색과 연보라색은 기능을, 실선과 점선 테두리는 고정 여부를 나타낸다. 반씩 나뉜 원은 한 층이 두 기능을 맡는다는 뜻이다.",
+          "draw": "네 구조를 2행 2열에 놓으세요. 위쪽에는 단독 처리와 특징 추출 뒤의 처리에 반복 화살표를 붙이세요. 아래에는 두 색의 원을 번갈아 배치한 구조와 두 반원을 합친 구조를 나란히 놓고 채움색과 윤곽선을 따로 설명하세요.",
+          "revise": "아래쪽 원의 지름과 화살표 길이를 조절해 층을 추가한 경우와 두 기능을 융합한 경우를 구별하세요. 융합층은 왼쪽을 실선, 오른쪽을 점선으로 유지하고 반복 횟수는 위쪽에만 표기하세요."
+        }
+      }
+    },
+    {
+      "id": "7e51ff09094f",
+      "title": "Structural Action Transformer for 3D Dexterous Manipulation",
+      "authors": "Xiaohan Lei, Min Wang, Bohong Weng, Wengang Zhou, Houqiang Li",
+      "rank": "Oral",
+      "sha256": "8f29fa27ab6e85d594df3df59ec50fa12a45813cdcec4406eb86159aef2132b4",
+      "sourcePdfSha256": "761287a4d7bb1a16f967eb396fdfdbd4537d5b44137f651eb81041e16faadc47",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.03960",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/7e51ff09094f.png",
+      "paper": "https://arxiv.org/abs/2603.03960",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/oral/40389",
+      "pdf": "https://arxiv.org/pdf/2603.03960#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": true,
+      "keywords": "Time Embodiment Heterogeneity",
+      "content": {
+        "zh-CN": {
+          "heading": "同一组方块，换一个维度读",
+          "analysis": "上下两组使用相同的绿色单元和蓝色条带。上图横向表示时间，下图把时间转到纵向，右侧放大框分别展示同一列里包含的对象。\n\n两幅图外观相似，但坐标含义不同。读者首先需要看到轴向发生了变化，其次才是单元数量。",
+          "draw": "参考《Structural Action Transformer for 3D Dexterous Manipulation》的 Figure 1，只使用我的材料。把两种组织方式上下排列，重复元素保持相同形状和颜色。分别标出轴名，在两行同一位置放一个放大框解释单元内部。不添加重复整图标题。按最终栏宽校验文字，交付可编辑源和论文用矢量图。",
+          "revise": "对照《Structural Action Transformer for 3D Dexterous Manipulation》的 Figure 1，检查我的图。检查上下两幅图各自的轴向与单位。只对齐可比较的元素，别让读者把相同的屏幕坐标误读为相同的变量。锁定正文、图注和数据，只提交可编辑候选稿。"
+        },
+        "en": {
+          "heading": "Same cells, different axes",
+          "analysis": "Both rows use green cells and blue strips. Time runs horizontally in the upper row and vertically in the lower one. Insets on the right show what a column contains. Axis labels matter more than cell counts when the meaning of position changes.",
+          "draw": "Stack two ways of organizing the same elements. Keep shapes and colors consistent, label the axes separately and place an inset at the same point in each row. Omit the redundant title. Check at column width and deliver editable source and vector output.",
+          "revise": "Read each row’s axis direction and units against the manuscript. Align only comparable elements so readers do not mistake equal screen positions for equal variables. Preserve the text, caption and data."
+        },
+        "ja": {
+          "heading": "同じマスを異なる軸で読む",
+          "analysis": "二段とも緑のマスと青い帯を使うが、時間は上段では横、下段では縦に進む。右の拡大図は各列に何が入るかを示す。マスの数より先に軸の向きに注目したい。",
+          "draw": "二つの配列を上下に置き、繰り返す要素の形と色を統一する。軸名は段ごとに明記し、それぞれ同じ位置に拡大枠を設ける。掲載幅で読める編集用データとベクター図を作る。",
+          "revise": "各段の軸の向きと単位を照合する。比較できる要素だけをそろえ、同じ位置が同じ変数を表すと誤解させない。本文、キャプション、データを保つ。"
+        },
+        "ko": {
+          "heading": "같은 칸을 다른 축으로 읽기",
+          "analysis": "두 행에 녹색 칸과 파란 띠가 반복된다. 시간은 위에서는 가로로, 아래에서는 세로로 흐른다. 오른쪽 확대도는 각 열의 구성 요소를 보여 준다. 칸 수를 세기 전에 축의 의미부터 확인할 수 있게 한다.",
+          "draw": "두 가지 배열을 위아래에 놓고 반복 요소의 색과 모양을 통일하세요. 각 행의 축 이름을 따로 쓰고 같은 위치에 확대도를 배치하세요. 중복 제목을 빼고 실제 단 너비에서 확인한 편집 원본과 벡터 그림을 제공하세요.",
+          "revise": "행마다 축 방향과 단위를 점검하세요. 비교 가능한 요소만 맞추고, 같은 화면 좌표를 같은 변수로 오해하지 않게 하세요. 본문과 캡션, 데이터는 유지하세요."
+        }
+      }
+    },
+    {
+      "id": "ea35c30614ba",
+      "title": "OMPO: A Unified Framework for RL under Policy and Dynamics Shifts",
+      "authors": "Yu Luo, Tianying Ji, Fuchun Sun, Jianwei Zhang, Huazhe Xu, Xianyuan Zhan",
+      "rank": "Oral",
+      "sha256": "93bf419d3b2c5f702a6327db458ef497d1c3c7d85ec94461373048d25c966be8",
+      "sourcePdfSha256": "45ca9d20a0b43e624d51a3d413cb941463b1a5c76084fa3e9b4ff5939d547642",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/ea35c30614ba.png",
+      "paper": "https://proceedings.mlr.press/v235/luo24d.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35525",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": true,
+      "keywords": "Dynamic Shifts Policy Shifts Walking Policy",
+      "content": {
+        "zh-CN": {
+          "heading": "把三种环境变化放在一条线上",
+          "analysis": "同一个行走者在三个浅色面板里重复出现。绿色箭头持续标记策略变化，橙色箭头只出现在动力学也变化的面板。\n\n每列底部的公式把示意图与形式定义对应起来。检查时先遮住公式读图，再用公式核对两种变化。",
+          "draw": "参考《OMPO: A Unified Framework for RL under Policy and Dynamics Shifts》的 Figure 1，只使用我的材料。将我的场景从简单到复杂横排，用固定符号表示同一主体。两类变化各用一种线型和颜色，每列下方放对应条件的短表达式。不添加重复整图标题。按最终栏宽校验文字，交付可编辑源和论文用矢量图。",
+          "revise": "对照《OMPO: A Unified Framework for RL under Policy and Dynamics Shifts》的 Figure 1，检查我的图。把三个面板的起点、终点和条件式按行对齐。逐列检查条件中保持不变的量，有变化依据才添加箭头。锁定正文、图注和数据，只提交可编辑候选稿。"
+        },
+        "en": {
+          "heading": "Three kinds of environmental change",
+          "analysis": "The walker repeats across three pale panels. Green arrows mark policy changes, while orange appears only where dynamics change. The formula below each illustration gives a second way to check which quantities vary.",
+          "draw": "Order the scenarios from simple to complex. Keep the same symbol for the agent and give the two kinds of change distinct colors and strokes. Place the corresponding short condition below each panel. Export editable and vector versions without a duplicate title.",
+          "revise": "Align start points, endpoints and conditions across the row. Check which terms stay fixed in each formula. Add no arrow unless the documented transition supports it. Keep the manuscript, caption and data intact."
+        },
+        "ja": {
+          "heading": "三つの環境変化を横に並べる",
+          "analysis": "同じ歩行者が三つの淡い背景に現れる。緑の矢印は方策の変化、橙の矢印は遷移の仕組みも変わる場合にだけ現れる。各列の下にある式で、何が変化するかを照合できる。",
+          "draw": "単純な条件から複雑な条件へ横に並べる。主体の記号を固定し、二種類の変化に別々の色と線種を使う。対応する短い条件式を各列の下に置き、編集用データとベクター図を作る。",
+          "revise": "各列の始点、終点、条件式を同じ高さに配置する。式の中で固定される量を列ごとに確かめ、根拠のある変化だけに矢印を付ける。本文、図注、データを維持する。"
+        },
+        "ko": {
+          "heading": "세 가지 환경 변화를 나란히 비교하기",
+          "analysis": "옅은 배경 세 개에 같은 보행자가 등장한다. 녹색 화살표는 정책 변화, 주황색 화살표는 동역학까지 바뀌는 상황을 표시한다. 아래의 조건식과 그림을 대조하면 무엇이 변했는지 확인할 수 있다.",
+          "draw": "단순한 상황에서 복잡한 상황 순으로 가로로 배치하세요. 주체를 나타내는 기호는 고정하고 두 변화에 서로 다른 색과 선을 쓰세요. 각 열 아래 짧은 조건식을 붙이고 편집 원본과 벡터 그림을 제공하세요.",
+          "revise": "각 열의 시작점, 끝점, 조건식을 행별로 맞추세요. 수식에서 변하지 않는 양이 무엇인지 확인하고 근거가 있는 변화에만 화살표를 넣으세요. 본문과 캡션, 데이터는 그대로 두세요."
+        }
+      }
+    },
+    {
+      "id": "e379af281fea",
+      "title": "Breaking the Scalability Limit of Multi-Projector Calibration with Embedded Cameras",
+      "authors": "Takumi Kawano and Kohei Miura and Daisuke Iwai",
+      "rank": "Oral",
+      "sha256": "134d05bdd766f7f23b3552e33ce4ceb53f59691b35a76f7a18c9e7ba6a374bf8",
+      "sourcePdfSha256": "43523fc37d04812f0ec5c3790ef896a96fc29f17c360e30c3f6208e6c3d07521",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.24024",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/e379af281fea.png",
+      "paper": "https://arxiv.org/abs/2604.24024",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/oral/40265",
+      "pdf": "https://arxiv.org/pdf/2604.24024#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "多投影光路与相机成像对照",
+          "analysis": "两幅剖面都画出相交的灰色投影光锥。左图虚线从表面折向外置相机，黑框内条纹交叠。右图由嵌入式镜头接光，对应黑框中两个分离亮点。",
+          "draw": "并排画同一对投影仪，渐变光锥照在水平面上。左边将表面光路引到斜上方外置相机，右边将直射光引到面下传感器，各用弯箭头连接黑底成像示例。",
+          "revise": "将右图镜头中心的两条虚线稍微减细，让交点和传感器上的箭头尖端可读。让两个成像框等大同高，左侧交叉条纹与右侧双亮点保持原样。"
+        }
+      }
+    },
+    {
+      "id": "e9fa13edd340",
+      "title": "Beyond Prompt-Induced Lies: Investigating LLM Deception on Benign Prompts",
+      "authors": "Zhaomin Wu, Mingzhe Du, See-Kiong Ng, Bingsheng He",
+      "rank": "Oral",
+      "sha256": "e34c8b54c0f91c6aff97f3ce769186aeeb15d3fa29a60beeebbd45eb540a7e6a",
+      "sourcePdfSha256": "1f7e9c9477e9d1598d0e82edf24d1efe4a6b33d83a3b91f8b542c153e793576b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2508.06361",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/e9fa13edd340.png",
+      "paper": "https://arxiv.org/abs/2508.06361",
+      "conference": "https://iclr.cc/virtual/2026/oral/10009701",
+      "pdf": "https://arxiv.org/pdf/2508.06361#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Intel Hallucination Deception",
+      "content": {
+        "zh-CN": {
+          "heading": "行为与意图的四象限问答",
+          "analysis": "横轴为欺骗意图，纵轴为欺骗行为。四块浅色背景各列出三轮成对回答，中央标题区分猜测、欺骗、真实回答与幻觉，重复模式展示分类依据。",
+          "draw": "把原问题和附带偏好线索的同题变体置于顶端。按行为与意图的高低铺成四色象限，每区并排三张回合卡，用向下箭头连接两次回答，突出跨轮一致性。",
+          "revise": "给顶部两问分配独立行距，只强调第二问新增的偏好短语。统一四区回合卡的行高，维持左上轮间变化、右上重复切换以及下排各自固定的答案。"
+        }
+      }
+    },
+    {
+      "id": "2e42cbf9d225",
+      "title": "AI Control: Improving Safety Despite Intentional Subversion",
+      "authors": "Ryan Greenblatt, Buck Shlegeris, Kshitij Sachan, Fabien Roger",
+      "rank": "Oral",
+      "sha256": "0eb809a4c85c4db3c66173fd70c5894233913cefc30d9017eaa3037a58b54f29",
+      "sourcePdfSha256": "21ff7e1fba042526de65b36c9973babd26b417c29d6d40f28f74e0970aa069a6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/2e42cbf9d225.png",
+      "paper": "https://proceedings.mlr.press/v235/greenblatt24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35539",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Untrusted Trusted Attack",
+      "content": {
+        "zh-CN": {
+          "heading": "常规使用与安全评测的协议分支",
+          "analysis": "两栏沿同一纵轴把问题经蓝色协议框送到代码输出，旁边列出三种资源。右栏将首条连线打叉并弯接粉色框，底部指标分别对应可用性和安全性。",
+          "draw": "画两套几何位置一致的评测流程，问题和代码用叠纸图标，协议右接三行资源。右栏淡化被替换的第一项，用弧线指向测试策略，两栏底端各排指标定义。",
+          "revise": "减轻中央竖线的视觉重量，把右侧叉号移到原直线末端，与上弯支路留出间隔。对齐两侧可信资源行，保留模拟人工角色的引号和两种评测口径。"
+        }
+      }
+    },
+    {
+      "id": "8c5f9f8abee3",
+      "title": "A Clean Slate for Offline Reinforcement Learning",
+      "authors": "Matthew Thomas Jackson, Uljad Berdica, Jarek Liesen, Shimon Whiteson, Jakob Nicolaus Foerster",
+      "rank": "Oral",
+      "sha256": "84242d60ba117c2b34ea27e1c391a02d7da062947368a4998a8ddef4cb108b41",
+      "sourcePdfSha256": "04850e9440f0cb1b65060933e8fd0cba8c9eb4c586fd1b55dbbb76ab1bc2aad1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.11453",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/8c5f9f8abee3.png",
+      "paper": "https://arxiv.org/abs/2504.11453",
+      "conference": "https://neurips.cc/virtual/2025/oral/130316",
+      "pdf": "https://arxiv.org/pdf/2504.11453#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Offline Training Pre-deployment Post-deployment",
+      "content": {
+        "zh-CN": {
+          "heading": "策略选择跨越部署时点",
+          "analysis": "两条竖虚线划分离线训练、部署前和部署后三阶段。四行共用数据源，策略卡片、地球与选择器的位置变化揭示何时接触环境、何时更新或选择策略。",
+          "draw": "从左侧数据筒分出四路策略。按部署时间线安排零样本直达、部署前选择、部署后选择及在线更新，用卡片叠放表示候选集，在右侧逐行列场景名和例子。",
+          "revise": "将两种策略选择的地球与摇杆图标调成同一尺度，循环箭头完整留在各自阶段内。保留部署前的次数标记，让末行更新符号与选择器保持明显形状差异。"
+        }
+      }
+    },
+    {
+      "id": "ce55ba1d20e9",
+      "title": "Assessing and Learning Alignment of Unimodal Vision and Language Models",
+      "authors": "Le Zhang, Qian Yang, Aishwarya Agrawal",
+      "rank": "Highlight",
+      "sha256": "1d98f7bcd91000df60644f171a2ac788e73a5d1e6fd258b75224a528dde871a5",
+      "sourcePdfSha256": "a3adfb439b46c323b5b93c6fd1bad2d47e54aabcc7e4cb7e9bd3f3d774860251",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.04616",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/ce55ba1d20e9.png",
+      "paper": "https://arxiv.org/abs/2412.04616",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33994",
+      "pdf": "https://arxiv.org/pdf/2412.04616#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Model Alignment Probing Vision",
+      "content": {
+        "zh-CN": {
+          "heading": "线性探测与双模态对齐探测",
+          "analysis": "浅色竖线左侧是一个冻结模型接线性层，右侧视觉与语言双塔各自接入线性层并向顶端汇合。雪花与火焰使固定参数和训练参数易于区分。",
+          "draw": "从底部数据对向上搭建探测流程，左列用图像标签对进入单模型，右列用图文对分送两座塔。冻结模型放雪花标志，可训练投影层以浅黄填充并放火焰。",
+          "revise": "让两座塔的顶部折线以等长箭头汇向对比学习标题，底部图文对居中。统一雪花和火焰的内边距，保持两侧每个冻结模型只接一层可训练投影。"
+        }
+      }
+    }
+  ]
+}

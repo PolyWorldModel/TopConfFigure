@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 13,
+  "pages": 24,
+  "next": "data/agent/geometry/14.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "b427d9bea0dd",
+      "title": "Automating the Selection of Proxy Variables of Unmeasured Confounders",
+      "authors": "Feng Xie, Zhengming Chen, Shanshan Luo, Wang Miao, Ruichu Cai, Zhi Geng",
+      "rank": "Spotlight",
+      "sha256": "4506167a1a6d2c0dedd46a63d590889e837c9234c587e11dc2dd72aacead1a8a",
+      "sourcePdfSha256": "275bc985f1398ba1161dfa7d2cf1a52ab139da41311da19ccf06a7c316ede00a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/b427d9bea0dd.png",
+      "paper": "https://proceedings.mlr.press/v235/xie24b.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33897",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "flu shot influenza hospitalization",
+      "content": {
+        "zh-CN": {
+          "heading": "未测混杂因素与双负对照",
+          "analysis": "灰圆 U 位于上方中央，向两侧的负对照变量及下方的暴露、结局各发出箭头。底部水平箭头单独标出待研究关系，变量下的例子说明每个节点的角色。",
+          "draw": "绘制上下两层因果图，将潜在混杂因素置于顶层灰圆内，横向连接负对照暴露和结局，斜向指向接种和住院变量。底层保留暴露到结局的单向边。",
+          "revise": "把两侧负对照说明拆成等宽短行，拉开底部两个变量的例子。维持从 U 出发的四支箭头及底边方向，避免文字贴近箭尖而误读为代理之间存在连边。"
+        }
+      }
+    },
+    {
+      "id": "3cbc21b56279",
+      "title": "Which Algorithms Can Graph Neural Networks Learn?",
+      "authors": "Solveig Wittig, Antonis Vasileiou, Robert R Nerem, Timo Stoll, Floris Geerts, Yusu Wang, Christopher Morris",
+      "rank": "Oral",
+      "sha256": "83af152ef6a97fa5c9f190fe16aa80ca71a2d7e55a9ec507b30d12153657b811",
+      "sourcePdfSha256": "1bf8b84303ff87a9cb619f2df291bed10cdd80f69eab88319c4ff9a19884919e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/3cbc21b56279.png",
+      "paper": "https://proceedings.mlr.press/v306/wittig26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71194",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "TIDM Dataset(X)",
+      "content": {
+        "zh-CN": {
+          "heading": "伪度量空间覆盖与计算树展开",
+          "analysis": "左侧映射把图对象送入带虚线邻域的空间，蓝色训练点与红色样本同列。中部数据和函数族共同指向拟合函数，右侧以红色根节点演示带权图如何展开成树。",
+          "draw": "将可学习性示意分为抽象空间和具体图例。以虚圈划分样本邻域，引出单点误差式，再用两种颜色标记经验与正则条件；右端按红色顶点展开两层计算树。",
+          "revise": "加深浅灰邻域虚圈和浅色下标，扩大红色样本引线与误差式的间隙。右图让根节点与原顶点同色，按路径复核树上边权，保留展开时重复出现的节点。"
+        }
+      }
+    },
+    {
+      "id": "5b10e9420620",
+      "title": "Near-Optimal Online Learning for Multi-Agent Submodular Coordination: Tight Approximation and Communication Efficiency",
+      "authors": "Qixin Zhang, Zongqi Wan, Yu Yang, Li Shen, Dacheng Tao",
+      "rank": "Spotlight",
+      "sha256": "ce225e3869a37c1932a82d6646fe2d532c0aded22792acadeec1555d9a988a8f",
+      "sourcePdfSha256": "43862aee5634c6401b806f8f78a26b35dca67dec5809a7c6d3f153bcc14f3a56",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.05028",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/5b10e9420620.png",
+      "paper": "https://arxiv.org/abs/2502.05028",
+      "conference": "https://iclr.cc/virtual/2025/poster/28714",
+      "pdf": "https://arxiv.org/pdf/2502.05028#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Mobile Sensor Sensing Zone Point of Interest",
+      "content": {
+        "zh-CN": {
+          "heading": "四传感器的两种通信拓扑",
+          "analysis": "两组传感器悬在同一斜投影平面上，点线限定蓝色感知区，红点表示目标。左组用跨节点黑色弧箭头展示有向通信，右组以蓝色虚线串起无向邻接。",
+          "draw": "在斜视地面复制两组目标和四个半透明感知椭圆，向上用细点线连接各传感器。左组按顺序画完整有向无环图，右组仅用蓝色虚线连接相邻传感器。",
+          "revise": "增大左侧长弧之间的高度差，分开汇向末端传感器的三个箭尖。降低感知区透明色对目标红点的遮挡，检查右侧蓝虚线两端均未添加箭头。"
+        }
+      }
+    },
+    {
+      "id": "e468a371e503",
+      "title": "Best Arm Identification for Stochastic Rising Bandits",
+      "authors": "Marco Mussi, Alessandro Montenegro, Francesco Trovò, Marcello Restelli, Alberto Maria Metelli",
+      "rank": "Spotlight",
+      "sha256": "329b76982b61cfde5ad02123f4a6aa2594b52d4d086f0b2d643a5652ce11416e",
+      "sourcePdfSha256": "847e0df5c304ab4122c232ccae6bdf3809efe99220e2af0119a5379f7caead62",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/e468a371e503.png",
+      "paper": "https://proceedings.mlr.press/v235/mussi24b.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33841",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "上升收益的双估计与界限括号",
+          "analysis": "黑色凹曲线表示随时间增长的收益，蓝色水平虚线与红色斜虚线分别外推至终点。右侧多层花括号沿高度标出两类估计、附加项与总界的关系。",
+          "draw": "画一条逐渐趋平的收益曲线，用竖点线标出两个历史时刻、当前采样数和终点。以双箭头说明估计窗口，将水平和斜向外推线接至不同高度的彩色括号。",
+          "revise": "把历史时刻标记下移并错开窗口说明，拉开右侧四个竖排公式。逐一对齐蓝括号、红括号和最外层总界的顶端，保留附加项仅覆盖顶部差额的含义。"
+        }
+      }
+    },
+    {
+      "id": "8f2fbbfcfc87",
+      "title": "A Call to Lagrangian Action: Learning Population Mechanics from Temporal Snapshots",
+      "authors": "Vincent Guan, Lazar Atanackovic, Kirill Neklyudov",
+      "rank": "Spotlight",
+      "sha256": "ddfc3bcd492b68f045ef97bb0788ac65a19357583d9a675d690aef349d0116ed",
+      "sourcePdfSha256": "55fdcad6ac8c5c391fc950f6bc5290be9fe656a095f7b68f3d7cdb8c65d9c0fc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/8f2fbbfcfc87.png",
+      "paper": "https://proceedings.mlr.press/v306/guan26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64523",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Free Energy Wasserstein Gradient Flow",
+      "content": {
+        "zh-CN": {
+          "heading": "抛物势阱中的耗散与往返运动",
+          "analysis": "两幅抛物线以蓝色点群表示不同时刻的群体分布。左图沿单侧曲线趋向谷底，右图以相反方向的实虚箭头展示两侧往返，轴顶分别标出自由能和势能。",
+          "draw": "画两座尺度相同的二次能量势阱，保留相同的初始蓝色点群。左图沿下降方向摆放连续快照，右图在谷底和对侧加点群，用两条方向相反的弧线表现往返。",
+          "revise": "将右图往返箭头沿曲线法向稍作分离，使箭尖不被蓝点覆盖。提高底部阻尼条件的灰字对比度，逐幅核对自由能、势能符号及对应的阻尼极限。"
+        }
+      }
+    },
+    {
+      "id": "c61d86a1d96b",
+      "title": "Aligning Individual and Collective Objectives in Multi-Agent Cooperation",
+      "authors": "Yang Li, Wenhao Zhang, Jianhong Wang, Shao Zhang, Yali Du, Ying Wen, Wei Pan",
+      "rank": "Poster",
+      "sha256": "2206c73ac8edebc97a799a716db79dd3a9f448d3f2048efe464ac8f21f32aa36",
+      "sourcePdfSha256": "1f804ecbf4a7b795ee7d76e4b6d6790c8b2268ec6ea196706c66c59bf9548082",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.12416",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/c61d86a1d96b.png",
+      "paper": "https://arxiv.org/abs/2402.12416",
+      "conference": "https://neurips.cc/virtual/2024/poster/96810",
+      "pdf": "https://arxiv.org/pdf/2402.12416#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Simul-Co Simul-Ind AgA (ours)",
+      "content": {
+        "zh-CN": {
+          "heading": "双人奖励曲面与策略轨迹",
+          "analysis": "左图将多条更新路径铺在紫到黄色的集体奖励曲面上，用局部窗展示起点附近的绕行。中右两张等高线图保留红蓝两路，分别读出双方奖励。",
+          "draw": "以两名参与者的行动作水平坐标，集体奖励作高度，在曲面上叠加五种方法的路径并放大密集段。另绘两张个人奖励等高线图，共用起点和红蓝路径。",
+          "revise": "收细中图拥挤的黑色等高线并减少重复数值，凸显彩色路径。调整放大窗引线避开曲面坐标文字，保留两个平面图第二行动轴向上递减的方向。"
+        }
+      }
+    },
+    {
+      "id": "43165e15bf2b",
+      "title": "Enforcing Latent Euclidean Geometry in Single-Cell VAEs for Manifold Interpolation",
+      "authors": "Alessandro Palma, Sergei Rybakov, Leon Hetzel, Stephan Günnemann, Fabian J Theis",
+      "rank": "Spotlight",
+      "sha256": "4de3de20ddf50856956c9d24475735298fc6b976b6484076ca12e991aeb2d6f1",
+      "sourcePdfSha256": "5ab3642d1bc4b6cd22b0a05a103a23625c340ed6bca8dc11f4c691678b9dfa5b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/43165e15bf2b.png",
+      "paper": "https://proceedings.mlr.press/v267/palma25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45983",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "潜空间直线映射至参数流形",
+          "analysis": "左侧直线穿过橙色插值点连接绿蓝端点，右侧灰色流形以两条弧线表现不同映射。中部向右的解码箭头与向左的拉回度量箭头交代约束来源。",
+          "draw": "在左右两空间重复绘制三簇彩点。潜空间只画一条线性插值路径，参数空间从相同端点引出两条过不同橙点的曲线，中间标注解码器和度量正则项。",
+          "revise": "将右图两条曲线的名称移到各自弧段旁，避开端点参数下标。给中央正则公式加宽排版，检查拉回度量与解码方向相反，两个橙点仍分属不同路径。"
+        }
+      }
+    },
+    {
+      "id": "1b7044dc3f9c",
+      "title": "An Efficient Algorithm for Thresholding Monte Carlo Tree Search",
+      "authors": "Shoma Nameki (1), Atsuyoshi Nakamura (2), Junpei Komiyama (3 and 4), Koji Tabata (5) ((1) Graduate School of Information Science and Technology, Hokkaido University, (2) Faculty of Information Science and Technology, Hokkaido University, (3) Mohamed bin Zayed University of Artificial Intelligence (MBZUAI), (4) RIKEN AIP, (5) Research Institute for Electronic Science, Hokkaido University)",
+      "rank": "Poster",
+      "sha256": "f14775806a6eab5d5bc6db3b91a7adbd508cbaa2cac1e08fd72543d7d82a4503",
+      "sourcePdfSha256": "5d92c3797bba4a6bef80e76327bb91262c8a8e56d466bbbc87a0746621886367",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.22600",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/1b7044dc3f9c.png",
+      "paper": "https://arxiv.org/abs/2601.22600",
+      "conference": "https://neurips.cc/virtual/2026/poster/153387",
+      "pdf": "https://arxiv.org/pdf/2601.22600#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "六叶极值树与采样权重对位",
+          "analysis": "黑白树图以一个取大根节点连接两个取小节点，每支各有三个叶子。下方两行数字直接按叶列对齐，左上角另列阈值、置信参数与总量公式。",
+          "draw": "画一棵三层极值树，在圆内填节点值、圆外注取大取小规则。每个叶下垂直排放归一化权重及其乘以总量的结果，左侧统一写行名和参数定义。",
+          "revise": "给左上计算式和根节点之间留白，两个取小标签向右平移避开斜边。用等宽数字对齐六列权重及对应数量，保留右侧三个叶下方的全部零值。"
+        }
+      }
+    }
+  ]
+}

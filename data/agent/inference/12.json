@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 12,
+  "pages": 19,
+  "next": "data/agent/inference/13.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "f1e191afaeca",
+      "title": "Better than Your Teacher: LLM Agents that learn from Privileged AI Feedback",
+      "authors": "Sanjiban Choudhury, Paloma Sodhi",
+      "rank": "Poster",
+      "sha256": "f499aa19ec259715fd2410ffb7b702df3f3421e15a00faa98d1e45a19eef7a27",
+      "sourcePdfSha256": "1162f2885c2a1d42a81315f26705b376202fe02bfbf36c6b6d9290b4d0bfb38e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.05434",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/f1e191afaeca.png",
+      "paper": "https://arxiv.org/abs/2410.05434",
+      "conference": "https://iclr.cc/virtual/2025/poster/28093",
+      "pdf": "https://arxiv.org/pdf/2410.05434#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "LLM Student action Student",
+      "content": {
+        "zh-CN": {
+          "heading": "学生轨迹与教师纠错回环",
+          "analysis": "上方橙线沿时间展开学生行为，右侧长框列出教师可见的特权状态。下方在相应时刻引出绿色修订框，沿左向箭头汇入数据集并回到模型训练。",
+          "draw": "以加热杯子再放入柜子的任务画教学闭环。左上画学生与环境互交，中央上下两条时间线在相同时刻摘录推理和行动，右接教师，左下用数据桶串起策略更新。",
+          "revise": "将上下两条轨迹的对应时刻竖向对齐，绿色批注与原观察保持相同换行层级。加深右栏浅灰正文，保留红色斜体对修改原因的强调。"
+        }
+      }
+    },
+    {
+      "id": "281e6b8221be",
+      "title": "Multi-Turn Code Generation Through Single-Step Rewards",
+      "authors": "Arnav Kumar Jain, Gonzalo Gonzalez-Pumariega, Wayne Chen, Alexander M Rush, Wenting Zhao, Sanjiban Choudhury",
+      "rank": "Spotlight",
+      "sha256": "14222b6fc445feebc33e116fb7078d656f6713996ed47649e699f3b779504461",
+      "sourcePdfSha256": "13b2c8416912756c226971c07479b0871ce4c01713a18dfc8d0f042cc30b36b9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/281e6b8221be.png",
+      "paper": "https://proceedings.mlr.press/v267/jain25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44806",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "with given string is a Turn 1",
+      "content": {
+        "zh-CN": {
+          "heading": "回文代码三轮修订与重标注",
+          "analysis": "橙线串起三轮生成，代码气泡下的勾叉显示测试反馈。各状态可沿绿色虚线直达上方解答，下半部复用相同轨迹符号，说明验证器和专家如何参与重标注。",
+          "draw": "把多轮代码生成画成上下两层。上层沿橙线逐轮列出回文判断代码与测试结果，用绿虚线汇向目标代码。下层从轨迹桶依次接验证器、局部搜索、重标注桶和生成器。",
+          "revise": "挪开压在第一条绿虚线上的灰色说明，让各条箭头在目标框边缘分开落点。等宽排齐三组代码和勾叉，保持下方生成器返回原始轨迹桶的长箭头。"
+        }
+      }
+    },
+    {
+      "id": "2cfc50f11c43",
+      "title": "Reasoning with Latent Diffusion in Offline Reinforcement Learning",
+      "authors": "Siddarth Venkatraman, Shivesh Khaitan, Ravi Tej Akella, John Dolan, Jeff Schneider, Glen Berseth",
+      "rank": "Poster",
+      "sha256": "f03f248879d0478fa7b31f41b63d49fd4ba19311601c8493fed4742faa6f943c",
+      "sourcePdfSha256": "168a1bf063004bd8c7bd99a6732bd479f969b58bcb7b22f921ae759dcc467002",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2309.06599",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/2cfc50f11c43.png",
+      "paper": "https://arxiv.org/abs/2309.06599",
+      "conference": "https://iclr.cc/virtual/2024/poster/17620",
+      "pdf": "https://arxiv.org/pdf/2309.06599#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Policy Decoder Latent Denoising Process",
+      "content": {
+        "zh-CN": {
+          "heading": "潜空间扩散与候选动作筛选",
+          "analysis": "左栏把状态动作序列压成黄色潜变量，中栏以相反方向画出加噪与迭代去噪，右栏自下而上展示条件采样、候选评分和策略解码的执行顺序。",
+          "draw": "画三栏离线强化学习示意。以青圆和橙圆区分状态与动作，左栏由梯形编码器压缩序列，中栏用纹理渐变呈现扩散，右栏让多个黄色候选经 Q 值最大化后进入解码器。",
+          "revise": "加宽去噪网络两侧间距，避免噪声纹理条遮住向左的箭头。将初始状态的条件线与循环弧线错开，确认执行栏的状态仍分别送达扩散、评分和策略模块。"
+        }
+      }
+    },
+    {
+      "id": "a54a6b68d862",
+      "title": "PEAR: Phase Entropy Aware Reward for Efficient Reasoning",
+      "authors": "Chen Huang, Wei Lu and Wenxuan Zhang",
+      "rank": "Poster",
+      "sha256": "9d4507b9e8e586c669386c24bf890be39b05e5a22afaa630ff6a996a288f0b67",
+      "sourcePdfSha256": "e1a61aec0cdd65f548c61481695329110fb030433fee39edd0ccd42d4bcda06c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.08026",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/a54a6b68d862.png",
+      "paper": "https://arxiv.org/abs/2510.08026",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010398",
+      "pdf": "https://arxiv.org/pdf/2510.08026#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Final Answer Phase Thinking Phase",
+      "content": {
+        "zh-CN": {
+          "heading": "分阶段熵调节的推理路径",
+          "analysis": "上方长路径在粉底思考区分出多条红橙支路，蓝底答案区以蓝点为主。中间色条给出从高熵到低熵的方向，下方用柱形和较短路径呈现分阶段调节。",
+          "draw": "沿水平主线画思考与作答两个阶段，圆点按熵由红经绿变蓝，探索支路用同色虚箭头。上下对齐作答起点，在下排左侧补一对小柱图示意两阶段熵的调整。",
+          "revise": "将思考结束标记居中放在粉蓝区之间，让上下两条主线共用作答边界。拉开下排阶段标题与分支圆点，保持红端高熵、蓝端低熵及两组柱高关系。"
+        }
+      }
+    },
+    {
+      "id": "dfe6f707c549",
+      "title": "Online Relational Inference for Evolving Multi-agent Interacting Systems",
+      "authors": "Beomseok Kang, Priyabrata Saha, Sudarshan Sharma, Biswadeep Chakraborty, Saibal Mukhopadhyay",
+      "rank": "Poster",
+      "sha256": "406c8e1da9affafcecf39135989bcba79e8ce3388d854ca6182dece31603b2f5",
+      "sourcePdfSha256": "c71398bd26ce19a010d243c2f70e0a559ddd5b434afa7003064d15e13fc4c1ce",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.01442",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/dfe6f707c549.png",
+      "paper": "https://arxiv.org/abs/2411.01442",
+      "conference": "https://neurips.cc/virtual/2024/poster/93739",
+      "pdf": "https://arxiv.org/pdf/2411.01442#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Mirror AdaRelation Trajectory Mirror",
+      "content": {
+        "zh-CN": {
+          "heading": "轨迹镜像与在线关系更新环",
+          "analysis": "上方两路轨迹经过镜像处理，在预测误差处汇合。下方用坐标小图拆解翻转方向，品红色把步长曲线、更新公式和回送图网络的关系矩阵串起来。",
+          "draw": "将历史轨迹送入镜像模块和叠放的图网络，右端由真实未来轨迹反向接入损失。下方展开三种镜像操作，用折返箭头画出误差驱动关系矩阵更新的路径。",
+          "revise": "把右下调节规则移近步长曲线，分开两个变化时点的文字。加深公式和矩阵边线的品红色，检查回路由损失向下、经更新项向左、再由矩阵向上。"
+        }
+      }
+    },
+    {
+      "id": "7ae6df0fa0dd",
+      "title": "Compositional simulation-based inference for time series",
+      "authors": "Manuel Gloeckler, Shoji Toyota, Kenji Fukumizu, Jakob H. Macke",
+      "rank": "Poster",
+      "sha256": "e97575c558401498ac5eabe7c4623fdbacb57602e8bb76a0713c12d75175b487",
+      "sourcePdfSha256": "b3b2f8338e2967702bf025cce8bfc9606eb243360573130f777f8cc89042f590",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.02728",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/7ae6df0fa0dd.png",
+      "paper": "https://arxiv.org/abs/2411.02728",
+      "conference": "https://iclr.cc/virtual/2025/poster/27993",
+      "pdf": "https://arxiv.org/pdf/2411.02728#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Score Prior true",
+      "content": {
+        "zh-CN": {
+          "heading": "逐步转移评分汇成序列后验",
+          "analysis": "左侧虚线分开完整序列推理与单步转移训练，蓝色相邻状态对进入共享网络。黄色局部分数由大括号汇总，右侧两幅窄峰图比较不同序列长度下的后验。",
+          "draw": "以连续折线和下方先验、转移分布交代两类输入，在中央展开相邻时刻对与共享评分网络。将每对的分数列成黄色卡片，汇总后指向黑线叠浅蓝填充的后验图。",
+          "revise": "把训练输入的底部折线与局部评分公式拉开，统一状态对内部的时间分隔线。右边两幅后验对齐零刻度，保留各自峰宽和序列长度标记。"
+        }
+      }
+    },
+    {
+      "id": "189def07ede4",
+      "title": "Context Steering: Controllable Personalization at Inference Time",
+      "authors": "Jerry Zhi-Yang He, Sashrika Pandey, Mariah L. Schrum, Anca Dragan",
+      "rank": "Poster",
+      "sha256": "eec5d25d8f59e98604a7e59178eacf1879647c1f65d25091f09b789db058c6d9",
+      "sourcePdfSha256": "11924f930c45cbc77044fdfc4e019cf691b190a0c002ad3c28a29b309c463def",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.01768",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/189def07ede4.png",
+      "paper": "https://arxiv.org/abs/2405.01768",
+      "conference": "https://iclr.cc/virtual/2025/poster/27781",
+      "pdf": "https://arxiv.org/pdf/2405.01768#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Prompt P Context C",
+      "content": {
+        "zh-CN": {
+          "heading": "上下文似然差引导双路回答",
+          "analysis": "左下输入框以橙色标问题、青色标上下文。两路对数概率在灰框中作差并乘调节系数，再经求和节点接到下方回答，与右上常规回答形成对照。",
+          "draw": "用同一个提问展示两种回答风格。橙线从问题绕到顶部无上下文分支，青线把辅助信息带入下支，在中央放带系数的似然差公式，右侧上下排原回答和调节后回答。",
+          "revise": "外移求和圆点，让下方青色直达线和灰框输出分开接入。统一右侧两张回答卡的内边距，保留公式括号范围、两项相减顺序与原有表情符号。"
+        }
+      }
+    },
+    {
+      "id": "43463a3ddffb",
+      "title": "QuoKA: Query-Oriented KV Selection for Efficient LLM Prefill",
+      "authors": "Dalton Jones, Junyoung Park, Matthew Morse, Mingu Lee, Chris Lott, Harper Langston",
+      "rank": "Poster",
+      "sha256": "c8eafbf77a4c10ed533db918e4223bff39d7644d2c7a75eb11ce327a7aeba3fe",
+      "sourcePdfSha256": "8acab263798a7bdaf70615ad821afaac1e5f2426fefb46895036a742ef06fbfa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.08722",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/43463a3ddffb.png",
+      "paper": "https://arxiv.org/abs/2602.08722",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008892",
+      "pdf": "https://arxiv.org/pdf/2602.08722#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "QuoKA Attention KV cache",
+      "content": {
+        "zh-CN": {
+          "heading": "分块预填充中的查询与键筛选",
+          "analysis": "左图按两枚一组展开输入，橙框是当前块，蓝框缓存逐段增长。右图放大最后一块，筛中的查询沿折线送去打分，灰化编号显示未保留的候选。",
+          "draw": "以六个编号方块演示三轮预填充，在选择层与注意力层上下对齐缓存。右侧独立放大最后一轮，将两枚橙色查询先筛选，再回连四枚蓝色缓存键的余弦评分和收集层。",
+          "revise": "用更深的细灰线画跨块缓存回折路径，弱化右侧淘汰项。让查询四的箭头与键三的竖线分别保持橙蓝，核对最后两枚新输入没有误染为历史键。"
+        }
+      }
+    }
+  ]
+}

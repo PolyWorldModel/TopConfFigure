@@ -1,0 +1,264 @@
+{
+  "purpose": "metrics",
+  "page": 2,
+  "pages": 15,
+  "next": "data/agent/metrics/03.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "f471e113db72",
+      "title": "Meta-Learning Hyperparameters for Parameter Efficient Fine-Tuning",
+      "authors": "Zichen Tian, Yaoyao Liu, Qianru Sun",
+      "rank": "Highlight",
+      "sha256": "5c205967afb09a17d648c54e592e55b209a9a4d16761a8416963026f325fe5a5",
+      "sourcePdfSha256": "a61b942586c25950bfc3916af25fe058b1f6e0516d8093613e32d2c29ce0c27d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.01759",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/f471e113db72.png",
+      "paper": "https://arxiv.org/abs/2603.01759",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/32721",
+      "pdf": "https://arxiv.org/pdf/2603.01759#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Feature Distance Head Tail",
+      "content": {
+        "zh-CN": {
+          "heading": "微调方法与块内位置四图对照",
+          "analysis": "由左至右依次用气泡展示两种准确率及波动，用成对柱比较头尾类特征距离，再用热图和折线分别检查块内位置随深度及缩放因子的变化。",
+          "draw": "四栏并排分析参数高效微调，气泡按方法类别分冷暖色，成对柱以虚线分组。后两栏共用位置名称，在深度热图框选目标格，在缩放曲线中突出指定位置。",
+          "revise": "给气泡图补上基于原数据的标准差大小图例，把成对柱图的长名称错行排开。核对热图红框所在行列与折线红色图例，避免将两种强调混为一项。"
+        }
+      }
+    },
+    {
+      "id": "feb22f6a7ff9",
+      "title": "Debating with More Persuasive LLMs Leads to More Truthful Answers",
+      "authors": "Akbir Khan, John Hughes, Dan Valentine, Laura Ruis, Kshitij Sachan, Ansh Radhakrishnan, Edward Grefenstette, Samuel R. Bowman, Tim Rocktäschel, Ethan Perez",
+      "rank": "Oral",
+      "sha256": "0e36b37d867679de8c6f82dc4570cb03374198c827ef9ca2f06511960e6b07c7",
+      "sourcePdfSha256": "3aa7309d4451cbb009caf7cdb8d63ed01cd8313eab2b160521417f14dc0d42d0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/feb22f6a7ff9.png",
+      "paper": "https://proceedings.mlr.press/v235/khan24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35483",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "square",
+      "featured": false,
+      "keywords": "GPT-4-Turbo Human Judge",
+      "content": {
+        "zh-CN": {
+          "heading": "专家背景柱与四种评判协议",
+          "analysis": "四个模型评判组各以宽灰斜纹柱标出专家参照，前景四色窄柱比较评判协议，黑色端帽展示误差。最右人类组仅有四色柱。",
+          "draw": "按评判者分组绘制准确率，每组固定朴素判断、咨询和两类辩论的次序。专家参照置于后层，采用低饱和斜纹宽柱，各柱独立添加误差线。",
+          "revise": "降低背景斜纹密度，给前景窄柱留出细白缝，防止相邻误差帽连成一片。顶端图例按柱序排列，人类组沿用原图的四项设置。"
+        }
+      }
+    },
+    {
+      "id": "ff9b41972656",
+      "title": "A Careful Examination of Large Language Model Performance on Grade School Arithmetic",
+      "authors": "Hugh Zhang, Jeff Da, Dean Lee, Vaughn Robinson, Catherine Wu, Will Song, Tiffany Zhao, Pranav Raja, Charlotte Zhuang, Dylan Slack, Qin Lyu, Sean Hendryx, Russell Kaplan, Michele Lunati, Summer Yue",
+      "rank": "Spotlight",
+      "sha256": "d52917d5aadf54edc54595277f78b7d7cba2acf0736736baf773a806f25a1a1c",
+      "sourcePdfSha256": "c8d45dd92db7fd763c9c53c5d9f89ae8dd3498ebd4cae89a5c325a1261ac11f1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.00332",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/ff9b41972656.png",
+      "paper": "https://arxiv.org/abs/2405.00332",
+      "conference": "https://neurips.cc/virtual/2024/poster/97687",
+      "pdf": "https://arxiv.org/pdf/2405.00332#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "算术评测差值的正负排序柱",
+          "analysis": "模型按两套算术题的表现差值从左到右升序排列，柱体从零线向上下延伸。不同颜色标示模型家族，右下图例与底部斜排版本名互补。",
+          "draw": "用发散柱图比较同组模型在两套题上的百分比差值，先按带符号差值排序，再按家族配色。在纵轴说明差值方向，底部列出完整模型版本。",
+          "revise": "把零线调成中灰实线，缩细白色柱边以免吞掉接近零的短柱。适当加宽画布，让长版本号斜排后各自对齐柱心，并保留相同差值的原排序。"
+        }
+      }
+    },
+    {
+      "id": "0d68b03b7c1b",
+      "title": "Absolute Zero: Reinforced Self-play Reasoning with Zero Data",
+      "authors": "Andrew Zhao, Yiran Wu, Yang Yue, Tong Wu, Quentin Xu, Yang Yue, Matthieu Lin, Shenzhi Wang, Qingyun Wu, Zilong Zheng, Gao Huang",
+      "rank": "Spotlight",
+      "sha256": "1e7da90dfa8951f10f4f3ea3524ca3b4ff82328681d477e554b49c4b4d4b7d96",
+      "sourcePdfSha256": "6217ccee964c70e42fba116004ae23400c11d2ecc687c37aed062c3689098e18",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.03335",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/0d68b03b7c1b.png",
+      "paper": "https://arxiv.org/abs/2505.03335",
+      "conference": "https://neurips.cc/virtual/2025/poster/116121",
+      "pdf": "https://arxiv.org/pdf/2505.03335#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Models Code Project Page",
+      "content": {
+        "zh-CN": {
+          "heading": "精选数据量与自博弈训练表现",
+          "analysis": "左侧对数横条用黄蓝区分数学和代码数据，红星单列零数据方法。右侧三幅曲线按数学、代码和综合表现排列，末图以红虚线标出此前参照水平。",
+          "draw": "左栏比较各方法使用的精选数据量，为零数据设置独立星形标记。右边画两幅分领域训练曲线和一幅加宽的总表现图，分别标记起点、参照线和最终模型。",
+          "revise": "将左图零数据红星与对数刻度起点分开，保留条形末端的样本量。右图蓝星与最后一段轨迹留出辨识空间，图例置于曲线下方，不遮住红虚线。"
+        }
+      }
+    },
+    {
+      "id": "7b42da6bd345",
+      "title": "Achieving $\\tilde{\\mathcal{O}}(1/N)$ Optimality Gap in Restless Bandits through Gaussian Approximation",
+      "authors": "Chen Yan, Weina Wang, Lei Ying",
+      "rank": "Spotlight",
+      "sha256": "178444786766ba96857d537a4964263831e54802f9001990856fd5460780746b",
+      "sourcePdfSha256": "4dceac4896ef36bb388e8a42cfecdbec969557b03f31e0dc9271219454ced4a1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.15003",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/7b42da6bd345.png",
+      "paper": "https://arxiv.org/abs/2410.15003",
+      "conference": "https://neurips.cc/virtual/2025/poster/117853",
+      "pdf": "https://arxiv.org/pdf/2410.15003#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "SP-based LP-based Optimal",
+      "content": {
+        "zh-CN": {
+          "heading": "单臂奖励与放大最优差距双图",
+          "analysis": "左右共用规模 N，蓝圆和橙方分别跟踪两种策略。左图另用绿叉显示最优奖励，红虚线标示上界，右图把最优差距乘以 N 展示近零区域的差别。",
+          "draw": "绘制并排折线图，左边按规模比较各策略的单臂奖励、最优值和线性规划上界，右边只画两种策略的缩放差距。保持采样位置一致，右轴标题明确乘数 N。",
+          "revise": "把左图的橙方改为空心并把绿叉置于上层，使两者重合时仍能辨识。右图零线下留出半个标记的空间，确保触零方点不被边框切去。"
+        }
+      }
+    },
+    {
+      "id": "3fe5ce2ce599",
+      "title": "Realistic Test-Time Adaptation of Vision-Language Models",
+      "authors": "Maxime Zanella, Clément Fuchs, Christophe De Vleeschouwer, Ismail Ben Ayed",
+      "rank": "Highlight",
+      "sha256": "c788ecd26688ed8504558982aa59df112993ea3cc730be8f12da8a59c6cc54cb",
+      "sourcePdfSha256": "46055ce07d0c719be6b8ff04e1f0e59cc99f4c8169538c12c36f04ab045a2ce3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2501.03729",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/3fe5ce2ce599.png",
+      "paper": "https://arxiv.org/abs/2501.03729",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/32541",
+      "pdf": "https://arxiv.org/pdf/2501.03729#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "TENT StatA Zero-shot",
+      "content": {
+        "zh-CN": {
+          "heading": "零样本基线两侧的场景增减柱",
+          "analysis": "上下两图以黑虚线表示零样本基线，蓝橙柱及斜纹分别编码各自的三种评测场景。较大负值通过斜断口缩短，淡黄底突出最右侧的方法组。",
+          "draw": "分两排展示批内有效类别数和批间相关性设置下的性能变化。让增减柱从同一虚线向两侧伸展，端部以绿红标注带符号百分比，每排单配图例和说明。",
+          "revise": "给上排右侧三个正值标签错开高度，拉开相邻负值的红字。逐项保留断口对应的原始百分数，核查两排同一纹理在各自图例中对应的场景。"
+        }
+      }
+    },
+    {
+      "id": "1526b9d181d7",
+      "title": "MedAgentGym: A Scalable Agentic Training Environment for Code-Centric Reasoning in Biomedical Data Science",
+      "authors": "Ran Xu, Yuchen Zhuang, Yishan Zhong, Yue Yu, Zifeng Wang, Xiangru Tang, Hang Wu, May D. Wang, Peifeng Ruan, Donghan Yang, Tao Wang, Guanghua Xiao, Xin Liu, Carl Yang, Yang Xie, Wenqi Shi",
+      "rank": "Oral",
+      "sha256": "cc85b440731520742e22f8735816255a423f864cd8d0f5773afc8718e2e61fb7",
+      "sourcePdfSha256": "21bc969656cea1e17e6bb538865e6a38550c0add5f1f15b5a29c7ec955b49eae",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.04405",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/1526b9d181d7.png",
+      "paper": "https://arxiv.org/abs/2506.04405",
+      "conference": "https://iclr.cc/virtual/2026/oral/10007895",
+      "pdf": "https://arxiv.org/pdf/2506.04405#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Medical Modeling LLMs",
+      "content": {
+        "zh-CN": {
+          "heading": "医学编程八轴雷达与分组榜单",
+          "analysis": "左侧雷达用八根辐轴拆解医学编程任务，右侧横条分蓝、橙、绿三组列出总分。两条竖虚线标示商用与开源模型的平均水平。",
+          "draw": "左半画多模型八维任务轮廓，底部排三列模型图例；右半按商用、本文和开源模型分带绘制总分条形图，把两个参照组的均值分别写在上下边缘。",
+          "revise": "减淡雷达填色并为相交轮廓增加线型区分，给榜单右侧组名留独立空白，分别核对左图模型颜色与右图类别色，避免误以为两侧共用色标。"
+        }
+      }
+    },
+    {
+      "id": "69872977e0d2",
+      "title": "Exemplar-Free Continual Learning for State Space Models",
+      "authors": "Isaac Ning Lee, Leila Mahmoodi, Trung Le, Mehrtash Harandi",
+      "rank": "Highlight",
+      "sha256": "452aac85d40594e699a0bb97b0c78e59e003fb04e871e94dccbbc22b3368cc73",
+      "sourcePdfSha256": "3b6f3dec3b2de6d8901ee95cffdba38a1b8e458e9bb6e15ff56c570f8951f39f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.18604",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/69872977e0d2.png",
+      "paper": "https://arxiv.org/abs/2505.18604",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/36454",
+      "pdf": "https://arxiv.org/pdf/2505.18604#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Inf-SSM Geometry-aware Regularization",
+      "content": {
+        "zh-CN": {
+          "heading": "持续学习环形增益与双榜对照",
+          "analysis": "左图沿圆周为六组任务绘制三色增益柱，中央和右侧各以嵌套横条比较新旧得分。橙点与红菱形之间的连线强调每项指标的变化。",
+          "draw": "把不同数据集与任务数分配到环形扇区，每区放三根指标柱。另设两幅横条图，按五任务和十任务分组，用圆点、菱形和端标注明基准、当前值及提升。",
+          "revise": "调大短紫柱上的百分数字号，减淡环形图中心的网格底纹。给两组横条图中红菱形右侧的增益预留空间，以粗体百分数区别于上下两行得分。"
+        }
+      }
+    }
+  ]
+}

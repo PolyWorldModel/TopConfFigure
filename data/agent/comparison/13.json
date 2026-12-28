@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 13,
+  "pages": 32,
+  "next": "data/agent/comparison/14.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "857f30d0bf61",
+      "title": "TIMotion: Temporal and Interactive Framework for Efficient Human-Human Motion Generation",
+      "authors": "Yabiao Wang, Shuo Wang, Jiangning Zhang, Ke Fan, Jiafu Wu, Zhucun Xue, Yong Liu",
+      "rank": "Poster",
+      "sha256": "d38dc3ee3de2634d73840196708e3862e55fb3c2ab8b707b457b5681c981a529",
+      "sourcePdfSha256": "169e4035969b4a431c05a556c64137a3e8bfe6870eb0bb74a555e313b428fdfa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.17135",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/857f30d0bf61.png",
+      "paper": "https://arxiv.org/abs/2408.17135",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/32570",
+      "pdf": "https://arxiv.org/pdf/2408.17135#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "MetaMotion Interaction Mixing cross-attention",
+      "content": {
+        "zh-CN": {
+          "heading": "双人动作建模分支与六轴雷达",
+          "analysis": "橙绿人形及向上箭头贯穿左侧抽象框架和三种实现，拼接、双流注意力及因果交互各占一栏。最右雷达图以五条彩线比较六项指标。",
+          "draw": "按从下往上的双人数据流绘制动作建模图，先给出时序与交互两层抽象，再分栏画三种实现。以竖虚线隔开结构与六轴性能图，图例放在雷达上方。",
+          "revise": "放大雷达区，错开贴近外圈的分值与指标名，并保留两个红框。双流栏的交叉箭头用橙绿分层走线，理清自注意力、交叉注意力与两个人物的对应。"
+        }
+      }
+    },
+    {
+      "id": "15491bc7b18b",
+      "title": "Efficient and High-Fidelity Omni Modality Retrieval",
+      "authors": "Chuong Huynh, Manh Luong, Abhinav Shrivastava",
+      "rank": "Poster",
+      "sha256": "8f1a41c86a94f137db935ad6c930e9f0b4223683c1bf248fd5784d198cd5273f",
+      "sourcePdfSha256": "bd4db7fa02f76113d50f0081b37477a6454b9a8337186b6834718dffed4a7e51",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.02098",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/15491bc7b18b.png",
+      "paper": "https://arxiv.org/abs/2603.02098",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/36356",
+      "pdf": "https://arxiv.org/pdf/2603.02098#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Multimodal OmniRet Shared Media",
+      "content": {
+        "zh-CN": {
+          "heading": "共享向量库与音频检索任务",
+          "analysis": "上半部两条编码路线通向同一圆柱形向量库，橙色扬声器标出新增模态。下半部以图标、加号和单双向箭头排列检索任务，虚线下方集中展示音频相关组合。",
+          "draw": "画两层多模态检索概览，上层让常规编码器与含音频的编码器共享数据库，后者下挂两个技术模块。下层用绿色与蓝色边框分任务，括号内放可选模态。",
+          "revise": "加宽右侧组合检索框，使斜杠、加号和成组括号各有间隔。核对视觉音频任务的双向箭头与组合音文任务的单向箭头，扬声器橙色仅用于对应模态。"
+        }
+      }
+    },
+    {
+      "id": "d70c37a253f4",
+      "title": "Abstractors and relational cross-attention: An inductive bias for explicit relational reasoning in Transformers",
+      "authors": "Awni Altabaa, Taylor Webb, Jonathan Cohen, John Lafferty",
+      "rank": "Poster",
+      "sha256": "89ff646972be11e945a9f464b0d9ccbc4461b179f319972d86a81f40cbf9eaf0",
+      "sourcePdfSha256": "c875409411ef3e33e37df445b5e43503b41395d1554cdf483bf02abc36bf2188",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2304.00195",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/d70c37a253f4.png",
+      "paper": "https://arxiv.org/abs/2304.00195",
+      "conference": "https://iclr.cc/virtual/2024/poster/18451",
+      "pdf": "https://arxiv.org/pdf/2304.00195#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Relational Input sequence Encoder states",
+      "content": {
+        "zh-CN": {
+          "heading": "关系矩阵穿过瓶颈连接符号",
+          "analysis": "左边红色输入通过密集蓝线抵达紫色混合状态，关系矩阵从侧面接入。右边输入先形成蓝色关系矩阵，箭头越过点划线后作用于绿色符号与蓝色抽象状态之间。",
+          "draw": "并列绘制自注意力和关系交叉注意力，复用红色对象序列及蓝色关系网格。左边连到紫色编码状态，右边用垂直点划线隔出符号通路，仅让关系箭头穿越。",
+          "revise": "减少密集蓝色连线的粗细，把关系矩阵的水平箭头置于上层。右侧点划线与符号条间留白，核查对象特征没有直接连到抽象状态，保留两侧运算式。"
+        }
+      }
+    },
+    {
+      "id": "9e03cf345eb4",
+      "title": "Parameter-Inverted Image Pyramid Networks",
+      "authors": "Xizhou Zhu, Xue Yang, Zhaokai Wang, Hao Li, Wenhan Dou, Junqi Ge, Lewei Lu, Yu Qiao, Jifeng Dai",
+      "rank": "Spotlight",
+      "sha256": "87d6c68d2a140ded6f240d593d1eaa587fb3fd2a3dee8ba6ed8db3232d1a72f7",
+      "sourcePdfSha256": "2901fe6b882f01a51551b86c9273940c80da38cb60da265e305a8cfbb11eddcf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.04330",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/9e03cf345eb4.png",
+      "paper": "https://arxiv.org/abs/2406.04330",
+      "conference": "https://neurips.cc/virtual/2024/poster/95447",
+      "pdf": "https://arxiv.org/pdf/2406.04330#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Image Pyramid Image Large Model",
+      "content": {
+        "zh-CN": {
+          "heading": "五种金字塔的图像与模型配对",
+          "analysis": "五组结构由左到右展开，蓝色斜片大小表示图像尺度，圆角块宽度和颜色标识模型规模。末两组保持模型顺序，仅将输入尺寸反向排列以突出分配差异。",
+          "draw": "从单尺度网络起步，依次画多尺度共享模型、同规模多分支、正向和反向参数分配。用向上实箭头连接输入与模型，相邻分支间以反向成对虚箭头示交互。",
+          "revise": "统一末两组模型中心线和图像到模型的垂直间距，确保尺度反转只作用于斜片序列。第二组保留一个共享模型，第三组保留三个等宽模块，图例单独靠右。"
+        }
+      }
+    },
+    {
+      "id": "af288e498080",
+      "title": "Personalizing Reinforcement Learning from Human Feedback with Variational Preference Learning",
+      "authors": "Sriyash Poddar, Yanming Wan, Hamish Ivison, Abhishek Gupta, Natasha Jaques",
+      "rank": "Spotlight",
+      "sha256": "ae3bf4fa1662b896d9710a8b73f4a0b1991beeea9fd85a94f7930091daaf13bb",
+      "sourcePdfSha256": "587ff53de85578049942a7cba0e4377bbcfe7d7ac09e2e8277c81dc7c1befd00",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.10075",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/af288e498080.png",
+      "paper": "https://arxiv.org/abs/2408.10075",
+      "conference": "https://neurips.cc/virtual/2024/poster/94141",
+      "pdf": "https://arxiv.org/pdf/2408.10075#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "长短回答的群体与个性化奖励",
+          "analysis": "两侧复用同一火山问题和蓝长红短两种回答。左边只有一组奖赏柱，右边把历史问答编码为上下两类偏好，再用虚线各自引出排序相反的奖赏柱。",
+          "draw": "让同一问题贯穿两种奖励建模方案。左框以橙色模块给出总体评分，右框在绿色编码器上方铺两组历史选择，下方将两条偏好曲线逐行连到条件评分。",
+          "revise": "拉宽两块绿色模块之间的空隙，分别容纳实线模型连接和标有潜变量的虚线。对齐上下柱组的零点与对应曲线，检查蓝色详答、红色简答在三组评分中未互换。"
+        }
+      }
+    },
+    {
+      "id": "a429a52f4453",
+      "title": "Trajectory Mamba: Efficient Attention-Mamba Forecasting Model Based on Selective SSM",
+      "authors": "Yizhou Huang, Yihua Cheng, Kezhi Wang",
+      "rank": "Poster",
+      "sha256": "fd87dfadb53fe1c925793a4e4fd20956a0f27d4141d4fe69011b2050f4cafaf9",
+      "sourcePdfSha256": "86998d94a4fdba0544f43cab776c6b096d9e422df7ed9de980816082415bb732",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.10898",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/a429a52f4453.png",
+      "paper": "https://arxiv.org/abs/2503.10898",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33319",
+      "pdf": "https://arxiv.org/pdf/2503.10898#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Static scene Agent",
+      "content": {
+        "zh-CN": {
+          "heading": "路口双场景中的折线与运动残影",
+          "analysis": "左图以路口车道、信号灯和横穿的摩托展示静态场景与参与者状态，右图转向车辆与行人相遇。点箭头表示方向，逐渐变深的轮廓交代运动先后。",
+          "draw": "并排绘制两个俯视路口，分别拆解地图要素与交通参与者、展示行人和信号灯的联合编码。以脚印和车辆残影记录轨迹，底栏分组列明箭头配色及历史状态。",
+          "revise": "将右侧竖排停车字样转移到车头旁的空白区，避开脚印与转弯轨迹。增强最浅一帧和灰车道的明度差，逐个核对有向线段起点、行进方向和残影先后。"
+        }
+      }
+    },
+    {
+      "id": "4c780ac71ee6",
+      "title": "PiSSA: Principal Singular Values and Singular Vectors Adaptation of Large Language Models",
+      "authors": "Fanxu Meng, Zhaohui Wang, Muhan Zhang",
+      "rank": "Spotlight",
+      "sha256": "25ba16cc918070468958742ca0dd44f0fb743eda95567465b7f4e2ed13f1d5c9",
+      "sourcePdfSha256": "472e7951326f498d1d85a5ec956fb248918d12e56dbdb74e721a851724ad1da4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.02948",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/4c780ac71ee6.png",
+      "paper": "https://arxiv.org/abs/2404.02948",
+      "conference": "https://neurips.cc/virtual/2024/poster/96517",
+      "pdf": "https://arxiv.org/pdf/2404.02948#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Pretrained Matrix Residual",
+      "content": {
+        "zh-CN": {
+          "heading": "三种微调路径的矩阵与秩瓶颈",
+          "analysis": "三栏都从下方输入向上读。全量微调只走橙色方阵，后两栏用蓝色冻结矩阵与橙色梯形支路相加，梯形内不同的初始化公式区分 LoRA 与 PiSSA。",
+          "draw": "把输入输出画成等宽横条，三栏分别展示全量更新、低秩适配和主奇异分量适配。用相对梯形表现中间秩，标出冻结预训练矩阵或残差矩阵及各支路的相加位置。",
+          "revise": "减弱粗箭头投影，放大右栏两个梯形内的奇异值指数和切片下标。把秩括号对齐窄边，核准上、下因子次序以及中栏零初始化所在位置，保留蓝冻橙训的区分。"
+        }
+      }
+    },
+    {
+      "id": "6767f5a42149",
+      "title": "Towards Efficient Replay in Federated Incremental Learning",
+      "authors": "Yichen Li, Qunwei Li, Haozhao Wang, Ruixuan Li, Wenliang Zhong, Guannan Zhang",
+      "rank": "Poster",
+      "sha256": "a77ae69796d1ee75e90e89100de4c2d213399881407491521cf4bd1cc0843953",
+      "sourcePdfSha256": "9da6e34cf996f10d435c4f1394182194d3e8c7769430e44101c7a0f7d2d48614",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.05890",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/6767f5a42149.png",
+      "paper": "https://arxiv.org/abs/2403.05890",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31215",
+      "pdf": "https://arxiv.org/pdf/2403.05890#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Global Caching FIL scenario",
+      "content": {
+        "zh-CN": {
+          "heading": "三客户端缓存的局部与全局计数",
+          "analysis": "左侧服务器下列出三个客户端和各自的形状样本，右侧上下两层对照等容量缓存策略。实心与虚线轮廓区分留存和舍弃，局部小框下的通栏汇总三类样本。",
+          "draw": "以三种蓝色几何符号代表样本类别，左边交代联邦聚合与下发，右边按客户端分列、按缓存方法分层。每格保留舍弃样本的空轮廓，在本地计数下加全局汇总行。",
+          "revise": "把两种策略的三列缓存盒和统计框逐列对齐，加大空心虚线与实心符号的差别。逐盒核对八个实心样本，按形状重算每层总数，避免把未缓存项计入。"
+        }
+      }
+    }
+  ]
+}

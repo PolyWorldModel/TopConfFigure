@@ -1,0 +1,300 @@
+{
+  "purpose": "architecture",
+  "page": 1,
+  "pages": 20,
+  "next": "data/agent/architecture/02.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "040fa17789f4",
+      "title": "From Weight-Based to State-Based Fine-Tuning: Further Memory Reduction on LoRA with Parallel Control",
+      "authors": "Chi Zhang, Ren Lianhai, Jingpu Cheng, Qianxiao Li",
+      "rank": "Oral",
+      "sha256": "6dfb51075c116843097aa4bd08f73f1e9bf32788fd485166e87803ef15957e6c",
+      "sourcePdfSha256": "598763c7583fad6cef8cb6a334c91a4dcc2ba25df55222b87da0d62c6610b3a2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/040fa17789f4.png",
+      "paper": "https://proceedings.mlr.press/v267/zhang25au.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43595",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": true,
+      "keywords": "xQ xK xV ATTN",
+      "content": {
+        "zh-CN": {
+          "heading": "三种微调方案究竟差在哪？",
+          "analysis": "三列的节点与模块边界高度一致，淡橙色圆点充当定位标记。只要比较绿色连线，就能看出干预发生在哪一层。\n\n前馈层和注意力层之间的蓝色虚线在三列对齐。即使读者不逐字看标签，也能先按层定位差异。",
+          "draw": "参考《From Weight-Based to State-Based Fine-Tuning: Further Memory Reduction on LoRA with Parallel Control》的 Figure 1，只使用我的材料。给我的几个变体建立同一节点网格，按层对齐。黑线保留共有关系，强调色只给确实变化的边，并明确每种线型的含义。不添加重复整图标题。按最终栏宽校验文字，交付可编辑源和论文用矢量图。",
+          "revise": "对照《From Weight-Based to State-Based Fine-Tuning: Further Memory Reduction on LoRA with Parallel Control》的 Figure 1，检查我的图。把同名节点对齐，并把长回路放到模块边缘。逐列列出差异边，检查有没有为追求整齐而把方向画反。锁定正文、图注和数据，只提交可编辑候选稿。"
+        },
+        "en": {
+          "heading": "Which connections change across three fine-tuning schemes?",
+          "analysis": "The three columns align the same peach nodes and layer boundaries. Green edges reveal where each intervention occurs. The blue dashed boundary between attention and feed-forward layers stays level, so readers can locate changes before reading the labels.",
+          "draw": "Put the variants on a shared grid aligned by layer. Draw common dependencies in black and highlight only the edges that change. Explain each line style. Omit a duplicate title and deliver editable source and a vector figure checked at final column width.",
+          "revise": "Align matching nodes and route long loops around the outside of each block. List the changed edges in each column and verify their arrowheads. Do not reverse a dependency for symmetry or change the manuscript, caption or data."
+        },
+        "ja": {
+          "heading": "三つの微調整法はどの辺が違うか",
+          "analysis": "三列で薄い橙色の節点と層の境界がそろい、緑の辺を追うと介入する層が分かる。注意層と順伝播層を分ける青い破線も同じ高さにあり、ラベルを読む前に差を見つけられる。",
+          "draw": "各方式に共通の節点を同じ格子上で層ごとにそろえる。共通の依存関係は黒で描き、実際に異なる辺だけを強調する。線種の意味を示し、掲載幅で読める編集用データとベクター図を作る。",
+          "revise": "同名の節点をそろえ、長いループはブロックの外側に回す。各列で異なる辺の始点と終点を点検し、対称にするために矢印を逆にしない。本文、キャプション、数値を保つ。"
+        },
+        "ko": {
+          "heading": "세 가지 미세 조정 방식은 어느 연결이 다를까?",
+          "analysis": "세 열에서 살구색 노드와 층 경계가 같은 높이에 있다. 녹색 선을 따라가면 어느 층에 개입하는지 드러난다. 어텐션 층과 피드포워드 층을 가르는 파란 점선 덕분에 글자를 읽기 전에도 위치를 비교할 수 있다.",
+          "draw": "공통 노드를 층별로 같은 격자에 맞추세요. 공유하는 의존 관계는 검은색으로, 달라진 연결만 강조색으로 그리고 선 종류의 의미를 설명하세요. 중복 제목을 빼고 실제 단 너비에서 점검한 편집 원본과 벡터 그림을 제공하세요.",
+          "revise": "이름이 같은 노드를 정렬하고 긴 순환 경로를 블록 외곽으로 돌리세요. 열마다 달라진 연결의 시작점과 끝점을 확인해 대칭을 맞추려고 방향을 뒤집지 않도록 하세요. 본문, 캡션, 수치는 보존하세요."
+        }
+      }
+    },
+    {
+      "id": "102253c978fe",
+      "title": "Skip a Layer or Loop It? Learning Program-of-Layers in LLMs",
+      "authors": "Ziyue Li, Yang Li, Tianyi Zhou",
+      "rank": "Oral",
+      "sha256": "5b1f57eedc42ff517bdaa0efa5bbe201b9e314a01502192b92331b6da7890a46",
+      "sourcePdfSha256": "2e261448d4d66014842c3de65b29fbe32f4ba8a9fc163173af00929ceb50a1f5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/102253c978fe.png",
+      "paper": "https://proceedings.mlr.press/v306/li26cq.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71114",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "square",
+      "featured": true,
+      "keywords": "Skip: omit one or more layers Recurrent: reuse one or more",
+      "content": {
+        "zh-CN": {
+          "heading": "输入不同，哪些层会跳过或复用？",
+          "analysis": "两行共用一套层的位置。浅绿底圈出循环区间，虚线框与跨越箭头标出跳过的层。下方两列伪代码把路径选择落实到调用顺序。\n\n同一层重复调用和多出一层在结构上不同。回路要指向已有层，不能用复制层来代替。",
+          "draw": "参考《Skip a Layer or Loop It? Learning Program-of-Layers in LLMs》的 Figure 1，只使用我的材料。把两个真实输入的调用路径上下排列，共有层位置固定。明确区分跳过、正常调用与重复调用，并在各路径下方列出最短执行序列。不添加重复整图标题。按最终栏宽校验文字，交付可编辑源和论文用矢量图。",
+          "revise": "对照《Skip a Layer or Loop It? Learning Program-of-Layers in LLMs》的 Figure 1，检查我的图。按原始调用日志重走每条路径，核对重复次数与被跳过的层。让回路避开层名，保留所有层和代码语义。锁定正文、图注和数据，只提交可编辑候选稿。"
+        },
+        "en": {
+          "heading": "Which layers are skipped or reused?",
+          "analysis": "Both rows place corresponding layers at the same positions. Green regions mark loops, while dashed boxes and bypass arrows mark skipped layers. Two blocks of pseudocode below connect the visual paths to the call order. A return edge reuses a layer.",
+          "draw": "Stack the execution paths of two recorded inputs. Align common layers, distinguish ordinary, repeated and skipped calls, and add a compact call sequence below each path. Deliver editable and vector versions at column width.",
+          "revise": "Replay each trace against the execution logs. Check loop counts and skipped layers, route loops away from layer names and preserve the original code semantics. Keep the source data, caption and prose unchanged."
+        },
+        "ja": {
+          "heading": "どの層を飛ばし、どの層を再利用するか",
+          "analysis": "二段で層の位置をそろえ、薄緑の領域で繰り返しを、破線枠と迂回矢印でスキップを示す。下の二列の擬似コードから呼び出し順を確認できる。戻り矢印は既存の層につなぐ。",
+          "draw": "記録のある二つの入力について実行経路を上下に描く。共通の層をそろえ、通常、反復、省略の三種類を区別する。各経路の下に短い呼び出し列を添え、編集用データとベクター図を作る。",
+          "revise": "ログに従って経路をたどり、反復回数と飛ばした層を確認する。ループは層名に重ならない位置に回し、コードの意味やデータ、本文、図注を変えない。"
+        },
+        "ko": {
+          "heading": "건너뛴 층과 다시 사용한 층은 어디일까?",
+          "analysis": "두 행에 대응하는 층을 같은 위치에 놓았다. 연두색 구역은 반복, 점선 상자와 우회 화살표는 생략을 나타낸다. 아래 두 열의 의사 코드가 호출 순서를 보여 준다. 돌아가는 화살표는 기존 층으로 이어진다.",
+          "draw": "기록된 입력 두 개의 실행 경로를 위아래에 그리세요. 공통 층을 맞추고 일반 호출, 반복, 건너뛰기를 구별하세요. 각 경로 아래 간략한 호출 순서를 넣고 편집 원본과 벡터 그림을 제공하세요.",
+          "revise": "실행 로그를 따라 반복 횟수와 건너뛴 층을 확인하세요. 반복 화살표가 층 이름을 가리지 않게 돌리세요. 코드의 의미와 원본 데이터, 본문, 캡션은 변경하지 마세요."
+        }
+      }
+    },
+    {
+      "id": "a3b14d369747",
+      "title": "Accurate LoRA-Finetuning Quantization of LLMs via Information Retention",
+      "authors": "Haotong Qin, Xudong Ma, Xingyu Zheng, Xiaoyang Li, Yang Zhang, Shouda Liu, Jie Luo, Xianglong Liu, Michele Magno",
+      "rank": "Oral",
+      "sha256": "8d1e642a5944cd8e0c6d3930306b5bcf7c279f372a28e9910c95333445de1cb6",
+      "sourcePdfSha256": "d19a02d5cf8f1a8ad0cb4a8526bfbd434e1c6638ee47edd5207f099f0467f253",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/a3b14d369747.png",
+      "paper": "https://proceedings.mlr.press/v235/qin24b.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35480",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "LoRA Information Elastic Connection Quantized",
+      "content": {
+        "zh-CN": {
+          "heading": "量化校准与弹性连接分解图",
+          "analysis": "中间窄栏将输入分给量化大模型和低秩适配器，底端加权合流。左右蓝橙虚框分别展开量化阈值的优化与分组特征的均值、拼接和回注。",
+          "draw": "以中央双支路推理图为主轴，蓝色支路向左展开权重量化与反量化，橙色支路向右展开两级梯形层。用分组色块表现均值和拼接，分别标出两处缩放系数。",
+          "revise": "淡化两侧密集竖纹，增强浅蓝空心量化箭头与深蓝反量化箭头的对比。右栏均值虚线和拼接箭头分层走线，两个缩放系数各自紧贴原乘法节点。"
+        }
+      }
+    },
+    {
+      "id": "796f589d8882",
+      "title": "C3P: Contrastive promoter-protein pretraining yields representations capturing bacterial gene regulation",
+      "authors": "Cameron Dufault, Scott Xu, Alan M. Moses",
+      "rank": "Oral",
+      "sha256": "f2ff240665014065c4c001b725b63aec3d554d0ef7629f7b8e3df4227b903af3",
+      "sourcePdfSha256": "dc32fcd3c1da059bc797bc10e0c99226ff12f3bdb5f4c7fda117cbba941981c6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.25242",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/796f589d8882.png",
+      "paper": "https://arxiv.org/abs/2605.25242",
+      "conference": "https://neurips.cc/virtual/2026/poster/156046",
+      "pdf": "https://arxiv.org/pdf/2605.25242#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Promoter Encoder Protein",
+      "content": {
+        "zh-CN": {
+          "heading": "配对示意与双色编码矩阵",
+          "analysis": "左半用统计数字和底部带方向的色块示意配对关系，右半蓝绿两列由卡片叠层过渡到矩阵行列标题，雪花和浅黄对角格分别突出冻结状态和对应位置。",
+          "draw": "采用左右不等宽版面，左栏在统计摘要下排一条带刻度的色带和跨格弧线，右栏把两组卡片与梯形模块并排，连至行列异色、对角轻染的方格表。",
+          "revise": "将左下浅色块上的白字换成深色，避免短块内的名称难读。右侧雪花与编码器名称分留空间，统一矩阵公式的上下标大小，保持行列索引和对角底色对应。"
+        }
+      }
+    },
+    {
+      "id": "2df980a5b36f",
+      "title": "Efficient Episodic Memory Utilization of Cooperative Multi-Agent Reinforcement Learning",
+      "authors": "Hyungho Na, Yunkyeong Seo, Il-chul Moon",
+      "rank": "Oral",
+      "sha256": "167b7eed7d3b0db0063b269cdb03bb9adce3fc50987d1ea28f2593faeca22616",
+      "sourcePdfSha256": "f20983f55a7b012d08ccb09f8ea1eea874e227b0c969488190d90ef4c6390f3d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.01112",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/2df980a5b36f.png",
+      "paper": "https://arxiv.org/abs/2403.01112",
+      "conference": "https://iclr.cc/virtual/2024/poster/18851",
+      "pdf": "https://arxiv.org/pdf/2403.01112#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Environment Controller Mixing Network",
+      "content": {
+        "zh-CN": {
+          "heading": "情景记忆接入多智能体价值混合",
+          "analysis": "上方灰框保留控制器与混合网络的双向联系，左侧回放缓冲向下接入情景记忆。下方从沙漏形嵌入结构过渡到彩色邻域示意，激励信号由右侧向上送回。",
+          "draw": "先画灰底的环境、控制器和混合网络，实线送值、虚线返梯度。把回放缓冲置于框外，下排并列记忆索引、双色编码解码结构及带星形标记的邻域激励图。",
+          "revise": "在右下点群最密处将距离和激励符号引至下方留白，保留两处红色虚圈的中心。给中间时间旁路留出弧线空间，避免贴着模块标题或混入主干。"
+        }
+      }
+    },
+    {
+      "id": "c37285417faf",
+      "title": "Geometrically-driven Aggregation for Zero-shot 3D Point Cloud Understanding",
+      "authors": "Guofeng Mei and Luigi Riz and Yiming Wang and Fabio Poiesi",
+      "rank": "Highlight",
+      "sha256": "83db0bac8fc6db18f25e46fc4ab3da70e1e3df23d9aa2854aaa78c5a241c8ddc",
+      "sourcePdfSha256": "02349d09b159a8d3c66b0ba5f1c1b911c520a9fedc8d35c37a59396e6c7c9245",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2312.02244",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/c37285417faf.png",
+      "paper": "https://arxiv.org/abs/2312.02244",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/29775",
+      "pdf": "https://arxiv.org/pdf/2312.02244#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "geometric feature geometrically",
+      "content": {
+        "zh-CN": {
+          "heading": "多视角飞机点云的几何聚合",
+          "analysis": "飞机点云四周排着相机和投影视图，黄色几何支路与蓝色图像支路在橙色箭头中汇合。彩色点云和下方绿色文本编码器共同指向下游任务。",
+          "draw": "顶部用四个相机视角围住灰色飞机点云，向下提取几何特征。让横向的图像特征栈进入迭代聚合区，输出彩色点云，底部另接文本分支与三个任务框。",
+          "revise": "缩短橙色箭身内的说明行宽，给两架彩色小飞机之间的双向箭头留白。冻结标记在蓝绿编码器上等大显示，底部任务框与外层虚线拉开间隔。"
+        }
+      }
+    },
+    {
+      "id": "442788c7e78a",
+      "title": "Neural Pfaffians: Solving Many Many-Electron Schrödinger Equations",
+      "authors": "Nicholas Gao, Stephan Günnemann",
+      "rank": "Oral",
+      "sha256": "3e1fb2fd45e3ee0fb2b86fae5e9d819fccfd3b508fef133780c6a12add2f7099",
+      "sourcePdfSha256": "2655c77952b4c0a83c9ed8edfbb4f422a435fffdf598413f3492854f6afe147e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.14762",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/442788c7e78a.png",
+      "paper": "https://arxiv.org/abs/2405.14762",
+      "conference": "https://neurips.cc/virtual/2024/poster/95837",
+      "pdf": "https://arxiv.org/pdf/2405.14762#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Concatenate Diag Projection Offdiag",
+      "content": {
+        "zh-CN": {
+          "heading": "电子轨道块的两种矩阵组装",
+          "analysis": "两条网络自底向上从电子输入生成四色轨道块。左图拼成方阵后求行列式，右图的矩形块与转置块夹住红蓝反对称矩阵，顶部改用 Pfaffian。",
+          "draw": "用并排双塔对比两种波函数表示，蓝框标可学习操作，绿框标固定操作。对齐神经网络投影、逐项相乘与拼接层，在顶部分别展开方阵和三矩阵乘积。",
+          "revise": "让右塔顶部矩形块及其转置保持互换的宽高，给上下标与乘号留白。底部四路横线穿越竖线处保留断口，只有绿色乘法圆点表示实际连接。"
+        }
+      }
+    },
+    {
+      "id": "99783f72006d",
+      "title": "Omni-SMoLA: Boosting Generalist Multimodal Models with Soft Mixture of Low-rank Experts",
+      "authors": "Jialin Wu, Xia Hu, Yaqing Wang, Bo Pang, Radu Soricut",
+      "rank": "Highlight",
+      "sha256": "f8b3db31d872330006942e99fc79d84e114919a8274478ea7c0f37532fca9f1c",
+      "sourcePdfSha256": "63ebf2ac160c5fc7cf88924322b78b77227a975341a12599f9d51d459e333497",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2312.00968",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/99783f72006d.png",
+      "paper": "https://arxiv.org/abs/2312.00968",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31830",
+      "pdf": "https://arxiv.org/pdf/2312.00968#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Visual Tokens Text Tokens Visual",
+      "content": {
+        "zh-CN": {
+          "heading": "多模态低秩专家的分流与合并",
+          "analysis": "下方橙蓝词元分别送往视觉、文本分支，混合序列同时进入冻结权重和多模态分支。右侧局部放大，显示分发器、多组低秩专家和合并器。",
+          "draw": "由下向上排布词元与四条计算支路，以雪花和火焰标出冻结与学习状态。将多模态模块向右放大，画出共享参数到分发器和合并器的两条连线。",
+          "revise": "把视觉与文本输出条向中心收拢，明确拼接后再与其余支路相加。放大框内加深专家名颜色，核对共享参数的两路箭头及橙蓝词元顺序。"
+        }
+      }
+    }
+  ]
+}

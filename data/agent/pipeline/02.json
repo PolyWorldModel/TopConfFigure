@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 2,
+  "pages": 26,
+  "next": "data/agent/pipeline/03.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "ba6d755b1eec",
+      "title": "Controlling Underestimation Bias in Constrained Reinforcement Learning for Safe Exploration",
+      "authors": "Shiqing Gao, Jiaxin Ding, Luoyi Fu, Xinbing Wang",
+      "rank": "Oral",
+      "sha256": "32b21f91737b465dd01cfd48a1c558900e2ce33117f8fd33cb0a44ff6910d255",
+      "sourcePdfSha256": "95fe7fdac0afca22b93caaa8a68b4a16156238292d5a826e79acf7669df17d9b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/ba6d755b1eec.png",
+      "paper": "https://proceedings.mlr.press/v267/gao25b.html",
+      "conference": "https://icml.cc/virtual/2025/oral/47191",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "高代价记忆与策略更新回路",
+          "analysis": "红圈在环境地图中标出高代价区域，蓝虚框内的记忆槽以红线连到近邻集合。右侧绿虚框将内外代价汇合，再用曲线示意估值偏差。",
+          "draw": "从小车环境引出状态，经随机投影分流至记忆表和伪计数。以红框选出近邻槽，把内在代价与外在代价接入求和节点，右端上下排评论家与行动者。",
+          "revise": "上移跨框的蓝色虚线，为信任区域地图留出入口。拉开近邻和当前状态通往内在代价的两条黑线，右上角保持真实值虚线与估值实线的高低关系。"
+        }
+      }
+    },
+    {
+      "id": "df79039711c4",
+      "title": "Bottleneck-Minimal Indexing for Generative Document Retrieval",
+      "authors": "Xin Du, Lixin Xiu, Kumiko Tanaka-Ishii",
+      "rank": "Oral",
+      "sha256": "b6a981ec26fead5642a65d10605790b74fc9f6130d044882fb7cc86343189a42",
+      "sourcePdfSha256": "39d49968f432d036faae9c83522210cbeaf50f4ccb714855ef3ba3c34bac5819",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/df79039711c4.png",
+      "paper": "https://proceedings.mlr.press/v235/du24j.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35532",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "square",
+      "featured": false,
+      "keywords": "indexing document X ID string T",
+      "content": {
+        "zh-CN": {
+          "heading": "文档编码树串与查询分区",
+          "analysis": "上半部用圆点表示文档、三角表示查询，两侧共同指向中间的方格编码串。下半部用蓝色单空间分组和红色跨空间连线对照两种索引依据。",
+          "draw": "把两阶段检索横排在上方，文档逐个连到变长编号，查询经语言模型反向指向编号。下方并列仅按文档分布的蓝色嵌套分区和按联合分布配对的红色分区。",
+          "revise": "把索引字样移出五条映射弧线的间隙，统一各位编号小格的宽度。下排加深灰色查询三角轮廓，确认跨框双向箭头仍落在原先配对的红色分区。"
+        }
+      }
+    },
+    {
+      "id": "58399cc74142",
+      "title": "DeFoG: Discrete Flow Matching for Graph Generation",
+      "authors": "Yiming Qin, Manuel Madeira, Dorina Thanou, Pascal Frossard",
+      "rank": "Oral",
+      "sha256": "78b4bce9b8b90822c8f969e37e31122aa0015153baf93221247be2ad6ab01d35",
+      "sourcePdfSha256": "45923e31c6fcf2af2c293b6b7f8f3e7822e0f7642bf197e772b7b33d8ee96b1a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/58399cc74142.png",
+      "paper": "https://proceedings.mlr.press/v267/qin25d.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45644",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Initial Sampling SOTA",
+      "content": {
+        "zh-CN": {
+          "heading": "离散图节点的加噪与采样",
+          "analysis": "左侧以状态和时间为轴，错位方框强调训练与采样解耦。右上三条渐变带标出概率演变，下面从图中选一个节点，用色格算式展示去噪和重采样。",
+          "draw": "左边排连续与离散的四象限，将解耦方案以青框向外移出。右边在均匀分布与独热端点之间画三色概率带，选相邻时刻向下连接图快照及节点更新算式。",
+          "revise": "把左侧红框和外移青框的虚线引导边调淡，避免盖住象限文字。将时间步双箭头对准上方两列概率格，检查下方采样结果的颜色与右图目标节点一致。"
+        }
+      }
+    },
+    {
+      "id": "42c2b7eb5f66",
+      "title": "Benchmarking at the Edge of Comprehension",
+      "authors": "Samuele Marro, Jialin Yu, Emanuele La Malfa, Oishi Deb, Jiawei Li, Yibo Yang, Ebey Abraham, Sunando Sengupta, Eric Sommerlade, Michael J. Wooldridge, Philip Torr",
+      "rank": "Oral",
+      "sha256": "c10e08109749f8c3150b6b45a979a060990c9cf4ada0a5e3ed9dd1a9045dc821",
+      "sourcePdfSha256": "75948a46e96ed5ea27b7587459c57c42bd7f2587fc8e92df0c5c6d7c6ccb6b98",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/42c2b7eb5f66.png",
+      "paper": "https://proceedings.mlr.press/v306/marro26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71031",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Benchmarker Answerer Critique",
+      "content": {
+        "zh-CN": {
+          "heading": "出题与答题的裁决分流图",
+          "analysis": "浅蓝出题方和浅紫答题方由黄色可行性关卡串联，第二层折返进入裁决。底部三种结果中只有胜负两支汇入评分，灰色弃题框另接失败旁路。",
+          "draw": "将出题及自答、可行性筛查、作答横排，向下折返到接受或质疑，再连至投票与人工裁决。底排按两方胜出和弃题分栏，仅将有效胜负接到统计评分框。",
+          "revise": "为关卡失败的长折线单独留出外侧通道，与作答下行线交叉处画跨线桥。把接受即答题方胜出的说明留在判定框内，确认弃题支路没有进入评分。"
+        }
+      }
+    },
+    {
+      "id": "e82995700172",
+      "title": "CAT-Q: Cost-efficient and Accurate Ternary Quantization for LLMs",
+      "authors": "Shigeng Wang, Chao Li, Yangyuxuan Kang, Jiawei Fan, Anbang Yao",
+      "rank": "Oral",
+      "sha256": "462d0ffa02cbcbb4eb1d8f621cb0fce138f4db10c94c3f6af1df06ba0e34544a",
+      "sourcePdfSha256": "c4c14c4a0bf4da64c5bc9b6583738a9bbc3257a06fc8dfa463c79a2b4a29128c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/e82995700172.png",
+      "paper": "https://proceedings.mlr.press/v306/wang26dr.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71111",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Ternary weights ternarization",
+      "content": {
+        "zh-CN": {
+          "heading": "三值权重流程与双色调制公式",
+          "analysis": "上方从原权重经重分布、可微和硬三值化得到三值权重，右端下转到推理重建。下方红蓝符号区分可学习因子与统计先验，虚框列出分段条件。",
+          "draw": "用黑白横向流程贯穿权重转换，在两步三值化上方加总括号。下排对齐调制等式、红色因子和蓝色先验，旁置三分支阈值公式，以双向虚线关联到三值结果。",
+          "revise": "拉开下排各希腊字母的下标与分栏线，增加阈值分段式的行距。让右侧虚箭头避开实线重建路径，核准零值区包含正负阈值两个端点。"
+        }
+      }
+    },
+    {
+      "id": "94fa639256e5",
+      "title": "Stochastic Taylor Derivative Estimator: Efficient amortization for arbitrary differential operators",
+      "authors": "Zekun Shi, Zheyuan Hu, Min Lin, Kenji Kawaguchi",
+      "rank": "Oral",
+      "sha256": "5fc6909056ea47394757094c49079155e618386efca6d6d8d3ee52f3071fa52b",
+      "sourcePdfSha256": "daf7b33969493421e1b6bb3b4b60b82ea9122544da1772eef3877f294b5f9b0b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.00088",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/94fa639256e5.png",
+      "paper": "https://arxiv.org/abs/2412.00088",
+      "conference": "https://neurips.cc/virtual/2024/poster/95741",
+      "pdf": "https://arxiv.org/pdf/2412.00088#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Forward",
+      "content": {
+        "zh-CN": {
+          "heading": "二次反向求导的折返计算图",
+          "analysis": "中排橙色节点从左向右串起前向计算和一次向量雅可比积，底排红色余切节点沿反方向返回左端。嵌套虚框标明各层运算覆盖范围。",
+          "draw": "用折返路线展开两次 VJP，顶部横排参数与向量，中排将中间量接到一阶输出，底部从右向左排第二次反传的余切量。绿色圆角框标各级结果。",
+          "revise": "在参数行下方增高布线区，让通往多个余切节点的斜线分开进入框边。把下方说明移离长弧线，逐个核对转置号、波浪号与逆向编号。"
+        }
+      }
+    },
+    {
+      "id": "67bacb133226",
+      "title": "SWE-bench: Can Language Models Resolve Real-world Github Issues?",
+      "authors": "Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press, Karthik Narasimhan",
+      "rank": "Oral",
+      "sha256": "91558dc0d4b8ccd3aae0a28b5fd8c4ea6074470cee3eb0da3fba24cc3813d8e0",
+      "sourcePdfSha256": "f7e8e1df64129742b8199a21a042734519a823a1dafd6f48f8f3ddcfb48ee296",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.06770",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/67bacb133226.png",
+      "paper": "https://arxiv.org/abs/2310.06770",
+      "conference": "https://iclr.cc/virtual/2024/poster/18505",
+      "pdf": "https://arxiv.org/pdf/2310.06770#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "代码补丁与前后单测对照",
+          "analysis": "深色卡片列出问题描述和仓库文件，蓝色模型框向下生成补丁，红绿记号标出改动。右侧逐行排列补丁前后的勾叉，便于区分修复与持续通过。",
+          "draw": "画一个从代码问题到单测验收的三栏案例。用深底文件树交代输入，中间在模型框下展示补丁的增删改，右边以两列状态符号对齐每条测试名称。",
+          "revise": "加深单测表中修改前的空心勾叉，让两列状态易于对照。把补丁内文件名与改动标记分列对齐，保持前三项由失败转为通过、后两项持续通过。"
+        }
+      }
+    },
+    {
+      "id": "9240bda6d8dc",
+      "title": "Data-free Neural Representation Compression with Riemannian Neural Dynamics",
+      "authors": "Zhengqi Pei, Anran Zhang, Shuhui Wang, Xiangyang Ji, Qingming Huang",
+      "rank": "Oral",
+      "sha256": "3082a89c8fd1fadbefc24e9808dab1885ed3d43a18dcc84ce4921437439dfa8b",
+      "sourcePdfSha256": "9f6e076d78cf1e4a5e87e063410f94bf60466015a58f8725442cbad4a3e7142d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/9240bda6d8dc.png",
+      "paper": "https://proceedings.mlr.press/v235/pei24d.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35536",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "循环错位差向量到神经度量",
+          "analysis": "两组灰色状态块向下连到三个蓝色差向量，旁边三色行逐项写出循环错位的差。底部汇线经加和归一化后上行，最终由右侧加权得到标量。",
+          "draw": "顶部并置输入与输出状态，依次将输出下标循环移位，画出三列差向量及逐分量公式。底部用一条汇线连接归一化模块，再向右上展开分量加权。",
+          "revise": "把上方密集交叉线换成较细灰线，三个汇合圆点保持黑色描边。统一三色公式行高，核对每列输出下标的轮换次序和右端加权箭头方向。"
+        }
+      }
+    }
+  ]
+}

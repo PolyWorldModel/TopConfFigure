@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 13,
+  "pages": 20,
+  "next": "data/agent/architecture/14.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "834f473df51e",
+      "title": "UMoE: Unifying Attention and FFN with Shared Experts",
+      "authors": "Yuanhang Yang, Chaozheng Wang, Jing Li",
+      "rank": "Spotlight",
+      "sha256": "87b1ed250fdff8302bf8c1b478181bb67aacc49c5024e7c7aa576795a8d0305c",
+      "sourcePdfSha256": "00eb0b0ee3e59d604270dbc16cadd45edb0e8f16789ca83a81c54130e656404e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.07260",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/834f473df51e.png",
+      "paper": "https://arxiv.org/abs/2505.07260",
+      "conference": "https://neurips.cc/virtual/2025/poster/120130",
+      "pdf": "https://arxiv.org/pdf/2505.07260#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "Expert Token Fixed",
+      "content": {
+        "zh-CN": {
+          "heading": "同列专家与注意力混合支路",
+          "analysis": "注意力和前馈模块上下堆放，右侧残差流贯穿两层。绿色固定专家与浅橙候选专家逐列对齐，虚线框标出未选者，只有下层活跃路径经过紫色混合块。",
+          "draw": "沿右侧向上的残差线搭建双层混合专家图，每层从路由器分发到实际选中的专家后求和。下层在路由与专家之间插入词元混合块，上层直接分发。",
+          "revise": "把两层的汇合加号和路由器置于同一竖轴，拉开残差线与虚框的间距。只整理实线专家的接线，保留上下层不同的激活组合和下层两块词元混合。"
+        }
+      }
+    },
+    {
+      "id": "08bdb0b01430",
+      "title": "Decision Transformers As Zero-Shot Learners via Text-Behavior Alignment",
+      "authors": "Xin Zhang, Jonathan Martinez, Yanhua Li, Yingxue Zhang",
+      "rank": "Spotlight",
+      "sha256": "70693c896cdbe38f11f3a9c24831976bfec8f2be5d7235311f2af5de462e45e3",
+      "sourcePdfSha256": "5535bb9ac0d2c9d91d952dcf66815c6b4338435adbec9af8c4fc599292d523a5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/08bdb0b01430.png",
+      "paper": "https://proceedings.mlr.press/v306/zhang26eh.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62096",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "文本行为对齐的四列注意力栈",
+          "analysis": "蓝色任务描述和棕色离线轨迹从顶部进入四列模块，共色层表示参数共享。底部两个紫色目标区分跨任务与任务内对齐，青色目标接在因果解码器下方。",
+          "draw": "将文本编码、行为编码、联合编码和条件解码从左到右展开。把文本向量沿底边引至两处交叉注意力，按共享参数着色，并把三项训练损失放在对应输出端。",
+          "revise": "将底边文本特征线与紫色对齐标题分层排放，补清两处上折分支的箭头。保留行为编码列淡显的交叉注意力，与联合编码及解码列的实色块拉开明度。"
+        }
+      }
+    },
+    {
+      "id": "1ebb41af481f",
+      "title": "Memoria: Resolving Fateful Forgetting Problem through Human-Inspired Memory Architecture",
+      "authors": "Sangjun Park and JinYeong Bak",
+      "rank": "Spotlight",
+      "sha256": "3289cfec28f5834b2116373080f9ef0772e3a99b8b51a3d78a770a5a85f8cda6",
+      "sourcePdfSha256": "fd6a24243815e795ab5f5044f16aa7f1c63805cacc62624f0b4aab4126c98b1b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.03052",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/1ebb41af481f.png",
+      "paper": "https://arxiv.org/abs/2310.03052",
+      "conference": "https://icml.cc/virtual/2024/poster/32668",
+      "pdf": "https://arxiv.org/pdf/2310.03052#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三层记忆槽与跨层有向边",
+          "analysis": "黄色工作记忆置于单行槽位，绿色短期记忆占两行网格，青色长期记忆脱离外框排列。蓝色折线带箭头连接部分记忆单元，呈现层内及跨层检索关系。",
+          "draw": "从左至右画出三种记忆存放方式，工作和短期记忆用固定格槽，长期记忆只画带索引的离散节点。依给定连接关系绕行蓝色折线，明确各端箭头。",
+          "revise": "拉宽长期记忆列距并补足右侧留白，避免最外层折线贴边。将短期网格线淡化，逐一核对跨层长边与双向短边的端点，保持未连单元独立。"
+        }
+      }
+    },
+    {
+      "id": "0572ac03c95c",
+      "title": "Neural Encoding and Decoding at Scale",
+      "authors": "Yizi Zhang, Yanchen Wang, Mehdi Azabou, Alexandre Andre, Zixuan Wang, Hanrui Lyu, International Brain Laboratory, Eva L Dyer, Liam Paninski, Cole Lincoln Hurwitz",
+      "rank": "Spotlight",
+      "sha256": "377ababb0b460c98265c7aab4ebe739af0abd547d4d1285ac6d698f0a372024d",
+      "sourcePdfSha256": "004ff2eaa42ca3fb04d757673dad7e118d32131270f166b54047fcc160bf2ea8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/0572ac03c95c.png",
+      "paper": "https://proceedings.mlr.press/v267/zhang25bw.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43679",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Transformer Continuous Behavior",
+      "content": {
+        "zh-CN": {
+          "heading": "神经脉冲与行为的多模态掩码",
+          "analysis": "左区用虚框模拟四种神经和行为遮蔽方式，中区将脉冲栅格、连续曲线、离散行为按时间切成色块。右区三路嵌入汇入共享编码器，随后分路解码。",
+          "draw": "从小鼠记录与行为的双向预测出发，纵列四种掩码任务。把中间三类信号按相同时窗切分，粉橙紫令牌分别叠加时间、模态与会话嵌入，再接共享 Transformer 和分支解码器。",
+          "revise": "加深右区近白的虚线掩码和嵌入注释，统一三列令牌大小。对齐中区各信号的时间分界和取样箭头，左区部分遮蔽的边界仍应落在原信号内部。"
+        }
+      }
+    },
+    {
+      "id": "2a25134625cd",
+      "title": "HaM-World: Soft-Hamiltonian World Models with Selective Memory for Planning",
+      "authors": "Haoyun Tang, Haodong Cui, Keyao Xu, Zhandong Mei, and Kun Wang",
+      "rank": "Poster",
+      "sha256": "b623d9c15b4f1a11a31f5c33b14179aff241057366c85cd5c8059395a2d9da40",
+      "sourcePdfSha256": "d4870b83c4902cc52d5b9580b06959c7616bd9330dfffa7f5c18d90db8f95d0b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.05951",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/2a25134625cd.png",
+      "paper": "https://arxiv.org/abs/2605.05951",
+      "conference": "https://neurips.cc/virtual/2026/poster/151714",
+      "pdf": "https://arxiv.org/pdf/2605.05951#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "哈密顿世界模型的跨步规划与动力学",
+          "analysis": "左边三列从观测向上编码，状态和记忆沿时间横向传递，规划器下接动作。右上以能量曲面展示学习，右下分解状态更新中物理项与网络增量的合流。",
+          "draw": "用虚边大框把架构分成三块。左侧排连续三帧观测、编码器、潜状态和记忆，帧间插入规划器。右上示意能量曲面变化，右下展开位置、动量与上下文的分支更新。",
+          "revise": "将动力学区域的两处加法节点纵向错开，放大混合系数和偏导下标。依照变量标记追踪位置与动量的输出，留意左右框中两者排列次序不同。"
+        }
+      }
+    },
+    {
+      "id": "20f2b4863d5a",
+      "title": "QWHA: Quantization-Aware Walsh-Hadamard Adaptation for Parameter-Efficient Fine-Tuning on Large Language Models",
+      "authors": "Hyesung Jeon, Seojune Lee, Beomseok Kang, Yulhwa Kim, Jae-Joon Kim",
+      "rank": "Poster",
+      "sha256": "7cac3566caeb89ee81499075611c947a52d344fb6a7271fa868d71b502f76b73",
+      "sourcePdfSha256": "6c94684793709114604e09bb5c225c184716a7bb0b226484af07350db9528f16",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.17428",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/20f2b4863d5a.png",
+      "paper": "https://arxiv.org/abs/2509.17428",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009595",
+      "pdf": "https://arxiv.org/pdf/2509.17428#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Trainable Initialization Frozen",
+      "content": {
+        "zh-CN": {
+          "heading": "稀疏系数与逆变换权重支路",
+          "analysis": "左侧输入同时经过蓝色冻结权重和橙色增量支路。右侧数值向量与索引表经向左箭头构成稀疏系数矩阵，底部灰线引入逆沃尔什–哈达玛变换核。",
+          "draw": "把冻结主干和可训练增量画成上下共用输入输出的并行方块。在右侧拆出橙色系数、蓝色索引及稀疏矩阵，用齿轮标初始化对象，另列正负一变换核及其缩放因子。",
+          "revise": "将数值和索引旁的齿轮移到框内留白处，避免盖住首列。检查每个橙色非零项与索引坐标逐一对应，保留逆变换核前的比例和底部快速变换连线。"
+        }
+      }
+    },
+    {
+      "id": "0af85b1f3ce6",
+      "title": "Quantifying Cross-Attention Interaction in Transformers for Interpreting TCR-pMHC Binding",
+      "authors": "Jiarui Li, Zixiang Yin, Haley Smith, Zhengming Ding, Samuel J. Landry, Ramgopal R. Mettu",
+      "rank": "Poster",
+      "sha256": "5d0a4dbba0d7cb6136e418d1a5211008019a9591c3cf724aa1fda575f212c177",
+      "sourcePdfSha256": "be9051885b805ba0f40ffe229388af6746a0757b3ef1a2876dca37a73b2e9a1e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2507.03197",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/0af85b1f3ce6.png",
+      "paper": "https://arxiv.org/abs/2507.03197",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009440",
+      "pdf": "https://arxiv.org/pdf/2507.03197#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "交叉注意力与结构着色对照",
+          "analysis": "两端同视角的灰色带状结构形成前后对照，中间从编码器和解码器引出虚线放大区。绿色框标出解释模块，右侧红蓝着色与上方分类输出分开展示。",
+          "draw": "左右保留同一结构视角，左图旁排三种颜色的输入标签，中间上层画编码器、解码器和分类框，下层放大交叉注意力示意，右图仅在对应带状区域呈现原有色彩。",
+          "revise": "加深放大区被浅绿遮罩压淡的符号，把右下三行重要性标签挪到结构轮廓外。分开分类箭头和解释引线，保留左右视图的朝向与局部着色位置。"
+        }
+      }
+    },
+    {
+      "id": "658450639936",
+      "title": "P(all-atom) Is Unlocking New Path For Protein Design",
+      "authors": "Wei Qu, Jiawei Guan, Rui Ma, Ke Zhai, Weikun Wu, Haobo Wang",
+      "rank": "Spotlight",
+      "sha256": "0a863cae8e80ac1082e40b588bdb7b496c29e4e580dc6c2506c761b4c7be4768",
+      "sourcePdfSha256": "9f6aea68405d3064624be15bc755f354415c4590e382934e744709c8cd66fb81",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/658450639936.png",
+      "paper": "https://proceedings.mlr.press/v267/qu25c.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43525",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "square",
+      "featured": false,
+      "keywords": "AtomDecoder Decoder Unit(1)",
+      "content": {
+        "zh-CN": {
+          "heading": "重复解码单元与多色特征支路",
+          "analysis": "上图以两座竖长框代表首尾解码单元，青、绿、紫三种横块区分并行特征，下方长线贯通主干。下图虚框放大单元内部，彩色条带和小方阵区分特征形态。",
+          "draw": "将网络总览与单元细节上下分区。主干以首末模块和省略号交代重复结构，右端垂直排列三项输出。放大图按行安放矩阵、向量与残差加号，颜色沿同一支路延续。",
+          "revise": "加深下半图紫块内的浅色字，错开中央三条竖线旁的广播标签。在仅穿过横线的位置留断口，真正的汇合处保留加号，核对主干下方长线仍连向两个竖框。"
+        }
+      }
+    }
+  ]
+}

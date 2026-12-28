@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 15,
+  "pages": 32,
+  "next": "data/agent/comparison/16.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "30dc3cda7bd9",
+      "title": "Bridging Layout and RTL: Knowledge Distillation based Timing Prediction",
+      "authors": "Mingjun Wang, Yihan Wen, Bin Sun, Jianan Mu, Juan Li, Xiaoyi Wang, Jing Justin Ye, Bei Yu, Huawei Li",
+      "rank": "Spotlight",
+      "sha256": "682b0e8f5d12e2dfb972d514ef789bae7fa0d52fd8c0a13a1359af680e09354d",
+      "sourcePdfSha256": "e8932ba0b7b9e76042a1b206933f31b2d338ab7f51abb7c4f49286d2c1c2f891",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/30dc3cda7bd9.png",
+      "paper": "https://proceedings.mlr.press/v267/wang25dn.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43998",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Layout RTL-level Timing model Slow EDA Flow",
+      "content": {
+        "zh-CN": {
+          "heading": "寄存器运算图到物理时序电路",
+          "analysis": "上框由粗箭头连接寄存器运算链和含寄生电阻、电容的门电路。下方左右两张简图沿用绿、粉节点，以相反的勾叉提示早期优化与精度之间的取舍。",
+          "draw": "上半幅并置RTL运算依赖和布局后电路，用宽箭头说明设计转换及寄生参数引入。下半幅各画一条时序示例，红蓝虚线描路径，底部并列标注优化时机和精度。",
+          "revise": "拉开上方电路中电容支路和门符号的距离，保留连接点与接地符号。下排把两项勾叉按同一基线排齐，蓝色时钟虚线与黑色实线之间留一条白缝。"
+        }
+      }
+    },
+    {
+      "id": "c3515251330a",
+      "title": "Constrained Decoding for Cross-lingual Label Projection",
+      "authors": "Duong Minh Le, Yang Chen, Alan Ritter, Wei Xu",
+      "rank": "Poster",
+      "sha256": "62c36cd6ae7d194a7aaf65a2445626d7f3ddbaca458184abf9cd0098f01fbec1",
+      "sourcePdfSha256": "1f6cee5e47311b4eac4fbd7e9dee958fb05ea64807afbe22a1c78177e39cc600",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.03131",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/c3515251330a.png",
+      "paper": "https://arxiv.org/abs/2402.03131",
+      "conference": "https://iclr.cc/virtual/2024/poster/19137",
+      "pdf": "https://arxiv.org/pdf/2402.03131#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "English Bambara Translate",
+      "content": {
+        "zh-CN": {
+          "heading": "跨语种实体标记的两条投射路线",
+          "analysis": "左侧沿竖箭头展示带标记翻译和片段匹配。右侧先生成无标记译文，再由虚线把译文作为模板送往解码器，底部弧线指示加标前后文字相同。",
+          "draw": "用英语和班巴拉语上下两行说明实体标签迁移。左路突出一个地名的译文匹配，右路让无标记译文与已标源句共同进入约束解码流程，地名和人名全程以各自颜色追踪。",
+          "revise": "加宽底部两个译文框，让关联实体与下标保持同一行。把模板虚线拐点放在两列空隙内，点弧只跨右侧两个译文框，逐词核对去除标记后的译文一致性。"
+        }
+      }
+    },
+    {
+      "id": "e36c6f860556",
+      "title": "Stop Regressing: Training Value Functions via Classification for Scalable Deep RL",
+      "authors": "Jesse Farebrother, Jordi Orbay, Quan Vuong, Adrien Ali Taiga, Yevgen Chebotar, Ted Xiao, Alex Irpan, Sergey Levine, Pablo Samuel Castro, Aleksandra Faust, Aviral Kumar, Rishabh Agarwal",
+      "rank": "Oral",
+      "sha256": "294a7cba0c544fda1265fd9492f79eea0542dc1526519bddd7cbda99be5b0122",
+      "sourcePdfSha256": "e275f6618ac285ee0cae995e2d613acb257cad8690d69908f58d3976338e50f7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/e36c6f860556.png",
+      "paper": "https://proceedings.mlr.press/v235/farebrother24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35498",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三种价值分布的支点到概率柱",
+          "analysis": "三栏上层分别以交叉线、高斯曲线和一组偏移柱呈现目标值分配，下层对齐五个离散概率位置。紫红色箭头从支点落到柱上，便于比较质量分散范围。",
+          "draw": "在每栏固定五个离散支点，依次展示双点插值、高斯平滑和类别回报分布投影。上层画权重来源，下层按同一概率尺度画柱，用与上层区域同色的箭头连到对应柱。",
+          "revise": "拉开右栏浅红偏移柱和空心支点的轮廓，增强水平投影虚线。将各栏上下标号逐一纵向对齐，保留左栏两个非零柱和中栏高斯尾部对应的两根小柱。"
+        }
+      }
+    },
+    {
+      "id": "ab2a3872cc39",
+      "title": "Solving Time-Dependent Differential Equations with Physical Dynamical Systems",
+      "authors": "Chuan Liu, Yijie Chen, Ruibing Song, Wenhao Huang, Chunshu Wu, Deqian Kong, Ying Nian Wu, Kaiyuan Yang, Ang Li, Tony Geng",
+      "rank": "Oral",
+      "sha256": "473706490ae69a65c18f0ec7a643b760a2cd5bec0be25032f5cc6e9711ee2fd9",
+      "sourcePdfSha256": "e2ce6b6f88b6492294408daed793a57f9577eeb1170fdca0ea28185d9ad5b861",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/ab2a3872cc39.png",
+      "paper": "https://proceedings.mlr.press/v306/liu26s.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71129",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "离散步长取舍与动力系统三模块",
+          "analysis": "左栏用细步和粗步波形讲精度与延迟，中栏把连续演化曲线放在两项局限之上。右栏并列空间耦合、动态非线性和分层积分，底部重新画出连续轨迹。",
+          "draw": "按求解难题、现有动力系统、改进设计分栏。前两栏用状态曲线及节点小图解释限制，右侧加宽，分别用正负耦合支路、可变系数波形和积分链表现三个模块。",
+          "revise": "减少嵌套框的线宽，把中栏节点图的时刻标签与红色局限文字分开。右上三个模块标题统一两行，留足积分级联的末端空间，保持下方速度和能效标注各自的量级。"
+        }
+      }
+    },
+    {
+      "id": "54d65d3effca",
+      "title": "DPO Meets PPO: Reinforced Token Optimization for RLHF",
+      "authors": "Han Zhong, Zikang Shan, Guhao Feng, Wei Xiong, Xinle Cheng, Li Zhao, Di He, Jiang Bian, Liwei Wang",
+      "rank": "Spotlight",
+      "sha256": "8209d5a7aff89044d42a110223ffbd827f7e8a3ff969e70ecb46609a2f64ed5b",
+      "sourcePdfSha256": "70bac1e51fd14d9c58f901a6750d21b7d9da9b7cb80189aa2dfafb41d9e28650",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/54d65d3effca.png",
+      "paper": "https://proceedings.mlr.press/v267/zhong25b.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45726",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Reward LM Policy Sentence-Wise",
+      "content": {
+        "zh-CN": {
+          "heading": "句级奖励与词元奖励并排对照",
+          "analysis": "两个灰边圆角框各从偏好文档通向奖励网络，再经相同的策略优化步骤抵达语言模型。首段箭头标签与粉色奖励条共同点明学习方法和奖励粒度的变化。",
+          "draw": "对齐两套偏好学习流程的文档对、奖励网络和策略网络，在首段箭头上分别写 MLE 与 DPO。把句级、词元级标在网络中央，两个末段箭头均标 PPO。",
+          "revise": "将浅粉色箭头文字改为深玫红，降低神经元阴影强度，使奖励条上的两行文字清晰。保持两框中网络节点位置相同，凸显首段学习方法之别。"
+        }
+      }
+    },
+    {
+      "id": "8d8c14b2abd4",
+      "title": "TG-RAG: A Retrieval-Augmented Framework for Reasoning Guidance in Specialized Domains",
+      "authors": "Liang Su, Mingyang Zhang, Yun Xiong, Tengfei Liu, Siwei Zhang, Xi Chen, Li Sun",
+      "rank": "Oral",
+      "sha256": "55ef5d79865f463bb726f197109a43e6f835dd126856c200bdb52653d326654c",
+      "sourcePdfSha256": "fbdca116dad3689eede85cd242a6e4baa0cbad021acbb439509febed536e1f1b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/8d8c14b2abd4.png",
+      "paper": "https://proceedings.mlr.press/v306/su26p.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71061",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Prompt Engineering Retrieved-Augmented User Query",
+      "content": {
+        "zh-CN": {
+          "heading": "三类引导在推理中的位置",
+          "analysis": "顶端共享同一用户问题，下面三排由机器人箭头分隔输入和输出。前两排的蓝色下划线集中在输入，底排引导句转到输出侧，穿插于生成片段间。",
+          "draw": "以同一专业问题串起提示工程、检索增强与动态引导三行。白色输入框接蓝色输出框，前两行强调预先给出的规则或材料，末行交替标出引导与生成内容。",
+          "revise": "保留底行较宽的输出区，加深其蓝底使白色引导句更清楚，给生成行配浅色内衬；上两行缩短下划线到实际引导片段，避免误标共有说明。"
+        }
+      }
+    },
+    {
+      "id": "26869b8c92b9",
+      "title": "Trained Random Forests Completely Reveal your Dataset",
+      "authors": "Julien Ferry, Ricardo Fukasawa, Timothée Pascal, Thibaut Vidal",
+      "rank": "Oral",
+      "sha256": "e091d18482ea04ca48d2a62f081e8f336918c2c540dd451b1902edc697c9e081",
+      "sourcePdfSha256": "e4b6e36fd4a5896928f9fd108de4bcf7d958ada190245b05535650770d9571cb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/26869b8c92b9.png",
+      "paper": "https://proceedings.mlr.press/v235/ferry24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35504",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Class 0: 2 examples Class 1: 0 example Class 0: 0 example",
+      "content": {
+        "zh-CN": {
+          "heading": "不同特征缺席时的两棵决策树",
+          "analysis": "左右根节点都有相同的两类样本数，分裂特征各异。方框首行列阈值，下两行记录分类计数，右树多出一层分支，底部图名注明各自未使用的属性。",
+          "draw": "并排绘制两棵二分类树，在非叶节点上方列出特征下标和阈值，每框逐行写两类样本数。用细黑箭头连父子节点，下方标注训练时各自排除的属性。",
+          "revise": "让两棵树根部对齐，按深度划分水平层次，保留右树更深的末层。核对每个父框的分类计数等于两个子框之和，叶框只保留计数行。"
+        }
+      }
+    },
+    {
+      "id": "e726fb4d97da",
+      "title": "MAESTRO : Adaptive Sparse Attention and Robust Learning for Multimodal Dynamic Time Series",
+      "authors": "Payal Mohapatra, Yueyuan Sui, Akash Pandey, Stephen Xia, Qi Zhu",
+      "rank": "Spotlight",
+      "sha256": "53ffa2a7ec6b470e213f4102ac25e8cf2771f852f56787f976062c9727f548b2",
+      "sourcePdfSha256": "ad8a5c5f80ae6049ba953e3a2a6085798dab144a3a06255e151d85c4c85fb8f1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.25278",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/e726fb4d97da.png",
+      "paper": "https://arxiv.org/abs/2509.25278",
+      "conference": "https://neurips.cc/virtual/2025/poster/120241",
+      "pdf": "https://arxiv.org/pdf/2509.25278#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "传感器缺段与跨模态注意力",
+          "analysis": "左上四条彩色信号以斜纹标出不同时间的缺段，底部对比按时间堆叠和按模态分组的连接。右上黑方块实线与灰圆虚线展示准确率随缺失比例的变化。",
+          "draw": "为四路传感器画同步时间窗，在各自缺失处填同色斜纹。下方给出传统映射和动态模态注意力的两种排布，右上放带形状标记的缺失率对照曲线。",
+          "revise": "加深浅蓝信号和缺失斜纹的边界，把两条引导细线移出图例文字区。下方跨模态弧线分配不同高度，核查缺失色块、传感器名和上方波形配色一致。"
+        }
+      }
+    }
+  ]
+}

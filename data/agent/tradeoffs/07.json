@@ -1,0 +1,264 @@
+{
+  "purpose": "tradeoffs",
+  "page": 7,
+  "pages": 19,
+  "next": "data/agent/tradeoffs/08.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "57c620235c35",
+      "title": "HOT: Hadamard-based Optimized Training",
+      "authors": "Seonggon Kim, Juncheol Shin, Seung-taek Woo and Eunhyeok Park",
+      "rank": "Poster",
+      "sha256": "8fc3f0423b0d4fef0807d1ae18bd6ba727c9ba0fb145ef48d2b4bef3e029cf33",
+      "sourcePdfSha256": "ff7101a4a282a67cae1566a1767d79979cbd3ea5293ab4c7dc90347c2ed9323d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.21261",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/57c620235c35.png",
+      "paper": "https://arxiv.org/abs/2503.21261",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33033",
+      "pdf": "https://arxiv.org/pdf/2503.21261#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Batch Size LoRA LBP-WHT",
+      "content": {
+        "zh-CN": {
+          "heading": "批量增长与显存容量红线",
+          "analysis": "五组柱从左至右按倍增批量排列，灰、绿、橙、黄四柱随批量明显升高，两根蓝柱较低。红色水平虚线横贯图面，直接标出单卡显存容量的位置。",
+          "draw": "以批量大小为横轴、显存占用为纵轴，将六种训练方式按固定顺序分组。用深浅蓝表示两种目标配置，在显卡实际容量处画红虚线并在左侧空白标型号。",
+          "revise": "收细红色容量线，避免盖住批量为二百五十六时相邻柱的边界。把型号文字抬离虚线，保留纵轴零起点及最大批量下四根高柱之间的细微差别。"
+        }
+      }
+    },
+    {
+      "id": "43b147744281",
+      "title": "HiPART: Hierarchical Pose AutoRegressive Transformer for Occluded 3D Human Pose Estimation",
+      "authors": "Hongwei Zheng, Han Li, Wenrui Dai, Ziyang Zheng, Chenglin Li, Junni Zou, Hongkai Xiong",
+      "rank": "Poster",
+      "sha256": "30f4f957c80fc8f993996fefd7196d022c5fac6bd27c88658a9fe99e5b69bea0",
+      "sourcePdfSha256": "4a7d8eaec20607b2e8249bb4b1bd0b52481af9dfd165d5be8e1a70a5a91f02a6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.23331",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/43b147744281.png",
+      "paper": "https://arxiv.org/abs/2503.23331",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33905",
+      "pdf": "https://arxiv.org/pdf/2503.23331#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Lifting Temporal Visual",
+      "content": {
+        "zh-CN": {
+          "heading": "姿态增密路线与计算量气泡",
+          "analysis": "上半部红叉标注额外时序和视觉模块，绿勾对应提升到三维之前的二维姿态增密。下方气泡以参数量和关节误差定位方法，直径表示推理计算量。",
+          "draw": "把三条姿态估计路线纵向对齐，给增密路线配从稀疏到分层的骨架缩图。下方绘参数量与关节误差气泡图，按直径映射计算量，用引线标明相近的误差读数。",
+          "revise": "增大灰色骨架线的对比度。把右侧同列的三个 MixSTE 标签移至气泡外侧，细线引回对应帧数的圆心，保留 42.0 与 42.4 毫米两处独立读数。"
+        }
+      }
+    },
+    {
+      "id": "83833d7295b1",
+      "title": "MADTP: Multimodal Alignment-Guided Dynamic Token Pruning for Accelerating Vision-Language Transformer",
+      "authors": "Jianjian Cao and Peng Ye and Shengze Li and Chong Yu and Yansong Tang and Jiwen Lu and Tao Chen",
+      "rank": "Poster",
+      "sha256": "a2b0d17ffc72e79b132feeec8f2a3bddd6868046368c1f0b8c6e06434465b2d4",
+      "sourcePdfSha256": "172bb6421f6cb77412fc76a13a02f8e1b30f835e7a6cb6fa33168847ebf0d8df",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.02991",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/83833d7295b1.png",
+      "paper": "https://arxiv.org/abs/2403.02991",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/29185",
+      "pdf": "https://arxiv.org/pdf/2403.02991#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四种剪枝方案的算量精度折线",
+          "analysis": "横轴为计算量，纵轴为测试准确率。蓝色五边形、橙方块、绿三角和红星配合四种线型，既能沿线读取压缩方案的变化，也能横向比较相近计算预算下的表现。",
+          "draw": "以实际计算量定位每次测试，在同一坐标中画四条带点折线。静态剪枝及其引导版本用橙方与绿三角区别，动态方案用红星实线突出，右下留作图例。",
+          "revise": "淡化点划网格。右上红星和绿三角距离较近，可用细白边分离标记，保持原始横坐标差异及各条折线的连接顺序。"
+        }
+      }
+    },
+    {
+      "id": "7b9612094cc6",
+      "title": "WikiCLIP: An Efficient Contrastive Baseline for Open-domain Visual Entity Recognition",
+      "authors": "Shan Ning, Longtian Qiu, Jiaxuan Sun, Xuming He",
+      "rank": "Highlight",
+      "sha256": "e1b711f7ced12ac48de8f59fadda368109b210e8702eb5095a25f7acc66fc3e4",
+      "sourcePdfSha256": "41bd060743edd28bf9baf11a98f808a2f4d82a1d05e6590e3c9b75616bc79087",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.09921",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/7b9612094cc6.png",
+      "paper": "https://arxiv.org/abs/2603.09921",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/39542",
+      "pdf": "https://arxiv.org/pdf/2603.09921#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "时延趋势带外的橙色菱形",
+          "analysis": "横轴按对数展开推理时延，纵轴表示未见实体准确率。红色虚线与浅红带标出基线趋势和典型区域，蓝圆、绿方与左上橙色菱形区分三类方法。",
+          "draw": "将未见实体准确率对推理时延画成带直接标注的散点图，横轴按倍增刻度排布。给基线趋势叠加半透明区域，以蓝圆和绿方标识两组对照，用带框橙色标签突出目标方法。",
+          "revise": "把贴在红色趋势线上的蓝色方法名稍向上移，右侧两组蓝圆用短引线辨别。保留红带的实际边界和含义，横轴用向左的提示明确低时延方向。"
+        }
+      }
+    },
+    {
+      "id": "084d5cf9bf3c",
+      "title": "Scaling Laws for Sparsely-Connected Foundation Models",
+      "authors": "Elias Frantar, Carlos Riquelme, Neil Houlsby, Dan Alistarh, Utku Evci",
+      "rank": "Spotlight",
+      "sha256": "82c82e5837806c866870a511fe02ca715aa773f1ccd9ca3a6be294c567633cba",
+      "sourcePdfSha256": "375a1768ebbde8791795049a3a710f65e79df57aac7734421f8bbfd1f8b30e68",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2309.08520",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/084d5cf9bf3c.png",
+      "paper": "https://arxiv.org/abs/2309.08520",
+      "conference": "https://iclr.cc/virtual/2024/poster/18075",
+      "pdf": "https://arxiv.org/pdf/2309.08520#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "extrapolation Predicted L fitting data",
+      "content": {
+        "zh-CN": {
+          "heading": "损失外推与最优稀疏度等值线",
+          "analysis": "左侧蓝点和橙点分别表示拟合与外推数据，沿黑色参考虚线排列。右侧在双对数坐标中以颜色区分稀疏度，同色虚线和点线分列两种计算成本。",
+          "draw": "用一对图衔接缩放律验证与成本估计。左图横放预测损失、纵放实测损失，突出外推点。右图按非零参数量绘预训练计算量，为每档稀疏度画两种线型并叠黑色基准。",
+          "revise": "将右图图例拆为线型和稀疏度两组移出曲线区，加长虚线图例样段。弱化左图参考线以露出橙色外推点，检查蓝色零稀疏度线与黑色基准仍能分辨。"
+        }
+      }
+    },
+    {
+      "id": "93921e3878fa",
+      "title": "Accelerating Streaming Video Large Language Models via Hierarchical Token Compression",
+      "authors": "Yiyu Wang, Xuyang Liu, Xiyan Gui, Xinying Lin, Boxue Yang, Chenfei Liao, Tailai Chen, Linfeng Zhang",
+      "rank": "Poster",
+      "sha256": "dd1e1ce0b8b7bffae4510e493e9ce0d05f3ce3fd56e49ac99096462b0f36756f",
+      "sourcePdfSha256": "0b6a4904c91ad68c3eb028187a6fa846c176d9cfa541cb2a45ff4729a13098e1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.00891",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/93921e3878fa.png",
+      "paper": "https://arxiv.org/abs/2512.00891",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/36868",
+      "pdf": "https://arxiv.org/pdf/2512.00891#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "LLaVA Qwen2 Time Distribution (%)",
+      "content": {
+        "zh-CN": {
+          "heading": "图像与两档视频的推理耗时分解",
+          "analysis": "两种模型各占三条等长横条，依次为图像和两种帧数的视频。蓝、绿、金三段按顺序表示视觉编码、投影与语言模型预填充，粗体突出视频中的蓝段占比。",
+          "draw": "为每个模型画三条百分比堆叠条，共用零到百分之百的横轴。将图像、32 帧视频、64 帧视频标签排在条上方，三阶段耗时按执行次序切分，段内居中写百分数。",
+          "revise": "扩大最窄绿色投影段内标签与白色分隔线的间距，必要时把数字引到条外。增加两模型之间的组距，核对六根条都以百分之百收尾，保留蓝段的局部加粗。"
+        }
+      }
+    },
+    {
+      "id": "800ff8350a5a",
+      "title": "Occlusion-aware Text-Image-Point Cloud Pretraining for Open-World 3D Object Recognition",
+      "authors": "Khanh Nguyen, Ghulam Mubashar Hassan, Ajmal Mian",
+      "rank": "Poster",
+      "sha256": "8f5e1b0a5a941aadad52fffa6263178a0b894f8c25a7ca21024ec869d8e94c27",
+      "sourcePdfSha256": "0f1484205411185283240936f6c9ed7ae89ab8637db596ca377be47a3764ebf8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.10674",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/800ff8350a5a.png",
+      "paper": "https://arxiv.org/abs/2502.10674",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/32654",
+      "pdf": "https://arxiv.org/pdf/2502.10674#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "遮挡点云、跨任务雷达与开销曲线",
+          "analysis": "左栏用两把椅子的完整和残缺点云引出下方成对准确率柱。中间五轴雷达比较不同任务，右栏上下两条曲线图分别展示点词元数量增加时的计算量和延迟。",
+          "draw": "用竖虚线分成三栏，左上并置完整与遮挡点云，左下按方法比较两个数据集。中栏以五项识别和检测任务作雷达轴，右栏共用点词元横轴画计算量与延迟，末端标比值。",
+          "revise": "给右栏末端数值和红色倍率箭头预留横向空白，保持上下两图测点对齐。把雷达轴名移至圆周之外，左栏柱图与右栏曲线分别保留图例，避免把同色数据集当成模型。"
+        }
+      }
+    },
+    {
+      "id": "ae70beeb925e",
+      "title": "Align While Search: Belief-Guided Exploratory Inference for World-Grounded Embodied Agents",
+      "authors": "Seohui Bae, Jeonghye Kim, Youngchul Sung, Woohyung Lim",
+      "rank": "Poster",
+      "sha256": "ce903a08a05b8ea4246d81905ae478ed4fc94c525bbe395f55b9250d9405c51f",
+      "sourcePdfSha256": "68695629f8e482ae2faa76204ec3f70151a9eea8ae1f8dd33e6a27961fa3c94f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.24461",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/ae70beeb925e.png",
+      "paper": "https://arxiv.org/abs/2512.24461",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/39011",
+      "pdf": "https://arxiv.org/pdf/2512.24461#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "断轴散点看任务开销与成功率",
+          "analysis": "横轴给出每个任务消耗的词元数，纵轴断开以分辨高成功率区。圆点代表基线，两枚叉号落在同一高度，可直接比较两种 AWS 的开销。",
+          "draw": "画一张推理成本散点图，用上下两段共享同一词元轴来展示相距较远的成功率区间。在断口两端画斜线，用短引线给圆点和叉号标出方法与年份。",
+          "revise": "将两枚相邻的 AWS 叉号分别向右上和右下引出标签，给 RAFA 圆点与文字框增加空隙。保留原断轴范围和两枚叉号相同的纵坐标。"
+        }
+      }
+    }
+  ]
+}

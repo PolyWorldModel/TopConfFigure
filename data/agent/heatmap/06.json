@@ -1,0 +1,202 @@
+{
+  "purpose": "heatmap",
+  "page": 6,
+  "pages": 6,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "c1e978b364c9",
+      "title": "Neuro-Spectral Architectures for Causal Physics-Informed Networks",
+      "authors": "Arthur Bizzi, Leonardo M. Moreira, Márcio Marques, Leonardo Mendonça, Christian Júnior de Oliveira, Vitor Balestro, Lucas dos Santos Fernandez, Daniel Yukimura, Pavel Petrov, João M. Pereira, Tiago Novello, Lucas Nissenbaum",
+      "rank": "Poster",
+      "sha256": "f8e0e2d53966c35f968a2aff854b26c9d4327097467362fab0f4da752eca7b6f",
+      "sourcePdfSha256": "6aeef76a09a537f1a8f54f204b9cf98b1bbbfe7eea6e4daabfd82db71d688e33",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.04966",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/c1e978b364c9.png",
+      "paper": "https://arxiv.org/abs/2509.04966",
+      "conference": "https://neurips.cc/virtual/2025/poster/119441",
+      "pdf": "https://arxiv.org/pdf/2509.04966#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "分层波场快照与误差随时间变化",
+          "analysis": "左边三行按物理时刻排布，六列对照真值和五种模型，水平虚线标介质分界，每行独立色条。右图以对数纵轴追踪各模型随训练秒数变化的相对误差。",
+          "draw": "将波场真值放首列，模型预测逐列跟随，每个时刻共享一条红白蓝对称色标。在末行下对齐各模型的相对均方误差，旁列另画训练耗时对相对二范数误差的曲线。",
+          "revise": "把介质虚线调为中灰细线，避免掩盖反射波前。保留三行各自的色限，右图用轻量线型区分低误差处的重叠轨迹，切勿延长实际训练时间。"
+        }
+      }
+    },
+    {
+      "id": "c084a75e9dde",
+      "title": "Many Experiments, Few Repetitions, Unpaired Data, and Sparse Effects: Is Causal Inference Possible?",
+      "authors": "Felix Schur, Niklas Pfister, Peng Ding, Sach Mukherjee, Jonas Peters",
+      "rank": "Spotlight",
+      "sha256": "eac13d5dabe175b159e74014ffdf17bc8670ac11997fe4c2bbd202d6cc3fbc44",
+      "sourcePdfSha256": "0cf51b5998688d494431dbb3b85eaf52b239912ae9a1409d050723bf820d534c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/c084a75e9dde.png",
+      "paper": "https://proceedings.mlr.press/v306/schur26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62411",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双热图对照环境数与估计误差",
+          "analysis": "左右两幅矩阵按相同的环境数量和单环境样本量排列。左图色彩以横条为主，右图沿横向也有明显变化，共用的绿黄橙色标给出平均绝对误差。",
+          "draw": "用两张五行七列热图并列比较估计器，列从左到右增加环境数，行从下到上增加每个环境的观测数。右侧放一个共用误差色标，绿色对应小误差。",
+          "revise": "为底部环境数的倍率标记预留独立空间，将右侧误差公式与色标刻度稍微拉开。保留两个矩阵完全相同的颜色映射和原色标的非等差刻度。"
+        }
+      }
+    },
+    {
+      "id": "3dbf59816bf8",
+      "title": "Noise-conditioned Energy-based Annealed Rewards (NEAR): A Generative Framework for Imitation Learning from Observation",
+      "authors": "Anish Abhijit Diwan, Julen Urain, Jens Kober, Jan Peters",
+      "rank": "Poster",
+      "sha256": "473efd58d35e66812d2b1746be37bea49a7f61afdeeb6347b727a64182f9c0d0",
+      "sourcePdfSha256": "e5c702c86500e0c425438f97dbfbf1274a7f1c054c922ae77d34c473b2c6827e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2501.14856",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/3dbf59816bf8.png",
+      "paper": "https://arxiv.org/abs/2501.14856",
+      "conference": "https://iclr.cc/virtual/2025/poster/30464",
+      "pdf": "https://arxiv.org/pdf/2501.14856#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "迷宫局部奖励随训练轮次变化",
+          "analysis": "左边从折角迷宫框出可达区域，中间六格按列推进训练轮次，绿圈固定当前状态，粉圈显示样本位置。右边用平滑色场和斜切色块概括两类奖励地形。",
+          "draw": "从迷宫竖直通道拉出局部放大图，按两种奖励机制和三个训练时刻排成矩阵，叠加状态与采样空心圈。末列单列地形示意，共享上红下蓝的高低标尺。",
+          "revise": "加粗粉圈外沿并加浅色衬边，保证深蓝区和红区都能辨清重叠样本。保持六格绿圈的相对坐标与通道宽度一致，色条顶端仍表示低奖励。"
+        }
+      }
+    },
+    {
+      "id": "35a5e8d03aad",
+      "title": "The Effect of Optimal Self-Distillation in Noisy Gaussian Mixture Model",
+      "authors": "Kaito Takanami, Takashi Takahashi and Ayaka Sakata",
+      "rank": "Poster",
+      "sha256": "b4c633d59350afbb7cd7e3f4c5fcc4704c48a631e23eea0940a95d8717567997",
+      "sourcePdfSha256": "eff0a86ea9823fefb5bff90cc910c7fe6ca5935fdf5a08d34e74a07950b69328",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2501.16226",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/35a5e8d03aad.png",
+      "paper": "https://arxiv.org/abs/2501.16226",
+      "conference": "https://neurips.cc/virtual/2025/poster/116415",
+      "pdf": "https://arxiv.org/pdf/2501.16226#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "自蒸馏误差改善的亮色窄带",
+          "analysis": "横轴为α，纵轴为Δ，右侧细色条把紫至黄的颜色映射到误差改善量。靠左第二列在较低Δ处形成亮黄带，向右逐列过渡为蓝紫色。",
+          "draw": "将两参数组合下的误差差值画成离散方格热图，α向右增大、Δ向上增大。以深紫到青绿再到明黄表示改善量递增，标题写出两项相减的次序，右侧附连续色标。",
+          "revise": "增宽色条与矩阵的间隙，统一小数刻度精度，给标题中星号和上标留足高度。使用原始单元格边界，关闭平滑插值，防止第二列亮区向两侧扩散。"
+        }
+      }
+    },
+    {
+      "id": "95593b198a0b",
+      "title": "Surgery: Mitigating Harmful  Fine-Tuning for Large Language Models via Attention Sink",
+      "authors": "Guozhi Liu, Weiwei Lin, Tiansheng Huang, Ruichao Mo, Qi Mu, Xiumin Wang, Li Shen",
+      "rank": "Spotlight",
+      "sha256": "fb4e947ba4744135446c2d7d460b4ec9856837e86aab2def7ad15e0d1ae47cc5",
+      "sourcePdfSha256": "4334f5e5779e5e2fe970bbcb10a7fa6aa852bdc966ce320aa8fbeee1e5abb373",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/95593b198a0b.png",
+      "paper": "https://proceedings.mlr.press/v306/liu26cf.html",
+      "conference": "https://icml.cc/virtual/2026/poster/66119",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "heatmap",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三角注意力图抽取首列均值",
+          "analysis": "两幅下三角热力图共用紫至黄的色标。红虚框圈出首个键所在列，再以弧形箭头把该列横放到三角留白处，均值和条带明暗一同呈现两颗注意力头的差别。",
+          "draw": "并列绘制高、低汇聚值的因果注意力矩阵，查询向下、键向右。用细红框提取首列，在各自右上空白区按原顺序排为横向色块，旁注求均值的表达式及结果。",
+          "revise": "将首列红虚框和纵轴刻度拉开，在首列下方为特殊词元标记留独立位置。把均值数字居中放在色条上方，防止弧箭头遮住开头色块，保持两图共用色阶。"
+        }
+      }
+    },
+    {
+      "id": "01b0f11d5120",
+      "title": "Universal Redundancies in Time Series Foundation Models",
+      "authors": "Anthony Bao, Venkata Hasith Vattikuti, Jeffrey B. Lai, William Gilpin",
+      "rank": "Spotlight",
+      "sha256": "9e65e01ccbf32027571df620c98027aa2ad94cf697772cb698ccb9dd214e0db8",
+      "sourcePdfSha256": "4f4b8f3fa018ed7001effa13b81f7533afd4704fe5ecedfa749c85fa7e4e1092",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/01b0f11d5120.png",
+      "paper": "https://proceedings.mlr.press/v306/bao26c.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65406",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "heatmap",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Forecast Context Layer 1",
+      "content": {
+        "zh-CN": {
+          "heading": "预测热图展开中间八层的重复纹理",
+          "analysis": "左上分开历史波形和预测段，右上两图按层展示熵与注意力秩。中排抽取首尾各两层的红蓝归因图，用括线将省略处展开成底排八幅小图，便于比较中间层纹理。",
+          "draw": "将时间序列预测示例与逐层熵、秩曲线并列，下一行按词元编号和时间步绘制首尾层归因热图。由中央省略号下引括线展开中间各层，采用一致的红蓝色阶与时间范围。",
+          "revise": "加大首幅热图的词元编号和时间步刻度，缩细指向局部纹理的黑箭头。给下方八张小图补齐对应层号，明确上方统计图从零开始的索引与热图层号间的对应。"
+        }
+      }
+    }
+  ]
+}

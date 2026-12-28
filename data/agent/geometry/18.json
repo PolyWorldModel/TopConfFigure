@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 18,
+  "pages": 24,
+  "next": "data/agent/geometry/19.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "6ecbe90bc365",
+      "title": "Marginal Causal Flows for Validation and Inference",
+      "authors": "Daniel de Vassimon Manela, Laura Battaglia, Robin J. Evans",
+      "rank": "Poster",
+      "sha256": "96fbfc29c8dabd1ff2c8b712f506e806d191c65a6996b6d003c21a00f6090a44",
+      "sourcePdfSha256": "77e406cf837cef2be49580551fcc91c0c1391a8348841aec38a58bc9b47a2080",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.01295",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/6ecbe90bc365.png",
+      "paper": "https://arxiv.org/abs/2411.01295",
+      "conference": "https://neurips.cc/virtual/2024/poster/92962",
+      "pdf": "https://arxiv.org/pdf/2411.01295#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三角因果图的分色参数式",
+          "analysis": "协变量 Z 位于顶点，处理 T 与结果 Y 横列底部。青色公式对应协变量及处理机制，红色标出干预下的依赖项，蓝色沿底边给出边际因果效应。",
+          "draw": "将三个变量放进黑边空心圆，以青箭头连接 Z 到 T，红箭头连接 Z 到 Y，蓝箭头连接 T 到 Y。按箭头颜色在三角形外围排版相应分布函数和参数式。",
+          "revise": "左右扩充画布，为处理机制长式与右侧两行依赖式留边。调整底边蓝式的基线，让逆函数上标远离节点轮廓，保留干预算子及条件符号。"
+        }
+      }
+    },
+    {
+      "id": "a488269f254a",
+      "title": "Vector Quantization in the Brain: Grid-like Codes in World Models",
+      "authors": "Xiangyuan Peng, Xingsi Dong, Si Wu",
+      "rank": "Spotlight",
+      "sha256": "8d1ab381c619694670c36de4ad3a807fd9e70b5d8a2f0ec1413dd22cbf1607fc",
+      "sourcePdfSha256": "4a69022987192ee50e9b78ad83cc22d5b12acfe1a94420d4c9560b4996df9a25",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.16039",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/a488269f254a.png",
+      "paper": "https://arxiv.org/abs/2510.16039",
+      "conference": "https://neurips.cc/virtual/2025/poster/118501",
+      "pdf": "https://arxiv.org/pdf/2510.16039#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "CANN Template matching Neural space",
+      "content": {
+        "zh-CN": {
+          "heading": "环面神经场与吸引子能量谷",
+          "analysis": "左上环面绿点表示神经元，中央蓝色能量曲面与下方等高线对应，旁列环面热点展示吸引子。右侧给出模板匹配，底行追踪动作下的热点位置并连接周期图案。",
+          "draw": "用五块画面串起连续吸引子网络。由环面网格过渡到悬在等高线上的多谷曲面，引线连接谷底与环面活动斑点，再画输入匹配、各动作后的热点和展开的周期网格。",
+          "revise": "拉开中央三条灰色引线与角度下标，保持每条线指向各自谷底。统一底排环面的观察角度、大小和色阶，只按原图移动活动斑点，保留末幅橙色环绕方向。"
+        }
+      }
+    },
+    {
+      "id": "50a16e798b53",
+      "title": "No Soundness in the Real World: On the Challenges of the Verification of Deployed Neural Networks",
+      "authors": "Attila Szász, Balázs Bánhelyi, Márk Jelasity",
+      "rank": "Spotlight",
+      "sha256": "fc2ee8797b766b2d555bd46d0e91b583fd847afcec56c21c5f7f384f6e2e2459",
+      "sourcePdfSha256": "e5efcd8058312d32724cefdf2146cb3bffa340a02fffb6942d91661def6e02ae",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/50a16e798b53.png",
+      "paper": "https://proceedings.mlr.press/v267/szasz25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44704",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Theoretical Model",
+      "content": {
+        "zh-CN": {
+          "heading": "四种决策边界与输入敏感域",
+          "analysis": "四格中同一输入和黑圈位置恒定，蓝黄区域由斜直线逐渐变为起伏边界。观察边界是否切入圆内、中心点落在哪种底色上，可区分模型及部署环境。",
+          "draw": "以二乘二画布比较理论分类器和三个部署环境。在相同相对位置标出输入叉号及敏感域圆圈，复用两种类别填色，依次绘制直线、弯折线和多峰边界。",
+          "revise": "锁定四格坐标比例和圆心位置，适度区分敏感域轮廓与分类边界的线宽。保留左下边界穿圆的位置及右下中心点所在色区，避免曲线平滑改变归属。"
+        }
+      }
+    },
+    {
+      "id": "9a04ed85530f",
+      "title": "Multi-Agent Imitation Learning: Value is Easy, Regret is Hard",
+      "authors": "Jingwu Tang, Gokul Swamy, Fei Fang, Zhiwei Steven Wu",
+      "rank": "Poster",
+      "sha256": "63f07adef9591a9fe34bcd5ae3068798e40395ad538b61472b310d5327bdacc5",
+      "sourcePdfSha256": "76ba7a2b210fe3b6cc2caedb769a11597617de69f7b30c69a5506c1e43eabb52",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.04219",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/9a04ed85530f.png",
+      "paper": "https://arxiv.org/abs/2406.04219",
+      "conference": "https://neurips.cc/virtual/2024/poster/95215",
+      "pdf": "https://arxiv.org/pdf/2406.04219#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Regret Equivalence Value",
+      "content": {
+        "zh-CN": {
+          "heading": "遗憾等价到价值等价的单向蕴含",
+          "analysis": "橙色遗憾等价框与灰色价值等价框分列两端。上方橙箭头向右贯通，下方反向灰箭头被斜杠截断，箭头上方限定奖励与偏离类的完备条件。",
+          "draw": "将两个理论概念排成同宽圆角块，以源概念的橙色画正向蕴含，用灰色反向箭头配单斜杠表示逆向不成立。完备性条件居中置于两块之间的箭头上方。",
+          "revise": "压暗橙色底以增强白色斜体的辨识度，拉开上下箭头间距。让否定斜杠只穿过左向灰线，条件文字仍覆盖整组逻辑关系。"
+        }
+      }
+    },
+    {
+      "id": "4bbc48cabac0",
+      "title": "Neural Signed Distance Function Inference through Splatting 3D Gaussians Pulled on Zero-Level Set",
+      "authors": "Wenyuan Zhang, Yu-Shen Liu, Zhizhong Han",
+      "rank": "Poster",
+      "sha256": "291535c8699ccfd7173fe1f9bae37b834b7d5dcd5741643c74aaddb111291568",
+      "sourcePdfSha256": "561a2d98c947341fd814677e8e99ad97c46ac61c6508986822272540fe392b49",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.14189",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/4bbc48cabac0.png",
+      "paper": "https://arxiv.org/abs/2410.14189",
+      "conference": "https://neurips.cc/virtual/2024/poster/93456",
+      "pdf": "https://arxiv.org/pdf/2410.14189#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Pulling Rasterization Regularizing",
+      "content": {
+        "zh-CN": {
+          "heading": "高斯圆盘向零水平集对齐",
+          "analysis": "左侧绿色椭球散布在虚曲线附近，中上用粉箭头区分高斯中心和查询点的牵引，中下三格解释压薄、相切和正交约束，右侧给出对齐圆盘与距离场。",
+          "draw": "围绕一条弧形零水平集绘制三段流程。左边画图像与高斯渲染的往返，中间上排展开两类牵引、下排展开三个几何损失，右边以上下两幅对照圆盘排列和有符号距离场。",
+          "revise": "错开牵引图中虚线圆盘的上下标与粉色向量，让黄色法向量和粉色梯度各有独立落点。保持切向与正交损失的角度标记，以及右边两幅弧线的对应方向。"
+        }
+      }
+    },
+    {
+      "id": "a95724f54d41",
+      "title": "Scalable Diffusion for Materials Generation",
+      "authors": "Sherry Yang, KwangHwan Cho, Amil Merchant, Pieter Abbeel, Dale Schuurmans, Igor Mordatch, Ekin Dogus Cubuk",
+      "rank": "Poster",
+      "sha256": "eebde518311b25fe99c7c341cee07599cc92ed3b36a8bcc4545dbcad4b13e5e8",
+      "sourcePdfSha256": "9d00cff7306a4862e068612f801af95417833c80282ce555425496ea425c1224",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2311.09235",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/a95724f54d41.png",
+      "paper": "https://arxiv.org/abs/2311.09235",
+      "conference": "https://iclr.cc/virtual/2024/poster/17481",
+      "pdf": "https://arxiv.org/pdf/2311.09235#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Crystal Unit Cell Parameters",
+      "content": {
+        "zh-CN": {
+          "heading": "晶胞坐标映射到周期表张量",
+          "analysis": "左侧紫绿球标识钠与氯，中部矩阵给出晶胞边长和角度。右侧以周期表行列搭建立体格，沿深度存放坐标分量，重复的格体表示每种元素的原子容量。",
+          "draw": "从双色晶格和两个原子坐标例子出发，单列晶胞参数，再把元素周期表画成斜视立方网格。用同色格突出钠和氯，按深度写入三维分量，用括号分清周期、族和原子容量。",
+          "revise": "增大顶部坐标数字与透视格边线的间距，压淡未用灰格的高光。让深度方向的坐标括号与底部两级横括号分离，逐项核对紫绿单元与左侧原子坐标。"
+        }
+      }
+    },
+    {
+      "id": "3a07d9f00c45",
+      "title": "Nonparametric Teaching for Graph Property Learners",
+      "authors": "Chen Zhang, Weixin Bu, Zeyi Ren, Zhengwu Liu, Yik Chung Wu, Ngai Wong",
+      "rank": "Spotlight",
+      "sha256": "ef3291baf7655ef1017d646a15f5ad6f951beb081b2d8131e8665e3bc3041173",
+      "sourcePdfSha256": "cdb7dc5b291413a9878335432068c0980815b591bcbee1bf02591d136a93db22",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/3a07d9f00c45.png",
+      "paper": "https://proceedings.mlr.press/v267/zhang25d.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43614",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "同一输入图在双曲面上的映射",
+          "analysis": "下层绿黄曲面表示初始映射，上层红蓝起伏面表示目标映射。底面图输入沿垂直虚线穿过两层标记点，两侧小图和函数符号标明同一输入的不同取值。",
+          "draw": "斜视绘制上下两张半透明函数曲面，在底面标出图输入并竖直投影至两个函数值。用橙色点标目标、蓝色点标初值，外围放相同拓扑的彩色节点图并以箭头指向对应点。",
+          "revise": "降低上层曲面的局部不透明度，露出穿过两层的虚线，给右侧蓝色函数记号留白。保持三份小图的红蓝绿节点和边一一对应，两个取值点共用投影。"
+        }
+      }
+    },
+    {
+      "id": "010b6da2f622",
+      "title": "Dynamic Programming for Epistemic Uncertainty in Markov Decision Processes",
+      "authors": "Axel Benyamine, Julien Grand-Clément, Marek Petrik, Michael I. Jordan, Alain Oliviero Durmus",
+      "rank": "Spotlight",
+      "sha256": "75fc6c27c473010e1fa2def431664e9ad92431311b029f45fdc5f2481c0eb342",
+      "sourcePdfSha256": "656501023ffd394a6fdd0cdd7fd5bba003b47ead0e1b0631b0732f50713d05dc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/010b6da2f622.png",
+      "paper": "https://proceedings.mlr.press/v306/benyamine26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61611",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Start",
+      "content": {
+        "zh-CN": {
+          "heading": "双状态转移与概率奖励标注",
+          "analysis": "起点和终点各由一个大圆表示，顶部各绕一条自环。唯一的横箭头从起点通向终点，边旁成对的符号分别给出转移概率与奖励。",
+          "draw": "用等大的空心圆横排起止状态，沿两圆中心连单向箭头，在圆顶画同方向自环。每条边按概率在前、奖励在后的次序标注，变量与其补量分别贴近起点的两条出边。",
+          "revise": "把自环标注与圆弧稍拉开，使两处变量上的波浪号清晰。将跨圆标签居中在横箭头上方，保留终点自环的概率和奖励次序，别误添返回边。"
+        }
+      }
+    }
+  ]
+}

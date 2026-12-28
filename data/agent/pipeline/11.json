@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 11,
+  "pages": 26,
+  "next": "data/agent/pipeline/12.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "e145774071a5",
+      "title": "CACTI: Leveraging Copy Masking and Contextual Information to Improve Tabular Data Imputation",
+      "authors": "Aditya Gorla, Ryan Wang, Zhengtong Liu, Ulzee An, Sriram Sankararaman",
+      "rank": "Spotlight",
+      "sha256": "ff59a403d01a9fa4c2954de950c6ae1c33e0b07eade6bbd89c8b6e744793c02d",
+      "sourcePdfSha256": "9521539838aa792e2199cabf1663b6d2ddcf03f1e7c81eced1255b51a0cb72c5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/e145774071a5.png",
+      "paper": "https://proceedings.mlr.press/v267/gorla25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45732",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "缺失格复制与按中位数截短",
+          "analysis": "左侧原表用灰底星号表示已有缺失，右侧上下两个表用粉色分别展示随机遮盖与沿列复制。复制表下方的窄表保留每行两个观测值，下标指示原列位置。",
+          "draw": "让同一张三行五列表分叉到随机掩码和复制掩码两例。用浅色箭头从灰色缺失格指向上一行同列的新增粉格，再向下画按观测数中位数截短后的紧凑表，保留元素下标。",
+          "revise": "把右侧三个竖排方法名改成各表上方的短横标题，放大末表下的中位数说明。逐列核对浅箭头是否从第二行灰格指向首行粉格，末表仍按原元素编号排列。"
+        }
+      }
+    },
+    {
+      "id": "ba8e1ae02fe0",
+      "title": "Value Imprint: A Technique for Auditing the Human Values Embedded in RLHF Datasets",
+      "authors": "Ike Obi, Rohan Pant, Srishti Shekhar Agrawal, Maham Ghazanfar, Aaron Basiletti",
+      "rank": "Spotlight",
+      "sha256": "d03178423c6e1aa580069dd36b7c60fa807707ede193d7c6f6f5b4c9be18e96b",
+      "sourcePdfSha256": "b791f7f42bacd60091e86d8c0dec0f06d87416862a2922a08e28465b5ee11665",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.11937",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/ba8e1ae02fe0.png",
+      "paper": "https://arxiv.org/abs/2411.11937",
+      "conference": "https://neurips.cc/virtual/2024/poster/97583",
+      "pdf": "https://arxiv.org/pdf/2411.11937#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "粉蓝两区串接六步价值观审计",
+          "analysis": "六张编号卡沿横箭头排列，浅粉区从数据收集到价值分类体系和人工标注，浅蓝区由模型训练过渡到分类和审计。末张用放大镜内的短柱表示跨数据集比较。",
+          "draw": "画一条从偏好数据到价值观审计的六步流程，前三卡用数据集标签、分类条目、勾选列表，后三卡用编码器、分支评分、放大镜。三四步之间切换背景色，各卡下配一句说明。",
+          "revise": "加深卡片内过浅的数据集名与编码器文字，让第三步绿色勾号仍清晰可见。统一六张卡的编号条高度和说明首行基线，保留第五步三路评分的颜色对应。"
+        }
+      }
+    },
+    {
+      "id": "826241f1c8fd",
+      "title": "Constrained Decoding of Diffusion LLMs with Context-Free Grammars",
+      "authors": "Niels Mündler and Jasper Dekoninck and Martin Vechev",
+      "rank": "Poster",
+      "sha256": "b77e28a5407279af8febaf00bebbfa919b1174e8b72d6645bc3669a530366e78",
+      "sourcePdfSha256": "b7cf82146910e6c0b64b1b46be5ca056f2895e57fc5d1b0566bdcf2b6cc5bae4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2508.10111",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/826241f1c8fd.png",
+      "paper": "https://arxiv.org/abs/2508.10111",
+      "conference": "https://iclr.cc/virtual/2026/poster/10011297",
+      "pdf": "https://arxiv.org/pdf/2508.10111#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Input x Rejected Proposal",
+      "content": {
+        "zh-CN": {
+          "heading": "语法交集筛选补全候选",
+          "analysis": "左列按输入、语法和输出摆放代码框。右侧两个候选依次转为正则表达式并与语法求交，红叉沿折线引向下一候选，绿勾所在行对应返回的补全。",
+          "draw": "给代码留出白色待填区域，旁列上下文无关文法。把一次采样展开为两列候选，分别画出正则表达式和求交检查，再用红色重试路径、绿色输出箭头闭合流程。",
+          "revise": "统一等宽字体和空位宽度，突出两个候选相差的括号，保护正则通配符与交集符号。红色重试线沿两列间隙布置，外侧蓝点线独立返回输入。"
+        }
+      }
+    },
+    {
+      "id": "d9864d947189",
+      "title": "Watermarking Makes Language Models Radioactive",
+      "authors": "Tom Sander, Pierre Fernandez, Alain Durmus, Matthijs Douze, Teddy Furon",
+      "rank": "Spotlight",
+      "sha256": "3be43f4deb116deccb17ac2cc68810b3c2d851dd21d3d47590b21847bfca2f57",
+      "sourcePdfSha256": "324361f1dcf80a4c4752237ee3aa712e77189a496a5d70cccbc0019d9f33e218",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.14904",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/d9864d947189.png",
+      "paper": "https://arxiv.org/abs/2402.14904",
+      "conference": "https://neurips.cc/virtual/2024/poster/93506",
+      "pdf": "https://arxiv.org/pdf/2402.14904#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Fine-tuned Closed-model Generated texts",
+      "content": {
+        "zh-CN": {
+          "heading": "水印文本混入与双路径检验",
+          "analysis": "橙色公开模型的文本与蓝色材料叠成训练集，经微调后，右侧输出仍以两色词块表示。上方统计检验框分别连向模型和输出，区分两种访问条件。",
+          "draw": "用橙色表示带水印来源，蓝色表示微调方。把两色文档叠放后引向微调模型及其生成文本，在上方搭建检验框，分别对接开放模型和封闭模型输出。",
+          "revise": "错开文档堆的上边缘，让每种来源至少露出一排色块。将两组相反方向的检验箭头分列，核对开放路径落在模型、封闭路径落在生成文本。"
+        }
+      }
+    },
+    {
+      "id": "be712e0a6f3d",
+      "title": "TreeGraft: Adaptive Multi-Drafter Grafting for Tree-Based Speculative Decoding",
+      "authors": "Jiaming Fan, Daming Cao, Canchen Huang, Jiale Fu, Jin Zhang, Junjie Gao, Kai Yang, Xiangzhong Luo, Xu Yang",
+      "rank": "Spotlight",
+      "sha256": "f195f9d68c8c475c92c2fc605d005830944b2c0fa95b697b95bc0150b018f76d",
+      "sourcePdfSha256": "1afb30fdc50b70ff0fed66dd96ec7dfe358298f5d8222b76cb3856e14c75fda1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2608.26112",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/be712e0a6f3d.png",
+      "paper": "https://arxiv.org/abs/2608.26112",
+      "conference": "https://neurips.cc/virtual/2026/poster/151038",
+      "pdf": "https://arxiv.org/pdf/2608.26112#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "expansion Middle drafter called",
+      "content": {
+        "zh-CN": {
+          "heading": "草稿树嫁接的三个决策",
+          "analysis": "左上先对比单一草拟器与协同扩树，左下虚线圈出不同候选范围。右上用红叉和保留分支区分嫁接方式，右下绿色模块连接离线拟合与在线调用。",
+          "draw": "把树形解码拆成总览、嫁接位置、嫁接方法、调用时机四区。用橙绿蓝节点表示既有、已评分与新增部分，双色环圈选节点，最后以小流程说明调度判断。",
+          "revise": "放宽右上两棵树的末端留白，避免红色说明盖住原有延续节点。左下的候选虚圈一处只围新叶，一处覆盖旧节点，保留双色选点和新接蓝枝。"
+        }
+      }
+    },
+    {
+      "id": "5114a7d88855",
+      "title": "Data-Juicer Sandbox: A Feedback-Driven Suite for Multimodal Data-Model Co-development",
+      "authors": "Daoyuan Chen, Haibin Wang, Yilun Huang, Ce Ge, Yaliang Li, Bolin Ding, Jingren Zhou",
+      "rank": "Spotlight",
+      "sha256": "42edb26a4a6b4036b4e73823739e18291b0cbdf6b1ecb3771256a429ab3caa3f",
+      "sourcePdfSha256": "da667d4a15661493c24da35592fd9ad2c86310fcabf867618b5bd5c6f56e7ffb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/5114a7d88855.png",
+      "paper": "https://proceedings.mlr.press/v267/chen25bm.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43484",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Model Single-OP Processing",
+      "content": {
+        "zh-CN": {
+          "heading": "数据池分档与算子组合筛选",
+          "analysis": "上排绿色圆柱按单算子和三档数据比例排列，通过低成本模型得到排序与相关热图。下排把入选算子组合起来，从重复性和多样性两侧汇向红色数据配方。",
+          "draw": "将单算子探测和多算子组合分成上下两路，蓝箭从原始数据指入分档池。上路放随机参照、模型排序与热图，下路以两条橙箭包围分析图示，接出放大训练。",
+          "revise": "为右上相关热图腾出更大方形区域，缩短旁边的省略号。调整圆柱宽度以容纳百分区间和组合下标，让红色优选池与第三阶段编号分离。"
+        }
+      }
+    },
+    {
+      "id": "fa82ac608bac",
+      "title": "Decision Theoretic Foundations for Conformal Prediction: Optimal Uncertainty Quantification for Risk-Averse Agents",
+      "authors": "Shayan Kiyani, George J. Pappas, Aaron Roth, Hamed Hassani",
+      "rank": "Spotlight",
+      "sha256": "0f64bdfb77d67857375f161160d5cb8d2574182e636eeaf2053317c14265c957",
+      "sourcePdfSha256": "e78f755a18cf71494587691252eb8a85cff1d17cd4d82acae9b110446ff950e9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/fa82ac608bac.png",
+      "paper": "https://proceedings.mlr.press/v267/kiyani25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45101",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Action Prediction ML model",
+      "content": {
+        "zh-CN": {
+          "heading": "从预测集到行动的决策链",
+          "analysis": "黑色模型框输出预测，中间灰底区包含两个橙框，依次承担预测集设计与策略设计。主链下方四支箭头分别引出预训练状态、两项最优性结果及安全保证。",
+          "draw": "用一条横向粗箭链贯穿模型、预测集设计、行动策略设计和行动。只给中间两步铺浅灰背景并加阶段标题，向下分别引出原有理论结果与对应编号。",
+          "revise": "将两个橙框的中心线对齐，使上方标题和下方定理编号各自居中。拉开主链与垂直引注的间距，确认安全保证只接在最终行动下方。"
+        }
+      }
+    },
+    {
+      "id": "add483be15a3",
+      "title": "A Circuit Domain Generalization Framework for Efficient Logic Synthesis in Chip Design",
+      "authors": "Zhihai Wang, Lei Chen, Jie Wang, Yinqi Bai, Xing Li, Xijun Li, Mingxuan Yuan, Jianye Hao, Yongdong Zhang, Feng Wu",
+      "rank": "Spotlight",
+      "sha256": "08e122179280fb91daa219b2e82fd1743efa64f6395685e5521ec234b0ec7a91",
+      "sourcePdfSha256": "833ff1333120a492b5566643c68a4f5837dc20a064f8dbbafc9edf9043c3dab1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/add483be15a3.png",
+      "paper": "https://proceedings.mlr.press/v235/wang24g.html",
+      "conference": "https://icml.cc/virtual/2024/poster/35155",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Update Circuit Node Pruning Model Get All Nodes",
+      "content": {
+        "zh-CN": {
+          "heading": "节点剪枝接入电路优化循环",
+          "analysis": "上方绿色全量提取与橙色模型剪枝并列，虚线将两者挂接到中央节点集提取步骤。下方蓝框包围共同优化循环，两个菱形分别控制结束和是否更新电路。",
+          "draw": "将原始电路、提取节点集、初始化索引放在中轴，左右展开默认全取和特征剪枝两种实现。下半部画共享循环，分出节点变换、增益判断、更新与递增路径。",
+          "revise": "把两组彩色虚线收束在提取框两侧，避免与向下主箭混淆。明确增益非正时直接递增、正时先更新的两条回边，结束分支单独绕出蓝框。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 29,
+  "pages": 32,
+  "next": "data/agent/comparison/30.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "578a4f2f5cc1",
+      "title": "ToPA: Block-wise Toeplitz Adaptation for Expressive and Efficient Fine-Tuning",
+      "authors": "Sicong Li, Qianqian Xu, Zhiyong Yang, Zitai Wang, Longtao Huang, Xiaochun Cao, Qingming Huang",
+      "rank": "Poster",
+      "sha256": "50935f5bb12a9505620a32c0fb62d6a2ac3a0a0760c66a21e568fe53408c8942",
+      "sourcePdfSha256": "f9479efc44c0a58501adfbc12143e7ee3935ede90d7b2bddecb53661255410d1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.22883",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/578a4f2f5cc1.png",
+      "paper": "https://arxiv.org/abs/2610.22883",
+      "conference": "https://neurips.cc/virtual/2026/poster/152095",
+      "pdf": "https://arxiv.org/pdf/2610.22883#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "分块托普利茨适配器的局部放大",
+          "analysis": "左侧蓝底对照低秩加法与稀疏乘法，右侧绿底展示冻结权重乘以结构化适配器。下方放大镜把一个子块引向对角线共享参数的方阵，右上勾叉表概括三项属性。",
+          "draw": "以雪花和火焰标记冻结及可训练部分，左列画两种基线，右侧将乘性适配器展开为单位阵加分块托普利茨阵。选中右上子块，放大展示参数向量逐行移位形成的矩阵。",
+          "revise": "移开放大镜手柄，露出四个分块的完整下标。沿每条平行于主对角线的格子核对参数编号与底色，尤其区分正负下标，保留外层乘号和残差内部加号。"
+        }
+      }
+    },
+    {
+      "id": "476df22106f8",
+      "title": "Learning with Admissibility: Robust Fuzzy Hashing for Cross-Modal Retrieval with Noisy Labels",
+      "authors": "Xincheng Sun, Ruitao Pu, Guangsi Shi, Zhenwen Ren, Peng Hu, Yuan Sun",
+      "rank": "Spotlight",
+      "sha256": "b1b9d6f31c54c4df97c38c23a4d0ddf8f0b885723b69d467740e421d2aa372ff",
+      "sourcePdfSha256": "0cc1a3983fed76995aabb38576ceda1d5f915014075903685a474c7703199c74",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/476df22106f8.png",
+      "paper": "https://proceedings.mlr.press/v306/sun26ah.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61290",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Clean label noisy",
+      "content": {
+        "zh-CN": {
+          "heading": "噪声阈值分割与标签平滑",
+          "analysis": "两排沿用圆形图像、方形文本的配对输入。上排分类器后用虚线切开双峰，菱形标样本真伪；下排把硬标签矩阵变成小数矩阵，再连向四个类别。",
+          "draw": "在两块浅灰圆角底板上对照噪声处理方式。上方画红绿分区及跨阈值的两类菱形样本，下方用折箭头连两张数值表，右侧围绕中心样本排四色类别云。",
+          "revise": "把阈值附近的红白菱形字母置于最上层，虚线在标记下方断开。下图收窄类别光晕，留出四支箭头和虚线边界的空隙，保留矩阵原数值。"
+        }
+      }
+    },
+    {
+      "id": "c337429b8a65",
+      "title": "ReMA: Learning to Meta-Think for LLMs with Multi-agent Reinforcement Learning",
+      "authors": "Ziyu Wan, Yunxiang Li, Xiaoyu Wen, Yan Song, Hanjing Wang, Linyi Yang, Mark Schmidt, Jun Wang, Weinan Zhang, Shuyue Hu, Ying Wen",
+      "rank": "Poster",
+      "sha256": "a8271714fedb46de9329e848f7fd8d4fc6c1c3296abe952f9965a641b28cac17",
+      "sourcePdfSha256": "fe867c1c586cc474a65fec7830c39e0122556096c508cad06e99a209d04125dc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.09501",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/c337429b8a65.png",
+      "paper": "https://arxiv.org/abs/2503.09501",
+      "conference": "https://neurips.cc/virtual/2025/poster/115462",
+      "pdf": "https://arxiv.org/pdf/2503.09501#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Reasoning Steps Reasoning Reinforcement",
+      "content": {
+        "zh-CN": {
+          "heading": "同题三种元思考与推理组织方式",
+          "analysis": "紫色题干贯穿顶部，左中两栏展示模板筛选与单模型强化学习，右侧宽栏画出高低层智能体的往返。下排沿用橙蓝配色，把思考与演算片段接回对应机制。",
+          "draw": "选同一道数学题作通栏输入，依次画模板采样闭环、结果奖励闭环和双智能体交互。给第三栏双倍宽度，下面以橙色策略语句与蓝色算式展示各自的解题片段。",
+          "revise": "将右下交错的语句按原编号分行，给含分式的蓝色步骤加高行距。三栏答案对齐同一基线，保留高层发出元思考、低层回传推理步骤的方向。"
+        }
+      }
+    },
+    {
+      "id": "38c89f612008",
+      "title": "SPICED: A Synaptic Homeostasis-Inspired Framework for Unsupervised Continual EEG Decoding",
+      "authors": "Yangxuan Zhou, Sha Zhao, Jiquan Wang, Haiteng Jiang, Shijian Li, Tao Li, Gang Pan",
+      "rank": "Poster",
+      "sha256": "20baad0161c6060e2afc9379aa51833c54a39549356b08a550e00a773c1ecf5a",
+      "sourcePdfSha256": "3a9abce34097e7b742a34b5014b826fe9ee71743d3e567378a9d8eeb1853bd83",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.17439",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/38c89f612008.png",
+      "paper": "https://arxiv.org/abs/2509.17439",
+      "conference": "https://neurips.cc/virtual/2025/poster/115851",
+      "pdf": "https://arxiv.org/pdf/2509.17439#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Synaptic Connection Consolidation",
+      "content": {
+        "zh-CN": {
+          "heading": "突触增强与重归一化的镜像示意",
+          "analysis": "两边从相同的神经元连接出发，左侧红箭头向内指向加宽的突触，右侧蓝箭头向内指向变细的突触。中央双色环把选择性增强和周期性减弱组合为稳态机制。",
+          "draw": "以中央双色环为对称轴，外侧各画一对由浅蓝细腰连接的神经元，内侧分别加宽和收紧连接。红蓝渐变箭头从两端指向中心，下方用双升降符号说明强度变化。",
+          "revise": "统一四对神经元圆心的上下基线，缩细重复圆环描边，让红蓝连接的宽度差更突出。右侧蓝箭头继续向左，中央循环箭头与两边强度符号分开。"
+        }
+      }
+    },
+    {
+      "id": "4ced4ed1ae48",
+      "title": "PostEdit: Posterior Sampling for Efficient Zero-Shot Image Editing",
+      "authors": "Feng Tian, Yixuan Li, Yichao Yan, Shanyan Guan, Yanhao Ge and Xiaokang Yang",
+      "rank": "Poster",
+      "sha256": "fbaf730b8883165fcc8e4bcb4fce432671ec2986df9922388f3bc39c2b9c8318",
+      "sourcePdfSha256": "e25cd0a0e2341fc7ec82f1ed8a9147798ea27db686d4169d37d01a01f1454bf0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.04844",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/4ced4ed1ae48.png",
+      "paper": "https://arxiv.org/abs/2410.04844",
+      "conference": "https://iclr.cc/virtual/2025/poster/30127",
+      "pdf": "https://arxiv.org/pdf/2410.04844#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三种图像编辑方案的迭代路径",
+          "analysis": "左上用折返节点链表现反演与调优，右上用两个相连的网络表示复制和条件注入。下方整栏以三组弧线连接原图与编辑状态，右侧观测和策略汇入后验优化。",
+          "draw": "用两个半宽虚线框对照需调优的反演流程与需训练的免反演流程，下方通栏展开免训练的后验采样。以黄褐节点表示状态，嵌套弧线标示不同跨度的生成过程。",
+          "revise": "将下方黑、黄、红三条弧线的箭头错开，给右端上下两个状态下标留白。上图优化虚线与网络复制实线保留各自方向，避免将三种方案串成连续步骤。"
+        }
+      }
+    },
+    {
+      "id": "65980fffeea5",
+      "title": "STree: Speculative Tree Decoding for Hybrid State Space Models",
+      "authors": "Yangchao Wu, Zongyue Qin, Alex Wong, Stefano Soatto",
+      "rank": "Poster",
+      "sha256": "d51a30aa1f30109ca174e339b52e06de526e973fc45858f62549c1f7f7f4354b",
+      "sourcePdfSha256": "4afdd30a463143fa73843f7ddf90c3925082320083b9297996a25028b008c306",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.14969",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/65980fffeea5.png",
+      "paper": "https://arxiv.org/abs/2505.14969",
+      "conference": "https://neurips.cc/virtual/2025/poster/117297",
+      "pdf": "https://arxiv.org/pdf/2505.14969#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "前缀树展开序列与打包掩码",
+          "analysis": "左侧七个蓝色编号节点组成前缀树，中间将四条根叶路径分别铺开，用橙色显示重复词元。右栏单行保留全部编号，下方二值矩阵记录各节点可见的祖先和自身。",
+          "draw": "先画七节点二叉前缀树，再把四条路径排成四行三列，第一次出现的节点用蓝色，重复项用橙色。虚线右侧将节点打包成一行，并在下方画七阶祖先可见性掩码。",
+          "revise": "给右侧矩阵补上与上方编号一致的行列标记，将数字一居中放入有效格。检查中栏五个橙色重复项，并逐行核对掩码只包含自身与同路径祖先。"
+        }
+      }
+    },
+    {
+      "id": "748dbdef4ea1",
+      "title": "Progressive Mixed-Precision Decoding for Efficient LLM Inference",
+      "authors": "Hao Mark Chen, Fuwen Tan, Alexandros Kouris, Royson Lee, Hongxiang Fan, Stylianos I. Venieris",
+      "rank": "Poster",
+      "sha256": "a68f6bd5b1e31da79e26c68bc090582d1571ad0eb79d42206364d5b8ae1f7e80",
+      "sourcePdfSha256": "455ee97c2810d4023f0a55c92ee92409ec1a682d75792a1fec4796c92a663fff",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.13461",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/748dbdef4ea1.png",
+      "paper": "https://arxiv.org/abs/2410.13461",
+      "conference": "https://iclr.cc/virtual/2025/poster/29823",
+      "pdf": "https://arxiv.org/pdf/2410.13461#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Decoding Phase Resilience Increasing Fault",
+      "content": {
+        "zh-CN": {
+          "heading": "统一量化与分段降精度解码",
+          "analysis": "左框用单个蓝色括号把预填充和解码归为统一精度。中央两枚深色箭头列出动机，右侧分框将蓝色预填充与灰色逐段降位的解码过程分开。",
+          "draw": "左右平排常规推理与渐进混合精度推理，蓝色P和灰色D上方加输入箭头，点线斜接相邻步骤。左侧共用四位括号，右侧解码依次标四、三、二位。",
+          "revise": "扩大右侧两个阶段框之间的缝隙，让跨界点线避开标题与边框。把三组解码括号中心对准对应位宽，保留底部降精度箭头向右的方向。"
+        }
+      }
+    },
+    {
+      "id": "0ec3cd62cecf",
+      "title": "SemCoT: Accelerating Chain-of-Thought Reasoning through Semantically-Aligned Implicit Tokens",
+      "authors": "Yinhan He, Wendy Zheng, Yaochen Zhu, Zaiyi Zheng, Lin Su, Sriram Vasudevan, Qi Guo, Liangjie Hong, Jundong Li",
+      "rank": "Poster",
+      "sha256": "aa48becfc463edbc3a84ecb5305d5bd705a212f8ba2422b709a09b32101cc6d6",
+      "sourcePdfSha256": "1bcefe8733a38587ec41d331b35009fa1efc886174101421d639f867fb927204",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.24940",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/0ec3cd62cecf.png",
+      "paper": "https://arxiv.org/abs/2510.24940",
+      "conference": "https://neurips.cc/virtual/2025/poster/120221",
+      "pdf": "https://arxiv.org/pdf/2510.24940#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Generated Shorter than Input query",
+      "content": {
+        "zh-CN": {
+          "heading": "显式与隐式思维链的回卷路径",
+          "analysis": "左图灰色弧箭把蓝色显式推理词元送回下层，粉色虚框圈出反嵌入和词元化。右图只在薄荷色隐状态间回卷，较短的中间序列终止于橙色答案。",
+          "draw": "让两条思维链都从浅绿查询块起步，以橙色答案块收尾。左边分上下层画词元输出与回输，右边用更少的隐向量列直接递推，中央纵排四色图例。",
+          "revise": "把灰色回卷弧的峰顶和底弯与粉色虚框错开，显式侧逐一检查上层词元与下一列回输下标，隐式侧保持中间各列只有隐向量。"
+        }
+      }
+    }
+  ]
+}

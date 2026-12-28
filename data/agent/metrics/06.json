@@ -1,0 +1,264 @@
+{
+  "purpose": "metrics",
+  "page": 6,
+  "pages": 15,
+  "next": "data/agent/metrics/07.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "dc9e9736845f",
+      "title": "Parameter Efficient Mamba Tuning via Projector-targeted Diagonal-centric Linear Transformation",
+      "authors": "Seokil Ham, Hee-Seon Kim, Sangmin Woo, Changick Kim",
+      "rank": "Poster",
+      "sha256": "0a1f39115c59291c11a7a2d9f0005944d5e7e97c9be026e3785a6b2e26cfba02",
+      "sourcePdfSha256": "0c1aa530db14963dbb6255287462f8bd173e4aa41231f48b9985d2524d8abfd4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.15224",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/dc9e9736845f.png",
+      "paper": "https://arxiv.org/abs/2411.15224",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33646",
+      "pdf": "https://arxiv.org/pdf/2411.15224#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Strong BitFit LoRA",
+      "content": {
+        "zh-CN": {
+          "heading": "曼巴投影位置与微调性能对照",
+          "analysis": "上半图用蓝框圈出输入与输出投影，展现双支路在乘法节点汇合。下方两张柱图比较视觉与语言模型的微调位置，右侧七轴雷达图补充跨任务方法对照。",
+          "draw": "上排横画带残差和门控支路的 Mamba 块，以蓝色梯形突出线性投影。下排按投影位置排列两组得分柱，并在右侧用七轴雷达叠加不同微调方法的任务轮廓。",
+          "revise": "将柱图下的倾斜标签统一对齐柱心，保留两图各自的纵轴起点。降低雷达图填充不透明度，对灰绿近色轮廓加线型区分，图例只覆盖雷达区。"
+        }
+      }
+    },
+    {
+      "id": "18fd62ebe240",
+      "title": "Many-Shot In-Context Learning",
+      "authors": "Rishabh Agarwal, Avi Singh, Lei M. Zhang, Bernd Bohnet, Luis Rosias, Stephanie Chan, Biao Zhang, Ankesh Anand, Zaheer Abbas, Azade Nova, John D. Co-Reyes, Eric Chu, Feryal Behbahani, Aleksandra Faust and Hugo Larochelle",
+      "rank": "Spotlight",
+      "sha256": "5bec1544906f9feab5cffee6d98eadad5e92c615e1a1a0840a670b033831e074",
+      "sourcePdfSha256": "702776113235bc8e94dddc5607529bc5d9f06c108d5aff98e6fd8e68af9969a1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.11018",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/18fd62ebe240.png",
+      "paper": "https://arxiv.org/abs/2404.11018",
+      "conference": "https://neurips.cc/virtual/2024/poster/96277",
+      "pdf": "https://arxiv.org/pdf/2404.11018#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "少样本与多样本柱内计数对比",
+          "analysis": "十一项任务各有一灰一黄绿两柱，柱高给出任务表现，竖排字记录示例数量。黄绿柱顶单独标出增益，倾斜的两行标签容纳任务名称与条件。",
+          "draw": "以任务为横轴，将少样本与多样本上下文学习的百分制表现并列成柱。柱内竖排各自的示例数，较高柱上沿横写带正号的差值，顶端放两色共享图例。",
+          "revise": "将最短灰柱的示例数外移到柱顶空白，拉开相邻长任务名并统一换行位置。给最高柱的增益留出上边距，保持柱内数量与柱顶分差两套标注。"
+        }
+      }
+    },
+    {
+      "id": "964301fd0eed",
+      "title": "CoLC: Communication-Efficient Collaborative Perception with LiDAR Completion",
+      "authors": "Yushan Han, Hui Zhang, Qiming Xia, Yi Jin, Yidong Li",
+      "rank": "Poster",
+      "sha256": "e45b6938c1ff4eddd19fe17d404ec81847431bbf2eec9a271828a35bd5e401ed",
+      "sourcePdfSha256": "d1c5164bb80f94d09528fa047b66aac5bb7ec7f41251c1c8145dc263065bf2a5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.00682",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/964301fd0eed.png",
+      "paper": "https://arxiv.org/abs/2603.00682",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/36248",
+      "pdf": "https://arxiv.org/pdf/2603.00682#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双阈值下六种点云融合策略对照",
+          "analysis": "左右面板按两种阈值展示平均精度，每个数据集下六根柱从无融合排到目标方法。共用底部色例便于跨图追踪同一策略，两个纵轴的起点不同。",
+          "draw": "并排绘制 AP@0.50 与 AP@0.70 两幅分组柱图，四个数据集按相同顺序排列。用六色区分无融合、三种点集传输、早期融合和目标方法，底部设共享图例。",
+          "revise": "在每组六柱之间留窄缝，加大不同数据集之间的空隙。给两幅图的最低纵轴刻度加粗，保留不同起点，核对最右数据集中蓝红两柱的相对高度。"
+        }
+      }
+    },
+    {
+      "id": "895af4bc3b45",
+      "title": "MultiOOD: Scaling Out-of-Distribution Detection for Multiple Modalities",
+      "authors": "Hao Dong, Yue Zhao, Eleni Chatzi, Olga Fink",
+      "rank": "Spotlight",
+      "sha256": "4159db7d1befddbb4501047e12790e3e9e293283dcf108650986627cbbea7e97",
+      "sourcePdfSha256": "8730b752dd8b3bbd2296b7398d34562788609d01193f33f66d3cb625d632b1fc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.17419",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/895af4bc3b45.png",
+      "paper": "https://arxiv.org/abs/2405.17419",
+      "conference": "https://neurips.cc/virtual/2024/poster/96280",
+      "pdf": "https://arxiv.org/pdf/2405.17419#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "视频与光流融合的双指标柱图",
+          "analysis": "左右分组柱图沿用四种检测方法的排列，深蓝、浅蓝和淡紫分别代表光流、视频和融合输入。纵轴上的下降与上升箭头提示两项分布外检测指标的优劣方向不同。",
+          "draw": "并排画分布外检测的FPR95与AUROC，每种检测方法下按光流、视频、融合输入排三根等宽柱，两栏统一深蓝到淡紫的顺序。纵轴名称旁分别添加向下与向上箭头。",
+          "revise": "将两处覆盖首组柱顶的图例合并到图外上方，保持颜色顺序与柱序一致。两侧纵轴保留各自的非零起点和方向提示，缩小组内缝隙时仍要看清左图最低的紫柱。"
+        }
+      }
+    },
+    {
+      "id": "bf1d24553e49",
+      "title": "$K^2$VAE: A Koopman-Kalman Enhanced Variational AutoEncoder for Probabilistic Time Series Forecasting",
+      "authors": "Xingjian Wu, Xiangfei Qiu, Hongfan Gao, Jilin Hu, Bin Yang, Chenjuan Guo",
+      "rank": "Spotlight",
+      "sha256": "09192fe1609e996c22e3b3685f10b5796684e31ebd4f140ab18e8cd1cb622c8a",
+      "sourcePdfSha256": "1593aa9f16e9aa2a33eb6231fe45f713fac8b5f7379227a5703b6720c399411e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/bf1d24553e49.png",
+      "paper": "https://proceedings.mlr.press/v267/wu25w.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46346",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Forecasting Horizon FITS PatchTST",
+      "content": {
+        "zh-CN": {
+          "heading": "七档预测跨度的六条评分曲线",
+          "analysis": "横轴等距排放七个预测跨度，纵轴展示概率预测评分。底部图例分两排对应两组模型，紫三角与绿圆在中段陡升，便于与平缓曲线对照。",
+          "draw": "按给定预测跨度逐档绘制六种模型的评分折线，用点形辅助辨认交叠线段。将带分布头的点预测模型和原生概率预测模型分行列入图例，并标明评分优劣方向。",
+          "revise": "减轻黑色外框，给灰色星号加深轮廓以区别浅网格。末档近重合的紫三角与绿圆使用空心和实心区分，保留七档等距布局及原始取值。"
+        }
+      }
+    },
+    {
+      "id": "7f932a1e352b",
+      "title": "Don't flatten, tokenize! Unlocking the key to SoftMoE's efficacy in deep RL",
+      "authors": "Ghada Sokar, Johan Obando-Ceron, Aaron Courville, Hugo Larochelle, Pablo Samuel Castro",
+      "rank": "Spotlight",
+      "sha256": "7eada7ef6d78bfe68636545f0244dbf49acbb5bf2f4b2a8997b9501f216b6a4a",
+      "sourcePdfSha256": "76bd4bdd7413b23ff387fe083a453efdf9bf5d87e4852500d5016651fbcdfa6e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.01930",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/7f932a1e352b.png",
+      "paper": "https://arxiv.org/abs/2410.01930",
+      "conference": "https://iclr.cc/virtual/2025/poster/30744",
+      "pdf": "https://arxiv.org/pdf/2410.01930#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Num experts / layer multiplier",
+      "content": {
+        "zh-CN": {
+          "heading": "专家数量与层宽倍率分组柱图",
+          "analysis": "四组柱按倍增档位排列，每组绿、蓝、橙依次对应基线、多专家和单专家变体。黑色带帽误差线对准柱心，展示各档四分位均值估计的不确定性。",
+          "draw": "以专家数或层宽倍率为横轴，四分位均值为纵轴，每档并列三种模型的柱形。给柱顶叠加分层自助法得到的置信区间，顶部横列图例与组内次序一致。",
+          "revise": "让组内柱之间露出细白缝，便于分辨前两组接近等高的蓝橙柱。调整图例上边距，保留零基线、各误差棒上下端点及横轴对专家数和倍率的双重说明。"
+        }
+      }
+    },
+    {
+      "id": "1038a8ca5001",
+      "title": "TAMM: TriAdapter Multi-Modal Learning for 3D Shape Understanding",
+      "authors": "Zhihao Zhang, Shengcao Cao, Yu-Xiong Wang",
+      "rank": "Poster",
+      "sha256": "d0a032918c1e9af4be1d64b09d2fa790cca171fff9a25df98581279a07bc137e",
+      "sourcePdfSha256": "4785bb73119cfa3308a9bfbcee628bf20251ea8f82bbcbdc76d187b75f0326b3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.18490",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/1038a8ca5001.png",
+      "paper": "https://arxiv.org/abs/2402.18490",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/29780",
+      "pdf": "https://arxiv.org/pdf/2402.18490#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "ULIP OpenShape Point",
+      "content": {
+        "zh-CN": {
+          "heading": "模态组合柱图与点云识别例图",
+          "analysis": "左侧按三种模态组合排列模型准确率柱组，中部桌床渲染图下对照两行文本匹配，右侧两份点云配三行类别预测，从整体成绩过渡到具体样本。",
+          "draw": "在左侧比较点云分别结合图像、文字和两者时的零样本准确率。中间用同一渲染物体对照启用模块前后的描述，右边给每个点云排列两种适配器和联合预测。",
+          "revise": "给最右预测列补白，将桌床和点云各自居中到文字列正上方。保留中部两行与右部三行的独立表头和背景配色，统一两组表格的下沿。"
+        }
+      }
+    },
+    {
+      "id": "b57f4a6a894d",
+      "title": "Training-free Neural Architecture Search through Variance of Knowledge of Deep Network Weights",
+      "authors": "Ondřej Týbl and Lukáš Neumann",
+      "rank": "Poster",
+      "sha256": "8b07af5c8a9664278eaaf0aa873c4ffda32499ea222790e6414e506d8639f543",
+      "sourcePdfSha256": "1c9a3e75a699ef7a68ea26c98b3139dc8ac3b31b7ac1168a01f43deb4b6542ac",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.04975",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/b57f4a6a894d.png",
+      "paper": "https://arxiv.org/abs/2502.04975",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/34586",
+      "pdf": "https://arxiv.org/pdf/2502.04975#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "升序绿柱突出代理指标与方法",
+          "analysis": "方法名沿横轴倾斜排列，绿色柱按归一化折损累计增益从低到高排序。中部两根深绿柱以黄色竖字标出简单代理，末两根最深色柱对应所提方法的变体。",
+          "draw": "采用从零起始的升序柱图比较免训练架构搜索指标。普通方法用浅绿，两个简单代理和两种目标变体依次加深，在柱内竖排类别说明，保留横轴方法下标。",
+          "revise": "加大末两根柱下方较长名称之间的间距，统一标签倾角。使黄色竖字在各自柱内居中，核对两种变体的下标与原排序。"
+        }
+      }
+    }
+  ]
+}

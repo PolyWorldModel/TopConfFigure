@@ -1,0 +1,264 @@
+{
+  "purpose": "distribution",
+  "page": 5,
+  "pages": 13,
+  "next": "data/agent/distribution/06.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "57b61ea6dc82",
+      "title": "The dark side of the forces: assessing non-conservative force models for atomistic machine learning",
+      "authors": "Filippo Bigi, Marcel F. Langer, Michele Ceriotti",
+      "rank": "Oral",
+      "sha256": "cc7123feb23684fe0fb255e80e66275267974ee9f3a196c9af4df197a51b52c0",
+      "sourcePdfSha256": "d221817447096c8bc85048f2666ee62223514d6491f0319c0ad6735e8fe71bf4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/57b61ea6dc82.png",
+      "paper": "https://proceedings.mlr.press/v267/bigi25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45458",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "原子间距与力雅可比块范数点云",
+          "analysis": "横轴为原子间距，蓝红点分别表示雅可比块及其反对称分量的范数，黑点对应右轴比值。双侧对数刻度容纳宽幅变化，右上角以水分子和小矩阵解释变量。",
+          "draw": "把三种原子对统计量叠在距离散点图上，左侧对数轴标出范数及单位，右侧标比值。空白处嵌入两个带力箭头的分子和三乘三矩阵，标明原子索引与导数方向。",
+          "revise": "把右下半透明图例移出红蓝点云的长尾，减小中段黑点尺寸以显露重叠。保留零距离附近的竖向点列，核对矩阵行列及左右轴的单位归属。"
+        }
+      }
+    },
+    {
+      "id": "870298219855",
+      "title": "Rethinking Query-based Transformer for Continual Image Segmentation",
+      "authors": "Yuchen Zhu, Cheng Shi, Dingyou Wang, Jiajin Tang, Zhengxuan Wei, Yu Wu, Guanbin Li, Sibei Yang",
+      "rank": "Poster",
+      "sha256": "b5f06dedd4f9e0866feb85be78395196b3881ad6327155297738b6e2ce10b4eb",
+      "sourcePdfSha256": "bcc222a2125d73fc7011d1fab1f6e6869a3419768d86d25cbd50e4986d27f3e9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2507.07831",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/870298219855.png",
+      "paper": "https://arxiv.org/abs/2507.07831",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/34538",
+      "pdf": "https://arxiv.org/pdf/2507.07831#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "square",
+      "featured": false,
+      "keywords": "sBase",
+      "content": {
+        "zh-CN": {
+          "heading": "基础类与新增类的分割质量箱线图",
+          "analysis": "竖虚线隔开基础类与新增类，红蓝箱体区分两种模型，右组斜纹再次强调新增类。中位线、虚线须和空心离群点共同呈现样本顺序变化下的得分波动。",
+          "draw": "将随机输入顺序下的 PQ 分数按基础类和新增类分组，各画一红一蓝两只箱体。新增类叠加斜纹，空心圆标异常值，图例用一半纯色一半斜纹展示模型色。",
+          "revise": "降低右组斜纹密度，给中位线留出更鲜明的深色实线。将中央分隔线调浅以区别于箱须，核对左组上下离群圆点、须端和箱体边界均未移动。"
+        }
+      }
+    },
+    {
+      "id": "3291b45292b1",
+      "title": "DRoP: Distributionally Robust Data Pruning",
+      "authors": "Artem Vysogorets, Kartik Ahuja, Julia Kempe",
+      "rank": "Spotlight",
+      "sha256": "c2178f396fda99d090e6d8cc290d6bc5e4733125cb165f667907f5cd177377f0",
+      "sourcePdfSha256": "bd601cb0e364d598960e3f21389918e13ceb6ff747b41125366116edaaa8ebdb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.05579",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/3291b45292b1.png",
+      "paper": "https://arxiv.org/abs/2404.05579",
+      "conference": "https://iclr.cc/virtual/2025/poster/28840",
+      "pdf": "https://arxiv.org/pdf/2404.05579#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "剪枝密度色带与类别精度散点",
+          "analysis": "左栏按类别密度排序，用白线分隔不同数据集密度的色带。右栏把类别密度转为横轴，用彩色圆点展示完整数据集上的分类精度，底部两条色标方向相反。",
+          "draw": "将各剪枝比例下的类别保留率分别排序，叠画带白色边界的阶梯色带。旁边绘制保留率与原始分类精度散点，分栏标注最低类样本数和平均相关系数。",
+          "revise": "两条色标各自贴近所属横轴，补上由稀到密的方向标记，保留左右不同的色序。缩小统计量底框，避免左侧低密度曲线和右侧边缘散点被遮住。"
+        }
+      }
+    },
+    {
+      "id": "896f11f36f02",
+      "title": "Fisher meets Feynman: score-based variational inference with a product of experts",
+      "authors": "Diana Cai, Robert M. Gower, David M. Blei, Lawrence K. Saul",
+      "rank": "Spotlight",
+      "sha256": "8a9d14313e64b23bf302a36506e733a331516d26c4876fb5552370305b38a96b",
+      "sourcePdfSha256": "3bbc1ee59b58f665c589aa62f5bfb81256da226dd77bbf0802e044e3d146973b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.21598",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/896f11f36f02.png",
+      "paper": "https://arxiv.org/abs/2510.21598",
+      "conference": "https://neurips.cc/virtual/2025/poster/115165",
+      "pdf": "https://arxiv.org/pdf/2510.21598#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双专家分布乘积与混合的峰形",
+          "analysis": "左中两图增大两个分布中心的间隔，中右两图固定中心比较乘积与混合。灰色虚线勾勒两个原始专家，三种实线颜色对应第二个专家的不同权重。",
+          "draw": "横排三幅共享密度轴的分布图，用灰虚线画尺度相同的两个学生氏分布。前两幅分别把中心设在正负二与正负五处绘制加权乘积，末幅用后一组中心和归一化权重画混合。",
+          "revise": "在图例中增加灰虚线专家样本，三种权重实线略细，让右峰重叠的虚线仍可辨。统一各栏横轴零点与密度范围，末栏说明权重已归一化，避免直接套用乘积指数。"
+        }
+      }
+    },
+    {
+      "id": "37e19ad9a628",
+      "title": "Position: Stop Automating Peer Review Without Rigorous Evaluation",
+      "authors": "Joachim Baumann, Jiaxin Pei, Sanmi Koyejo, Dirk Hovy",
+      "rank": "Oral",
+      "sha256": "1fe7b419ce1ebce6499fb2b3d2dd0cb0135eed8abba9e699b13f1814c8b84363",
+      "sourcePdfSha256": "95823780c7e53a18b68f102ad1b54ad87464937b4cf4fc34ea88ec2c3a673bd4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/37e19ad9a628.png",
+      "paper": "https://proceedings.mlr.press/v306/baumann26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71099",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "InterSim Fully AI-generated",
+      "content": {
+        "zh-CN": {
+          "heading": "审稿相似度密度峰与双均值线",
+          "analysis": "青色代表人工与辅助审稿，珊瑚红代表全自动生成。两条密度曲线大面积重叠，同色均值虚线在峰顶附近左右错开，图例给出两组均值便于辨认细小偏移。",
+          "draw": "将两组跨论文审稿相似度画在同一密度坐标上。用半透明红青填充呈现重合范围，沿各自样本均值画细虚线，让图例同时交代审稿来源、线色与均值。",
+          "revise": "降低交叠填充的不透明度，保留两侧狭窄的单色轮廓。把成对均值数字分置峰顶左右，用短引线对应虚线，别为拉开标注而移动均值线或改变核密度带宽。"
+        }
+      }
+    },
+    {
+      "id": "a0edcd1f3ec3",
+      "title": "Estimating the Probabilities of Rare Outputs in Language Models",
+      "authors": "Gabriel Wu, Jacob Hilton",
+      "rank": "Spotlight",
+      "sha256": "2297bbfa9c2fde7f2167c1c63bcc70cc5ed63aa868c22f86fe594c883fc753cb",
+      "sourcePdfSha256": "52e35c2f4b54a45445fd1af300c98dc8c38093ebff0152c8fb7d954d3815bc1a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.13211",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/a0edcd1f3ec3.png",
+      "paper": "https://arxiv.org/abs/2410.13211",
+      "conference": "https://iclr.cc/virtual/2025/poster/30474",
+      "pdf": "https://arxiv.org/pdf/2410.13211#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "稀有词概率的双路估计与校准散点",
+          "analysis": "左图从目标词概率问题分出高预算采样和低预算估计，后者多经一层拟合，末端合流比较。右图用双对数轴上的紫点与灰色等值线展示各词估计偏差。",
+          "draw": "将概率估计流程与验证散点各占半页。用卡片叠影说明跨词重复，标出两种采样预算和拟合所在支路；右侧横放参考概率、纵放估计值，每个词对应一个半透明点。",
+          "revise": "缩减流程框叠影宽度，给右图坐标标注更多空间。将两轴数量级等距呈现，检查斜线仍表示估计等于真值，保留左下方贴成水平带的观测点，不加纵向抖动。"
+        }
+      }
+    },
+    {
+      "id": "a95e8ca3b497",
+      "title": "Prescriptive Scaling Reveals the Evolution of Language Model Capabilities",
+      "authors": "Hanlin Zhang, Jikai Jin, Vasilis Syrgkanis, Sham M. Kakade",
+      "rank": "Oral",
+      "sha256": "74ac288dcad7948dbf633ea08b87ca52aa87993f940b2441e401519e35d43913",
+      "sourcePdfSha256": "1b9aebdb4936e2d3cf8694bc0fbcd4f9640e90ba3ec4b06e5893cd6326a417ce",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/a95e8ca3b497.png",
+      "paper": "https://proceedings.mlr.press/v306/zhang26by.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71169",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Train Fit (Train) Fit (Val)",
+      "content": {
+        "zh-CN": {
+          "heading": "三期算力散点与能力边界拟合",
+          "analysis": "两行分别对应语言和数学基准，三列展示不同时间。蓝红半透明点沿预训练算力的对数轴分布，蓝实线与红虚线穿过点群上部，便于比较训练和验证拟合边界。",
+          "draw": "搭建两行三列的能力演化小图，列头标时间，行首标基准。共享对数算力轴，每格叠加训练与验证样本及各自的拟合曲线，在顶部用点和线分别列出图例。",
+          "revise": "加宽列缝，避免前一格末端和后一格起始的十次幂刻度挤在一起。保留同一基准跨期的统一量程，给顶部散点留边，检查红虚线在交叉处仍可与蓝实线分辨。"
+        }
+      }
+    },
+    {
+      "id": "f745ae4e8612",
+      "title": "Training-Free Pretrained Model Merging",
+      "authors": "Zhengqi Xu, Ke Yuan, Huiqiong Wang, Yong Wang, Mingli Song, Jie Song",
+      "rank": "Poster",
+      "sha256": "c83cb455d7e6a8c4b664ac92613f216b87246c0324095929de92b8b933e26fe8",
+      "sourcePdfSha256": "cbf43f849f058cde0aeb6cfd0e9f31079a4c3025aeaf8107f325005f13f51090",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.01753",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/f745ae4e8612.png",
+      "paper": "https://arxiv.org/abs/2403.01753",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31889",
+      "pdf": "https://arxiv.org/pdf/2403.01753#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Best Merged Weight Similarity",
+      "content": {
+        "zh-CN": {
+          "heading": "合并单元散点中的紫星定位",
+          "analysis": "每个圆点以两个父单元的权重相似度和激活相似度定位，紫至黄的色阶表示合并单元与双亲相似度的较小值。右上紫星与两根虚线交会，突出选中样本。",
+          "draw": "绘制三种相似度共存的散点图，把双亲之间的两项指标放在横纵轴，合并后与双亲比较所得下界映射为连续颜色。用星形叠在最优点上，向两轴作虚线定位。",
+          "revise": "缩小左下密集区的圆点，给紫星增加浅色细描边以免与色条低值混淆。把右下图例移出竖虚线路径，保持星心、原始点和两线交点严格重合。"
+        }
+      }
+    }
+  ]
+}

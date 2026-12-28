@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 5,
+  "pages": 19,
+  "next": "data/agent/inference/06.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "55fb4e2371ea",
+      "title": "Knowing When to Ask: Segment-Level Credit Assignment for LLM Tool Use",
+      "authors": "Abhijit Kumar, Zoey Wu, Mohit Suley",
+      "rank": "Spotlight",
+      "sha256": "29b936756080d70b910cccf59ddf801a8ce1f37e9dafb679b9ed10b38685aac0",
+      "sourcePdfSha256": "866da7acd21a97703bb94840a286e27a4edafca3222723b58f207f4b3bfaab0d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.27788",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/55fb4e2371ea.png",
+      "paper": "https://arxiv.org/abs/2605.27788",
+      "conference": "https://neurips.cc/virtual/2026/poster/149224",
+      "pdf": "https://arxiv.org/pdf/2605.27788#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Code Stdout Context",
+      "content": {
+        "zh-CN": {
+          "heading": "五段工具调用与逐段优势计算",
+          "analysis": "上方窄带从问题池推进到评价器预热验收，下方五行彩色词元表现两轮调用和吸收再到提交。右侧菱形为中间估值，末行绿色奖励框改变了优势计算的终点。",
+          "draw": "将评价器预热流程置顶，下方用五行展示工具轨迹。按图例区分推理、代码、标准输出和摘要上下文，显示吸收后历史如何缩短。各行末端对齐估值与优势公式，最后接奖励。",
+          "revise": "放大词元下方的示例字，错开执行图标和代码片段。逐行对照上一行输出与下一行紫色摘要的替换位置，保留前四段相邻估值之差及末段奖励减估值的区别。"
+        }
+      }
+    },
+    {
+      "id": "3987743adc52",
+      "title": "Distillation Robustifies Unlearning",
+      "authors": "Bruce W. Lee, Addie Foote, Alex Infanger, Leni Shor, Harish Kamath, Jacob Goldman-Wetzler, Bryce Woodworth, Alex Cloud, Alexander Matt Turner",
+      "rank": "Spotlight",
+      "sha256": "0e1555184fbb2bfc75ea6fc40a30ef97853477f1fa57268f03324b76bec90d66",
+      "sourcePdfSha256": "afa44d3c997d3b0a7a6864562513bea62a1f041f6f03484fee2740d3b03cd0b2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.06278",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/3987743adc52.png",
+      "paper": "https://arxiv.org/abs/2506.06278",
+      "conference": "https://neurips.cc/virtual/2025/poster/117762",
+      "pdf": "https://arxiv.org/pdf/2506.06278#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Unlearn Distill Models learn",
+      "content": {
+        "zh-CN": {
+          "heading": "遗忘与蒸馏示意及再学习曲线",
+          "analysis": "前两张网络图保留相同连边，用红色面孔变灰打叉表示抑制，第三张换成蓝边新网络。右侧用粗蓝线和多条细线比较再学习过程中遗忘域交叉熵的变化。",
+          "draw": "依次摆放参考模型、遗忘模型和蒸馏后的新模型，用两支带动词的粗箭头串联。前两图同位置标出待遗忘能力，末图改用新拓扑，侧栏配再学习步数与损失曲线。",
+          "revise": "让两个灰色叉号与前图红色图标逐点对应，保留第三图不同的连线。扩大右侧曲线区，给底部密集基线增设局部放大窗，蓝色主线的全程走势仍留在主图。"
+        }
+      }
+    },
+    {
+      "id": "7f461266b94d",
+      "title": "Broaden your SCOPE! Efficient Multi-turn Conversation Planning for LLMs with Semantic Space",
+      "authors": "Zhiliang Chen, Xinyuan Niu, Chuan-Sheng Foo, Bryan Kian Hsiang Low",
+      "rank": "Spotlight",
+      "sha256": "0cf30be5fbfaa1481b51e366077de3a202e667310417ddbf2ec7c2cac9bb0e3e",
+      "sourcePdfSha256": "6af73e3458e9e416e5988573af630a1b3a4868aa6df170b6570cb9801ef1f55d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.11586",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/7f461266b94d.png",
+      "paper": "https://arxiv.org/abs/2503.11586",
+      "conference": "https://iclr.cc/virtual/2025/poster/31066",
+      "pdf": "https://arxiv.org/pdf/2503.11586#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Conversation Learning phase tell me a",
+      "content": {
+        "zh-CN": {
+          "heading": "对话轨迹学习与奖励图上的树搜索",
+          "analysis": "左侧把对话卡片投影为灰色转移轨迹，中间用箭头将对话映射到紫底奖励热图。右栏在相同语义空间叠加候选应答的分支树，串起学习与运行两个阶段。",
+          "draw": "按转移学习、奖励学习、运行搜索排成三栏。前两栏用对话卡片生成短轨迹和奖励场，最后把多条候选回复经语义投影接到场上，以白色节点和虚线展开搜索树。",
+          "revise": "两张奖励图保持同一色标范围与空间朝向，把运行说明移至热图下沿外侧。加深候选回复到投影层的箭头，区分奖励样本的实线指向与搜索树的虚线分叉。"
+        }
+      }
+    },
+    {
+      "id": "3b61d067437c",
+      "title": "Do-PFN: In-Context Learning for Causal Effect Estimation",
+      "authors": "Jake Robertson, Arik Reuter, Siyuan Guo, Noah Hollmann, Frank Hutter and Bernhard Schölkopf",
+      "rank": "Spotlight",
+      "sha256": "bf91ea87e7d69078d4080d3cbf62ae1b57b59f46f4b1dbac006cac74ff347e53",
+      "sourcePdfSha256": "bf66660b9d8d2507ee5f8f27448ecc76f76e51e4fdb1fe6f2661e88597ce8f1e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.06039",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/3b61d067437c.png",
+      "paper": "https://arxiv.org/abs/2506.06039",
+      "conference": "https://neurips.cc/virtual/2025/poster/118284",
+      "pdf": "https://arxiv.org/pdf/2506.06039#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Do-PFN Simulated Inference Pre-training",
+      "content": {
+        "zh-CN": {
+          "heading": "观测与干预因果图的双层预训练",
+          "analysis": "两张因果图向右对应两组彩色数据表，下表结果列以虚框问号留空。橙色模型预测与底部长箭头送来的干预真值在右侧并列，嵌套灰框区分模拟推断与预训练。",
+          "draw": "上行画观测因果图和完整表，下行画干预后的对应图与遮住结果列的表。两路汇入沙漏形模型，另用底部彩色旁路把真值送到损失框，上沿灰箭头表示训练反馈。",
+          "revise": "将干预箭头与节点原有的浅灰入边拉开，把下表问号列对齐上表结果列。加深两条灰色回路的箭头，确认底部橙线只接真值一侧，没有穿过模型输入。"
+        }
+      }
+    },
+    {
+      "id": "eba950aae2ae",
+      "title": "Train for the Worst, Plan for the Best: Understanding Token Ordering in Masked Diffusions",
+      "authors": "Jaeyeon Kim, Kulin Shah, Vasilis Kontonis, Sham M. Kakade, Sitan Chen",
+      "rank": "Oral",
+      "sha256": "1cb7b7a09776c8ac2c52fec4458c717f780edc2b3273563c2d9315c6756ddfbc",
+      "sourcePdfSha256": "b6530795094b1fa95bd5a71efb390316d7999caf1210fbe3422e2204795b69ba",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/eba950aae2ae.png",
+      "paper": "https://proceedings.mlr.press/v267/kim25ah.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45990",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "掩码汇聚图与两种解码次序",
+          "analysis": "上半部三格词元逐渐变成黑底掩码，多种中间状态沿红蓝边汇向全掩码。下半部时间标号反转，常规和自适应推理各给两条解码路径，便于逐格比较恢复次序。",
+          "draw": "上下排绘制掩码扩散训练与生成。上排按掩码数分列展示多条状态连边，下排让四行序列从全黑开始每步恢复一个词元，以粉蓝组签区分常规与自适应解码。",
+          "revise": "把两根时间箭头的起止数字贴近各自端点，保留训练从零到一、推理从一到零。将下方每一步的三格框纵向对齐，避免整理分支时合并上方相同字面的不同路径。"
+        }
+      }
+    },
+    {
+      "id": "ef3211cc661f",
+      "title": "DP-FedAdamW: An Efficient Optimizer for Differentially Private Federated Large Models",
+      "authors": "Jin Liu, Yinbin Miao, Ning Xi, Junkang Liu",
+      "rank": "Poster",
+      "sha256": "ee5166a502da120125c69ba730cd15d06465b1fb0fd14ed1fb0779eb158b6855",
+      "sourcePdfSha256": "0437f59eea2400fd9b28a7db152fca9e7620a07d8d35463187a5d751aae307f6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.19945",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/ef3211cc661f.png",
+      "paper": "https://arxiv.org/abs/2602.19945",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/39889",
+      "pdf": "https://arxiv.org/pdf/2602.19945#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "联邦优化中的四色分块均值",
+          "analysis": "上方服务器从聚合走到全局模型，下方叠框代表多个客户端。查询、键、值与前馈块按红黄蓝紫四列向上汇成均值，左边另列样本级隐私处理和偏差校正。",
+          "draw": "用上窄下宽的两层架构展示联邦优化。下层把本地参数分四列计算分块均值，旁列展示隐私偏差校正。上层复用四色虚框显示聚合结果，模型下发和统计量上行分用实虚箭头。",
+          "revise": "把本地模型标题与客户端编号放在各自边框留白处，拉开两条反向通信箭头。检查四列均值在本地和服务器端的颜色次序，橙红校正条与所属统计块居中对齐。"
+        }
+      }
+    },
+    {
+      "id": "9d53e7a194fb",
+      "title": "rStar-Math: Small LLMs Can Master Math Reasoning with Self-Evolved Deep Thinking",
+      "authors": "Xinyu Guan, Li Lyna Zhang, Yifei Liu, Ning Shang, Youran Sun, Yi Zhu, Fan Yang, Mao Yang",
+      "rank": "Oral",
+      "sha256": "c026453bc90a3e1447b8692cb5a3ed114ac721ea0656afa1b1fc79ca08f0dc08",
+      "sourcePdfSha256": "cc5ba4f6002b4b4d121d3818efd33b888f1ed132a6d5c4ca290f63a40b0cae03",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/9d53e7a194fb.png",
+      "paper": "https://proceedings.mlr.press/v267/guan25f.html",
+      "conference": "https://icml.cc/virtual/2025/oral/47258",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Step 1 Step 2 Answer step",
+      "content": {
+        "zh-CN": {
+          "heading": "推理树筛选与四轮自进化",
+          "analysis": "左侧虚线框中，树节点的分数与红绿终点对应逐步验证。右上按步骤拆出偏好对，右下以连续四个方块交代搜索方式与两类模型的更新。",
+          "draw": "把数学推理的评分树放在左侧通栏，紫色虚框围住验证位置。右上用从短到长的树枝演示按分值筛选，右下画四轮搜索，橙紫两色分别标记两个模型版本。",
+          "revise": "增大右下各轮之间的净距，让版本号在箭头上下各占一行，末轮图标向内收。保留前两轮与后两轮不同的搜索名称，检查空心步骤和实心答案的区别。"
+        }
+      }
+    },
+    {
+      "id": "95c6c9862497",
+      "title": "Attention Smoothing Is All You Need For Unlearning",
+      "authors": "Saleh Zare Zade, Xiangyu Zhou, Sijia Liu, Dongxiao Zhu",
+      "rank": "Poster",
+      "sha256": "7c834c650cfd41ad48124fdbf3ebd82d87aaddd880f58c025ee7d6591e421471",
+      "sourcePdfSha256": "9694a7ceaa17eedf96b4419daac1248b33caae2ad0b662d84761ad5580ff3ebc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.01285",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/95c6c9862497.png",
+      "paper": "https://arxiv.org/abs/2603.01285",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007045",
+      "pdf": "https://arxiv.org/pdf/2603.01285#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Base model Teacher model",
+      "content": {
+        "zh-CN": {
+          "heading": "注意力平滑教师与遗忘输出对照",
+          "analysis": "上排从学生模型分出教师支路，放大框用柱状图展示平滑前后的注意力分布，蒸馏箭头返回主线。下排为常规遗忘，两路接收同一问题并分别显示输出。",
+          "draw": "上下并排两条模型遗忘流程，在上方加教师模型和温度调节的局部放大图。用同一问题框分叉指向两模型，右侧区分连贯回答、参考事实与不连贯回答。",
+          "revise": "把绿色蒸馏说明移到回接箭头旁，避免与斜向平滑说明相碰。让两张注意力柱图的蓝色参考线同高，明确绿色回答框标示连贯性，参考事实仍单独置于黄色框。"
+        }
+      }
+    }
+  ]
+}

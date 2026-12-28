@@ -1,0 +1,78 @@
+{
+  "purpose": "agents",
+  "page": 11,
+  "pages": 11,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "9a722ed003e7",
+      "title": "The Value of Variance: Mitigating Debate Collapse in Multi-Agent Systems via Uncertainty-Driven Policy Optimization",
+      "authors": "Luoxi Tang, Yuqiao Meng, Joseph Costa, Yingxue Zhang, Muchao Ye, Zhaohan Xi",
+      "rank": "Spotlight",
+      "sha256": "64840cfd9be963f0a24945008d198a1146aa5951296c7cda9212997441132608",
+      "sourcePdfSha256": "bea68e7bc04fb8a2b21e2da6d59a8afd95f4346e02c1ae9341e0203a556d5337",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/9a722ed003e7.png",
+      "paper": "https://proceedings.mlr.press/v306/tang26n.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65638",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Inter-agent Intra-agent System-level",
+      "content": {
+        "zh-CN": {
+          "heading": "三层椭圆圈定智能体不确定性",
+          "analysis": "三个机器人呈三角形摆放，双向箭头连接各对。橙色椭圆只围住个体，斜向浅黄椭圆包住一对，外围淡蓝区覆盖全体，逐层区分内部波动、两者分歧与共识熵。",
+          "draw": "画三名智能体两两交换信息的示意图，给单个、一对和全体分别套入橙、黄、蓝色区域。沿各区域外沿放置同色指标说明，使读者能从包含关系判断度量范围。",
+          "revise": "扩大外层浅蓝椭圆的画布边距，提升浅黄色区域旁分歧文字的对比度。缩短两条靠近上方机器人脸侧的箭头，仍保持每对都有两支方向相反的独立连线。"
+        }
+      }
+    },
+    {
+      "id": "b22771aa25da",
+      "title": "What Do Agents Learn from Trajectory-SFT: Semantics or Interfaces?",
+      "authors": "Weizheng Gu, Chengze Li, Zhuohao Yu, Mengyuan Sun, Zhibang Yang, Wei Wang, Hongrui Jia, Shikun Zhang, Wei Ye",
+      "rank": "Spotlight",
+      "sha256": "10589dd2df680615421059008dea3c2825858966286a056df0079bc6537c145a",
+      "sourcePdfSha256": "07db110af9bc653605c69bb15a3d25a95c27db0185c870b93a76b832afeaaf75",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/b22771aa25da.png",
+      "paper": "https://proceedings.mlr.press/v306/gu26g.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61062",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "agents",
+      "layout": "square",
+      "featured": false,
+      "keywords": "T-shirt l should retrieve WebShop Environment",
+      "content": {
+        "zh-CN": {
+          "heading": "购物任务中不同判断导向同一动作",
+          "analysis": "顶部购物界面给出同一任务，中间蓝橙两栏的机器人气泡分别强调任务语义和界面惯例。两支箭头落到内容相同的搜索动作框，底部共用评分区说明行为可同而依据有别。",
+          "draw": "从一个购物任务分出两个智能体视角，用蓝色脑形和橙色界面图标区别判断依据。把两段简短解释放进气泡，下面并排显示完全一致的动作，最后汇入同一评分框。",
+          "revise": "缩小淡色背景回转箭头，给底部评分框补足下边距。使两栏动作文本同宽同高，突出右侧气泡中的捷径关键词，让读者先看判断差异再看动作一致性。"
+        }
+      }
+    }
+  ]
+}

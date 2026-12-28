@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 18,
+  "pages": 19,
+  "next": "data/agent/inference/19.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "13355bf0e2bd",
+      "title": "PAD: Personalized Alignment of LLMs at Decoding-time",
+      "authors": "Ruizhe Chen, Xiaotian Zhang, Meng Luo, Wenhao Chai, and Zuozhu Liu",
+      "rank": "Poster",
+      "sha256": "5a65ef1abb8ebc065eb1833e981241833b36a553f13aa38f875787e12988d662",
+      "sourcePdfSha256": "49ee18881aebe39211f9b84df4ec07256db9d2f1dbf78fbdd0d7b9a73bc6ead9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.04070",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/13355bf0e2bd.png",
+      "paper": "https://arxiv.org/abs/2410.04070",
+      "conference": "https://iclr.cc/virtual/2025/poster/28948",
+      "pdf": "https://arxiv.org/pdf/2410.04070#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Reward Weighted Scores Personalized Reward Model",
+      "content": {
+        "zh-CN": {
+          "heading": "个性化奖励叠加到候选词得分",
+          "analysis": "绿色上下文同时送入基础语言模型与奖励模型，橙色偏好单独进入下支路。右侧堆叠柱把候选词基础得分与奖励分开显示，上下虚框对照原输出和个性化输出。",
+          "draw": "按上下两路画个性化解码，基础模型产生候选得分并将候选送往奖励模型，下路组合状态特征和偏好权重。右侧给每个候选画双色堆叠柱，并配两段续写示例。",
+          "revise": "加深浅绿底上的绿色文字与浅橙底上的橙色文字，把候选回传折线的标签移至箭头旁。保持各柱绿色基底和橙色增量的高度，核对两段续写的高亮词。"
+        }
+      }
+    },
+    {
+      "id": "c415fc5579ec",
+      "title": "PEARL: Parallel Speculative Decoding with Adaptive Draft Length",
+      "authors": "Tianyu Liu, Yun Li, Qitan Lv, Kai Liu, Jianchen Zhu, Winston Hu, Xiao Sun",
+      "rank": "Poster",
+      "sha256": "c7cf391ef46e392a307f7d9491215c0de65c156657c1fe7911869202858b6545",
+      "sourcePdfSha256": "e4606f3e41628bdccebff3a14bcb91c0aabf1068db28b653a6b927eafb2eace8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.11850",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/c415fc5579ec.png",
+      "paper": "https://arxiv.org/abs/2408.11850",
+      "conference": "https://iclr.cc/virtual/2025/poster/29693",
+      "pdf": "https://arxiv.org/pdf/2408.11850#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Step 1 D: model free algorithm Step 1 Pre: parallel Step 2 Pre: Inference",
+      "content": {
+        "zh-CN": {
+          "heading": "草拟与验证串行等待和并行时序",
+          "analysis": "上下两块共用一个续写前缀，左右两只大小不同的图标代表草拟和验证模型。上块实色步骤与虚线等待交替出现，下块同一步号左右并行，末行标出词段去留。",
+          "draw": "按模型分左右栏、按解码方案分上下区。传统方案交错排列绿色草拟、蓝色验证和虚线等待框，并行方案将同一步号水平对齐，底部用删除线和异色字拼出续写轨迹。",
+          "revise": "压低步骤框的投影，给蓝框内的浅色斜体词提高对比度。让上区等待框与另一栏活动步骤同高，下区两个预处理和两个后处理步骤逐行对齐，保留红色删除线。"
+        }
+      }
+    },
+    {
+      "id": "0233502598b0",
+      "title": "Self-Refining Language Model Anonymizers via Adversarial Distillation",
+      "authors": "Kyuyoung Kim, Hyunjun Jeon, Jinwoo Shin",
+      "rank": "Poster",
+      "sha256": "ee85bee678785584b9ad9afd5a6b57563340cda9d45fd5afc180ccd72d282e57",
+      "sourcePdfSha256": "6c22ae35d1dd9f316856600bd38cf4b07a82068accb598fbac2e08f4af818dc1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.01420",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/0233502598b0.png",
+      "paper": "https://arxiv.org/abs/2506.01420",
+      "conference": "https://neurips.cc/virtual/2025/poster/117971",
+      "pdf": "https://arxiv.org/pdf/2506.01420#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Self-Refinement Anonymized Text Preference Learning",
+      "content": {
+        "zh-CN": {
+          "heading": "三层匿名化蒸馏与自改写回路",
+          "analysis": "橙色顶层依次给出合成文本、隐私推断、改写及效用评分。绿色中层把这些信息用于小模型微调和偏好学习，蓝色底层借回路线表现蒸馏模型反复改写。",
+          "draw": "用三条横带串起数据合成、蒸馏和自改写，顶层以短句示例贯穿四卡，中层把隐私与效用较优的候选置于大于号左边，底层在模型输入输出间绕回一条反馈线。",
+          "revise": "将跨层汇流线与灰色分隔虚线错开，明确评分、推断及匿名文本的接入点。下移底部回线并扩充画布下缘，避免它与通向最终文本的箭头粘连。"
+        }
+      }
+    },
+    {
+      "id": "4495e7b2c29f",
+      "title": "PLANTAIN: Plan-Answer Interleaved Reasoning",
+      "authors": "Anthony Liang, Jonathan Berant, Adam Fisch, Abhimanyu Goyal, Kalpesh Krishna, Jacob Eisenstein",
+      "rank": "Spotlight",
+      "sha256": "0057117735e91d5240fb28014f03c15e81cc1fb962b33ea1cdf69ed1eafe4c56",
+      "sourcePdfSha256": "0ab8c058ca1ca9e3dd94e5d5fdf39dd2e152bd0c3ee0b91b98b96eeabd8d5c80",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/4495e7b2c29f.png",
+      "paper": "https://proceedings.mlr.press/v306/liang26b.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61954",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "长思考与计划先审的双时间线",
+          "analysis": "上排长白块之后才出现被否决的蓝色回答，下排把短思考与计划交替排布，橙色拒绝和绿色接受发生在回答之前，显示人工反馈插入位置的不同。",
+          "draw": "画两条从黄色问题块开始的横向事件序列，上排拉长整段思考并在回答处打叉，下排依次画计划被拒、重拟、获准与作答。上下错开放置带圆点引线的批注。",
+          "revise": "使两排问题块与首个思考块左缘分别对齐，给人形图标留出框角空间。红叉只靠上排回答，绿勾贴下排最终回答，保留两次计划各自的下引注释。"
+        }
+      }
+    },
+    {
+      "id": "08f1280ec259",
+      "title": "Succeed or Learn Slowly: Sample Efficient Off-Policy Reinforcement Learning for Mobile App Control",
+      "authors": "Georgios Papoudakis, Thomas Coste, Jianye Hao, Jun Wang, Kun Shao",
+      "rank": "Poster",
+      "sha256": "8e6971411c6bda58753e6ad7adf11e6dfa4cbb2fe42667f6914510c5710f7294",
+      "sourcePdfSha256": "495196fb4cb63c954eee7353abf6a65b5da33fd124d4b627877e7e713b0cc6d3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.01720",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/08f1280ec259.png",
+      "paper": "https://arxiv.org/abs/2509.01720",
+      "conference": "https://neurips.cc/virtual/2025/poster/119910",
+      "pdf": "https://arxiv.org/pdf/2509.01720#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "SoLS Conservative update",
+      "content": {
+        "zh-CN": {
+          "heading": "成功轨迹回放与分支更新闭环",
+          "analysis": "绿色循环箭头表示成功轨迹回放，抽样时间步与环境直送的数据汇入紫色训练桶。右边菱形按优势正负分出完整更新和保守更新，底部箭头返回移动环境。",
+          "draw": "左下画含任务和手机的环境框，向上分出成功回放环与直接采样路径，汇入中间数据桶。右侧用蓝框包住优势判断和两种更新，再从底部向左连回环境。",
+          "revise": "弱化桶身和标题栏渐变，拉开底部模型回传线与上方采样折线。正优势标在通往完整更新的左支，负优势靠右支，确保两条数据入口各有独立箭头。"
+        }
+      }
+    },
+    {
+      "id": "b7ffa00f28bf",
+      "title": "Regressing the Relative Future: Efficient Policy Optimization for Multi-turn RLHF",
+      "authors": "Zhaolin Gao, Wenhao Zhan, Jonathan D. Chang, Gokul Swamy, Kianté Brantley, Jason D. Lee, Wen Sun",
+      "rank": "Poster",
+      "sha256": "dacd63de225b45792b531866f9db2aff13edc3f6eaa5879738da01f6105d4e37",
+      "sourcePdfSha256": "223d61098b0a653136d38584fe63822135b147e825516f46c95873607e9108cb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.04612",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/b7ffa00f28bf.png",
+      "paper": "https://arxiv.org/abs/2410.04612",
+      "conference": "https://iclr.cc/virtual/2025/poster/29044",
+      "pdf": "https://arxiv.org/pdf/2410.04612#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "REFUEL Train Test",
+      "content": {
+        "zh-CN": {
+          "heading": "多轮对话分布与相对胜率",
+          "analysis": "左侧两对训练、测试卡用灰色和橙色底区分离策略历史与当前策略生成的历史，红叉和绿勾标示示例差别。右侧折线以橙色零线为参照展示逐轮相对胜率。",
+          "draw": "把单轮和多轮训练各配一张对话测试卡，气泡颜色按发言方固定，在多轮训练下方展开两个续写分支。旁置轮次折线图，零值以下铺淡粉底并标明参照方法。",
+          "revise": "加深对话卡中细小的策略来源文字，使其与气泡分离。右图把图例移至空白边栏，保留两条灰色基线的实虚区别和橙色零线，粉色阴影仅覆盖负值区。"
+        }
+      }
+    },
+    {
+      "id": "45e3d6d06b0f",
+      "title": "RoboCat: A Self-Improving Generalist Agent for Robotic Manipulation",
+      "authors": "Konstantinos Bousmalis, Giulia Vezzani, Dushyant Rao, Coline Devin, Alex X. Lee, Maria Bauza, Todor Davchev, Yuxiang Zhou, Agrim Gupta, Akhil Raju, Antoine Laurens, Claudio Fantacci, Valentin Dalibard, Martina Zambelli, Murilo Martins, Rugile Pevceviciute, Michiel Blokzijl, Misha Denil, Nathan Batchelor, Thomas Lampe, Emilio Parisotto, Konrad Żołna, Scott Reed, Sergio Gómez Colmenarejo, Jon Scholz, Abbas Abdolmaleki, Oliver Groth, Jean-Baptiste Regli, Oleg Sushkov, Tom Rothörl, José Enrique Chen, Yusuf Aytar, Dave Barker, Joy Ortiz, Martin Riedmiller, Jost Tobias Springenberg, Raia Hadsell, Francesco Nori, Nicolas Heess",
+      "rank": "Poster",
+      "sha256": "0855e8f57c97c654d882ae4f569e1c0d8678040b7d46a487a2206fcc093a8789",
+      "sourcePdfSha256": "ec66c1579baaada787820abf4ce99a9a59143b583ddcc6dfc4814623d1969831",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.11706",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/45e3d6d06b0f.png",
+      "paper": "https://arxiv.org/abs/2306.11706",
+      "conference": "https://iclr.cc/virtual/2025/poster/31507",
+      "pdf": "https://arxiv.org/pdf/2306.11706#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "RoboCat visual goal-conditioned agent Fine-tune RoboCat",
+      "content": {
+        "zh-CN": {
+          "heading": "机器人示范与数据扩充循环",
+          "analysis": "蓝色模型名居中，外围实线顺时针串起通用训练、专项微调、机器人采集和数据扩充。左上初始数据与右上人工示范经点线接入，局部深蓝连边突出专项网络。",
+          "draw": "围绕居中模型名放置四个训练环节，用机械臂、任务台、网络和数据卡叠代替大段文字。把初始样本与新任务示范置于环外两角，以点线接入各自环节。",
+          "revise": "缩小中央字标给上下节点留白，统一专项网络中深蓝路径的线宽。左上点线接到再训练入口，右上示范连向微调节点，外层实线保留从采集返回扩充的方向。"
+        }
+      }
+    },
+    {
+      "id": "df15f90ad2a6",
+      "title": "Time-Masked Transformers with Lightweight Test-Time Adaptation for Neural Speech Decoding",
+      "authors": "Ebrahim Feghhi, Shreyas Kaasyap, Nima Hadidi, Jonathan C. Kao",
+      "rank": "Poster",
+      "sha256": "c46d7cd12d16223eeea8d237dceafc0768528989abacc36e999682241cc87510",
+      "sourcePdfSha256": "4f27bae412b4bdd157e7c10e0e2363e349868eb279dbda72f7cb7eec9602b69d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2507.02800",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/df15f90ad2a6.png",
+      "paper": "https://arxiv.org/abs/2507.02800",
+      "conference": "https://neurips.cc/virtual/2025/poster/120313",
+      "pdf": "https://arxiv.org/pdf/2507.02800#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Train Transformer overlap",
+      "content": {
+        "zh-CN": {
+          "heading": "重叠输入窗与掩码语音解码",
+          "analysis": "左上训练与验证损失在早停虚线后分离，左下用紫色重叠区呈现相邻窗口关系。中央从遮挡信号向上接嵌入和变换器，右侧展示伪标签产生与多路增强。",
+          "draw": "按左侧两小图、中间纵向网络、右侧上下两阶段布局，先配对损失曲线与时间窗，再从深色掩码片段上接预测和CTC损失。右栏让同一伪标签分流至多个增强样本。",
+          "revise": "对齐两个输入窗的时间刻度，给紫色交集上的比例文字留净空。右栏分隔线避开预测箭头，雪花只贴在冻结的蓝框旁，保留中央重复次数和增强样本各自的遮挡位置。"
+        }
+      }
+    }
+  ]
+}

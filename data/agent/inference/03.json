@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 3,
+  "pages": 19,
+  "next": "data/agent/inference/04.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "684a70b38594",
+      "title": "Modality-free Graph In-context Alignment",
+      "authors": "Wei Zhuo, Siqiang Luo",
+      "rank": "Oral",
+      "sha256": "d652b5e4f89e309933d182160454a659ddb49a5aebb074d61d18deb7eb3b8f38",
+      "sourcePdfSha256": "d57575730e7d2eccca0c7bef70ccf880ed87012a90b6066fd49bb0c6fda33400",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.13434",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/684a70b38594.png",
+      "paper": "https://arxiv.org/abs/2603.13434",
+      "conference": "https://iclr.cc/virtual/2026/oral/10008532",
+      "pdf": "https://arxiv.org/pdf/2603.13434#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Unified Space Domain-Conditioned Transformations",
+      "content": {
+        "zh-CN": {
+          "heading": "跨域图对齐到冻结模型预测",
+          "analysis": "三栏虚线分隔域对齐、分幕预训练与上下文预测，蓝红两域在立方体中相邻，绿色较远。右栏以黄色引入新域，火焰和雪花标出模块状态切换。",
+          "draw": "先用三个彩色小图与立方体表示域条件变换，再把对齐特征和标签送入少样本预训练区，末栏用黄色新图串接冻结的图网络和匹配模块，输出查询预测。",
+          "revise": "扩大底部提示集与查询框之间的通道以容纳 DPAA，放大标签曲线旁的刻度，保持蓝红邻近、绿色分离及预训练火焰和预测雪花的对应。"
+        }
+      }
+    },
+    {
+      "id": "44a4ddd90b53",
+      "title": "Judge Decoding: Faster Speculative Sampling Requires Going Beyond Model Alignment",
+      "authors": "Gregor Bachmann, Sotiris Anagnostidis, Albert Pumarola, Markos Georgopoulos, Artsiom Sanakoyeu, Yuming Du, Edgar Schönfeld, Ali Thabet, Jonas Kohler",
+      "rank": "Oral",
+      "sha256": "78e7e3be8e5dca44f82b007d43d87d79e7dea9cbd3d7ae5f445c09206ec03c0c",
+      "sourcePdfSha256": "3e83b2ef3c9c1cbb3e26b097aea5bfd4768dd993bbeeeda25797ad32a3faec0d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2501.19309",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/44a4ddd90b53.png",
+      "paper": "https://arxiv.org/abs/2501.19309",
+      "conference": "https://iclr.cc/virtual/2025/oral/31778",
+      "pdf": "https://arxiv.org/pdf/2501.19309#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两种解码验证的红绿词元对照",
+          "analysis": "左侧年龄问题经大括号对应右侧上下两个文本框，浅蓝框里绿色前缀转为红色拒绝片段，浅紫框里连续绿色文本呈现另一验证方式接受的推理。",
+          "draw": "给同一问答样例配两种推测解码验证结果，用左侧问题卡和右侧上下文本框构图，框头标相同草稿与目标模型，正文以绿字标接受、红字标拒绝。",
+          "revise": "加深浅蓝与浅紫底上的细绿色字，令两段开头的等宽字符在同列起排，核对上框红绿分界所在词元，保留下框原有推理换行和接受范围。"
+        }
+      }
+    },
+    {
+      "id": "37eec94e6419",
+      "title": "Multiplayer Nash Preference Optimization",
+      "authors": "Fang Wu, Xu Huang, Weihao Xuan, Zhiwei Zhang, Yijia Xiao, Guancheng Wan, Xiaomin Li, Bing Hu, Peng Xia, Jure Leskovec, Yejin Choi",
+      "rank": "Oral",
+      "sha256": "07232e324b2a793293b809fd4366e46c669d3098bc5614156f65fa45a37f1871",
+      "sourcePdfSha256": "815e771f72c367be00bd80e352cf6df061cfae21256ef1b5de1684ae4dc07df6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.23102",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/37eec94e6419.png",
+      "paper": "https://arxiv.org/abs/2509.23102",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006669",
+      "pdf": "https://arxiv.org/pdf/2509.23102#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Preference Dataset Current",
+      "content": {
+        "zh-CN": {
+          "heading": "三方策略博弈与奖励分配对照",
+          "analysis": "上方把双人基线串成偏好数据更新回路。左下由三角互连转入棋子居中的纳什更新，右下用绿色奖励块区分一对多和一一对应两种分配。",
+          "draw": "以黄色表示策略、绿色表示奖励，先画双人采样评分回环。下方并列三方虚线交互图、以棋子为中心的更新前后策略组及两类奖励模型接线图。",
+          "revise": "给棋子两侧的三行策略留出相等间距，放大右列上撇号。将共享奖励的三条分叉与各自独立的奖励箭头分置虚线两侧，字母下标逐行对应。"
+        }
+      }
+    },
+    {
+      "id": "6053926d3fef",
+      "title": "Can Learned Optimization Make Reinforcement Learning Less Difficult?",
+      "authors": "Alexander David Goldie, Chris Lu, Matthew Thomas Jackson, Shimon Whiteson, Jakob Nicolaus Foerster",
+      "rank": "Spotlight",
+      "sha256": "ba8858897f07918e144a83f30892341a0d323ec553dff56c33931ebb3a83571b",
+      "sourcePdfSha256": "6fff37a281a9082308beffff9d8b7b76fad0ecccfa738ac1e8d13bc061c49211",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.07082",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/6053926d3fef.png",
+      "paper": "https://arxiv.org/abs/2407.07082",
+      "conference": "https://neurips.cc/virtual/2024/poster/94685",
+      "pdf": "https://arxiv.org/pdf/2407.07082#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "元学习器外环套叠智能体内环",
+          "analysis": "左侧元学习器向右采样优化器并接收最终回报。右侧错位叠放的虚框表示多条训练环，前层沿损失、优化器、智能体与环境顺时针闭合。",
+          "draw": "用堆叠蓝卡表示采样出的优化器，放在元学习器通往多组强化学习内环的箭头上。前景完整画出梯度、更新、动作和奖励路径，额外输入由虚线汇入优化器。",
+          "revise": "沿虚框外缘留出层叠错位，缩短优化器上方连线的文字间距。把额外输入虚线和动作实线分层布置，确认回到元学习器的箭头只标最终回报。"
+        }
+      }
+    },
+    {
+      "id": "7eed7fbd0732",
+      "title": "LinVideo: A Post-Training Framework towards O(n) Attention in Efficient Video Generation",
+      "authors": "Yushi Huang, Xingtong Ge, Ruihao Gong, Chengtao Lv, Jun Zhang",
+      "rank": "Highlight",
+      "sha256": "6fbad358faf8697f92e40ff7bbaab8c2a68d4b0d04385542d6b0a3fa98d9657f",
+      "sourcePdfSha256": "e7b830a3bf9efea07d6fc39ff175d4f27cfd6fb4fefd384415c39fc30f9bf201",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.08318",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/7eed7fbd0732.png",
+      "paper": "https://arxiv.org/abs/2510.08318",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/39906",
+      "pdf": "https://arxiv.org/pdf/2510.08318#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "layer softmax approach 0/1",
+      "content": {
+        "zh-CN": {
+          "heading": "注意力分支加权与任意时刻匹配",
+          "analysis": "左上将线性和平方复杂度分支用红色互补权重汇合，左下用三角标展示分数向两端集中。右侧浅蓝区以火焰和雪花区分训练模型与冻结模型。",
+          "draw": "把注意力迁移拆成上下双支和底部评分示意，乘加与加法用不同框色。右侧以轨迹采样为起点，连接训练模型、复制路径及冻结模型，将两个得分送往分布匹配目标。",
+          "revise": "将灰色采样说明移至浅蓝轨迹上方，增强右下损失说明与背景的对比。核对线性分支乘以 1−r，平方复杂度分支乘以 r，两条冻结模型输出箭头相向指向匹配目标。"
+        }
+      }
+    },
+    {
+      "id": "96feacb4adb8",
+      "title": "Optimistic Task Inference for Behavior Foundation Models",
+      "authors": "Thomas Rupf, Marco Bagatella, Marin Vlastelica, Andreas Krause",
+      "rank": "Oral",
+      "sha256": "9c93f14ab14352cdc66c86efd7eb0a7345df07c61c6b48e9b4813543e1819983",
+      "sourcePdfSha256": "db0a75d81c6776801abd4204d3d2331061d0d8064ce5ecd7e94f07f71d9d6ced",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.20264",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/96feacb4adb8.png",
+      "paper": "https://arxiv.org/abs/2510.20264",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007613",
+      "pdf": "https://arxiv.org/pdf/2510.20264#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "OpTI-BFM update infer once",
+      "content": {
+        "zh-CN": {
+          "heading": "在线逐步推断与离线单次估计",
+          "analysis": "左侧机器人与转移数据库组成预训练环。上路的状态轨迹以蓝色虚线关联特征和奖励对，更新球面蓝色区域后再推断策略。下路由标注数据直接指向单个向量。",
+          "draw": "先画无监督预训练闭环，向右分出在线、离线两行。在线行沿状态序列标出各段策略，将观测汇入粉色虚框并连接球面置信区域。离线行用一根长箭头示意单次估计。",
+          "revise": "给上排状态下标和灰色策略符号增加垂直间距，将蓝色虚线落点与对应的特征、奖励逐对校准。保留上球面的着色范围和下球面的单箭头，以区分分布与点估计。"
+        }
+      }
+    },
+    {
+      "id": "ab70093f5fe0",
+      "title": "Overcoming Joint Intractability with Lossless Hierarchical Speculative Decoding",
+      "authors": "Yuxuan Zhou, Fei Huang, Heng Li, Fengyi Wu, Tianyu Wang, Jianwei Zhang, Junyang Lin, Zhi-Qi Cheng",
+      "rank": "Oral",
+      "sha256": "489f5f0db4d77f6ad8606ca996556ec7ea0f38c6f3f42a723eb6797a1e382f7e",
+      "sourcePdfSha256": "645b69c7682615d53c5ad0723c82a4c40d5900e5f0ef3e2db06e179ed40dab12",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.05724",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/ab70093f5fe0.png",
+      "paper": "https://arxiv.org/abs/2601.05724",
+      "conference": "https://iclr.cc/virtual/2026/oral/10010024",
+      "pdf": "https://arxiv.org/pdf/2601.05724#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Backward Accept Draft",
+      "content": {
+        "zh-CN": {
+          "heading": "沿草稿阶梯回扫与单次重采样",
+          "analysis": "蓝色草稿词元从左上向右下排成阶梯，红叉标出被拒项，紫箭头反向指回接受位置。金箭头从已接受前缀转向黄色新词元，右栏解释线型与符号。",
+          "draw": "把草稿末位放在右下角，用紫色箭头逐级逆向回扫到接受长度，沿途在灰框下写判别式。虚线保留被舍弃路径，从接受边界仅引出一支金箭头到重采样词元。",
+          "revise": "把底边位置下标分别对齐阶梯中的蓝球，给省略号和回扫箭头留出间隔。检查接受框终止于 τ，黄色球标作下一位，黑色虚线仍通向被拒的原草稿。"
+        }
+      }
+    },
+    {
+      "id": "e0bc0f376cfe",
+      "title": "Mamba Learns in Context: Structure-Aware Domain Generalization for Multi-Task Point Cloud Understanding",
+      "authors": "Jincen Jiang, Qianyu Zhou, Yuhang Li, Kui Su, Meili Wang, Jian Chang, Jian Jun Zhang, Xuequan Lu",
+      "rank": "Highlight",
+      "sha256": "fc615ccd1dd07550838ef66796ec1a24fa8bd303b2e268f6f54463e277b2c895",
+      "sourcePdfSha256": "53d519e75b513193287dbee4f3d96eb64cbbed8f6bf90dbc53150860b7aad0ae",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.20739",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/e0bc0f376cfe.png",
+      "paper": "https://arxiv.org/abs/2603.20739",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/38064",
+      "pdf": "https://arxiv.org/pdf/2603.20739#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Source Domains Mamba Blocks Target",
+      "content": {
+        "zh-CN": {
+          "heading": "点云双谱排序与跨域测试路线",
+          "analysis": "虚线之上将提示和查询点云各分出两种谱排序，用红色路径表示访问顺序，斜纹表示遮蔽。下方以黑红两路区分源域和目标域，经对齐与序列建模通向三项任务。",
+          "draw": "把训练和测试分两行。训练行放大局部点云，分别用 CDS、GCS 路径连接成序列再进入 Mamba。测试行将源域原型与目标特征引入谱对齐，同时保留源域到提示的旁路。",
+          "revise": "将四个点云排序小图的红箭头与邻域虚圈拉开层次，斜纹块保留原掩码位置。下排把直达提示的黑线抬高，与求平均支路分开，核对目标红线经过对齐再进序列化。"
+        }
+      }
+    }
+  ]
+}

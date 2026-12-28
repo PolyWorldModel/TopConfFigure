@@ -1,0 +1,264 @@
+{
+  "purpose": "metrics",
+  "page": 12,
+  "pages": 15,
+  "next": "data/agent/metrics/13.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "3b28ce54051a",
+      "title": "d1: Scaling Reasoning in Diffusion Large Language Models via Reinforcement Learning",
+      "authors": "Siyan Zhao, Devaansh Gupta, Qinqing Zheng, Aditya Grover",
+      "rank": "Spotlight",
+      "sha256": "6ebcea7815c1b42954ee18656b45d88e3d33527d2464aff9eb36086bf4d55d27",
+      "sourcePdfSha256": "c483fe423f73671524323c63067faa545cf827056980771dcc3db31b39cdbfb2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.12216",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/3b28ce54051a.png",
+      "paper": "https://arxiv.org/abs/2504.12216",
+      "conference": "https://neurips.cc/virtual/2025/poster/119692",
+      "pdf": "https://arxiv.org/pdf/2504.12216#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "LLaDA d1-LLaDA (ours)",
+      "content": {
+        "zh-CN": {
+          "heading": "四项推理任务的橙蓝双柱",
+          "analysis": "四个任务横排，每栏左橙右蓝，两根柱顶直接给出准确率。前两栏从非零刻度起画，后两栏从零起画，读者可按栏比较模型并借数字判断差距。",
+          "draw": "为四项推理任务各画一对相邻柱，橙色表示基础模型，深蓝表示调优版本。按任务标出准确率刻度，柱顶写一位小数，底部居中放两项共用图例。",
+          "revise": "在前两栏截断纵轴的起点增加醒目标识，给最高柱上方的粗体数值留白。统一四栏柱宽和文字基线，逐一核对八个读数，避免跨栏按柱长比差距。"
+        }
+      }
+    },
+    {
+      "id": "adce5be53286",
+      "title": "Overcoming Multi-step Complexity in Multimodal Theory-of-Mind Reasoning: A Scalable Bayesian Planner",
+      "authors": "Chunhui Zhang, Zhongyu Ouyang, Kwonjoon Lee, Nakul Agarwal, Sean Dae Houlihan, Soroush Vosoughi, Shao-Yuan Lo",
+      "rank": "Spotlight",
+      "sha256": "24c25ee96445a5df2896dbbbe11a5ec9e06ec39260c8bbc2fc366a57c11db0b1",
+      "sourcePdfSha256": "2ff79b513b969430ed5f68f4ff5e26e0dffdaa6cae4d1ee7387dd1ea96e30bed",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/adce5be53286.png",
+      "paper": "https://proceedings.mlr.press/v267/zhang25bk.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46576",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Plan Steps CoT Llama-3.1-70B CoT Llama-3.1-405B",
+      "content": {
+        "zh-CN": {
+          "heading": "七条规划曲线的步数考验",
+          "analysis": "横轴按奇数步递增，纵轴为规划准确率。四条圆点实线、两条方块虚线和一条菱形点线区分推理与训练方案，上方双列图例同时标出模型规模。",
+          "draw": "以六个规划长度为观测点画七条准确率折线，方案用点形和虚实编码，颜色辅助区分模型。把图例分两列置于图外，按观测顺序直连，保留长任务处的反弹和交叉。",
+          "revise": "将两条近似橙色的曲线改成明暗有别的同色系，圆点与方块保留。第七步红蓝点重合处可用空心外圈显示双标，避免横移真实步数。"
+        }
+      }
+    },
+    {
+      "id": "976b28292d4a",
+      "title": "Learning Subspace-Preserving Sparse Attention Graphs from Heterogeneous Multiview Data",
+      "authors": "Jie Chen, Yuanbiao Gou, Chuanbin Liu, Zhu Wang, and Xi Peng",
+      "rank": "Poster",
+      "sha256": "d3503cf2b31d81addb35bda6074d6425639b0bb1dbc953782732d19386ee0457",
+      "sourcePdfSha256": "f4c772d7868d7b1ca05502c4252c1b6bdd507137e29c872b8bc10f6f488dfd47",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.11881",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/976b28292d4a.png",
+      "paper": "https://arxiv.org/abs/2605.11881",
+      "conference": "https://neurips.cc/virtual/2026/poster/150143",
+      "pdf": "https://arxiv.org/pdf/2605.11881#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "七个数据集的三色准确率柱组",
+          "analysis": "七个数据集从左至右排列，每组蓝、橙、绿三柱对应两种迁移基线与图学习方法。统一的百分比轴和固定的组内次序方便逐个数据集比较准确率。",
+          "draw": "按数据集画七组三联柱，以零为基线、百分百为满刻度。将两项基线置于每组左侧和中间，绿色目标方法靠右，图例移到绘图区右侧与柱序一致。",
+          "revise": "加宽末两组间距，分开相连的 Food101 与 ImageNet-1K 标签。将顶边框调浅，让达到满刻度的绿色柱顶仍可辨认，维持三柱等宽和相同零基线。"
+        }
+      }
+    },
+    {
+      "id": "9c4621493880",
+      "title": "Enhancing Reasoning for Diffusion LLMs via Distribution Matching Policy Optimization",
+      "authors": "Yuchen Zhu, Wei Guo, Jaemoo Choi, Petr Molodyk, Bo Yuan, Molei Tao, Yongxin Chen",
+      "rank": "Spotlight",
+      "sha256": "f853b2cb1d2a0c79bf55621f0207af28ed6e172bf1168a87c40af2b8186101bf",
+      "sourcePdfSha256": "3d633f674de32fe42e54f908ddc0520f9a80fa46d97626c022e79ed2e84aec6f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/9c4621493880.png",
+      "paper": "https://proceedings.mlr.press/v306/zhu26o.html",
+      "conference": "https://icml.cc/virtual/2026/poster/66806",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "GSM8K MATH500 Countdown",
+      "content": {
+        "zh-CN": {
+          "heading": "四项推理基准中的斜纹柱组",
+          "analysis": "四张浅蓝底小图各列八种模型，前五根为柔和实色，后三根以深浅蓝斜纹突出同一方法的变体。柱顶标值和分图刻度共同说明各任务的准确率。",
+          "draw": "横排四项推理基准，八种模型在各图保持同序。用低饱和实色编码基线，蓝色斜纹编码三个改进版本，每柱上沿标出原始准确率，右端集中放图例。",
+          "revise": "放大各图纵轴刻度，明确前三图不同的非零起点。为数值接近的相邻蓝柱留出标值间距，保留各任务独立量程，避免仅凭跨图柱长比较准确率。"
+        }
+      }
+    },
+    {
+      "id": "bed5f9af08c3",
+      "title": "MaPP: A Unified Marginalized Posterior-Predictive Framework for Data-Efficient RLVR",
+      "authors": "Yangyang Ren, Haodong Zhu, Sheng Xu, Yanjing Li, Nikolai Yu. Zolotykh, Wentao Zhang, Baochang Zhang",
+      "rank": "Poster",
+      "sha256": "739e77e9aea67714fcd176397f4dc318f01a89256ceaca5830942b97b0fcae9e",
+      "sourcePdfSha256": "49c75deccfa52dc559b693b4a1d7750fa38f71d8547b75c9ff398869d9f11786",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.34990",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/bed5f9af08c3.png",
+      "paper": "https://arxiv.org/abs/2609.34990",
+      "conference": "https://neurips.cc/virtual/2026/poster/153702",
+      "pdf": "https://arxiv.org/pdf/2609.34990#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "GRPO MoPPS Correct",
+      "content": {
+        "zh-CN": {
+          "heading": "采样成本与组内优势波动",
+          "analysis": "左图五条准确率曲线以水平箭头比较相近准确率所需的采样量。右图红蓝均线随提示通过率变化，零线分隔正负优势，阴影和竖向双箭头展示波动。",
+          "draw": "并排绘制采样量与准确率、提示通过率与GRPO优势。左栏标注紫橙两法的等准确率成本差，右栏按答对答错分别画均值和一倍经验标准差带。",
+          "revise": "将左图顶端文字与紫线终点拉开，右栏两处差值文字放到竖箭头侧方的空白处。检查双箭头仍跨越各自色带上下界，避免误读为红蓝均值差。"
+        }
+      }
+    },
+    {
+      "id": "4278119c481e",
+      "title": "Take a Step Back: Evoking Reasoning via Abstraction in Large Language Models",
+      "authors": "Huaixiu Steven Zheng, Swaroop Mishra, Xinyun Chen, Heng-Tze Cheng, Ed H. Chi, Quoc V Le and Denny Zhou",
+      "rank": "Poster",
+      "sha256": "7a1b6168413815217d119e81823f6a9a1af44365ba1abdf40dad507312130a7a",
+      "sourcePdfSha256": "5133e42bd76de3b31be5fd21a3d36ebb45bfdf58db00047839175829f214eb72",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.06117",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/4278119c481e.png",
+      "paper": "https://arxiv.org/abs/2310.06117",
+      "conference": "https://iclr.cc/virtual/2024/poster/19503",
+      "pdf": "https://arxiv.org/pdf/2310.06117#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "六任务四色提示策略柱组",
+          "analysis": "六个任务各含蓝红黄绿四柱，柱端内嵌得分，顶部图例串起基线、思维链及后退提示。纵轴从零点二起，比较相邻柱顶可辨不同任务的排序变化。",
+          "draw": "按物理、化学和四个问答任务排六组柱，每组固定四种模型或提示配置的顺序。数值放在柱顶内侧，黄柱用黑字，其余用白字，图例横排。",
+          "revise": "增加柱端数值的字号和内边距，尤其留意最后一组相近的红黄柱。明确标示纵轴从零点二起或加截断提示，保留各组小数精度和原有高低次序。"
+        }
+      }
+    },
+    {
+      "id": "4896328d2376",
+      "title": "The Effect of Intrinsic Dataset Properties on Generalization: Unraveling Learning Differences Between Natural and Medical Images",
+      "authors": "Nicholas Konz, Maciej A. Mazurowski",
+      "rank": "Poster",
+      "sha256": "c58f71473fe7bad676c8f5ba0ac4f69e7a7df6d9b5ea4e49f4a48fd37acbad9a",
+      "sourcePdfSha256": "fccfab146400107646f7a0acefbf066fac0b6752935b6e9c6c94d3c4cfbf9aa9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2401.08865",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/4896328d2376.png",
+      "paper": "https://arxiv.org/abs/2401.08865",
+      "conference": "https://iclr.cc/virtual/2024/poster/18044",
+      "pdf": "https://arxiv.org/pdf/2401.08865#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "dataset medical natural",
+      "content": {
+        "zh-CN": {
+          "heading": "医学与自然图像的双指标误差柱",
+          "analysis": "左右柱图沿用同一数据集顺序，蓝色七组为医学影像，橙色四组为自然图像。左读内在维度，右读标签锐度，柱顶黑线标出各均值的置信区间。",
+          "draw": "按图像领域分色，在两张并排柱图中依次列出相同数据集。分别标注内在维度和标签锐度，叠加百分之九十五置信区间，右图显式保留科学计数倍率。",
+          "revise": "将领域图例移到双图上方，等宽排布两栏并对齐竖排数据集名。收细黑色误差线以显出短区间，检查右轴十的负四次方标识未落入左栏。"
+        }
+      }
+    },
+    {
+      "id": "b23d2b8d6778",
+      "title": "FIDIA: Function-Informed Sequence Design via Inference-Aligned Policy Optimization",
+      "authors": "Minghan Li, Fengji Li, Yilin Tao, Yue Deng",
+      "rank": "Spotlight",
+      "sha256": "8ef106a9bc5b2c8eb6b0499907b7b8f37d051cffcefd49f6e4d9324256999306",
+      "sourcePdfSha256": "646d7066c2ce9561edd801508e508b6d5ffb778db772e5a0c204a859406ef1b1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/b23d2b8d6778.png",
+      "paper": "https://proceedings.mlr.press/v306/li26ch.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61459",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "结构采样预算下的四项指标",
+          "analysis": "四宫格上排为两项偏差指标，下排为成功率和解决数。四种算法用圆、方、三角和菱形贯穿各栏，等距横位对应四个离散采样预算，便于追踪名次变化。",
+          "draw": "给四项设计指标各画一幅折线图，在相同的四档结构采样预算上标记算法得分。顶部用一行图例统一点形与颜色，纵轴独立，并保留两项偏差指标的星号。",
+          "revise": "将紧贴末档刻度的预算符号移到横轴下方，给末列重合的点加细描边。右下图保留相同解决数处的真实重合，避免为分开标记而改动数值。"
+        }
+      }
+    }
+  ]
+}

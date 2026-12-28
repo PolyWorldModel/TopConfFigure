@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 18,
+  "pages": 32,
+  "next": "data/agent/comparison/19.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "5bbe2bfe1dd8",
+      "title": "Beyond RAG for Agent Memory: Retrieval by Decoupling and Aggregation",
+      "authors": "Zhanghao Hu, Qinglin Zhu, Runcong Zhao, Di Liang, Hanqi Yan, Yulan He, Lin Gui",
+      "rank": "Poster",
+      "sha256": "90f5e83926b1b7f56ae1473c3599775de27554c01e866f625f0fe5d841d95087",
+      "sourcePdfSha256": "dab7e73744bbf87bb27ba8b53258270775767057c759d623086e5ffbd6d44180",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.02007",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/5bbe2bfe1dd8.png",
+      "paper": "https://arxiv.org/abs/2602.02007",
+      "conference": "https://neurips.cc/virtual/2026/poster/150607",
+      "pdf": "https://arxiv.org/pdf/2602.02007#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Redundant Component Context",
+      "content": {
+        "zh-CN": {
+          "heading": "三种记忆检索的证据路径",
+          "analysis": "虚线把画面切成三段，左栏重叠相似片段，中栏逐层压缩成摘要树，右栏将片段拆成组件再分组。三处阅读模型旁的叉、警示和勾对应各例回答的完整性。",
+          "draw": "从同类消息堆出发，三栏分别绘制相似度检索、树形压缩和结构化记忆。第三栏用红虚线表示拆分、红实线表示聚合，再把选中的组、组件、片段装入上下文框，交给阅读模型。",
+          "revise": "拉开左栏相似度卡片的扇出间距，使重复分数可辨。给右栏红色拆分线单留一层，避免与组件名相压，保持上下文框中的三种层级和原有颜色对应。"
+        }
+      }
+    },
+    {
+      "id": "75c956778b37",
+      "title": "Simplifying Deep Temporal Difference Learning",
+      "authors": "Matteo Gallici, Mattie Fellows, Benjamin Ellis, Bartomeu Pou, Ivan Masmitja, Jakob Nicolaus Foerster, Mario Martin",
+      "rank": "Spotlight",
+      "sha256": "94d5340f66e9c6d6ac94ab6d20869310219ee33aba415dcd0562d2b54677fc34",
+      "sourcePdfSha256": "446e93cf5fae9cd7e1e0d00d2a1d5e6e49dd81314237e35e72c843df01a71a3f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.04811",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/75c956778b37.png",
+      "paper": "https://arxiv.org/abs/2407.04811",
+      "conference": "https://iclr.cc/virtual/2025/poster/30831",
+      "pdf": "https://arxiv.org/pdf/2407.04811#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Interact Q-Values Learning",
+      "content": {
+        "zh-CN": {
+          "heading": "四种时序差分学习回路",
+          "analysis": "蓝色环境和绿色价值模块贯穿四图。第二幅加入黄色经验池，第三幅把多个执行者与学习器分开并回传权重，末幅以立体环境块表示批量交互。",
+          "draw": "以在线学习的环境与价值双向环开篇，第二格插入经验回放圆柱，第三格叠放执行者小环并单列学习器和权重回传路径。最后用堆叠环境和网络构成批处理回路。",
+          "revise": "扩大分布式学习面板，将后排执行者略向上错开，增强学习批次小字的可读性。保持经验流向经验池、权重流向执行者，末图不添加经验池。"
+        }
+      }
+    },
+    {
+      "id": "10b0b2d5d0bc",
+      "title": "Can an AI Agent Safely Run a Government? Existence of Probably Approximately Aligned Policies",
+      "authors": "Frédéric Berdoz and Roger Wattenhofer",
+      "rank": "Poster",
+      "sha256": "3096fa343924da0480326c1eb062d045826f5df29cc4597900b64f2d0982d272",
+      "sourcePdfSha256": "093abe5db4416a84c209e9889314f5b90762bb9ea57ad2eae6fdb0a47452b9be",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.00033",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/10b0b2d5d0bc.png",
+      "paper": "https://arxiv.org/abs/2412.00033",
+      "conference": "https://neurips.cc/virtual/2024/poster/93093",
+      "pdf": "https://arxiv.org/pdf/2412.00033#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两种治理机制共享社会反馈环",
+          "analysis": "中间灰框用人群和环境图标表示社会状态，向左右政府各发出一虚一实两条信息线。底部行动线汇入社会动态菱形并返回新状态，橙蓝回旋箭头注明速度差异。",
+          "draw": "以社会状态为中心，左侧暖色框放决策者，右侧冷色框放自主智能体。虚线分别标选举与对齐，实线标信息条件。两侧行动在底部合流，向上回到下一状态，另配快慢环箭头。",
+          "revise": "将左右虚线和实线的标签分别对齐到同一基线，避免中央人群虚框与传输虚线连成一体。缩小快慢环并留出下方行动线，保持两侧箭头都指向动态节点。"
+        }
+      }
+    },
+    {
+      "id": "74fbbf2e2cee",
+      "title": "Domain Generalisation via Imprecise Learning",
+      "authors": "Anurag Singh, Siu Lun Chau, Shahine Bouabid, Krikamol Muandet",
+      "rank": "Spotlight",
+      "sha256": "cf7c1606eb6d6a600f54e9b6d56fd397ac253d5db85b8220f264903cd13c44da",
+      "sourcePdfSha256": "b049445093a1cb8f5e038ed8c6133b3e5ee8ab86615ca9ce56026724692d2503",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/74fbbf2e2cee.png",
+      "paper": "https://proceedings.mlr.press/v235/singh24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/32677",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两种泛化策略与医生选择",
+          "analysis": "灰绿两路从同一批多国数据出发，分别经过单一概率与概率集合，进入两种风险优化。右端两张医生卡片借相同函数的不同参数展示部署时的选择。",
+          "draw": "将学习者的风险偏好写在左侧气泡中，共享一组来源域图标。中部上下画灰绿粗箭头，分别标出两种函数的输入域，末端并排展示两位操作者的选择。",
+          "revise": "让上下两种概率表示与对应优化箭头共用行中心，把竖虚线退到箭头背后。拓宽医生卡片，使参数与对话框分开，保留两处风险水平及所属地区。"
+        }
+      }
+    },
+    {
+      "id": "cdbd4d79ccdf",
+      "title": "Causal Evaluation of Membership Inference Attacks",
+      "authors": "Mathieu Even, Clément Berenfeld, Linus Bleistein, Tudor Cebere, Julie Josse, Aurélien Bellet",
+      "rank": "Poster",
+      "sha256": "4814292f5eba1cfe8482d96abf5013f6b15324d4425cc8d76b73d59875cb1f84",
+      "sourcePdfSha256": "a4734e09d1ff5d837cbdc19ec832e1edd294723dd305d0f9cd135841605b1534",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.02819",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/cdbd4d79ccdf.png",
+      "paper": "https://arxiv.org/abs/2602.02819",
+      "conference": "https://neurips.cc/virtual/2026/poster/154373",
+      "pdf": "https://arxiv.org/pdf/2602.02819#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Algorithm 2 One-run number of samples n XzDtrain",
+      "content": {
+        "zh-CN": {
+          "heading": "三种评估设置的伪代码差异",
+          "analysis": "三栏伪代码分别标注多次、单次与零次运行，行号独立排列。绿色强调起始设置中的关键行，红色突出后两栏相继变化的输入与符号。",
+          "draw": "并排排印三个版本的评估伪代码，用粗细横线划出算法名。保留各自行号、缩进和公式，首版重点用绿色，中间沿用未改重点，后续差异转红。",
+          "revise": "按分段公式和输入说明长度重新分配三栏宽度，给换行内容设置悬挂缩进。用字重辅助区分红绿差异，核对各栏循环层级和下标仍与原稿对应。"
+        }
+      }
+    },
+    {
+      "id": "b536dc437a39",
+      "title": "Conveyance: A Versatile Framework for Learning in Structured Class Spaces",
+      "authors": "Yasser Taha, Grégoire Montavon, Nils Körber",
+      "rank": "Poster",
+      "sha256": "3080409d1ff1e1000b90835828678a2bca1bb7dc3c3d71da4b17b5f6127b8fef",
+      "sourcePdfSha256": "d1812bcdedd66075ce3063a89a934e2fc2010261308c7e760e88e4c1a7e79a6e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.28420",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/b536dc437a39.png",
+      "paper": "https://arxiv.org/abs/2605.28420",
+      "conference": "https://neurips.cc/virtual/2026/poster/155590",
+      "pdf": "https://arxiv.org/pdf/2605.28420#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "ordinal regression loss function",
+      "content": {
+        "zh-CN": {
+          "heading": "三种标签约束的布尔矩阵",
+          "analysis": "左侧蓝色弧线把先验知识、布尔矩阵与损失函数连起来。右侧三例分别用阶梯、带状、分块的取值分布表达类别约束，红虚框圈出候选集合。",
+          "draw": "以列为标签、行为可能类别画零一矩阵，白底标一、米底标零。并排展示标签不对称、顺序回归和层级分类，按各例所选列圈出连续的一，并标 S。",
+          "revise": "将三张矩阵的行高和底边调齐，层级树枝端点对准相应行中心。红虚框贴合各自列中取一的区间，保留不同起点，不盖住矩阵数字。"
+        }
+      }
+    },
+    {
+      "id": "29d77755127c",
+      "title": "Efficient Adaptation of Pre-trained Vision Transformer via Householder Transformation",
+      "authors": "Wei Dong, Yuan Sun, Yiting Yang, Xing Zhang, Zhijun Lin, Qingsen Yan, Haokui Zhang, Peng Wang, Yang Yang, Hengtao Shen",
+      "rank": "Poster",
+      "sha256": "0bc513df4b67a857ae9ee6e634b29eb973641a20789cc9ccdacd059b3d21058f",
+      "sourcePdfSha256": "3249a3ea3e49f3d1a209ea2cd77a932570aa283c2f2740e43effc49945b30bc5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.22952",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/29d77755127c.png",
+      "paper": "https://arxiv.org/abs/2410.22952",
+      "conference": "https://neurips.cc/virtual/2024/poster/96194",
+      "pdf": "https://arxiv.org/pdf/2410.22952#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Matrix Householder Projection",
+      "content": {
+        "zh-CN": {
+          "heading": "两类适配器接入豪斯霍尔德变换",
+          "analysis": "四块蓝虚框按行比较 LoRA 与 Adapter，右列展开变换向量、对角参数和一维瓶颈。图顶用纹理标明可训练权重，橙色实块只在上排标出冻结矩阵。",
+          "draw": "按输入在下、输出在上的方向画两行适配结构。窄列保留基线投影和旁路，宽列并列画左右反射矩阵与一维瓶颈，让各支路在圆形加号处汇合。",
+          "revise": "放宽右列矩阵名称与瓶颈括号的间隔，降低斜线纹理密度并同步图例。逐行核对加号入口，上排保留冻结权重支路，下排基线保留 ReLU。"
+        }
+      }
+    },
+    {
+      "id": "f4d9a426014c",
+      "title": "Explaining Probabilistic Models with Distributional Values",
+      "authors": "Luca Franceschi, Michele Donini, Cedric Archambeau, Matthias Seeger",
+      "rank": "Spotlight",
+      "sha256": "40c1fec3fdc0be2070e32160226df4c989dc8df567adea4a77fea543104428e6",
+      "sourcePdfSha256": "484ad145f51eb1d70f6011063b80ca33905de1de05664c4379fe55826912fbcb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/f4d9a426014c.png",
+      "paper": "https://proceedings.mlr.press/v235/franceschi24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/35080",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三分类概率差与类别转移分布",
+          "analysis": "左边两次黑盒查询只改变蓝色特征是否出现。右上逐类相减得到三个数，右下把两幅三角分布映到六边形，用成对的动物和飞机剪影标出类别变化方向。",
+          "draw": "把含特征和缺特征的分类输出竖排，三类各配固定色与剪影。右边上层画概率向量相减，下层并置两个三角形与转移六边形，中心单列不变概率。",
+          "revise": "给六边形周围的六对剪影留出环形空白，外移转移数值，减轻星标引线对中心文字的遮挡。逐对检查弧箭方向，保留上下两种运算符的区别。"
+        }
+      }
+    }
+  ]
+}

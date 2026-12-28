@@ -1,0 +1,140 @@
+{
+  "purpose": "analysis",
+  "page": 20,
+  "pages": 20,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "e7648ee1c7f3",
+      "title": "The Relative Instability of Model Comparison with Cross-validation",
+      "authors": "Alexandre Bayle, Lucas Janson, Lester Mackey",
+      "rank": "Spotlight",
+      "sha256": "4b6017a422701349a571451d6aedd051e74bb257d42e3326572dd7876e40b561",
+      "sourcePdfSha256": "65bfcacc4ba5efea98ddafb10926b9608d293a3d116b5c20239bebc328e3b892",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/e7648ee1c7f3.png",
+      "paper": "https://proceedings.mlr.press/v306/bayle26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61999",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Target Coverage Relatively stable model",
+      "content": {
+        "zh-CN": {
+          "heading": "目标覆盖率与实际覆盖率的偏离",
+          "analysis": "正方坐标内蓝色实线接近对角线，橙色虚线在中间区间明显下弯，靠近右端才迅速上扬。左上图例把两条线分别对应到单模型与模型比较的稳定性情形。",
+          "draw": "以目标覆盖率为横轴、实际覆盖率为纵轴，采用等比例坐标。用蓝实线绘制较稳定模型的实测轨迹，用橙虚线画模型比较的覆盖曲线，让两线间距直观表达偏离程度。",
+          "revise": "缩短橙色虚线的间隔，使右端急升段在缩图时仍能辨认。把图例贴近左上角并减细边框，保留蓝线的细微起伏和两线端点，不用理想对角线替代观测。"
+        }
+      }
+    },
+    {
+      "id": "a2d405a5e965",
+      "title": "Time series saliency maps: Explaining models across multiple domains",
+      "authors": "Christodoulos Kechris, Jonathan Dan, David Atienza",
+      "rank": "Spotlight",
+      "sha256": "0660e055506ac13a3872e4f4806cd71cdd5576e9eabb24141433d4f4a206a764",
+      "sourcePdfSha256": "5545862574965a4e8fa185490d438bebdddb2edfbda0c8e6ca3ad65a9a2ef2f9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/a2d405a5e965.png",
+      "paper": "https://proceedings.mlr.press/v306/kechris26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65637",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Frequency (Hz) Time (sec.)",
+      "content": {
+        "zh-CN": {
+          "heading": "时频信号与显著性的六格对应",
+          "analysis": "两列分别给出输入及解释，上排以蓝橙频率分布、采样虚线和响应曲线说明两类信号。中下排依次对齐时间波形和频谱尖峰，右栏通过线段浓淡突出贡献位置。",
+          "draw": "做三行两列信号解释图，从两类主频分布中用虚线标出采样频率，左下依次画对应时域波形和频谱。右列叠加响应曲线及显著性着色，与左边逐行共享横轴范围。",
+          "revise": "增加各排轴标题与下一排面板字母的间距。右栏时域重叠波形保留明暗层次，给浅色段设置最低可见度，核对两根频谱尖峰的位置分别与上排虚线一致。"
+        }
+      }
+    },
+    {
+      "id": "6effa5c12d6b",
+      "title": "Unifying and Optimizing Data Values for Selection via Sequential Decision-Making",
+      "authors": "Hongliang Chi, Qiong Wu, Zhengyi Zhou, Jonathan Light, Emily Dodwell, Yao Ma",
+      "rank": "Spotlight",
+      "sha256": "71310dc931df0552e620d6d3196614e7e3b6995b3166e5a65ca7ba0e8b044aba",
+      "sourcePdfSha256": "bf1f25c379b6fe8b174fa47f02d2c6f7e0ff9c0b2c41974193f3003a1f2f5018",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/6effa5c12d6b.png",
+      "paper": "https://proceedings.mlr.press/v306/chi26d.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65157",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Selection size Data Values II Data Values I",
+      "content": {
+        "zh-CN": {
+          "heading": "两种数据估值曲线在全集处汇合",
+          "analysis": "蓝黄两条折线从原点出发，竖向点线标出不同选择规模。中段两线高度不同，最右端在全部样本处重合，右侧留白中的双色短线注明两种估值方法。",
+          "draw": "用简洁箭头坐标画准确率随选择规模变化的示意图，将前几个规模和全集位置用竖点线定位。让两种估值方法从共同起点分开再汇合，横轴省略号指示中间规模。",
+          "revise": "减薄圆角外框的灰色阴影，降低竖向参考线亮度并加深黄色折线。把右侧图例两段样线放到名称左侧，确保全集位置的两线共用同一端点。"
+        }
+      }
+    },
+    {
+      "id": "450de7003c72",
+      "title": "Wait, Wait, Wait... Why Do Reasoning Models Loop?",
+      "authors": "Charilaos Pipis, Shivam Garg, Vasilis Kontonis, Vaishnavi Shrivastava, Akshay Krishnamurthy, Dimitris Papailiopoulos",
+      "rank": "Spotlight",
+      "sha256": "d118d9598ca8f9433a910a80d1ea3c7106460aae4481baf27096c045349e1b5e",
+      "sourcePdfSha256": "4d9eaaf86f0043ff6f84e9f1fff2e51964bb19ba9b84ab41621d95c03aa5c449",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/450de7003c72.png",
+      "paper": "https://proceedings.mlr.press/v306/pipis26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61597",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Temperature QwQ-32B",
+      "content": {
+        "zh-CN": {
+          "heading": "温度扫描下的循环比例与回复长度",
+          "analysis": "两张图共用温度档位，蓝圆、橙方和绿三角分别标出三个模型。左图曲线在高温区靠近零线，右图仍分列于不同词元长度区间，可沿相同温度比较两个指标。",
+          "draw": "让模型在各采样温度的循环比例与回复长度分列左右两图，横轴刻度完全对齐。用三种颜色配三种点形对应模型规模，左图保留零线，右图按实际词元量级标数。",
+          "revise": "把重复图例移到两图上方，露出右图蓝线末段及圆点。将左图高温处的空心方块与实心三角分层绘制，使接近零值的轨迹可分辨且不改变横坐标。"
+        }
+      }
+    }
+  ]
+}

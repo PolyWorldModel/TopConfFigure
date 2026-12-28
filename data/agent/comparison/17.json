@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 17,
+  "pages": 32,
+  "next": "data/agent/comparison/18.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "b884301e6691",
+      "title": "Non-Clairvoyant Scheduling with Progress Bars",
+      "authors": "Ziyad Benomar, Romain Cosson, Alexander Lindermayr, Jens Schlöter",
+      "rank": "Spotlight",
+      "sha256": "196197617a78f15f3cf7ed339657262df7e9fb07a04e4e654dfde23d62a712b5",
+      "sourcePdfSha256": "689400447dff48e3a342211b2ecd79c56d645c6902d94f4f71837e32a9c01488",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.19662",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/b884301e6691.png",
+      "paper": "https://arxiv.org/abs/2509.19662",
+      "conference": "https://neurips.cc/virtual/2025/poster/116732",
+      "pdf": "https://arxiv.org/pdf/2509.19662#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "setting",
+      "content": {
+        "zh-CN": {
+          "heading": "实际进度到显示进度的四种映射",
+          "analysis": "四个单位坐标系从连续对角线过渡到终点跳变，再到带两级或三级中间阈值的阶梯。蓝实线画持续区间，竖虚线和实心点交代跳变位置与到达值。",
+          "draw": "横排四种进度显示规则，横向为实际进度，纵向为显示进度。连续情形画对角线，其余用蓝色平台、虚线跳跃和上端圆点标出阈值，保留各自的符号刻度。",
+          "revise": "统一四幅图的原点高度及单位区间宽度，为后两图带上下标的阈值预留底边。核对第三图平台高度按符号给定，末图才按四分之一等距递增。"
+        }
+      }
+    },
+    {
+      "id": "a180e0288b03",
+      "title": "Efficient Dynamics Modeling in Interactive Environments with Koopman Theory",
+      "authors": "Arnab Kumar Mondal, Siba Smarak Panigrahi, Sai Rajeswar, Kaleem Siddiqi, Siamak Ravanbakhsh",
+      "rank": "Poster",
+      "sha256": "1e13343a255fdbba4f113d2e814c00dd006ca52d642123047763740acf5dfec4",
+      "sourcePdfSha256": "746ff6b97b1e5d0d7036218d53b91660329526f08ec1b104346f957d7a673044",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.11941",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/a180e0288b03.png",
+      "paper": "https://arxiv.org/abs/2306.11941",
+      "conference": "https://iclr.cc/virtual/2024/poster/18172",
+      "pdf": "https://arxiv.org/pdf/2306.11941#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Horizons Control over gradients",
+      "content": {
+        "zh-CN": {
+          "heading": "镜像展开的两条潜在动力学路径",
+          "analysis": "两个环境状态位于中轴，向上接橙色非线性分支，向下接绿色线性分支。两条点弧跨过多个时间步，右侧三列勾叉分别对应长时预测、并行能力及梯度控制。",
+          "draw": "围绕同一对环境截图对称布局，上路用多层感知机更新潜变量，下路画带动作输入的线性更新并列出对角矩阵。右侧按能力分三列，上下行分别标记比较结果。",
+          "revise": "分开中央系统轨迹与两端编码、解码弧线，给下方对角矩阵增加底边距。将右侧长标签分行居中，核对每列红叉和绿勾仍分别对应上下模型。"
+        }
+      }
+    },
+    {
+      "id": "ee1a44b0cb81",
+      "title": "Do We Really Need Message Passing in Brain Network Modeling?",
+      "authors": "Liang Yang, Yuwei Liu, Jiaming Zhuo, Di Jin, Chuan Wang, Zhen Wang, Xiaochun Cao",
+      "rank": "Spotlight",
+      "sha256": "1448ec5fcb3d4b24659fb4448776eb90e3075e59a126cd405f86d96010ff6ffd",
+      "sourcePdfSha256": "3c65ff2e2656dd1df580d66eced096c0d11149727ccb6b7439a517bd3cadf04f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/ee1a44b0cb81.png",
+      "paper": "https://proceedings.mlr.press/v267/yang25r.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45642",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "脑网络拓扑的两条复用路径",
+          "analysis": "左侧四种颜色把脑区信号、相关矩阵与节点属性串起来。右上并列展示两种图乘法，右下用全连接图对照注意力，红色引线指出两处信息重叠。",
+          "draw": "从四条脑区时序构造蓝色相关矩阵，抽出按脑区描边的行向量。分叉送入上层图网络和下层注意力模块，在两层分别画出 AX 与 AI、全连接图与 QKV。",
+          "revise": "拉开橙黄分叉箭头，沿每一路标明输入是 A 还是 X。将上下两处红框引线贴近对应图元，逐行核对脑区边框色与独热向量中非零格的位置。"
+        }
+      }
+    },
+    {
+      "id": "ce4b0f62cc0e",
+      "title": "Efficient Streaming Language Models with Attention Sinks",
+      "authors": "Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, Mike Lewis",
+      "rank": "Poster",
+      "sha256": "542fd74139a081698adfe1e0c344d97be299af0e6613ab5588bb3a12a02f7b5e",
+      "sourcePdfSha256": "e8a7de67c7c57642648362651b4cf64fd852467e18865a298916a36098314819",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2309.17453",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/ce4b0f62cc0e.png",
+      "paper": "https://arxiv.org/abs/2309.17453",
+      "conference": "https://iclr.cc/virtual/2024/poster/18794",
+      "pdf": "https://arxiv.org/pdf/2309.17453#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "tokens evicted T cached tokens",
+      "content": {
+        "zh-CN": {
+          "heading": "四种长文本注意力与缓存布局",
+          "analysis": "四列方格依次呈现完整下三角、局部带、重算小三角和带黄色首列的局部带。下方词元条对应缓存去留，复杂度与困惑度分列标出两种代价。",
+          "draw": "在等大的因果注意力网格下配同序词元条，红格表示当前词元，蓝格表示可见历史，虚框表示淘汰。末列用黄色联结初始词元与注意力汇，底部并排写开销和困惑度。",
+          "revise": "给第三列双行标题预留统一高度，将黄色首词元的两条说明箭头收进末列。仔细区分窗口保留与滑动重算的蓝区，核查各列复杂度上标及对错标记。"
+        }
+      }
+    },
+    {
+      "id": "608012ae692b",
+      "title": "BBox-Adapter: Lightweight Adapting for Black-Box Large Language Models",
+      "authors": "Haotian Sun, Yuchen Zhuang, Wei Wei, Chao Zhang, Bo Dai",
+      "rank": "Spotlight",
+      "sha256": "7509bd1175bb24cb7c417f9e899ef69e31dcb6881292e7a6809a04a40e154552",
+      "sourcePdfSha256": "832d430ee807274106f803083bb6a30de0d605f6c2339c4849875c3e0f57a222",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/608012ae692b.png",
+      "paper": "https://proceedings.mlr.press/v235/sun24p.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33293",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Output Black-Box LLM Model Parameters",
+      "content": {
+        "zh-CN": {
+          "heading": "三种模型访问权限与适配路径",
+          "analysis": "上中下三条横带依次展示白盒、灰盒和黑盒适配。中间用双色条表示词元概率组合，底部改以分支节点表示逐步选择，右侧眼睛标明参数与概率能否读取。",
+          "draw": "把同一输入放在三行左端，用白、灰、黑立方体表示可见程度。中行让适配器与模型的条形分布汇合，下行令适配器连接连续选择节点，以两枚可见性图标收尾。",
+          "revise": "统一三行数据图标与输出框的列位置，为右侧权限文字另留一列。给火焰、冰块补简短图例，检查灰盒只遮参数、黑盒同时遮住参数和输出概率。"
+        }
+      }
+    },
+    {
+      "id": "f328177d2250",
+      "title": "Probing Neural Combinatorial Optimization Models",
+      "authors": "Zhiqin Zhang, Yining Ma, Zhiguang Cao, Hoong Chuin Lau",
+      "rank": "Spotlight",
+      "sha256": "aa48143a624173d3a049dc1e16708c46fa700ffc30b81c8d537c14c0848b622f",
+      "sourcePdfSha256": "4266f149b93f02ed8954b783ed1d794d636dcb36e1cd8b98e71cdedc05e0c443",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.22131",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/f328177d2250.png",
+      "paper": "https://arxiv.org/abs/2510.22131",
+      "conference": "https://neurips.cc/virtual/2025/poster/115126",
+      "pdf": "https://arxiv.org/pdf/2510.22131#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Linear Projection Softmax Encoder",
+      "content": {
+        "zh-CN": {
+          "heading": "轻重编码解码器的六处探针",
+          "analysis": "竖线分隔两种组合优化网络，虚框划出编码器和解码器。蓝色注意力层上的次数标明计算重心，编号红色尖标分别指向左侧四处、右侧两处嵌入提取位置。",
+          "draw": "左右对照重编码轻解码与轻编码重解码结构，从底部输入词元起画投影和注意力堆叠。用虚框界定组件，在实际取样连线上插入编号为一至六的红色探针。",
+          "revise": "缩窄红色探针宽端，给左图上下文嵌入与多头注意力间的连接留白。检查前四个尖端仍在原来的层间线上，右图两处分别位于编码和解码注意力之后。"
+        }
+      }
+    },
+    {
+      "id": "bc9d4b8c851f",
+      "title": "ProtInvTree: Deliberate Protein Inverse Folding with Reward-guided Tree Search",
+      "authors": "Mengdi Liu, Xiaoxue Cheng, Zhangyang Gao, Hong Chang, Cheng Tan, Shiguang Shan, Xilin Chen",
+      "rank": "Spotlight",
+      "sha256": "b26f35dbe2a0edf88e0c14a37b17fe8eee91f111e9d9d77c62c46b6cb894a001",
+      "sourcePdfSha256": "427e7e19bb581064393f3fc0864fa94538d5ee202f5018f03a93649427cfe6cf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.00925",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/bc9d4b8c851f.png",
+      "paper": "https://arxiv.org/abs/2506.00925",
+      "conference": "https://neurips.cc/virtual/2025/poster/120089",
+      "pdf": "https://arxiv.org/pdf/2506.00925#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "generation Candidate Sequences",
+      "content": {
+        "zh-CN": {
+          "heading": "三种路径与编号候选曲线",
+          "analysis": "左侧依次排出单箭头、逐步链和多分支树，三种彩色末节点以编号关联右侧评分曲线。真值箭头单独指向其中一点，曲线上编号顺序独立于树的排布。",
+          "draw": "并排展示直达、链式和树状三种路径图，用蓝色标起点，浅灰标普通节点。把三枚彩色编号圆点复用在右侧示意曲线上，另加真值位置引线。",
+          "revise": "拉开树底部省略号和编号圆点，压淡未选分支。右图保持从左到右一、三、二的编号次序及原曲线高度，让真值箭头准确指向第一号标记。"
+        }
+      }
+    },
+    {
+      "id": "cb973b4d0887",
+      "title": "A Regret Minimization Framework on Preference Learning  in Large Language Models",
+      "authors": "Suhwan Kim, Taehyun Cho, Geon-Hyeong Kim, Yu Jin Kim, Youngsoo Jang, Moontae Lee, Jungwoo Lee",
+      "rank": "Spotlight",
+      "sha256": "a2d4fce189c80d0e1b1b0be12452ab413f2c1fc5df17e9c338ba5791237a0d74",
+      "sourcePdfSha256": "1b99adb7185fe9292435c5ddaf7bc872f66ee2c1c6bd373688fd36daaffe9cea",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/cb973b4d0887.png",
+      "paper": "https://proceedings.mlr.press/v306/kim26g.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62432",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Alice eats 3 eggs and Bob eats 2 eggs every morning. How",
+      "content": {
+        "zh-CN": {
+          "heading": "即时奖励与前瞻遗憾的分支推演",
+          "analysis": "灰卡给出问题和已走步骤，当前步加粗，右侧虚框从此展开多条红绿路径。上下两组公式分列奖励与遗憾视角，蓝框强调依赖后续推演的项。",
+          "draw": "将一道算术题排成连续步骤卡，在当前步向右分叉到多种可验证结局，以绿勾红叉标结果。顶边放累计奖励比较，底边放累计遗憾比较和前向散度项。",
+          "revise": "留出当前步与推演框之间的扇形空隙，让三条虚线各落在一行。对齐末端勾叉与分支，核查上下公式不等号方向，以及蓝框内散度项前的负号。"
+        }
+      }
+    }
+  ]
+}

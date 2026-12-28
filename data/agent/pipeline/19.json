@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 19,
+  "pages": 26,
+  "next": "data/agent/pipeline/20.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "5e7364e7de53",
+      "title": "Select to Perfect: Imitating desired behavior from large multi-agent data",
+      "authors": "Tim Franzmeyer, Edith Elkind, Philip Torr, Jakob Foerster, Joao Henriques",
+      "rank": "Poster",
+      "sha256": "3a5ed8c4bab580de67ba7ce58945d44fc881e47c5f2ce975bc91d9485af796d2",
+      "sourcePdfSha256": "69724767c9d88d525aa1099f4fccd16fe6fcc63031faf44616a1b2871ae1018b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.03735",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/5e7364e7de53.png",
+      "paper": "https://arxiv.org/abs/2405.03735",
+      "conference": "https://iclr.cc/virtual/2024/poster/18872",
+      "pdf": "https://arxiv.org/pdf/2405.03735#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "彩色角色的交换价值与动作筛选",
+          "analysis": "左栏将双人轨迹和集体评分逐行配对，右栏三条灰带依次展示交换价值计算、相对零点的排序和模仿选择。人物颜色延续到动作字母，斜杠划去未选动作。",
+          "draw": "让四种颜色贯穿人物、联合轨迹和动作符号。左栏列组合样本，右上用两组组合评分的差解释单个角色价值，接着按价值排序，末行划去不纳入模仿的动作。",
+          "revise": "提高灰色公式和浅绿动作的对比度，为右上两组人物之间的减号留白。末行斜杠限定在被排除的动作字母上，逐项对照零点两边的角色颜色。"
+        }
+      }
+    },
+    {
+      "id": "dc0cde4efd34",
+      "title": "On the Power of Context-Enhanced Learning in LLMs",
+      "authors": "Xingyu Zhu, Abhishek Panigrahi, Sanjeev Arora",
+      "rank": "Spotlight",
+      "sha256": "b66fff91a42c63261daefbcbcefad7c1cd873534bfcf93f36e646b02c9cb6442",
+      "sourcePdfSha256": "d7b91110960a4ab4868cd245b4fcbab2b647729ce134337026401f1ae9a73105",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/dc0cde4efd34.png",
+      "paper": "https://proceedings.mlr.press/v267/zhu25p.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45811",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Phrasebook Circular Shift",
+      "content": {
+        "zh-CN": {
+          "heading": "循环移位与双字符译表交替",
+          "analysis": "五行八格字符带由两次循环移位和两次成对翻译连接。斜箭头跟踪字符换位，四种成对底色固定分组位置，右侧两张译表对应各轮替换。",
+          "draw": "把八个字符按两格一组排成四色横带，每轮先用斜箭头将首字符绕回末格，再用宽箭头按两格一组替换。右边贴齐各轮示例译表，末排显示译出的希腊字母。",
+          "revise": "将两条跨整行的回绕箭头画成浅弧，避开相邻斜箭头的箭尖。核对每轮首格落到末格，尤其第二轮末对字符及其希腊字母与右侧译表逐格对应。"
+        }
+      }
+    },
+    {
+      "id": "0ee1c52f29c9",
+      "title": "Dynamic Stratified  Contrastive Learning with Upstream Augmentation for  MILP Branching",
+      "authors": "Tongkai Lu, Shuai Ma, Chongyang Tao",
+      "rank": "Spotlight",
+      "sha256": "7e964a5b23a720e6ca1c424a47d5cb77237ba92ed13a1b35a055385431d18a71",
+      "sourcePdfSha256": "5a5aab9e35fed7695ac5047993ac8ec30297f69875772d3d8791fa945ac1b8be",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/0ee1c52f29c9.png",
+      "paper": "https://proceedings.mlr.press/v306/lu26v.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64655",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "depth Negative Training Data",
+      "content": {
+        "zh-CN": {
+          "heading": "树节点分层与增广样本加权",
+          "analysis": "上排从分支树、分层圈选走到斜纹增广样本和加权对比损失，颜色由浅黄渐变至深棕。下排放大增广环节，将原规划置中，左右列等价和扰动变体。",
+          "draw": "用四段横向箭头展示树节点分组、样本扩充和分层对比学习。以斜纹区分新增节点，右端并列锚点、正负样本与权重，下方展开两类规划推导并用红色标变动项。",
+          "revise": "扩大下排公式区高度，让中央原问题与左右引出的变换式分层对齐。上方深色节点的斜纹加粗，右端权重下标避开汇总线，保留各组到损失的连接。"
+        }
+      }
+    },
+    {
+      "id": "c2912af25603",
+      "title": "Label-Efficient Dataset Pruning via Semi-Supervised Pseudo-Labeling",
+      "authors": "Yeseul Cho, Baekrok Shin, Changmin Kang, Chulhee Yun",
+      "rank": "Poster",
+      "sha256": "26a5037c7df95e3702464e8b3173d9f494387cf9509b65bf4e21bb4d03383ac7",
+      "sourcePdfSha256": "bf3c4f6db8bb50637ca13aac335fdf23e9d64681262976b56595b5d506967ca0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.23198",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/c2912af25603.png",
+      "paper": "https://arxiv.org/abs/2605.23198",
+      "conference": "https://neurips.cc/virtual/2026/poster/150749",
+      "pdf": "https://arxiv.org/pdf/2605.23198#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Labeled model Training",
+      "content": {
+        "zh-CN": {
+          "heading": "伪标签合池与双路核心集筛选",
+          "analysis": "浅蓝区把有、无标签数据接入半监督模型，合并池注明两类标签来源。浅绿区另设评分模型，分别通向双端剪枝和采样，右侧用虚线指出选后训练所需的真实标签。",
+          "draw": "把数据筛选画成蓝绿两段，前段用深浅圆柱区分真实与伪标签来源，后段以训练动态小折线提示独立评分。上下分叉配直方图和密度曲线，合流到带勾核心集。",
+          "revise": "拉开两个选择分支的汇合线与核心集边框，调整小图的基线使两种筛选方式便于对照。把从头训练说明贴近评分模型，保留选后补真实标签的虚线。"
+        }
+      }
+    },
+    {
+      "id": "0c1138aa6832",
+      "title": "Learnable Low-Rank Polynomial Sketch for Effective Linear Attention",
+      "authors": "Zongyue Qin, Haoran Deng, Jason Cong, Yizhou Sun",
+      "rank": "Poster",
+      "sha256": "fd33a55f3a421dfd0325843ae47f9001f165187a217fcf02e6133cc125d88143",
+      "sourcePdfSha256": "cf47eb15d8cb1f4ee54a1ae3e7e7ceb90de81aa2fbf19d87c4866045c815fed2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.14219",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/0c1138aa6832.png",
+      "paper": "https://arxiv.org/abs/2610.14219",
+      "conference": "https://neurips.cc/virtual/2026/poster/149962",
+      "pdf": "https://arxiv.org/pdf/2610.14219#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "低秩因子拆分与重排乘积",
+          "analysis": "上排把三色投影矩阵的行展开为小方阵，再近似分成竖条和横条。中排按因子位置堆成两组权重，底排用同色矩阵对照原始投影与两支乘积。",
+          "draw": "以手绘斜纹网格呈现三级等式图。先将转置矩阵三行分别重排成二阶小方阵，画出秩一近似的两条因子，再分别堆成两套权重，末排并列原投影与逐元素乘积。",
+          "revise": "将第二排两组因子按来源行对齐，保留红黄与黄蓝条纹的重复次序。拉开底部星号和括号间距，区分矩阵乘号与逐元素乘号，转置上标贴近所属符号。"
+        }
+      }
+    },
+    {
+      "id": "1a09315bcfd1",
+      "title": "Skill Machines: Temporal Logic Skill Composition in Reinforcement Learning",
+      "authors": "Geraud Nangue Tasse, Devon Jarvis, Steven James, Benjamin Rosman",
+      "rank": "Poster",
+      "sha256": "47d3aaade00262a1f4a76b542daf59a8b8885dcecd26398c9322d2fa2b24a1fa",
+      "sourcePdfSha256": "54ed8972bde101c834c9cf577e2af4b5391b6306ec54bcf898217bca237e4e52",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2205.12532",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/1a09315bcfd1.png",
+      "paper": "https://arxiv.org/abs/2205.12532",
+      "conference": "https://iclr.cc/virtual/2024/poster/17719",
+      "pdf": "https://arxiv.org/pdf/2205.12532#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双路汇合的技能状态机",
+          "analysis": "棋盘环境和逻辑公式分别引出蓝色技能轨迹与黑色奖励机，两路绿箭头汇入技能机。最右红色轨迹回到同一场地，呈现组合技能执行任务的过程。",
+          "draw": "在左端上下放逻辑任务与棋盘环境，中段并排展示上下两条路径中的状态转移与单项技能轨迹。用两支绿箭头指向技能机，再以红箭头引到执行场景。",
+          "revise": "放大两组状态机中转移条件的彩色符号，拉开自环与状态标签。将斜放的组合说明移至箭头外侧，对照三幅棋盘核准目标位置与轨迹终点。"
+        }
+      }
+    },
+    {
+      "id": "32da90cb681f",
+      "title": "Diffusion Actor-Critic: Formulating Constrained Policy Iteration as Diffusion Noise Regression for Offline Reinforcement Learning",
+      "authors": "Linjiajie Fang, Ruoxue Liu, Jing Zhang, Wenjia Wang, Bing-Yi Jing",
+      "rank": "Poster",
+      "sha256": "f570e4871eadcec054745f7613c781034b9c874dc49d7ee383d16e7c049dd3a4",
+      "sourcePdfSha256": "98ddd2d9b201182e5b60861eca0f04c8401817978e84cacf946130d13cc8a30d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.20555",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/32da90cb681f.png",
+      "paper": "https://arxiv.org/abs/2405.20555",
+      "conference": "https://iclr.cc/virtual/2025/poster/28510",
+      "pdf": "https://arxiv.org/pdf/2405.20555#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Q-guidance Behavior support Q field",
+      "content": {
+        "zh-CN": {
+          "heading": "三种价值引导下的去噪路径",
+          "analysis": "三幅渐变场中固定灰色行为支持域和右上噪声起点。青色行为引导、粉色价值引导与黄色虚线路径叠加，终点相对支持域的位置揭示三种策略的差异。",
+          "draw": "在同一价值场上横排去噪后引导、硬引导与软引导三图。用灰色闭合区表示行为支持域，沿黄虚线排列采样点，分别画青粉向量，保留各策略的施加时机。",
+          "revise": "合并三块重复图例，给黄色路径增加深色细衬边。重点放大软引导接近灰区的最后几步，使短粉箭头和终点分开，保持向量方向、相对长度和落点。"
+        }
+      }
+    },
+    {
+      "id": "52312181f54d",
+      "title": "Parallel Simulation for Log-concave Sampling and Score-based Diffusion Models",
+      "authors": "Huanjian Zhou, Masashi Sugiyama",
+      "rank": "Spotlight",
+      "sha256": "d17f37ae0b3feb16ba52f5db8cf86fc87257f9236c0253363ce44afa5df1ad06",
+      "sourcePdfSha256": "3d95ad2f51eb3525096939cab7dd8373caa911c6424c733bc399b7a3481c3f10",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/52312181f54d.png",
+      "paper": "https://proceedings.mlr.press/v267/zhou25x.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43916",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "时间片与皮卡迭代构成的更新阵列",
+          "analysis": "顶端横箭头从初始分布指向目标分布，左侧竖箭头标迭代深度。矩形中的编号沿行列递增，相同编号落在反对角线上，揭示可以并行安排的更新。",
+          "draw": "用横向时间片、纵向皮卡深度排出更新矩阵，框内写迭代编号。逐列画并排下行箭头，用短弯箭头跨接相邻时间片，在省略区保留行列延续与末项表达式。",
+          "revise": "拉开跨列弯箭头和矩形右上角，纵向省略号逐一对齐三条下行箭头。检查首行末列、末行首列及右下角的编号偏移，使相同轮次仍在同一反对角线。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 14,
+  "pages": 24,
+  "next": "data/agent/geometry/15.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "b6c8fc7873fe",
+      "title": "Conformal prediction for multi-dimensional time series by ellipsoidal sets",
+      "authors": "Chen Xu, Hanyang Jiang, Yao Xie",
+      "rank": "Spotlight",
+      "sha256": "a097b79a4f3ed727765301565769fac551f8b46b1dab8e697e8e242d6339754c",
+      "sourcePdfSha256": "b1e8838f8d586d12eeec107f6964df3f5640289549723c3fc8e8c9cfab3dc093",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/b6c8fc7873fe.png",
+      "paper": "https://proceedings.mlr.press/v235/xu24m.html",
+      "conference": "https://icml.cc/virtual/2024/poster/32830",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "矩形圆形椭圆预测集对比",
+          "analysis": "同一组蓝色预测点与橙色观测点在三窗重复，蓝线边界依次为轴向矩形、圆和椭圆。各窗顶部并列覆盖率与集合大小，便于联系边界形态读数。",
+          "draw": "固定二维样本点及坐标比例，横排三种预测区域，在对应位置叠加无填充的矩形、圆和椭圆轮廓。每幅上方按同一次序列出覆盖率与大小，底部解释两色点。",
+          "revise": "加大蓝橙点与细轮廓之间的视觉差异，把三份相同图例合并为一行。锁定三窗点坐标和横纵缩放比例，核对中间为正圆、末窗各椭圆方向与轴长保持原样。"
+        }
+      }
+    },
+    {
+      "id": "6cc11d956c1e",
+      "title": "Frozen Policy Iteration: Computationally Efficient RL under Linear $Q^{\\pi}$ Realizability for Deterministic Dynamics",
+      "authors": "Yijing Ke, Zihan Zhang, Ruosong Wang",
+      "rank": "Poster",
+      "sha256": "f97d3edeff817194cfef62eaa79d3c197f96e9108dabe5845bc94d62c7135fb3",
+      "sourcePdfSha256": "8ae102cca9c8402353efb0c47907fc709c580771c1a2ea230d370d9441a57bfc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.00716",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/6cc11d956c1e.png",
+      "paper": "https://arxiv.org/abs/2603.00716",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007785",
+      "pdf": "https://arxiv.org/pdf/2603.00716#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四状态菱形分流与汇合",
+          "analysis": "四个圆节点形成菱形，左端状态通过两个不同动作分流，上下中间状态用同一动作汇入右端。动作名靠内，四个数值靠外，便于逐条边对应。",
+          "draw": "用黑白有向图画四状态决策过程，起点与终点放在同一水平线上，中间两点上下对称。沿左侧两条边分别标动作，右侧复用同一动作，数值写在菱形外侧。",
+          "revise": "将动作下标与斜边略微拉开，上下两路的数值各自沿边居中。检查四个箭头都向右并止于圆周，保留两条汇入边动作相同、数值不同的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "0221f1d6845e",
+      "title": "Convergence of Some Convex Message Passing Algorithms to a Fixed Point",
+      "authors": "Vaclav Voracek, Tomas Werner",
+      "rank": "Spotlight",
+      "sha256": "170c2e6a8cbbc051b545ce12fa1a8af5b6eab79c0318aae34fb697794f62d65c",
+      "sourcePdfSha256": "1ecd93bd6cb77cf3b80ded346c70889cb68f55df053b66502a9ba4af49d215aa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/0221f1d6845e.png",
+      "paper": "https://proceedings.mlr.press/v235/voracek24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34676",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "仿射直线与平底及尖底包络",
+          "analysis": "三条黑色仿射直线提供构造参照，红色折线在横轴下方形成尖底，蓝色曲线中段沿水平线展开。公式直接贴近相应线段，可比较两个函数的极小位置。",
+          "draw": "固定第二个变量，以第一个变量为横轴，先画两斜一平三条仿射线。再叠加红色尖底函数和蓝色平底函数，以同色公式直标，并露出交点下方的黑色延长线。",
+          "revise": "将红蓝重合的斜段用细描边区分，避免移动几何位置。把原点数字和两条黑线的公式错开，核对红色顶点落在两斜线交点、蓝色平台与水平线等高。"
+        }
+      }
+    },
+    {
+      "id": "f022a6f0fc26",
+      "title": "Accelerating Q-learning through Efficient Value-sharing across Actions",
+      "authors": "Prabhat Nagarajan, Brett Daley, Martha White, Marlos C. Machado",
+      "rank": "Spotlight",
+      "sha256": "548cd55093f0b0cef2a482c8d1c86ca20d0da8b2bb1252949beb47a24ccbbb79",
+      "sourcePdfSha256": "c925869c0358e21b5e5745d2be83e439c3b4b28c965768a7ad3862332351c700",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/f022a6f0fc26.png",
+      "paper": "https://proceedings.mlr.press/v306/nagarajan26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62964",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Input Baseline Mean",
+      "content": {
+        "zh-CN": {
+          "heading": "沿对角线展开均值向量",
+          "analysis": "紫箭头沿全一向量串起均值、基线和扩展均值，灰虚线将输入和输出投影到这条线上。两条平行细箭头展示输入向量如何平移到基线端点。",
+          "draw": "在二维坐标系标出输入与其对角线投影，沿投影方向按比例延伸至基线和扩展均值。把输入箭头复制到基线起点，用粗黑箭头连接原点和最终输出。",
+          "revise": "把输出公式移到端点右上方并留宽右边距，缩短残差标签的细引线。保持两支输入箭头等长平行，检查灰色投影线与紫色均值轴垂直。"
+        }
+      }
+    },
+    {
+      "id": "75e7262a9ee4",
+      "title": "Defining Neural Network Architecture through Polytope Structures of Datasets",
+      "authors": "Sangmin Lee, Abbas Mammadov, Jong Chul Ye",
+      "rank": "Spotlight",
+      "sha256": "c7a7cda3ab296d2ce686f660ff7365876b2c78fe0a286a676a9eb3eab2aad560",
+      "sourcePdfSha256": "2654c2e454351258392635623ad266fb7fc3acbbb3c5c0b19375065a52dfca49",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/75e7262a9ee4.png",
+      "paper": "https://proceedings.mlr.press/v235/lee24q.html",
+      "conference": "https://icml.cc/virtual/2024/poster/32988",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双螺旋点云与多面体覆盖",
+          "analysis": "左图呈现橙蓝交错的瑞士卷散点，中图在同一坐标系叠加多层半透明多边形。右图切换到另一刻度，以深浅灰分区和原类别点色对读决策边界。",
+          "draw": "横排三幅二维图，先画两类卷曲点带，再原位叠加带不同边色的覆盖多边形，让交叠关系可见。最后按决策图的坐标尺度铺双色背景，叠加散点并在右缘配离散色条。",
+          "revise": "减淡中图多边形填色，把橙蓝散点提至轮廓下方的独立层，避免重叠区域发浑。保留超出画框的边与原坐标交点，右图灰阶色条勿改成连续渐变。"
+        }
+      }
+    },
+    {
+      "id": "3f964166c452",
+      "title": "G-Adaptivity: optimised graph-based mesh relocation for finite element methods",
+      "authors": "James Rowbottom, Georg Maierhofer, Teo Deveney, Eike Hermann Müller, Alberto Paganini, Katharina Schratz, Pietro Lio, Carola-Bibiane Schönlieb, Chris Budd",
+      "rank": "Spotlight",
+      "sha256": "8daab1d3106ebb17c27c523539517fd9be12a7243bae0742c030de38455c35ac",
+      "sourcePdfSha256": "8e7f390f57647857137750d418f6a9082787b9a7b20a12d7841c4c6b675f5864",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/3f964166c452.png",
+      "paper": "https://proceedings.mlr.press/v267/rowbottom25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43974",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Solution values MA: 28.74% ER in 5183ms G-Adapt: 39.99% ER in 120ms",
+      "content": {
+        "zh-CN": {
+          "heading": "解场热点与三种自适应网格",
+          "analysis": "四宫格左上以紫绿黄渐变展示解场，其余三格画同一方形域的三角网格。对照亮区附近的疏密和形变，再读图下并列的误差降幅与毫秒耗时。",
+          "draw": "把数值解热图放左上，另外三格分别绘制不同方法优化后的三角剖分，四图统一方向和外边界。网格只保留黑色细边，在其正下方紧排方法名、误差降幅及计算时间。",
+          "revise": "将四幅正方形严格等宽对齐，细化网格黑线以免密集三角形粘连。为下排较长的数值标签留边，不平滑节点位置，保留各法在亮区附近的真实剖分。"
+        }
+      }
+    },
+    {
+      "id": "a8bbf98699d7",
+      "title": "Interventional Fairness on Partially Known Causal Graphs: A Constrained Optimization Approach",
+      "authors": "Aoqi Zuo, Yiqing Li, Susan Wei, Mingming Gong",
+      "rank": "Poster",
+      "sha256": "8d6edddb25fb46816b2b50292fdec0751f7283a06152e95cd69f77c456c84e2c",
+      "sourcePdfSha256": "7415d0bed374b5682f3b0b519e70d5781e4b26845b50cbd73a92cbaf68b2a202",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2401.10632",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/a8bbf98699d7.png",
+      "paper": "https://arxiv.org/abs/2401.10632",
+      "conference": "https://iclr.cc/virtual/2024/poster/18609",
+      "pdf": "https://arxiv.org/pdf/2401.10632#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "因果图定向边与预测节点对照",
+          "analysis": "四幅黑白图沿用菱形变量布局，前两幅为有向无环图，后两幅保留部分无向边。第二和第四幅在右下增设预测节点，用直线和外侧弧线收纳多条入边。",
+          "draw": "将原始因果图、带预测节点的扩展图、部分定向图及其扩展版排成一行。固定顶端属性和三个特征的相对位置，逐边区分带箭头与无箭头连接，长入边沿外侧绕至预测节点。",
+          "revise": "放宽预测节点周围的弧线间隔，让每个箭头落在独立的轮廓位置。检查后两图特征之间的无向边未被误加箭头，中心交叉处也不要画成新节点。"
+        }
+      }
+    },
+    {
+      "id": "6a4a68585270",
+      "title": "Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching",
+      "authors": "Aleksandar Makelov, Georg Lange, Neel Nanda",
+      "rank": "Poster",
+      "sha256": "c01e60a2a640973670dc170e42b54ff857cd70fe6705e66d3855f91a3f337a4c",
+      "sourcePdfSha256": "0a7180b9e05c4224e23b414502f821cb1c098404517a0ec3fe9633c48560d09d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2311.17030",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/6a4a68585270.png",
+      "paper": "https://arxiv.org/abs/2311.17030",
+      "conference": "https://iclr.cc/virtual/2024/poster/19100",
+      "pdf": "https://arxiv.org/pdf/2311.17030#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "square",
+      "featured": false,
+      "keywords": "causally disconnected feature activation to patch into activation to patch from",
+      "content": {
+        "zh-CN": {
+          "heading": "正交分量合成激活修补向量",
+          "analysis": "绿箭头在水平轴上指向相反两端，红色斜轴给出修补方向和正交补。蓝色编号箭头分别取两侧的投影分量，虚线闭合到竖直向下的合成结果。",
+          "draw": "先画水平与竖直特征轴，叠加一对垂直的红色斜轴。从左右绿色激活分别取修补方向分量和正交补分量，以蓝色编号标出两投影，用虚线平行四边形作出向下的合向量。",
+          "revise": "把横轴右侧的特征名与蓝色投影虚线错开，给下端竖排结果文字增加底边距。校验两个蓝色分量分别沿红色斜轴，合向量端点仍落在两条虚线交点。"
+        }
+      }
+    }
+  ]
+}

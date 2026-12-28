@@ -1,0 +1,264 @@
+{
+  "purpose": "distribution",
+  "page": 2,
+  "pages": 13,
+  "next": "data/agent/distribution/03.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "75baf7dca229",
+      "title": "Error Norm Truncation: Robust Training in the Presence of Data Noise for Text Generation Models",
+      "authors": "Tianjian Li, Haoran Xu, Philipp Koehn, Daniel Khashabi, Kenton Murray",
+      "rank": "Spotlight",
+      "sha256": "ee4ce9fe9d30f0753535a972f3f27c28c17424721efcc516dd406c55b143abbd",
+      "sourcePdfSha256": "2958311c87d0c603cb1ce5e6a87636eeab236f805b97047ffa5a78f9808eb446",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.00840",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/75baf7dca229.png",
+      "paper": "https://arxiv.org/abs/2310.00840",
+      "conference": "https://iclr.cc/virtual/2024/poster/17384",
+      "pdf": "https://arxiv.org/pdf/2310.00840#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "house hotel building",
+      "content": {
+        "zh-CN": {
+          "heading": "等长目标概率条下的三种预测",
+          "analysis": "每行依次给出填空语境、模型判断和候选概率条。三条蓝色目标条等长，橙条则从多个相近候选变为单一突出候选，末行粉红底提示标签疑点。",
+          "draw": "用三行案例展示相同目标概率下的不同分布。统一右侧条形图原点和比例，让等长蓝条对齐，中列用表情和短句分别说明多解、陌生语境及疑似误标。",
+          "revise": "为中排较长判断语分行留白，把候选词右对齐到各自零线旁。勿改写第三行的给定标签，确保它仍对应短蓝条，另一候选保留明显较长的橙条。"
+        }
+      }
+    },
+    {
+      "id": "4679d6ed716a",
+      "title": "Learning with Expected Signatures: Theory and Applications",
+      "authors": "Lorenzo Lucchese, Mikko S. Pakkanen, Almut E. D. Veraart",
+      "rank": "Oral",
+      "sha256": "7290b713d7dda90c6152bdf88aefbb1e329bf6d8b990e3d8ec9230b3e8ebb4c1",
+      "sourcePdfSha256": "9df7f0b2cde36d40ba7d4d47c84a4c42ed4f7f7f7b1607808ec838007657d7cb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/4679d6ed716a.png",
+      "paper": "https://proceedings.mlr.press/v267/lucchese25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43548",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "连续路径云与离散观测点列",
+          "analysis": "左图大量半透明蓝色轨迹从同一点展开，黑线突出一条路径。右图减少轨迹并加圆点和密集分割刻度，对应从有限观测估计期望签名的过程。",
+          "draw": "让两幅图共用起止时刻，左侧绘制由密集随机路径形成的蓝色扇面，右侧按观测分割绘有限条点线。都用黑色强调示例路径，上方分别列总体映射与估计式。",
+          "revise": "降低左图路径云中心的饱和度并将黑线置顶，右图标记逐一落在分割刻度上。为上方公式补足行距，保留总体符号与带帽估计量的区别。"
+        }
+      }
+    },
+    {
+      "id": "4d205d0983d3",
+      "title": "Blackbox Model Provenance via Palimpsestic Membership Inference",
+      "authors": "Rohith Kuditipudi, Jing Huang, Sally Zhu, Diyi Yang, Christopher Potts, Percy Liang",
+      "rank": "Spotlight",
+      "sha256": "e1972aee83f7bf65e95a34454901ba08c5ccb7f09d74ab4553d5523e061c496a",
+      "sourcePdfSha256": "7db5f91da636eebf7dbc6d2eb81401da9605c23539d13c7a2b0f68bcb0916019",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.19796",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/4d205d0983d3.png",
+      "paper": "https://arxiv.org/abs/2510.19796",
+      "conference": "https://neurips.cc/virtual/2025/poster/117688",
+      "pdf": "https://arxiv.org/pdf/2510.19796#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两组训练顺序散点与零线回归",
+          "analysis": "两幅浅蓝点云共用训练顺序和归一化样本对数似然的刻度。深蓝回归线在左图斜穿黑色零线，右图几乎与零线重合，角落的显著性数值辅助辨认。",
+          "draw": "用相同坐标范围并排画两模型的样本散点，调低单点不透明度，在点云上叠深蓝拟合线和黑色水平虚线。分别在右上标模型、右下放各自的 p 值。",
+          "revise": "将零线改为更疏的短划线，让右侧重合处仍能透出蓝色拟合线，禁止人为挪动截距。横轴科学计数倍率与末端刻度分开，保留两幅图各自的显著性写法。"
+        }
+      }
+    },
+    {
+      "id": "4d33c795b010",
+      "title": "Combating Data Laundering in LLM Training",
+      "authors": "Muxing Li, Zesheng Ye, Sharon Li, and Feng Liu",
+      "rank": "Spotlight",
+      "sha256": "023eae1d48cc1d1525dafc3ae56a29fc6678d856fd2a05e2d8e26c40aefb96ee",
+      "sourcePdfSha256": "18a05008e404077192882f537c44b6030625822f164847b45c892686dcced3d5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.01904",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/4d33c795b010.png",
+      "paper": "https://arxiv.org/abs/2604.01904",
+      "conference": "https://neurips.cc/virtual/2026/poster/155652",
+      "pdf": "https://arxiv.org/pdf/2604.01904#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Train Unauthorized data Original Training",
+      "content": {
+        "zh-CN": {
+          "heading": "两种训练来源下的损失密度对照",
+          "analysis": "两个灰底面板分别用蓝卡和橙卡标记原始与合成样本，经过相同模型和检测图标。右端蓝绿密度曲线从分离到近乎重合，下边折线连接两种数据来源。",
+          "draw": "左右复用数据卡、模型、检测箭头和密度小图，用抽象样本标识替代私人信息。两图以相同蓝绿表示训练与非训练样本，将原始和合成数据的关联画在面板下沿。",
+          "revise": "将斜放的角标移离标题，增大两个密度图顶部样本标签与引线的反差。右图保留两条曲线细小的峰位差，左图保留重叠尾部，勿把示意曲线改成实测数值。"
+        }
+      }
+    },
+    {
+      "id": "a3711fa8f6f5",
+      "title": "Improving Generalization of Alignment with Human Preferences through Group Invariant Learning",
+      "authors": "Rui Zheng, Wei Shen, Yuan Hua, Wenbin Lai, Shihan Dou, Yuhao Zhou, Zhiheng Xi, Xiao Wang, Haoran Huang, Tao Gui, Qi Zhang, Xuanjing Huang",
+      "rank": "Spotlight",
+      "sha256": "46eccae92d45d54bd625575e863bd36844b052a7d1ed8a97bae5592cd83b5da6",
+      "sourcePdfSha256": "ce9d8202aea2f448219c674e82b96d252900dfc76179ec1ad55d21268a44f7ca",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.11971",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/a3711fa8f6f5.png",
+      "paper": "https://arxiv.org/abs/2310.11971",
+      "conference": "https://iclr.cc/virtual/2024/poster/18165",
+      "pdf": "https://arxiv.org/pdf/2310.11971#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Expected Return Return Discrepancy Group Invariant Policy",
+      "content": {
+        "zh-CN": {
+          "heading": "双峰回报图上的均值与组间距",
+          "analysis": "橙、蓝两幅双峰分布都用红线和向右黑箭头标出提升期望回报的方向。右图增设两根黄色峰位线，灰箭头相向，说明还要缩小组间差距。",
+          "draw": "并置形状一致的双色回报分布，左幅只标期望值及移动方向，右幅再从两峰垂下黄线，在线内画相向箭头，从下方分别引线标注差异。",
+          "revise": "将中缝的回报分布标签抬高，避开两侧横轴箭尖。右图灰箭与黑箭分层，红黄竖线穿出峰面后保留虚线，防止误读为多个期望值。"
+        }
+      }
+    },
+    {
+      "id": "f5f1a7ad3d7d",
+      "title": "Image Clustering with External Guidance",
+      "authors": "Yunfan Li, Peng Hu, Dezhong Peng, Jiancheng Lv, Jianping Fan, Xi Peng",
+      "rank": "Oral",
+      "sha256": "76aed81b8d7c22563c99cf08eb235932a38e67ffece11cbf215394bae7d3d9c6",
+      "sourcePdfSha256": "e493cc8e0f9e99038d760b091a21f941fe82d38c547e49d62d78bfa57dcb1207",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/f5f1a7ad3d7d.png",
+      "paper": "https://proceedings.mlr.press/v235/li24aa.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35542",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Classic Clustering Deep Clustering Self-Supervised Clustering",
+      "content": {
+        "zh-CN": {
+          "heading": "四类图像聚类方法的纵向精度谱",
+          "analysis": "仅纵轴标注聚类准确率，横向留给方法名与出处。圆、三角、方块和星形表示四种聚类路线，三道水平虚线分隔不同精度区间。",
+          "draw": "按准确率确定每个方法的高度，水平方向为标签错位留白。经典、深度、自监督和外部引导聚类各配一种空心符号，把方法和文献年份放在点旁。",
+          "revise": "将中段密集的方块标签折成两行，调整水平方向使出处不碰邻点。保留下方单独的红星与上方三枚红星的高度差，横轴不添加时间刻度。"
+        }
+      }
+    },
+    {
+      "id": "599ea464c6c9",
+      "title": "How much can language models memorize?",
+      "authors": "John Xavier Morris, Chawin Sitawarin, Chuan Guo, Narine Kokhlikyan, G. Edward Suh, Alexander M Rush, Kamalika Chaudhuri, Saeed Mahloujifar",
+      "rank": "Oral",
+      "sha256": "524ad811245b4820af86650952c2c0d1065101d39ef6200703d11f66a7dd360f",
+      "sourcePdfSha256": "f2a64da2ec5b964e578a18dc95433fd72b830c75dad989900a35cf23ec30ac20",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/599ea464c6c9.png",
+      "paper": "https://proceedings.mlr.press/v306/morris26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71168",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双对数坐标中的记忆容量平台",
+          "analysis": "四条带六边形标记的曲线起初沿灰虚线重合，随后按参数规模先后弯向不同高度的平台。横轴记录训练样本数，纵轴按比特表示非预期记忆量。",
+          "draw": "在双对数坐标上绘制四种参数规模的记忆量曲线，按原始样本量放六边形标记。另画灰色数据总比特参照线，沿斜率标注名称，突出各自偏离位置。",
+          "revise": "加深浅黄曲线的外描边，降低米色底和主网格的明度差。左端重合点沿用相同横坐标，右端轻微回落逐点保留，勿将平台拟合成水平直线。"
+        }
+      }
+    },
+    {
+      "id": "cd3dc91a476f",
+      "title": "Navigating Semantic Drift in Task-Agnostic Class-Incremental Learning",
+      "authors": "Fangwen Wu, Lechao Cheng, Shengeng Tang, Xiaofeng Zhu, Chaowei Fang, Dingwen Zhang, Meng Wang",
+      "rank": "Oral",
+      "sha256": "a32cd1e03ec03fff105df64affc581567d48c5ecda124cbd649b0e654fca327e",
+      "sourcePdfSha256": "14e9cf0c3eb2503ae1718da4dd7850bb958ccc6b7d4971ff56da0c79b58b9716",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/cd3dc91a476f.png",
+      "paper": "https://proceedings.mlr.press/v267/wu25f.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45558",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Drift Mean Shift Compensation Class c",
+      "content": {
+        "zh-CN": {
+          "heading": "类别点云漂移与协方差校准",
+          "analysis": "左图用灰蓝两簇斜向点云和星形中心连线呈现同一旧类跨任务的漂移。右图叠加橙色样本，红色位移箭头与轮廓分别提示均值和协方差的调整。",
+          "draw": "用并排两幅无轴散点图追踪旧类。先以虚线椭圆圈住前后任务的样本，连接两颗中心星，再引入校准分布，以独立标注指出中心移动和椭圆形状变化。",
+          "revise": "把右上红字移至灰簇上方空白，短引线分别落在红箭杆和外轮廓。给重叠处的三颗星加白描边，保留各自位置、椭圆倾角及原有箭头方向。"
+        }
+      }
+    }
+  ]
+}

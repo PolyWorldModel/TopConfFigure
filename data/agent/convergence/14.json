@@ -1,0 +1,140 @@
+{
+  "purpose": "convergence",
+  "page": 14,
+  "pages": 14,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "43e7370dd6a3",
+      "title": "T$^2$PO: Uncertainty-Guided Exploration Control for Stable Multi-Turn Agentic Reinforcement Learning",
+      "authors": "Haixin Wang, Hejie Cui, Chenwei Zhang, Xin Liu, Shuowei Jin, Shijie Geng, Xinyang Zhang, Nasser Zalmout, Zhenyu Shi, Yizhou Sun",
+      "rank": "Spotlight",
+      "sha256": "1d2b44bf561eb793b90ac29f5ca62dccae6fc2fadeaa21d3b014e618da7f908d",
+      "sourcePdfSha256": "155a67da45f9ebfc8bf7f666550a06fd2a85e8fe8ec38e65b35e6c250093a3c4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/43e7370dd6a3.png",
+      "paper": "https://proceedings.mlr.press/v306/wang26ah.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63090",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "橙色后段对齐三项训练曲线",
+          "analysis": "成功率、梯度范数与散度三图按训练步横排，颜色区分随机种子，实线圆点和虚线三角区分算法。三块橙底对齐同一后期区间，方便逐条追踪指标变化。",
+          "draw": "绘制共享训练步的三联折线图，两种算法用线型和点形编码，同一种子跨图同色。让半透明橙色竖带贯穿各图相同步数范围，用独立纵轴呈现成功率、梯度与散度。",
+          "revise": "将重复图例合并为顶端两组，腾出左图早期上升段上方的空间。明确中图高值区刻度间隔并淡化橙色背景，确保末段贴近零线的虚线三角仍然可见。"
+        }
+      }
+    },
+    {
+      "id": "56ba1da5e183",
+      "title": "The Power of Power Law: Asymmetry Enables Compositional Reasoning",
+      "authors": "Zixuan Wang, Xingyu Dang, Jason D. Lee, Kaifeng Lyu",
+      "rank": "Spotlight",
+      "sha256": "fdab913de99a7f3f71ee4c9446f12c196fc8bfb45b76584029c4f08a4cd30440",
+      "sourcePdfSha256": "bab93f148a15135b392c046787b57bc65f430966e421473356aef2e4f068513b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/56ba1da5e183.png",
+      "paper": "https://proceedings.mlr.press/v306/wang26ak.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64765",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "State tracking Composition Compositional tasks",
+      "content": {
+        "zh-CN": {
+          "heading": "技能分布柱形与两类任务学习曲线",
+          "analysis": "上方等高蓝柱和递减红柱表示均匀、幂律两种技能分布，下方两张任务卡各含一条算式与一对准确率曲线，便于比较训练分布改变后不同任务的学习进程。",
+          "draw": "上排用等高柱和长尾柱配概率公式展示训练采样方式，左栏注明统一测试条件。下排分别给多步算术和状态跟踪配示例与学习曲线，两图沿用分布配色并单设步数范围。",
+          "revise": "将两种任务的算式换成中性色，避免红蓝文字被误认作各自仅对应一种分布。为右下图贴着零值的蓝线留少量下边距，维持两条曲线的真实高度。"
+        }
+      }
+    },
+    {
+      "id": "435d4ff1ce31",
+      "title": "Towards Understanding Adam Convergence on Highly Degenerate Polynomials",
+      "authors": "Zhiwei Bai, Jiajie Zhao, Zhangchen Zhou, Zhi-Qin John Xu, Yaoyu Zhang",
+      "rank": "Spotlight",
+      "sha256": "333551e390c9602bf7f9ab790a600886dcd9c13e4688ed8413b1a561f91f84d4",
+      "sourcePdfSha256": "3c862cb4242b510633a933da1cbb061db6ef668b095886f29850fb6f89424dac",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/435d4ff1ce31.png",
+      "paper": "https://proceedings.mlr.press/v306/bai26m.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61014",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Adam Epoch GD Momentum",
+      "content": {
+        "zh-CN": {
+          "heading": "二次与四次损失的对数收敛轨迹",
+          "analysis": "左右两幅横轴共用训练轮次，纵轴分别采用不同跨度的对数刻度。红色曲线在二次损失图中陡降后回升，在四次损失图中持续下行，可与其他优化器及黑点线比较。",
+          "draw": "为两种多项式目标并列绘制损失随轮次变化的曲线，在图下写对应函数。四种优化器跨图固定颜色与线型，另用黑色点线给出参考水平，依各图量级设置对数纵轴。",
+          "revise": "将左图图例移离红线回升区域，调细绿色水平带并把黑色点线置于上层。右图让橙色虚线间隔露出重合的蓝线，保留两张图不同的指数刻度。"
+        }
+      }
+    },
+    {
+      "id": "6c3ac656d6cb",
+      "title": "UDM-GRPO: Stable and Efficient Group Relative Policy Optimization for Uniform Discrete Diffusion Models",
+      "authors": "Jiaqi Wang, Haoge Deng, Ting Pan, Yang Liu, Chengyuan Wang, Fan Zhang, Yonggang Qi, Xinlong Wang",
+      "rank": "Spotlight",
+      "sha256": "cffd637df4bf27beaaa251e6ec58f15f8280cedf819d5fa329e4b9d6bb7d837f",
+      "sourcePdfSha256": "d2e0ef340c6db57bb1255a8f942e10fc078065c0512dc794fe6934d86ce1149b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/6c3ac656d6cb.png",
+      "paper": "https://proceedings.mlr.press/v306/wang26an.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63538",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "奖励与散度并排追踪训练失稳",
+          "analysis": "左图用红蓝曲线比较奖励变化，浅色细线保留短期波动。右图展示同期散度损失，红线的多处尖峰与贴近横轴的蓝线形成对照，蓝色虚线引出边缘标值。",
+          "draw": "按相同步数并排画奖励和散度损失，用半透明原始轨迹衬托两种方法的粗趋势线。保留各自记录终点，在右图给靠近零值的曲线配水平参考线与外置数值。",
+          "revise": "将右图黄色手写注释换成对比度更高的小号印刷体，放在红线峰谷之外。为蓝色参考值增加右侧留白，保持两图红线在相同步数处终止，不补齐缺失区间。"
+        }
+      }
+    }
+  ]
+}

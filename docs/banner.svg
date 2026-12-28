@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 244" width="1200" height="244" role="img" aria-labelledby="label">
+<title id="label">TopConfFigure · From an idea to an editable figure</title>
+<defs>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#5e9388" opacity=".45"/></pattern>
+  <marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#a0dfbf" d="M0 0 8 4 0 8Z"/></marker>
+</defs>
+<rect width="1200" height="244" rx="20" fill="#113d3b"/>
+<path d="M625 0H1180Q1200 0 1200 20V224Q1200 244 1180 244H625Z" fill="url(#grid)"/>
+<path d="M57 48h30v6q0 24-24 24h-6Z" fill="#99e4b7"/>
+<text x="102" y="70" fill="#b8e6d4" font-family="Arial,sans-serif" font-size="17" letter-spacing="4">SCIENTIFIC FIGURES</text>
+<text x="53" y="144" font-family="Georgia,serif" font-size="54" textLength="546" lengthAdjust="spacingAndGlyphs" font-weight="bold" letter-spacing="-2.1" fill="#fffcf0">TopConfFigure</text>
+<text x="58" y="191" fill="#c2ddd4" font-family="Arial,sans-serif" font-size="23">Read the figure. Draw your own.</text>
+<g fill="none" stroke="#a0dfbf" stroke-width="2.4" marker-end="url(#tip)">
+<path d="M690 122H724Q740 122 740 106V84Q740 68 756 68H790"/>
+<path d="M690 122H724Q740 122 740 138V160Q740 176 756 176H790"/>
+<path d="M845 68H867Q884 68 884 85V105Q884 122 901 122H922"/>
+<path d="M845 176H867Q884 176 884 159V139Q884 122 901 122H922"/>
+</g>
+<circle cx="678" cy="122" r="18" fill="#ffd188"/>
+<rect x="798" y="48" width="48" height="40" rx="8" fill="#a1e7c1"/><rect x="798" y="156" width="48" height="40" rx="8" fill="#80b5c1"/>
+<rect x="934" y="44" width="210" height="156" rx="12" fill="#f8f7ec"/>
+<path d="M960 70V177H1119M960 124H1118" stroke="#9fbbaf" fill="none"/>
+<path d="M963 159 1006 135 1054 145 1109 107" fill="none" stroke="#7e9aa7" stroke-width="4" stroke-dasharray="7 6"/>
+<path d="M963 151 1006 106 1054 119 1109 72" fill="none" stroke="#107261" stroke-width="5"/>
+<g fill="#107261"><circle cx="963" cy="151" r="6"/><circle cx="1006" cy="106" r="6"/><circle cx="1054" cy="119" r="6"/><circle cx="1109" cy="72" r="6"/></g></svg>

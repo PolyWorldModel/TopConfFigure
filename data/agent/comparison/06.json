@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 6,
+  "pages": 32,
+  "next": "data/agent/comparison/07.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "4fb598d583fb",
+      "title": "A Dual-Augmentor Framework for Domain Generalization in 3D Human Pose Estimation",
+      "authors": "Qucheng Peng, Ce Zheng, Chen Chen",
+      "rank": "Poster",
+      "sha256": "1f94bd345f7f17226b3b070c4c9d49ad22773d063b143855b78bf0cd71f4e6da",
+      "sourcePdfSha256": "8171a8be138e0ccb3cdfab4cb30f659f1c57208a51ff1f9ed2793c69ee7bdb9f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.11310",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/4fb598d583fb.png",
+      "paper": "https://arxiv.org/abs/2403.11310",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31561",
+      "pdf": "https://arxiv.org/pdf/2403.11310#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Target Domain 1 Target Domain 2 Source",
+      "content": {
+        "zh-CN": {
+          "heading": "三种姿态差异与增强器匹配",
+          "analysis": "源骨架向右扇形分出三个目标域，红字标明相似程度。右上勾叉表展示单增强器覆盖情况，右下蓝紫缩写注明双增强器的分工。",
+          "draw": "左边绘制源域三维骨架，按相似到差异极大的次序纵排三个目标姿态，右栏并列呈现两套方法的逐域勾叉，弱增强和强增强用异色标记。",
+          "revise": "压缩右下方法标题的字重并增加表外注记留白，让蓝色 WA 贴合首行、紫色 SA 对齐后两行，保留源域分叉和目标域次序。"
+        }
+      }
+    },
+    {
+      "id": "eeba8c18577a",
+      "title": "EquiPocket: an E(3)-Equivariant Geometric Graph Neural Network for Ligand Binding Site Prediction",
+      "authors": "Yang Zhang, Zhewei Wei, Ye Yuan, Chongxuan Li, Wenbing Huang",
+      "rank": "Oral",
+      "sha256": "09833ade21352e409933d4a9f0188f0137a186e00cdd6d669bd868ab4f69588d",
+      "sourcePdfSha256": "da3803d38b06108107ddb9e3b87e05663589047bb3b47ffc64681201b79da0e7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/eeba8c18577a.png",
+      "paper": "https://proceedings.mlr.press/v235/zhang24bp.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35580",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Local Geometry Chemical Info Protein Atom",
+      "content": {
+        "zh-CN": {
+          "heading": "体素网格与分子表面局部标注",
+          "analysis": "左侧粉色立体网格罩住灰色分子表面，右侧改叠黄色原子细节。两边同用深蓝标记结合区，右下两处绿色引线分别指向化学信息和局部几何示意。",
+          "draw": "同一视角并排放置两幅分子表面图，左图覆盖透明体素格，右图叠加细节并用绿框引出两个局部小窗，结合区统一着蓝以便跨图定位。",
+          "revise": "将粉色网格线变细并调低不透明度，放大右图图例与两个局部窗，避免绿色箭头压住小窗内容，确认两幅图中的蓝色区域具有一致的指代。"
+        }
+      }
+    },
+    {
+      "id": "3d10a7ced02d",
+      "title": "TiRex-2: Generalizing TiRex to Multivariate Data and Streaming",
+      "authors": "Patrick Podest, Marco Pichler, Elias Bürger, Levente Zólyomi, Bernhard Voggenberger, Wilhelm Berghammer, Daniel Klotz, Sebastian Böck, Günter Klambauer, Sepp Hochreiter",
+      "rank": "Oral",
+      "sha256": "29d9a4ad30471241701277ca3c992555a4166c231aaaeb5b6fb4e8c17e0e2a28",
+      "sourcePdfSha256": "472f8cf1349116888c7cca774ab12f8c6a7b30402c0e933eabb4a7de6947490f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.01204",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/3d10a7ced02d.png",
+      "paper": "https://arxiv.org/abs/2607.01204",
+      "conference": "https://neurips.cc/virtual/2026/poster/151700",
+      "pdf": "https://arxiv.org/pdf/2607.01204#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Multivariate Constant memory Past covariates",
+      "content": {
+        "zh-CN": {
+          "heading": "三种时序模型的五行能力清单",
+          "analysis": "三列顶部各标模型名与参数量，下面按统一顺序排五项能力。浅绿底与勾号表示支持，白底红叉标缺项，便于横向核对协变量和流式能力。",
+          "draw": "为三个预测模型各做一列等宽清单，表头并置名称和参数量，下方以同一组图标依次表示多变量、恒定内存、历史与未来协变量、流式处理。",
+          "revise": "缩短三栏间距并对齐各列参数量的基线，保留双参数版本的斜杠，核对历史与未来协变量各占一行，勾叉与浅绿底严格配对。"
+        }
+      }
+    },
+    {
+      "id": "12f2a4acb325",
+      "title": "Evolution of Heuristics: Towards Efficient Automatic Algorithm Design Using Large Language Model",
+      "authors": "Fei Liu, Tong Xialiang, Mingxuan Yuan, Xi Lin, Fu Luo, Zhenkun Wang, Zhichao Lu, Qingfu Zhang",
+      "rank": "Oral",
+      "sha256": "f868a8c61e4044527401fcd78bae2796e924b503fc9e921416b02e3442c96978",
+      "sourcePdfSha256": "de3051b2c7bc4e334748f5d888f003a2c6caf62e727847adda62a31503664b0e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/12f2a4acb325.png",
+      "paper": "https://proceedings.mlr.press/v235/liu24bs.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35555",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Thought Code Heuristics",
+      "content": {
+        "zh-CN": {
+          "heading": "启发式思路与代码的三种演化回路",
+          "analysis": "上排用气泡和代码窗对照人工构思与代码演化，下排将两类图标成对放入候选池。右侧虚框把联合演化中的提示策略分为探索和修改两组。",
+          "draw": "上排各画一个带回馈箭头的人工设计和代码搜索小框，下方横跨全宽展示思路生成再转代码的双步回路，用同色配对候选，旁设两类提示策略放大框。",
+          "revise": "将下图思路和代码之间的星芒底纹淡化，留出两根虚线引线的起点空隙，核对候选气泡与代码窗颜色配对及探索两项、修改三项的分组。"
+        }
+      }
+    },
+    {
+      "id": "49d4b3782364",
+      "title": "Unifying Goal-Conditioned RL and Unsupervised Skill Learning via Control-Maximization",
+      "authors": "Alireza Modirshanechi, Benjamin Eysenbach, Peter Dayan, Eric Schulz",
+      "rank": "Oral",
+      "sha256": "df77b810ec653e40d3ce6a9113a84e8e9e6c53c40a2bcaf88cb578a7e16df4ea",
+      "sourcePdfSha256": "5bcff1dc3c9c2f2172887fda7d72e80edd5fa7a34fada346583bf3e72bc474a8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.06145",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/49d4b3782364.png",
+      "paper": "https://arxiv.org/abs/2605.06145",
+      "conference": "https://neurips.cc/virtual/2026/oral/153301",
+      "pdf": "https://arxiv.org/pdf/2605.06145#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Control maximization Agent",
+      "content": {
+        "zh-CN": {
+          "heading": "目标奖励与技能互信息的对称映射",
+          "analysis": "中央紫色控制最大化向左右各引出三条箭头，左边红框列出目标到达方式，右边蓝框列出互信息形式。两端智能体分别以目标和技能作为条件。",
+          "draw": "把统一目标居中，左右镜像排列红色目标条件学习与蓝色技能学习，内侧各放三行虚框，外侧画状态和条件输入智能体后输出动作的策略图。",
+          "revise": "加宽两列虚框以容纳长下标，中央弧线避开标题并保持左右箭头分别落在对应行，检查左端条件为目标、右端为技能，两侧状态均用黑色。"
+        }
+      }
+    },
+    {
+      "id": "bbf9538a1fac",
+      "title": "FedMBridge: Bridgeable Multimodal Federated Learning",
+      "authors": "Jiayi Chen, Aidong Zhang",
+      "rank": "Oral",
+      "sha256": "deaf8c8902717ca2bd4899b89c8db0ffc0d75178ac86295ead6bccff9ecdb2d9",
+      "sourcePdfSha256": "112bd61d6c97a169e8929602b07dcf173462d7a5486c979713c237bb3aa3c63d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/bbf9538a1fac.png",
+      "paper": "https://proceedings.mlr.press/v235/chen24ba.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35477",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "多模态客户端的共享与异构结构",
+          "analysis": "左图以重叠区域标示文本、图像等输入子空间到各客户端标签的映射。中右两图同设顶端服务器，编码器形状和紫色交互层的宽度、层数及接法逐步变化。",
+          "draw": "先画输入子空间与标签空间之间的客户端映射，再并排摆放共享架构和个性化架构。用黄绿粉梯形区分三类编码器，紫色矩形表现交互层，保留服务器双向通信。",
+          "revise": "将左右两套服务器对齐，给最右客户端的交叉连边增留间隔。底部相同色块保留原来的宽高差异和不等号，避免统一尺寸后丢失个性化含义。"
+        }
+      }
+    },
+    {
+      "id": "7f822d5e84d6",
+      "title": "CSTA: CNN-based Spatiotemporal Attention for Video Summarization",
+      "authors": "Jaewon Son, Jaehun Park, Kwangsu Kim",
+      "rank": "Poster",
+      "sha256": "af59f390a134035e96bae41b3f3c28783bfeba3286b495aacd96cca8e0efee16",
+      "sourcePdfSha256": "ccff00cfe01715d1ad5d28495266cfac2861047cb607184a210af9f1a1339e3b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.11905",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/7f822d5e84d6.png",
+      "paper": "https://arxiv.org/abs/2405.11905",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31330",
+      "pdf": "https://arxiv.org/pdf/2405.11905#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "attention",
+      "content": {
+        "zh-CN": {
+          "heading": "帧间直连、帧内弧线与卷积窗",
+          "analysis": "前两格沿用五维横条，竖直双箭头表示帧间同维对应，弧线从一帧的中心特征连至左右分量。末格展开时间与特征网格，以红框圈出局部窗口。",
+          "draw": "横排三幅极简注意力示意，先画两行逐列相连的特征格，再画同一行中央向两边发散的弧线，最后铺开帧数乘特征维度的方格，用红线标三乘三邻域。",
+          "revise": "让三幅维度标尺等宽并与格线端点齐平，分开中央格底部相切的弧线。检查红框完整贴合左上九格，时间箭头只出现在二维网格旁。"
+        }
+      }
+    },
+    {
+      "id": "e2823637406f",
+      "title": "Cluster-wise Graph Transformer with Dual-granularity Kernelized Attention",
+      "authors": "Siyuan Huang, Yunchong Song, Jiayue Zhou, Zhouhan Lin",
+      "rank": "Spotlight",
+      "sha256": "6d07ec11b4d9f9435537dbc4b610171e21486f4a7ffed63df4777d9da16dfb6a",
+      "sourcePdfSha256": "ad17532000381bdc118392b31314f8386b889a726ab51040d1d8250ce596bf88",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.06746",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/e2823637406f.png",
+      "paper": "https://arxiv.org/abs/2410.06746",
+      "conference": "https://neurips.cc/virtual/2024/poster/96721",
+      "pdf": "https://arxiv.org/pdf/2410.06746#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Cluster-level Node-level Node-to-Cluster Attention",
+      "content": {
+        "zh-CN": {
+          "heading": "图粗化与保留簇内节点的注意力",
+          "analysis": "左上输入图经三色聚类后分成两路，上框把每簇压成单点，下框保留成组节点。底部表格与彩色虚线将双层查询和键对应到右侧注意力公式。",
+          "draw": "从同一张聚类图分叉，上路展示粗化节点间的交互，下路展示彩色簇之间的交互。底部放簇级和节点级符号表，选中一个查询框，让各节点键以同色虚线汇入。",
+          "revise": "淡化左侧说明底纹，收窄说明区给下方双层键标注留白。将目标查询框与上方虚线边界分开，并逐一核对蓝、绿、黄三簇的节点数及键下标与表格对应。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 10,
+  "pages": 24,
+  "next": "data/agent/geometry/11.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "63ee8ac08abc",
+      "title": "Non-convolutional graph neural networks.",
+      "authors": "Yuanqing Wang, Kyunghyun Cho",
+      "rank": "Spotlight",
+      "sha256": "09f4485bbb4af06e4d74c32b180b6aae64ed6e0eecdaee0583179cd1c89d1f38",
+      "sourcePdfSha256": "d0b333f35436f0351eb6cc99eed5dbfeb3cfe43ba6b84e8ec711d8ea74f04219",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.00165",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/63ee8ac08abc.png",
+      "paper": "https://arxiv.org/abs/2408.00165",
+      "conference": "https://neurips.cc/virtual/2024/poster/95728",
+      "pdf": "https://arxiv.org/pdf/2408.00165#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两个分离三角形对照六节点环",
+          "analysis": "左侧红点分成两个互不连通的三角形，右侧蓝点沿矩形外缘连成一个六节点环。两图节点数和度数相同，下方概率式分别给出零与正值。",
+          "draw": "并排绘制两张各含六个节点的无向图。左边用红色节点组成两只独立直角三角形，右边用蓝点沿上下各三点构成闭环，下方居中放同一事件的两种概率关系。",
+          "revise": "拉开左侧两条平行斜边之间的间距，黑边端头藏到圆点下方。检查各点恰有两条邻边，右侧中间两点之间留空，概率式中的等号和大于号保持各自位置。"
+        }
+      }
+    },
+    {
+      "id": "624f0412da18",
+      "title": "Privacy Preserving Adaptive Experiment Design",
+      "authors": "Jiachun Li, Kaining Shi, David Simchi-Levi",
+      "rank": "Oral",
+      "sha256": "6763a0638e2adfe47bb2a6e6f3414d20019be45673efce397fd4f7730596e584",
+      "sourcePdfSha256": "1427c5d9f5108ac7b1129318aaebff2a5d6c1ff1dff2a7964412470e48d2ed3a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/624f0412da18.png",
+      "paper": "https://proceedings.mlr.press/v235/li24bg.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35582",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "浅蓝区域下缘的帕累托曲线",
+          "analysis": "蓝色边界从左上陡降后逐渐变平，上方浅蓝区域与下方白底形成分界。橙色点线把两个端点投向坐标轴，框中近似关系用短箭头指向曲线中段。",
+          "draw": "用一条反比例形边界说明两目标的权衡，向曲线右上方铺浅蓝底。两端各作横纵投影并在轴外排符号刻度，于空旷处放近似公式，箭头落到边界本身。",
+          "revise": "把公式框上移至蓝色区域内部，消除左下角与斜曲线的接触。加深细橙投影线，给横轴两个倒数分式和右下角变量留出行距，检查端点与投影一一对应。"
+        }
+      }
+    },
+    {
+      "id": "954f8e377ac9",
+      "title": "Reconciling Causality and Non-Equilibrium Thermodynamics with Hamiltonian Causal Models",
+      "authors": "Dario Rancati, Max Welling, Francesco Locatello",
+      "rank": "Spotlight",
+      "sha256": "6924c15e945d058a027445807b4e1f84a5f5aa8f00eb53b90b18b68ab77196cd",
+      "sourcePdfSha256": "615da3d049db3972b7d6ee6b1f6ea9effcf59512afea035d5d4efd3ddf048478",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.04822",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/954f8e377ac9.png",
+      "paper": "https://arxiv.org/abs/2606.04822",
+      "conference": "https://neurips.cc/virtual/2026/poster/150701",
+      "pdf": "https://arxiv.org/pdf/2606.04822#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Hbath Hself Hmech",
+      "content": {
+        "zh-CN": {
+          "heading": "三角因果图外接热浴与干预标记",
+          "analysis": "三个蓝圈组成三角形，橙色弧线表示机械相互作用，灰色弹簧分别接到外部环境。绿色小锤旁的虚线伸向相关能量项，大虚框将各项纳入总哈密顿量。",
+          "draw": "在总哈密顿量虚框内布置三个可观测节点，沿外围径向接环境块与热浴项。用蓝字标自能、橙字随弧标机械项，在节点旁放干预参数，并以细虚线指示影响范围。",
+          "revise": "缩短右下干预标记到对应公式的绕行距离，让灰弹簧和绿虚线不相粘。保留下边两端箭头和两侧单向弧线，逐项确认自能、热浴与机械项下标的归属。"
+        }
+      }
+    },
+    {
+      "id": "1b87fc0509d3",
+      "title": "Probabilistic Generating Circuits - Demystified",
+      "authors": "Sanyam Agarwal, Markus Bläser",
+      "rank": "Oral",
+      "sha256": "3f3b010b81d0b3f873176ad279173cb7a5fd877683b04299d31035d597ed0d33",
+      "sourcePdfSha256": "82caa3642132edb3cec32e7396b8961fa735848f0526487cb098ff401b30fafe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/1b87fc0509d3.png",
+      "paper": "https://proceedings.mlr.press/v235/agarwal24c.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35549",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两座自底向上的加乘概率电路",
+          "analysis": "左右电路都从叶节点向上经过加法、乘法再汇入根加法。左底层成对出现变量及其补变量，右底层换成常数与两个新变量，边旁分数和负号给出不同权重。",
+          "draw": "并排绘制两张黑白有向电路图，把同级运算圆心排在一条水平线上。底层区分带上划线的变量与常数，细箭头由叶向根，权重以竖式分数或有符号整数贴边标注。",
+          "revise": "拉开右图底部三个输入，使交叉边的箭头分别露在目标圆周上。给左图补变量的上划线增加间距，逐边复核分数所属支路，尤其保留右侧根节点前的负权。"
+        }
+      }
+    },
+    {
+      "id": "d96ce1ae6bfc",
+      "title": "Learning Straight Flows: Variational Flow Matching for Efficient Generation",
+      "authors": "Chenrui Ma, Xi Xiao, Tianyang Wang, Xiao Wang, Yanning Shen",
+      "rank": "Poster",
+      "sha256": "cfa2fcb5f5d09eed887de363403cabf13589025c711c51c58cc82582e9df0715",
+      "sourcePdfSha256": "5ec4867cbbeea980c89eaa2e23f16bbbd0c63072133544562986fc1bead939a6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.17583",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/d96ce1ae6bfc.png",
+      "paper": "https://arxiv.org/abs/2511.17583",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/39755",
+      "pdf": "https://arxiv.org/pdf/2511.17583#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Matching",
+      "content": {
+        "zh-CN": {
+          "heading": "六向生成轨迹的五图并排比较",
+          "analysis": "五张坐标图都由中心蓝点向六簇红点展开，彩色细线记录每条路径。以最左真实轨迹为参照，随后四幅的中心交织程度与六臂弯曲差异可直接比较。",
+          "draw": "在单行五幅二维坐标中并列参考轨迹与四种流模型结果，用蓝色和红色分别标明中心样本及外围样本。按原始轨迹逐条着色，保留六个方向间的空隙。",
+          "revise": "压低中心密集线束的不透明度，将红蓝端点置于线条上层。给最右侧双行方法名预留统一标题高度，检查六臂拐点仍保留原始位置与曲率。"
+        }
+      }
+    },
+    {
+      "id": "ea61f05cf1c1",
+      "title": "Graph Sparsification via Mixture of Graphs",
+      "authors": "Guibin Zhang, Xiangguo Sun, Yanwei Yue, Chonghe Jiang, Kun Wang, Tianlong Chen, Shirui Pan",
+      "rank": "Spotlight",
+      "sha256": "7fea867d8c405ed030f3b3f15b653b5836b70d8ca35db2233e255891e7604137",
+      "sourcePdfSha256": "d0c924be939a5b077fd946fb67ed08038baf11ab4cb68987d0c8995dea10824a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.14260",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/ea61f05cf1c1.png",
+      "paper": "https://arxiv.org/abs/2405.14260",
+      "conference": "https://iclr.cc/virtual/2025/poster/30843",
+      "pdf": "https://arxiv.org/pdf/2405.14260#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Non-Bridge Edge Non-homophilic Edge Expert 1",
+      "content": {
+        "zh-CN": {
+          "heading": "邻域扩张与专家剪边的三段图解",
+          "analysis": "左侧两行固定不同中心节点，按一至三跳呈现邻域变化。中段用虚框和红星定位三条例边及归因，右端从同心邻域抽取局部子图，交给三个专家后汇总。",
+          "draw": "左边用两行三列同构小图对照中心节点的逐跳覆盖，居中放大彩色局部网络并为三条候选边配归因引线。右侧纵向排列邻域选取、专家子图与聚合稀疏图。",
+          "revise": "增大左栏红色中心节点内的编号，保持各跳节点位置不变。将中段红星和虚线引到目标边外侧，避免盖住箭头，逐一核对三张归因卡片与端点编号。"
+        }
+      }
+    },
+    {
+      "id": "9dd42ca75ffb",
+      "title": "Reward-free Alignment for Conflicting Objectives",
+      "authors": "Peter Chen, Xiaopeng Li, Xi Chen, Tianyi Lin",
+      "rank": "Oral",
+      "sha256": "3d2e2478442d2bca56f0b5013a32d1d8dbaf04ae0ec4446f6637d076ab4de520",
+      "sourcePdfSha256": "616817639751302cfc2e816543fda7b3f211ac506199f2c23ae1f401036fbc24",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/9dd42ca75ffb.png",
+      "paper": "https://proceedings.mlr.press/v306/chen26bl.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71122",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "CAGrad CAGrad-Clip that improves both objectives",
+      "content": {
+        "zh-CN": {
+          "heading": "三组梯度箭头展示校正与裁剪",
+          "analysis": "三栏固定黄色和紫色加权梯度，以深蓝箭头标原方向。中栏新增圆和亮蓝校正方向，右栏再叠两条棕色虚线，显出偏好权重对校正的限制。",
+          "draw": "用共享向量底图演示多目标更新。第一栏画普通加权和，第二栏在原向量附近加圆并标出校正方向，第三栏沿偏好约束画虚线边界，让读者看到裁剪后方向。",
+          "revise": "把右栏两条棕色虚线放在向量下层，挪开靠近圆周的大小写梯度符号，确保能分辨两根蓝箭头。固定三栏向量原点的相对位置与灰色参考线倾角。"
+        }
+      }
+    },
+    {
+      "id": "183403fca67e",
+      "title": "How to Find the Exact Pareto Front for Multi-Objective MDPs?",
+      "authors": "Yining Li, Peizhong Ju, Ness B. Shroff",
+      "rank": "Spotlight",
+      "sha256": "e65d065436e0ed61e3803cf92f29826b118181772b781f70e7a1ded88c27848d",
+      "sourcePdfSha256": "f924d5549b0a35ae9e23814dc273c2f375ea00c645527d10b51a4af6bbf2e56c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.15557",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/183403fca67e.png",
+      "paper": "https://arxiv.org/abs/2410.15557",
+      "conference": "https://iclr.cc/virtual/2025/poster/29630",
+      "pdf": "https://arxiv.org/pdf/2410.15557#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三目标前沿的彩色网面与顶点",
+          "analysis": "左右两幅三维坐标使用相同视角。左边半透明三角面拼出帕累托前沿，右边去掉面片只保留彩色顶点，借相同空间位置和色相辨识顶点与前沿的关系。",
+          "draw": "用同一组三目标坐标生成并排透视图，左侧按给定连接关系铺设半透明三角网，右侧仅绘圆形顶点。锁定相机、轴序和颜色映射，在图下分别注明前沿与前沿顶点。",
+          "revise": "淡化两幅图的背景网格，稍加深左图三角面边线，避免透明叠色吞掉折角。按相同投影核对右图边缘点与左图对应角点，保留原有凹折和点间距离。"
+        }
+      }
+    }
+  ]
+}

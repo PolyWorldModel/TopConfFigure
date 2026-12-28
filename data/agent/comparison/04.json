@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 4,
+  "pages": 32,
+  "next": "data/agent/comparison/05.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "03b031d14277",
+      "title": "Gradient-Guided Annealing for Domain Generalization",
+      "authors": "Aristotelis Ballas and Christos Diou",
+      "rank": "Highlight",
+      "sha256": "913b441d8c114217b2f8d54cc5425402ab1a569f8f509e225c5b3953897a1352",
+      "sourcePdfSha256": "68b34a28baa3af5268c94a624e67f85d677329d2eaeac53b46413630c27d17d9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.20162",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/03b031d14277.png",
+      "paper": "https://arxiv.org/abs/2502.20162",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/34365",
+      "pdf": "https://arxiv.org/pdf/2502.20162#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "分类边界与梯度等高线对读",
+          "analysis": "左列中，ERM 的浅红区域绕着源域红点弯曲，GGA 的分界线近乎竖直，延伸到浅色三角形所在的目标域。右列用等高线、星号和箭头对比两种更新。",
+          "draw": "搭成两行两列的算法对照，左列复用同一批分域散点，在双色背景上分别画决策边界。右列保持损失等高线一致，以星号和多色向量呈现各自的参数更新。",
+          "revise": "统一两列标题的对齐方式，给左列类别名与边框留出间距。右下等高线中的梯度下标用短引线错开，保留各向量的起点、夹角和半透明圆覆盖范围。"
+        }
+      }
+    },
+    {
+      "id": "6c9e6cd01b52",
+      "title": "LEGO-Prover: Neural Theorem Proving with Growing Libraries",
+      "authors": "Haiming Wang, Huajian Xin, Chuanyang Zheng, Lin Li, Zhengying Liu, Qingxing Cao, Yinya Huang, Jing Xiong, Han Shi, Enze Xie, Jian Yin, Zhenguo Li, Heng Liao, Xiaodan Liang",
+      "rank": "Oral",
+      "sha256": "007c9a94e4ee413048c52d9b032cb1f71dc38d8568e2631ec33e4af219f3862c",
+      "sourcePdfSha256": "8bed3192fcce006241451feea49f4bec65b4ad993cf685472e5216aa65a4cb2e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.00656",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/6c9e6cd01b52.png",
+      "paper": "https://arxiv.org/abs/2310.00656",
+      "conference": "https://iclr.cc/virtual/2024/poster/19499",
+      "pdf": "https://arxiv.org/pdf/2310.00656#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Plain Prover proof skill",
+      "content": {
+        "zh-CN": {
+          "heading": "积木引理与可增长证明库",
+          "analysis": "左边两栏证明代码以浅黄底标出同一推理环节，积木标识串起检索与合成的引理。右边以技能库为中心，上接证明器，下接技能演化器。",
+          "draw": "用等宽字并列顺序证明和模块化证明，将重复推导与对应引理调用分别框亮。右边画出空轮廓到完整积木的证明过程，让取用、新增和演化后的积木连接中央技能库。",
+          "revise": "为代码中的积木和数据库图标预留固定宽度与行高，避免压住公式。把右侧图的取用和回存箭头分列排齐，同一引理在代码与流程中保持积木形状一致。"
+        }
+      }
+    },
+    {
+      "id": "6d6ab4815aa1",
+      "title": "KAC: Kolmogorov-Arnold Classifier for Continual Learning",
+      "authors": "Yusong Hu, Zichen Liang, Fei Yang, Qibin Hou, Xialei Liu, Ming-Ming Cheng",
+      "rank": "Highlight",
+      "sha256": "68b1857f61c606c78e3c2c0670b877c02de34ead7a3267959ec43f7e719a7d83",
+      "sourcePdfSha256": "a7bd84e2b30bad2c4f2bb67139d5be0b1e4892e71660a479fc5fb6789e50566f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.21076",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/6d6ab4815aa1.png",
+      "paper": "https://arxiv.org/abs/2503.21076",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/34404",
+      "pdf": "https://arxiv.org/pdf/2503.21076#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "learnable activations feature embedding task 1",
+      "content": {
+        "zh-CN": {
+          "heading": "分类器连线中的可学习激活",
+          "analysis": "上层由特征嵌入直接全连接至两组任务头。下层在每个输入上方插入一排带红色曲线的小方框，实线与虚线区分启用和受抑制的权重。",
+          "draw": "上下对照线性分类器和带可学习激活的分类器。用浅蓝、浅灰分组首末任务头，以绿色横带承载特征节点，下图按输入分簇排列激活曲线并保留连接线型。",
+          "revise": "扩大下图各组激活小框之间的空隙，避免省略号贴到红色曲线上。把右上图例里的实虚框与对应连线对齐，不能把交叉处画成新的网络节点。"
+        }
+      }
+    },
+    {
+      "id": "d5b5772f4409",
+      "title": "A Semantically Disentangled Unified Model for Multi-category 3D Anomaly Detection",
+      "authors": "SuYeon Kim, Wongyu Lee, MyeongAh Cho",
+      "rank": "Highlight",
+      "sha256": "042f2feea7f06a654cade91ce3261af7c3fe5ce467c368d39c9ec08cb912c279",
+      "sourcePdfSha256": "ed6e0fe9ebafb43beed1f51f2aa82af4be537b07ecaa16995dc89087afc447da",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.25159",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/d5b5772f4409.png",
+      "paper": "https://arxiv.org/abs/2603.25159",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/39620",
+      "pdf": "https://arxiv.org/pdf/2603.25159#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Result Input Local feature",
+      "content": {
+        "zh-CN": {
+          "heading": "三维异常检测的三种建模方式",
+          "analysis": "三栏以海星、贝壳和带弧面的零件为相同输入，依次对照分类别建模、共享模型和语义解耦模型。右栏增加多尺度圈选、全局特征条与真实异常位置对照。",
+          "draw": "用相同的三行物体贯穿各栏，先画三套编解码器，再汇入一套共享结构。最右突出同心取样圈、类别节点与几何差异提示，把异常着色结果和真值逐行配对。",
+          "revise": "适当放宽右栏的结果与真值间距，让同一物体在两列保持相同视角和比例，保留红色异常区的原始大小。将类别图例的圆点与 C3L 内节点颜色逐一对应。"
+        }
+      }
+    },
+    {
+      "id": "48c2d8308834",
+      "title": "Robust agents learn causal world models",
+      "authors": "Jonathan Richens, Tom Everitt",
+      "rank": "Oral",
+      "sha256": "7c5970117eb3ea3a8f0de43b09043bce28b749089ba6bc8cf35bad4e08988d91",
+      "sourcePdfSha256": "b25a2c7e8fe27d1dfd00299166197d8f3bd2ac8af7102f3b2a07585cfd6743b2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.10877",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/48c2d8308834.png",
+      "paper": "https://arxiv.org/abs/2402.10877",
+      "conference": "https://iclr.cc/virtual/2024/poster/17779",
+      "pdf": "https://arxiv.org/pdf/2402.10877#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "域偏移前后的三幅因果图",
+          "analysis": "三幅图沿用圆形变量、淡紫方形决策和黄色菱形效用。中图多出指向特征的黑方块，右图再加一条通往决策的弧形点线。",
+          "draw": "横排训练、测试和已知域偏移三个场景，锁定四个核心节点的矩形布局。实线画因果影响，点线传递观测信息，逐幅补入域偏移节点和可用信息。",
+          "revise": "统一三幅图中圆心的高度与节点间距，右图弯曲点线从决策框左侧进入，避开顶部的竖直点线。检查中图黑方块仅指向特征。"
+        }
+      }
+    },
+    {
+      "id": "17dcd97b9805",
+      "title": "Learning Reveals Invisible Structure in Low-Rank RNNs",
+      "authors": "Yoav Ger and Omri Barak",
+      "rank": "Oral",
+      "sha256": "fbe219e7af76093ca093ca06fdb7a8cdf7f193c516b705f4b31808456ba553c8",
+      "sourcePdfSha256": "2686c774aa014975cbf7d8401811c1d3b32183f94a03722b3f9846b1a06b7723",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.04115",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/17dcd97b9805.png",
+      "paper": "https://arxiv.org/abs/2605.04115",
+      "conference": "https://neurips.cc/virtual/2026/oral/152290",
+      "pdf": "https://arxiv.org/pdf/2605.04115#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "低秩循环网络的双空间轨迹",
+          "analysis": "左栏将蓝色循环网络化为红色有效模型，中间虚线把上下两张等高面上的轨迹相连。右栏以蓝实线、红虚线和黑虚线对照三种损失历程。",
+          "draw": "把网络简化、空间映射和收敛过程串成三栏。高维参数用蓝色，重叠量用红色，映射点之间画竖虚线，右侧用对数轮次轴叠画三条损失曲线。",
+          "revise": "为中间两层等高面拉开距离，让映射符号避开投影线。损失图将红线改成短划并置于蓝线之上，重合段露出蓝色间隙，保留黑线下降时点。"
+        }
+      }
+    },
+    {
+      "id": "793c528a234c",
+      "title": "Foundation Model Insights and a Multi-Model Approach for Superior Fine-Grained One-shot Subset Selection",
+      "authors": "Zhijing Wan, Zhixiang Wang, Zheng Wang, Xin Xu, Shin’Ichi Satoh",
+      "rank": "Oral",
+      "sha256": "dfd465e2d1d4857f4853657672ff1a23aa503f1d35ed1b06b4bb5d1addaa1f02",
+      "sourcePdfSha256": "04ca3b96d6872051e468e20612c90fd3a5def73f3db57920aa0353a9f5c0b9e9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/793c528a234c.png",
+      "paper": "https://proceedings.mlr.press/v267/wan25f.html",
+      "conference": "https://icml.cc/virtual/2025/oral/47211",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Subset selection Information",
+      "content": {
+        "zh-CN": {
+          "heading": "两路子集筛选与五组胜出次数",
+          "analysis": "上方两套流程共用训练集到子集的纵向路径，左边额外标出预训练，右边列出基础模型池。下方五幅横条图按数据集对照三类提取器的胜出次数。",
+          "draw": "先将卷积网络与基础模型来源左右对齐，虚线单列目标数据上的预训练步骤。下排每个数据集用独立小图，固定提取器的行次、颜色和计数范围。",
+          "revise": "给模型池边框与右侧名称留空，拉开下排相邻小图的端点刻度。第三组缺少可见绿条时按原计数保留空位，勿将其他条向上移。"
+        }
+      }
+    },
+    {
+      "id": "a16d42042082",
+      "title": "CoEvol-NO: State and Coordinate Co-Evolution with an Error-Driven Predictor-Corrector Paradigm for Neural Operator Transformer",
+      "authors": "Jianqiao Zeng, Ruocheng Wang, Yanzhi Liu, Hao Xiong, Junchi Yan",
+      "rank": "Oral",
+      "sha256": "a8cd52229106a65244484ec640ec45e8f4c9f5ccb102aa390b61e37baea71981",
+      "sourcePdfSha256": "aaac104bcd67dca7bc95718dac7a7e3237b0cae32bbe0d123df05ac8611bd9ab",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/a16d42042082.png",
+      "paper": "https://proceedings.mlr.press/v306/zeng26r.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71127",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Co-Evolutionary Coords-Evol Downsample",
+      "content": {
+        "zh-CN": {
+          "heading": "坐标与状态交替演化的柱阵",
+          "analysis": "上方分别展示坐标演化和状态演化，蓝色高柱与橙色短柱靠上下采样箭头相接。下方连续展开多个时刻，以绿色虚曲线串起隐状态。",
+          "draw": "用高低方块柱交替表示坐标和潜状态，橙箭头指向短柱，蓝箭头返回高柱。上排拆画两种单独演化，下排连画联合演化并加绿色跨步路径。",
+          "revise": "把底部时间下标完整移入留白，适当加深淡橙柱边线。绿色虚线穿过蓝柱时加白色衬线，确认每段箭头终点仍在下一橙色状态柱。"
+        }
+      }
+    }
+  ]
+}

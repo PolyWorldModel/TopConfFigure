@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 13,
+  "pages": 19,
+  "next": "data/agent/inference/14.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "09b94ec85dbe",
+      "title": "SelfCheck: Using LLMs to Zero-Shot Check Their Own Step-by-Step Reasoning",
+      "authors": "Ning Miao, Yee Whye Teh, Tom Rainforth",
+      "rank": "Poster",
+      "sha256": "69bc6fa626be5b10a97a406a7e58ce44078e9d17d1abeaaf1be1f96f055ac6f9",
+      "sourcePdfSha256": "5626daebd6f6bcf1cfd8b93146b32b1a54ac12ca7d5a66f80b689c12ad42d11a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2308.00436",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/09b94ec85dbe.png",
+      "paper": "https://arxiv.org/abs/2308.00436",
+      "conference": "https://iclr.cc/virtual/2024/poster/17775",
+      "pdf": "https://arxiv.org/pdf/2308.00436#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "配方步骤的四阶段自检卡",
+          "analysis": "蓝色生成器下方列出解题步骤，红字突出待查的第五步。紫色检查器通向右侧四层卡片，重算所得圆心和半径与原步骤对读，红色负分再汇入置信度。",
+          "draw": "左列从同一问题分出生成器和检查器，用红色标出含分歧的配方步骤。右列逐卡展示目标、依赖步骤、独立重算与对比，把冲突项连到评分序列的相应位置。",
+          "revise": "若需展示排版后的算式，把两栏数学标记转为分式和平方项，保留原推理与重算两组不同的圆心、半径。用浅红底替代长下划线，使第五步与下方负分仍能对应。"
+        }
+      }
+    },
+    {
+      "id": "f50ef209d0ce",
+      "title": "RESFL: An Uncertainty-Aware Framework for Responsible Federated Learning by Balancing Privacy, Fairness and Utility",
+      "authors": "Dawood Wasif, Terrence J. Moore, Jin-Hee Cho",
+      "rank": "Poster",
+      "sha256": "b1cfb86835e6bfeed962e1c22f27a323ab0faa49bcef600f595ec769fb6bebec",
+      "sourcePdfSha256": "b4114f13ec4c6269af334b2aabf7f7e5e6d51e4e4a6f760e9539f28c1f26bf9c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.16251",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/f50ef209d0ce.png",
+      "paper": "https://arxiv.org/abs/2503.16251",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009034",
+      "pdf": "https://arxiv.org/pdf/2503.16251#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "云端聚合与本地多头损失",
+          "analysis": "左边云形服务器按客户端指标加权聚合，虚线双向传递全局参数和本地更新。右边放大本地训练，特征分流至两个头和梯度反转层，上排指标计算从右向左展开。",
+          "draw": "左侧画服务器云和多台客户端，将聚合权重及全局更新写入云内。右侧用大虚框放大本地计算，上方逆向排列证据到公平性指标的三步，下方让检测与隐私项汇入组合损失。",
+          "revise": "为云端与右侧面板之间的双向通信加宽通道，错开更新量、指标和全局参数标签。顶部三框的左向箭头加深，保留底部损失中两个系数各自对应的项。"
+        }
+      }
+    },
+    {
+      "id": "2e5e51fa181b",
+      "title": "Leveraging unlabelled data for generalizable neural population decoding",
+      "authors": "Ximeng Mao, Nanda H. Krishna, Avery Hee-Woon Ryoo, Matthew G. Perich, Guillaume Lajoie",
+      "rank": "Poster",
+      "sha256": "de161bd2be568f3c6f0500d08e875f7d64f5a889c7ffdf24e69000fd5d7a37cd",
+      "sourcePdfSha256": "e56e5d94ef95b7cbea34e012cc68764a32c54268cd12efc5b358c26301d6c95d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.14086",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/2e5e51fa181b.png",
+      "paper": "https://arxiv.org/abs/2607.14086",
+      "conference": "https://neurips.cc/virtual/2026/poster/154038",
+      "pdf": "https://arxiv.org/pdf/2607.14086#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Speech decoding sess. s1 sess. s2",
+      "content": {
+        "zh-CN": {
+          "heading": "双路神经解码与六种任务场景",
+          "analysis": "左上由两段放电栅格进入共享骨干，掩码分支重建脉冲计数，另一支预测行为。其余六幅插画以控制杆、触屏、视觉刺激和言语场景说明数据来源。",
+          "draw": "让模型图占据上排左半幅，先将神经信号编码，再用灰色块标出掩码，分两路经共享骨干接不同查询解码头。其余位置按设备与行为画六个编号任务小图。",
+          "revise": "放大上方灰色掩码与下方完整序列的颜色差别，把单元和会话嵌入标签贴近各自查询端。统一两组随机目标插图尺度，保留控制杆与触屏的操作区别。"
+        }
+      }
+    },
+    {
+      "id": "dda714771462",
+      "title": "Sparse Spiking Neural Network: Exploiting Heterogeneity in Timescales for Pruning Recurrent SNN",
+      "authors": "Biswadeep Chakraborty, Beomseok Kang, Harshit Kumar and Saibal Mukhopadhyay",
+      "rank": "Poster",
+      "sha256": "e11fcaeb4468669a7b101fd7d7446fd9b17c274b0bd948184d8e94799789b068",
+      "sourcePdfSha256": "57afc13deee1b4fded7954aab99dc24f0ae77ab13847ac2d14ad73f468b4feae",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.03409",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/dda714771462.png",
+      "paper": "https://arxiv.org/abs/2403.03409",
+      "conference": "https://iclr.cc/virtual/2024/poster/19606",
+      "pdf": "https://arxiv.org/pdf/2403.03409#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "时间尺度分簇与剪枝先后对照",
+          "analysis": "左侧将两种循环脉冲网络和各自的时间尺度直方图配对，分簇颜色呼应分布峰。右侧蓝色回路表示常规剪枝，红色下支先得到未训练稀疏网络再送入训练。",
+          "draw": "左栏上下放异质网络与分簇网络，旁配单色和多色时间尺度分布。右栏从未训练模型分路，蓝线画训练与常规剪枝循环，红线经噪声剪枝和稀疏网络回接训练。",
+          "revise": "扩大左下直方图，统一簇块与分布峰的颜色。将右侧红蓝虚框交接处留白，让红色上行箭头明确止于训练框，区分训练前和训练后的稀疏网络。"
+        }
+      }
+    },
+    {
+      "id": "b8c9cae8c16f",
+      "title": "Statistical Rejection Sampling Improves Preference Optimization",
+      "authors": "Tianqi Liu, Yao Zhao, Rishabh Joshi, Misha Khalman, Mohammad Saleh, Peter J. Liu, Jialu Liu",
+      "rank": "Poster",
+      "sha256": "7196ae9fa2ef6948cf779a65164437b7cee87dd063f9e2fbb5371571b25b27bc",
+      "sourcePdfSha256": "fe3fbb883e3bd62db2cc706bbbcfc773de86f7bf37502f9fd8b9a930722c42a9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2309.06657",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/b8c9cae8c16f.png",
+      "paper": "https://arxiv.org/abs/2309.06657",
+      "conference": "https://iclr.cc/virtual/2024/poster/17450",
+      "pdf": "https://arxiv.org/pdf/2309.06657#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "从响应筛选到偏好对优化",
+          "analysis": "三块浅蓝底板从左至右承载采样、排序和优化。紫色策略与深蓝奖励模型在不同阶段复现，提示和响应共同进入排序菱形，所得偏好对再送往优化步骤。",
+          "draw": "以三栏画偏好学习流程，用圆柱表示提示、响应和偏好对。采样与接受判断分别接策略和奖励模型，将提示与响应并线送去排序，最后让初始策略结合偏好对完成优化。",
+          "revise": "增加第三栏右侧内边距，完整露出优化菱形尖端。加深浅蓝连线，将首栏提示和响应汇合处标为实心连接点，检查奖励模型两次接入的环节各自清楚。"
+        }
+      }
+    },
+    {
+      "id": "4ed982493b7a",
+      "title": "RIME: Robust Preference-based Reinforcement Learning with Noisy Preferences",
+      "authors": "Jie Cheng, Gang Xiong, Xingyuan Dai, Qinghai Miao, Yisheng Lv, Fei-Yue Wang",
+      "rank": "Spotlight",
+      "sha256": "b87f5f56d1b1bcdc264704f7d8450307aacc24b905b53b0e5f3473948e17dcd0",
+      "sourcePdfSha256": "9f12cea1c4d49386608d74b9fcff8ed6ce50492f765ce1eb513d9a314ff4a658",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/4ed982493b7a.png",
+      "paper": "https://proceedings.mlr.press/v235/cheng24k.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34704",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "preferences and reward model intrinsic rewards",
+      "content": {
+        "zh-CN": {
+          "heading": "内在奖励预热与偏好去噪漏斗",
+          "analysis": "左侧回放池向内在奖励和奖励模型提供输入，中间智能体与环境形成交互环。右上成对轨迹经人工判断进入偏好库，右下漏斗筛选后沿橙线回到奖励学习。",
+          "draw": "按预训练、环境交互、在线学习横向布局。用胶片表现成对轨迹，带噪偏好库分别送出轨迹和标签，让预测概率与标签在双阈值漏斗汇合，橙线回接奖励模型。",
+          "revise": "把从偏好库引出的两条黑线拉开，沿路标明轨迹对与标签的不同去向。将漏斗上下阈值外置对齐，避免压住虚线边界，保留两阶段橙色更新线的箭头方向。"
+        }
+      }
+    },
+    {
+      "id": "84a1b8b8e1fb",
+      "title": "Position: Formal Mathematical Reasoning—A New Frontier in AI",
+      "authors": "Kaiyu Yang, Gabriel Poesia, Jingxuan He, Wenda Li, Kristin E. Lauter, Swarat Chaudhuri, Dawn Song",
+      "rank": "Spotlight",
+      "sha256": "fc5933b4004ac377be0e4a695441c376bf0a5855eac7838b978e1806113faf02",
+      "sourcePdfSha256": "fe08d90280597ff2eb3bf2a4d087a090f33294c67fa3e893997949ad01ef302b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/84a1b8b8e1fb.png",
+      "paper": "https://proceedings.mlr.press/v267/yang25az.html",
+      "conference": "https://icml.cc/virtual/2025/poster/40156",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "math LLM on text and code Base",
+      "content": {
+        "zh-CN": {
+          "heading": "三级数学语料与工具求解示例",
+          "analysis": "左侧四个网络图标逐步变色，三座由大到小的数据库从上方注入转变步骤。右侧按题面、推理、代码与结果分框，橙边把工具环节从蓝色文字推理中分出。",
+          "draw": "用连续网络快照呈现基础模型向工具增强数学模型的演变，在三处转换箭头上方分别挂接网页、分步题解和工具题解。右栏附一道例题的推理和运行结果。",
+          "revise": "为三组数据源标题各留独立换行宽度，竖箭头对准模型间的转换箭头。放宽右侧代码框并保留等宽缩进，检查运行输出和最终去重答案仍分属两框。"
+        }
+      }
+    },
+    {
+      "id": "6a141a77035c",
+      "title": "Masked Diffusion Language Models are Strong and Steerable Text-Based World Models for Agentic RL",
+      "authors": "Darshan Deshpande",
+      "rank": "Poster",
+      "sha256": "b6c123b4ae2b122cf78e6254cdb177f19435b9d178bcadc15444868f1fd75103",
+      "sourcePdfSha256": "53beb2c921bb1e4f5f1572a2bc31f265082bc6918966dbc72cf1cb0439c925dd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.16204",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/6a141a77035c.png",
+      "paper": "https://arxiv.org/abs/2607.16204",
+      "conference": "https://neurips.cc/virtual/2026/poster/148970",
+      "pdf": "https://arxiv.org/pdf/2607.16204#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "固定到货日的逆序去噪填表",
+          "analysis": "服务、费用、仓库、到货日按答复顺序纵列，三栏横向推进去噪。橙色到货日始终固定，首轮先显出蓝色仓库，再借弧箭头说明它如何约束前两项。",
+          "draw": "以配送报价为例画三列连续状态，四个字段位置不动。虚框表示掩码，底行橙框表示既定日期，首轮只填仓库，次轮再以蓝框补全运输方式与费用。",
+          "revise": "将两支回弯箭头留在栏间空白内，从日期和仓库各自所在行出发。压短底部括线附近的文字占宽，核查三列日期不变且首轮前两格仍为掩码。"
+        }
+      }
+    }
+  ]
+}

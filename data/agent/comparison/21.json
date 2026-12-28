@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 21,
+  "pages": 32,
+  "next": "data/agent/comparison/22.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "77f590010838",
+      "title": "Learning Decision Trees and Forests with Algorithmic Recourse",
+      "authors": "Kentaro Kanamori, Takuya Takagi, Ken Kobayashi, Yuichi Ike",
+      "rank": "Spotlight",
+      "sha256": "cdddb90612887fa8a58f1e5924ff8b3e1b284e10d783a791fa448ea8ffb74bca",
+      "sourcePdfSha256": "61c1bfb1ac24aee3c905584951a2b3e247345cda554fd37648229f6ecf108591",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/77f590010838.png",
+      "paper": "https://proceedings.mlr.press/v235/kanamori24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33625",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Purpose Education Approved",
+      "content": {
+        "zh-CN": {
+          "heading": "同一申请样本的两棵决策树",
+          "analysis": "左栏列出申请人的四项特征，右侧两棵树用加粗黑边追踪该样本，终点均圈出红色拒绝叶。不同判定路径指向不同的可更改条件。",
+          "draw": "把单条样本表与两棵二层分类树横向对齐，条件放灰色矩形，结果放红蓝文字椭圆。用实虚线区分是与否，实际走过的分支加粗，并为相应分支标签和终点加下划线。",
+          "revise": "统一两树叶节点的垂直位置，增大条件框中不等号的字重。核对左树经过收入与现有贷款数，右树经过用途与学历，两条高亮路径均止于对应的拒绝叶。"
+        }
+      }
+    },
+    {
+      "id": "7f38e46169f6",
+      "title": "Inflationary Flows: Calibrated Bayesian Inference with Diffusion-Based Models",
+      "authors": "Daniela de Albuquerque and John Pearson",
+      "rank": "Poster",
+      "sha256": "fe9f713ce5db4219e091483d0fd6c5b97e91f856a06bbae36b5c788bf75b6fd7",
+      "sourcePdfSha256": "f99173eefdd48cb1fd1ac082bad41ac04ccef6265182350f8575c5018a245218",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.08843",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/7f38e46169f6.png",
+      "paper": "https://arxiv.org/abs/2407.08843",
+      "conference": "https://neurips.cc/virtual/2024/poster/95772",
+      "pdf": "https://arxiv.org/pdf/2407.08843#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "随机扩散与概率流共享边缘密度",
+          "analysis": "左右两栏各用三幅彩色点云展示随机扩散与概率流演化，中栏以蓝色等密度轮廓显示相应分布。两侧箭头共同指向中央方程，强调边缘密度的一致性。",
+          "draw": "三栏并排展示扩散随机微分方程、福克普朗克方程与概率流常微分方程。两侧沿对角线排列双月点云到近高斯点云的过程，中央对应铺密度图，底部用汇入箭头连接公式。",
+          "revise": "将三栏相同时刻的样本与密度图对齐，统一斜向文字与箭头的间距。保持左侧末态颜色混合、右侧末态颜色仍分区的区别，核对两条公式箭头都朝中央。"
+        }
+      }
+    },
+    {
+      "id": "5cf566525e12",
+      "title": "Twilight: Adaptive Attention Sparsity with Hierarchical Top-$p$  Pruning",
+      "authors": "Chaofan Lin, Jiaming Tang, Shuo Yang, Hanshuo Wang, Tian Tang, Boyu Tian, Ion Stoica, Song Han, Mingyu Gao",
+      "rank": "Spotlight",
+      "sha256": "9a7cbe50720a0029d803cbc8316f1a892fa65a0cc90e419d32c8985a4a6af074",
+      "sourcePdfSha256": "19a1702f0a16751f254017e24daf1413f228054029af2327ae69e142b7afb1ea",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.02770",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/5cf566525e12.png",
+      "paper": "https://arxiv.org/abs/2502.02770",
+      "conference": "https://neurips.cc/virtual/2025/poster/117668",
+      "pdf": "https://arxiv.org/pdf/2502.02770#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Focused Attention Diffuse Attention",
+      "content": {
+        "zh-CN": {
+          "heading": "集中与分散注意力的选取跨度",
+          "analysis": "左侧紫绿矩阵近似计算注意力，中间红蓝柱列分别呈尖峰和分散分布。上方等宽括号展示固定预算的偏差，下方绿色括号随累计权重所需的柱数变化。",
+          "draw": "先画近似查询与键矩阵的乘积，再并排画按权重递减的两组柱。上方用相同跨度表示固定数量选择并标累计量，下方让括号延伸到达到目标权重的位置，右侧解释两种策略。",
+          "revise": "将上方红色括号对齐两图相同的前三根柱，底部绿色括号分别覆盖两根和四根。给求和式与勾叉留出独立空间，保留两组累计量相对阈值的不等号方向。"
+        }
+      }
+    },
+    {
+      "id": "91d97ed248ef",
+      "title": "Multimodal Dataset Distillation Made Simple by Prototype-Guided Data Synthesis",
+      "authors": "Junhyeok Choi, Sangwoo Mo, Minwoo Chae",
+      "rank": "Poster",
+      "sha256": "75f4388621af098ece1b2e1835a38dc5d4ee3d63c2ba0b62166b414c56330b68",
+      "sourcePdfSha256": "6d4ffa357b689c32d3ad50ee150c1cbb8eec21d043a3159164146fe2b3ff7c4f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.19756",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/91d97ed248ef.png",
+      "paper": "https://arxiv.org/abs/2602.19756",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008585",
+      "pdf": "https://arxiv.org/pdf/2602.19756#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "轨迹匹配与原型合成双路径",
+          "analysis": "虚线将全量数据出发的两条路径分开。灰色上排借助双模型和回传虚线表达轨迹匹配，红色下排展示原型生成图文样本，末端用单卡和叠卡表示架构适用范围。",
+          "draw": "上下对齐两只数据圆柱，上方并画全量和蒸馏样本训练的参数流，下方从特征提取分出图像合成与文本特征路径。右端用模型卡片的数量区分适配范围。",
+          "revise": "让右侧模型依赖标签独占一列，避免盖住合成区与架构区的交界。上排回传线与正向实线拉开间距，下排橙色文本条对齐图像中心。"
+        }
+      }
+    },
+    {
+      "id": "06715fab6f59",
+      "title": "Local vs. Global Interpretability: A Computational Complexity Perspective",
+      "authors": "Shahaf Bassan, Guy Amir, Guy Katz",
+      "rank": "Spotlight",
+      "sha256": "0d084f3bb00fafb7ee56249a1c9ac60e32a645e54d6d455dc7024010da16b288",
+      "sourcePdfSha256": "2b8dde3761d3484f4ff2f600049808b14f584c3ce137ca38bb2be720636303ce",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/06715fab6f59.png",
+      "paper": "https://proceedings.mlr.press/v235/bassan24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/32776",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "is harder",
+      "content": {
+        "zh-CN": {
+          "heading": "局部与全局解释的难度反转",
+          "analysis": "上下两行用蓝灰节点表示局部和全局充分子集，三列依次画神经网络、决策树和线性模型。前两列箭头向下，末列向上，表示计算难度关系反转。",
+          "draw": "把三种模型各复绘两遍，保持同列拓扑一致。局部行以浅蓝标变量，全局行以灰色标选中位置，行间用从较难指向较易的箭头突出线性模型的反向关系。",
+          "revise": "将难度箭头的含义提到公共图例，三根箭头居中并保持末列朝上。弱化密集网络边线，保留树枝截断处的点线和两行各自着色的节点。"
+        }
+      }
+    },
+    {
+      "id": "524fc2fca60b",
+      "title": "Mechanistic Unlearning: Robust Knowledge Unlearning and Editing via Mechanistic Localization",
+      "authors": "Phillip Huang Guo, Aaquib Syed, Abhay Sheshadri, Aidan Ewart, Gintare Karolina Dziugaite",
+      "rank": "Spotlight",
+      "sha256": "2591527df64aa4eda07bf68b797846d8146ef473c383b3a53bd471be9d7bc9b2",
+      "sourcePdfSha256": "bfb41ea8796055b13815dd8f06e15e3a9f2603dc566ba2fdfe25a45df2d97e2b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/524fc2fca60b.png",
+      "paper": "https://proceedings.mlr.press/v267/guo25k.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46254",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Fact extraction Localize",
+      "content": {
+        "zh-CN": {
+          "heading": "事实查找权重编辑前后",
+          "analysis": "左右两图从相同的人名与动词词元向上追踪事实查找和提取。右侧红虚框圈住加入权重扰动的查找模块，事实框与输出由绿变红，黄色提取模块保持一致。",
+          "draw": "镜像排布同一补全任务的常规与编辑路径，底部词元分别进入查找和提取支路。仅在右图查找模块上沿加权重变化条，用醒目虚框定位干预并对照输出词。",
+          "revise": "让两图相同模块处于同一高度，把右图红虚框向外扩，给权重条和上行箭头留缝。保留从动词直达提取模块的独立通路，避免被误纳入编辑区域。"
+        }
+      }
+    },
+    {
+      "id": "68146bf74b4a",
+      "title": "Linking In-context Learning in Transformers to Human Episodic Memory",
+      "authors": "Li Ji-An, Corey Y. Zhou, Marcus K. Benna, Marcelo G. Mattar",
+      "rank": "Poster",
+      "sha256": "ccad03dce2e4fc86291760497bd7bcadb408e2510657df891a24c61cd8310c1c",
+      "sourcePdfSha256": "afcc4bb677100e4807f3254e1b6bad63eaef995b6b12803db4a71681237eed6b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.14992",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/68146bf74b4a.png",
+      "paper": "https://arxiv.org/abs/2405.14992",
+      "conference": "https://neurips.cc/virtual/2024/poster/96248",
+      "pdf": "https://arxiv.org/pdf/2405.14992#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "token Light Water",
+      "content": {
+        "zh-CN": {
+          "heading": "重复词预测与人类回忆对读",
+          "analysis": "左侧上排将彩色词卡沿时间铺开，下排把同组词卡分成学习与回忆两段。右侧依次展示注意力头接入残差流的方式，以及词与语境之间的往返映射。",
+          "draw": "让模型和人类看到配色一致的词序列，模型沿水平时间轴预测下一词，人类用斜排词卡展示学习和回忆。右半配一幅局部网络与一幅词语境双向关联图。",
+          "revise": "把两个提问气泡分别靠近模型和人物，避免与右方架构相撞。加深浅灰参照路径但保留蓝色主路径优势，分开词与语境之间两个弧形箭头的上下标。"
+        }
+      }
+    },
+    {
+      "id": "da5225491b45",
+      "title": "Uni-LoRA: One Vector is All You Need",
+      "authors": "Kaiyang Li, Shaobo Han, Qing Su, Wei Li, Zhipeng Cai, Shihao Ji",
+      "rank": "Spotlight",
+      "sha256": "f8aac867dc2958fb9c0acaf6ecf7e799a1d84e2e9a80053ef962496e32007863",
+      "sourcePdfSha256": "be97d9021b49512ec3c77703a3cc6146e07f823f8bbf08d8f6758ebfe7a9f825",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.00799",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/da5225491b45.png",
+      "paper": "https://arxiv.org/abs/2506.00799",
+      "conference": "https://neurips.cc/virtual/2025/poster/116600",
+      "pdf": "https://arxiv.org/pdf/2506.00799#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "LoRA Uni-LoRA VeRA Uni-LoRA",
+      "content": {
+        "zh-CN": {
+          "heading": "五种低秩适配的投影矩阵",
+          "analysis": "五个面板把重构矩阵、长向量、投影矩阵与可学向量排成同一等式。蓝橙分别编码固定和可训练成分，稀疏点、分块对角与满铺色块显出参数组织差别。",
+          "draw": "用两个适配模块演示统一参数化，将五种低秩方法排成上下两行，画清各自投影矩阵的占位模式和向量长度。右上放颜色、形状和重排符号图例，底部列参数量。",
+          "revise": "加深矩阵蓝色分区虚线，细化橙色选块边框，避免与可训练填色混淆。底部三个参数量改用等宽标签列或按比例重绘，防止色条长度误导量级判断。"
+        }
+      }
+    }
+  ]
+}

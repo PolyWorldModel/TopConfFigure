@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 19,
+  "pages": 32,
+  "next": "data/agent/comparison/20.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "fe7d4efcc7db",
+      "title": "UniMatch: Universal Matching from Atom to Task for Few-Shot Drug Discovery",
+      "authors": "Ruifeng Li, Mingqian Li, Wei Liu, Yuhua Zhou, Xiangxin Zhou, Yuan Yao, Qiang Zhang, Hongyang Chen",
+      "rank": "Spotlight",
+      "sha256": "a3b8e09c0149a671f1887a90edd321909b6140e02ca2518e42e3f84f646894a8",
+      "sourcePdfSha256": "05ba24606c27762fbcde502f4c4f6a317580e154216191f6091fd2a35db044a7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.12453",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/fe7d4efcc7db.png",
+      "paper": "https://arxiv.org/abs/2502.12453",
+      "conference": "https://iclr.cc/virtual/2025/poster/27929",
+      "pdf": "https://arxiv.org/pdf/2502.12453#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Atom Acidity Ethanol",
+      "content": {
+        "zh-CN": {
+          "heading": "从单个原子到整体分子的红圈标注",
+          "analysis": "三张圆角卡都将两种物质并列，浅蓝栏写名称，红虚椭圆的覆盖范围从单个原子扩展到局部结构及整个分子，底下对照酸性、疏水性和沸点标签。",
+          "draw": "画三张等高比较卡，每张分为名称、化学结构、二元性质标签和解释四层。依次圈出氟与氮、碳链端点与羟基、水和二氧化碳的整体结构。",
+          "revise": "降低红色椭圆填充的不透明度，保证元素下标、折线端点与双键清晰。首卡名称允许两行居中，给底部解释留白，保留每对物质左右两端的标签。"
+        }
+      }
+    },
+    {
+      "id": "4adfc1d81f8d",
+      "title": "Exploiting Code Symmetries for Learning Program Semantics",
+      "authors": "Kexin Pei, Weichen Li, Qirui Jin, Shuyang Liu, Scott Geng, Lorenzo Cavallaro, Junfeng Yang, Suman Jana",
+      "rank": "Spotlight",
+      "sha256": "6202e66853fce1cf50fee5d9dbdcfbe79a9e170c4288726a28c7cfd9782fae0d",
+      "sourcePdfSha256": "6d61af897c4039ed3b7e149beab600502454b427d98b4ae1125db9241a36e0b0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/4adfc1d81f8d.png",
+      "paper": "https://proceedings.mlr.press/v235/pei24b.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34168",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "models colors Violation",
+      "content": {
+        "zh-CN": {
+          "heading": "语句换序前后的函数名预测",
+          "analysis": "成对代码块以红字追踪交换位置的语句，方块颜色表示编码。左图换序后的表示仍经预测箭头汇为同名，右图表示变化使两个函数名分开并标出正误。",
+          "draw": "左右各画一对语义不变的语句换序示例，虚箭头表示置换，向下排列彩色编码与函数名。左组共享预测终点，右组独立预测并用钩叉标明结果。",
+          "revise": "将左组四条弯曲映射线分层排开，拉开相邻箭头与下标的间距。红色语句和对应编码需同步换位，保留右组表示变换与语句置换不等的标记。"
+        }
+      }
+    },
+    {
+      "id": "e056463e1e68",
+      "title": "Extending Test-Time Augmentation with Metamorphic Relations for Combinatorial Problems",
+      "authors": "Siwei Wei, Xudong Zhang, Zhiyang Zhou, Yan Cai",
+      "rank": "Spotlight",
+      "sha256": "8a010519e8dc01415d2d455d3429db1017d62d9f5bd1b335fbee158f6f865628",
+      "sourcePdfSha256": "a5727dfd0d35aef5734d16ca027f13524d92391eaacf92adfb3bf097b1d9735b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/e056463e1e68.png",
+      "paper": "https://proceedings.mlr.press/v235/wei24i.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34125",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "prediction instance base model",
+      "content": {
+        "zh-CN": {
+          "heading": "单次预测与测试时增强求均值",
+          "analysis": "左侧短链从单个输入经蓝色网络直接得到预测，右侧把保标签变换后的实例和各自预测分别竖放在虚框中，再通过均值算子收束成单条输出。",
+          "draw": "一短一长画两条横向推理链，复用同一网络图标和蓝紫预测条。增强侧在模型前后各插一列带省略号的样本或输出，用均值公式连接最终预测。",
+          "revise": "拓宽保标签变换箭头下的文字区，让说明与实例虚框脱开。调整两列虚框内各项高度，使首项、次项和末项一一对应，平均框外只留一条预测色带。"
+        }
+      }
+    },
+    {
+      "id": "f3c6f12e0a07",
+      "title": "Independence Tests for Language Models",
+      "authors": "Sally Zhu, Ahmed M Ahmed, Rohith Kuditipudi, Percy Liang",
+      "rank": "Spotlight",
+      "sha256": "9191df45c6a1407f6d981f19fdc89250653fd89bb51c33fb4e0a4cd18b3c3540",
+      "sourcePdfSha256": "f6f80de5a73c53b6e27248563aea61e86b390cdbb52c21daf3f9bc71c518906a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/f3c6f12e0a07.png",
+      "paper": "https://proceedings.mlr.press/v267/zhu25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44127",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四对语言模型的层间对应关系",
+          "analysis": "黑色竖线把左侧独立模型对与右侧三组非独立模型对隔开。不同高度的彩色层栈配上水平或斜向连线，展示等深逐层对应、抽取部分层及跨层连接。",
+          "draw": "为每对模型画两列有白色层槽的彩色外框，上标版本与图标。独立例留空隙，其余按实际层对画直线，底部用绿字与红字分别标示两类独立性判断。",
+          "revise": "让所有层槽采用一致行高，保留不同模型的层数。把连线端点吸附到相应白槽侧边中点，核对最右组跳过的层仍为空，独立示例两栈之间不添线。"
+        }
+      }
+    },
+    {
+      "id": "036b8ddd8ab2",
+      "title": "FIARSE: Model-Heterogeneous Federated Learning via Importance-Aware Submodel Extraction",
+      "authors": "Feijie Wu, Xingchen Wang, Yaqing Wang, Tianci Liu, Lu Su, Jing Gao",
+      "rank": "Poster",
+      "sha256": "b833d10e451fb4624d9576afd67110f1758dc98626dec52c8aae12a0a5b24364",
+      "sourcePdfSha256": "b036e3144ad16ee26246f016c513212f78cb4711675d3908d63cfa5b691adbe6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.19389",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/036b8ddd8ab2.png",
+      "paper": "https://arxiv.org/abs/2407.19389",
+      "conference": "https://neurips.cc/virtual/2024/poster/94490",
+      "pdf": "https://arxiv.org/pdf/2407.19389#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Global Model",
+      "content": {
+        "zh-CN": {
+          "heading": "连续两轮联邦子模型的连接取舍",
+          "analysis": "粉橙底的全局网络后接三对黄色小图，每对对照相邻两轮。蓝实线和点线区分保留与排除参数，节点变浅表示未选中，最右一组把重要连接画得更粗。",
+          "draw": "以同一层间拓扑绘制七张微型网络，首张完整显示，后六张按静态、动态和重要性感知方式两两成组。固定节点坐标，通过虚实、透明度与线宽表达变化。",
+          "revise": "将所有连线置于绿色节点下层，限制最粗蓝线宽度，避免交叉处淹没点线。对齐每对网络的轮次标签，检查静态组两轮保留相同连接。"
+        }
+      }
+    },
+    {
+      "id": "ebdfda8c7ce9",
+      "title": "InfoSAM: Fine-Tuning the Segment Anything Model from An Information-Theoretic Perspective",
+      "authors": "Yuanhong Zhang, Muyao Yuan, Weizhan Zhang, Tieliang Gong, Wen Wen, Jiangyong Ying, Weijie Shi",
+      "rank": "Spotlight",
+      "sha256": "cb4868c29712c16e99379c85413f1138e5bf91deb939977ae11a475960e562f0",
+      "sourcePdfSha256": "d3c926a1342cc2c8585e6931cac3c11c9c65cf223e84e4f53580b1a6ba19f0be",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/ebdfda8c7ce9.png",
+      "paper": "https://proceedings.mlr.press/v267/zhang25ct.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45048",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Distillation Paired Feature Relation",
+      "content": {
+        "zh-CN": {
+          "heading": "分割模型的特征配对与关系蒸馏",
+          "analysis": "左上展示编码器与解码器各自微调，左下绿色双向虚线连接师生对应模块。右栏在两层网络之间加入粉色关系框，用粉色点线追踪跨模块信息的传递方向。",
+          "draw": "做成左侧两小格、右侧一大格的对照图。蓝色深浅区分教师和学生，黑箭头表示分割主流程。右栏上下对齐两个关系节点，另用火焰标出可训练位置。",
+          "revise": "将右栏关系框与上下模块拉开，错开黑色取入线和粉色回传线。统一两处微调虚框的宽度，让绿色双向特征配对和粉色单向信息流在图例中分清。"
+        }
+      }
+    },
+    {
+      "id": "ce9d6e16a594",
+      "title": "Multi-task Learning with 3D-Aware Regularization",
+      "authors": "Wei-Hong Li, Steven McDonagh, Ales Leonardis, Hakan Bilen",
+      "rank": "Poster",
+      "sha256": "de95997ed45a2c1af5c5145706ac7a56d7f6f04bcc20128d9f69eb7d89cff533",
+      "sourcePdfSha256": "6077711869e55124484b39bdbf6f6e7bb7d54580559a0ba9ef0a2e970eb5242b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.00986",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/ce9d6e16a594.png",
+      "paper": "https://arxiv.org/abs/2310.00986",
+      "conference": "https://iclr.cc/virtual/2024/poster/18541",
+      "pdf": "https://arxiv.org/pdf/2310.00986#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "feature Encoder shared across tasks and",
+      "content": {
+        "zh-CN": {
+          "heading": "三维正则支路与多任务网络对照",
+          "analysis": "虚线隔开普通多任务网络、逐场景辐射场和组合结构。右栏复用左栏绿色共享编码器，另由特征线接入粉色框中的三维表示与多任务预测支路。",
+          "draw": "以向上流动的网络比较三种方案，场景卡片置底、任务头置顶。中间分别画带视点的三维虚线盒，右侧将同类盒子嵌入共享特征旁的正则化分支。",
+          "revise": "拉开中栏三维表示文字与立方体边缘，统一两侧共享编码器和任务头的色标。把右栏通往粉框的折线下移少许，使其与主干分叉点清晰可辨。"
+        }
+      }
+    },
+    {
+      "id": "34167cab4b2a",
+      "title": "Bulk-Calibrated Credal Ambiguity Sets: Fast, Tractable Decision Making under Out-of-Sample Contamination",
+      "authors": "Mengqi Chen, Thomas Berrett, Theodoros Damoulas, Michele Caprio",
+      "rank": "Spotlight",
+      "sha256": "ff8793f233afcf07640a2e5d3b575cd416321c20e2c798242b47683a021b0d17",
+      "sourcePdfSha256": "5a5f52904a002fe8b23cad3cacbf5709fa2858e23771b1ee308ef3c5eb3539cb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/34167cab4b2a.png",
+      "paper": "https://proceedings.mlr.press/v306/chen26e.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64154",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "contamination set Common target Ambiguity set A",
+      "content": {
+        "zh-CN": {
+          "heading": "两类不确定集合汇向共同目标",
+          "analysis": "白底黑字的四角分别排出两类集合和两种决策表达，上下双向箭头说明各自的等价关系，四条弯箭头把读者引到居中的共同目标公式。",
+          "draw": "以共同目标为中心排布公式，上排对照污染集合与歧义球，下排对照上期望与最坏风险。横向用双线双向箭头表示等价，两侧用弧线向中心汇聚。",
+          "revise": "让上下两支等价箭头共用中轴，外侧弧形箭头止于中央公式的留白处。增大下排公式底边距，特别保留上期望的横线与上确界的集合下标。"
+        }
+      }
+    }
+  ]
+}

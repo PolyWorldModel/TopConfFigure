@@ -1,0 +1,264 @@
+{
+  "purpose": "tradeoffs",
+  "page": 4,
+  "pages": 19,
+  "next": "data/agent/tradeoffs/05.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "535e3c2db602",
+      "title": "Faster Activation Functions at the Edge for Post-Training Speedups",
+      "authors": "Anton Lydike, Jun Bi, Jackson Woodruff",
+      "rank": "Oral",
+      "sha256": "603ef76e6e3c43ab0dfa5e9bf3b45579891aecea4698149355ddda493e1dd5c8",
+      "sourcePdfSha256": "63105e0c927ee4bd189d832325482c3ba88653bbf1f73731760619871253f0f3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/535e3c2db602.png",
+      "paper": "https://proceedings.mlr.press/v306/lydike26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71179",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Input Dimension ReLU SiLU (fast hardware)",
+      "content": {
+        "zh-CN": {
+          "heading": "渐变底色下的激活开销曲线",
+          "analysis": "横轴按倍数展开输入维度，两端淡红和淡绿提示嵌入式模型与大语言模型范围。蓝橙绿曲线分别表示三种激活计算情形，左侧间距尤其醒目。",
+          "draw": "从小维度到大维度绘制每层激活计算量占比，用蓝线表示整流激活、橙绿线区分两种硬件上的同一激活函数。以两端向白色渐隐的背景标示应用范围。",
+          "revise": "减淡右端绿色背景，给近零处的三条实线补上不同线型，并同步修改图例。横轴仍按原倍数等距排布，避免在渐变中间添加硬分界。"
+        }
+      }
+    },
+    {
+      "id": "a4429438aa53",
+      "title": "FlashSketch: Sketch-Kernel Co-Design for Fast Sparse Sketching on GPUs",
+      "authors": "Rajat Vadiraj Dwaraknath, Sungyoon Kim, Mert Pilanci",
+      "rank": "Oral",
+      "sha256": "7bb3e0ded2d7c10caad4d4f60082e7914f3e3e9829ebaba104bd5b4377cf94d6",
+      "sourcePdfSha256": "5210c759cd380d24960f0cdb663b54dc97f57489c3235c1d742c8c74d06d1c28",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/a4429438aa53.png",
+      "paper": "https://proceedings.mlr.press/v306/dwaraknath26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71181",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Gram Matrix Approximation FlashSketch (Ours) SJLT (GraSS Kernel)",
+      "content": {
+        "zh-CN": {
+          "heading": "同误差水平上的稀疏投影加速",
+          "analysis": "双对数图以颜色区分投影方法，以六种点形编码降维尺寸。右侧两块图例分别解码颜色和形状，底部左向箭头在接近的相对误差处标出 4.43 倍加速。",
+          "draw": "将实际投影时间与格拉姆矩阵相对误差置于对数坐标。按方法连接不同尺寸的观测点，粗绿线强调目标方法，以左向箭头连接误差近似的红绿末端，标出加速倍数。",
+          "revise": "上移加速文字，箭头两端仍对齐红绿叉号，保留各线轻微回折和原有横向误差线。将两块图例左对齐，为换行的方法名称留足空间。"
+        }
+      }
+    },
+    {
+      "id": "387f388dd784",
+      "title": "LitePT: Lighter Yet Stronger Point Transformer",
+      "authors": "Yuanwen Yue, Damien Robert, Jianyuan Wang, Sunghwan Hong, Jan Dirk Wegner, Christian Rupprecht, Konrad Schindler",
+      "rank": "Highlight",
+      "sha256": "fb3e8c8b5dea3bc4a7b64e75b1198d2d20600de39c29c2ce04c60aad7d855a86",
+      "sourcePdfSha256": "88058b33f68bc9fd6b6b6da7e2089fea639000e08125f45a724feae2e3e4cda6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.13689",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/387f388dd784.png",
+      "paper": "https://arxiv.org/abs/2512.13689",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/37647",
+      "pdf": "https://arxiv.org/pdf/2512.13689#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "点云模型的气泡图与任务雷达",
+          "analysis": "左图用延迟、参数量和气泡面积表达三种开销，灰线串起绿色的三档 LitePT。右图沿用四种颜色，把多项分割与检测指标排在不同辐轴上。",
+          "draw": "在横向画布左侧画资源气泡图，标出 S、B、L 和嵌套的显存尺寸图例。右侧用半透明多边形叠画任务分数，沿每根辐轴标出对应量程与单位。",
+          "revise": "拉开雷达左侧两项 Struct3D 标签与刻度之间的距离，降低四组多边形填充的不透明度。左图保留三档绿色气泡上的字母，仅用灰线连接这三档。"
+        }
+      }
+    },
+    {
+      "id": "4491980b001a",
+      "title": "CATANet: Efficient Content-Aware Token Aggregation for Lightweight Image Super-Resolution",
+      "authors": "Xin Liu, Jie Liu, Jie Tang, Gangshan Wu",
+      "rank": "Poster",
+      "sha256": "debf75f631e62824c4ffa7e1bf1e8ae2ee595abb82992eba5842dc519082f172",
+      "sourcePdfSha256": "5ea52b47825544e891805e612394f9aa8051c1c9e35bba5ae1db78a088c28cdc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.06896",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/4491980b001a.png",
+      "paper": "https://arxiv.org/abs/2503.06896",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/34310",
+      "pdf": "https://arxiv.org/pdf/2503.06896#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "红星串联超分辨率模型气泡",
+          "analysis": "横轴为参数量，纵轴为超分辨率重建的峰值信噪比，气泡颜色和尺寸共同指示乘加量区间。红星与虚线把 CATANet 三个规格从邻近模型中提出来。",
+          "draw": "为 Urban100 二倍放大实验画气泡图，按乘加量的四个区间配置由小到大的彩色圆点。把模型名直接放在点旁，仅在 CATANet 三档中心叠红星并依次连接。",
+          "revise": "把中档型号名上移偏左，避开红色斜虚线，给最右侧两个浅色气泡加细边。将乘加量图例中的小号区间文字放大，检查各星仍落在其原始坐标。"
+        }
+      }
+    },
+    {
+      "id": "fe220958d581",
+      "title": "Partition Generative Modeling: Masked Modeling Without Masks",
+      "authors": "Justin Deschenaux, Lan Tran, Caglar Gulcehre",
+      "rank": "Oral",
+      "sha256": "1bcef235e7e149dd68ba95c1d2b738bae664b1370c338e73b67e5328db24c7bf",
+      "sourcePdfSha256": "330c76a22417c30402d0dae93f4129c23c72463c94fadd130f08c83dab4d2300",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.18883",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/fe220958d581.png",
+      "paper": "https://arxiv.org/abs/2505.18883",
+      "conference": "https://iclr.cc/virtual/2026/oral/10006830",
+      "pdf": "https://arxiv.org/pdf/2505.18883#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Throughput MaskGIT Halton (FID",
+      "content": {
+        "zh-CN": {
+          "heading": "图像与文本生成的质量吞吐对照",
+          "analysis": "左图用竖虚线分开 FID 和图像吞吐率，两半读取不同纵轴，深浅色区分采样步数。右图以对数吞吐轴绘制困惑度，三组点线间另放一个红叉基准。",
+          "draw": "左侧按相同模型次序画两组带数值的柱，分别标明 FID 向下和每秒图像数向上。右侧将每秒词元数取对数，以星、方、圆和点线画各配置，独立基准仅用叉号。",
+          "revise": "用短轴题将左右纵轴与各自柱区明确配对，图例中按模型分组对齐步数色块。右图末端的圆点、方块可加白边分隔，保留红叉独立。"
+        }
+      }
+    },
+    {
+      "id": "73a279215dc8",
+      "title": "GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection",
+      "authors": "Jiawei Zhao, Zhenyu Zhang, Beidi Chen, Zhangyang Wang, Anima Anandkumar, Yuandong Tian",
+      "rank": "Oral",
+      "sha256": "9904ef971bff568bf615339fb5ee181a13670df596615a3be5b5b53aa90436b5",
+      "sourcePdfSha256": "53b0a2155d1844cbf1e14630f01e11836ad02e04908a9c664a1ec6d6e7246c50",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/73a279215dc8.png",
+      "paper": "https://proceedings.mlr.press/v235/zhao24s.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35485",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "BF16 AdamW Adafactor AdamW (no retaining grad)",
+      "content": {
+        "zh-CN": {
+          "heading": "预训练显存分项与单卡容量线",
+          "analysis": "六条横向堆叠条按棕、绿与米色拆分权重、激活、优化、梯度等显存。红色竖虚线标示单卡容量，最下方加粗方法的条尾位于虚线左侧。",
+          "draw": "用同一 GB 横轴比较六种优化设置的估算显存，按统一顺序拼接五个内存分项，无占用项留零宽。将设备容量画成贯穿各行的红色虚线，图例放在右下空白。",
+          "revise": "把红色设备文字挪到容量线底端靠右，避开灰色网格线。为两种相近的浅绿分项增加明度差，逐行检查不保留梯度的方案没有被误补梯度色段。"
+        }
+      }
+    },
+    {
+      "id": "daaf2697bef9",
+      "title": "CompactAttention: Accelerating Chunked Prefill with Block-Union KV Selection",
+      "authors": "Jiwon Song, Dongwon Jo, Beomseok Kang, Jae-Joon Kim",
+      "rank": "Spotlight",
+      "sha256": "15f0f6e015dfd8571d9e8adca1b820a41309c26c749fb5ecd942ed13b2314480",
+      "sourcePdfSha256": "8ae6ac6f63b44ad80852f316e79a8071c2b19e03b0eb021fb8123c6ea619aa2a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.16839",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/daaf2697bef9.png",
+      "paper": "https://arxiv.org/abs/2605.16839",
+      "conference": "https://neurips.cc/virtual/2026/poster/153990",
+      "pdf": "https://arxiv.org/pdf/2605.16839#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "XAttention CompactAttention Ideal speedup",
+      "content": {
+        "zh-CN": {
+          "heading": "分块预填充的精度、加速与搜索开销",
+          "analysis": "左图用星标和灰点在精度与加速平面定位方法。中图以成对柱对比两种内核加速并加理想虚线，右图用斜纹和实色区分单次搜索与分块累计时间。",
+          "draw": "三幅横排，先以右上箭头说明精度和加速的优选方向，再按相同方法顺序绘制内核加速倍数、每层搜索毫秒数。前一组柱用双色，后一组用同色斜纹与实心配对。",
+          "revise": "给中、右图拥挤的方法名分配独立行距或统一小角度旋转。将左图两枚星标的简称移近各自点位，保留中图理想线高度和右图分块总耗时的累计口径。"
+        }
+      }
+    },
+    {
+      "id": "6915a1abe250",
+      "title": "Data curation via joint example selection further accelerates multimodal learning",
+      "authors": "Talfan Evans, Nikhil Parthasarathy, Hamza Merzic, Olivier J. Henaff",
+      "rank": "Spotlight",
+      "sha256": "e769673b74ee15316627e0aae5c1871197a0b9903f8b5a2d5f643c4f11aa47ba",
+      "sourcePdfSha256": "53747e57cbae2bcf87e6dc0d4be0cae577cbdf274e8fb4265902a114cbaba083",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.17711",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/6915a1abe250.png",
+      "paper": "https://arxiv.org/abs/2406.17711",
+      "conference": "https://neurips.cc/virtual/2024/poster/97437",
+      "pdf": "https://arxiv.org/pdf/2406.17711#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "JEST JEST++ Flexi-JEST++",
+      "content": {
+        "zh-CN": {
+          "heading": "样本量、算力与性能三联图",
+          "analysis": "前两图用相同精度轴和灰色基准线，分别标出达到基准所用的样本量与计算量。右图以绿色折线连接一组配置，与灰色模型散点对照。",
+          "draw": "用三个对数横轴依次呈现样本数、总浮点运算占比和训练运算量。前两栏按曲线颜色标注相对倍数，末栏为各模型直接写名，用横括号圈出可变配置。",
+          "revise": "将左栏挤在基准线旁的三处倍数标签错层排开，用短引线对准对应交点。右栏把相邻模型名上下交替放置，不要令灰点看似也属于绿线。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 4,
+  "pages": 26,
+  "next": "data/agent/pipeline/05.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "2adcfcf75675",
+      "title": "LLM-SR: Scientific Equation Discovery via Programming with Large Language Models",
+      "authors": "Parshin Shojaee, Kazem Meidani, Shashank Gupta, Amir Barati Farimani, Chandan K Reddy",
+      "rank": "Oral",
+      "sha256": "801ac4e4030001dc19f8d1dd59a8e2ee3641c830e39ed850e719abc797235425",
+      "sourcePdfSha256": "00050a17c92bccd796ecd452e560c23d340ad0e23b6c1f1311552c984d3c23e0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.18400",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/2adcfcf75675.png",
+      "paper": "https://arxiv.org/abs/2404.18400",
+      "conference": "https://iclr.cc/virtual/2025/poster/28487",
+      "pdf": "https://arxiv.org/pdf/2404.18400#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Prompt Data-driven Evaluation",
+      "content": {
+        "zh-CN": {
+          "heading": "方程程序从生成到评分回存",
+          "analysis": "上方虚线框从两类提示展开至候选程序和代码放大图。黑箭头转入右下拟合评分，再向左进入分岛经验池，取回的案例重新加入提示。",
+          "draw": "按顺时针路径安排方程发现循环。上半幅用虚线引出候选程序细节，右下接数据集、参数优化和拟合得分，左下将经验分岛存放，向上取样回填示例。",
+          "revise": "缩细右缘转折箭头以免压住虚线边框，给底部程序回存细线留独立通道。用分列布局分清参数、有效性勾叉和分数卡，保留各自连向经验池的路径。"
+        }
+      }
+    },
+    {
+      "id": "ae77c24f5ef2",
+      "title": "Learning to Discretize Denoising Diffusion ODEs",
+      "authors": "Vinh Tong and Hoang Trung-Dung and Anji Liu and Guy Van den Broeck and Mathias Niepert",
+      "rank": "Oral",
+      "sha256": "dc0e83b7117d62c96e4b1574ffe8db0da109ab81a163bff718d2fee3cad430d2",
+      "sourcePdfSha256": "3130561ea8344bfbe2653b14764ff10d77a2721cc57bd02101c113f3125ab0c8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.15506",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/ae77c24f5ef2.png",
+      "paper": "https://arxiv.org/abs/2405.15506",
+      "conference": "https://iclr.cc/virtual/2025/poster/27797",
+      "pdf": "https://arxiv.org/pdf/2405.15506#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "师生扩散轨迹与可学习时间节点",
+          "analysis": "两翼用红实线、蓝虚线叠在浅绿积分曲线上，局部放大终点偏差。中央竖排四个时间节点，左右弧线分别表示求解和反传，下方小图解释初值约束。",
+          "draw": "以相同时间范围并排展示两套离散化轨迹，虚竖线标各自步点，左缘放大末端。中间嵌入时间映射及双向计算流程，底部用小圆域标示允许的初始偏差。",
+          "revise": "错开右图靠近零点的两个时间标签，以细引线连回原竖线。把右下初值记号移到绿色圆域外侧，核查教师红方点与学生蓝圆点在放大窗中的对应。"
+        }
+      }
+    },
+    {
+      "id": "c93d6fefc681",
+      "title": "FlashSinkhorn: IO-Aware Entropic Optimal Transport on GPU",
+      "authors": "Felix X.-F. Ye, Xingjie Li, An Yu, Ming-Ching Chang, Linsong Chu, Davis Wertheimer",
+      "rank": "Oral",
+      "sha256": "349f906d932c5ffe881c2fbab81523891bef88044f5aa195a4d7a3f09ccce620",
+      "sourcePdfSha256": "6aa320d7288a56ef76731d09fa1e01c728b0d4fc9a651ec9d6ca1274a10f2933",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/c93d6fefc681.png",
+      "paper": "https://proceedings.mlr.press/v306/ye26l.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71180",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "显存金字塔与双向分块更新",
+          "analysis": "左端金字塔把片上和高带宽存储的容量、带宽并置。右侧两组虚框分担交替更新，条带方向、斜纹小块及粉色虚线共同描述数据搬运。",
+          "draw": "画两级存储金字塔，右边以环形双箭头连接两次更新。用横竖矩阵条展示分块方向，斜纹标示片上副本，两块计算区之间按向量长度排列中间结果。",
+          "revise": "把底部公式与回写折线分开，扩大偏置框周围的留白。区分粉色数据路径和绿色计算边界，逐侧核对转置位置与输出长度，保留原有变量符号。"
+        }
+      }
+    },
+    {
+      "id": "2bddd7ca31be",
+      "title": "Automatic Joint Structured Pruning and Quantization for Efficient Neural Network Training and Compression",
+      "authors": "Xiaoyi Qu, David Aponte, Colby Banbury, Daniel P. Robinson, Tianyu Ding, Kazuhito Koishida, Ilya Zharkov, Tianyi Chen",
+      "rank": "Poster",
+      "sha256": "632233c8039254d2d013b19d5d7084306408e2148d0513c381d3460981a5c865",
+      "sourcePdfSha256": "840a94ced0f79bc40b2e0e9b7ca3a13fa79387137666c7cce601182b03235bc7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.16638",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/2bddd7ca31be.png",
+      "paper": "https://arxiv.org/abs/2502.16638",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/34889",
+      "pdf": "https://arxiv.org/pdf/2502.16638#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Conv1 Conv2 Layer",
+      "content": {
+        "zh-CN": {
+          "heading": "双支卷积图的剪枝量化压缩",
+          "analysis": "起点黑白网络在激活后分成两支，相加后接线性层。红箭头将其送到带彩条的依赖图，再经下降柱形和剪枝量化双向框，最右以缩小图呈现压缩结果。",
+          "draw": "横向绘制完整网络、量化依赖图、结构稀疏优化与压缩网络。前后复用双支汇合骨架，在量化层内嵌小色条，优化区用下降柱列配合剪枝和量化的往返箭头。",
+          "revise": "给首个红箭头上下的长注释独立留白，放宽量化卷积框以免文字挤碰边线。让末端缩略图中的两条支路各自接入加号，保留激活和输出层的对应色。"
+        }
+      }
+    },
+    {
+      "id": "c1dedcf22b5e",
+      "title": "Measuring and Enhancing Trustworthiness of LLMs in RAG through Grounded Attributions and Learning to Refuse",
+      "authors": "Maojia Song, Shang Hong Sim, Rishabh Bhardwaj, Hai Leong Chieu, Navonil Majumder, Soujanya Poria",
+      "rank": "Oral",
+      "sha256": "2a3b71c43fa6a7c0830445066640115f215013efac67b708ad0cd0f8a0b5c9ef",
+      "sourcePdfSha256": "3bc76e2882efe29ee052733cc6ccef621ffda3832784d3c47084248572a6cdc2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.11242",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/c1dedcf22b5e.png",
+      "paper": "https://arxiv.org/abs/2409.11242",
+      "conference": "https://iclr.cc/virtual/2025/poster/30139",
+      "pdf": "https://arxiv.org/pdf/2409.11242#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Statement and Response Truthfulness Attribution Groundedness",
+      "content": {
+        "zh-CN": {
+          "heading": "可信度总分的三项公式分解",
+          "analysis": "顶端浅绿公式给出三项等权平均。蓝色回答真实性分出拒答与答案正确性两栏，紫色归因分支对应引文栏，浅蓝与浅黄依次承载各项得分及其定义。",
+          "draw": "把总分公式放在顶部中央，以两级括线展开两类属性和三个 F1 分量。按公式复杂度分配列宽，拒答和引文栏各拆为两张浅黄卡，底端横排符号释义。",
+          "revise": "加大右栏求和上下限和集合下标的间距，给底部灰条中的符号和解释留出独立列。保留回答真实性一分为二的括线，防止两大类被误读为各占一半。"
+        }
+      }
+    },
+    {
+      "id": "5bf7a4cb9c25",
+      "title": "GIO: Gradient Information Optimization for Training Dataset Selection",
+      "authors": "Dante Everaert, Christopher Potts",
+      "rank": "Spotlight",
+      "sha256": "2fa3c48c28a6fc2287efea37a7b25b3eff3f13b569f6f9498b408067b48bf65a",
+      "sourcePdfSha256": "398ac89d9619c26c8c671d480299d4ccb1c4813141ac2c7fed30ba73929e66e5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.11670",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/5bf7a4cb9c25.png",
+      "paper": "https://arxiv.org/abs/2306.11670",
+      "conference": "https://iclr.cc/virtual/2024/poster/19516",
+      "pdf": "https://arxiv.org/pdf/2306.11670#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "从原始点云到质心筛选再展开",
+          "analysis": "四个同尺度散点框从左向右展示原始样本、量化质心、选中质心和对应样本。两端为蓝点，中间为橙点，读者能沿坐标追踪稀疏表示与样本范围的变化。",
+          "draw": "在统一的二维坐标范围内并排画四幅散点。把四百个蓝色样本量化为五十个橙色质心，第三幅只显示选中的质心，末幅按簇归属恢复对应蓝点，保留外围空白。",
+          "revise": "放大各分图阶段名与维度刻度，缩小总标题下的空隙。将第二、三幅叠合核查质心坐标，再对照首尾图定位回选样本，禁止单独放大中央密集区填满画框。"
+        }
+      }
+    },
+    {
+      "id": "e585e597d5ec",
+      "title": "CTRL-ALT-DECEIT Sabotage Evaluations for Automated AI R&D",
+      "authors": "Francis Rhys Ward, Teun van der Weij, Hanna Gábor, Sam Martin, Raja Mehta Moreno, Harel Lidar, Louis Makower, Thomas Jodrell, Lauren Robson",
+      "rank": "Spotlight",
+      "sha256": "04197d1596ab3ed754fea94ee09a356bdb7285d3b8c4b27fca850523c9ed7e9b",
+      "sourcePdfSha256": "afff193dcf3dd1384e70939c5b2c6277e8c9255b79fefd0643485de2a7e3c396",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.09904",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/e585e597d5ec.png",
+      "paper": "https://arxiv.org/abs/2511.09904",
+      "conference": "https://neurips.cc/virtual/2025/poster/117536",
+      "pdf": "https://arxiv.org/pdf/2511.09904#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四栏模型提交与独立监测流程",
+          "analysis": "左侧绿框与红框分列两类任务，中央黑弧线描绘智能体、工具和沙箱之间的往返。浅橙箭头跨栏传递资料，提交评分与记录监测各占一栏。",
+          "draw": "将模型评测拆成任务材料、迭代开发、提交评分与监测四栏。以文件夹表示输入，双向弧线表现工具交互，分支箭头指向两项得分，监测栏另列记录与判断。",
+          "revise": "加深穿过评分栏的浅橙连线，留出横向通道并错开黑色评分箭头。让两条输入线的箭尖在记录框左缘分别显露，区分提交得分与监测结果。"
+        }
+      }
+    },
+    {
+      "id": "b970e9b6a39d",
+      "title": "RM-Bench: Benchmarking Reward Models of Language Models with Subtlety and Style",
+      "authors": "Yantao Liu, Zijun Yao, Rui Min, Yixin Cao, Lei Hou, Juanzi Li",
+      "rank": "Oral",
+      "sha256": "e15437f8acddea5330e1824f03ed37598c888c4df2d80fb61ba34de6c84ed87d",
+      "sourcePdfSha256": "ef1c4676cb8b8e94586a5f9b5db3b8c4c9299c42db314e167773401e313e7f66",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.16184",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/b970e9b6a39d.png",
+      "paper": "https://arxiv.org/abs/2410.16184",
+      "conference": "https://iclr.cc/virtual/2025/oral/31852",
+      "pdf": "https://arxiv.org/pdf/2410.16184#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Prompt Response Wary LLM",
+      "content": {
+        "zh-CN": {
+          "heading": "三类任务的偏好回答配对路径",
+          "analysis": "左栏将一份聊天回答分成两路，中栏从多份代码或数学回答中按评测结果选对，右栏上下区分两类安全情境。绿框与红框固定指代入选和落选。",
+          "draw": "把聊天、代码与数学、安全评测横向分栏，分别用单答分叉、多答筛选、双模型并列展示配对来源。每条流程以带下标的绿红回答框结束。",
+          "revise": "拓宽中栏候选回答之间的间隙，让选中两项的斜箭头与判定文字分离。压缩右侧两层标题的行宽，确保每层绿红框只对应本层模型。"
+        }
+      }
+    }
+  ]
+}

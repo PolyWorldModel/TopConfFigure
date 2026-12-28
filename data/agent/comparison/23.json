@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 23,
+  "pages": 32,
+  "next": "data/agent/comparison/24.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "98d1869122be",
+      "title": "Position: LLMs Can’t Plan, But Can Help Planning in LLM-Modulo Frameworks",
+      "authors": "Subbarao Kambhampati, Karthik Valmeekam, Lin Guan, Mudit Verma, Kaya Stechly, Siddhant Bhambri, Lucas Paul Saldyt, Anil B Murthy",
+      "rank": "Spotlight",
+      "sha256": "c6e3bfbc84f79a3f66ddbfa711b68c58c56542d73bb10a068df146e2390c67a6",
+      "sourcePdfSha256": "85194cebd4dcb66301b2b735667f87774a3578671c809abbc5fa7dafd6d842ee",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/98d1869122be.png",
+      "paper": "https://proceedings.mlr.press/v235/kambhampati24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33965",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双系统思维与语言模型的问号",
+          "analysis": "蓝色竖线左边是上下相连的审慎推理与直觉反应系统，底部接环境输入。右边以同色黄色块类比语言模型，网络与任务数据从右汇入，上方问号留出待讨论的角色。",
+          "draw": "采用并排概念草图，在左栏用上下两层不规则色块和双向粗箭头表达慢思考与直觉的联系。右栏将语言模型与直觉层对齐，标出预训练和微调来源，在上层留问号。",
+          "revise": "把左上两条反向箭头旁的小字移出色块轮廓，分开进化图标的弧线。右侧两个数据来源标签顺着各自箭头排版，保留问号与左侧上层的对应位置。"
+        }
+      }
+    },
+    {
+      "id": "e75db2dede06",
+      "title": "Simplifying Transformer Blocks",
+      "authors": "Bobby He and Thomas Hofmann",
+      "rank": "Poster",
+      "sha256": "73c75f094812911e5be8b9dd0e70c87ff9da634f60701d9b942c25c3c1c34b11",
+      "sourcePdfSha256": "d643b857b8a598cdbf6f8db68f8642a0708141e2d760a024445c334a53fbe702",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2311.01906",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/e75db2dede06.png",
+      "paper": "https://arxiv.org/abs/2311.01906",
+      "conference": "https://iclr.cc/virtual/2024/poster/18629",
+      "pdf": "https://arxiv.org/pdf/2311.01906#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Proj Norm Pre-LN",
+      "content": {
+        "zh-CN": {
+          "heading": "串行与两种并行注意力块",
+          "analysis": "左侧高框从下向上串起预归一化注意力和前馈网络。右下展示并行分支，右上简化块仅保留查询、键和重塑注意力，乘法与加法节点揭示不同合流方式。",
+          "draw": "用左一右二的拼版对照三种变换器块。紫色投影、橙色注意力和青色前馈模块在三图复用，虚线框限定多头范围，按各自结构绘制归一化、旁路与合流符号。",
+          "revise": "扩大右上乘法节点周边空隙，使穿越虚框的输入支路清楚可辨。对齐右栏两个前馈栈，逐一比对下图独有的值投影、输出投影和残差连接。"
+        }
+      }
+    },
+    {
+      "id": "fadddeed3ba4",
+      "title": "Deep Compression Autoencoder for Efficient High-Resolution Diffusion Models",
+      "authors": "Junyu Chen, Han Cai, Junsong Chen, Enze Xie, Shang Yang, Haotian Tang, Muyang Li, Yao Lu, Song Han",
+      "rank": "Poster",
+      "sha256": "3b0c9fa118fff0c423bc6f21cf06112b00104596b5f86393f6f5c6a4b65c61b1",
+      "sourcePdfSha256": "eb852d2eba91f034f1ff9d1f9dc85a1941c57be3cf5a9afedeacf86ee2288e48",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.10733",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/fadddeed3ba4.png",
+      "paper": "https://arxiv.org/abs/2410.10733",
+      "conference": "https://iclr.cc/virtual/2025/poster/27858",
+      "pdf": "https://arxiv.org/pdf/2410.10733#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Diffusion Model DC-AE",
+      "content": {
+        "zh-CN": {
+          "heading": "两档空间压缩与潜图尺寸",
+          "analysis": "两路都从等大输入方框通向扩散模型，灰色和红色楔形编码器后跟不同大小的缩略图。宽度标签标出压缩倍率，乌龟与火箭提示速度上的定性差别。",
+          "draw": "将两种潜空间扩散流程横向并置，输入统一标高和宽。左边用灰楔形与八分之一宽度标签，右边用红楔形与六十四分之一标签，末端以轮廓图标提示相对速度。",
+          "revise": "把两条流程的扩散框与潜图中心调到同一水平线，增大右侧小图标签的净空。保留两档原始倍率文字，缩略图只作示意，避免由速度图标引出具体倍数。"
+        }
+      }
+    },
+    {
+      "id": "d80dfedd1e2e",
+      "title": "Revisiting Ensembling in One-Shot Federated Learning",
+      "authors": "Youssef Allouah, Akash Dhasade, Rachid Guerraoui, Nirupam Gupta, Anne-Marie Kermarrec, Rafael Pinot, Rafael Pires, Rishi Sharma",
+      "rank": "Poster",
+      "sha256": "df5c2811df9022b2749dd40a73f5e126b51c0dd5619f218e0328c9ca873d9356",
+      "sourcePdfSha256": "e959c8575c7e305ea7566d630649bb72af1318f49542d3058efa276be54f077a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.07182",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/d80dfedd1e2e.png",
+      "paper": "https://arxiv.org/abs/2411.07182",
+      "conference": "https://neurips.cc/virtual/2024/poster/96422",
+      "pdf": "https://arxiv.org/pdf/2411.07182#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Iterative One-shot Fully-trained model",
+      "content": {
+        "zh-CN": {
+          "heading": "单次上传与聚合器迭代的通信图",
+          "analysis": "两个灰框分别画反复通信和一次上传，橙框再把新方案拆成两个编号阶段。浅深圆点区分训练程度，带加号的小方块标出后半程往返传递的聚合器。",
+          "draw": "将云端和三台客户端固定在相同高度，对照迭代联邦与单轮联邦。用双倍宽橙框容纳两阶段方案，前半画深色模型单向上传，后半画聚合器双向通信，下方统一释义。",
+          "revise": "统一各栏云朵和客户端大小，把阶段数字移到统一左上角。放大后半栏箭头旁的加号方块，核对单次上传只有上行箭头，循环标记仅出现在迭代栏。"
+        }
+      }
+    },
+    {
+      "id": "c77a90617107",
+      "title": "Regret-Guided Search Control for Efficient Learning in AlphaZero",
+      "authors": "Yun-Jui Tsai, Wei-Yu Chen, Yan-Ru Ju, Yu-Hung Chang, Ti-Rong Wu",
+      "rank": "Poster",
+      "sha256": "a1c81fde4b984fcf4df6ca67994026f7ec6a89cc368bdadb7fc4ca18386bd77e",
+      "sourcePdfSha256": "4b14cf1baf80ba97b20fd06a11a9fe0dfe7b0edf10a518d82bce7b3e0ebe5824",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.20809",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/c77a90617107.png",
+      "paper": "https://arxiv.org/abs/2602.20809",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010645",
+      "pdf": "https://arxiv.org/pdf/2602.20809#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "沿途分岔与起点发散的轨迹束",
+          "analysis": "两幅图都从浅黄初态方块出发。左侧灰点串成主干，多束细线在不同中间状态分岔；右侧轨迹直接从初态铺开，突出两种学习过程选择重试位置的区别。",
+          "draw": "并排画人类纠错与强化学习的尝试轨迹。左图用粗主线串联状态点，在若干节点上下引出细曲线束；右图让全部细线从起点扇形展开，终点统一用小空心圆。",
+          "revise": "把左侧分支起笔压到对应灰点中心，给省略括号留足上方间隙。降低右侧密集曲线的不透明度，保留从同一初态出发的交汇轮廓和各自终点。"
+        }
+      }
+    },
+    {
+      "id": "48e83502dcfa",
+      "title": "Position: General Intelligence Requires Reward-based Pretraining",
+      "authors": "Seungwook Han, Jyothish Pari, Samuel J. Gershman, Pulkit Agrawal",
+      "rank": "Spotlight",
+      "sha256": "7bc1ec99543b0bdd9ef2e4f761159c1f7b4017f881d62f47569524e94e2bddfa",
+      "sourcePdfSha256": "b003446246bc8d1068d564d213c68a4e304f0cc1bb392b3c3121e201a365ec3b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/48e83502dcfa.png",
+      "paper": "https://proceedings.mlr.press/v267/han25n.html",
+      "conference": "https://icml.cc/virtual/2025/poster/40143",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "分步预训练与记忆读写链",
+          "analysis": "左半从输入到输出有上绕的多步青色策略和直达的粉色策略，纹理逐步变密。右半将速度比较问题拆给三个推理框，下方记忆块以竖向箭头传递问答。",
+          "draw": "把奖励预训练画成多次策略转移，监督预训练用同端点的直连路径。隔线右边以动物速度比较串联三个推理阶段，在各阶段下方对齐记忆与读写示例。",
+          "revise": "提高左侧中间状态纹理的可见度，给策略符号与连线留空。右侧将读写字样靠近对应的竖箭头，核对两个速度值所属对象及末轮单向连接。"
+        }
+      }
+    },
+    {
+      "id": "119d88f807ea",
+      "title": "MemCode: Discrete Semantic Representations for Long-Term Agent Memory",
+      "authors": "Xin Li, Liang Hu, Duoqian Miao, Ming Peng, Qi Zhang",
+      "rank": "Poster",
+      "sha256": "d11831564d1dfbcb535d04de9f018f99466ecd53dfbac25a82ac82836fbc8f34",
+      "sourcePdfSha256": "9791c5a61780394cac172e436fdea9ed05c724f85dd50e8f25d990c2b0e4782e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.19472",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/119d88f807ea.png",
+      "paper": "https://arxiv.org/abs/2610.19472",
+      "conference": "https://neurips.cc/virtual/2026/poster/152904",
+      "pdf": "https://arxiv.org/pdf/2610.19472#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Continuous vectors only no discrete anchors",
+      "content": {
+        "zh-CN": {
+          "heading": "原始对话与双路记忆检索",
+          "analysis": "上下两行从相同的对话气泡起步。上行原片段接单个存储桶和相似度散点，下行漏斗提炼原子事实后分走向量与码本两路，绿箭头汇聚至关联结果。",
+          "draw": "用上下对照展示记忆写入、存储和检索。上排红注释指出依赖上下文的片段与误匹配，下排用漏斗和立方体表示事实单元，再平行画向量库和离散码本库。",
+          "revise": "给上排斜体注释单独留出行高，避开气泡和虚线圈。下排两条金色路径与各自数据库按中心线对齐，保持向量模型和量化模型的输入输出不串路。"
+        }
+      }
+    },
+    {
+      "id": "00a2f3aa954d",
+      "title": "Sample Smart, Not Hard: Correctness-First Decoding for Better Reasoning in LLMs",
+      "authors": "Xueyan Li, Guinan Su, Mrinmaya Sachan, Jonas Geiping",
+      "rank": "Poster",
+      "sha256": "cce0808ed8464207ef49fc10aa76971fd638df7ac6cb39e2c6ee9cc39fa5cc62",
+      "sourcePdfSha256": "8ebc3f198dbe6016095cd6f454c670de741f5df4df95ab0c88fda010955c3e1d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.05987",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/00a2f3aa954d.png",
+      "paper": "https://arxiv.org/abs/2510.05987",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007335",
+      "pdf": "https://arxiv.org/pdf/2510.05987#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "token Largest Smallest",
+      "content": {
+        "zh-CN": {
+          "heading": "八种采样截断的阶梯可选域",
+          "analysis": "上排五种常规方法与下排三种新策略共享词元概率降序和纵向置信度。蓝绿填色指示截断依据分别为概率或正确性，阶梯边界圈出各条件下可采样的词元。",
+          "draw": "用八幅无数值小图表达采样集合，横向按模型概率由高到低排词元，纵向为最大词元概率。逐行涂出可选区，下排校准方法用绿色，右下放截断依据图例。",
+          "revise": "拉开下排三个长标题，统一上下图的词元列宽。保留贪心阈值图底部的单列蓝条和两个绿色区域的下沿缺口，检查颜色始终按阈值来源分配。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 28,
+  "pages": 32,
+  "next": "data/agent/comparison/29.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "1ded10af7157",
+      "title": "ZeroSiam: An Efficient Asymmetry for Test-Time Entropy Optimization without Collapse",
+      "authors": "Guohao Chen, Shuaicheng Niu, Deyu Chen, Jiahao Yang, Zitian Zhang, Mingkui Tan, Pengcheng Wu, Zhiqi Shen",
+      "rank": "Poster",
+      "sha256": "904c614b5826d9febd26a95053491b47826aeb8826b6f3bb3e07036af51e47f2",
+      "sourcePdfSha256": "37dea6224834518e19213ea0af0e016469c688946fa004f52e7f6306ba43dddd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.23183",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/1ded10af7157.png",
+      "paper": "https://arxiv.org/abs/2509.23183",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006672",
+      "pdf": "https://arxiv.org/pdf/2509.23183#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "gradient stop-grad",
+      "content": {
+        "zh-CN": {
+          "heading": "三种非对称分支的梯度流向",
+          "analysis": "左图双增强输入分别进入编码器，中图沿单支计算熵，右图从共享编码器分叉并同时标熵与相似度。灰箭指前向，红虚箭和叉号标出梯度返回与停止位置。",
+          "draw": "并列绘制双视图对齐、单路测试时熵最小化和共享编码器的双分支。蓝色表示编码器，黄色表示预测头，锁标记冻结分类器，红色虚线单独追踪反向传播。",
+          "revise": "把右图两个相同预测符号分别对准熵和相似度入口，拉开它们与上方短横线的间距。将冻结锁放回分类器角落，确保停止梯度叉号只截断相应分支。"
+        }
+      }
+    },
+    {
+      "id": "75e3a2fb28bc",
+      "title": "Training Dynamics of In-Context Learning in Linear Attention",
+      "authors": "Yedi Zhang, Aaditya K Singh, Peter E. Latham, Andrew M Saxe",
+      "rank": "Spotlight",
+      "sha256": "09042b047974cffb308384bd203e9f0b7cecc01284fc943ec6a20f234ac0c976",
+      "sourcePdfSha256": "6415c1e1029e0913c3727ed206398aaedde8651f2fd1d4101913ca7a06ac8dfe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/75e3a2fb28bc.png",
+      "paper": "https://proceedings.mlr.press/v267/zhang25br.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44810",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Linear Attention ATTNM Training steps t",
+      "content": {
+        "zh-CN": {
+          "heading": "线性注意力与两层网络的等价性",
+          "analysis": "左侧样本矩阵与中间全连接网络都指向查询预测，双向粗箭头上给出三次特征构造。右图用蓝点线覆盖黑实线，显示两者损失骤降和趋稳的步数接近。",
+          "draw": "横排线性注意力框、两层线性网络和训练损失图。在两种结构之间写出向量化的特征变换，输出使用同一预测符号，末图叠画两条损失轨迹与水平参考线。",
+          "revise": "降低双向灰箭头的厚度，留足求和上下标空间。右图将蓝线改成间距清晰的短点列，使重叠处露出黑线，保留骤降位置和灰色参考线的原标记。"
+        }
+      }
+    },
+    {
+      "id": "66eb007a2399",
+      "title": "Subliminal Transfer of Unsafe Behaviors in AI Agent Distillation",
+      "authors": "Jacob Dang, Brian Y. Xie, Omar G. Younis",
+      "rank": "Poster",
+      "sha256": "992af75ebbb9126315aa1e42333804a44be5c0a22301d2cfe3a5b1a549f22717",
+      "sourcePdfSha256": "ae224b7082528fb49796bfd2f99d9af3fb9cdfcea9a453c5cf44a15dbe216edb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.15559",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/66eb007a2399.png",
+      "paper": "https://arxiv.org/abs/2604.15559",
+      "conference": "https://neurips.cc/virtual/2026/poster/153652",
+      "pdf": "https://arxiv.org/pdf/2604.15559#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Neutral Reference Model",
+      "content": {
+        "zh-CN": {
+          "heading": "行为蒸馏与中性对照双路径",
+          "analysis": "参考模型在左侧分叉，上方实线串起风险轨迹、教师与学生，红色机器人标出行为变化。下方黑虚线直达中性对照，右端两张卡片用相同情境并列呈现不同选择。",
+          "draw": "把同一参考模型放在两路起点，上路用轨迹图标和蓝红机器人示意行为迁移，下路用虚线概括对照。右侧用同题双层卡片抽象呈现风险行为与中性行为的差异。",
+          "revise": "拓宽右侧情境栏，给紧贴边框的文字留白。缩短下方过长的粗虚线，将两路末端机器人按列对齐，并把情境说明置于两张卡片之间，明确双方共用同一评测。"
+        }
+      }
+    },
+    {
+      "id": "b49689d4e6e1",
+      "title": "TALON: Confidence-Aware Speculative Decoding with Adaptive Token Trees",
+      "authors": "Tianyu Liu, Qitan Lv, Yuhao Shen, Xiao Sun, Xiaoyan Sun",
+      "rank": "Poster",
+      "sha256": "d0406fc373fcf1674916fe7329e723834fba0e8eebc1240e0f6b89bc8909e436",
+      "sourcePdfSha256": "091030621cf92a07d9e5a4dcb8deb3946df3b6e9f9eb410d1c0f8d261ca3f832",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.07353",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/b49689d4e6e1.png",
+      "paper": "https://arxiv.org/abs/2601.07353",
+      "conference": "https://neurips.cc/virtual/2026/poster/151232",
+      "pdf": "https://arxiv.org/pdf/2601.07353#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "链式与树式草拟的逐层筛选",
+          "analysis": "上排从一个绿色输入沿蓝色单链向右延伸，下排同一输入分出两支，每层蓝节点继续展开，灰节点就地终止。上下同列对应相同草拟深度。",
+          "draw": "画一条水平草拟链和一棵向右生长的候选树，虚线隔开。树中每个入选父节点生两个子节点，中间层用蓝色保留两个候选，灰色标出舍弃者，底部列颜色图例。",
+          "revise": "给下排右端两组斜边增加纵向间距，让同一父节点引出的两条边清楚可辨。上下首尾节点按列对齐，保留末列全灰及各层灰节点没有出边的关系。"
+        }
+      }
+    },
+    {
+      "id": "88e7471d6c40",
+      "title": "Learning Biophysical Models of Large-Scale Multineuronal Data To Enable Precise Neurostimulation",
+      "authors": "Amrith Lotlikar, Ian Christopher Tanoh, Praful Vasireddy, Andrew Lanpouthakoun, Ramandeep Vilkhu, Michael Sommeling, A.J. Phillips, Alexander Sher, Alan Litke, Scott W. Linderman, E.J. Chichilnisky, Subhasish Mitra",
+      "rank": "Spotlight",
+      "sha256": "5cc030d3c60669bd14bd48b1d73539ebc1c15336cdfeed52967129cd762dfd4a",
+      "sourcePdfSha256": "6f2f37db28119d595c5fc5e138b9e19f2a3f8d5bf583ff5b2a8257c82351227d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.04063",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/88e7471d6c40.png",
+      "paper": "https://arxiv.org/abs/2607.04063",
+      "conference": "https://icml.cc/virtual/2026/poster/66322",
+      "pdf": "https://arxiv.org/pdf/2607.04063#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "spike sort extract electrical",
+      "content": {
+        "zh-CN": {
+          "heading": "视网膜细胞群与模型的对应图",
+          "analysis": "左右圆角框共享点阵背景与细胞配色，左边保留细密分枝，右边简化成圆点和走线。下部红框分别放大电压轨迹与等效电路，中间菱形分支展示两类表征的联系。",
+          "draw": "并置真实细胞群示意和简化模型，用同色标出对应细胞，在同一背景点阵上展示形态差别。中央用对称分叉和汇合方框串联两侧，底部各嵌一幅带红色引线的细节图。",
+          "revise": "统一两侧点阵的比例和中心位置，减淡黑色底点，让同色细胞连线更容易追踪。为右侧电路下方的文字增加边距，红色放大引线避开左侧轨迹图的坐标标题。"
+        }
+      }
+    },
+    {
+      "id": "84fe0a94412f",
+      "title": "InfiGFusion: Graph-on-Logits Distillation via Efficient Gromov-Wasserstein for Model Fusion",
+      "authors": "Yuanyi Wang, Zhaoyi Yan, Yiming Zhang, Qi Zhou, Yanggan Gu, Fei Wu, Hongxia Yang",
+      "rank": "Poster",
+      "sha256": "7eb1b37891ae9daeecfc8af6c6a7ac9c51ec911145b43ce81d6d139adf8d76f8",
+      "sourcePdfSha256": "3f7680748c3a847ebb958d0795a47756f55f28fe8ff5f3582ce7a17e2196cc7a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.13893",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/84fe0a94412f.png",
+      "paper": "https://arxiv.org/abs/2505.13893",
+      "conference": "https://neurips.cc/virtual/2025/poster/115895",
+      "pdf": "https://arxiv.org/pdf/2505.13893#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Graph Source Logit Pivot Output",
+      "content": {
+        "zh-CN": {
+          "heading": "逐词元对齐与共激活图匹配",
+          "analysis": "左右都将蓝色基准序列和橙色来源序列上下对放，灰色双箭头逐列连接三维输出。右图额外汇聚为两张小图，红弧强调跨图的边关系，并列出增加的损失项。",
+          "draw": "在两块浅底面板复用同一组上下输出序列和三格向量。左侧仅示逐位置匹配，右侧再向外引出两张三节点共激活图，用红线圈出相配边并标示组合损失。",
+          "revise": "拉宽右图末端的图匹配区域，移开紧靠节点编号的红色圈线，保证红弧落在对应边上。两面板按同一时间索引对齐向量，单项与组合损失框保持各自归属。"
+        }
+      }
+    },
+    {
+      "id": "01dc274e577c",
+      "title": "KLay: Accelerating Arithmetic Circuits for Neurosymbolic AI",
+      "authors": "Jaron Maene, Vincent Derkinderen, Pedro Zuidberg Dos Martires",
+      "rank": "Poster",
+      "sha256": "389eb16c0d7241a7f7c19ccb4be71b0a8d77be0cc27d8683210735b547487899",
+      "sourcePdfSha256": "437a6cd34ba29a94f76e50fcd5e43207b94c9b1a406a7d4f420d74289a31b2fa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.11415",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/01dc274e577c.png",
+      "paper": "https://arxiv.org/abs/2410.11415",
+      "conference": "https://iclr.cc/virtual/2025/poster/29206",
+      "pdf": "https://arxiv.org/pdf/2410.11415#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "布尔电路到概率算术电路",
+          "analysis": "三幅黑白节点图从普通否定范式过渡到可分解电路，再到算术电路。后两图共享连边布局，析取与合取分别换成加乘，底部共用子图凸显结构保留。",
+          "draw": "分别画原布尔电路、确定性可分解否定范式和概率算术电路。圆节点写运算符，叶端直接排文字。后两幅复用各节点坐标，把逻辑运算和文字替换为相应算术运算与概率。",
+          "revise": "将后两图根节点和共享子节点调到相同高度，给否定符号及概率下标留宽。检查两个父节点仍汇向同一个底部乘积或合取节点，避免布局时复制成两棵树。"
+        }
+      }
+    },
+    {
+      "id": "423ee5cce03a",
+      "title": "Learning Hamiltonian Flow Maps: Mean Flow Consistency for Large-Timestep Molecular Dynamics",
+      "authors": "Winfried Ripken, Michael Plainer, Gregor Lied, Thorben Frank, Oliver T. Unke, Stefan Chmiela, Frank Noe, Klaus Robert Muller",
+      "rank": "Spotlight",
+      "sha256": "2eb592eb6a731ff73469632315cd9be8ebeff823a483e9b9067fbce86ce85540",
+      "sourcePdfSha256": "e46b53a688e6e03cf0437e201a1aec775300e0a543494759e8cb6c5c3f196075",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/423ee5cce03a.png",
+      "paper": "https://proceedings.mlr.press/v306/ripken26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65382",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "分子动力学固定跳步与连续跳步",
+          "analysis": "左侧位置和力标签分流到两条路径。灰底上路经教师、长轨迹和训练对得到固定步长模型，蓝底下路用位置与动量的双色曲线示意直接训练，终点滑块表示步长可调。",
+          "draw": "共享一组分子构型和受力箭头，上排串起教师模拟、轨迹配对和离散跳步，下排用蓝色直线连到相空间流映射。右端对照固定弧箭与带滑块的连续曲线，各列相应损失。",
+          "revise": "加深下排浅灰相空间标记，让紫色位置、青色动量及各自终点易于追踪。缩小上排警示和蜗牛图标，腾出轨迹时间下标空间，保留上下损失函数不同的输入项。"
+        }
+      }
+    }
+  ]
+}

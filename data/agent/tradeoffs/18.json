@@ -1,0 +1,264 @@
+{
+  "purpose": "tradeoffs",
+  "page": 18,
+  "pages": 19,
+  "next": "data/agent/tradeoffs/19.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "e4df27544183",
+      "title": "Long-Context Modeling with Dynamic Hierarchical Sparse Attention for Memory-Constrained LLM Inference",
+      "authors": "Siheng Xiong, Joe Zou, Faramarz Fekri, Yae Jee Cho",
+      "rank": "Spotlight",
+      "sha256": "51d46a71def624360e1129149bfab340c3e2a57f595752611dcf42cf9c130064",
+      "sourcePdfSha256": "9ac4241eef79b4818f680589822097b21718afdec8bddaed92fc818b1431725d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/e4df27544183.png",
+      "paper": "https://proceedings.mlr.press/v306/xiong26q.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61654",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Context Length DHSA OOM OOM",
+      "content": {
+        "zh-CN": {
+          "heading": "长上下文检索热图与首词延迟",
+          "analysis": "上图按深度和上下文长度布置检索准确率色块，右侧红至绿为统一量尺。下图同样以长度为横轴，以多种点形连线和顶部内存不足标记展示首词延迟与内存限制。",
+          "draw": "上层绘十行六列的检索热图，深度从上往下递增。下层按实际上下文长度间隔画四种注意力实现的首词延迟，在内存不足的位置用同色叉和文字单独标出。",
+          "revise": "错开下图同处一档长度的两个内存不足标签，用短引线指向对应位置。保留上图等宽色块与下图按数值分布的刻度，避免将内存不足画成延迟实测点。"
+        }
+      }
+    },
+    {
+      "id": "06e240dc9cf3",
+      "title": "OCCAM: Towards Cost-Efficient and Accuracy-Aware Classification Inference",
+      "authors": "Dujian Ding, Bicheng Xu, Laks V.S. Lakshmanan",
+      "rank": "Poster",
+      "sha256": "a090b053c4f013040507d10d342c5d2e67fca1365a39097c6891f468d84741a5",
+      "sourcePdfSha256": "700afbb227beab0fdc6b03bedd29bc66eb9df3f1d04616f34df4f8b8895c576b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.04508",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/06e240dc9cf3.png",
+      "paper": "https://arxiv.org/abs/2406.04508",
+      "conference": "https://iclr.cc/virtual/2025/poster/30510",
+      "pdf": "https://arxiv.org/pdf/2406.04508#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "OCCAM resnet18 resnet34",
+      "content": {
+        "zh-CN": {
+          "heading": "分类器一致性矩阵与预算曲线",
+          "analysis": "左图绿点线排列不同分类器的准确率，中图用带数字的冷暖矩阵呈现有方向的分类器一致性。右图把随机策略与目标方法置于同一成本轴，蓝虚线辅助读数。",
+          "draw": "用三联图讲解分类推理预算。先画各分类器准确率，再按相同模型顺序排方阵并逐格写入一致率，最后以归一化预算为横轴对照两条策略曲线和对应虚线投影。",
+          "revise": "缩短中图刻度与色块间距，在深红和深蓝格使用浅色数值，逐格保留上下三角的差异。右图图例移到折线上方空白，露出低预算端的两条起始线段。"
+        }
+      }
+    },
+    {
+      "id": "56caed37882d",
+      "title": "OmniFit: Bridging Modalities via Layer-Adaptive Token Compression for Omnimodal Large Language Models",
+      "authors": "Zining Wang, Zhihang Yuan, Yingjie Zhai, Wenshuo Li, Han Shu, Ruihao Gong, Jinyang Guo, Xianglong Liu",
+      "rank": "Spotlight",
+      "sha256": "21542e08d11ae0552eb4f04b7a32e4d72d94d306d68e86f1aae0c8bdc185c532",
+      "sourcePdfSha256": "d9ffdcede3b6d78e099d784c02562b207efe2cf05adf5158955a4428a0ea0e37",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/56caed37882d.png",
+      "paper": "https://proceedings.mlr.press/v306/wang26kd.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65962",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Ratio (%) OmniFit (Ours) OmniZip",
+      "content": {
+        "zh-CN": {
+          "heading": "词元保留率折线与推理加速散点",
+          "analysis": "左图比较三个保留率下五种方法的平均表现，红字标明差值。右图切换到加速倍数与准确率平面，红色五角星定位目标方法，其他方案用彩色圆点表示。",
+          "draw": "将压缩比例实验与速度权衡并排呈现，左边对每种方法按三个实测比例连线，逐列加红色差值注释。右边按加速倍数和准确率落点，用黑边红星突出目标方法。",
+          "revise": "把左图图例移出绘图区以露出浅蓝下降线，给顶端三组红字预留等高空间。右图红星标签略向上移，保留灰色点划线原有连接次序和两栏各自的方法集合。"
+        }
+      }
+    },
+    {
+      "id": "76e8807f391e",
+      "title": "Smooth Regularization for Efficient Video Recognition",
+      "authors": "Gil Goldman, Raja Giryes and Mahadev Satyanarayanan",
+      "rank": "Poster",
+      "sha256": "67df0a8a72ea6a66358abfe4ca4cf0ddcc1cf490a3ecd5ad0855bca6532773b4",
+      "sourcePdfSha256": "c59285f47c8d652476681919da9d14394bfed8f2f13a0f67c05f4ac1d668837c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.20928",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/76e8807f391e.png",
+      "paper": "https://arxiv.org/abs/2511.20928",
+      "conference": "https://neurips.cc/virtual/2025/poster/115227",
+      "pdf": "https://arxiv.org/pdf/2511.20928#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "计算量与内存下的准确率增益",
+          "analysis": "左图在以二为底的对数轴上用红线串起平滑模型，蓝点按编号散布，横箭标出计算量差距。右图改以模型名标记红蓝两线，竖箭突出低内存处的准确率差。",
+          "draw": "横排两张准确率图，左图在计算量轴上放编号散点，用黑色双向横箭连接准确率相近的两个模型。右图切换到内存轴，同系列跨配置连线并为首对点加竖向差值。",
+          "revise": "错开左图右上簇的数字标注，横箭上的倍数居中悬空。右图为末端模型名扩展右上边距，把首对点旁的百分比移离纵轴刻度，保持箭头两端对应原点高。"
+        }
+      }
+    },
+    {
+      "id": "e408ab5ca962",
+      "title": "RandLoRA: Full rank parameter-efficient fine-tuning of large models",
+      "authors": "Paul Albert, Frederic Z. Zhang, Hemanth Saratchandran, Cristian Rodriguez-Opazo, Anton van den Hengel, Ehsan Abbasnejad",
+      "rank": "Poster",
+      "sha256": "7fe66bde2815631983e84393e4e3bb9100cbfc10e8a98c38a3c7804a239a7c67",
+      "sourcePdfSha256": "62c7e440dbbd492a528d5183c11d7cb75a51c027b3955384a9f8274a6037ec41",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.00987",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/e408ab5ca962.png",
+      "paper": "https://arxiv.org/abs/2502.00987",
+      "conference": "https://iclr.cc/virtual/2025/poster/30212",
+      "pdf": "https://arxiv.org/pdf/2502.00987#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "LoRA RandLoRA Trainable parameters",
+      "content": {
+        "zh-CN": {
+          "heading": "三种主干下的参数预算曲线",
+          "analysis": "三个面板分别对应两种视觉模型和一个语言模型。洋红与绿色折线追踪两种微调方法的平均准确率，前两图使用对数参数轴，末图用带倍率的线性轴。",
+          "draw": "按主干模型横向排三幅小图，在各自真实可训练参数量处标圆点，洋红连RandLoRA、绿色连LoRA。为视觉模型铺对数纵向网格，为语言模型另设线性刻度。",
+          "revise": "减淡前两图密集的竖向次网格，缩小图例圆点以接近曲线上点径。保留两法采样横坐标的细小差异，将末图十的八次方倍率紧靠横轴刻度。"
+        }
+      }
+    },
+    {
+      "id": "2a262c58c4b6",
+      "title": "Revisiting Convolution Architecture in the Realm of DNA Foundation Models",
+      "authors": "Yu Bo, Weian Mao, Yanjun Shao, Weiqiang Bai, Peng Ye, Xinzhu Ma, Junbo Zhao, Hao Chen and Chunhua Shen",
+      "rank": "Poster",
+      "sha256": "a14f15a96db63f9bd7bb67abf524f903582bbe51722a075b628d9e12a7fb42c1",
+      "sourcePdfSha256": "72c881c19802d11f9d8e31a59b084ab1a943aaf881b48e52d01b68d05e7c07dd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.18538",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/2a262c58c4b6.png",
+      "paper": "https://arxiv.org/abs/2502.18538",
+      "conference": "https://iclr.cc/virtual/2025/poster/30599",
+      "pdf": "https://arxiv.org/pdf/2502.18538#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "模型体积与序列耗时双图",
+          "analysis": "左图比较模型体积和平均AUC，红菱形是独立观测点。右图按序列长度比较毫秒耗时，蓝圆和橙三角延续左图含义，绿色方块则换成了另一模型。",
+          "draw": "浅灰蓝底上并排画两个对数横轴面板，分别展示体积与评分、序列长度与耗时。为每个观测点贴数值标签，左图右下与右图左上各放一套独立图例。",
+          "revise": "错开左图百兆附近的红菱形和绿方块数值，用短引线指回各自的数据点。左图绿色图例保留NTv2，右图保留Caduceus，勿将两图的绿线样式合并。"
+        }
+      }
+    },
+    {
+      "id": "8fb17e3494e7",
+      "title": "PonderLM-2: Pretraining LLM with Latent Thoughts in Continuous Space",
+      "authors": "Boyi Zeng, He Li, Shixiang Song, Yixuan Wang, Zitong Wang, Ziwei He, Xinbing Wang, Zhouhan Lin",
+      "rank": "Spotlight",
+      "sha256": "da236bb7c13def2d6dfba35c2667c5e07aa9ff237ff3fc829b982820d3db9dc4",
+      "sourcePdfSha256": "1bdbdead21c5c8595a2c61454d7a2466013d5b8ae0e537e16d26db1f13bd72d0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/8fb17e3494e7.png",
+      "paper": "https://proceedings.mlr.press/v306/zeng26l.html",
+      "conference": "https://icml.cc/virtual/2026/poster/60609",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Pythia PonderLM-2-Pythia Pythia-1.4B",
+      "content": {
+        "zh-CN": {
+          "heading": "等损失节省量与算力准确率",
+          "analysis": "前两图用黑圆和橙星叠加拟合线，红色左箭在相同损失高度量出参数与词元节省。右图换用训练算力和下游准确率，并以另一黑色基线进行比较。",
+          "draw": "并列三幅对数横轴缩放图，前两幅分别以参数量和训练词元数解释验证损失，画水平左箭标出等损失的资源差。末幅按训练算力比较准确率，保留散点对拟合线的偏离。",
+          "revise": "将中图节省比例注释移到红箭下方，避开下降的橙线。分清黑圆实测点与黑色拟合线，末图图例保留TinyLlama基线名称，保留算力倍率。"
+        }
+      }
+    },
+    {
+      "id": "a83886c69491",
+      "title": "ViSpec: Accelerating Vision-Language Models with Vision-Aware Speculative Decoding",
+      "authors": "Jialiang Kang, Han Shu, Wenshuo Li, Yingjie Zhai, Xinghao Chen",
+      "rank": "Poster",
+      "sha256": "8a6a8ebffb462698b8176d2e243728af66b52f19bd306e8465a953304888b00f",
+      "sourcePdfSha256": "d42694f07c8c7a4882d93457c16725bf9408572f25a40a206d7fa10d0f99a191",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.15235",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/a83886c69491.png",
+      "paper": "https://arxiv.org/abs/2509.15235",
+      "conference": "https://neurips.cc/virtual/2025/poster/115277",
+      "pdf": "https://arxiv.org/pdf/2509.15235#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "LLaVA-1.6 7B LLaVA-1.6 13B Qwen2.5-VL 3B",
+      "content": {
+        "zh-CN": {
+          "heading": "四种视觉语言模型的加速比柱组",
+          "analysis": "横轴并列两种模型家族的四个规模，每组灰、浅黄、浅蓝和淡紫柱依次对应四种解码方式。灰柱共同落在一倍水平，便于比较其余柱顶的增量。",
+          "draw": "以四组并排柱呈现视觉语言模型的解码加速比。组内按基线和三种方法固定色序，组间留出半柱宽以上的空隙，顶部横置图例，横轴保留模型家族和参数规模。",
+          "revise": "给一倍水平补一条浅虚线，突出所有灰柱共享的参照。纵轴从半倍起画的位置加明显截断标记，避免误按柱长计算倍数，并保留四组柱顶读数。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "distribution",
+  "page": 9,
+  "pages": 13,
+  "next": "data/agent/distribution/10.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "349686442db6",
+      "title": "Distribution Transformers: Fast Approximate Bayesian Inference With On-The-Fly Prior Adaptation",
+      "authors": "George Whittle, Juliusz Ziomek, Jacob Henry Rawling, Michael A Osborne",
+      "rank": "Spotlight",
+      "sha256": "9525e6bf37d96381ec71e67e79b0bdde438d80c653809c99291dc597ac9206b0",
+      "sourcePdfSha256": "ce672e6fa0a4c2c73e81c2fa1c63d162a4525baea51415e6de4f154c583fb851",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/349686442db6.png",
+      "paper": "https://proceedings.mlr.press/v306/whittle26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62971",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Sample Space Exact Prior",
+      "content": {
+        "zh-CN": {
+          "heading": "逆伽马先验与混合近似曲线",
+          "analysis": "同一坐标中叠加精确先验和四种分量数的高斯混合近似。橙绿两线在峰顶处分离，蓝红紫线贴得很近，向右延伸的长尾可继续观察拟合差别。",
+          "draw": "横轴用样本空间，纵轴用概率密度，画出逆伽马先验以及一、二、五、二十个分量的对数变换混合近似。各曲线保留偏斜尖峰和右尾，图例按分量数升序放右上。",
+          "revise": "在峰顶旁加一个按原坐标截取的局部放大框，用短虚线、点线和实线分辨接近重合的三条轨迹。保持原峰位与峰高，主图仍应看清长尾交叉。"
+        }
+      }
+    },
+    {
+      "id": "879bd3afa361",
+      "title": "Do LLMs Signal When They’re Right? Evidence from Neuron Agreement",
+      "authors": "Kang Chen, Yaoning Wang, Kai Xiong, Zhuoka Feng, Yu Minshen, Wenhe Sun, Haotian Chen, Yixin Cao",
+      "rank": "Spotlight",
+      "sha256": "66f2b2f4f88ef0fcc6d74626f6ed776a7e46c5054b8572be4e746c2630a870bc",
+      "sourcePdfSha256": "cc6e0e2b3b0e7e0dffe6a4b169d7c0a499957b71a7d36e2d6dd9c94ca5316f4d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/879bd3afa361.png",
+      "paper": "https://proceedings.mlr.press/v306/chen26eo.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63161",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Activated Neuron Count",
+      "content": {
+        "zh-CN": {
+          "heading": "神经元计数相关性与熵着色投影",
+          "analysis": "左边两片浅蓝点云共享激活神经元计数横轴，分别对照平均自确定性与平均熵，右上标注两类相关系数。右边将集合距离投影为彩点，色条另示平均熵。",
+          "draw": "把两幅小点径相关散点并列为一组，统一计数范围，角落列 Pearson 和 Spearman 系数。右侧单列基于杰卡德距离的二维嵌入，用黑边圆点和紫黄渐变映射熵。",
+          "revise": "将左图系数框挪到点云稀疏的左下角，保留负号和各自精度。右图相邻彩点适度收小，色条只与投影图等高，避免被误认为适用于前两张图。"
+        }
+      }
+    },
+    {
+      "id": "892f33488382",
+      "title": "Scaling for Training Time and Post-hoc Out-of-distribution Detection Enhancement",
+      "authors": "Kai Xu, Rongyu Chen, Gianni Franchi, Angela Yao",
+      "rank": "Poster",
+      "sha256": "d94e2cd2e24932d530e7fb5ca094784500996d46baef99d7d0352ed7e49ee758",
+      "sourcePdfSha256": "4b9d5b07a294254c8daea148e023d8fc8fcb09310f69999434c8d44580a94e25",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.00227",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/892f33488382.png",
+      "paper": "https://arxiv.org/abs/2310.00227",
+      "conference": "https://iclr.cc/virtual/2024/poster/18654",
+      "pdf": "https://arxiv.org/pdf/2310.00227#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "分布内准确率与近域检测权衡",
+          "analysis": "横轴为分布内准确率，纵轴为近分布外数据的平均 AUROC。三条彩色虚线串起不同设置，字母点标出基线，红紫三角相对灰色预训练参考线定位。",
+          "draw": "在准确率与平均 AUROC 平面上画三组同色变径圆点并以虚线相连，另用字母和三角标记单独方法。用竖点线标记预训练准确率，将重点设置名称贴在对应点旁。",
+          "revise": "把预训练竖线置于红色三角和蓝色字母下层，让两者中心仍落在参考线上。右上紫色三角注释向内收，保留绿色曲线峰点的百分比标记。"
+        }
+      }
+    },
+    {
+      "id": "1c310957fb53",
+      "title": "It Just Takes Two: Scaling Amortized Inference to Large Sets",
+      "authors": "Antoine Wehenkel, Michael Kagan, Lukas Heinrich, Chris Pollard",
+      "rank": "Poster",
+      "sha256": "ca2cb61694b7f949dbe1f2a2b758275139c065fd5c9ab21a036d7e410fb49f4e",
+      "sourcePdfSha256": "9ee057d0a1e10330494ae6ee99ba82863d6cd83332230d741730529138945434",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.07972",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/1c310957fb53.png",
+      "paper": "https://arxiv.org/abs/2605.07972",
+      "conference": "https://neurips.cc/virtual/2026/poster/150804",
+      "pdf": "https://arxiv.org/pdf/2605.07972#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "neural true",
+      "content": {
+        "zh-CN": {
+          "heading": "从集合规模到双变量后验轮廓",
+          "analysis": "左侧在对数横轴上比较测试负对数似然，中间两图以灰色先验衬托绿色与黑色边缘分布，右侧用内外两圈斜椭圆比较联合后验可信区域。",
+          "draw": "先画集合规模与负对数似然，再横排两个参数的阶梯密度和联合等高线。绿色代表神经估计，黑色代表解析结果，椭圆内外圈以虚线和点线区分可信水平。",
+          "revise": "将右图的可信水平图例与上方分布来源图例分开，令两种颜色对应的同级椭圆使用相同线型。保留两个密度图各自的纵轴量程和先验的灰底。"
+        }
+      }
+    },
+    {
+      "id": "779fc55df416",
+      "title": "S-STE: Continuous Pruning Function for Efficient 2:4 Sparse Pre-training",
+      "authors": "Yuezhou Hu, Jun Zhu, Jianfei Chen",
+      "rank": "Poster",
+      "sha256": "6bf0b1f59efc7d9b50c8e6d072487da478c926a2420b3a572c610fa88cd8eac7",
+      "sourcePdfSha256": "132f84e2a56ff2f38372dfc13a6a7bb125731e247b9e3029588481448be0dbb6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.09099",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/779fc55df416.png",
+      "paper": "https://arxiv.org/abs/2409.09099",
+      "conference": "https://neurips.cc/virtual/2024/poster/96363",
+      "pdf": "https://arxiv.org/pdf/2409.09099#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双边直方图围合增量散点",
+          "analysis": "中心黑点在横轴零点附近形成上宽下窄的细束。顶部蓝色直方图呈现横向增量的集中程度，右侧横条把纵向近零堆积和上方点云分别显出。",
+          "draw": "让两个函数增量分别作为横纵轴，逐次迭代落下细小半透明黑点。沿主图上边和右边添蓝色边缘直方图，箱边界与对应坐标对齐，计数轴独立标注。",
+          "revise": "给顶端直方图增加计数轴余量，让最高蓝柱与上框分开。减轻散点遮蔽但保留原点附近的细束，右侧横条与主图共用纵向范围，避免零点错位。"
+        }
+      }
+    },
+    {
+      "id": "6cdb58cbb2f2",
+      "title": "Eigenvectors of Experts are Training-free Non-collapsing Routers",
+      "authors": "Giang Do, Hung Le, Truyen Tran",
+      "rank": "Spotlight",
+      "sha256": "99c5356c406927d7a1e7b2f7bce4b5e37088f946e03e0c5da1358ac5fc278bba",
+      "sourcePdfSha256": "999634e16171037c1acb0159140513e52f5129eaff5e634e5f0bf31f54e0418a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/6cdb58cbb2f2.png",
+      "paper": "https://proceedings.mlr.press/v306/do26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65070",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Reasoning Non-Reasoning GPT-OSS-120B",
+      "content": {
+        "zh-CN": {
+          "heading": "模型规模与路由坍缩气泡图",
+          "analysis": "对数横轴表示总参数量，纵轴表示平均路由坍缩程度。红蓝气泡区分模型类型，面积再次编码规模，模型名称直接贴在气泡旁，两角分别解释大小和颜色。",
+          "draw": "在参数量对数轴上标出各模型的平均路由坍缩水平，用气泡面积表示总规模。按推理类型分红蓝，重叠变体保留联合标签，分设尺寸样例和类别图例。",
+          "revise": "将左下尺寸图例整体上移并放宽边框，避免最大灰圆越过轴线。中部相邻模型名用短引线错开，保留联合标注气泡的叠色和各点原始中心。"
+        }
+      }
+    },
+    {
+      "id": "8c696e4631d4",
+      "title": "Robust Amortized Bayesian Inference with Self-Consistency Losses on Unlabeled Data",
+      "authors": "Aayush Mishra, Daniel Habermann, Marvin Schmitt, Stefan T. Radev, Paul-Christian Bürkner",
+      "rank": "Poster",
+      "sha256": "02335b6bc1b9b0dcaf8c68293b480677e016b3bd646503e751230d58b5b7c8aa",
+      "sourcePdfSha256": "fd912de5acef7d0c99a5a140345b7528e8cc2daec0ea93c455ef648a6eb9562e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2501.13483",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/8c696e4631d4.png",
+      "paper": "https://arxiv.org/abs/2501.13483",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010722",
+      "pdf": "https://arxiv.org/pdf/2501.13483#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "NPE + SC NPE only reference",
+      "content": {
+        "zh-CN": {
+          "heading": "观测偏移下的七组后验等高线",
+          "analysis": "七个小图按观测均值增大排列，蓝红灰等高线叠在相同二维坐标内。随中心向右上移动，红色十字与参考三角的距离变化可同蓝色方块直接比较。",
+          "draw": "把不同观测条件下的后验分布排成一行，共享两维坐标尺度。以灰线作解析参考，叠加红蓝两种估计的等高线，用三角、十字和方块标出各自均值。",
+          "revise": "将下方纯色图例改为带均值符号的线段图例，给近乎重合的方块和三角留出空心轮廓。保持七个标题的非等差取值，勿为分开标记平移真实坐标。"
+        }
+      }
+    },
+    {
+      "id": "894be3b11446",
+      "title": "Quasi-Monte Carlo Features for Kernel Approximation",
+      "authors": "Zhen Huang, Jiajin Sun, Yian Huang",
+      "rank": "Spotlight",
+      "sha256": "181f45076ba56a81586ee6c1039523da93ca8f39a35bb407b7ea5e7144a74976",
+      "sourcePdfSha256": "61e27096b671ef8ef1c5351e08ccb45b86408f8428081fa191f48dd591a2670e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/894be3b11446.png",
+      "paper": "https://proceedings.mlr.press/v235/huang24w.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33426",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "等样本量的序列点与随机点",
+          "analysis": "两块等大的白底方框各放二十五个实心圆，左蓝右绿。去掉坐标刻度后，低差异序列对空间的覆盖与独立随机点形成的局部空隙更容易对照。",
+          "draw": "并列两个等比例单位正方形，左边按前二十五项霍尔顿序列落蓝点，右边按给定独立均匀样本落绿点。固定点径和边框宽度，标题代替图例。",
+          "revise": "将两幅标题稍微缩小，给上边框留白。适度减小圆点直径，显露右图中心几对近邻的间隙，保持左右样本数相等，勿手动挪动点位来均衡空白。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "task",
+  "page": 2,
+  "pages": 15,
+  "next": "data/agent/task/03.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "70019a947062",
+      "title": "ChartMoE: Mixture of Diversely Aligned Expert Connector for Chart Understanding",
+      "authors": "Zhengzhuo Xu, Bowen Qu, Yiyan Qi, Sinan Du, Chengjin Xu, Chun Yuan, Jian Guo",
+      "rank": "Oral",
+      "sha256": "3c12896287ae35bdfea4808f55add2ca8eda9f7702ea20628b5ac8b335c152b8",
+      "sourcePdfSha256": "fd486b327ba9a981d99db77dbb8fed644fdaa33060a24b260d98163e48f4f14c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.03277",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/70019a947062.png",
+      "paper": "https://arxiv.org/abs/2409.03277",
+      "conference": "https://iclr.cc/virtual/2025/poster/28378",
+      "pdf": "https://arxiv.org/pdf/2409.03277#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Chart Text Answer",
+      "content": {
+        "zh-CN": {
+          "heading": "专家路由与图表编辑实例墙",
+          "analysis": "左端自下向上展示图表经视觉编码和门控进入语言模型。相邻栏把原图、逐词元专家选择和问答叠放，后方以代码配结果展示重绘、换标记、圈极值及转饼图。",
+          "draw": "以同一多线图贯穿各栏，左侧窄栏画专家分流与文本汇合，中间对照原图、路由色框和重绘代码，右侧三行分别展示样式修改、局部高亮及图表类型转换。",
+          "revise": "扩大中间重绘代码的字距和行高，缩小卡片阴影。右侧两个放大圈分别对准星形标记和最大值，核实饼图只取指定系列，避免把路由框颜色当成数据图例。"
+        }
+      }
+    },
+    {
+      "id": "6f208d19dde2",
+      "title": "From Words to Structured Visuals: A Benchmark and Framework for Text-to-Diagram Generation and Editing",
+      "authors": "Jingxuan Wei, Cheng Tan, Qi Chen, Gaowei Wu, Siyuan Li, Zhangyang Gao, Linzhuang Sun, Bihui Yu, Ruifeng Guo",
+      "rank": "Highlight",
+      "sha256": "2e2b34359ac7a74694918a0b88541cd134a34fb401dece56cf5a8153206beab5",
+      "sourcePdfSha256": "c59f88ed36bdee193445189f92240695420af9a0b69a573680f45a51eab7eb6f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.11916",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/6f208d19dde2.png",
+      "paper": "https://arxiv.org/abs/2411.11916",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33030",
+      "pdf": "https://arxiv.org/pdf/2411.11916#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Text-to-Code Method Compiled image Text-to-Image Method",
+      "content": {
+        "zh-CN": {
+          "heading": "漫画分镜对比生成图与改图过程",
+          "analysis": "上排黄色气泡提出绘图需求，两台电脑分屏展示图像与代码生成的不同输出。下排沿初稿、配色要求、修改结果和成图推进，人物姿态标示任务进展。",
+          "draw": "用两排漫画讲述结构图生成与编辑。首排用斜分屏和两块电脑屏幕对照路径，次排用气泡插入局部修改请求，在末格放大保留连线结构的彩色成果。",
+          "revise": "缩小首格侵入人物脸部的气泡边缘，增大屏幕内示意图的可读面积。末两格逐层核对红橙蓝组件及箭头端点，让读者能把改色请求与完成图逐项对应。"
+        }
+      }
+    },
+    {
+      "id": "06ea1e48d7ec",
+      "title": "Learning to grok: Emergence of in-context learning and skill composition in modular arithmetic tasks",
+      "authors": "Tianyu He, Darshil Doshi, Aritra Das, Andrey Gromov",
+      "rank": "Oral",
+      "sha256": "f705d4dd32c48b65544c7b9ded8964ca16f75cedf149e721602bfa6ccc4a7884",
+      "sourcePdfSha256": "f9617c87dfb5b9a4af206f04c647595e9cf4bec080b070a1e82a9f7e22189385",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.02550",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/06ea1e48d7ec.png",
+      "paper": "https://arxiv.org/abs/2406.02550",
+      "conference": "https://neurips.cc/virtual/2024/oral/97968",
+      "pdf": "https://arxiv.org/pdf/2406.02550#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "memorization in-distribution generalization",
+      "content": {
+        "zh-CN": {
+          "heading": "模运算方格展开与环形表征",
+          "analysis": "三张黑白数字表经粗箭头展开为蓝蓝红三元序列。中列色块划分记忆与泛化区域，下方是样例数量曲线，右侧从彩色大环放大一个紫色小环。",
+          "draw": "在左半幅演示不同系数的模运算任务，遮住留出格，把可见格展开成输入对与答案，末项留问号。中列堆放分区图和准确率曲线，右列用圆形放大镜展示局部表征。",
+          "revise": "给深蓝分区多留横向空间，避免泛化标签在单词中间折行。放大紫色子环，把近邻坐标交错排在环内外，保留引线指向的大环位置及下方双平面。"
+        }
+      }
+    },
+    {
+      "id": "c163dcea54f8",
+      "title": "CausalGame: Benchmarking Causal Thinking of LLM Agents in Games",
+      "authors": "Zhenhao Chen, Yongqiang Chen, Chenxi Liu, Junchi Yu, Xiangchen Song, Zijian Li, Jialin Li, Philip Torr, Bo Han, Kun Zhang",
+      "rank": "Oral",
+      "sha256": "548d73ba14338fd9c2ca9ed5190aed05bd27b3386f341f84c9c1a08b3c86e3a5",
+      "sourcePdfSha256": "5c618e02213a4e8384b991cf1b7d03e4316ae0501eb6d58c0d6ee8c5cc495fb9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/c163dcea54f8.png",
+      "paper": "https://proceedings.mlr.press/v306/chen26l.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71152",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "相关散点与两种因果判断漫画",
+          "analysis": "蓝栏用散点趋势和场景交代观察背景，红绿两栏让同一机器人分别在气泡里推断关系。右侧多出潜在变量和问号，底部色带对照两个模拟结局。",
+          "draw": "设计三格因果推理教学漫画，首格并置观察散点和场景，后两格按思考、行动、模拟结果分层。用单一箭头对照含隐藏因素的三节点图，保持角色和背景一致。",
+          "revise": "将右栏隐变量的两条实箭头与下方带问号的虚边拉开，避免看成已确认的关系。统一两栏结果条高度，明确两种结局属于示例情境。"
+        }
+      }
+    },
+    {
+      "id": "56e45269a593",
+      "title": "Proving Test Set Contamination in Black-Box Language Models",
+      "authors": "Yonatan Oren and Nicole Meister and Niladri Chatterji and Faisal Ladhak and Tatsunori B. Hashimoto",
+      "rank": "Oral",
+      "sha256": "0d18c77580679d31340bf26a3bd22c4337cc1ba58dd6ad020c14a9c30b9edd84",
+      "sourcePdfSha256": "e2cdde8d5aeadeae140997ecfe7cace02750a465bf860e1f6c0f5efe66cca57c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.17623",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/56e45269a593.png",
+      "paper": "https://arxiv.org/abs/2310.17623",
+      "conference": "https://iclr.cc/virtual/2024/poster/18904",
+      "pdf": "https://arxiv.org/pdf/2310.17623#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "语料夹层与题序交换检验",
+          "analysis": "左栏用括号圈出预训练文本之间的一段测试题。右栏并排放原始顺序和打乱顺序，题目逐行相连，绿勾与红叉标记不同位置的模型对数概率高低。",
+          "draw": "把测试题排成灰色短条嵌进两段普通文本之间，粗竖线后重复这组条目形成两列。在第二列交换末两题，逐行用箭头连接，并按原值标示高低对数概率。",
+          "revise": "给两列最长的灰色题条留出左右内边距，结尾图标单独对齐。下方图例明确勾叉对应概率高低，保持首题无标记，勿把符号当成答案对错。"
+        }
+      }
+    },
+    {
+      "id": "3394745c4fdf",
+      "title": "Hubble: a Model Suite to Advance the Study of LLM Memorization",
+      "authors": "Johnny Tian-Zheng Wei, Ameya Godbole, Mohammad Aflah Khan, Ryan Wang, Xiaoyuan Zhu, James Flemings, Nitya Kashyap, Krishna P. Gummadi, Willie Neiswanger, Robin Jia",
+      "rank": "Oral",
+      "sha256": "8b1a3555ffe87ce183fa3b5afd95335e8c3b72e0d5dd09f5c7148037cc55a317",
+      "sourcePdfSha256": "bc2aa2eee346d2d953e55d0361adf1bf5143d83acd9b64b0d8162c1329ea948c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.19811",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/3394745c4fdf.png",
+      "paper": "https://arxiv.org/abs/2510.19811",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008788",
+      "pdf": "https://arxiv.org/pdf/2510.19811#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Standard Perturbed Perturbation data",
+      "content": {
+        "zh-CN": {
+          "heading": "定长训练序列中的紫色插段",
+          "analysis": "两条竖向点线框定共同序列长度，上排灰色文档由白色结束符隔开，红线标出插入间隙。下排紫块显示扰动内容，窗口两侧以虚框表示溢出部分。",
+          "draw": "将标准序列与加入扰动的序列上下排齐，顶部用尺寸线标明固定长度。文档间留白格写结束符，在选中边界画红线，下排插入紫块和结束符，并用底部箭头标注。",
+          "revise": "加粗两排红色边界线，保持它们各自紧贴对应结束符右边。将窗口竖点线与两端溢出虚框调成不同灰度，确认固定长度只量取两条竖线之间的部分。"
+        }
+      }
+    },
+    {
+      "id": "5802061cc241",
+      "title": "Multi-agent Long-term 3D Human Pose Forecasting via Interaction-aware Trajectory Conditioning",
+      "authors": "Jaewoo Jeong, Daehee Park, Kuk-Jin Yoon",
+      "rank": "Highlight",
+      "sha256": "667b7a1bc1646ad559a04d455b3f0d8607ddd75562e801a0d4dc134f5363bd56",
+      "sourcePdfSha256": "6b6927542dbc8812913902835097a09ea845e7202072bd7962852b83cdbde929",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.05218",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/5802061cc241.png",
+      "paper": "https://arxiv.org/abs/2404.05218",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/30732",
+      "pdf": "https://arxiv.org/pdf/2404.05218#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "蓝色运动轨迹引导红色姿态",
+          "analysis": "上排从三人黑色骨架出发，淡化历史姿态后叠加蓝色预测轨迹，右端展示红色骨架。下方蓝红表头将整体意图和具体动作逐人对应。",
+          "draw": "将多人运动分成输入、路径预测和姿态输出三帧，保留灰色过去动作作参照。下方用同一组人物编号排列全局目标和局部动作，共同行为合并单元格。",
+          "revise": "增加右端骨架与边界的距离，缩小关节点黑点以露出红色四肢。检查两条蓝轨迹各自落点，并保留表格里前两人共享描述及第三人的独立动作。"
+        }
+      }
+    },
+    {
+      "id": "7de021700410",
+      "title": "Do LLMs Recognize Your Preferences? Evaluating Personalized Preference Following in LLMs",
+      "authors": "Siyan Zhao, Mingyi Hong, Yang Liu, Devamanyu Hazarika, Kaixiang Lin",
+      "rank": "Oral",
+      "sha256": "c27b632e0aaf496ca1e8a7d0711bfeedc2bc130df6c4f8fc55e9653e2fd639ec",
+      "sourcePdfSha256": "b97a81cc6a4263d1cfe9c2aca3b7910ac86d422a294f0ff43f2a3f8bde740c3b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.09597",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/7de021700410.png",
+      "paper": "https://arxiv.org/abs/2502.09597",
+      "conference": "https://iclr.cc/virtual/2025/oral/31848",
+      "pdf": "https://arxiv.org/pdf/2502.09597#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Conversation Setup Multi-Session User Preference",
+      "content": {
+        "zh-CN": {
+          "heading": "跨会话偏好线索与双路评测",
+          "analysis": "左栏向下的对话流把偏好与相关提问隔开，中栏用餐食对话举例说明显式和隐式偏好。右栏三种输入汇入评估器，再分到错误类型与分类准确率。",
+          "draw": "将多轮会话画成时间纵列，蓝框标偏好，红框标后续问题。中间展开直接陈述和对话推断两个例子，右边按生成与选择任务展示各自评价方式。",
+          "revise": "缩小中栏头像占宽，让选项换行后悬挂对齐，保留暗示偏好的句下划线。右栏两条分支名称放在折线空档，避免压到错误分类框。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 1,
+  "pages": 24,
+  "next": "data/agent/geometry/02.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "ee5932832c67",
+      "title": "A Causal Decomposition Approach for Fair Contextual Multi-Armed Bandits",
+      "authors": "Jiajun Chen, Jin Tian, Christopher John Quinn",
+      "rank": "Oral",
+      "sha256": "c79a2b4ab368cefcaf05fd4920dda0eab7d3f681c6f16f79f5d7a7cd0639ee02",
+      "sourcePdfSha256": "6032f86d34196b7f981567df534d3b965208931149d88504b176d0d3bca18c65",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/ee5932832c67.png",
+      "paper": "https://proceedings.mlr.press/v306/chen26ef.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71110",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "五变量因果图中的双向虚弧",
+          "analysis": "五个时间下标一致的圆节点按左一、中二、右二分布。实线箭头汇入决策和结果节点，左上方另用带双箭头的虚弧把两个变量关联起来。",
+          "draw": "以左侧属性节点起笔，把两个中间变量上下分放，决策和结果上下反排在最右。依照给定因果关系接入实线，属性与上方中间变量间单画一条外弯双向虚线。",
+          "revise": "拉大右列两圆之间的距离，让斜入边和竖直入边的箭头在圆周错开。保留左上虚弧两端的箭头，图中央几处交叉不加节点，变量下标统一基线。"
+        }
+      }
+    },
+    {
+      "id": "c612691614b0",
+      "title": "Do Finetti: On Causal Effects for Exchangeable Data",
+      "authors": "Siyuan Guo, Chi Zhang, Karthika Mohan, Ferenc Huszár, Bernhard Schölkopf",
+      "rank": "Oral",
+      "sha256": "3bafbb5cb7ed9f90ab3e05dbebecf00fd6e6781a25c65770fa99a9cca3ff24e6",
+      "sourcePdfSha256": "abfb4700cc53e2949f9fd9aee45dbeb00fa566df63f8c9a5c398ebd8dd7cdc93",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.18836",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/c612691614b0.png",
+      "paper": "https://arxiv.org/abs/2405.18836",
+      "conference": "https://neurips.cc/virtual/2024/poster/96631",
+      "pdf": "https://arxiv.org/pdf/2405.18836#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "干预锤标记的两类生成过程",
+          "analysis": "左边上下两幅因果图用小锤指向干预变量，下图额外显示共享参数。中间两组公式对照不同条件信息下的干预分布，右端展开两份样本与参数的连接。",
+          "draw": "用圆节点表示观测量、灰方块表示机制参数，在重复边框外加小锤定位干预。中央分两框排两种生成过程的条件分布，右侧将双样本依赖画成上下两行。",
+          "revise": "把锤头移到紧邻目标变量的框外，避免压住重复结构的边界。增大公式中样本下标的间距，右图保持共享参数对两个结果节点的连线及干预端原有断边。"
+        }
+      }
+    },
+    {
+      "id": "c91415b869bb",
+      "title": "Characterizing the Discrete Geometry of ReLU Networks",
+      "authors": "Blake B. Gaines, Jinbo Bi",
+      "rank": "Oral",
+      "sha256": "2ccfff939755c6c8f74dee0e26bede3624033a2c4112efb3e470bf573de229b0",
+      "sourcePdfSha256": "569699d41dcbf635aa8d07570afffc4758342c366c81857c2c5458fc3543312f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.07728",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/c91415b869bb.png",
+      "paper": "https://arxiv.org/abs/2606.07728",
+      "conference": "https://iclr.cc/virtual/2026/oral/10009295",
+      "pdf": "https://arxiv.org/pdf/2606.07728#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "从分片曲面到区域邻接度",
+          "analysis": "四幅图从三维分片曲面转到平面区域、邻接网络和度数直方图。前面三幅用相同颜色跟踪区域，字母标明中心区域及四个邻居，末图虚线给出平均度。",
+          "draw": "用同一套区域颜色绘制二维输入网络的折面输出、俯视分区和连通图。挑一个区域及其四邻居加字母，末格按邻居数量统计区域数，以垂直虚线标记均值。",
+          "revise": "给平面窄小分区中的字母留出清晰底色，放大网络图对应节点。核对中心节点只连四个标记邻居，直方图均值线仍位于三与四之间的原始位置。"
+        }
+      }
+    },
+    {
+      "id": "2a25fa12fb30",
+      "title": "An Improved Clique-Picking Algorithm for Counting Markov Equivalent DAGs via Super Cliques Transfer",
+      "authors": "Lifu Liu, Shiyuan He, Jianhua Guo",
+      "rank": "Oral",
+      "sha256": "53b9959342467f1f1c226cb9aa27418bb71df6c2ce9454bac08f88fd106488b9",
+      "sourcePdfSha256": "232cc4ec2aa9103301385863ce6832ce55fa6309ac1ef6e1eabad79b412b7924",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/2a25fa12fb30.png",
+      "paper": "https://proceedings.mlr.press/v267/liu25x.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44137",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "无向图局部定向与有根团树",
+          "analysis": "左侧两幅图固定十个字母顶点的位置，第二幅只给部分边增加方向。右侧以七个上下分格的节点展开团树，斜线底纹区分新增顶点和沿用的分隔集合。",
+          "draw": "并置同坐标的无向图和选定根团后的部分定向图，再以根团居中画三层团树。每个团用上白下斜纹的双格框，分别填写与父团共享的元素和其余元素。",
+          "revise": "加宽中心顶点周围指向下方的箭头间隙，原有无向边保持无箭头。右侧各框的斜纹避开字母，检查根团上格为空，两个分叉子团的共享元素分别对应父团。"
+        }
+      }
+    },
+    {
+      "id": "0a5c8dba5a51",
+      "title": "Learning diffusion at lightspeed",
+      "authors": "Antonio Terpin, Nicolas Lanzetti, Martin Gadea, and Florian Dörfler",
+      "rank": "Oral",
+      "sha256": "a05b0a7e31fef40f7eb14bf2bb1b3f5c8df806ec7c7c5e741da03b0dbcb7ac73",
+      "sourcePdfSha256": "d127d679ac3200866352d391e5739f5ac6fa234a6c0685bedad44b4d95bc71b1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.12616",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/0a5c8dba5a51.png",
+      "paper": "https://arxiv.org/abs/2406.12616",
+      "conference": "https://neurips.cc/virtual/2024/oral/97944",
+      "pdf": "https://arxiv.org/pdf/2406.12616#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "粒子轨迹偏差与局部向量偏差",
+          "analysis": "红色起点分出两条黑色轨迹，蓝圆和绿方区分观测与预测。粉色窗框住首步差异，粗箭头转向右侧粒子及方向场，分别对应下方与上方的两种误差公式。",
+          "draw": "从同一起点描出两列时刻配对的分布轨迹，中段以点线省略，局部高亮第一步。右边放大到散点层，叠加两组等值线及方向箭头，分置结果与成因偏差公式。",
+          "revise": "在左下黄色公式条外增加留白，保留首步预测符号的帽号。右图让红色点线箭头与绿色实箭头各自避开点标记中心，维持蓝圆和绿方在两幅图中的一致映射。"
+        }
+      }
+    },
+    {
+      "id": "62806bde9beb",
+      "title": "Efficient Solution of Point-Line Absolute Pose",
+      "authors": "Petr Hruby, Timothy Duff, Marc Pollefeys",
+      "rank": "Highlight",
+      "sha256": "fb3bea6a59a03098525f60b2035617cf38baa2aa74dae8bc1ef7ecf8c9179a99",
+      "sourcePdfSha256": "0c031c67d03246d1bcebcafaa350fb14eeb995001d1464f10f38bf5cef670523",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.16552",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/62806bde9beb.png",
+      "paper": "https://arxiv.org/abs/2404.16552",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31035",
+      "pdf": "https://arxiv.org/pdf/2404.16552#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两点一线与一点两线的投影几何",
+          "analysis": "上下两例都从相机中心穿过灰色像平面。红虚线连接空间点与像点，绿色和蓝色半透明扇面展示空间线段的投影约束，一眼可数出两种点线组合。",
+          "draw": "用上下两个相同视角画相机中心、倾斜像平面与空间特征。上例配两条点射线和一个线投影面，下例配一条点射线和两个异色投影面，像内线段用黑实线。",
+          "revise": "在上下示例之间增加间隙，分开相邻的绿色与蓝色扇面尖端。沿各条红虚线检查中心、像点和空间点共线，保持像平面上的黑线落在相应投影面内。"
+        }
+      }
+    },
+    {
+      "id": "b6dc3a32696e",
+      "title": "Every Language Model Has a Forgery-Resistant Signature",
+      "authors": "Matthew Finlayson, Xiang Ren, Swabha Swayamdipta",
+      "rank": "Oral",
+      "sha256": "701dcf7a9155cdc1cf292681014a408e85869e47a707b13d3face24d9b17e1c8",
+      "sourcePdfSha256": "0a45f283f72de8c93bbb30ef7bd2a2f5ac630f907fc4a323b3f9a8a579ef8bb6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.14086",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/b6dc3a32696e.png",
+      "paper": "https://arxiv.org/abs/2510.14086",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006817",
+      "pdf": "https://arxiv.org/pdf/2510.14086#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Logit outputs",
+      "content": {
+        "zh-CN": {
+          "heading": "双模型输出与单一椭圆轮廓",
+          "analysis": "蓝粉两个语言模型位于画面两端，弯箭头将输出送向中央。空心圆落在模型甲的倾斜椭圆上，叉号散在轮廓旁，借几何位置区分两组输出。",
+          "draw": "在白底上左右安放两个异色模型框，用细弧线分别指向空心圆与叉号。只描出第一组对应的倾斜椭圆，顶部用分开的细引线标注轮廓和输出点。",
+          "revise": "加重椭圆外轮廓，减淡跨过它的弧线，让空心圆中心仍压在轮廓上。调整上方说明的引线角度，避免与右侧输出箭头相接，保留叉号原有位置。"
+        }
+      }
+    },
+    {
+      "id": "47e3f7897832",
+      "title": "Cross-Entropy Is All You Need To Invert the Data Generating Process",
+      "authors": "Patrik Reizinger, Alice Bizeul, Attila Juhos, Julia E. Vogt, Randall Balestriero, Wieland Brendel, David Klindt",
+      "rank": "Oral",
+      "sha256": "dcb6cc353fa0ca95fe7cfe9e1d863014c92ba959493a4e0ee55096ae81250631",
+      "sourcePdfSha256": "b860573648d3df35e8ec1a0317cecb212312fa2aa727ed8429ba9a7370dbf8f6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.21869",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/47e3f7897832.png",
+      "paper": "https://arxiv.org/abs/2410.21869",
+      "conference": "https://iclr.cc/virtual/2025/poster/28737",
+      "pdf": "https://arxiv.org/pdf/2410.21869#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "分类头权重到双色簇的映射",
+          "analysis": "左端矩阵的三行以黑色弧线连向分散样本，中央横箭头标出实例判别损失。右端用红蓝同色连线把对应行引入圆内两簇，径向箭头表示类向量。",
+          "draw": "先画权重矩阵与三个离散端点，在横向学习箭头上下分别放交叉熵目标及样本、类别索引。右侧重画同一矩阵，以蓝虚线和红点线连接单位圆中的对应簇。",
+          "revise": "给右侧两条交叉弧线增加线型反差，把类向量标签移到圆周外侧。蓝色两行仍各自连接蓝簇内的不同点，勿将样本箭头与从圆心发出的类向量合并。"
+        }
+      }
+    }
+  ]
+}

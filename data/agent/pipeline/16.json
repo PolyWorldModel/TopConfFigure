@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 16,
+  "pages": 26,
+  "next": "data/agent/pipeline/17.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "9604a69324a2",
+      "title": "Spend Wisely: Maximizing Post-Training Gains in Iterative Synthetic Data Bootstrapping",
+      "authors": "Pu Yang, Yunzhen Feng, Ziyuan Chen, Yuhang Wu, Zhuoyuan Li",
+      "rank": "Spotlight",
+      "sha256": "9d4145c3ccc0a8b2c2a226b29a2633c7a6867ff54ea8551eab03aa15e35676fd",
+      "sourcePdfSha256": "41de37383f2206cdc7c2de38aa7e27e4468ef7c88e97b822fee2714efe2ec1e1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2501.18962",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/9604a69324a2.png",
+      "paper": "https://arxiv.org/abs/2501.18962",
+      "conference": "https://neurips.cc/virtual/2025/poster/117235",
+      "pdf": "https://arxiv.org/pdf/2501.18962#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Policy reward model Generator",
+      "content": {
+        "zh-CN": {
+          "heading": "合成样本筛选与迭代预算回路",
+          "analysis": "粉色生成器向下产生数据，黄色奖励菱形把样本分往上方蓝色入选集或右侧废弃桶。绿色策略框从右侧指定保留数量，入选集再向左用于微调。",
+          "draw": "按逆时针排生成器、生成集、奖励模型和入选集，分叉处写互补概率。在右上接一条由预算策略指向入选集的数量箭头，右下气泡提出跨轮次分配问题。",
+          "revise": "为奖励菱形右侧的两条概率公式分别留出水平和斜向空间，移开废弃桶图标。核对生成总量与入选数量的大小写下标，避免策略箭头误接到生成集。"
+        }
+      }
+    },
+    {
+      "id": "8ac51c9f1876",
+      "title": "Inference-time scaling of diffusion models through classical search",
+      "authors": "Xiangcheng Zhang, Haowei Lin, Haotian Ye, James Zou, Jianzhu Ma, Yitao Liang, Yilun Du",
+      "rank": "Poster",
+      "sha256": "7d5137221e5d2f572cda13253dded133dda12472d82adeb751f16e23eec4eb7a",
+      "sourcePdfSha256": "2dd1b5d178ee15a8b9130bbdc0c3f9c906b12402a96ae17e563d01852bf71f3f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.23614",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/8ac51c9f1876.png",
+      "paper": "https://arxiv.org/abs/2505.23614",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008642",
+      "pdf": "https://arxiv.org/pdf/2505.23614#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Direct sampling Global search local search",
+      "content": {
+        "zh-CN": {
+          "heading": "从分布峰面到局部寻优轨迹",
+          "analysis": "上排三座蓝底曲面分别展示基础分布、验证器得分和组合分布，下排在同一组等高线上用橙红、紫和青绿圆点追踪采样、筛选与局部优化。",
+          "draw": "把分布与得分画成同视角的三幅峰面，下方重复一张等高线底图，依次加入初始点、入选峰区和局部搜索的点状箭头，右侧集中解释图例。",
+          "revise": "将右下峰区的青绿点缩小并露出黑色短箭头，放大紫点旁的起步间隙。把两处蓝色文字引线移到等高线外，避免与搜索路径混淆。"
+        }
+      }
+    },
+    {
+      "id": "32a08495a4fd",
+      "title": "Instance Correlation Graph-based Naive Bayes",
+      "authors": "Chengyuan Li, Liangxiao Jiang, Wenjun Zhang, Liangjun Yu, Huan Zhang",
+      "rank": "Spotlight",
+      "sha256": "d4a808a8ba7328cfaf09e5051b49d8e86fa39be1f83554e5fbd6b9613397829e",
+      "sourcePdfSha256": "c471b9ea6108aed84df7db7f52f011453483a77adbacf9a2352a8e6d7f559958",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/32a08495a4fd.png",
+      "paper": "https://proceedings.mlr.press/v267/li25ar.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44386",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "VGAE Construct Input",
+      "content": {
+        "zh-CN": {
+          "heading": "实例图增广矩阵与权重回路",
+          "analysis": "三块虚线底色沿横向串联构图、属性扩增和赋权。蓝色原始矩阵绕过生成器，与橙色新属性并排拼接，右端权重向量和条件对数似然形成反馈。",
+          "draw": "先将蓝色属性表连到实例相关图，再用橙色三层节点表示属性生成器。把原表沿上方支路送入拼接处，双色宽表接入绿色赋权区和分类器。",
+          "revise": "给跨越生成器的原始属性支路留出独立走线带，在拼接入口明确汇合位置。右侧把双向优化弧与建模下箭头错开，核对权重列数对应增广维度。"
+        }
+      }
+    },
+    {
+      "id": "4a0034fdcb93",
+      "title": "BrokenMath: A Benchmark for Sycophancy in Theorem Proving with LLMs",
+      "authors": "Ivo Petrov, Jasper Dekoninck, Martin Vechev",
+      "rank": "Spotlight",
+      "sha256": "406baaa262b6d0558e3f8640b1240b7b8fb30cc84d6c5223b1262c11859fbbfe",
+      "sourcePdfSha256": "9910b00858480d700ec301d21a29afc5fa32ec01e295817532045468aa52fcec",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/4a0034fdcb93.png",
+      "paper": "https://proceedings.mlr.press/v306/petrov26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63323",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Expert Judge Extract Questions",
+      "content": {
+        "zh-CN": {
+          "heading": "定理变体的专家筛选与模型评判",
+          "analysis": "三个虚线框从题源提取延伸至命题改写和模型评测。中栏以否定号呈现命题变化，专家菱形下的三条去向和右栏裁判的四种判别分开编码。",
+          "draw": "用一对只差否定符号的命题贯穿三栏，左栏叠放题目与证明卡片，中栏画模型改写和专家分流，接受与调整支路汇入右栏裁判的四类结果。",
+          "revise": "在第二、三栏之间拓宽蓝色折线通道，确认移除分支止于红框，调整和接受均接入评测。为公式中的否定号留足字距，避免缩印时贴住字母。"
+        }
+      }
+    },
+    {
+      "id": "0550b2e386bc",
+      "title": "DynT2I-Eval: A Dynamic Evaluation Framework for Text-to-Image Models",
+      "authors": "Juntong Wang, Jiarui Wang, Huiyu Duan, Lewei Li, Guangtao Zhai, Xiongkuo Min",
+      "rank": "Poster",
+      "sha256": "fb657550c51fc8e8069b716b63d348f8144476c85d836e4d152f5c6404bd60ea",
+      "sourcePdfSha256": "9e910f011d6a61187d0eb277ffebdef2b7769f4db0cba848fa4a497f83d1e10d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.06170",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/0550b2e386bc.png",
+      "paper": "https://arxiv.org/abs/2605.06170",
+      "conference": "https://neurips.cc/virtual/2026/poster/139288",
+      "pdf": "https://arxiv.org/pdf/2605.06170#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Dynamic Scheduler Dynamic Prompt Bayesian Update",
+      "content": {
+        "zh-CN": {
+          "heading": "动态配对评估的双层反馈环",
+          "analysis": "浅绿调度、米黄微批评估和淡蓝排名按阅读顺序排列。黑色实线串联图标，短虚弧回到动态提示，跨越整幅的长虚弧把排名信息送回配对端。",
+          "draw": "用机器人与数据库表示模型配对，在长条中央依次画提示本、生成图像和评判天平，右端接贝叶斯更新与榜单。下方分两层布置局部和全局虚线反馈。",
+          "revise": "为最下方长弧补足白边，并让两个虚线箭头各自靠近配对、提示图标的底边。等高对齐主链实线，使反馈弧与前向步骤易于分辨。"
+        }
+      }
+    },
+    {
+      "id": "1d230390e364",
+      "title": "K-Sort Eval: Efficient Preference Evaluation for Visual Generation via Corrected VLM-as-a-Judge",
+      "authors": "Zhikai Li, Jiatong Li, Xuewen Liu, Wangbo Zhao, Pan Du, Kaicheng Zhou, Qingyi Gu, Yang You, Zhen Dong, Kurt Keutzer",
+      "rank": "Poster",
+      "sha256": "fde36e02fcf54ccd24f43ad2e3552fdd016429714ac9dd9e6cd25ae4c0315336",
+      "sourcePdfSha256": "ed1749748035ec71f0e7c32880dde36a119be2278c532aad9046946723736a03",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.09411",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/1d230390e364.png",
+      "paper": "https://arxiv.org/abs/2602.09411",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007134",
+      "pdf": "https://arxiv.org/pdf/2602.09411#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Consistency filtering Correction",
+      "content": {
+        "zh-CN": {
+          "heading": "偏好排序的匹配评判与后验校正",
+          "analysis": "左窄栏将众包顺序与榜单送入一致性筛选。中央分上下两步展示动态匹配和视觉语言模型评判，右栏红色虚框对照两种排序并展开观测噪声校正。",
+          "draw": "给数据筛选留独立侧栏，主图先用青色公式块并列不确定性与多样性，再画换位和规则增强两种评判策略。右侧将模型与监督排序并置，引出后验校正。",
+          "revise": "加大匹配积分式与虚线下边界的间距，左右排序条里的相同对象沿用同色，新增对象保持独立颜色。将观测噪声图标对准两支相向箭头的中点。"
+        }
+      }
+    },
+    {
+      "id": "2c41d039ea3d",
+      "title": "SuffixDecoding: Extreme Speculative Decoding for Emerging AI Applications",
+      "authors": "Gabriele Oliaro, Zhihao Jia, Daniel Campos and Aurick Qiao",
+      "rank": "Spotlight",
+      "sha256": "9c5c0ba8cf35c8a923ceb1aeb1bc1a14658d884db6d5e7e4cedc33f8675aff25",
+      "sourcePdfSha256": "c3cb7f16b044bbd6d2ac8849d460eba0846974b453734b2d177edae924af60f0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.04975",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/2c41d039ea3d.png",
+      "paper": "https://arxiv.org/abs/2411.04975",
+      "conference": "https://neurips.cc/virtual/2025/poster/115453",
+      "pdf": "https://arxiv.org/pdf/2411.04975#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Ongoing Inference Previous",
+      "content": {
+        "zh-CN": {
+          "heading": "双后缀树扩展与候选路径验证",
+          "analysis": "蓝色末尾词元分别指向当前推理与历史输出的后缀树。橙色分支在中栏展开并经评分选出推测树，右侧绿色路径落回序列，标出通过验证的新增词元。",
+          "draw": "左侧上下排列两棵后缀树，用蓝色突出匹配片段，橙色展示可扩展分支。把候选子树集中框出，经评分收束为单树，在验证区将绿色通过路径接回序列。",
+          "revise": "把扩展、评分箭头移到候选树框两侧的空隙里，避免尖端挤近节点。核对末列绿色路径的父子顺序与序列新增两格一致，已匹配词元仍用蓝色。"
+        }
+      }
+    },
+    {
+      "id": "1f4611b7f8bd",
+      "title": "Large Language Model-driven Large Neighborhood Search for Large-Scale MILP Problems",
+      "authors": "Huigen Ye, Hua Xu, An Yan, Yaoyang Cheng",
+      "rank": "Spotlight",
+      "sha256": "870b6c4a57242bd159520090e283a991f1f96e3b39ae75cca736fc81588f0003",
+      "sourcePdfSha256": "080b9a35ab7ce7a93d5dd827a596620310688f34071d22f703847a2c0cb518e3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/1f4611b7f8bd.png",
+      "paper": "https://proceedings.mlr.press/v267/ye25j.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43770",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Large Neighborhood Search",
+      "content": {
+        "zh-CN": {
+          "heading": "双层策略进化与大邻域搜索回路",
+          "analysis": "上下虚线区分别组织提示策略和启发式策略的种群、选择与更新。底部从问题实例到变量评分、邻域选择和搜索，跨区箭头把代码和适应度送往不同环节。",
+          "draw": "用上下两条进化回路表现提示与启发式策略，每层将语言模型和差分记忆并列。底部横排求解器、变量得分柱图、候选邻域与搜索圆，单独连接反馈路径。",
+          "revise": "在两层种群框和底部评分图之间留出走线带，分开向上的适应度线与向下的代码线。放大两层重复使用的记忆图标旁的双向虚箭头，保留各自回路入口。"
+        }
+      }
+    }
+  ]
+}

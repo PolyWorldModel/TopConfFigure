@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 10,
+  "pages": 26,
+  "next": "data/agent/pipeline/11.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "d84060e2aba0",
+      "title": "Beyond a Million Tokens: Benchmarking and Enhancing Long-Term Memory in LLMs",
+      "authors": "Mohammad Tavakoli, Alireza Salemi, Carrie Ye, Mohamed Abdalla, Hamed Zamani, J Ross Mitchell",
+      "rank": "Poster",
+      "sha256": "733750fa47d8d9629ca39a2ad7cf002739e62a7aba484525785ecbf119255639",
+      "sourcePdfSha256": "8ae85b00eb0f93f0717edb082f5471716f6c757670d7157dc5ba94df01fbb303",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.27246",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/d84060e2aba0.png",
+      "paper": "https://arxiv.org/abs/2510.27246",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006595",
+      "pdf": "https://arxiv.org/pdf/2510.27246#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Conversation Plan Plan Question",
+      "content": {
+        "zh-CN": {
+          "heading": "长对话基准生成的五栏回路",
+          "analysis": "五个点线框依次容纳计划、分批提问、对话、探测题溯源和人工验证。中央宽栏用两组判断菱形与回折线表现问答循环，末栏有效分支进入绿色题库，无效分支右转。",
+          "draw": "将长对话基准制作拆成五个编号竖栏，按复杂度分配宽度。子计划下画批次树，中栏区分用户与助手并展开追问回路，后两栏串联来源消息、题目答案和人工分流。",
+          "revise": "统一五栏序号位置，给中栏两条回路留独立外侧通道，把竖排判断条件转成贴线横排。复查各阈值对应的返回或前进箭头，保持无效题与入库题分开。"
+        }
+      }
+    },
+    {
+      "id": "9a1516c464c2",
+      "title": "Repoformer: Selective Retrieval for Repository-Level Code Completion",
+      "authors": "Di Wu, Wasi Uddin Ahmad, Dejiao Zhang, Murali Krishna Ramanathan, Xiaofei Ma",
+      "rank": "Oral",
+      "sha256": "f4a95c467fdb7b0640fd66c906e12c5d527dfaba4eae98d18adc4073d17cc497",
+      "sourcePdfSha256": "43e332033cef1aa4713c2c9906d199dda1352894e85de10a0805899961be7f5e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/9a1516c464c2.png",
+      "paper": "https://proceedings.mlr.press/v235/wu24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33155",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Retriever Repoformer Retrieval Decision",
+      "content": {
+        "zh-CN": {
+          "heading": "代码补全前的两条检索决策路径",
+          "analysis": "竖虚线分开两个待补全文件，蓝色框旁以三条短注说明上下文线索。左栏红色决策条后直接生成代码，右栏多出青色跨文件候选列表及第四项的局部展开框。",
+          "draw": "用两段有不同依赖关系的代码说明选择性检索。并列展示输入、模型决策和补全结果，在需要检索的一侧插入检索器与候选片段，侧边放大一项供读者追踪来源。",
+          "revise": "扩大右侧代码框的有效行宽，以等宽字和原缩进排出长导入行。把局部展开的两条青虚线固定在第四项边缘，检查左右决策条与各自补全内容没有串栏。"
+        }
+      }
+    },
+    {
+      "id": "dd314d48f84b",
+      "title": "Learnability-Guided Diffusion for Dataset Distillation",
+      "authors": "Jeffrey A. Chan-Santiago and Mubarak Shah",
+      "rank": "Poster",
+      "sha256": "4de2c395b0e7df4c4bc64f19989dc4507ff7509a20eb8d175b9410cab10122c5",
+      "sourcePdfSha256": "cdc2eb2d3237f5737863e7cd83c1af4cc9fcbd7f6896d69b3c96f89e870de06f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.00519",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/dd314d48f84b.png",
+      "paper": "https://arxiv.org/abs/2604.00519",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/39057",
+      "pdf": "https://arxiv.org/pdf/2604.00519#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "data distill probe",
+      "content": {
+        "zh-CN": {
+          "heading": "增量蒸馏的可学习性回路",
+          "analysis": "虚线两侧各有上下两次蒸馏，绿色数据筒用来训练，黄色数据筒用于探测。右侧特有的红线从上轮模型折返生成器，读者可对照底部准确率与损失。",
+          "draw": "左右复用生成器、数据筒、模型三列图标，按绿黄两行表达先训练再探测。只在引入指导的一侧从已训模型向下轮生成器画红色折线，末端并列两项测量。",
+          "revise": "把红色反馈线的起点固定在右上模型下方，在左折段上方留出标注空间。让两侧探测箭头等高，结果小框按准确率和损失对齐，避免读成前后两轮分数。"
+        }
+      }
+    },
+    {
+      "id": "de2882223f2b",
+      "title": "Improved Bounds for Swap Multicalibration and Swap Omniprediction",
+      "authors": "Haipeng Luo, Spandan Senapati, Vatsal Sharan",
+      "rank": "Spotlight",
+      "sha256": "ec191b2632f97c5c82e2175cb091c81c41777f1d5631f4bb2dbe54d452b968a1",
+      "sourcePdfSha256": "cee1b8397203bbcf1f65493fd85eed86642fb8d3e228f80bb1a4e940dce84043",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.20885",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/de2882223f2b.png",
+      "paper": "https://arxiv.org/abs/2505.20885",
+      "conference": "https://neurips.cc/virtual/2025/poster/115953",
+      "pdf": "https://arxiv.org/pdf/2505.20885#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "contextual swap regret (A) swap",
+      "content": {
+        "zh-CN": {
+          "heading": "两条归约路线在校准节点汇合",
+          "analysis": "上排四只青色框由实线串成主链，下排两框先横向连接，再从第二框上接主链。第一列另有向上点线，区分额外联系和两条路线共用的后半段。",
+          "draw": "将已有归约路线排成上方四节点链，新增两节点放在前两列下方。第二列用实箭头向上汇入二范数多重校准节点，第一列另绘竖直点线，框内保留字母索引。",
+          "revise": "加宽第二列容纳较长的校准术语，使上下框的范数下标对齐。放大第一列点线间隔，检查两条竖箭头均朝上，后续两步只从上排继续。"
+        }
+      }
+    },
+    {
+      "id": "362267f5c21c",
+      "title": "Beam Enumeration: Probabilistic Explainability For Sample Efficient Self-conditioned Molecular Design",
+      "authors": "Jeff Guo, Philippe Schwaller",
+      "rank": "Poster",
+      "sha256": "91c5c59d3e69f02d803554b743802775a8c52654f0e90a4d69f1d9ec9552e677",
+      "sourcePdfSha256": "fc6bdc8aeec7b80b50c3469cdf8c068b82182796767044c3b420ed27b016cb17",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2309.13957",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/362267f5c21c.png",
+      "paper": "https://arxiv.org/abs/2309.13957",
+      "conference": "https://iclr.cc/virtual/2024/poster/19358",
+      "pdf": "https://arxiv.org/pdf/2309.13957#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "环形采样流程与枚举分支细节",
+          "analysis": "左半以蓝色环箭头串起四个编号步骤，黄色高亮联系池中片段与样本。右上用绿蓝表格展开概率分支并指向池，右下逐行对照原有结构与骨架示例。",
+          "draw": "把四步循环画在左栏，中心标注枚举模块，沿圆周布置已有样例和模型图。以竖虚线隔出右栏，上方展示色块概率表与池图标，下方对齐三行文本片段、结构和骨架。",
+          "revise": "将环形步骤编号移至各自箭身中段，避开样例黑框和顶部说明。加宽右下两列标题间距，核实蓝色高亮字符范围、绿色与蓝色表格分支及黄色标记均沿用原图。"
+        }
+      }
+    },
+    {
+      "id": "3e4e43dd22d8",
+      "title": "CONCUR: A Framework for Continual Constrained and Unconstrained Routing",
+      "authors": "Peter Baile Chen, Weiyue Li, Dan Roth, Michael Cafarella, Samuel Madden, Jacob Andreas",
+      "rank": "Poster",
+      "sha256": "94f60b883a987ddedaa64409f32ba4772fc0e77b4a1f0df73014dfdbca2228e3",
+      "sourcePdfSha256": "7c8eed3451a943c957460f37bea6592cedc302d89aa5c5c923dc57d5b88f40f8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.09386",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/3e4e43dd22d8.png",
+      "paper": "https://arxiv.org/abs/2512.09386",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008172",
+      "pdf": "https://arxiv.org/pdf/2512.09386#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Computation strategy representations",
+      "content": {
+        "zh-CN": {
+          "heading": "双路任务表征与策略预测路由",
+          "analysis": "任务描述与策略卡片共同连接通用和专用表征，中部预测器下方另示策略集合扩展。右侧黄蓝表按行列出准确率与成本预测，两条路由分支最终汇入策略选择框。",
+          "draw": "从任务、模型和解码方式卡片引出上下两组表征，中心画按策略独立预测的模块，下方用编号圆点示意集合扩充。右侧设置三列表格，再经两条路由连接同一输出框。",
+          "revise": "加宽表格首列，避免模型名和解码方式挤在单元格边缘。把上方偏好与下方预算图标分别对准原图接入框，核查两条路由名称及其汇入最优策略的箭向。"
+        }
+      }
+    },
+    {
+      "id": "5a0848339e71",
+      "title": "TagBO: LLM-Driven Task-Aware Graph Bayesian Optimization for Scientific Discovery",
+      "authors": "Xinzhe Yuan, Zimu Zeng, Zhuo Chen, Jianshu Zhang, Jinzong Dong, Jingyi Chen, Nanyang Ye, Huan Xiong, Qinying Gu",
+      "rank": "Spotlight",
+      "sha256": "b0da4ad2a7574c2e68373a76088922e7c4fd1e302f961048f8311621f31bb62e",
+      "sourcePdfSha256": "ffcecf3376223eb57ac5a0e2cf66fe093ba41f25ef9b57155c79b4abba93674e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.14626",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/5a0848339e71.png",
+      "paper": "https://arxiv.org/abs/2610.14626",
+      "conference": "https://neurips.cc/virtual/2026/poster/148670",
+      "pdf": "https://arxiv.org/pdf/2610.14626#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Structural Graph Ranking",
+      "content": {
+        "zh-CN": {
+          "heading": "语义与结构双图汇入优化环",
+          "analysis": "顶部反应式旁列出三类变量，中层选碱作示例，绿、蓝两路分别把语义排名和理化描述符转成图。底层从右向左依次呈现融合图、联合空间与优化环。",
+          "draw": "用上下三层讲解反应条件搜索，顶层摆目标与候选表，中层让同一组碱在两张矩阵中逐行对齐，各自接节点图，再让紫色融合图经三类变量的联合表示通往橙色循环。",
+          "revise": "把两条灰色弯箭头的终点移到图融合区内，避免遮住虚线框。底排向左的连线留出独立走廊，保留碱的绿色八边形及排名与图一致性两项约束。"
+        }
+      }
+    },
+    {
+      "id": "f89662436438",
+      "title": "OminiControl2: Efficient Conditioning for Diffusion Transformers",
+      "authors": "Zhenxiong Tan, Qiaochu Xue, Xingyi Yang, Songhua Liu, Xinchao Wang",
+      "rank": "Poster",
+      "sha256": "e0ec78ded30ed95657097ee0654e93be1119191cf72788706d25e34d5c9b3620",
+      "sourcePdfSha256": "2086659278e76c9d5e2265d382f01295545abb0042d4973664a5999e34259d8c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.08280",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/f89662436438.png",
+      "paper": "https://arxiv.org/abs/2503.08280",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/40926",
+      "pdf": "https://arxiv.org/pdf/2503.08280#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Compress Condition token Noisy image token",
+      "content": {
+        "zh-CN": {
+          "heading": "网格中杯形条件标记的压缩与归位",
+          "analysis": "四个方格按箭头横排，红色杯形线稿先压到左上角，随后白色条件标记分散到蓝色噪声格上。末图删去空白标记，只留下含杯形笔画的中心四块。",
+          "draw": "用同尺寸网格演示条件图压缩。先放完整线稿，再把缩略图置于蓝色网格左上，随后按原空间位置铺开白色标记，最后仅保留携带线条的块。把操作名写在相邻图之间。",
+          "revise": "加深白色小方块的描边，稍微加粗红色杯沿和杯底，让第三、四格间的笔画可逐块核对。保持归位后四块的中心坐标，剪枝时不要把它们重新拼成连续图。"
+        }
+      }
+    }
+  ]
+}

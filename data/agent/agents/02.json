@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 2,
+  "pages": 11,
+  "next": "data/agent/agents/03.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "9200edd73bbd",
+      "title": "Prioritized Generative Replay",
+      "authors": "Renhao Wang, Kevin Frans, Pieter Abbeel, Sergey Levine, Alexei A. Efros",
+      "rank": "Oral",
+      "sha256": "2e252659218d26c0a5359c3da7e9f45c0d23c10ee34770d61e291628686b7653",
+      "sourcePdfSha256": "934761af4c10253962eb369dbb35f7dbcfe51425ff0c15519fcb069c44fb9ec9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.18082",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/9200edd73bbd.png",
+      "paper": "https://arxiv.org/abs/2410.18082",
+      "conference": "https://iclr.cc/virtual/2025/poster/30955",
+      "pdf": "https://arxiv.org/pdf/2410.18082#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Agent Memory Relevance",
+      "content": {
+        "zh-CN": {
+          "heading": "双记忆回路与两排动作帧",
+          "analysis": "左侧世界、实体记忆和智能体以红箭头闭环。下方浅青实线携真实样本向右，上方蓝色点线把按相关性生成的样本送回实体记忆。",
+          "draw": "以左侧三角交互环为起点，向右展开生成记忆。沿去程和回程各排三张仿真人偶动作帧，在脑形图标上方单独引入相关性条件。",
+          "revise": "加深下弧线以免浅青色融入白底，缩短右上条件箭与脑图标的间距。上下排图像边缘对齐，保留回传点线朝左的箭头。"
+        }
+      }
+    },
+    {
+      "id": "d7003650a630",
+      "title": "Multi-agent Architecture Search via Agentic Supernet",
+      "authors": "Guibin Zhang, Luyang Niu, Junfeng Fang, Kun Wang, Lei Bai, Xiang Wang",
+      "rank": "Oral",
+      "sha256": "6b15e2efca740a7e83cbd080889eb28514fb12551ecfc5575522e33f8033a691",
+      "sourcePdfSha256": "dff46ffd1563333346fec771fe6ec778ac12eee898c155d3ce33c450ac674e54",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/d7003650a630.png",
+      "paper": "https://proceedings.mlr.press/v267/zhang25bi.html",
+      "conference": "https://icml.cc/virtual/2025/oral/47201",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Building Blocks Agentic Supernet",
+      "content": {
+        "zh-CN": {
+          "heading": "超网按三类任务采样协作结构",
+          "analysis": "左侧图例和小流程解释不同模块，中间为全连接候选超网。绿、红、蓝三行依次展示算术、物理和编程查询，沿稀疏选中路径展开各自的协作图。",
+          "draw": "将模块图例置左，四层候选超网居中。向右分三行放入不同复杂度的查询，保留虚圈表示未选节点，用实箭头标实际路径，行末展开工具与反馈回路。",
+          "revise": "压淡采样框斜纹，区分浅黄与橙色节点，避免推理和辩论模块混色。放宽最右栏，让工具分支与反馈箭头各有通道，逐行对照节点与结构标题。"
+        }
+      }
+    },
+    {
+      "id": "64d1dba0e92d",
+      "title": "LASER: Learning Active Sensing for Continuum Field Reconstruction",
+      "authors": "Huayu Deng, Jinghui Zhong, Xiangming Zhu, Yunbo Wang, Xiaokang Yang",
+      "rank": "Oral",
+      "sha256": "01847d84d01ab8ec0a958f6cb7058bd320824f60ab4ada7b095cf7fea1eb8354",
+      "sourcePdfSha256": "ef04dbbd0c033219d90e4648f7cd0464fc620a806967c861dee4dc12a3aa677e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/64d1dba0e92d.png",
+      "paper": "https://proceedings.mlr.press/v306/deng26y.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71040",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Agent action Observations",
+      "content": {
+        "zh-CN": {
+          "heading": "主动感知闭环与物理场时序",
+          "analysis": "智能体与世界模型隔空相对，上弧传递动作，下弧送回稀疏观测，内圈以两幅场图的误差表示奖励。右侧时间轴逐行配对物理状态与潜表示。",
+          "draw": "画一条围绕智能体和世界模型的椭圆反馈路径，在上方热图叠白色方向箭头，下方热图点出观测位置。中心放重建误差范数，侧栏沿向下时间轴排列场图和叠片。",
+          "revise": "减轻外圈灰箭头的厚度，给中央范数的帽号、下标与回程箭头留白。侧栏每组场图与潜表示对齐，核对观测的下一步下标以及两个锁图标的开合状态。"
+        }
+      }
+    },
+    {
+      "id": "0dbd8fad9dfa",
+      "title": "AI-for-Science Low-code Platform with Bayesian Adversarial Multi-Agent Framework",
+      "authors": "Zihang Zeng, Jiaquan Zhang, Pengze Li, Yuan Qi, Xi Chen",
+      "rank": "Poster",
+      "sha256": "346eb8a69ebb4177747a3f4a6fac78b77593277762697b6c6c0f20c0edf2f87c",
+      "sourcePdfSha256": "145a85a1ad288311d4b11657dd73ba05134e19d5faa87e5ccbfb33a8517fc9e9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.03233",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/0dbd8fad9dfa.png",
+      "paper": "https://arxiv.org/abs/2603.03233",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010820",
+      "pdf": "https://arxiv.org/pdf/2603.03233#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "代码生成从单模型到多角色回路",
+          "analysis": "浅绿、浅蓝、浅紫三框依次容纳单模型生成、角色协作和贝叶斯对抗框架。任务、代码和角色图标贯穿三栏，右侧新增领域知识、测试和优化反馈路径。",
+          "draw": "把同一代码任务画成三种协作方式，左栏只接单个生成者，中栏围绕管理者连开发与评估角色，右栏增加计划、测试用例、贝叶斯优化和结果回传。底部汇总图标释义。",
+          "revise": "将两枚跨栏彩箭头置于框间留白，避免与内部黑色消息箭头混读。右栏拉开测试栈、代码页和优化图标，沿底边检查反馈箭头是否从评估报告返回管理者。"
+        }
+      }
+    },
+    {
+      "id": "a8582c71cf1b",
+      "title": "Online Matching with Stochastic Rewards: Provable Better Bound via Adversarial Reinforcement Learning",
+      "authors": "Qiankun Zhang, Aocheng Shen, Boyu Zhang, Hanrui Jiang, Bingqian Du",
+      "rank": "Oral",
+      "sha256": "a7ded2e892e03f5ea79f0fd40d4e83d22b258e178be925f1f1e56e6eedc50f23",
+      "sourcePdfSha256": "54caaa0fe8f08b472272940d6a4e2d95d0dc860216a8627c1fb7ba24f449d521",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/a8582c71cf1b.png",
+      "paper": "https://proceedings.mlr.press/v235/zhang24bf.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35522",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Environment Policy Agent",
+      "content": {
+        "zh-CN": {
+          "heading": "对抗双方的双层强化学习回路",
+          "analysis": "左右虚线框内的智能体与环境上下倒置，各自形成观测、动作和奖励回路。两条更粗的跨框弧线把最坏情形实例送往右侧，再将鲁棒算法回传左侧。",
+          "draw": "用黑白线稿画一对反向排布的强化学习系统，把策略与学习算法嵌在智能体内。局部交互用细直角箭头，跨系统的实例和算法交换沿上下两条粗弧标注。",
+          "revise": "加宽两侧虚线框的内部边距，让观测和动作竖排字与箭杆分离。将顶端实例标签略抬高，检查两条外弧仍分别指向对侧环境，奖励箭头仍指向学习算法。"
+        }
+      }
+    },
+    {
+      "id": "fc60ecc6047f",
+      "title": "OMAC: A Holistic Optimization Framework for LLM-Based Multi-Agent Collaboration",
+      "authors": "Shijun Li, Hilaf Hasson, Joydeep Ghosh",
+      "rank": "Oral",
+      "sha256": "b561343eaa68f7795508e38f8c9e250727d5454264f93e960d214b81940abe2b",
+      "sourcePdfSha256": "14e3d79ab668ce88c40d21d32b3326be3dc189ec7bcdb3d7a40c43218eee971d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/fc60ecc6047f.png",
+      "paper": "https://proceedings.mlr.press/v306/li26bf.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71174",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "正负样本驱动的协作优化闭环",
+          "analysis": "上排由初始化器生成一列候选智能体，逐行经过协作与评分。绿色虚线从右侧折回正负样本框，经对比器产生优化候选，再由灰色上行箭头送回候选池。",
+          "draw": "以机器人图标表示初始化器和对比器，将候选、协作、得分装进三列淡色圆角框。下方画正负配对框与优化结果，用外围绿色虚线和带加号的回箭头闭合流程。",
+          "revise": "加大下排两个长标题间距，将正负样本框与比较器水平居中。让上排同一候选的三列图标严格对齐，保留回流箭头指向候选池及其新增标记。"
+        }
+      }
+    },
+    {
+      "id": "3f5452d2403b",
+      "title": "Norm Enforcement for AI Agents: Robustly Shaping Behavior in Multi-Agent Systems",
+      "authors": "Yaowen Ye and Jacob Steinhardt",
+      "rank": "Spotlight",
+      "sha256": "b8be43954742c1f362ae31f628327bbc45da7481908706430bc086b8078888ad",
+      "sourcePdfSha256": "8a844fd35af9fffa858c63e244d1b28d97dab34db7b463589ed7cafef0f38f84",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.09766",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/3f5452d2403b.png",
+      "paper": "https://arxiv.org/abs/2607.09766",
+      "conference": "https://neurips.cc/virtual/2026/poster/151090",
+      "pdf": "https://arxiv.org/pdf/2607.09766#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Reward Report ideal",
+      "content": {
+        "zh-CN": {
+          "heading": "智能体举报网络与处罚权衡曲线",
+          "analysis": "左侧用五种箭头区分发帖、回报、消息、举报和用户互动，中间括号对应两类智能体的行为。右图以误罚率和正确处罚率为轴，用带误差棒的端点比较机制。",
+          "draw": "将规范执行问题分成互动网络、行为分类和处罚效果三栏。用不同图标区分守规者与违规者，旁列行为摘要，右图用多色曲线和对角参考线展示处罚权衡。",
+          "revise": "压低中部灰色示例的视觉权重，增加括号与网络间的间隔。放大右图近邻端点的标记差异，保留横纵误差棒及指向左上角的理想方向。"
+        }
+      }
+    },
+    {
+      "id": "a70c2ab95306",
+      "title": "The Consensus Game: Language Model Generation via Equilibrium Search",
+      "authors": "Athul Paul Jacob, Yikang Shen, Gabriele Farina and Jacob Andreas",
+      "rank": "Spotlight",
+      "sha256": "d0e4bd93ad42f28673cb531741fe8f3f2d71a6ceb7e31fba6fee6393298a84fb",
+      "sourcePdfSha256": "7ca95df011d2804ddd52d1b4bb8838476b15600fafd5d877c962dea562ca05e2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.09139",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/a70c2ab95306.png",
+      "paper": "https://arxiv.org/abs/2310.09139",
+      "conference": "https://iclr.cc/virtual/2024/poster/17870",
+      "pdf": "https://arxiv.org/pdf/2310.09139#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "GENERATOR DISCRIMINATOR correct",
+      "content": {
+        "zh-CN": {
+          "heading": "生成判别共识与信号博弈树",
+          "analysis": "左侧把生成器和判别器的候选连线并排展示，经均衡搜索汇入共识排序。右侧以圆、方、倒三角标出自然、生成和判别节点，跨枝虚弧连接同一信息集。",
+          "draw": "左栏以一道事实问答展示两方各自判断与协调后的排名，右栏画二人序贯信号博弈树。用分支区分初始状态和候选回答，用虚弧连判别节点，叶端标收益对。",
+          "revise": "将右侧示例路径的粗糙描边改为平滑粗线，错开候选文字与分支。让两条跨枝虚弧的交叉处不出现节点，逐个核对叶端收益对与选择的对应。"
+        }
+      }
+    }
+  ]
+}

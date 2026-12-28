@@ -1,0 +1,202 @@
+{
+  "purpose": "geometry",
+  "page": 24,
+  "pages": 24,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "c3d331e44fcc",
+      "title": "TTVD: Towards a Geometric Framework for Test-Time Adaptation Based on Voronoi Diagram",
+      "authors": "Mingxi Lei, Chunwei Ma, Meng Ding, Yufan Zhou, Ziyun Huang, Jinhui Xu",
+      "rank": "Poster",
+      "sha256": "0303c054909f9941154c380581254000ddca15ac834292f394dba91e70d284b6",
+      "sourcePdfSha256": "d279e7ece70de4df2a021ff4617504fd73add4d32b24250bc79f86a90153cc13",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.07980",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/c3d331e44fcc.png",
+      "paper": "https://arxiv.org/abs/2412.07980",
+      "conference": "https://iclr.cc/virtual/2025/poster/30927",
+      "pdf": "https://arxiv.org/pdf/2412.07980#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "数字点云分区与适应后重排",
+          "analysis": "上排从受扰数字点云展开三种空间划分，黑线勾出不同多边形边界。绿色分支从原数据引到下排四种适应结果，右侧旋转数字与色阶提示自监督变换。",
+          "draw": "搭建两行四列圆角散点窗，上排保留同一点云，依次叠加普通、加权及增强分区。由首图向下分出四个绿色箭头连接各方法结果，准确率置于方法名称下方。",
+          "revise": "减细粗黑外框和分区线，保留增强图中央狭小多边形。右侧每个色点对准相应旋转数字，绿色分支从原始受扰数据统一出发，避免上下列被误读为一一配对。"
+        }
+      }
+    },
+    {
+      "id": "2ccb91b91ab4",
+      "title": "Toward a Unified Geometry Understanding : Riemannian Diffusion Framework for Graph Generation and Prediction",
+      "authors": "Yisen Gao, Xingcheng Fu, Qingyun Sun, Jianxin Li, Xianxian Li",
+      "rank": "Poster",
+      "sha256": "8165a0a48af2daefb3a08f29032ce3bef5717c8143e8a401eaf77e49e2cafc1a",
+      "sourcePdfSha256": "075eb970d431bd6eb104ad83c39ed6beeafdec03951cf085aba0eb3e2fe7ac2f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.04522",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/2ccb91b91ab4.png",
+      "paper": "https://arxiv.org/abs/2510.04522",
+      "conference": "https://neurips.cc/virtual/2025/poster/118133",
+      "pdf": "https://arxiv.org/pdf/2510.04522#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "图扩散与三级潜表示点云",
+          "analysis": "左图由下至上排列图数据、双向扩散和三类任务。右图把对应的任务缩略图放在三维散点周围，用青三角、红圆和橙菱形指认不同层级的表示。",
+          "draw": "左半从特征矩阵、树、网格和环引向扩散序列，再分出节点、边与整图任务。右半将三类表示投到同一三维坐标系，以匹配点形的彩框和引线连接任务示例。",
+          "revise": "右图缩小红色散点并增加透明度，使交叠区的青色三角仍可辨认。把橙框移出坐标刻度区，核对三种点形与示例框对应，保留左图正反扩散方向。"
+        }
+      }
+    },
+    {
+      "id": "9f3b732aa26a",
+      "title": "Stable Deep Reinforcement Learning via Isotropic Gaussian Representations",
+      "authors": "Ali Saheb Pasand, Johan Obando-Ceron, Aaron Courville, Pouya Bashivan, Pablo Samuel Castro",
+      "rank": "Spotlight",
+      "sha256": "2d5925269e5b251e830b056155050ff3b12635562a2a885cdebdb36f7e8f4f29",
+      "sourcePdfSha256": "7e8ef5b8ff4c532f5b572d4ffcbc18804909456921df5d7ae496bdd7aadfae24",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/9f3b732aa26a.png",
+      "paper": "https://proceedings.mlr.press/v306/pasand26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62436",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "误差向量沿双侧曲线收缩",
+          "analysis": "两个坐标系都从原点引出成对的蓝色误差向量，红线依次连接端点。左图向量长度起伏，右图两支轨迹向原点收拢，顶部橙字说明导数符号条件。",
+          "draw": "并排画两种跟踪状态，在无刻度直角坐标中用共原点蓝箭头标记四个时刻的误差。让红色轨迹在左图向外回摆、右图逐次靠近中心，沿对应端点标时间下标。",
+          "revise": "右图原点附近的两枚末端箭头容易和横轴重叠，调细轴线并把末项下标移到两侧。保持端点坐标及连线次序，左图保留向外突出的转折。"
+        }
+      }
+    },
+    {
+      "id": "7e218d1378f3",
+      "title": "Toward Stable Value Alignment: Introducing Independent Modules for Consistent Value Guidance",
+      "authors": "Wenhao Chen, Sirui Sun, Shengyuan Bai, Guojie Song",
+      "rank": "Spotlight",
+      "sha256": "fe11dc16f5c12a2b05e3d6fe473d55472a1f98b695a6c953e3b31f8578574db3",
+      "sourcePdfSha256": "c1d882a8e8245138eaf30bdd7c564d76ed2953a729546a918df3221e32a4b4e2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/7e218d1378f3.png",
+      "paper": "https://proceedings.mlr.press/v306/chen26dw.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64079",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "残差曲面与价值平面的投影校正",
+          "analysis": "蓝色起伏曲面上，黑色虚实路径从隐藏状态附近分开。上层橙色平面内两个同心色斑由校正向量连接，蓝虚线和红色回指箭头将投影、目标与原状态串起。",
+          "draw": "用上下分离的曲面和平面表达残差空间与低维价值空间。把当前状态投影到上层偏移点，以水平箭头连到稳定目标，再向下画引导箭头，曲面上保留两种后续路径。",
+          "revise": "将校正向量文字挪至黑箭头上方，放大两枚色斑中心。下层拆开任务信号箭头和虚线路径的起始线段，保持红箭头指回隐藏状态，避免与蓝色投影线混淆。"
+        }
+      }
+    },
+    {
+      "id": "1699f9145d64",
+      "title": "Towards Efficient LLMs Annealing with Principled Sample Selection",
+      "authors": "Yuanjian Xu, Jianing Hao, Wanbo Zhang, Zhong Li, Guang Zhang",
+      "rank": "Spotlight",
+      "sha256": "b3138314f4bb7816594aa53e8518ae91cca85d92f3d9225b72ddbb95be526a69",
+      "sourcePdfSha256": "86548d059161103b7401722201dd29be35146976820a4107a08f2fdb69b06f3f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/1699f9145d64.png",
+      "paper": "https://proceedings.mlr.press/v306/xu26q.html",
+      "conference": "https://icml.cc/virtual/2026/poster/66576",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "等高线峡谷中的训练与退火轨迹",
+          "analysis": "两个透视损失谷底都用金星定位，左图蓝线在陡壁之间反复横跳，右图在绿色约束区内以红色折线逐步接近谷底。紫色虚实箭头另示两类曲率方向。",
+          "draw": "并排绘制同视角的三维等高线谷地，以蓝点和带箭头的线段示意迭代。左幅拉长横向摆动，右幅标出约束区与收窄的退火轨迹，分别标示纵向下降信号强弱。",
+          "revise": "降低峡谷背面的等高线黑度，让左右轨迹的箭头从背景中显出。将右下方约束文字移离金星及最后一段路径，核对紫色实线、虚线方向与顶部图例相符。"
+        }
+      }
+    },
+    {
+      "id": "5ba6a633f3d7",
+      "title": "Towards Pareto-Optimal Tool-Integrated Agents with Pareto Ranking Policy Optimization",
+      "authors": "Junyi Li, Xiaowei Qian, Yingyi Zhang, Wenlin Zhang, Guojing Li, Sheng Zhang, Xiao Han, Yichao Wang, Xiangyu Zhao",
+      "rank": "Spotlight",
+      "sha256": "417757593daab19389983d5ff74b6272388c12c13522576d8798d27403a4b4a5",
+      "sourcePdfSha256": "13a701293fa392c88e57f857c7edcd99cc0aca698f41cccb9ce9e6ed02070137",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/5ba6a633f3d7.png",
+      "paper": "https://proceedings.mlr.press/v306/li26es.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65819",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Low Accuracy High Accuracy Stage 1",
+      "content": {
+        "zh-CN": {
+          "heading": "凸包虚线与帕累托前沿两段寻优",
+          "analysis": "准确率和效率坐标上，蓝色前沿与橙色虚线围出非凸区域。绿色折线路径停在边界接触点，紫色箭头沿前沿向下到达黄星，呈现两阶段优化的衔接。",
+          "draw": "在双目标平面画带内凹段的蓝色前沿，用橙色虚线连接两处凸包接触点。先以绿色多步箭头标出不同权重的移动，再沿真实前沿叠画紫色轨迹至星形驻点。",
+          "revise": "收窄右上图例，将非凸区文字的黑引线落在橙虚线与蓝曲线之间。用更细的紫色轨迹露出其下的蓝边，保留绿色终点、紫色起点和橙色接触点重合。"
+        }
+      }
+    }
+  ]
+}

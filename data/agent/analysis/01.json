@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 1,
+  "pages": 20,
+  "next": "data/agent/analysis/02.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "b39bb2545d93",
+      "title": "Addressing divergent representations from causal interventions on neural networks",
+      "authors": "Satchel Grant, Simon Jerome Han, Alexa R. Tartaglini, Christopher Potts",
+      "rank": "Oral",
+      "sha256": "65a871353de3b961ab5993b1067b849eb736288ffba37e66612c9a7f99208a2a",
+      "sourcePdfSha256": "ef4979c9ae6cef6fd97f2d76bee6d9d9069543f454c6804d5a1a039f45c66421",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.04638",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/b39bb2545d93.png",
+      "paper": "https://arxiv.org/abs/2511.04638",
+      "conference": "https://iclr.cc/virtual/2026/oral/10008488",
+      "pdf": "https://arxiv.org/pdf/2511.04638#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "隐藏层干预与偏斜区域",
+          "analysis": "左图用两张透视平面承载隐藏表示，蓝紫虚线给出自然路径，红橙实线展示干预后的分岔。右图在同一组点云下叠加斜向色带，显示区域边界的影响。",
+          "draw": "将干预位置画成空心节点，沿两层散点平面引出指向不同输出的实线，与自然路径的点线对照。右侧纵排两幅相同网格的散点图，在下图着色标记隐藏和休眠区域。",
+          "revise": "降低隐藏层白色平面的遮挡，让分岔前的两条实线均可追踪。分开底部路径与点云图例，保持输出端双色圆点和下图斜带边界的原有对应。"
+        }
+      }
+    },
+    {
+      "id": "18f118e9a977",
+      "title": "A Mechanistic Understanding of Alignment Algorithms: A Case Study on DPO and Toxicity",
+      "authors": "Andrew Lee, Xiaoyan Bai, Itamar Pres, Martin Wattenberg, Jonathan K. Kummerfeld, Rada Mihalcea",
+      "rank": "Oral",
+      "sha256": "6c82e4f0306027858e678e65e1d51590d2a0ee2dedb8cbbad3960f8990d20b16",
+      "sourcePdfSha256": "5b7939e39f54e586866790b897461dad9bbbea9b7bd40152538864590db9d6b8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/18f118e9a977.png",
+      "paper": "https://proceedings.mlr.press/v235/lee24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35502",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Layer",
+      "content": {
+        "zh-CN": {
+          "heading": "目标词概率的逐层跃升",
+          "analysis": "蓝橙曲线在浅层贴近零线，到末段逐渐分离。纵向灰带定位关键层，横轴长短刻度交替，使注意力之后的中间读数也能对应到层次。",
+          "draw": "沿网络深度排列整层和中间层刻度，以两条细色带包覆模型的平均目标词概率曲线。在关键区间插入窄灰条，末端另标最终输出，图例留在左上。",
+          "revise": "压细横轴底线以露出前段接近零的曲线，缩短中间层刻度。把三条灰带放在误差带之下，检查它们仍对应原来的子层区间，末端标记单独保留。"
+        }
+      }
+    },
+    {
+      "id": "ab28a9b0f658",
+      "title": "Addressing Misspecification in Simulation-based Inference through Data-driven Calibration",
+      "authors": "Antoine Wehenkel, Juan L. Gamella, Ozan Sener, Jens Behrmann, Guillermo Sapiro, Joern-Henrik Jacobsen, Marco Cuturi",
+      "rank": "Oral",
+      "sha256": "88b40428f8ef6493ce40255c092b4b0a131d4e53604f08cbe2254f3bd55f7ecf",
+      "sourcePdfSha256": "6d15406f1bdbe1faf37c9abe6a80afe9c378a9f142dd4e880242772e36b894cd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/ab28a9b0f658.png",
+      "paper": "https://proceedings.mlr.press/v267/wehenkel25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43556",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "Observations Real RoPE",
+      "content": {
+        "zh-CN": {
+          "heading": "四组合成任务的观测对与双指标",
+          "analysis": "每张浅灰横卡左端配对展示模拟与真实观测，中央和右侧分别画两项指标随校准集规模的变化。带标记折线对应不同规模，无标记水平线给出固定参照。",
+          "draw": "按四项合成任务分行，保留每行的参数式与两份观测小图。中列绘 LPP，右列绘 ACAUC，标题注明前者越高越好、后者越接近零越好。",
+          "revise": "给每格左缘的基准名称设独立标签区，近邻标签用短线引至真实高度。保留中列在 Prior 以下的对数刻度和右列零值位置，左端观测对均按模拟、真实排列。"
+        }
+      }
+    },
+    {
+      "id": "746865198dbc",
+      "title": "Enhancing Preference-based Linear Bandits via Human Response Time",
+      "authors": "Shen Li, Yuyang Zhang, Zhaolin Ren, Claire Liang, Na Li, Julie A. Shah",
+      "rank": "Oral",
+      "sha256": "74119ade58f5ed3ed55b605fd1b37bcc67b5ae371c61206750a499215393359b",
+      "sourcePdfSha256": "b493a27a291f676acc10e19b09b66fdcf2e495d165835e0182f938ea924e8d65",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.05798",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/746865198dbc.png",
+      "paper": "https://arxiv.org/abs/2409.05798",
+      "conference": "https://neurips.cc/virtual/2024/poster/94568",
+      "pdf": "https://arxiv.org/pdf/2409.05798#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "tnondec Time (sec)",
+      "content": {
+        "zh-CN": {
+          "heading": "决策时间分段与双阈值响应",
+          "analysis": "左图红线先水平再随机起伏，触及上边界时结束，双层括号拆出非决策时间与证据累积时间。后两格用橙绿曲线和阴影对比不同阈值下的时间与选择。",
+          "draw": "横向三联图先展示一次二选一决策，画上下吸收边界，并用嵌套括号标明总时长及两段组成。后两格固定横轴为漂移量，在各自阈值下绘两变量均值与标准差带。",
+          "revise": "将左图的分段括号接点对准红线开始起伏的位置，总时长右端对准触界时刻。后两格共用纵轴范围，把右图图例挪离零点附近的橙色带峰顶。"
+        }
+      }
+    },
+    {
+      "id": "bedf5bbe8d4d",
+      "title": "Conformal Prediction as Bayesian Quadrature",
+      "authors": "Jake C. Snell, Thomas L. Griffiths",
+      "rank": "Oral",
+      "sha256": "7f4790387c67f0995cc4b08cc8b494d067f63ef0a224dd354a24652db7d8de1c",
+      "sourcePdfSha256": "66ded9eeb168e102584b881894e9fb548cb94bf1babb7a483cafdc206082e5cc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/bedf5bbe8d4d.png",
+      "paper": "https://proceedings.mlr.press/v267/snell25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45390",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "分位曲线经矩形求积得到损失密度",
+          "analysis": "左栏蓝色曲线族穿过三枚观测点，中栏以多重透明矩形呈现分位间距和右端求积，黑色水平段标出损失层级。右栏换成损失横轴，显示单峰密度。",
+          "draw": "把推断过程拆为曲线、面积和密度三种视图。前两幅共享分位水平与损失上界，按相同高度放置观测点和矩形平台，末幅另以损失为横轴绘制蓝色概率密度。",
+          "revise": "降低中幅矩形的累计不透明度，让窄间隔的竖边和三枚黑点仍可见。将左图分位点下标移出曲线汇聚区，右图上方留足空间放条件密度及其上标。"
+        }
+      }
+    },
+    {
+      "id": "c9e53122d1b6",
+      "title": "Extending Sequence Length is Not All You Need: Effective Integration of Multimodal Signals for Gene Expression Prediction",
+      "authors": "Zhao Yang, Yi Duan, Jiwei Zhu, Ying Ba, Chuan Cao, Bing Su",
+      "rank": "Oral",
+      "sha256": "56173b6a3e11b4b5b3c336dbecbb39d4bf0adcd706759fbb7cab9b16d542cbf9",
+      "sourcePdfSha256": "120030e4bc781ada4ab568d13479de29a719bd38f9b2f6ece3f154a9a0af3969",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.21550",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/c9e53122d1b6.png",
+      "paper": "https://arxiv.org/abs/2602.21550",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006688",
+      "pdf": "https://arxiv.org/pdf/2602.21550#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "input Degradation Strong",
+      "content": {
+        "zh-CN": {
+          "heading": "染色质环与信号消融六联图",
+          "analysis": "上排从增强子与转录起点的空间接近，过渡到长序列模型和多模态信号轨道。下排用双折线及两组柱图区分长度、信号加入和测试时移除。",
+          "draw": "安排两行三列，上方并列染色质环、由中心向两端渐变的序列权重及围绕转录起点的三色峰图。下方用相关系数展示长度扫描与两种不同的消融设置。",
+          "revise": "把两张柱图的训练和测试条件移到醒目的副标题，给全信号基准统一色标。保留各自纵轴范围和柱顶读数，拉开左图密集的斜排长度刻度。"
+        }
+      }
+    },
+    {
+      "id": "8cfcc298a963",
+      "title": "State Entropy Regularization for Robust Reinforcement Learning",
+      "authors": "Yonatan Ashlag, Uri Koren, Mirco Mutti, Esther Derman, Pierre-Luc Bacon, Shie Mannor",
+      "rank": "Oral",
+      "sha256": "f636f5528abdc37d65ab712d3f145de470deb497b99d3b056e57f0e741407cce",
+      "sourcePdfSha256": "987e1e6e031eba8758e889251b2ed514cf486d7f15773205dcbaaf0b08d84dc3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.07085",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/8cfcc298a963.png",
+      "paper": "https://arxiv.org/abs/2506.07085",
+      "conference": "https://neurips.cc/virtual/2025/oral/130279",
+      "pdf": "https://arxiv.org/pdf/2506.07085#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Standard RL State Entropy Regularization goal",
+      "content": {
+        "zh-CN": {
+          "heading": "障碍扰动前后的机械臂轨迹",
+          "analysis": "左图给出机械臂场景，右侧两幅轨迹图以同一绿星定位目标。金、橙、紫三束半透明路径在加入红色方障碍后呈现不同的绕行范围。",
+          "draw": "用场景截图引出标称环境和局部扰动两个等比例视窗。将三种强化学习策略的实测轨迹分色叠画，目标标绿星，只在扰动视窗标出阶梯状红色障碍。",
+          "revise": "让金色轨迹与橙色轨迹在重叠处仍能分辨，图例同步调整色差。绿星放在轨迹上层，固定两窗的起点、目标与坐标尺度，勿平滑掉障碍附近的折返。"
+        }
+      }
+    },
+    {
+      "id": "4fa249509ff4",
+      "title": "Superposition Yields Robust Neural Scaling",
+      "authors": "Yizhou Liu, Ziming Liu, Jeff Gore",
+      "rank": "Oral",
+      "sha256": "0dcbd1fd590a4221bd00499386eef7cce57a3563fe3574d7c1cefee91d7569bf",
+      "sourcePdfSha256": "162bf1c6bc1454ee58d81f93a96f9aa507a71cad5f2bbe08d883d02c15f7e772",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.10465",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/4fa249509ff4.png",
+      "paper": "https://arxiv.org/abs/2505.10465",
+      "conference": "https://neurips.cc/virtual/2025/oral/130285",
+      "pdf": "https://arxiv.org/pdf/2505.10465#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Superposition Weak superposition Feature",
+      "content": {
+        "zh-CN": {
+          "heading": "叠加向量与双对数损失曲线",
+          "analysis": "上排借三维虚轴对照互不重叠的表示和多方向共享表示。下排用圆点与方点区分弱、强叠加，右图另外叠画灰色语言模型样本和黑色趋势线。",
+          "draw": "左右各放一组空间向量示意和双对数损失图。用绿橙蓝对应三种特征重要性衰减形式，保留斜率参照三角，在强叠加图右上叠入真实模型散点及拟合线。",
+          "revise": "把上排倾斜的说明移离虚轴箭头，给浅黄向量标签加深描边。下排单独安置三色图例，右图灰点减淡以看清黑色拟合线，保持两图原有对数范围。"
+        }
+      }
+    }
+  ]
+}

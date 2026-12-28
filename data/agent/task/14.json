@@ -1,0 +1,264 @@
+{
+  "purpose": "task",
+  "page": 14,
+  "pages": 15,
+  "next": "data/agent/task/15.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "2caf2fbc231e",
+      "title": "POGEMA: A Benchmark Platform for Cooperative Multi-Agent Pathfinding",
+      "authors": "Alexey Skrynnik, Anton Andreychuk, Anatolii Borzilov, Alexander Chernyavskiy, Konstantin Yakovlev, Aleksandr Panov",
+      "rank": "Poster",
+      "sha256": "a471d519dea52135fc8bc9ecf255ec322a4b8caf005c689ebf6e0cda4851ea80",
+      "sourcePdfSha256": "eb871bc2a41fce87594ff8027dadc26c1d4b4f8251a4bd9d027569a8551d56ce",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.14931",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/2caf2fbc231e.png",
+      "paper": "https://arxiv.org/abs/2407.14931",
+      "conference": "https://iclr.cc/virtual/2025/poster/30881",
+      "pdf": "https://arxiv.org/pdf/2407.14931#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Pathfinding Cooperation Coordination",
+      "content": {
+        "zh-CN": {
+          "heading": "多智能体寻路棋盘与分层观测",
+          "analysis": "左边等距网格中每个棋子对应一面同色目标旗，中间把局部观测拆为障碍、智能体和目标三层二值矩阵。右侧六轴雷达图汇总多种求解器的表现。",
+          "draw": "用等距视角画有矮墙的方格地图，给智能体和目的地配对着色。从红色个体视角展开三张错层二值表，右边用一张共享刻度的雷达图比较求解器。",
+          "revise": "略微拉开三张倾斜矩阵，保证彩色占位格与层名同时露出。将雷达图外圈六个标签向外移，尤其让顶部两项避开蓝色虚线和上方的求解器图例。"
+        }
+      }
+    },
+    {
+      "id": "d9e1897fcdad",
+      "title": "Offline Reinforcement Learning of High-Quality Behaviors Under Robust Style Alignment",
+      "authors": "Mathieu Petitbois, Rémy Portelas, Sylvain Lamprier",
+      "rank": "Spotlight",
+      "sha256": "1d3f6098c50ffb859ec1561bb13e7d4da67b90478d1aff2184cab2a3b7a19d93",
+      "sourcePdfSha256": "66973013c431d8edaa54a147da7cd236c4dcc187c61c91f8e3dcf0f60cb4d2d4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/d9e1897fcdad.png",
+      "paper": "https://proceedings.mlr.press/v306/petitbois26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62084",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "人形模型从卧地到奔跑的五帧姿态",
+          "analysis": "白底上五个棕色关节模型由左至右排列，从贴地、撑起过渡到前倾迈步和直立跑动。相同材质与观察方向让躯干角度和四肢摆动的变化成为主要线索。",
+          "draw": "横向排出同一关节人形的五个关键姿势，依次表现卧地、屈膝撑地、前倾起跑和两个不同步态的奔跑瞬间。固定侧视镜头、肢段比例与暖棕色立体明暗。",
+          "revise": "增加前两帧水平方向的净空，分开贴地姿态的前臂和撑起姿态的后脚。以支撑脚和地面关系校准后几帧的高度，保留原有膝肘弯曲及摆臂方向。"
+        }
+      }
+    },
+    {
+      "id": "4a59726c20b3",
+      "title": "Preble: Efficient Distributed Prompt Scheduling for LLM Serving",
+      "authors": "Vikranth Srivatsa, Zijian He, Reyna Abhyankar, Dongming Li, Yiying Zhang",
+      "rank": "Poster",
+      "sha256": "e8cba872b0bb52e45a15a82c9ecf0ed01d112fdaa21ebfe9f8c6c7cdda84dfc8",
+      "sourcePdfSha256": "44114cf18e9e33e52fdc7c45c69dbbac8ddd69ae3cabefcd3b366d5660e39750",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.00023",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/4a59726c20b3.png",
+      "paper": "https://arxiv.org/abs/2407.00023",
+      "conference": "https://iclr.cc/virtual/2025/poster/28456",
+      "pdf": "https://arxiv.org/pdf/2407.00023#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "generation User Programming",
+      "content": {
+        "zh-CN": {
+          "heading": "五类请求中共享前缀的分叉与复用",
+          "analysis": "五类负载以黑底标题和红色统计条定位。青绿色多边形表示共享片段，灰块表示独有提问，白块表示生成内容，分叉连线和串联步骤呈现不同的共享方式。",
+          "draw": "左列用分叉树和交互链分别画工具调用、虚拟环境，右列以并行输出和两条问答链展示程序、视频与文档任务。每类附一条长度、共享比例和请求数的统计摘要。",
+          "revise": "加宽左上白色答案框和左下反馈框，避免英文词被截成两行。把右下两条问答链的统计条各自贴近所属任务，保留从共享输入分向不同请求的箭头。"
+        }
+      }
+    },
+    {
+      "id": "ed49fc0235ae",
+      "title": "RefactorBench: Evaluating Stateful Reasoning in Language Agents Through Code",
+      "authors": "Dhruv Gautam, Spandan Garg, Jinu Jang, Neel Sundaresan, Roshanak Zilouchian Moghaddam",
+      "rank": "Poster",
+      "sha256": "ee96855a84a6a6cce2f8d725bebe4d80e67398f91f161354482ce194af05ce7a",
+      "sourcePdfSha256": "73e931c81440ab3ba38a1aac1b64b0d83b1093c07107fb0512293b82b6379f01",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.07832",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/ed49fc0235ae.png",
+      "paper": "https://arxiv.org/abs/2503.07832",
+      "conference": "https://iclr.cc/virtual/2025/poster/29864",
+      "pdf": "https://arxiv.org/pdf/2503.07832#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "代码重构指令与测试样例分区",
+          "analysis": "上层三种详略不同的指令汇入机器人，再指向生成补丁。下层分列参考补丁、宽幅单元测试与仓库清单，绿色高亮定位示例项目，参考解与输入路径分离。",
+          "draw": "以两排彩色标题卡说明跨文件重构任务。上排由提示卡、三档指令、机器人和补丁组成，下排将最多宽度留给测试代码，左右分别放参考差异和仓库名。",
+          "revise": "清除测试函数名下的红色拼写波纹，给两处补丁使用相同的等宽字号，保留增删符及不同文件路径。参考解卡与上方智能体之间留白，避免形成输入箭头。"
+        }
+      }
+    },
+    {
+      "id": "a4d4bcd0dbb8",
+      "title": "PRISM: Demystifying Retention and Interaction in Mid-Training",
+      "authors": "Bharat Runwal, Ashish Sunil Agrawal, Anurag Roy, Rameswar Panda",
+      "rank": "Spotlight",
+      "sha256": "4a3e59d3ad889189906a4d1f05182691de855b0c32f306e5a25b3493dba2ebda",
+      "sourcePdfSha256": "242fa396cbc68fb7c46dfa867da5f83d4802ac0c4b26f3c011b959728d5f0eb9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/a4d4bcd0dbb8.png",
+      "paper": "https://proceedings.mlr.press/v306/runwal26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62428",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "棱镜分解中期训练决策",
+          "analysis": "灰箭把中期训练决策送入中央棱镜，橙、绿、蓝、紫四束箭头分别指向能力保留、领域、评测及强化学习与扩展。下方一排灰箭把视线引向跨架构实证评估。",
+          "draw": "以半透明三棱镜居中承接左侧决策框，让四束彩色箭头扇形展开至右侧同色说明卡。底部另设横向评估框，分行列出模型家族与实验因素。",
+          "revise": "减弱棱镜底部阴影和内部反光，确保中央缩写与副题清楚。拉开出射端相邻色束，让每支箭头对准所属卡片中线，保留强化学习与规模合在一张卡内。"
+        }
+      }
+    },
+    {
+      "id": "ee3de64665a9",
+      "title": "Temporal Logic-Based Multi-Vehicle Backdoor Attacks against Offline RL Agents in End-to-end Autonomous Driving",
+      "authors": "Xuan Chen, Shiwei Feng, Zikang Xiong, Shengwei An, Yunshu Mao, Lu Yan, Guanhong Tao, Wenbo Guo, Xiangyu Zhang",
+      "rank": "Poster",
+      "sha256": "aa2c7f9b770342bc05d2480bf3f44952eff0899c776cafd94a34c60243ebce40",
+      "sourcePdfSha256": "d8294587ccf7999040ca75cb741d0e0f06e14fbcaa66c87b2883e88cf28bf854",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.16950",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/ee3de64665a9.png",
+      "paper": "https://arxiv.org/abs/2509.16950",
+      "conference": "https://neurips.cc/virtual/2025/poster/116536",
+      "pdf": "https://arxiv.org/pdf/2509.16950#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Ego car Attacker car Other car",
+      "content": {
+        "zh-CN": {
+          "heading": "三车道俯视图的风险前后帧",
+          "analysis": "两个浅灰圆角场景重复三条车道，以蓝、红、灰车身标明车辆角色。半透明车影与方向线记录位置变化，右图橙色星芒将视线聚焦在潜在碰撞处。",
+          "draw": "用并排道路俯视快照说明自动驾驶安全测试，两图共用车道宽度、虚线和车辆图例。实色车辆与淡色残影区分时刻，第二帧用小型星芒标注风险区域。",
+          "revise": "调低橙色星芒的覆盖面积，露出相邻车辆轮廓，适度加深半透明车影上的主车标识。对齐两帧道路边线与底部三色图例，保留原有车位及轨迹走向。"
+        }
+      }
+    },
+    {
+      "id": "fd59684f79c9",
+      "title": "Position: Temporal Measurement Interval Determines Computational and Model Complexity in Single-Cell Perturbation Analysis",
+      "authors": "Alireza Jafari, Heman Shakeri, Hadi Daneshmand",
+      "rank": "Spotlight",
+      "sha256": "20dcbbffa0596dd3ecf1b449ecdafc90480800b581ec6ca78cc8ec322f2728b5",
+      "sourcePdfSha256": "1c3fa64b7982055cd20d7cef083f1a73097ca794e6cfd4107eb9ad0ba7398a13",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/fd59684f79c9.png",
+      "paper": "https://proceedings.mlr.press/v306/jafari26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/67090",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "drug Control cells Treated cells",
+      "content": {
+        "zh-CN": {
+          "heading": "给药前后细胞的跨时映射",
+          "analysis": "蓝、酒红两框按时间分列两组细胞，顶部针筒与青色实箭头点明给药后的整体转变。灰虚线交叉指向不同高度的细胞，呈现个体间的映射。",
+          "draw": "左右各画七个带上下标的细胞圆，左组标初始时刻，右组标观测时刻。用跨框虚箭头表现细胞对应，在上方用针筒和粗青箭头标出转移映射。",
+          "revise": "弱化细胞圆内的灰色穿越线，把虚线箭头落在目标圆边缘，给转移映射公式留白。逐一沿线检查七对起止下标，保留原有交叉关系。"
+        }
+      }
+    },
+    {
+      "id": "e72a18525fa1",
+      "title": "Position: Zeroth-Order Optimization in Deep Learning Is Underexplored, Not Underpowered",
+      "authors": "Sijia Liu, Yicheng Lang, Soumyadeep Pal, Changsheng Wang, Yancheng Huang, Chongyu Fan, James Diffenderfer, Bhavya Kailkhura, Yihua Zhang",
+      "rank": "Spotlight",
+      "sha256": "98b065f75b50620a66e257a57c7c09b0bca0e36037e2786596a20d0c381060a1",
+      "sourcePdfSha256": "fdfe29d39eebb4706f95cc6e9a49482d0e0b5be4b63e8e808b46863b7f716716",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/e72a18525fa1.png",
+      "paper": "https://proceedings.mlr.press/v306/liu26gv.html",
+      "conference": "https://icml.cc/virtual/2026/poster/67039",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Optimization Evaluation directions matter",
+      "content": {
+        "zh-CN": {
+          "heading": "零阶优化发文柱图与六瓣议题环",
+          "analysis": "左侧五根彩柱配逐年篇数和红色趋势箭头，灰色引线过渡到右侧环图。六个图标扇区围绕零阶优化主题，最外圈再将议题归入三个方向。",
+          "draw": "用左小右大的构图连接年度论文计数和观点分类。柱顶标篇数，趋势箭头放在柱群上方。右图中央写主题，六瓣放编号、图标及短语，外弧标出三组归属。",
+          "revise": "将柱图上方的望远镜图标抬高，给末柱数字与红箭头留出间隙。收窄外环文字并校正弧向，保持基础、评估和基础设施各自覆盖的议题编号不变。"
+        }
+      }
+    }
+  ]
+}

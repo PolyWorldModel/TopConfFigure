@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 3,
+  "pages": 24,
+  "next": "data/agent/geometry/04.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "cbb2a7a682e4",
+      "title": "Hierarchical Refinement: Optimal Transport to Infinity and Beyond",
+      "authors": "Peter Halmos, Julian Gold, Xinhao Liu, Benjamin Raphael",
+      "rank": "Oral",
+      "sha256": "26dfa864301258610bba847372bf98a1a173f6facbf2b5e8173bdf8d86d03dbf",
+      "sourcePdfSha256": "29425b91c9fd6352c45c20b32705cf797aea9e59edb1e092858de8e1bb972dc6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/cbb2a7a682e4.png",
+      "paper": "https://proceedings.mlr.press/v267/halmos25a.html",
+      "conference": "https://icml.cc/virtual/2025/oral/47248",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两片点集的分层细化与跨层配对",
+          "analysis": "左右两片灰色区域自上而下逐层分割，红蓝实线各自追踪父子分区。黑色虚弧横跨两片区域表示同尺度配对，最下层密集细线落到点级。",
+          "draw": "左右分别堆叠 X 和 Y 的分区图，前三级逐次增加分割线和代表点。用红蓝分叉表示纵向细化，同层之间以黑色点线连接，省略号后绘制最细尺度的点间运输。",
+          "revise": "将第二、三级区域的间距拉大，收窄跨域虚线的弧高，使端点清楚落在同层黑点上。底部密集对应线减淡，保留两片灰色轮廓及 κ 上标。"
+        }
+      }
+    },
+    {
+      "id": "cc3886b28a65",
+      "title": "Geometry-aware RL for Manipulation of Varying Shapes and Deformable Objects",
+      "authors": "Tai Hoang and Huy Le and Philipp Becker and Vien Anh Ngo and Gerhard Neumann",
+      "rank": "Oral",
+      "sha256": "cd2c020480ce325b4c51cfa8220fd3d0e6c45b797b694e1e01650d220896cc7f",
+      "sourcePdfSha256": "0c25c84f15ddac2cfd00aab35bde00e8082fee89f7cfb00498c43acd341acea0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.07005",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/cc3886b28a65.png",
+      "paper": "https://arxiv.org/abs/2502.07005",
+      "conference": "https://iclr.cc/virtual/2025/oral/31913",
+      "pdf": "https://arxiv.org/pdf/2502.07005#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "EMPN",
+      "content": {
+        "zh-CN": {
+          "heading": "挂布任务的异构图与速度输出",
+          "analysis": "左图将布料放大为青色物体节点、红色执行器和黄色目标，线型区分组内与跨组关系。右图分支分别处理消息，在求和后输出两个红色速度箭头。",
+          "draw": "由挂布场景引出虚线放大框，用三色节点画布面网格和夹持端，虚线联系目标。右侧并列执行器内部与物体到执行器的消息路径，在求和节点后标出各端速度。",
+          "revise": "放大双色物体节点，减少周围灰底对青色虚线的遮挡。检查棕箭头从物体指向执行器，输出速度箭头从各红点起笔，并保留两个分支的重复次数。"
+        }
+      }
+    },
+    {
+      "id": "63010645d0a2",
+      "title": "Differentiable Mapper for Topological Optimization of Data Representation",
+      "authors": "Ziyad Oulhaj, Mathieu Carrière, Bertrand Michel",
+      "rank": "Oral",
+      "sha256": "b987bc8adbd8d6fd4b651f2df9d146ae2a440d7211e7edb449815e239bf15371",
+      "sourcePdfSha256": "fd0954c9fdb40ea884f01fe2817478286e330ff27306134f62237195c1d43581",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/63010645d0a2.png",
+      "paper": "https://proceedings.mlr.press/v235/oulhaj24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35526",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "sampling",
+      "content": {
+        "zh-CN": {
+          "heading": "平滑覆盖概率表与采样拓扑图",
+          "analysis": "黑点先水平投影到滤波轴，四色重叠区间对应四条平滑函数。中间十字标记与概率表逐行对齐，右侧同色节点的不同连边展示多次采样所得拓扑。",
+          "draw": "从散点向竖直滤波轴引出点线，沿轴画带平滑边缘的四色覆盖。把每个投影值在函数上的位置逐行展开，对齐四列分配概率，右侧排出若干 Mapper 图样本。",
+          "revise": "加深荧光绿与橙色数字，给负指数留足列宽。检查每行黑叉的位置与左侧投影顺序相符，右边图样本保留各自缺失或出现的边，勿统一成菱形。"
+        }
+      }
+    },
+    {
+      "id": "d01994ace58d",
+      "title": "Homomorphism Expressivity of Spectral Invariant Graph Neural Networks",
+      "authors": "Jingchu Gai, Yiheng Du, Bohang Zhang, Haggai Maron, Liwei Wang",
+      "rank": "Oral",
+      "sha256": "3618e09da4ec822acf08c0beaa02cb17d839b966ee6b81e354e872bc86d8664c",
+      "sourcePdfSha256": "f0a63184141db746d9d652a2a4e9a155e902047d91947825d7748c2fd839f98c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.00485",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/d01994ace58d.png",
+      "paper": "https://arxiv.org/abs/2503.00485",
+      "conference": "https://iclr.cc/virtual/2025/oral/31764",
+      "pdf": "https://arxiv.org/pdf/2503.00485#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "平行路径展开树与绿色骨架",
+          "analysis": "左侧绿色端点 u、v 之间连有四条含蓝色中间点的路径。中间用同类路径连接树的各层，右侧仅保留绿色节点与蓝色直边，显露简化后的树骨架。",
+          "draw": "先画共用一对绿色端点的四条上下对称路径，再让一棵三层树的每条骨架边展开为多条带蓝点的路径。最右复绘仅含七个绿色节点的树，与中图逐层对齐。",
+          "revise": "拉开中间树中靠近分叉的蓝点，保持各条路径上原有的点数。逐层核对中右两图绿色节点一、二、四的数量，简化后每束路径只对应一条骨架边。"
+        }
+      }
+    },
+    {
+      "id": "d81715c5d8ee",
+      "title": "Implicit Regularization for Tubal Tensor Factorizations via Gradient Descent",
+      "authors": "Santhosh Karnik, Anna Veselovska, Mark Iwen, Felix Krahmer",
+      "rank": "Oral",
+      "sha256": "6b04428be1f26e181a462f0e4413e913529ac013479f0606267989eb38a27222",
+      "sourcePdfSha256": "ffbee27d57a4dbcc70256383f13c9de1043dfc085b248c77a58ac91c6be5b511",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/d81715c5d8ee.png",
+      "paper": "https://proceedings.mlr.press/v267/karnik25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46592",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "虚线张量盒中的阶梯状奇异管",
+          "analysis": "蓝色长方体等式从左到右展示原张量及三个分解因子。两侧实心张量的切片方向不同，中央虚线盒只画出沿正面对角线排列、向深度延伸的非零管。",
+          "draw": "用一致的斜投影视角绘制三阶张量的管状奇异值分解。等号后依次排方形正面的纵切张量、含阶梯管的空心长方盒、横切的小张量，沿三条棱标明维度。",
+          "revise": "把各因子的深度 k 放到相同方向的斜棱旁，减淡中央盒的隐藏边。核对蓝色管沿深度平行延伸且起点呈对角排列，保留前后因子不同的切片方向。"
+        }
+      }
+    },
+    {
+      "id": "b4db9bca5776",
+      "title": "Distributional Inverse Reinforcement Learning",
+      "authors": "Feiyang Wu, Ye Zhao, Anqi Wu",
+      "rank": "Oral",
+      "sha256": "fdc744cfcad30c20901b2142cea0f0af6ebe6bd4aa1c30e082486ddb2c47f1d7",
+      "sourcePdfSha256": "d63bce0be77646ec2fb27068287ff7fc83ad67a07867a6338f1d60aa93dd73ac",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/b4db9bca5776.png",
+      "paper": "https://proceedings.mlr.press/v306/wu26ch.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71147",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "FSD Violation",
+      "content": {
+        "zh-CN": {
+          "heading": "分位投影标出随机占优违例",
+          "analysis": "两条累积分布曲线在中部相交，四条概率水平线各截出一对红蓝点，竖线将交点投到回报轴。左侧灰紫填充标出一阶随机占优违例区域。",
+          "draw": "横轴排回报分位值，纵轴排概率，绘制相交的深蓝与青色分布曲线，在四档概率处配对取点并向下投影，仅给违反占优关系的间隙着色。",
+          "revise": "将第三档紧邻的红蓝点缩小并增强轮廓，投影线止于各自交点，检查灰紫阴影只覆盖深色曲线在上方的区间，保留首个分位的反函数标注。"
+        }
+      }
+    },
+    {
+      "id": "692acc44b8cb",
+      "title": "An Analysis of Causal Effect Estimation using Outcome Invariant Data Augmentation",
+      "authors": "Uzair Akbar, Niki Kilbertus, Hao Shen, Krikamol Muandet, Bo Dai",
+      "rank": "Spotlight",
+      "sha256": "c6558534853b57ad9182994c08c2b1eaadfed55d18ee03e79affc1622132d330",
+      "sourcePdfSha256": "212427e500ac2ba6d085035d6533166152794ce15943255143715a926156a6f3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.25128",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/692acc44b8cb.png",
+      "paper": "https://arxiv.org/abs/2510.25128",
+      "conference": "https://neurips.cc/virtual/2025/poster/119327",
+      "pdf": "https://arxiv.org/pdf/2510.25128#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "干预前后因果图的入边变化",
+          "analysis": "左右两图固定四个变量的位置，左图用反向弧线区分 X 与 Y 的双向联系，右图将 X 改为方框并移除其入边，红色作用路径仍指向 Y。",
+          "draw": "绘制并排的观测图与干预图，四个节点按方形排布，红色函数边从 X 指向 Y。干预后将 X 换成方形，保留 C 到 Y 的箭头与孤立的 Z。",
+          "revise": "加大左图两条对向弧线的曲率差，将红色函数符号移至弧外，确保右图没有箭头进入方框且两图的 C、Y、Z 保持相同位置。"
+        }
+      }
+    },
+    {
+      "id": "51a5b6162462",
+      "title": "Understanding Multi-layered Transmission Matrices",
+      "authors": "Anat Levin, Marina Alterman",
+      "rank": "Highlight",
+      "sha256": "e3daa6c063a4cb3d7e0564489ac9267d192829ced4b1db3308dd226b3741ca4a",
+      "sourcePdfSha256": "9e4ac6c9c07b3ecaf1676465949c00201a34eb02cb0540d7553007fe9a7b3123",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.23864",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/51a5b6162462.png",
+      "paper": "https://arxiv.org/abs/2410.23864",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33082",
+      "pdf": "https://arxiv.org/pdf/2410.23864#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Sensor tissue lens",
+      "content": {
+        "zh-CN": {
+          "heading": "分层波前整形与双色焦点对照",
+          "analysis": "三行光路从右侧散射组织通往左侧传感器，对比无调制、单层和三层调制。红黄光束与最左同色边框内的散斑或焦点逐一呼应。",
+          "draw": "按从右向左传播的方向画两束异色光穿过物镜和管镜，三行分别配置零、一、三层空间光调制器，各行左端附两张按光束颜色描边的传感器图。",
+          "revise": "把单层与三层调制器文字上移至光束之外，减淡光锥填色以显出弯曲波前，逐行核对小图黄框在上、红框在下及其聚焦状态。"
+        }
+      }
+    }
+  ]
+}

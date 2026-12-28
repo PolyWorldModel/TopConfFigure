@@ -1,0 +1,264 @@
+{
+  "purpose": "task",
+  "page": 1,
+  "pages": 15,
+  "next": "data/agent/task/02.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "f2e240aa243a",
+      "title": "3ViewSense: Spatial and Mental Perspective Reasoning from Orthographic Views in Vision-Language Models",
+      "authors": "Shaoxiong Zhan, Yanlin Lai, Zheng Liu, Lin Hai, Shen Li, Xiaodong Cai, Zijian Lin, Wen Huang, Hai-Tao Zheng",
+      "rank": "Oral",
+      "sha256": "e4d0539cbd5e1497032957429727a6ebf2bad6bade426aca6fd65212f3f6a38f",
+      "sourcePdfSha256": "eb722d66682523e7aa3e9d50e833686b29eee36b164410ac3c29b42f94d7fffd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/f2e240aa243a.png",
+      "paper": "https://proceedings.mlr.press/v306/zhan26b.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71163",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Front View Left View image",
+      "content": {
+        "zh-CN": {
+          "heading": "积木三视图提示与计数表现",
+          "analysis": "左上重复同一蓝色积木造型，第二份旁边补上三个正交投影。下方以绿蓝橙文字对应各视角，右侧灰蓝配对柱比较三种模型有无提示时的准确率。",
+          "draw": "左半并置原立体积木和带三视图的版本，虚线框中按视角颜色列出列高与占用矩阵。右侧留一整列绘制成组柱，用柱顶数字标出两种条件的准确率。",
+          "revise": "将浅色视角文字调深，按方格宽度对齐正视图和左视图。顶视图与占用矩阵沿用原有方向约定，右侧扩大底部留白，避免倾斜的模型名靠近边框。"
+        }
+      }
+    },
+    {
+      "id": "43136fa9a86f",
+      "title": "FILTR: Extracting Topological Features from Pretrained 3D Models",
+      "authors": "Louis Martinez and Maks Ovsjanikov",
+      "rank": "Oral",
+      "sha256": "4d9e433080bb1c0720e67d7c406bb01c58dead4c18a6114a572fa3d8cdc1e8aa",
+      "sourcePdfSha256": "ad5948407c4f4cb2f63249222e358a0ff5f5ac9098341c9a2e7cf2483dcf68e9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.22334",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/43136fa9a86f.png",
+      "paper": "https://arxiv.org/abs/2604.22334",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/oral/40323",
+      "pdf": "https://arxiv.org/pdf/2604.22334#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Probing FILTR Features",
+      "content": {
+        "zh-CN": {
+          "heading": "点云编码器的三路拓扑检验",
+          "analysis": "彩色点云分送冻结编码器与持久同调计算。右侧绿球和蓝环分别示意连通分量与亏格，底部灰框把特征对齐和持久图预测并列展示。",
+          "draw": "把同一三维样本放在最左，上支给出带雪花的预训练编码器，下支画持久图。将探针分向球群与多孔曲面，在下方另画特征预测和对齐两条路径。",
+          "revise": "在特征输出端标明分叉点，拉开通向 FILTR 和 CKA 的两条紫线，让黑色拓扑描述符连线只进入 CKA，放大灰框内的真值与预测标签。"
+        }
+      }
+    },
+    {
+      "id": "822f97fca3a7",
+      "title": "BigCodeBench: Benchmarking Code Generation with Diverse Function Calls and Complex Instructions",
+      "authors": "Terry Yue Zhuo, Minh Chien Vu, Jenny Chim, Han Hu, Wenhao Yu, Ratnadira Widyasari, Imam Nur Bani Yusuf, Haolan Zhan, Junda He, Indraneil Paul, Simon Brunner, Chen Gong, Thong Hoang, Armel Randy Zebaze, Xiaoheng Hong, Wen-Ding Li, Jean Kaddour, Ming Xu, Zhihan Zhang, Prateek Yadav, Naman Jain, Alex Gu, Zhoujun Cheng, Jiawei Liu, Qian Liu, Zijian Wang, Binyuan Hui, Niklas Muennighoff, David Lo, Daniel Fried, Xiaoning Du, Harm de Vries, Leandro Von Werra",
+      "rank": "Oral",
+      "sha256": "6dbb4488adc4db4bd480001aea2937c8387275475cc560670c5c7c806734b3ae",
+      "sourcePdfSha256": "deebbf8865ec3a4ff27f30dbb9e17f22d9805543689719a29fdf5e3cea9219a4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.15877",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/822f97fca3a7.png",
+      "paper": "https://arxiv.org/abs/2406.15877",
+      "conference": "https://iclr.cc/virtual/2025/poster/29245",
+      "pdf": "https://arxiv.org/pdf/2406.15877#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "True setup() teardown()",
+      "content": {
+        "zh-CN": {
+          "heading": "代码文档串联规范与测试用例",
+          "analysis": "左栏代码在文档字符串内列出图标索引，中栏逐块解释参数、返回值和异常。右栏补足依赖与调用示例，绿色测试类另列实际检查的行为。",
+          "draw": "以等宽字体排出带文档字符串的函数，在段名旁嵌入小图标。用相同图标引向中右两栏的详细规范，最后以独立绿色区分测试准备、清理和各项测试。",
+          "revise": "减淡灰色卡片投影并加宽右栏，让最长测试名不贴边。参数名底色只覆盖标识符，核对左栏五个图标和对应标题，勿把测试类并入函数文档。"
+        }
+      }
+    },
+    {
+      "id": "97fd0fa46ace",
+      "title": "Active Adaptive Experimental Design for Treatment Effect Estimation with Covariate Choice",
+      "authors": "Masahiro Kato, Akihiro Oga, Wataru Komatsubara, Ryo Inokuchi",
+      "rank": "Oral",
+      "sha256": "6ec8442efccfac2e334bd9e13c6b68d79b061a2aeb6aeeb59ffdef784bd62d9b",
+      "sourcePdfSha256": "25b9587e6b6de11581dcd919142cf389af276b30d856e21489241984d5225974",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/97fd0fa46ace.png",
+      "paper": "https://proceedings.mlr.press/v235/kato24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35540",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "实验者与实验单元的三步往返",
+          "analysis": "蓝绿人形分列两侧，三根细箭头按观察协变量、分配处理、观察结果的顺序交替换向。底部粗时间轴表示这组交互从首轮延续到终轮。",
+          "draw": "让实验者居左、实验单元居右，在两者之间垂直排三条带条件分布的消息，依次向左、向右、向左。底部另用横贯画面的时间箭头标出轮次范围。",
+          "revise": "为最长的结果观测公式腾出中间宽度，避免与两边身份文字连读。对齐三根消息箭头的端点，减轻底部时间轴的黑度，同时保留它与单轮消息的粗细差。"
+        }
+      }
+    },
+    {
+      "id": "e7d80d646991",
+      "title": "EditBench: Evaluating LLM Abilities to Perform Real-World Instructed Code Edits",
+      "authors": "Wayne Chi, Valerie Chen, Ryan Shar, Aditya Mittal, Jenny Liang, Wei-Lin Chiang, Anastasios Nikolas Angelopoulos, Ion Stoica, Graham Neubig, Ameet Talwalkar, Chris Donahue",
+      "rank": "Oral",
+      "sha256": "79927ef3c3b5d686297c3182fc0b795458942f8e82139bc17a7dbb748a275e0d",
+      "sourcePdfSha256": "a8fecf8cd375ffb0c9b6cb132de93c2521fedb95215f5aee3876f15cbc230888",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.04486",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/e7d80d646991.png",
+      "paper": "https://arxiv.org/abs/2511.04486",
+      "conference": "https://iclr.cc/virtual/2026/oral/10010553",
+      "pdf": "https://arxiv.org/pdf/2511.04486#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "代码编辑补丁与逐项测试结果",
+          "analysis": "左侧深色卡片汇集用户要求、代码选区和光标信息，中栏展示模型给出的红删绿增补丁。右表的单项红叉与末行红叉对应，解释多项通过时任务仍可失败。",
+          "draw": "按编辑请求、模型补丁、测试结果铺成三栏。将上下文拆成图标清单，补丁沿用行号和加减号，右栏逐项排勾叉，再用双线把任务总判定隔开。",
+          "revise": "给测试名与勾叉之间留出固定间距，较长的代码行换行后缩进到正文列。保留日期测试一行与任务总判定的两个红叉，用双线隔开总判定。"
+        }
+      }
+    },
+    {
+      "id": "e39f70687192",
+      "title": "All-in-one simulation-based inference",
+      "authors": "Manuel Gloeckler, Michael Deistler, Christian Dietrich Weilbach, Frank Wood, Jakob H. Macke",
+      "rank": "Oral",
+      "sha256": "683a08d46a54c4ffbfc9df758a052a0935587cc300714077e722d49bf2b4254d",
+      "sourcePdfSha256": "ff29e390806a0d4ed76613f6386ffc9e7324706c56206880eee34dd2a13045c2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/e39f70687192.png",
+      "paper": "https://proceedings.mlr.press/v235/gloeckler24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35550",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Parameters Simulator Data",
+      "content": {
+        "zh-CN": {
+          "heading": "四栏并览模拟推断的适用情形",
+          "analysis": "四个圆角标题下各有一组微型图。参数栏以同心圆和函数曲线区分维度，依赖图与缺失点、观测区间分列展示，最右用网络和条件分布公式收束。",
+          "draw": "用四个等宽栏目介绍参数形式、模拟器依赖、数据观测和统一推断。以彩色曲线对照有限维分布，黑箭头连依赖节点，叉号和误差棒分两组叠在虚线上。",
+          "revise": "加大观测区间端帽与点状轨迹的明度差，保留缺失示意中的叉号。压淡最右网络内部的交叉线，给下方后验、似然和一般条件分布留足公式行距。"
+        }
+      }
+    },
+    {
+      "id": "43562d833ed1",
+      "title": "Any-Precision LLM: Low-Cost Deployment of Multiple, Different-Sized LLMs",
+      "authors": "Yeonhong Park, Jake Hyun, Sanglyul Cho, Bonggeun Sim, Jae W. Lee",
+      "rank": "Oral",
+      "sha256": "9474b60e3e5b1dd5007f40969f9990071d8d669dfdd8d3e1cd620161b2ecff67",
+      "sourcePdfSha256": "f0e0c0302b454bd24e138092827173cb6c15137bb93218f137da3d9e250081a2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/43562d833ed1.png",
+      "paper": "https://proceedings.mlr.press/v235/park24e.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35450",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Weight Matrix Parent Model truncate",
+      "content": {
+        "zh-CN": {
+          "heading": "单个权重的逐位截短阶梯",
+          "analysis": "左图在方阵中染红一个权重，灰色虚线把它放大成右侧的母模型位串。各行左端对齐并向下缩短，边缘两根反向箭头提示质量与推理速度的取舍。",
+          "draw": "画出权重矩阵的局部放大关系，右侧以等宽小格呈现完整二进制串。依次从右端删位，用省略号跨过中间精度，在阶梯旁分别标出质量和速度方向。",
+          "revise": "让斜虚线从位宽标签左侧绕行，避免穿过低位宽数字。固定每列小格的左右边界，逐行核对剩余位与母串前缀一致，截短箭头仅指向下一行。"
+        }
+      }
+    },
+    {
+      "id": "9279ff26bc81",
+      "title": "Are VLMs Seeing or Just Saying? Uncovering the Illusion of Visual Re-examination",
+      "authors": "Chufan Shi, Cheng Yang, Yaokang Wu, Linghao Jin, Bo Shui, Taylor Berg-Kirkpatrick, Xuezhe Ma",
+      "rank": "Oral",
+      "sha256": "a80f40ed901260aa20bc7f05005ae90af5229398759a7f295fb831a05b5f4a36",
+      "sourcePdfSha256": "813f0a95c0d0d7d8213bb4759071ca067d80aad24694511cb671092056adbc7f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/9279ff26bc81.png",
+      "paper": "https://proceedings.mlr.press/v306/shi26ad.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71047",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "换图后复核几何题的三条分支",
+          "analysis": "左侧几何题与中间推理共用同一输入，淡紫条标出复核时刻。上路保留原图，下路换图后再分成重复旧答和修正答案两种情况，末列勾叉揭示差别。",
+          "draw": "先画含角度标记的三角形题卡，再把模型初答和复核提示上下分色。从复核处分出原图与换图两路，后者再分叉，将三种续答、选项和判定按行对齐。",
+          "revise": "放大换图节点及两图中改变的角度数字，保留对应顶点位置。将中路红叉紧贴旧答案的判定文字，检查下方两条续答都经过换图节点、上路直接通过。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "convergence",
+  "page": 2,
+  "pages": 14,
+  "next": "data/agent/convergence/03.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "9b306a0d7531",
+      "title": "The Road Less Scheduled",
+      "authors": "Aaron Defazio, Xingyu Alice Yang, Harsh Mehta, Konstantin Mishchenko, Ahmed Khaled, Ashok Cutkosky",
+      "rank": "Oral",
+      "sha256": "fa05fbe177ec0441d29a2b4a93fce89d258aa0143df7c3de2f67db3688466ddf",
+      "sourcePdfSha256": "1aef42351ac417eb08ba81919cb49bd9d14d98320d0bd3d47eac72f48dcf20d3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.15682",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/9b306a0d7531.png",
+      "paper": "https://arxiv.org/abs/2405.15682",
+      "conference": "https://neurips.cc/virtual/2024/poster/96925",
+      "pdf": "https://arxiv.org/pdf/2405.15682#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Epoch Step",
+      "content": {
+        "zh-CN": {
+          "heading": "单次训练与多周期调度曲线",
+          "analysis": "左图沿轮次记录图像分类准确率上升，右图沿步数跟踪语言模型损失下降。深灰单条轨迹穿行于多条不同长度的红色调度曲线附近。",
+          "draw": "并排展示两种优化器在各自任务上的训练历程，用深色实线表示单次免调度运行，红色细线表示不同预算的余弦调度，按真实训练终点截停各线。",
+          "revise": "增加左图顶部留白，让末段红线与上边框分离。补一处双色共用图例，右图末尾步数向内收齐，各次调度停止后的区间保留空白。"
+        }
+      }
+    },
+    {
+      "id": "9305a0ba10e2",
+      "title": "NLPrompt: Noise-Label Prompt Learning for Vision-Language Models",
+      "authors": "Bikang Pan, Qun Li, Xiaoying Tang, Wei Huang, Zhen Fang, Feng Liu, Jingya Wang, Jingyi Yu, Ye Shi",
+      "rank": "Highlight",
+      "sha256": "f88aae84aef6ce64c6973c118cd831ac93870c40b0a11e51e6f21cf0cfdf86fa",
+      "sourcePdfSha256": "40095a7f163a665b0e82f882a4de43bf31ac5da97774643d20e7125ef6c586b2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.01256",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/9305a0ba10e2.png",
+      "paper": "https://arxiv.org/abs/2412.01256",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/32883",
+      "pdf": "https://arxiv.org/pdf/2412.01256#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "CE Loss MAE Loss Epoch",
+      "content": {
+        "zh-CN": {
+          "heading": "四档标签噪声下的损失函数对照",
+          "analysis": "四幅图从左到右提高标签噪声比例，红色圆点与蓝色方点标示两种损失下的逐轮准确率，同色半透明带显示各自的波动范围。",
+          "draw": "将无噪到高噪的四种训练条件横向排列，轮次刻度对齐。用圆点红线表示交叉熵，方点蓝线表示平均绝对误差，按原始区间铺设透明带。",
+          "revise": "把四份重复图例合并到图下，保留各栏不同的纵轴刻度。增加首轮蓝色方点下方空间，确保高噪声两栏红色带的上下界完整可见。"
+        }
+      }
+    },
+    {
+      "id": "77e3bd82d89d",
+      "title": "Controlled LLM Training on Spectral Sphere",
+      "authors": "Tian Xie, Haoming Luo, Haoyu Tang, Hu Yiwen, Jason Klein Liu, Qingnan Ren, Yang Wang, Xin Zhao, Rui Yan, Bing Su, Chong Luo, Baining Guo",
+      "rank": "Oral",
+      "sha256": "f3f56f29f2bca8a5dd70436e96c275433d018d9219e541b9cfc300481ac99d01",
+      "sourcePdfSha256": "0cc5510987676df122f86a767f04402b4a36c2b9e51b5c516560dff35a2e2476",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/77e3bd82d89d.png",
+      "paper": "https://proceedings.mlr.press/v306/xie26r.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71055",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "AdamW Muon Spectral Sphere",
+      "content": {
+        "zh-CN": {
+          "heading": "注意力极值与前馈激活均方根",
+          "analysis": "左右图横轴均为训练步数，纵轴采取对数刻度，分别跟踪注意力隐状态绝对最大值和前馈层均方根。红蓝绿三线让同一优化方法可跨图追踪。",
+          "draw": "将极端激活和整体幅度分置双图，使用对数纵轴容纳不同量级。三种优化方法保持跨图配色一致，左图保留原有细小尖峰与波动痕迹。",
+          "revise": "压缩底部大号分图标题，把空间分给对数轴上标与训练步数。为蓝绿近邻轨迹增加线型区别，注意左图尖峰和右图交叉点均沿用原数据。"
+        }
+      }
+    },
+    {
+      "id": "0806fa5a9ef9",
+      "title": "Abstain Mask Retain Core: Time Series Prediction by Adaptive Masking Loss with Representation Consistency",
+      "authors": "Renzhao Liang, Sizhe Xu, Chenggang Xie, Jingru Chen, Feiyang Ren, Shu Yang, Takahiro Yabe",
+      "rank": "Spotlight",
+      "sha256": "2df5b94a919db0efc27a98c02d4832c2c2df92e2a89109143941b7ec3c40c100",
+      "sourcePdfSha256": "3807ae72edd2977165344b490384f46f79d8ab605377e90228459c2b9231ea89",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.19980",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/0806fa5a9ef9.png",
+      "paper": "https://arxiv.org/abs/2510.19980",
+      "conference": "https://neurips.cc/virtual/2025/poster/118603",
+      "pdf": "https://arxiv.org/pdf/2510.19980#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "遮罩前后机器人的下山路径",
+          "analysis": "两幅棕色山谷共享山脊和红旗位置，蓝色路径在左侧洼地回旋，右图用黄色网纹跨过洼地，机器人随金色箭头接近谷底目标。",
+          "draw": "用同视角的两座山表现优化路径变化。左幅让机器人沿蓝色箭头困在半山凹处，右幅在原凹处画出 AMRC 网状遮罩，让黄色路线越过它通向红旗。",
+          "revise": "给右侧黄箭头加深色细描边，并让网纹在箭头附近留出空隙。保留两图相同的出发点与旗位，缩小机器人旁的气泡，露出左图回环。"
+        }
+      }
+    },
+    {
+      "id": "a019cecfabcb",
+      "title": "A-FedPD: Aligning Dual-Drift is All Federated Primal-Dual Learning Needs",
+      "authors": "Yan Sun, Li Shen, and Dacheng Tao",
+      "rank": "Spotlight",
+      "sha256": "017aabe35c26127f948fcef897801039e1d7b7bf13084f6ccfa6b2f611d53b09",
+      "sourcePdfSha256": "ad7467d5bfa839593f16d00e3ed916ba6bc974e3cfc34e2b50f6a49919c7d399",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.18915",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/a019cecfabcb.png",
+      "paper": "https://arxiv.org/abs/2409.18915",
+      "conference": "https://neurips.cc/virtual/2024/poster/94099",
+      "pdf": "https://arxiv.org/pdf/2409.18915#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Participation 10% Participation 25% Participation 50%",
+      "content": {
+        "zh-CN": {
+          "heading": "五档参与率的损失与精度曲线",
+          "analysis": "两幅折线图共享通信轮次横轴和五档参与率配色。左侧能追踪训练损失的尖峰，右侧可在相同轮次查看对应颜色的测试准确率变化。",
+          "draw": "以通信轮次对齐训练损失和测试准确率两幅曲线图，参与率从低到高分别用蓝、橙、绿、紫、红表示。两图独立设置纵轴范围，保留每轮原始起伏。",
+          "revise": "将左上角图例提至两幅图外的共同顶栏，释放蓝色高峰附近的空间。缩淡网格，给右侧纵轴保留小数刻度，避免平滑低参与率曲线的尖锐波动。"
+        }
+      }
+    },
+    {
+      "id": "0fa1e860fd8b",
+      "title": "Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models",
+      "authors": "Boxin Wang, Chankyu Lee, Nayeon Lee, Sheng-Chieh Lin, Wenliang Dai, Yang Chen, Yangyi Chen, Zhuolin Yang, Zihan Liu, Mohammad Shoeybi, Bryan Catanzaro, Wei Ping",
+      "rank": "Oral",
+      "sha256": "c62df2b4b70949dda9aa9c9e9fdc7a740c74c781f155f10a3f1ded0d3c47eae1",
+      "sourcePdfSha256": "03b5fa9d42e80ab0bc1c438e241d6df53635c1602f4c4518d9828343f6b04402",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.13607",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/0fa1e860fd8b.png",
+      "paper": "https://arxiv.org/abs/2512.13607",
+      "conference": "https://neurips.cc/virtual/2026/oral/155023",
+      "pdf": "https://arxiv.org/pdf/2512.13607#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "LiveCodeBench V6 DeepSeek-R1-0528 Qwen3-14B",
+      "content": {
+        "zh-CN": {
+          "heading": "级联强化学习分阶段折线与基准线",
+          "analysis": "黑点沿训练阶段记录代码评测准确率，线下灰褐色分区用竖虚线切开。三条横向参考线在右侧直标模型名，纵轴下方以折口提示省略区间。",
+          "draw": "用折线串起监督微调及各轮强化学习的检查点，在阶段内填入逐渐加深的暖灰色。横穿绘图区画对照模型虚线，右端列名称，末站下方引出总训练步数。",
+          "revise": "加深穿过末段灰色区的基准虚线，让最接近的两条低位参考线分别接上右侧标签。保留纵轴断口和各阶段实际宽度，勿将检查点排成等间距。"
+        }
+      }
+    },
+    {
+      "id": "3e0f99ebe231",
+      "title": "Discovering Environments with XRM",
+      "authors": "Mohammad Pezeshki, Diane Bouchacourt, Mark Ibrahim, Nicolas Ballas, Pascal Vincent, David Lopez-Paz",
+      "rank": "Oral",
+      "sha256": "95d50e71f09c37f2722d3c2c672d01afce8e596dea5f0412ced0947179dbb8c8",
+      "sourcePdfSha256": "10189ed7fddc193d3a79b58a8a571bbcd1ab8ee186a1dc54e8eebcaf76504b94",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/3e0f99ebe231.png",
+      "paper": "https://proceedings.mlr.press/v235/pezeshki24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33430",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "landbird on land landbird on water waterbird on water",
+      "content": {
+        "zh-CN": {
+          "heading": "鸟类背景四象限与最差组精度",
+          "analysis": "左侧以鸟类特征和背景特征构成四象限，点形与密度显示四组样本的分布。右侧红蓝轨迹及阴影带追踪环境发现迭代，两条灰色水平线提供参照。",
+          "draw": "左图用叉、方、加号和菱形标识鸟类与水陆背景组合，以两种虚线分隔特征空间。右图画最差组测试准确率，红实线与蓝点划线配浅色带，基准用灰线。",
+          "revise": "将散点图图例移到下方，让中心分隔线完整可见，保留稀疏象限的孤立样本。右图加深红线附近的灰色长虚线，与下方点线基准保持不同节奏。"
+        }
+      }
+    },
+    {
+      "id": "b509dba0a897",
+      "title": "On The Surprising Effectiveness of a Single Global Merging in Decentralized Learning",
+      "authors": "Tongtian Zhu, Tianyu Zhang, Mingze Wang, Zhanpeng Zhou, Can Wang",
+      "rank": "Oral",
+      "sha256": "02054cb298058891b2a6755916c88f2eebb96b4ecad6ef3175d2fb2449604353",
+      "sourcePdfSha256": "d3aba493d9fb322d02070f81c6058eeeb3bf858a720bfc3db8ae159f435739da",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2507.06542",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/b509dba0a897.png",
+      "paper": "https://arxiv.org/abs/2507.06542",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006416",
+      "pdf": "https://arxiv.org/pdf/2507.06542#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "末轮全局合并与通信拓扑对照",
+          "analysis": "上排两张准确率曲线以蓝橙绿区分训练方式，橙色插图解释末轮连接变化，旁列合并前损失等高图。下排边框复用曲线颜色以对应各类通信图。",
+          "draw": "顶部先以两种模型展示准确率随通信轮次的变化，末轮旁引出稀疏图到全连接图的转换，再放参数位置等高图。底部展开中心式、分散式和无通信三种拓扑。",
+          "revise": "移开遮挡末轮折线的表情图标，以细引线标明橙线跳变位置。放大等高图边缘编号，保持白叉原位，检查下方橙框仍同时包含两种连接状态。"
+        }
+      }
+    }
+  ]
+}

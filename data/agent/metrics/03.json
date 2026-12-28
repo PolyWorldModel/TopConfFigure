@@ -1,0 +1,264 @@
+{
+  "purpose": "metrics",
+  "page": 3,
+  "pages": 15,
+  "next": "data/agent/metrics/04.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "be45c57233d9",
+      "title": "A Unified Framework for Microscopy Defocus Deblur with Multi-Pyramid Transformer and Contrastive Learning",
+      "authors": "Yuelin Zhang, Pengyu Zheng, Wanquan Yan, Chengyu Fang, Shing Shin Cheng",
+      "rank": "Poster",
+      "sha256": "05828aa08b881568f74500f501558615dcae77ee63fe3f0cd54f6cb4f5045a9b",
+      "sourcePdfSha256": "ef9700604008adbe70a3af1692c66d53bf92081e30855d7803f1f3b850142d6a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.02611",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/be45c57233d9.png",
+      "paper": "https://arxiv.org/abs/2403.02611",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/29883",
+      "pdf": "https://arxiv.org/pdf/2403.02611#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "自然与显微图像注意力距离柱列",
+          "analysis": "前三根蓝柱和后七根红柱区分两类图像数据集，三位小数置于柱顶，斜排名称对应各柱。纵轴从非零值起画，突出平均注意力距离的差异。",
+          "draw": "按自然图像和显微图像分组排十根竖柱，组内沿用数据集顺序，蓝红两色区分来源，在每根柱顶标归一化平均注意力距离，长名称右倾排布。",
+          "revise": "加宽底边给最长的数据集名称留白，在纵轴起点明确标出截断范围，保留各柱三位小数，检查蓝红分界仍位于第三根和第四根之间。"
+        }
+      }
+    },
+    {
+      "id": "335e76066430",
+      "title": "Bigger, Regularized, Optimistic: scaling for compute and sample efficient continuous control",
+      "authors": "Michal Nauman, Mateusz Ostaszewski, Krzysztof Jankowski, Piotr Miłoś, Marek Cygan",
+      "rank": "Spotlight",
+      "sha256": "06c56c64baebb6f770c2f3e8215264561c870a2ab78f76a3e14b8a1382c0266e",
+      "sourcePdfSha256": "1784e6d7da4b17cc765089c4c51b33787f25b8f6b4a60ac3d18758e42bc997a6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.16158",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/335e76066430.png",
+      "paper": "https://arxiv.org/abs/2405.16158",
+      "conference": "https://neurips.cc/virtual/2024/poster/94179",
+      "pdf": "https://arxiv.org/pdf/2405.16158#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "MyoSuite (10 tasks) DeepMind Control (15 tasks) MetaWorld (15 tasks)",
+      "content": {
+        "zh-CN": {
+          "heading": "连续控制四组基准的误差棒柱图",
+          "analysis": "四个小图横排且纵轴刻度一致，标题附任务数。每图六根柱按固定顺序展示算法的四分位间均值，灰色纹理柱区分基于模型的方法，黑色误差棒标示波动。",
+          "draw": "绘制四幅并排的控制任务柱图，各面板标出任务组与数量，共享从零到一的主刻度和六项图例，用灰色纹理区别基于模型的算法，柱顶按数据添加误差棒。",
+          "revise": "减淡灰柱上与误差棒相交的纹理，统一黑色端帽宽度，为接近一的柱留出顶边空间，核对第三幅最右侧近零柱没有被抬高或误删。"
+        }
+      }
+    },
+    {
+      "id": "1cfad2580751",
+      "title": "Learning Smooth and Expressive Interatomic Potentials for Physical Property Prediction",
+      "authors": "Xiang Fu, Brandon M Wood, Luis Barroso-Luque, Daniel S. Levine, Meng Gao, Misko Dzamba, C. Lawrence Zitnick",
+      "rank": "Oral",
+      "sha256": "5d830ab1cdbf0b6ba42870a84c643ea2643c47cf6f77d9e0b184ed48f9c9cf83",
+      "sourcePdfSha256": "4a1cbd7f05f68846f221ac2e07acb41c04123f4db8c6f030f83d56a750afa2c7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/1cfad2580751.png",
+      "paper": "https://proceedings.mlr.press/v267/fu25h.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45302",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "能量漂移与三组物性误差散点",
+          "analysis": "左上用对数轴容纳跨量级的能量漂移，其余三格共用能量误差横轴。菱形和叉号对应底部模型图例，黑色箭头提示各指标的优选方向。",
+          "draw": "将分子动力学时间曲线和三个性能散点图排成方阵。保留漂移对数刻度，散点按模型配色和形状区分，叠加灰色趋势虚线，分别指明分数和误差的优化方向。",
+          "revise": "加宽两列之间的空隙，让右上面板编号与 0.85 刻度分开。将底排横向箭头移到散点下方，保留分数向上、误差向下和能量误差向左的区别。"
+        }
+      }
+    },
+    {
+      "id": "1192d1dd12c8",
+      "title": "Boosting Vision-Language Models with Transduction",
+      "authors": "Maxime Zanella, Benoît Gérin, Ismail Ben Ayed",
+      "rank": "Spotlight",
+      "sha256": "c2f4bd3ae4d61e5b6bfdf3d77c6a2238ec22c5ce91658b24a8228c7c7ebda298",
+      "sourcePdfSha256": "5fab44dd71fdb24cdf2cf5645eedeaaf1d9e46f41e0253d8815154f60c927699",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.01837",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/1192d1dd12c8.png",
+      "paper": "https://arxiv.org/abs/2406.01837",
+      "conference": "https://neurips.cc/virtual/2024/poster/94116",
+      "pdf": "https://arxiv.org/pdf/2406.01837#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "CLIP Zero-shot EVA-CLIP",
+      "content": {
+        "zh-CN": {
+          "heading": "不同编码器上的绿色增益柱帽",
+          "analysis": "按编码器分组，三种底柱以点纹和方向不同的斜线区分适配方式。绿色顶段表示额外增益，柱顶写增量，最右侧编码器只展示一个基线。",
+          "draw": "围绕各视觉编码器绘制分组堆叠柱。用紫色点纹、蓝橙斜纹分别标示零样本和两类少样本基线，上叠统一绿段并直接标注提升幅度，纵轴表示Top-1 准确率。",
+          "revise": "在最高绿柱上方增留标注空间，将两级横轴文字按组居中，维持末组单柱。清楚标出纵轴从百分之五十五起，逐柱对照绿色段高度和增量标签。"
+        }
+      }
+    },
+    {
+      "id": "7bef656ac818",
+      "title": "OpenThoughts: Data Recipes for Reasoning Models",
+      "authors": "Etash Guha, Ryan Marten, Sedrick Keh, Negin Raoof, Georgios Smyrnis, Hritik Bansal, Marianna Nezhurina, Jean Mercat, Trung Vu, Zayne Sprague, Ashima Suvarna, Benjamin Feuer, Liangyu Chen, Zaid Khan, Eric Frankel, Sachin Grover, Caroline Choi, Niklas Muennighoff, Shiye Su, Wanjia Zhao, John Yang, Shreyas Pimpalgaonkar, Kartik Sharma, Charlie Cheng-Jie Ji, Yichuan Deng, Sarah Pratt, Vivek Ramanujan, Jon Saad-Falcon, Jeffrey Li, Achal Dave, Alon Albalak, Kushal Arora, Blake Wulfe, Chinmay Hegde, Greg Durrett, Sewoong Oh, Mohit Bansal, Saadia Gabriel, Aditya Grover, Kai-Wei Chang, Vaishaal Shankar, Aaron Gokaslan, Mike A. Merrill, Tatsunori Hashimoto, Yejin Choi, Jenia Jitsev, Reinhard Heckel, Maheswaran Sathiamoorthy, Alexandros G. Dimakis, Ludwig Schmidt",
+      "rank": "Oral",
+      "sha256": "d3a14f0be120a3fd49f1a773a5851e9a1c8445b0bc24d24e5eb2edb70e2b8962",
+      "sourcePdfSha256": "f212fe4abe74c01ba5f63b90c32aed06710239cd0f27c0480e5e7683af2aac65",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.04178",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/7bef656ac818.png",
+      "paper": "https://arxiv.org/abs/2506.04178",
+      "conference": "https://iclr.cc/virtual/2026/poster/10011246",
+      "pdf": "https://arxiv.org/pdf/2506.04178#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "OpenThoughts3 Nemotron Nano LIMO",
+      "content": {
+        "zh-CN": {
+          "heading": "三项推理基准的数据规模曲线",
+          "analysis": "三个面板共用准确率范围和对数数据量横轴，红蓝绿长曲线旁有仅覆盖小样本区的紫橙短线。方块落在各自终点，灰虚线指示对应基座模型水平。",
+          "draw": "并排绘制数学、编程及科学问答三项基准随微调集规模变化的曲线。让目标数据集以红线和加粗图例突出，按实际数据量设置各系列终点，每图单画基座参考线。",
+          "revise": "在千级样本附近改用空心和实心组合区分重合标记，保留短线原有范围。让三幅基座虚线分别对准各自准确率，并将共享图例居中排成两行。"
+        }
+      }
+    },
+    {
+      "id": "91b0c1401537",
+      "title": "Optimal Sparsity of Mixture-of-Experts Language Models for Reasoning Tasks",
+      "authors": "Taishi Nakamura and Satoki Ishikawa and Masaki Kawamura and Takumi Okamoto and Daisuke Nohara and Jun Suzuki and Rio Yokota",
+      "rank": "Oral",
+      "sha256": "2e16cf0398ffb7faa74b2416ac8d7b79e0f7fff7f8780d051066613d2097e073",
+      "sourcePdfSha256": "4e70ccc8b5f57f76a176b83e0dac2c2a330e6d72ee1c202f9f7069b082e99e3a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2508.18672",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/91b0c1401537.png",
+      "paper": "https://arxiv.org/abs/2508.18672",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008990",
+      "pdf": "https://arxiv.org/pdf/2508.18672#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Total parameters (B)",
+      "content": {
+        "zh-CN": {
+          "heading": "四联损失曲线中的任务拐点",
+          "analysis": "四幅图沿相同的总参数量对数轴并排，颜色和点形共同标识宽度与激活专家数组合。前三幅多向下延伸，最右的 GSM8K 多条曲线在谷底后折返。",
+          "draw": "为训练、验证和两个下游任务各设一幅折线图，横轴按十亿参数取对数，纵轴独立标度。给每组 d、k 固定颜色和标记，在整排图下按 d 分组排图例。",
+          "revise": "减细 GSM8K 谷底附近交叠的折线，给点标加细白边，保留实测折点和各组起止位置。把图例中相近的左右三角适当放大，方便跨四图追踪同一组。"
+        }
+      }
+    },
+    {
+      "id": "e6debfbf68e2",
+      "title": "CustomKD: Customizing Large Vision Foundation for Edge Model Improvement via Knowledge Distillation",
+      "authors": "Jungsoo Lee, Debasmit Das, Munawar Hayat, Sungha Choi, Kyuwoong Hwang, Fatih Porikli",
+      "rank": "Poster",
+      "sha256": "2f3531cf85416368bbcbe517b174c840d90aad8480b1396e1e8e6776677a2f4a",
+      "sourcePdfSha256": "e944dc0eb2ddd869be0f6c2022265637c86356c377f371391c64947f48095b2a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.18244",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/e6debfbf68e2.png",
+      "paper": "https://arxiv.org/abs/2503.18244",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33293",
+      "pdf": "https://arxiv.org/pdf/2503.18244#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "FitNet Soft Target Logits",
+      "content": {
+        "zh-CN": {
+          "heading": "教师规模变化下的蒸馏精度箭头",
+          "analysis": "两幅图分别比较两种教师系列，星形、圆点、菱形和方块区分教师与各类学生。黑蓝红虚箭头连接小、大教师下的精度或均值，右侧集中解释点形。",
+          "draw": "为两种教师各画一幅双列点图，横轴是骨干规格，纵轴是准确率。以灰线标无蒸馏学生基线，黑星标教师，彩色菱形标常规方法，蓝方块标新方法，另绘三类变化箭头。",
+          "revise": "把左图学生参数标签移离红色均值箭头，调整右图小教师星标的文字引线以露出下方方块。保留两面板独立纵轴和红箭头各自的升降方向，避免把均值当单一方法。"
+        }
+      }
+    },
+    {
+      "id": "81ddea501798",
+      "title": "From Feasible to Practical: Pareto-Optimal Synthesis Planning",
+      "authors": "Friedrich Hastedt, Dongda Zhang, Antonio Del Rio Chanona",
+      "rank": "Oral",
+      "sha256": "4aed24a6f7474ed23b6cfd647a4143007f26c484a4e970d27d681d70741c166d",
+      "sourcePdfSha256": "31d087198d923a2d9fd030fea5bdb058d43c8b79b2a0c6f272d4952fdf8b6eb6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/81ddea501798.png",
+      "paper": "https://proceedings.mlr.press/v306/hastedt26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71067",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三目标前沿连接两棵路线树",
+          "analysis": "左侧三维格网用灰点和红点区分受支配路线与帕累托最优路线，两个红点加蓝圈并引出虚线。右侧以同一产物卡为起点，向上下两支展开相应路线树。",
+          "draw": "将三目标散点图置于左侧，选择两个前沿点加不同深浅的蓝色描边。沿同色虚线指向右侧对应树枝，用橙、蓝、绿边框区分共用根节点、中间节点和叶节点。",
+          "revise": "加深浅色树边，放大分支间的小字注释并与节点框拉开距离。让两条长虚线分别止于对应分支，避免与灰色树边相混，保留圈选点在三维坐标中的位置。"
+        }
+      }
+    }
+  ]
+}

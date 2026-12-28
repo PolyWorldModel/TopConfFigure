@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 24,
+  "pages": 26,
+  "next": "data/agent/pipeline/25.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "0f14e1962217",
+      "title": "Neuro-evolutionary Continual Reinforcement Learning",
+      "authors": "Pengyi Li, Hongyao Tang, Yifu Yuan, Yan Zheng, Xin Xu, Jianye Hao",
+      "rank": "Spotlight",
+      "sha256": "6ee61c098700fa02a346bb475c45c10bef552bb41be3d0966861a6447945824b",
+      "sourcePdfSha256": "5968701ec2adfb755bd9b0c00aa7b29dc009b9ae7facb636977e13ee72a52cae",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/0f14e1962217.png",
+      "paper": "https://proceedings.mlr.press/v306/li26gb.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65001",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Similarity Reuse Additional",
+      "content": {
+        "zh-CN": {
+          "heading": "稀疏掩码种群的交叉剪枝循环",
+          "analysis": "五个编号色条串起掩码构造、种群初始化、训练、交叉剪枝和更新。绿色与灰色点阵展示神经元的激活状态，右上通过交叉前后的小阵列解释种群变化。",
+          "draw": "先用宽框画任务描述与历史掩码的相似度匹配，向下展开一个掩码的激活阵列。由策略种群接共享经验池，再把交叉、剪枝和参数复用串成返回训练的循环。",
+          "revise": "给右上点阵统一行列间距，用相同坐标呈现交叉前后保留的红绿节点。分开说明灰色未激活与彩色深浅表示的重要性，露出更新返回训练的左向箭头。"
+        }
+      }
+    },
+    {
+      "id": "a5ed6f5a8a78",
+      "title": "NeuronCtrl: Geometry-Aware Safe Closed-Loop Generative Control for Neuronal Microenvironment Dynamics",
+      "authors": "Haowei Xu, Yixin Chen, Wanyi Fu, Hongbin Han, Zhaoheng Xie",
+      "rank": "Spotlight",
+      "sha256": "91e6f332141e489d3ddb80cf5d22d898c4290e1186cf0969dc2dd7e83a705f0a",
+      "sourcePdfSha256": "702710de05f04f6a61afda79907e9f760eda23958293c36634fe56e89aa553c1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/a5ed6f5a8a78.png",
+      "paper": "https://proceedings.mlr.press/v306/xu26d.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63182",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "带盾牌过滤环节的控制反馈回路",
+          "analysis": "历史、几何与偏好由左侧三路送入控制器，酒红色箭头经盾牌图标到达右侧被控对象。底部深色回线将观测和动作送回控制器，形成闭环。",
+          "draw": "以大圆角框表示控制器，左侧分别配时间点列、几何网格和偏好滑杆。输出端串接盾形过滤器和被控对象，沿底边画回返箭头并标出反馈变量。",
+          "revise": "抬高盾牌下方的说明并给回线留足垂直空间，使动作与观测符号分列回线上下。保留过滤器在控制器之后、执行动作之前的位置和反馈箭头朝向。"
+        }
+      }
+    },
+    {
+      "id": "d0910b9c44e9",
+      "title": "SING: SDE Inference via Natural Gradients",
+      "authors": "Amber Hu, Henry Smith, Scott Linderman",
+      "rank": "Poster",
+      "sha256": "d2028cf4fea37f22453d3c73383110002ad9723cb78e055624d92cf8f7f1f3d5",
+      "sourcePdfSha256": "698fdde1ca487c7cc614bf14c198518d0951f0f3e6d33bb736b5f22113d1f788",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.17796",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/d0910b9c44e9.png",
+      "paper": "https://arxiv.org/abs/2506.17796",
+      "conference": "https://neurips.cc/virtual/2025/poster/116435",
+      "pdf": "https://arxiv.org/pdf/2506.17796#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "time latent dim 1 parameter 1",
+      "content": {
+        "zh-CN": {
+          "heading": "潜在轨迹与自然梯度的几何示意",
+          "analysis": "左栏从倾斜相平面引出多维含噪观测，中栏借两幅等高线比较普通梯度与自然梯度的路径。右栏把变分自然参数拆为蓝色列向量和蓝粉相间的块三对角矩阵。",
+          "draw": "按生成过程、优化几何和参数结构分三栏。由潜在轨迹上引到多通道序列，用弧线连接预条件变换前后的等高线图，末栏以色块区分主对角与相邻的耦合项。",
+          "revise": "放大灰色梯度轨迹上的迭代点，保留粉色直达路径的起终点。将右侧向量各行与矩阵块中心对齐，逐对检查上下邻带中转置标记的位置。"
+        }
+      }
+    },
+    {
+      "id": "645baffa35c7",
+      "title": "PharmacoMatch: Efficient 3D Pharmacophore Screening via Neural Subgraph Matching",
+      "authors": "Daniel Rose, Oliver Wieder, Thomas Seidel, Thierry Langer",
+      "rank": "Poster",
+      "sha256": "474fe5d6919b189eac7b0b4169d36ae825fd05b61730e410738e94b2b17f5602",
+      "sourcePdfSha256": "ed8f5e02d5cf48d497bda2f343463cc251f750e1f260f06b5193b93aa4fab8a2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.06316",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/645baffa35c7.png",
+      "paper": "https://arxiv.org/abs/2409.06316",
+      "conference": "https://iclr.cc/virtual/2025/poster/31161",
+      "pdf": "https://arxiv.org/pdf/2409.06316#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "药效团检索的双路编码与汇合",
+          "analysis": "竖向点线把左侧材料示意与右侧匹配区分开。上排用圆柱和红色叠格表示库内多条向量，下排蓝色单行格表示查询，两条竖向箭头在判定框汇合。",
+          "draw": "采用上下双排的检索示意布局，上排用圆柱图标表达数据集合，下排保留一个查询示例。两排各接同形编码器，分别画叠放向量与单条向量，在右侧汇成结果清单。",
+          "revise": "为左侧两排示例的长标签增加间距，避免相邻的生成标签连读。将红色向量组与蓝色单行向量沿判定框中心对齐，保留右侧黄色叠页作为唯一结果出口。"
+        }
+      }
+    },
+    {
+      "id": "b15e2b52f62f",
+      "title": "Scalable and Cost-Efficient de Novo Template-Based Molecular Generation",
+      "authors": "Piotr Gaiński, Oussama Boussif, Andrei Rekesh, Dmytro Shevchuk, Ali Parviz, Mike Tyers, Robert A. Batey, Michał Koziarski",
+      "rank": "Poster",
+      "sha256": "b9f4a0cc0beb2fc9e294fec165a03b695cd5ad9233220aa7a2c0303f0868f0c6",
+      "sourcePdfSha256": "67abbb9423bdac5091920438fdda9e1da28f3ee4513b087d162a6bf5c06de7db",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.19865",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/b15e2b52f62f.png",
+      "paper": "https://arxiv.org/abs/2506.19865",
+      "conference": "https://neurips.cc/virtual/2025/poster/115010",
+      "pdf": "https://arxiv.org/pdf/2506.19865#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Sorted buffer (Sn) backward sampling forward sampling",
+      "content": {
+        "zh-CN": {
+          "heading": "双向采样分支与动态构件库示意",
+          "analysis": "左中两栏底部粗箭头指向相反方向，圆形或椭圆节点之间以粗细不同的连线区分分支。右栏用紫色高亮和跨框弧线追踪示例从轨迹到缓存及扩展库的位置。",
+          "draw": "把反向与正向采样并列放在两个大圆角框中，用方向相反的底部色带提示阅读方向。右侧纵向排轨迹、排序缓存和扩展库，为对应示例配同色椭圆底和引线。",
+          "revise": "让斜排公式与粗箭头保持平行并留出间距，红绿底色只覆盖原有标注范围。将右栏紫色弧线移到结构图外侧，逐条核对缓存条目的来源和终点。"
+        }
+      }
+    },
+    {
+      "id": "ed340ad8a485",
+      "title": "Optimal Transport under Group Fairness Constraints",
+      "authors": "Linus Bleistein, Mathieu Dagréou, Francisco Andrade, Thomas Boudou, Aurélien Bellet",
+      "rank": "Spotlight",
+      "sha256": "5bc08987cba3f5a4b1acb60361d2c0c96000479f835ec6a03a7046dc184bd377",
+      "sourcePdfSha256": "432a7c1c7726841ff6c4f4ae5f3d441311e4f89042fb665bfb2e5aa1b90a0a8c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/ed340ad8a485.png",
+      "paper": "https://proceedings.mlr.press/v306/bleistein26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61095",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "fairness target Fairness Targets matching probabilities",
+      "content": {
+        "zh-CN": {
+          "heading": "从群体匹配矩阵到公平运输",
+          "analysis": "左侧用虚线圈起蓝红密度团，并以细网格展示常规运输的匹配分布。中央两张四格表指定不同公平目标，右侧分上下展示目标惩罚项和代价学习。",
+          "draw": "用浅灰竖线划出三段，先从两组密度团过渡到红色运输热图，再以两个二乘二矩阵表达允许的群体配对，末段并列呈现粉底惩罚项与特征变换示意。",
+          "revise": "统一细网格和四格表中S行、W列的排列，保留第一目标两块对角白格及第二目标仅左上白格的区别。右上粉底仅覆盖附加惩罚项，避免碰到求和式。"
+        }
+      }
+    },
+    {
+      "id": "cbac52d6550b",
+      "title": "Synthetic-powered predictive inference",
+      "authors": "Meshi Bashari, Roy Maor Lotan, Yonghoon Lee, Edgar Dobriban, Yaniv Romano",
+      "rank": "Poster",
+      "sha256": "beb5e3d83323b9ba461958acbbed150d488d90f4f63acb49207e4124cddd4064",
+      "sourcePdfSha256": "0eb0cb2b9eacb90f5328029c8fa294fe37872425a564b5f6bd4caaf7729f4a19",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.13432",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/cbac52d6550b.png",
+      "paper": "https://arxiv.org/abs/2505.13432",
+      "conference": "https://neurips.cc/virtual/2025/poster/115470",
+      "pdf": "https://arxiv.org/pdf/2505.13432#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "synthetic data synthetic scores",
+      "content": {
+        "zh-CN": {
+          "heading": "真实分数向合成域迁移校准",
+          "analysis": "左边以面积不同的绿红数据块表示样本量差异，经过黑箱预测后形成两簇分数。纤细弧线和粗黑箭头从绿簇指向红簇，再经蓝色校准框输出测试点的预测区间。",
+          "draw": "在虚框内纵放少量真实数据和大量合成数据，双色线路经过预测器后分开。小绿点簇向大红点簇画映射弧，顶端标变换，末端用带端帽的绿色区间包住红点。",
+          "revise": "提高清淡映射线的可见度，在红点边缘留出箭头尖端。将合成分数的底部直达线与上方迁移弧区分开，右端加宽区间端帽并保留未知测试标签的问号。"
+        }
+      }
+    },
+    {
+      "id": "9c6cd3f176f1",
+      "title": "TSENOR: Highly-Efficient Algorithm for Finding Transposable N:M Sparse Masks",
+      "authors": "Xiang Meng, Mehdi Makni, Rahul Mazumder",
+      "rank": "Poster",
+      "sha256": "af85b446a250cc6efe95fe44d5d3b04b4ff3a609912de9ce85d8e88e5e668563",
+      "sourcePdfSha256": "626777e524f3ccc13cdd653b3d34fb8cbf4591d6fe6258f4072b6e816a1a8999",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.23949",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/9c6cd3f176f1.png",
+      "paper": "https://arxiv.org/abs/2505.23949",
+      "conference": "https://neurips.cc/virtual/2025/poster/116087",
+      "pdf": "https://arxiv.org/pdf/2505.23949#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Weight matrix W Dykstra method Transposable 4:8 masks",
+      "content": {
+        "zh-CN": {
+          "heading": "熵正则解序列与可转置掩码",
+          "analysis": "红色权重矩阵叠片经箭头接入五组蓝色连续解，随下方参数轴向右逐渐显出深浅分离的格子。顶部折线箭头跨到右侧蓝白二值掩码，表示舍入步骤。",
+          "draw": "以八乘八网格贯穿横向求解流程，输入用红色深浅编码权重，中间分五档展示熵正则解，下方注明参数从零至无穷。上方引出舍入箭头，终点画可转置四比八掩码。",
+          "revise": "把顶部舍入折线与小节文字错开，底部无穷符号移至参数轴末端上方。统一叠片的斜向偏移，逐行逐列核对最终蓝白网格各有四个蓝格。"
+        }
+      }
+    }
+  ]
+}

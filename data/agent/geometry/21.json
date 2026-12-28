@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 21,
+  "pages": 24,
+  "next": "data/agent/geometry/22.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "514bcb60ff9a",
+      "title": "Efficient Utility-Preserving Machine Unlearning with Implicit Gradient Surgery",
+      "authors": "Shiji Zhou (Institute of Artificial Intelligence, Beihang University, Beijing Advanced Innovation Center for Future Blockchain and Privacy Computing, Beihang University), Tianbai Yu (University of Illinois at Urbana-Champaign), Zhi Zhang (University of Amsterdam), Heng Chang (Tsinghua University), Xiao Zhou (Tsinghua University), Dong Wu (YanTron Technology Co. Ltd), Han Zhao (University of Illinois at Urbana-Champaign)",
+      "rank": "Poster",
+      "sha256": "433b397a1632084640623d401a8b246e0fe41ccc71d90aa05f71f4754ebca598",
+      "sourcePdfSha256": "04caa7b9fb6e33b073639ba199af2426e2f98d8a973172cfb2219c0752351780",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.22124",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/514bcb60ff9a.png",
+      "paper": "https://arxiv.org/abs/2510.22124",
+      "conference": "https://neurips.cc/virtual/2025/poster/115372",
+      "pdf": "https://arxiv.org/pdf/2510.22124#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Unlearning Objective Pareto Front Initial Point",
+      "content": {
+        "zh-CN": {
+          "heading": "遗忘与效用目标的三条优化轨迹",
+          "analysis": "三幅坐标图复用同一条蓝色帕累托前沿和黄色初始点，渐变散点按迭代步推进。左侧轨迹向右下延伸，中间集中在左上，右侧在接近前沿时转折。",
+          "draw": "横轴取遗忘目标，纵轴取效用目标，并排比较线性标量化、多梯度下降与所提方法。每幅保留相同前沿和起点，以黄绿至深紫的离散点编码优化先后。",
+          "revise": "把三份相同图例和色条合并到画面外侧，色条仍按步数从上到下递增。为中图密集轨迹缩小点径并勾勒起点，核对右图转折处与前沿的相对距离。"
+        }
+      }
+    },
+    {
+      "id": "3cef1e5e61ce",
+      "title": "Faster Inference of Flow-Based Generative Models via Improved Data-Noise Coupling",
+      "authors": "Aram Davtyan, Leello Tadesse Dadi, Volkan Cevher, Paolo Favaro",
+      "rank": "Poster",
+      "sha256": "aad76c953e45dd7705266a5941f3499818c21479a07cf3678fbfa2358655f856",
+      "sourcePdfSha256": "d41ce4cb5cbee6bd798b17ad7a72a3550b3ec60342cf7f3e8652ebbfab2d4cbe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.15279",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/3cef1e5e61ce.png",
+      "paper": "https://arxiv.org/abs/2603.15279",
+      "conference": "https://iclr.cc/virtual/2025/poster/28167",
+      "pdf": "https://arxiv.org/pdf/2603.15279#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两种高斯耦合与局部向量平均",
+          "analysis": "两端以黑蓝散点代表源与目标，左图大量浅色路径交叠并设局部放大框，右图点对接近。中央圆形示意从红色位置发出的多支蓝箭头，解释向量场平均。",
+          "draw": "并列独立耦合、局部向量示意与最优传输耦合。两端保持相同散点比例和路径颜色，左下取景并在右上放大路径，中央围绕插值点画出不同候选方向。",
+          "revise": "将两端图例移至散点区域外，降低密集路径的不透明度。缩细中央圆框，把时间条件和插值公式与箭尾分开，核对放大窗中的点对与原取景框一致。"
+        }
+      }
+    },
+    {
+      "id": "cf29f1929d64",
+      "title": "Taming Score-Based Denoisers in ADMM: A Convergent Plug-and-Play Framework",
+      "authors": "Rajesh Shrestha, Xiao Fu",
+      "rank": "Poster",
+      "sha256": "9b0e82fc17584d305f40345699d2d7d7ec3821fcccfb9f23f46bb38d18e79480",
+      "sourcePdfSha256": "d227fe5cc9e3fd7c9150a90ece194251d43bd5ed7e3b4445b410db8c2c4badc3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.10281",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/cf29f1929d64.png",
+      "paper": "https://arxiv.org/abs/2603.10281",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010924",
+      "pdf": "https://arxiv.org/pdf/2603.10281#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两步去噪轨迹落在数据流形",
+          "analysis": "两幅图均以绿、深蓝和亮蓝曲线表示不同流形。左侧红箭头停在数据流形之外，右侧先在绿色曲线附近经短箭头修正，再沿红色长弧抵达亮蓝曲线。",
+          "draw": "并列直接去噪和分步校正路径，复用三种流形轮廓。左图保留输出点与目标曲线的间隙，右图以粉青短箭头和橙色虚圈细画局部修正，再连向最终数据点。",
+          "revise": "放大右上局部修正区域并用短引线分开中间变量的上下标，避免文字压住虚圈。保持右侧终点贴合亮蓝流形，左侧终点仍与该曲线分离。"
+        }
+      }
+    },
+    {
+      "id": "f64d1cb132b5",
+      "title": "Testing the Feasibility of Linear Programs with Bandit Feedback",
+      "authors": "Aditya Gangrade, Aditya Gopalan, Venkatesh Saligrama, Clayton Scott",
+      "rank": "Spotlight",
+      "sha256": "242bc20e212bfbeecfc95cef0fbdd83f22f1f02a5edcab87af3d4e12cac95024",
+      "sourcePdfSha256": "f192c5bd0f73ad99af7d0f311366d2eeed573a26e939fe6c9af331b5c105ba82",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/f64d1cb132b5.png",
+      "paper": "https://proceedings.mlr.press/v235/gangrade24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33966",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "半空间朝向与信号量正负",
+          "analysis": "两个等大圆域被同向倾斜的蓝色直线穿过，左图箭头向内、右图向外。黑点分别位于圆底和圆顶，红色点划线标出到约束边界的距离，配以相反符号。",
+          "draw": "并置两幅等比例圆域与双直线约束图，只改变半空间指向及选点位置。可行情形从圆底黑点向右约束作红色垂距，另一幅从圆顶作垂距，分别标出Γ与负Γ。",
+          "revise": "让两幅蓝线延伸到圆外相同高度，放大底部黑箭头以显出相反朝向。缩短右图红线的点划节距，保留足够间隙辨认负号，垂足仍落在原约束线上。"
+        }
+      }
+    },
+    {
+      "id": "1cbadb149179",
+      "title": "Harnessing Non-Adversarial Robustness in Large Language Models",
+      "authors": "Qinghua Zhou, Ellina Aleshina, Andrey Lovyagin, Oleg Somov, Mikhail Seleznyov, Alexander Panchenko, Ivan Oseledets, Elena Tutubalina, Ivan Y Tyukin",
+      "rank": "Spotlight",
+      "sha256": "7d41fdf7e40a089a3fcd9790be8e70364747560d25bd8ce6f7df1beeac9fb3aa",
+      "sourcePdfSha256": "909739e4978a7ed3b42fe524f2c7781a725f51c7ebe5725e8f4acacdb2f2ac94",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/1cbadb149179.png",
+      "paper": "https://proceedings.mlr.press/v306/zhou26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/66057",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "扰动均值与原表示的几何偏移",
+          "analysis": "倾斜的浅蓝椭圆圈出表示分布，深蓝点接近中心，绿色原始表示偏向左下。两条公式紧随各自的点，读者可直观看到扰动后的平均表示与原表示并不重合。",
+          "draw": "用向右上倾斜的细边椭圆表示扰动后的表示云，在中心附近放蓝点标期望公式，左下放绿点标原输入映射。靠两点的位置差说明偏移，背景纹理保持轻淡。",
+          "revise": "将密集交叉纹理换成低饱和浅蓝填充，给右侧期望公式多留白并拉开下标间距。原表示标签向上收进画布，保持绿点与蓝点之间的相对位移。"
+        }
+      }
+    },
+    {
+      "id": "b29d03a3d7bc",
+      "title": "Transport of Algebraic Structure to Latent Embeddings",
+      "authors": "Samuel Pfrommer, Brendon G. Anderson, Somayeh Sojoudi",
+      "rank": "Spotlight",
+      "sha256": "74d21c659750dde877d79418c72733bd475794397e0a2321287da6b922315fae",
+      "sourcePdfSha256": "d3b792ce66e1998e7659e15c45dd7e54ddc2c903f6c011608158617a30e952c4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/b29d03a3d7bc.png",
+      "paper": "https://proceedings.mlr.press/v235/pfrommer24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/32955",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Encoder Decoder Elements: z",
+      "content": {
+        "zh-CN": {
+          "heading": "三种代数空间之间的映射三角",
+          "analysis": "源代数在左，诱导潜代数和镜像代数上下排列。红蓝小点跟随元素贯穿运算式，弧形虚线标出可学习双射及其逆映射，两幅小坐标图展示同一运算在不同空间的几何形态。",
+          "draw": "用三块公式框分别列源、潜在和镜像代数的元素、运算与规律。上排夹入橙色编码器，右端接解码器；下排通过成对虚线弧连接潜空间，并从源空间引出复合映射。",
+          "revise": "将两幅小坐标图等宽对齐，给彩色元素下标留出与运算符的间隔。拉开双射和逆映射两条虚弧，核对正向由潜空间指向镜像空间，斜向复合映射仍从源框出发。"
+        }
+      }
+    },
+    {
+      "id": "e5d1df90a83a",
+      "title": "GeoLoRA: Geometric integration for parameter efficient fine-tuning",
+      "authors": "Steffen Schotthöfer, Emanuele Zangrando, Gianluca Ceruti, Francesco Tudisco, Jonas Kusch",
+      "rank": "Poster",
+      "sha256": "70cdedb08a7ef7a585836a430de5cfe41548a4b8e331ce66081a9a098a776e1b",
+      "sourcePdfSha256": "7063e744e71f11091f9341aa5a3428a68ba12f085ec0714f6503ff33a5373d2f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.18720",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/e5d1df90a83a.png",
+      "paper": "https://arxiv.org/abs/2410.18720",
+      "conference": "https://iclr.cc/virtual/2025/poster/29084",
+      "pdf": "https://arxiv.org/pdf/2410.18720#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两种梯度流终点的切面夹角",
+          "analysis": "两幅绿色网格曲面上都有一条红色轨迹终止于蓝点，淡绿平面标出该处切空间。左图负梯度斜离切面，右图以角度标记突出垂直关系，呈现两种梯度流的终点条件。",
+          "draw": "并排绘制同时梯度下降和黎曼梯度流的三维示意。用网格标出流形、半透明薄片表示终点切面，红轨迹收于蓝点，从该点画黑色负梯度，分别表现斜交与正交。",
+          "revise": "统一两幅曲面的显示尺度并减淡切面填色，移开紧贴红线的蓝色终点符号。将右图垂直标记放大，左图保留斜角和投影辅助线，检查两个箭尾都锚定收敛点。"
+        }
+      }
+    },
+    {
+      "id": "77464a579826",
+      "title": "Geometry of Lightning Self-Attention: Identifiability and Dimension",
+      "authors": "Nathan W. Henry, Giovanni Luca Marchetti, Kathlén Kohn",
+      "rank": "Poster",
+      "sha256": "adefffe4eeae4a97732647e9035e4ec2e4aa3f255a2d2ec00bd3c1d12f8d6d41",
+      "sourcePdfSha256": "e6dfe54769c24441f78bf32e5ec60137c9887bdb128f9bbb470d29d30b18d363",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.17221",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/77464a579826.png",
+      "paper": "https://arxiv.org/abs/2408.17221",
+      "conference": "https://iclr.cc/virtual/2025/poster/29285",
+      "pdf": "https://arxiv.org/pdf/2408.17221#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "折叠曲面的两处注意力切片示例",
+          "analysis": "蓝色明暗交替勾出曲面折叠，橙色实线和点线沿曲面延伸。两个黑点各经弧形箭头指向右侧一组三节点连弧图，建立几何位置与机制示意的对应。",
+          "draw": "在深蓝光照曲面上绘制橙色截线，按原图分段切换实线和点线。选取上下两处样点，借黑色引箭接到右栏等宽的三节点图，用深浅蓝区分两组连弧。",
+          "revise": "让下方黑色引箭的切线避开曲面暗部，箭头停在三节点图左侧。对照橙线穿过折叠处的顺序，保持实线与点线的切换位置，别把虚段描成可见轮廓。"
+        }
+      }
+    }
+  ]
+}

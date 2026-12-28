@@ -1,0 +1,264 @@
+{
+  "purpose": "tradeoffs",
+  "page": 11,
+  "pages": 19,
+  "next": "data/agent/tradeoffs/12.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "fcdd507844ce",
+      "title": "AmoebaLLM: Constructing Any-Shape Large Language Models for Efficient and Instant Deployment",
+      "authors": "Yonggan Fu, Zhongzhi Yu, Junwei Li, Jiayi Qian, Yongan Zhang, Xiangchi Yuan, Dachuan Shi, Roman Yakunin, Yingyan Celine Lin",
+      "rank": "Poster",
+      "sha256": "6827706aaf2f842bdd2b6652bc518eaa3136c6cc75bea9a0c647991e83afaa13",
+      "sourcePdfSha256": "d5b408f9f67590e80e6cb47d9cbf8e4e152487a40fbc0adf7c1e8621520ffefe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.10606",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/fcdd507844ce.png",
+      "paper": "https://arxiv.org/abs/2411.10606",
+      "conference": "https://neurips.cc/virtual/2024/poster/95934",
+      "pdf": "https://arxiv.org/pdf/2411.10606#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Number of Parameters",
+      "content": {
+        "zh-CN": {
+          "heading": "四种部署下的深宽缩放延迟",
+          "analysis": "四幅小图分别注明推理框架和硬件，红方块与蓝圆点对应深度和宽度缩放。三处蓝色双箭头标出低参数量处的延迟倍数，各图秒数范围不同。",
+          "draw": "固定横轴为参数量，按部署组合横排四张延迟图，用红方点和蓝圆点连接两种缩放策略。仅在有倍数记录的面板，为首对测点添加双向尺寸标注。",
+          "revise": "把第三、四图左下角的倍数移到测点上方空白处，用细引线回指双箭头。放大横轴科学计数标识，保留第二图的交叉线段和独立纵轴量程。"
+        }
+      }
+    },
+    {
+      "id": "62c4803f4fd2",
+      "title": "Convex Relaxations of ReLU Neural Networks Approximate Global Optima in Polynomial Time",
+      "authors": "Sungyoon Kim, Mert Pilanci",
+      "rank": "Spotlight",
+      "sha256": "ec87cfd7833450e7844885d96817c0bdf09009c26d010fe8c353c22a24b74fbc",
+      "sourcePdfSha256": "82277096a3b5a1f86250d5be3be2c2babef5e84072bc54c4a0ff8255b45c8fd9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/62c4803f4fd2.png",
+      "paper": "https://proceedings.mlr.press/v235/kim24ac.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33726",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "网络宽度与五档正则最优值",
+          "analysis": "横轴按线性宽度展开，纵轴用对数刻度容纳多数量级的目标值。五条彩色圆点折线在窄网络区密集陡降，向右逐渐分层，便于比较不同正则强度。",
+          "draw": "用线性横轴绘制网络宽度，最优目标值放在十进制对数纵轴。五档正则系数分别用彩色实线连接实测点，保留左密右疏的宽度采样，在右上空白处按系数排序图例。",
+          "revise": "在上方空白区增加窄网络区的局部放大窗，并缩小主图左端圆点，避免不同正则曲线互相遮挡。放大窗沿用对数纵轴，保留所有采样宽度。"
+        }
+      }
+    },
+    {
+      "id": "4b2a7068b122",
+      "title": "AutoSaddler: Automatic Harness Optimization with Durable Updates from Agent Execution Traces",
+      "authors": "Sungho Park, Wonjoong Kim, Rongyuan Tan, Jue Zhang, Wook-Shin Han, Pengfei Gao, Chanyoung Park, Yongqiang Yao, Rao Fu, Elsie Nallipogu, Qingwei Lin, Saravan Rajmohan, and Dongmei Zhang",
+      "rank": "Poster",
+      "sha256": "708011d301506718f5ce01f0137c26cba72796a107698b9f3f5390f3b00f6e8e",
+      "sourcePdfSha256": "9c6af65c3aa725e654e90d5496948e5d9b7589d09a4d6ae1accec45eec3ecc5e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2608.23041",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/4b2a7068b122.png",
+      "paper": "https://arxiv.org/abs/2608.23041",
+      "conference": "https://neurips.cc/virtual/2026/poster/151256",
+      "pdf": "https://arxiv.org/pdf/2608.23041#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "AutoSaddler Meta-Harness GEPA",
+      "content": {
+        "zh-CN": {
+          "heading": "两种执行预算下的最优阶梯",
+          "analysis": "左右图共用开发集最佳准确率，分别按执行任务总数和优化所用轨迹数展开。浅色散点记录各轮结果，深色阶梯追踪历史最高值，黑点标出共同起点。",
+          "draw": "为三种优化方法设置固定颜色与点形，在两幅图中分别按累计任务量和累计轨迹量定位试验散点。用同色深线画截至该步的最高准确率，只在刷新记录时竖直跳升。",
+          "revise": "给右图起点附近的密集阶梯配局部放大图，保留主图完整预算范围。降低背景网格对浅色点的干扰，让每条阶梯停在本方法最后一次观测处。"
+        }
+      }
+    },
+    {
+      "id": "c1f874de2235",
+      "title": "In-context Exploration-Exploitation for Reinforcement Learning",
+      "authors": "Zhenwen Dai, Federico Tomasi, Sina Ghiassian",
+      "rank": "Poster",
+      "sha256": "afb4ece2151920109857b07fb33e5742971344d48bc55845f2cd9c3c24d0aa3b",
+      "sourcePdfSha256": "2416fe1a03a2628115d98533fb8a54b5e333e866984200513908b56fc96f828f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.06826",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/c1f874de2235.png",
+      "paper": "https://arxiv.org/abs/2403.06826",
+      "conference": "https://iclr.cc/virtual/2024/poster/17580",
+      "pdf": "https://arxiv.org/pdf/2403.06826#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Function Evaluations ICEE ICEE-biased",
+      "content": {
+        "zh-CN": {
+          "heading": "评估次数与耗时下的最优差距",
+          "analysis": "左图以函数评估次数为横轴，包含红色随机基线。右图按实际秒数排布三种方法，密集的橙绿圆点和稀疏蓝点反映相同时间内不同的评估进度。",
+          "draw": "把当前最佳值到真实最小值的平均差距画在对数纵轴。左侧按评估次数叠加四条折线，右侧按实测耗时标出三种算法的逐次结果，同一算法跨图沿用颜色。",
+          "revise": "缩小右图橙绿曲线的密集圆点，保留蓝线稀疏的时间位置。为两图分别留出可读的对数刻度，随机基线只放在左侧图例，避免误示其耗时。"
+        }
+      }
+    },
+    {
+      "id": "e5ec4bf66f95",
+      "title": "Increasing Model Capacity for Free: A Simple Strategy for Parameter Efficient Fine-tuning",
+      "authors": "Haobo Song, Hao Zhao, Soumajit Majumder, Tao Lin",
+      "rank": "Poster",
+      "sha256": "0779398ab4a3468c24e6db48838e01e88bdd147a83a710c5cc6e56e49ac1d6ea",
+      "sourcePdfSha256": "e57c9c3f0c141d4b05df1d8fc946bcb56792bae8cebc3fb6206b6d05eff326db",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.01320",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/e5ec4bf66f95.png",
+      "paper": "https://arxiv.org/abs/2407.01320",
+      "conference": "https://iclr.cc/virtual/2024/poster/19009",
+      "pdf": "https://arxiv.org/pdf/2407.01320#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "ProPETL LoRA ProPETL Adapter PAdapter",
+      "content": {
+        "zh-CN": {
+          "heading": "同一参数轴上的性能与秩气泡",
+          "analysis": "两幅气泡图共用微调参数占比横轴，分别读性能和秩。两种 CapaBoost 变体以红色粗体标在相同的低参数位置，右图高参数区域存在多个重叠圆。",
+          "draw": "让每种微调方法在左右图保持相同横坐标、圆色与原始圆径，左纵轴为性能，右纵轴为秩。用红色粗体直标重点变体，其余名称就近标在圆外，便于横向追踪。",
+          "revise": "把右图重合的前缀和适配器气泡改用半透明填充与清楚外圈，用分向引线错开名称。增加两图间距以容纳左图右缘长标签，保留重合点的真实坐标。"
+        }
+      }
+    },
+    {
+      "id": "3b1d60231250",
+      "title": "SimBa: Simplicity Bias for Scaling Up Parameters in Deep Reinforcement Learning",
+      "authors": "Hojoon Lee, Dongyoon Hwang, Donghu Kim, Hyunseung Kim, Jun Jet Tai, Kaushik Subramanian, Peter R. Wurman, Jaegul Choo, Peter Stone, Takuma Seno",
+      "rank": "Spotlight",
+      "sha256": "51ec5b4081a20c5ade06d3ff1a44a2d38cab9bca76400a591e891052045a6769",
+      "sourcePdfSha256": "72dec344dec43200992ac9eef5cb9bdbafab5dfb8716cafa6b5dc9d163333581",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.09754",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/3b1d60231250.png",
+      "paper": "https://arxiv.org/abs/2410.09754",
+      "conference": "https://iclr.cc/virtual/2025/poster/28635",
+      "pdf": "https://arxiv.org/pdf/2410.09754#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两行八图分看样本与计算效率",
+          "analysis": "上排四图用橙灰曲线对照各算法加入 SimBa 前后的表现，横轴计环境步数。下排按基准任务分栏，改用计算小时和共享多色图例，阴影呈现曲线周围的变化范围。",
+          "draw": "绘成两行四列学习曲线，上排按算法类型列出任务及步数单位，各用橙灰线和同色区间对照。下排按任务套件切换到耗时轴，多方法共用底部图例，保留各条曲线不同的结束时间。",
+          "revise": "降低下排相交阴影的填充强度，保留六种方法各自的线色。突出上排第三图的十亿步单位，避免误读为相邻面板的百万步，保留各任务纵轴范围。"
+        }
+      }
+    },
+    {
+      "id": "5250154d4511",
+      "title": "Block Sparse Flash Attention",
+      "authors": "Daniel Ohayon, Itay Lamprecht, Itay Hubara, Israel Cohen, Daniel Soudry, Noam Elata",
+      "rank": "Poster",
+      "sha256": "3f4070c7aca61169747539932c6fc10a93fce34993556353a3bfbea8b1b2ad8d",
+      "sourcePdfSha256": "04f590542f1db0ba27d3da3eefeab100cabf23350bd3b8202e812df6802b3597",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.07011",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/5250154d4511.png",
+      "paper": "https://arxiv.org/abs/2512.07011",
+      "conference": "https://neurips.cc/virtual/2026/poster/155122",
+      "pdf": "https://arxiv.org/pdf/2512.07011#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三种上下文长度的耗时精度折线",
+          "analysis": "上排两图与下方居中一图分别对应三种上下文长度。黑方块定位基准交点，灰虚线给出精度参照，蓝圆与红三角沿相对运行时间连成不同稀疏度的轨迹。",
+          "draw": "按上二下一排布三个长度的性能图，横纵轴分别为相对耗时和相对准确率。以双百分之百交点放基准方块，增画百分之九十九水平线，按方法连接各稀疏度对应的圆点和三角。",
+          "revise": "统一三幅图例的项目顺序，弱化背景细网格并保留两级精度参考线。左上图给重叠的蓝圆和基准方块用空心外圈区分，勿移动原始数据位置。"
+        }
+      }
+    },
+    {
+      "id": "42bf52c3f572",
+      "title": "Geometric Hyena Networks for Large-scale Equivariant Learning",
+      "authors": "Artem Moskalev, Mangal Prakash, Junjie Xu, Tianyu Cui, Rui Liao, Tommaso Mansi",
+      "rank": "Spotlight",
+      "sha256": "708a0cfc7ead2e783e97db75285149e01e77eedf3dc7bdad47d7312a0fe3476d",
+      "sourcePdfSha256": "d4a9674e003b9f6c1336054f2cf40db1c62b91a46917a01b3b655f4269e8ef63",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/42bf52c3f572.png",
+      "paper": "https://proceedings.mlr.press/v267/moskalev25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44308",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "G-Hyena Sequence length Equiformer",
+      "content": {
+        "zh-CN": {
+          "heading": "序列长度下的耗时与显存",
+          "analysis": "并排折线图共用序列长度刻度，左读毫秒耗时，右读峰值显存。两图复用十字、菱形和三角等标记，便于追踪同一模型在两种资源上的曲线。",
+          "draw": "把运行时间和峰值显存分成等宽两轴，横轴同步标注序列长度。为四种模型分别搭配颜色与点形，用虚线连接实测点，图例放在左图的空白处。",
+          "revise": "为起点附近重叠的标记加局部放大窗，保留主图零刻度。右图橙红线在顶部出界处注明超出显示范围，勿将边界当成新的显存测量值。"
+        }
+      }
+    }
+  ]
+}

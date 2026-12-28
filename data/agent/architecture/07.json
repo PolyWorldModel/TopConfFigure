@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 7,
+  "pages": 20,
+  "next": "data/agent/architecture/08.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "fca09b404673",
+      "title": "FlexOLMo: Open Language Models for Flexible Data Use",
+      "authors": "Weijia Shi, Akshita Bhagia, Kevin Farhat, Niklas Muennighoff, Pete Walsh, Jacob Morrison, Dustin Schwenk, Shayne Longpre, Jake Poznanski, Allyson Ettinger, Daogao Liu, Margaret Li, Dirk Groeneveld, Mike Lewis, Wen-tau Yih, Luca Soldaini, Kyle Lo, Noah A. Smith, Luke Zettlemoyer, Pang Wei Koh, Hannaneh Hajishirzi, Ali Farhadi, Sewon Min",
+      "rank": "Spotlight",
+      "sha256": "db3d95d6bf8a022fd0f69a3a61c491106fcf3740c1600688dc7ed39a5ce3fccb",
+      "sourcePdfSha256": "85ef2430c6c70a8c9a732a51cc7cb0b6504c073fa5368305cf6dd6cd32160e82",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2507.07024",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/fca09b404673.png",
+      "paper": "https://arxiv.org/abs/2507.07024",
+      "conference": "https://neurips.cc/virtual/2025/poster/120189",
+      "pdf": "https://arxiv.org/pdf/2507.07024#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "公共模型分支与专家路由拼接",
+          "analysis": "公共模型在左侧分出多条独立训练支路，雪花标记冻结层。右侧路由条沿用各支路配色，粉色箭头连接参与聚合的专家，蓝色专家淡化显示。",
+          "draw": "画出公共模型到多个本地专家再到混合专家模块的横向结构。将共享层置灰，专属前馈层与路由片段同色，推理模块内用向上的箭头串起注意力、路由和输出。",
+          "revise": "缩小支路右下角的地球图标，给汇合箭头腾出位置。蓝色退出专家与路由对应片段同步降对比度，检查聚合线上没有误接该专家，其他分支保持清楚。"
+        }
+      }
+    },
+    {
+      "id": "c392aa7ebd56",
+      "title": "ASMR: Activation-Sharing Multi-Resolution Coordinate Networks for Efficient Inference",
+      "authors": "Jason Chun Lok Li, Steven Tin Sui Luo, Le Xu, Ngai Wong",
+      "rank": "Poster",
+      "sha256": "80abd184dcb784b2f61bf043a209a8c832ee0b325f71b7683fad1b5dd0983ece",
+      "sourcePdfSha256": "050d3385b2875f3a78d1cd0968e5d7f6449c8bedf5baeb0a46446fef4bac8dbb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.12398",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/c392aa7ebd56.png",
+      "paper": "https://arxiv.org/abs/2405.12398",
+      "conference": "https://iclr.cc/virtual/2024/poster/17979",
+      "pdf": "https://arxiv.org/pdf/2405.12398#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Original Coordinates",
+      "content": {
+        "zh-CN": {
+          "heading": "坐标折叠与两类上采样相加",
+          "analysis": "上排由原始坐标网格逐级折成四色小方阵。下排绿色调制支路进入橙色主干，虚框把其中一次相加展开，对比色块成片扩展与重复平铺。",
+          "draw": "从八乘八坐标表开始，以象限配色和错层堆叠表现三级坐标。下方画各层坐标如何注入网络，再用局部放大框并列显示两种上采样结果及其逐格相加。",
+          "revise": "给叠片的首层保留完整坐标数字，后层仅露边缘以减少遮挡。放大框中把两个四阶网格严格对齐，核查左边同色成块、右边按小方阵周期平铺。"
+        }
+      }
+    },
+    {
+      "id": "1eec010bdc15",
+      "title": "Generalizable Insights for Graph Transformers in Theory and Practice",
+      "authors": "Timo Stoll, Luis Müller, Christopher Morris",
+      "rank": "Spotlight",
+      "sha256": "6c17e674fbd0e926d0fe76a5209d9f10c43f357d1cb07ff8108a9a25473b0a29",
+      "sourcePdfSha256": "9d9b8d3e8d24b1279753a7b30bb039309563357e4218c67cd788440b6057c7d7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.08028",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/1eec010bdc15.png",
+      "paper": "https://arxiv.org/abs/2511.08028",
+      "conference": "https://neurips.cc/virtual/2025/poster/118030",
+      "pdf": "https://arxiv.org/pdf/2511.08028#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Tokenization Edge features Relative PE",
+      "content": {
+        "zh-CN": {
+          "heading": "拼图串联图分词与注意力偏置",
+          "analysis": "四块虚线拼图将节点与边的分词、编码器、实现和评测拼在一起。紫绿小方块沿箭头进入序列，上方矩阵加法示意边特征与相对位置编码的注入位置。",
+          "draw": "把图模型概览画成四块相扣的拼图。左上从小图抽出节点和边，右上用成对符号及打分矩阵说明编码；底排分给代码卡片和四类带规模标注的评测图标。",
+          "revise": "减小拼图凸口的占地，避开分词向右的箭线。拉开叠放矩阵的偏移量，使紫色边特征与绿色相对位置编码均可辨，核对序列中绝对位置符号仍紧邻对应词元。"
+        }
+      }
+    },
+    {
+      "id": "46b06baaf3cf",
+      "title": "Two is Better than One: Efficient Ensemble Defense for Robust and Compact Models",
+      "authors": "Yoojin Jung and Byung Cheol Song",
+      "rank": "Poster",
+      "sha256": "fa7a576363b8398534da9393002f35bd6803a9a235a2fd2e40c529107a34baab",
+      "sourcePdfSha256": "afd91534302b6573fc1c0f235dbd174b245f519d065388c3e58a55a6bff380cf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.04747",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/46b06baaf3cf.png",
+      "paper": "https://arxiv.org/abs/2504.04747",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/34100",
+      "pdf": "https://arxiv.org/pdf/2504.04747#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "剪枝缺口与集成补偿的节点示意",
+          "analysis": "上排从稠密网络过渡到剪枝网络，红色引线把虚线空圈和缺失连边引向文字。下方沿用剪枝后的布局，通过浅绿节点与绿虚线标明集成可能补偿的位置。",
+          "draw": "画三个自上而下的四层小网络，上排比较剪枝前后，下排居中展示集成效果。保留存活节点的蓝色填充，分别用空圈和绿圈表现同一位置的缺失与潜在补偿。",
+          "revise": "将右上两根红色说明线与黑色信息流箭头错开，用细端点定位缺口。加强下图绿虚线的对比度，核对其连接的节点层级与上图一致，保留补偿的示意性质。"
+        }
+      }
+    },
+    {
+      "id": "2780883a4270",
+      "title": "Protein Autoregressive Modeling via Multiscale Structure Generation",
+      "authors": "Yanru Qu, Cheng-Yen Hsieh, Zaixiang Zheng, Ge Liu, Quanquan Gu",
+      "rank": "Oral",
+      "sha256": "be4d89864ff9d484558ea61db07ce3af27f5cfcf8665fe5de9a8d89d2550d66a",
+      "sourcePdfSha256": "efdddec5aeb638e36d258e5e783d1f6d3207d49d5e668fbaa03b57e1aff8ee18",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/2780883a4270.png",
+      "paper": "https://proceedings.mlr.press/v306/qu26b.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71037",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Downsample Multi-scale Upsample",
+      "content": {
+        "zh-CN": {
+          "heading": "多尺度结构图中的三列共享解码",
+          "analysis": "蓝色横条贯穿三列，粉色圆角框重复同一符号。黄色、灰色与浅紫圆组按列从一枚增到四枚，与上端由简到繁的彩色结构缩略图对应。",
+          "draw": "按原图排一张自下向上的三列结构示意，保留底部横向支路及蓝色共享模块，用同宽虚线框归组各列圆点，顶部安放已有结构图，逐列对齐符号与缩略图。",
+          "revise": "为最右列四枚圆点预留更宽的列距，左侧竖排说明移到空白边栏。分开蓝条上下边缘聚集的箭头，检查三列上标和粉框内相同参数符号仍清晰可辨。"
+        }
+      }
+    },
+    {
+      "id": "08bfde51d56f",
+      "title": "Bayesian Coreset Optimization for Personalized Federated Learning",
+      "authors": "Prateek Chanda, Shrey Modi, Ganesh Ramakrishnan",
+      "rank": "Poster",
+      "sha256": "fb6521c4aabb85a4186ad89210c348386e9be5c67ad45dc46255ca22b2fafea9",
+      "sourcePdfSha256": "90eea39d7ce77e679d9d7c319ad0cb27e70c97c865fe978873f5131402984bbe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.01800",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/08bfde51d56f.png",
+      "paper": "https://arxiv.org/abs/2511.01800",
+      "conference": "https://iclr.cc/virtual/2024/poster/17557",
+      "pdf": "https://arxiv.org/pdf/2511.01800#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "云端分布交换与核心集权重比较",
+          "analysis": "灰色全局模型云位于多色客户端之上，成对黑箭头标出分布参数的往返。底部嵌套框表示完整数据与加权核心集，蓝色外路径向上接两类损失并在顶部汇合。",
+          "draw": "按上云下端布局绘制个性化联邦系统，客户端用同色数据库和嵌套数据框成组呈现。黑色双路径传递本地及全局参数，外侧蓝线分别连接两类目标，在顶端比较权重。",
+          "revise": "给斜向参数标签增加与箭杆的距离，确保下行标注全局参数、上行标注对应客户端参数。把底部蓝线分开布置，核实核心集与完整数据各自接入正确的损失框。"
+        }
+      }
+    },
+    {
+      "id": "0447dcaefbda",
+      "title": "Rational Transductors",
+      "authors": "Mehryar Mohri",
+      "rank": "Oral",
+      "sha256": "fd1040d67dc2bfe0178e8778e2251a088b7e0029601e117851d59f69887a030a",
+      "sourcePdfSha256": "238fadab7d69781f2b4f656f658c0a3ebfd72854012b3a34ed3ee72534708c36",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/0447dcaefbda.png",
+      "paper": "https://proceedings.mlr.press/v306/mohri26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71133",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "Injection Input Token xt Transformer Block 1",
+      "content": {
+        "zh-CN": {
+          "heading": "共享隐状态向多层注意力注入",
+          "analysis": "蓝色主干从输入向上经过多个变换块，右侧橙色隐状态经一条竖线分送到三个绿色投影模块。每个模块向左连到加号，标出不同深度的注入位置。",
+          "draw": "画一条自下而上的蓝色注意力主干，底部输入同时由橙色虚线接到右侧状态圆。沿竖向分支布置逐层投影梯形，让每个投影横向接至对应层之前的加法节点。",
+          "revise": "把最下方橙色分支移至状态圆下缘外侧，消除穿过圆弧的折角。逐层对齐绿色投影的上标和左边加号，在首尾层之间保留表示未展开层的省略号。"
+        }
+      }
+    },
+    {
+      "id": "70b5a93633e2",
+      "title": "InfMasking: Unleashing Synergistic Information  by Contrastive Multimodal Interactions",
+      "authors": "Liangjian Wen, Qun Dai, Jianzhuang Liu, Jiangtao Zheng, Yong Dai, Dongkai Wang, Zhao Kang, Jun Wang, Zenglin Xu, Jiang Duan",
+      "rank": "Spotlight",
+      "sha256": "50bb771b4fc68392965c2d48e66647172f2c280a1d8038d965e532e89e155990",
+      "sourcePdfSha256": "bb24628a7ce767992c26c3db177f0f37691bcf69a181f84f08f74cfb1a286375",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.25270",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/70b5a93633e2.png",
+      "paper": "https://arxiv.org/abs/2509.25270",
+      "conference": "https://neurips.cc/virtual/2025/poster/119809",
+      "pdf": "https://arxiv.org/pdf/2509.25270#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Transformer Unimodal Features Latent Feature",
+      "content": {
+        "zh-CN": {
+          "heading": "双视图多模态掩码与三路损失",
+          "analysis": "多模态输入增强后形成两套彩色特征行，右上条纹方格标出不同随机掩码。灰、青、紫三路进入共享变换块，再分别通向底部掩码、融合和单模态表征。",
+          "draw": "用不同色系的方格行表达模态特征，双视图处加倍数标记。上方展开多组条纹掩码，下方汇入共享变换块，底部并排单模态、融合与掩码表征，用弧线标明损失配对。",
+          "revise": "提高浅青与淡紫箭头在白底上的对比度，将顶部掩码组的倍数标记与虚框分离。核对灰线只通向掩码视图，底部两侧跨组损失和中央双视图损失各自对准配对对象。"
+        }
+      }
+    }
+  ]
+}

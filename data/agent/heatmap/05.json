@@ -1,0 +1,264 @@
+{
+  "purpose": "heatmap",
+  "page": 5,
+  "pages": 6,
+  "next": "data/agent/heatmap/06.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "62ab76eaac5c",
+      "title": "Accelerating Multimodal Large Language Models via Dynamic Visual-Token Exit and the Empirical Findings",
+      "authors": "Qiong Wu, Wenhao Lin, Yiyi Zhou, Weihao Ye, Zhanpeng Zen, Xiaoshuai Sun, Rongrong Ji",
+      "rank": "Poster",
+      "sha256": "ab6a7baa6c0f500df68e3ae370c029546e272cc1c0df069eb5f1d144a7412142",
+      "sourcePdfSha256": "b63ce40efd2af4fffea356e264449f1e0bf65cc60b4078944ddaaf95428a3963",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.19628",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/62ab76eaac5c.png",
+      "paper": "https://arxiv.org/abs/2411.19628",
+      "conference": "https://neurips.cc/virtual/2025/poster/118110",
+      "pdf": "https://arxiv.org/pdf/2411.19628#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Visual Tokens Similar Layer 24",
+      "content": {
+        "zh-CN": {
+          "heading": "视觉词元退出前后的注意力切片",
+          "analysis": "左图由下往上划分早期融合、模态内建模与多模态推理，弧线颜色提示交互类型。中间三角热图分成保留和移除两路，右侧放大两种情况下的文本注意力。",
+          "draw": "先以三色词元列和红色点线划分推理阶段，再展示第十六层完整注意力矩阵。分两路通往第二十四层，上下排保留与移除视觉词元的结果，分别放大右下文本子块。",
+          "revise": "把两条分支说明移到水平箭头上下的独立留白中，统一右侧两个局部热图的色阶与尺寸。虚线只连接原矩阵的文本角区，保留下图移除视觉词元后的空白。"
+        }
+      }
+    },
+    {
+      "id": "faac15691268",
+      "title": "SLA: Beyond Sparsity in Diffusion Transformers via Fine-Tunable Sparse–Linear Attention",
+      "authors": "Jintao Zhang, Haoxu Wang, Kai Jiang, Shuo Yang, Kaiwen Zheng, Haocheng Xi, Ziteng Wang, Hongzhou Zhu, Min Zhao, Ion Stoica, Joseph E. Gonzalez, Jun Zhu, Jianfei Chen",
+      "rank": "Poster",
+      "sha256": "acdf9b243dea1ca3c257a012558d739a6a56310db98272844980553d9a8b320c",
+      "sourcePdfSha256": "c6685591e3febbf9f6640aa57ba54b163ea0792688a40b1e91affc49f5508984",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.24006",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/faac15691268.png",
+      "paper": "https://arxiv.org/abs/2509.24006",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008340",
+      "pdf": "https://arxiv.org/pdf/2509.24006#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Critical",
+      "content": {
+        "zh-CN": {
+          "heading": "注意力权重分档与稀疏输出",
+          "analysis": "左侧三根彩柱按权重区间汇总频次与占比。右侧三列从稠密到高度稀疏，上排权重矩阵经乘积箭头对应下排输出图，两套色标和误差标签各司其职。",
+          "draw": "将权重分布柱图与两行三列热图并置。左图柱顶标比例、柱内写分档；右图每列固定一种稀疏度，上排用对数色标画权重，下排以零为中心画输出并注误差。",
+          "revise": "把三根柱的类别文字统一朝向，重新分行排布区间端点。对齐同一行热图的色标范围，区分剔除位置与低权重色值，保留误差标注中的大小于符号。"
+        }
+      }
+    },
+    {
+      "id": "ccd6c5fb271f",
+      "title": "Sample-efficient Bayesian Optimisation Using Known Invariances",
+      "authors": "Theodore Brown, Alexandru Cioba, and Ilija Bogunovic",
+      "rank": "Poster",
+      "sha256": "8c91c77c83c47796714ebae2e719c07cb757689b8dda4b7f3d7876f3e230f073",
+      "sourcePdfSha256": "e8206a986c73814462592dc7a381f43f72c890e95cda42640a5495a609d064dc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.16972",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/ccd6c5fb271f.png",
+      "paper": "https://arxiv.org/abs/2410.16972",
+      "conference": "https://neurips.cc/virtual/2024/poster/95186",
+      "pdf": "https://arxiv.org/pdf/2410.16972#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三种群变换的红白点轨道",
+          "analysis": "左右方形色场夹着三维立方体，分别展示置换、循环及二面体群的不变性。红点是一次观测，白点标出同轨道位置，每栏色条独立标定函数值。",
+          "draw": "用紫绿黄色阶绘制两幅平面函数和一幅立体函数，立方体背面棱线改用点线。按群作用放置红色观测及白色变换点，图底标群名和符号。",
+          "revise": "为亮黄区的白点加深色细描边，立方体的虚棱退至点下方。核对左中右各有一、二、九个白点，保留各自色条范围及轴方向。"
+        }
+      }
+    },
+    {
+      "id": "d7aceff5c57b",
+      "title": "Position: The Categorization of Race in ML is a Flawed Premise",
+      "authors": "Miriam Doh, Benedikt Höltgen, Piera Riccio, Nuria M Oliver",
+      "rank": "Spotlight",
+      "sha256": "be54ad81dbffcb2b1a2a537f1726aa099f3269781be159ad7c34ce4b846fa969",
+      "sourcePdfSha256": "dfc8307bd43b2ada698a3b9005af7d20e0c7b5a92a8479c7d9b0c234699040fe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/d7aceff5c57b.png",
+      "paper": "https://proceedings.mlr.press/v267/doh25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/40122",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "heatmap",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "组中心距离与个体嵌入散点",
+          "analysis": "左侧阶梯形下三角用橙色深浅、数值及星号展示四个数据标签组之间的中心距离。右侧四色散点保留个体嵌入的交叠，让读者同时观察组间汇总和样本分布。",
+          "draw": "用数据集已有的四类标记，左画去掉对角线的两两欧氏距离矩阵，各格分行放数值和显著性星号。右画相应样本的二维降维坐标，圆点着色并列出标签。",
+          "revise": "扩大热图旁色条与散点纵轴的间距，深色单元用白色星号。右图减细圆点轮廓以显出混色区域，保持原始投影位置，不为重叠样本另画硬分界。"
+        }
+      }
+    },
+    {
+      "id": "e42ac79a7914",
+      "title": "Efficient Model Editing with Task-Localized Sparse Fine-tuning",
+      "authors": "Leonardo Iurada, Marco Ciccone, Tatiana Tommasi",
+      "rank": "Poster",
+      "sha256": "520bfab0e504f322feb332d7ebba33b1b367d159833df67d3973596a624e2eb6",
+      "sourcePdfSha256": "80a57da72c28e966b92add07e9e4bab0b62b534aec438314d437eb3b1c86e969",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.02620",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/e42ac79a7914.png",
+      "paper": "https://arxiv.org/abs/2504.02620",
+      "conference": "https://iclr.cc/virtual/2025/poster/29556",
+      "pdf": "https://arxiv.org/pdf/2504.02620#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Test Dataset Cars EuroSAT",
+      "content": {
+        "zh-CN": {
+          "heading": "剪枝校准集与测试集交叉矩阵",
+          "analysis": "四幅热力图按视觉与语言模型成对排列，纵轴为掩码校准数据集，横轴为测试集。浅青底纹衬托逐格读数，红色阶梯状对角框突出校准与测试同源的情况。",
+          "draw": "横排两幅八阶视觉矩阵和两幅七阶语言矩阵，每格写相对性能，按原值铺浅青色阶。让各图横纵数据集顺序一致，斜排列名，用红框红字标明同名交点。",
+          "revise": "把对角格的红边略收进单元格，防止粗线压到小数。提高浅底黑字的清晰度，为较长数据集名预留斜排空间，保持两类模型各自的矩阵尺寸和显示精度。"
+        }
+      }
+    },
+    {
+      "id": "d6f134ea598c",
+      "title": "Positional LSH: Binary Block Matrix Approximation for Attention with Linear Biases",
+      "authors": "Daniel Wolfson and Tal Wagner",
+      "rank": "Poster",
+      "sha256": "74e17ee26c439c7a852358e0adf95ed215c5f3bc6a0cafe6f16a065df0f10136",
+      "sourcePdfSha256": "7fb789915e73d2223744a268a338d51fbbd1356f7cc78e45904f0f58a50df357",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.09472",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/d6f134ea598c.png",
+      "paper": "https://arxiv.org/abs/2605.09472",
+      "conference": "https://neurips.cc/virtual/2026/poster/148423",
+      "pdf": "https://arxiv.org/pdf/2605.09472#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "对角渐变拆成四个二值矩阵",
+          "analysis": "最左方阵沿主对角线由深蓝向白色渐变，近似号右侧四个矩阵仅有蓝白两色。细对角线和不同宽度的方块以加号相接，展示位置偏置的分块近似。",
+          "draw": "把矩阵近似式画成一排同阶网格。左侧以连续色深呈现位置偏置，右侧依次绘制单位对角和三组不同边长、起点的对角块，矩阵下标置于各自正中。",
+          "revise": "降低细网格线的灰度以突出蓝色单元，拉开运算符与黑色边框的距离。逐格检查首尾截短的蓝块和各组错位边界，保留近似号及原求和顺序。"
+        }
+      }
+    },
+    {
+      "id": "dd20939484a2",
+      "title": "Talk, Evaluate, Diagnose: User-aware Agent Evaluation with Automated Error Analysis",
+      "authors": "Penny Chong, Harshavardhan Abichandani, Jiyuan Shen, Atin Ghosh, Min Pyae Moe, Yifan Mai, Daniel Dahlmeier",
+      "rank": "Poster",
+      "sha256": "14d78b7f31a6b8b64289841dddd9861493c7ecb4f3e990fa7279dc5f10da649f",
+      "sourcePdfSha256": "879cebff6ff994d942ac4a02318887afaf18432ddaa7533cde201fd80e66dd92",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.15483",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/dd20939484a2.png",
+      "paper": "https://arxiv.org/abs/2603.15483",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008248",
+      "pdf": "https://arxiv.org/pdf/2603.15483#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Error 5: Required Cancellation Tool Not Utilized",
+      "content": {
+        "zh-CN": {
+          "heading": "从裁判分歧热图到三类语义错误",
+          "analysis": "左侧叠放多张蓝灰评分热图，橙框圈出特定子目标行，引线分接两侧六个错误案例。右侧通过相同底色把分散的低层错误配对为三类语义簇。",
+          "draw": "将多样本的子目标与裁判评分矩阵错位叠放，突出有分歧的行，在矩阵两边排出具体错误框。以粗箭头过渡到语义聚类栏，用同色连接取消、预订和参数类错误。",
+          "revise": "加宽两侧案例框，使工具名称按完整词组换行。将聚类公式移到右栏标题下方并拉开三个色框，逐项确认蓝、绿、粉三组案例各自对应正确类别。"
+        }
+      }
+    },
+    {
+      "id": "1258a10e961d",
+      "title": "Multilevel neural simulation-based inference",
+      "authors": "Yuga Hikida, Ayush Bharti, Niall Jeffrey, François-Xavier Briol",
+      "rank": "Poster",
+      "sha256": "c971bd1db11ca40a563991c474d347453d1f1e19453ab804df2f260e2ca73c41",
+      "sourcePdfSha256": "42439be33414fbb38129fcc6f117803471f0dd6d880b8845e516e2b614a925d6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.06087",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/1258a10e961d.png",
+      "paper": "https://arxiv.org/abs/2506.06087",
+      "conference": "https://neurips.cc/virtual/2025/poster/118621",
+      "pdf": "https://arxiv.org/pdf/2506.06087#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双保真度宇宙网密度切片",
+          "analysis": "左右等大的方形切片呈现对应的丝状结构和明亮结点。左图亮点颗粒清晰，右图丝带更连续，右侧共用黑紫至浅黄的对数过密度色条。",
+          "draw": "取低、高保真模拟中相同视场的过密度切片，等宽并排对照，以统一对数归一化着色。暗紫表现空洞，橙黄突出网结，图下标保真度，最右放共用色条。",
+          "revise": "缩短两幅切片间白缝，使相应的亮结点容易跨图定位。将色条的幂次刻度放大并对齐图高，保留两图原始颗粒感和同一色域，避免单独平滑。"
+        }
+      }
+    }
+  ]
+}

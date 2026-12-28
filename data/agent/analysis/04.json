@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 4,
+  "pages": 20,
+  "next": "data/agent/analysis/05.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "d6425dc6a1fa",
+      "title": "Layer by Layer: Uncovering Hidden Representations in Language Models",
+      "authors": "Oscar Skean, Md Rifat Arefin, Dan Zhao, Niket Nikul Patel, Jalal Naghiyev, Yann Lecun, Ravid Shwartz-Ziv",
+      "rank": "Oral",
+      "sha256": "a7112e615e9831e25039383a57729f694890a8ed47c77fb78377add6376457ff",
+      "sourcePdfSha256": "6cbbac2bcf5135551178a8168cf859acbf48cd731582a855770ad5d0d762edab",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/d6425dc6a1fa.png",
+      "paper": "https://proceedings.mlr.press/v267/skean25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45028",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Pythia-410m Mamba-370m BERT-base",
+      "content": {
+        "zh-CN": {
+          "heading": "相对层深上的三模型嵌入得分",
+          "analysis": "绿蓝橙点线分别沿模型内部层序展开，横轴统一换算为深度百分比。不同点距保留了各模型的层数差别，可直接对照中间峰值与末层得分。",
+          "draw": "将三种架构的层位置映射到百分比横轴，以每层嵌入在多任务上的平均得分为纵轴，按各自真实层数绘制带圆点折线，保留不同采样间隔。",
+          "revise": "把遮住蓝色起点的左下图例移到图外，略缩密集层位的圆点，保留橙线早期峰值与蓝线末端急降，避免平滑或补齐不存在的层。"
+        }
+      }
+    },
+    {
+      "id": "8e2b123f96db",
+      "title": "Efficient ConvBN Blocks for Transfer Learning and Beyond",
+      "authors": "Kaichao You, Guo Qin, Anchang Bao, Meng Cao, Ping Huang, Jiulong Shan, Mingsheng Long",
+      "rank": "Spotlight",
+      "sha256": "8842fa4fddc4a5409f4a512ff5b0d049d7bddd9b29a907d0fb39d16f1b432f50",
+      "sourcePdfSha256": "f6edaba1999d5f61fa6980b329f19f98b22d061a130eaff10bb9fd16b1a50a2c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.11624",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/8e2b123f96db.png",
+      "paper": "https://arxiv.org/abs/2305.11624",
+      "conference": "https://iclr.cc/virtual/2024/poster/17941",
+      "pdf": "https://arxiv.org/pdf/2305.11624#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "BN + Eval (496) And Others",
+      "content": {
+        "zh-CN": {
+          "heading": "双层尺寸线标注归一化配置占比",
+          "analysis": "蓝黄长条以分界竖线隔开两类检测器配置。上方尺寸线只跨越蓝段，下方横跨全部配置，读者可同时核对常用模式的数量和占比。",
+          "draw": "用一根水平百分比堆叠条汇总迁移学习配置，蓝段标出评估模式的批归一化配置数，黄段列其他模式。用上下两条双端尺寸线分别标子集和总数。",
+          "revise": "将黄段的多行名称居中于窄栏，两个百分比放在同一基线。减轻边界竖线的粗细，检查上标尺止于分色点、总数标尺贯穿蓝黄两段。"
+        }
+      }
+    },
+    {
+      "id": "987be3cbf78b",
+      "title": "Learning Distributions of Complex Fluid Simulations with Diffusion Graph Networks",
+      "authors": "Mario Lino and Tobias Pfaff and Nils Thuerey",
+      "rank": "Oral",
+      "sha256": "1305fbf24782b0a0f11d1bedabbe42e3781a8f8a8afa0a51e62099e69c59a118",
+      "sourcePdfSha256": "178080a859aa4e4b22aad5fa22bc7381de7e484a714261eaa69d1bc9d81df67c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.02843",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/987be3cbf78b.png",
+      "paper": "https://arxiv.org/abs/2504.02843",
+      "conference": "https://iclr.cc/virtual/2025/oral/31745",
+      "pdf": "https://arxiv.org/pdf/2504.02843#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "LDGN Training each",
+      "content": {
+        "zh-CN": {
+          "heading": "用短轨迹预测机翼流场波动",
+          "analysis": "从瞬态进入统计平衡的曲线旁标有长短时间段，绿箭头引向前后错开的概率密度。右侧以同朝向机翼对照真值、训练样本和模型标准差场。",
+          "draw": "用垂直虚线划出平衡阶段，在曲线上并列长观测窗与短采样窗，接入三层密度图。将机翼真值居左，右列上下排训练和预测场，各自附拟合指标。",
+          "revise": "把短窗括线与绿色箭尾错开，减淡前层密度填充让后峰可见。三幅机翼保持相同视角和显示尺度，两个拟合数值分别靠近对应机翼。"
+        }
+      }
+    },
+    {
+      "id": "3be9ad1826cf",
+      "title": "Learning Time-Varying Multi-Region Brain Communications  via Scalable Markovian Gaussian Processes",
+      "authors": "Weihan Li, Yule Wang, Chengrui Li, Anqi Wu",
+      "rank": "Oral",
+      "sha256": "4a78324fecd8d097d14a711856c204c8c40cb6d03ff4017eceb2c99f2e8a67c7",
+      "sourcePdfSha256": "67ff56e8ae06a3393a42859bb11e513c66f74b35c66422879e38608c096d3d53",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/3be9ad1826cf.png",
+      "paper": "https://proceedings.mlr.press/v267/li25ck.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44011",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "estimated delay parallel sequential",
+      "content": {
+        "zh-CN": {
+          "heading": "脑区时延阶跃与串并行耗时",
+          "analysis": "顶部两组橙色时延估计与紫色真值阶跃逐时对照，下方红蓝波形显示跨区信号。底排分别用带误差棒的柱图和双线图展示测试似然与运行时间。",
+          "draw": "分两列绘制方向相反的时延变化，在估计线旁加方差带，下接同时间基准的两脑区波形。另起一排放参数分组的似然柱和串并行耗时对数曲线。",
+          "revise": "缩短时延图例线段以避开中部阶跃，拉开下方实线与点线的图例间距。保存十个时间格的比例尺，底部核对参数降序与耗时轴非等差刻度。"
+        }
+      }
+    },
+    {
+      "id": "92ba2386cc19",
+      "title": "Augmenting Biological Fitness Prediction Benchmarks with Landscapes Features from GraphFLA",
+      "authors": "Mingyu Huang, Shasha Zhou, Ke Li",
+      "rank": "Spotlight",
+      "sha256": "6acd89e75568c53969ed2aea651587bdf539f0f550fec6a412025abc2be56ebd",
+      "sourcePdfSha256": "1949d4301894cdeb2084caf9076b78344b7783f187186ed3e6f277850541a0cc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.24826",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/92ba2386cc19.png",
+      "paper": "https://arxiv.org/abs/2510.24826",
+      "conference": "https://neurips.cc/virtual/2025/poster/121713",
+      "pdf": "https://arxiv.org/pdf/2510.24826#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "landscape features Landscape feature fitness",
+      "content": {
+        "zh-CN": {
+          "heading": "景观特征并入基准表的双路线",
+          "analysis": "左侧并列两种起伏程度的景观。中部上路为基准表，下路以彩色网络和特征框汇入新增列，右端两幅散点图分开呈现性能与性能差。",
+          "draw": "画一幅从经验数据到评估结果的分流图。保留原基准表的灰白行纹，把新增描述列染成浅橙色，用上行箭头连接下方网络示意，最右并列展示两类散点关系。",
+          "revise": "对齐两张表的同名行和原有模型列，让新增列下方的箭头避开框题。拉开右侧散点图层间距，使性能差的零线与拟合线在交点处仍可分辨。"
+        }
+      }
+    },
+    {
+      "id": "9f2be6fdf298",
+      "title": "LoRA-One: One-Step Full Gradient Could Suffice for Fine-Tuning Large Language Models, Provably and Efficiently",
+      "authors": "Yuanhe Zhang, Fanghui Liu, Yudong Chen",
+      "rank": "Oral",
+      "sha256": "af487cd9491b857e878d83a6117fddfdd96937f9700d0601e439844da9d1736e",
+      "sourcePdfSha256": "edc1e943aacb2d1471729ef457bc0130490f0206475dfb87050672a02f58db70",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/9f2be6fdf298.png",
+      "paper": "https://proceedings.mlr.press/v267/zhang25ax.html",
+      "conference": "https://icml.cc/virtual/2025/oral/47237",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "One-step Gradient singular subspace top-r left",
+      "content": {
+        "zh-CN": {
+          "heading": "奇异子空间对齐与损失地形",
+          "analysis": "左图用蓝橙斜面表示两类奇异子空间，箭头展示因子轨迹。中图成对柱比较各层主角度，右图在等高线上叠加三种微调轨迹及目标极小值。",
+          "draw": "按几何机制、分层验证、优化路径排成三联图。用冷暖两色贯穿 A、B 的子空间和角度柱，右幅在同一损失底图上由共同起点画三条不同线型的路径，标出终点。",
+          "revise": "增大左图两个奇异子空间说明的字号，将灰色弯箭头移离斜面文字。右图两条相近轨迹的终点用细边区分，保留目标叉号与各自的真实偏距，勿吸附到同一点。"
+        }
+      }
+    },
+    {
+      "id": "e84066b8e1af",
+      "title": "Constrained Adaptive Attack: Effective Adversarial Attack Against Deep Neural Networks for Tabular Data",
+      "authors": "Thibault Simonetto, Salah Ghamizi, Maxime Cordy",
+      "rank": "Spotlight",
+      "sha256": "55bcda5eb662c1567abe6994db0cee48689c46fcbe73ca4eba019e47c5e99bb7",
+      "sourcePdfSha256": "254cc9d05235a4a26f0bf8b9b41dbf79294f0691d10d7fd68adadc40a114fb36",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.00775",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/e84066b8e1af.png",
+      "paper": "https://arxiv.org/abs/2406.00775",
+      "conference": "https://neurips.cc/virtual/2024/poster/94607",
+      "pdf": "https://arxiv.org/pdf/2406.00775#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "LowProFool CAPGD CPGD",
+      "content": {
+        "zh-CN": {
+          "heading": "三种方法样本集合的嵌套圆",
+          "analysis": "大面积珊瑚色圆内左右各嵌一个异色小圆，三个区域分别标数，方法名放在外围。两小圆相互分开，图形主要交代包含关系与各区计数。",
+          "draw": "以一个大圆表示外层样本集合，左右放置互不相交的紫灰色和黄绿色子集。各区中央写原始数量，小圆名称分别置于左右，大圆名称置于下方，避免文字穿越边界。",
+          "revise": "为近似相切的内外圆增加细轮廓，明确两个小集合完全位于大圆内部。给图加面积非按比例的简短说明，保持数字位于所属区域，勿把中央数改成总量。"
+        }
+      }
+    },
+    {
+      "id": "d7a6351aafe5",
+      "title": "CryoBench: Diverse and challenging datasets for the heterogeneity problem in cryo-EM",
+      "authors": "Minkyu Jeon, Rishwanth Raghu, Miro Astore, Geoffrey Woollard, Ryan Feathers, Alkin Kaz, Sonya M. Hanson, Pilar Cossio, and Ellen D. Zhong",
+      "rank": "Spotlight",
+      "sha256": "236bbf64f992878db97fbc8ccfa41d8d9649be1b15f8994393cabf005b9cc4fd",
+      "sourcePdfSha256": "3c0fd208a47da6f3444ad934a9e472c881463809e213eb4c5a17ea7c630ad53f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.05526",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/d7a6351aafe5.png",
+      "paper": "https://arxiv.org/abs/2408.05526",
+      "conference": "https://neurips.cc/virtual/2024/poster/97535",
+      "pdf": "https://arxiv.org/pdf/2408.05526#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "冷冻电镜基准的四区总览",
+          "analysis": "左上用分子投影与概率图解释成像，右上以边框颜色和行位区分异质性与难度。左下方法卡复用参数化图标，右下交叉列出编码、解码的定性和定量指标。",
+          "draw": "组织四个编号区块，先并置成像示意和变量关系，再按难度及异质性摆放数据集缩图。方法区以三行分类并旁列图标字典，指标区用十字分栏容纳体图与曲线。",
+          "revise": "放大数据集区的噪声样例与小图标题，将同一数据集的不同噪声条件留在对应格内。统一方法卡中的潜变量、姿态和体参数图标顺序，核对右下指标所在的行列。"
+        }
+      }
+    }
+  ]
+}

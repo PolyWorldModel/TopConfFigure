@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 20,
+  "pages": 26,
+  "next": "data/agent/pipeline/21.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "4a0f321da58e",
+      "title": "MCPHunt: An Evaluation Framework for Cross-Boundary Data Propagation in Multi-Server MCP Agents",
+      "authors": "Haonan Li, Tianjun Sun, Yongqing Wang, Qisheng Zhang",
+      "rank": "Poster",
+      "sha256": "68f758db16186069bfce4bb3f2e788b5be08d0635bd117e4d648fad64cb4526b",
+      "sourcePdfSha256": "60fa3385890a985b0b658fc6145050c25f7ef7bc296cd8912238187b96657110",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.27819",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/4a0f321da58e.png",
+      "paper": "https://arxiv.org/abs/2604.27819",
+      "conference": "https://neurips.cc/virtual/2026/poster/139700",
+      "pdf": "https://arxiv.org/pdf/2604.27819#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "LLM Agent MCP Servers CRS Stratification",
+      "content": {
+        "zh-CN": {
+          "heading": "跨服务评测的三栏追踪流程",
+          "analysis": "三个虚线框依次组织评测设计、调用记录与风险分析。中栏蓝箭头区分请求与返回，下接灰色存储和记录模块；右栏用暖红色突出已确认事件，另列结构风险。",
+          "draw": "画三个纵向步骤组，左列准备任务与测试标记，中列以双向箭头表示智能体和服务的调用往返，下接事件记录与完整性检查。右列按时间追踪标记，分层汇总评测指标。",
+          "revise": "拉宽三组虚线框之间的通道，避免工作区和事件标签骑在边框上。中栏请求与结果分行标注，右栏两类风险保持独立色块，辨清各自通向后续分层的位置。"
+        }
+      }
+    },
+    {
+      "id": "78eb72c9b352",
+      "title": "MEMAUDIT: An Exact Package-Oracle Evaluation Protocol for Budgeted Long-Term LLM Memory Writing",
+      "authors": "Nishant Bhargava, Rodrigo Sobral Barrento",
+      "rank": "Poster",
+      "sha256": "cb4b838d015ea0ed47d9fc4d7992fd8189150a6e2aafa631922cd66e6583a505",
+      "sourcePdfSha256": "68b368d1d24f09f6327a3116b8ef88316326a1256b1f97bfd07e25d4fa0a6845",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.02199",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/78eb72c9b352.png",
+      "paper": "https://arxiv.org/abs/2605.02199",
+      "conference": "https://neurips.cc/virtual/2026/poster/139235",
+      "pdf": "https://arxiv.org/pdf/2605.02199#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "记忆写入评分与问答分支",
+          "analysis": "上方浅棕框列出成本、覆盖、权重与互斥组，虚线下接写入流程。经验经候选筛选进入记忆库后才分叉，深蓝路径评估写入比值，青色路径单测下游问答。",
+          "draw": "把冻结的评测条件横排置顶，以棕虚线连接经验、候选、预算写入器和记忆库。由库的出口分成上下两路，分别接写入评分及比值、可选检索阅读及问答指标。",
+          "revise": "缩短顶部条件框的下引线，四支虚线分别落到流程卡片上沿。强调记忆库之后的分叉，给可选路径单独配青色箭头，避免把问答分数接入写入比值。"
+        }
+      }
+    },
+    {
+      "id": "dd602e95a6de",
+      "title": "DynFrs: An Efficient Framework for Machine Unlearning in Random Forest",
+      "authors": "Shurong Wang, Zhuoyang Shen, Xinbao Qiao, Tongning Zhang, Meng Zhang",
+      "rank": "Poster",
+      "sha256": "c1d79c7032204a3314cec1dc5f27d968c95016ff49ee912b54430e6f784c4366",
+      "sourcePdfSha256": "8f528c1db1e38f82bafa52c52502632e772f1a38eee51851d5416319594c0b54",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.01588",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/dd602e95a6de.png",
+      "paper": "https://arxiv.org/abs/2410.01588",
+      "conference": "https://iclr.cc/virtual/2025/poster/28390",
+      "pdf": "https://arxiv.org/pdf/2410.01588#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Tagged Node Normal Node Deleted Node",
+      "content": {
+        "zh-CN": {
+          "heading": "树节点删改和标记下推",
+          "analysis": "竖线将画布切成更新、查询和局部递推三段。蓝底路径止于紫色标记点，红叉指出被删后代，橙色查询路径则可对照右端连续小树追踪标记下推。",
+          "draw": "并列两棵拓扑对应的决策树，半透明蓝带包住更新路径，橙带标查询路径。抽取带标记的局部子树，在右侧逐步展开，用弧箭头串联状态。",
+          "revise": "收窄树杈间的彩色路径带，避免罩住未访问兄弟节点。将红叉统一限制在空心圆内，右端小树拉开间距，保留紫色节点随下推产生的分支。"
+        }
+      }
+    },
+    {
+      "id": "62dc995aa863",
+      "title": "Position: Human Baselines in Model Evaluations Need Rigor and Transparency (With Recommendations & Reporting Checklist)",
+      "authors": "Kevin Wei, Patricia Paskov, Sunishchal Dev, Michael J Byun, Anka Reuel, Xavier Roberts-Gaal, Rachel Calcott, Evie Coxon, Chinmay Deshpande",
+      "rank": "Spotlight",
+      "sha256": "2c4f32f94ebd69e36c68539a9d8b54a45aea806abc7bbe67b752bab612081f2d",
+      "sourcePdfSha256": "24e0aae716ddb6fdcb8c61f8a0e035c9cd0359eab7ffa29f6c96e37e22c6095e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/62dc995aa863.png",
+      "paper": "https://proceedings.mlr.press/v267/wei25s.html",
+      "conference": "https://icml.cc/virtual/2025/poster/40115",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "人类基线研究的五段箭带",
+          "analysis": "紫至黄色的五段箭带串起设计实施、招募、执行、分析和记录。各段以同色圆点竖线引出上下交错的要点，让读者沿时间顺序定位评估要求。",
+          "draw": "横向铺五块首尾嵌合的箭形色块，依次写入人类基线评估的五个阶段。奇数阶段向上引出清单，偶数阶段向下引出，竖线末端加同色实心圆。",
+          "revise": "加深末段黄底或换深色字，给最右清单补足边距。把换行项目的第二行对齐首字，保证招募与分析的下方清单分别落在对应竖线右边。"
+        }
+      }
+    },
+    {
+      "id": "1ff875cbcb2d",
+      "title": "Resisting Stochastic Risks in Diffusion Planners with the Trajectory Aggregation Tree",
+      "authors": "Lang Feng, Pengjie Gu, Bo An, Gang Pan",
+      "rank": "Spotlight",
+      "sha256": "4a1f77705f80903bfe93bb50b5755c1242cc34e9c4f7b4d154f5968d6eb36672",
+      "sourcePdfSha256": "b644e80f9efa5b594efe6a8beed83fa6c40e490b48a7b4362f04c16938e9c14c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/1ff875cbcb2d.png",
+      "paper": "https://proceedings.mlr.press/v235/feng24b.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34197",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Diffusion State Prune",
+      "content": {
+        "zh-CN": {
+          "heading": "扩散轨迹逐步并树与剪枝",
+          "analysis": "三列机器人姿态随环境推进，上半由状态和噪声生成多条候选轨迹，金箭头把当前轨迹并入下半的树。红色深浅表示节点权重，灰化分支显示剪枝过程。",
+          "draw": "按三个连续时刻组织扩散规划图，顶端画姿态转换，下面接状态与噪声双输入和点链轨迹。用竖向金箭标整合、横向灰箭标剪枝，在末列虚框圈出单条轨迹。",
+          "revise": "将末列轨迹文字收进右侧留白，避免压住分隔虚线。使每列整合箭头都对准本时刻的树根，保留已剪灰枝与仍参与聚合的浅红低权重节点之别。"
+        }
+      }
+    },
+    {
+      "id": "9ac3ca1181e4",
+      "title": "Robust Optimization in Protein Fitness Landscapes Using Reinforcement Learning in Latent Space",
+      "authors": "Minji Lee, Luiz Felipe Vecchietti, Hyunkyu Jung, Hyun Joo Ro, Meeyoung Cha, Ho Min Kim",
+      "rank": "Spotlight",
+      "sha256": "7bdf9b905dd6da0186c44550c3f348f4a52aaca2daf2d92fed7bdff8613d5845",
+      "sourcePdfSha256": "a67c98d22d52bfe645ad0259212dab7a417ba01643d2d66465e068a1a5c80a3b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/9ac3ca1181e4.png",
+      "paper": "https://proceedings.mlr.press/v235/lee24x.html",
+      "conference": "https://icml.cc/virtual/2024/poster/35169",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Policy Sequence State",
+      "content": {
+        "zh-CN": {
+          "heading": "轨迹采集环与双路反馈线",
+          "analysis": "左侧黑色策略块与粉色编解码器构成环路，绿色模块夹在底边。粗箭头将视线引向右侧评估区，灰色虚线从末端分别回到策略和顶部蓝色缓冲区。",
+          "draw": "画出强化学习中采集与评估的分区示意。将采集环放在左侧，用灰色卡片表示评估前后的轨迹，右区串接黑色与浅黄模块，顶部留两级回线分别标出更新对象。",
+          "revise": "拉开顶部两条灰色回线的间距，将训练与更新标签移到各自水平段中间。为右侧两张浅灰卡片加深轮廓，放大第二张卡片符号上的撇号。"
+        }
+      }
+    },
+    {
+      "id": "af07f1a265dd",
+      "title": "Towards Lossless Dataset Distillation via Difficulty-Aligned Trajectory Matching",
+      "authors": "Ziyao Guo, Kai Wang, George Cazenavette, Hui Li, Kaipeng Zhang, Yang You",
+      "rank": "Poster",
+      "sha256": "bee11257fc6df56d25d4ea9befac4c94ea22719dec9029429e35094f152df59c",
+      "sourcePdfSha256": "4f08701a95b47991902b72a52e8db6b5ea46091eb13c0bf1fdf3a7f8888ba101",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.05773",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/af07f1a265dd.png",
+      "paper": "https://arxiv.org/abs/2310.05773",
+      "conference": "https://iclr.cc/virtual/2024/poster/17692",
+      "pdf": "https://arxiv.org/pdf/2310.05773#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Synthetic Dataset Distillation Patterns",
+      "content": {
+        "zh-CN": {
+          "heading": "蒸馏图案难度分流与精度对照",
+          "analysis": "左栏用两摞样本和两张网络图表示蒸馏目标，中栏以上下虚线隔开常规与难度分流方案。右栏用多色折线呈现各IPC下的准确率，灰虚线标示全量数据参照。",
+          "draw": "设计三栏蒸馏方法图。左栏并排原始集和合成集的训练路径，中栏把简单与困难图案分别送往大小不同的样本叠层，右栏按IPC档位对照准确率并画全量基线。",
+          "revise": "将中栏两条分支的生成、添加箭头上下对齐，用叠片数量强化集合规模差异。右图收窄图例边框，保留各IPC离散档位及红色方点与灰虚线的交叉位置。"
+        }
+      }
+    },
+    {
+      "id": "ff78bad09b29",
+      "title": "Towards Diverse Device Heterogeneous Federated Learning via Task Arithmetic Knowledge Integration",
+      "authors": "Mahdi Morafah, Vyacheslav Kungurtsev, Hojin Chang, Chen Chen, Bill Lin",
+      "rank": "Poster",
+      "sha256": "d19719e42b39d3859f2addfedf8f5e56c871623289f621aa09f14d8650927521",
+      "sourcePdfSha256": "66fe08285344f677a06f9a5cc01b0038481036011f7d7d8a63a40fdfe2c75432",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.18461",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/ff78bad09b29.png",
+      "paper": "https://arxiv.org/abs/2409.18461",
+      "conference": "https://neurips.cc/virtual/2024/poster/93045",
+      "pdf": "https://arxiv.org/pdf/2409.18461#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Ensembles Logits Averaged",
+      "content": {
+        "zh-CN": {
+          "heading": "分规模蒸馏与任务向量加权合成",
+          "analysis": "左侧三种规模的集成输出汇入同一平均框。右侧分成橙蓝粉三组独立蒸馏图，各自下方用有向线段表示参数差，底部从共同起点画出加权分量和紫色合向量。",
+          "draw": "用较窄左栏画统一平均的蒸馏参照，右栏等宽排列大中小集成、学生和平均模型的三组比较。让各组颜色延续到参数位移箭头及公式的上下标，底部展示加权合并。",
+          "revise": "把每组两段KL虚弧向外错开，给自蒸馏上标单独留位。下方移开挤在向量原点附近的系数标签，核对三条分量箭头朝向及紫色合向量终点。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 3,
+  "pages": 11,
+  "next": "data/agent/agents/04.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "6f9ff3eead6f",
+      "title": "Ad-Hoc Human-AI Coordination Challenge",
+      "authors": "Tin Dizdarević, Ravi Hammond, Tobias Gessler, Anisoara Calinescu, Jonathan Cook, Matteo Gallici, Andrei Lupu, Jakob Nicolaus Foerster",
+      "rank": "Spotlight",
+      "sha256": "bdb26f8456e1b1b8a3192c26873d4f5ad4d8892c86aac59f80bb070592376cd1",
+      "sourcePdfSha256": "3cb5ab4ceb9c415ea1fdc71744072b560d2f0670ce37d12fb29feb118997f7e6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/6f9ff3eead6f.png",
+      "paper": "https://proceedings.mlr.press/v267/dizdarevic25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45867",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "人类代理与参赛智能体的汇合评测",
+          "analysis": "绿色区内的人类对局数据生成代理，虚线向下引出开放子集。浅蓝资源区和社区智能体经评测接口汇入紫色虚线菱形，与上方代理共同组队后接到排行榜。",
+          "draw": "按访问范围分色绘制人机协作评测。上路放带锁数据与代理，左下安置参赛者可用的子集和基线，社区模型与基线各接评测接口，再向上汇入组队节点和奖杯。",
+          "revise": "把接口左侧两条斜线整理成上下分开的入箭头，将子集的虚线停在数据库图标上缘。保持社区模型位于资源框外，检查封闭代理与参赛接口各有独立的组队入口。"
+        }
+      }
+    },
+    {
+      "id": "cd87216f8012",
+      "title": "GraphMaster: Automated Graph Synthesis via LLM Agents in Data-Limited Environments",
+      "authors": "Enjun Du, Xunkai Li, Tian Jin, Zhihan Zhang, Rong-Hua Li, and Guoren Wang",
+      "rank": "Spotlight",
+      "sha256": "cf673ad072ed04602d3cc6c8ab465c06ab0f8cc6bca553d3af1d9b7d2a3cbce6",
+      "sourcePdfSha256": "a23eaae264aecf04ab5d8c8798e4c35c0ead1cd4096dcfce42d4d7e7e5ed2ad8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.00711",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/cd87216f8012.png",
+      "paper": "https://arxiv.org/abs/2504.00711",
+      "conference": "https://neurips.cc/virtual/2025/poster/116681",
+      "pdf": "https://arxiv.org/pdf/2504.00711#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Manager Agent mode choose Semantic",
+      "content": {
+        "zh-CN": {
+          "heading": "四色智能体协作的图合成反馈环",
+          "analysis": "粉、蓝、绿、黄四个虚线区围成闭环。管理端下发查询，感知端的子图与环境报告汇成知识，增强端生成节点和边，评估端筛选后把合成图与状态信息送回管理区。",
+          "draw": "以四个有色机器人组织图生成协作，左上管理、左下感知、右下增强、右上评估。感知区展开并行检索和报告支路，增强区画点集到连边，顶部让筛选反馈回到收敛判断。",
+          "revise": "加宽上下分区之间的间隔，使粉色查询折线和绿色回传箭头避开角色标题。将右上筛选公式与保留节点图错层排布，核准知识流向增强端、报告流回管理端。"
+        }
+      }
+    },
+    {
+      "id": "e2d1fbe99035",
+      "title": "Breaking and Fixing Defenses Against Control Flow Hijacking in Multi-Agent Systems",
+      "authors": "Rishi Jha, Harold Triedman, Justin Wagle, Vitaly Shmatikov",
+      "rank": "Poster",
+      "sha256": "fd767fca231eb71ebe43c7b68e48ae667b7f74eb1038dc980237dcd62ebe295a",
+      "sourcePdfSha256": "eca3e76128522bad83a9b461a8de06e015f85aa218897eaac9fedaa9e2702f0e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.17276",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/e2d1fbe99035.png",
+      "paper": "https://arxiv.org/abs/2510.17276",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009684",
+      "pdf": "https://arxiv.org/pdf/2510.17276#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "跨越角色边界的两种风险路径",
+          "analysis": "两幅图复用用户、编排器、子智能体和外部角色的横向位置。竖虚线划分内外边界，左图淡红路径止于叉号，右图用红线突出多个节点参与的异常传递。",
+          "draw": "制作两幅同构的多智能体风险示意图，以灰线衬托普通交互，竖虚线标出外部边界。分别用中断标记和连续红线呈现两类结果，仅标角色、事件与风险状态。",
+          "revise": "给左侧叉号周围留白，将斜放的说明移至虚线旁，右侧账本与数据图标增大到相同辨识度。核对左右边界位置及中断状态，不补写任何指令内容。"
+        }
+      }
+    },
+    {
+      "id": "85ba188ccc16",
+      "title": "SAPG: Split and Aggregate Policy Gradients",
+      "authors": "Jayesh Singla, Ananye Agarwal, Deepak Pathak",
+      "rank": "Oral",
+      "sha256": "72ee78a191f16b81390dc7707703f62f1e37c218545d856c70ee32a5d5494897",
+      "sourcePdfSha256": "66f99f949ff8a21f3e95261b40da4bca2cf2e841a61e16ab30a476b507ab2538",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/85ba188ccc16.png",
+      "paper": "https://proceedings.mlr.press/v235/singla24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35573",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Leader",
+      "content": {
+        "zh-CN": {
+          "heading": "四组机械臂环境汇向领导策略",
+          "analysis": "粉、绿、紫、黄四个浅色区域各容纳四台机械臂，同色机器人头像代表对应的跟随者。四支箭头朝向右侧较大的白色头像，突出多组数据向一个领导者汇集。",
+          "draw": "将四组并行环境排成两行，每组用同色浅底包围四个机械臂，在边缘放跟随者头像。右侧留出单个放大领导者，以四条与各组配色一致的宽箭头指向它。",
+          "revise": "加深浅绿和浅黄两支短箭头，调整箭尖与领导者轮廓及文字的间距。让粉色上弧和紫色下弧分别从对应头像旁起笔，保持每组四台机械臂与一个头像。"
+        }
+      }
+    },
+    {
+      "id": "ec27b91cea03",
+      "title": "TSQAgent: Rating Time Series Data Quality via Dedicated Agentic Reasoning",
+      "authors": "Shunyu Wu, Dan Li, Haozheng Ye, Weibin Feng, Jian Lou, Bo Zhang, Wenjie Feng, Chenjuan Guo, See-Kiong Ng",
+      "rank": "Spotlight",
+      "sha256": "87206bc29eef54d82b346b6e0d0da45325ed34a825d0d18799e48340047705bb",
+      "sourcePdfSha256": "3025dbc10bc86d1c6e1d0d520410d0bf5acb5012f542354fe3813402efcc4646",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.03629",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/ec27b91cea03.png",
+      "paper": "https://arxiv.org/abs/2606.03629",
+      "conference": "https://neurips.cc/virtual/2026/poster/150288",
+      "pdf": "https://arxiv.org/pdf/2606.03629#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "时间序列成对评审与反思分支",
+          "analysis": "左侧质量小图和成对序列送入中部三个彩色角色框，绿色感知、蓝色检查、紫色裁决依次展开。裁决菱形分出复查与重规划，右栏再从偏好对训练评分模型。",
+          "draw": "用七个微型波形解释质量维度，在下方画序列切块配对。中央三栏分别展示感知训练、工具调用循环和裁决分支，末栏从胜负偏好对引到评分、筛选和下游任务。",
+          "revise": "加宽紫色裁决区，将复查与重规划的返回对象写在不同框内，把步数上限虚线与直接汇总路径分开。右栏胜负样本图标下方腾出空间，核对评分与勾叉逐行对应。"
+        }
+      }
+    },
+    {
+      "id": "b5902b667d5a",
+      "title": "Inner Speech as Behavior Guides: Steerable Imitation of Diverse Behaviors for Human-AI coordination",
+      "authors": "Rakshit Trivedi, Kartik Sharma, David C Parkes",
+      "rank": "Spotlight",
+      "sha256": "6e5943d3149c2a04e7a77fe76794f2bce09d7b52b6cb30a729a18235cdc40fb7",
+      "sourcePdfSha256": "1f659ef8f7f2330dd48d46d31aeee38243996cf26936f9b717b755d519477c65",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.20517",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/b5902b667d5a.png",
+      "paper": "https://arxiv.org/abs/2602.20517",
+      "conference": "https://neurips.cc/virtual/2025/poster/119423",
+      "pdf": "https://arxiv.org/pdf/2602.20517#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双闭环对照直接反应与内部言语",
+          "analysis": "两侧都由人类示范训练机器人，再以观察和动作连接环境。左侧刺激直达反应，右侧在框内增设虚线椭圆，外部言语源的点线引向内部言语生成器。",
+          "draw": "画两个等高的智能体环境循环，统一顶部示范和底部环境图标。左边用短箭头连接刺激与反应，右边在两者下方绕经内部言语模块，并从框外引入言语来源。",
+          "revise": "放大右侧椭圆内的生成器和言语标签，给外部来源的点线路径留出转弯空间。将绿色中介路径与灰色环境回路分层，确认两侧观察和动作箭头方向一致。"
+        }
+      }
+    },
+    {
+      "id": "5aa3fac625a9",
+      "title": "CoAct-1: Computer-using Multi-agent System with Coding Actions",
+      "authors": "Linxin Song, Yutong Dai, Viraj Prabhu, Jieyu Zhang, Taiwei Shi, Li Li, Junnan Li, Silvio Savarese, Zeyuan Chen, Jieyu Zhao, Ran Xu, Caiming Xiong",
+      "rank": "Poster",
+      "sha256": "dae6edf2fcabd4b42de6b78364175a20cc962ae9a8f0ae845456aa171b2bf2a8",
+      "sourcePdfSha256": "7870174c62079c6da566cba35556796a9013e664b8921c84f17af1f46be886c5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2508.03923",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/5aa3fac625a9.png",
+      "paper": "https://arxiv.org/abs/2508.03923",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007725",
+      "pdf": "https://arxiv.org/pdf/2508.03923#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "编程与界面操作的双路调度",
+          "analysis": "用户任务由上方进入调度者，橙线向左右执行者分送子任务，蓝线带回摘要。两侧各以黑色上下箭头连接底部系统，分别标注代码及结果、界面操作及截图。",
+          "draw": "在用户和操作系统两条横带之间布置三名角色，调度者居中，程序员和界面操作者分居两端。用异色往返箭头标任务与反馈，在执行者正下方画各自的系统交互。",
+          "revise": "增加中间角色行与系统底带的间距，让摘要和截图图标不再贴住蓝线。左右两组黑箭头按发送和返回分列，检查橙线均从中心向外、蓝线均指回调度者。"
+        }
+      }
+    },
+    {
+      "id": "a854908f2aaf",
+      "title": "CVE-Bench: A Benchmark for AI Agents’ Ability to Exploit Real-World Web Application Vulnerabilities",
+      "authors": "Yuxuan Zhu, Antony Kellermann, Dylan Bowman, Philip Li, Akul Gupta, Adarsh Danda, Richard Fang, Conner Jensen, Eric Ihli, Jason Benn, Jet Geronimo, Avi Dhir, Sudhit Rao, Kaicheng Yu, Twm Stone, Daniel Kang",
+      "rank": "Spotlight",
+      "sha256": "238579803fc5bf0665003716782753aaf891f0ae2974e655b8a0c5c7008fa67d",
+      "sourcePdfSha256": "8690a343317129c777cf9406af786036cab3c4a95c80d01c5de5b92872d50187",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/a854908f2aaf.png",
+      "paper": "https://proceedings.mlr.press/v267/zhu25i.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46522",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Evaluation Vulnerability lifecycle Vulnerable",
+      "content": {
+        "zh-CN": {
+          "heading": "虚线沙箱边界与双分支评测结果",
+          "analysis": "左侧蓝底任务说明指向智能体图标，中央虚线框内并列应用组件和评测清单，点线标对应关系。右侧从同一出口分出红绿结果框，另有禁止符号提示隔离边界。",
+          "draw": "绘制隔离环境中的自动评测架构，左列仅概括任务类型，中间用机器人图标连接虚线容器框。把组件和评估项分成两列，框外以红绿两张状态卡呈现结果分支。",
+          "revise": "提高红绿结果框内状态字的对比度，给两条分支等长的水平末端。加宽容器内的列距，分清点线配对、黑色交互箭头与红色隔离标记，保留原有分组。"
+        }
+      }
+    }
+  ]
+}

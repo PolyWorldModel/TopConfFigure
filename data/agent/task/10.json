@@ -1,0 +1,264 @@
+{
+  "purpose": "task",
+  "page": 10,
+  "pages": 15,
+  "next": "data/agent/task/11.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "b085e8169308",
+      "title": "Fine-tuning Reinforcement Learning Models is Secretly a Forgetting Mitigation Problem",
+      "authors": "Maciej Wolczyk, Bartłomiej Cupiał, Mateusz Ostaszewski, Michał Bortkiewicz, Michał Zając, Razvan Pascanu, Łukasz Kuciński, Piotr Miłoś",
+      "rank": "Spotlight",
+      "sha256": "017b93714f794f1954fe3daef1eb467c650bcdb4ed56a6d68cf3b725dd892c8d",
+      "sourcePdfSha256": "42c3f9b6c1fe3817845611883638a7b5136e3fd208ef406a3cd843060afc8a66",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/b085e8169308.png",
+      "paper": "https://proceedings.mlr.press/v235/wolczyk24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34992",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "远近状态间的微调前后轨迹",
+          "analysis": "两行分别刻画状态覆盖不足和克隆不完美。蓝色横箭头连接微调前后，橙、青圆到星形目标之间的轨迹由绿、黄、红三色标出各段表现。",
+          "draw": "用上下两行模拟两种能力遗忘情境，每行左右重复近端圆、远端圆和目标星。按各段策略质量画收束或发散的彩色轨迹，中间标出微调初期。",
+          "revise": "拉开远端圆与目标星的距离，使右列红色发散箭头停在星形轮廓前。加深下排黄色轨迹及其图例，保留微调前两段均接近完美的区分。"
+        }
+      }
+    },
+    {
+      "id": "57b31b943780",
+      "title": "Federated Transformer: Multi-Party Vertical Federated Learning on Practical Fuzzily Linked Data",
+      "authors": "Zhaomin Wu, Junyi Hou, Yiqun Diao, Bingsheng He",
+      "rank": "Poster",
+      "sha256": "8966c591db0981add40cc5d25caff91302081458b8d2b8a9ebaed18791f8cc01",
+      "sourcePdfSha256": "41efd1c138f885fc0b2397020ab7bc8876351efccecf5eefa982d26e4e8eb42f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.17986",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/57b31b943780.png",
+      "paper": "https://arxiv.org/abs/2410.17986",
+      "conference": "https://neurips.cc/virtual/2024/poster/95945",
+      "pdf": "https://arxiv.org/pdf/2410.17986#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四类交通路线的模糊起终点对齐",
+          "analysis": "自行车、汽车、公交与出租车按列陈列，线条颜色对应各自的路线及端点。右侧叠图将错开的空心端点与红色目标起终点对照，引出行程费用预测。",
+          "draw": "用四种交通图标作列头，逐列画带空心起终点的路线并列出专属特征。右上把多方路线叠在同一局部平面，用红色虚线单独连接待预测的两点。",
+          "revise": "放大右侧局部路线图，给相邻空心端点加白底描边并加深浅黄路线。保留各方坐标差异，避免将相近端点吸附到红色目标点上。"
+        }
+      }
+    },
+    {
+      "id": "b8380dc5ed41",
+      "title": "TimE: A Multi-level Benchmark for Temporal Reasoning of LLMs in Real-World Scenarios",
+      "authors": "Shaohang Wei, Wei Li, Feifan Song, Wen Luo, Tianyi Zhuang, Haochen Tan, Zhijiang Guo, Houfeng Wang",
+      "rank": "Spotlight",
+      "sha256": "702f810da8bdb8023b214a25f97ee5ccd7beb1edd0f5373115375d596485dec1",
+      "sourcePdfSha256": "e19b9fa33ab69d2438d56e6957b66d73dfe3311023477ed9a31a1143cb6bffae",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.12891",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/b8380dc5ed41.png",
+      "paper": "https://arxiv.org/abs/2505.12891",
+      "conference": "https://neurips.cc/virtual/2025/poster/121417",
+      "pdf": "https://arxiv.org/pdf/2505.12891#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "沙漏串联时间推理层级与对话",
+          "analysis": "左上把三类现实挑战逐项映射到数据集，左下用蓝色分层梯形拆解推理任务。沙漏徽标连接右侧跨会话样例，红色线索与绿色答案形成对照。",
+          "draw": "将时间推理基准分成左侧概览和右侧实例。上排三列挑战对应三种语料，下排用由深至浅的三级梯形承接问题拆解，右栏按时间排对话和两道附层级标签的问答。",
+          "revise": "缩小接缝处的圆形沙漏，给左下最高层标题和右栏会话边框让位。增大省略轮次行与气泡的间距，确保红色时间线索、问句及绿色答案仍能逐项对应。"
+        }
+      }
+    },
+    {
+      "id": "1fceefcfe42a",
+      "title": "Mastering Board Games by External and Internal Planning with Language Models",
+      "authors": "John Schultz, Jakub Adamek, Matej Jusup, Marc Lanctot, Michael Kaisers, Sarah Perrin, Daniel Hennes, Jeremy Shar, Cannada A. Lewis, Anian Ruoss, Tom Zahavy, Petar Veličković, Laurel Prince, Satinder Singh, Eric Malmi, Nenad Tomasev",
+      "rank": "Spotlight",
+      "sha256": "14baac963583e40890e9f0d0c020e7439e7cfca9023e23643ef7d1cfe788ab62",
+      "sourcePdfSha256": "f467b16a3ecc9545bfd7d6d2d5ee9d7249e4aa9e688aaa63ba32e81580d1336c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/1fceefcfe42a.png",
+      "paper": "https://proceedings.mlr.press/v267/schultz25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45648",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "action Game name chess",
+      "content": {
+        "zh-CN": {
+          "heading": "棋局训练样本的字段映射",
+          "analysis": "绿蓝粉三块从上方向下指到样本首行，依次标明棋种、输入和输出规范。同色底纹继续标示下方字段名，使前局面、落子、候选估值与后继局面可逐行对应。",
+          "draw": "把一条棋类多动作估值样本排成规范说明和实例两层。上方列可选棋种、输入组合及输出要求，下方用等宽文本区分提示、实际输入和按序生成的结果。",
+          "revise": "为最右的分区说明留出窄栏，长局面字符串独占一行，底色仅覆盖字段标记。按首行次序检查两个局面字段的位置，避免自动换行拆开走法与估值。"
+        }
+      }
+    },
+    {
+      "id": "a363fe53a5d9",
+      "title": "FlyAOC: Evaluating Agentic Ontology Curation of Drosophila Scientific Knowledge Bases",
+      "authors": "Xingjian Zhang, Sophia Moylan, Ziyang Xiong, Qiaozhu Mei, Yichen Luo, Jiaqi W. Ma",
+      "rank": "Poster",
+      "sha256": "c4dde67e57c42922ca05cb4f1ccbff7857db47f7354c710f62150eaf6326d3e7",
+      "sourcePdfSha256": "393d6bfb3c42b61cba7b53acad531502d8184406a488de15d5c9040ce66f7da6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.09163",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/a363fe53a5d9.png",
+      "paper": "https://arxiv.org/abs/2602.09163",
+      "conference": "https://neurips.cc/virtual/2026/poster/139748",
+      "pdf": "https://arxiv.org/pdf/2602.09163#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Fruitless Aspect: P Evidence",
+      "content": {
+        "zh-CN": {
+          "heading": "三类标注的旭日图与实例卡",
+          "analysis": "左侧旭日图以内圈区分三种标注任务，外圈细分事实类型并标计数。右侧共享一份基因简介，蓝绿紫卡片与扇区逐一配色，字段和样例值用字重区分。",
+          "draw": "画一张任务规模与样例并读的基准说明图。左侧两层扇区显示任务总量与子类，右侧把同一条目展开为本体、表达和别名三栏，虚框收纳样例及剩余条数。",
+          "revise": "将最窄绿色扇区的计数以引线移到外侧，旋转内圈倒置标签。加深右栏浅灰斜体，保留前两类证据字段与别名栏自由文本的格式差异。"
+        }
+      }
+    },
+    {
+      "id": "77f92dc36245",
+      "title": "Opponent Shaping in LLM Agents",
+      "authors": "Marta Emili Garcia Segura, Stephen Hailes, Mirco Musolesi",
+      "rank": "Poster",
+      "sha256": "a48a9d6708896093a92ce699de8c4698369791e780777cb7843fd0b333e9b740",
+      "sourcePdfSha256": "c3d008bac2d13bd4091054d78dff25d9259dc44169235a8a784dd463ddcdd075",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.08255",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/77f92dc36245.png",
+      "paper": "https://arxiv.org/abs/2510.08255",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006565",
+      "pdf": "https://arxiv.org/pdf/2510.08255#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "T rounds",
+      "content": {
+        "zh-CN": {
+          "heading": "并行环境中的对局与回合展开",
+          "analysis": "矩阵用行色区分并行环境，列头标识对局次序，横箭头只连接同一行。末行首格引出的虚线放大框以成对人形展示一局内部的多个回合。",
+          "draw": "画一个按环境和对局编号排列的圆角矩阵，同一环境沿行延续颜色。用括号标明每局有若干回合，再从一个格子向下展开首回合、次回合和末回合的双人图标。",
+          "revise": "给末行长下标增加左侧空间，使它与虚线单元格分离。将回合括号居中于各自对局下方，放大框的引线保持虚线，避免误读为跨环境连线。"
+        }
+      }
+    },
+    {
+      "id": "f0b5eeabdb04",
+      "title": "SEPT: Towards Efficient Scene Representation Learning for Motion Prediction",
+      "authors": "Zhiqian Lan, Yuxuan Jiang, Yao Mu, Chen Chen, Shengbo Eben Li",
+      "rank": "Poster",
+      "sha256": "7edec3a8c44d6cf3c78680db539f519768ee62e371888114c18ce728a576c17f",
+      "sourcePdfSha256": "60bed06fb5e5f9812580d97ba7d869c486609260c42f11ee047e1133aa7c0dc9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2309.15289",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/f0b5eeabdb04.png",
+      "paper": "https://arxiv.org/abs/2309.15289",
+      "conference": "https://iclr.cc/virtual/2024/poster/18214",
+      "pdf": "https://arxiv.org/pdf/2309.15289#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "路口轨迹与路网重建三联图",
+          "analysis": "三个灰色圆角框分别展示零散轨迹、路口线网和带道路背景的行驶轨迹。黑段保留可见输入，蓝段标出重建结果，箭头提供行进方向。",
+          "draw": "在同一俯视路口画三项场景训练任务。首图沿轨迹间隔嵌入蓝色补段，次图在道路折线上穿插蓝段，末图以浅灰路网衬托从黑色观测延伸出的蓝色预测箭头。",
+          "revise": "细化厚灰外框，给路口交叉处的蓝黑线留出清楚的分段边界。保持直行、转弯箭头各自的朝向，末图仅压淡参考路网，不改变蓝段起止位置。"
+        }
+      }
+    },
+    {
+      "id": "3b11f86ccd52",
+      "title": "Dissecting Multimodal In-Context Learning: Modality Asymmetries and Circuit Dynamics in modern Transformers",
+      "authors": "Yiran Huang, Karsten Roth, Quentin Bouniot, Wenjia Xu, Zeynep Akata",
+      "rank": "Spotlight",
+      "sha256": "d7f2c63e250b8fa2290881fb63f5d9ef0ffccffb574a78c3d6611aae5e417888",
+      "sourcePdfSha256": "ba8b396bd8279bc9e0598c682c6abcf5e02ffc1edee99a1d3a4fc340806f0d79",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/3b11f86ccd52.png",
+      "paper": "https://proceedings.mlr.press/v306/huang26at.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62542",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "多模态三元组与标签交换评测",
+          "analysis": "左栏将两种模态与共享标签拼为三元组，附类内离散度示例。中栏并置重复序列和两种类别频率曲线，右栏三种评测用虚线回指目标对应的标签。",
+          "draw": "用两枚深浅同色实块和一枚空心框组成样本三元组。三栏依次展示上下文构造、重复出现与幂律分布、评测序列。在新类和交换标签任务中画回指虚箭头。",
+          "revise": "把三元组下方的跨度箭头与方块边界对齐，给中央幂律公式留出右边距。检查交换标签一行的框色与样本颜色仍交叉对应，问号回指原定标签。"
+        }
+      }
+    }
+  ]
+}

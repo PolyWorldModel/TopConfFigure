@@ -1,0 +1,264 @@
+{
+  "purpose": "tradeoffs",
+  "page": 5,
+  "pages": 19,
+  "next": "data/agent/tradeoffs/06.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "1c824f6bc87a",
+      "title": "Mixture of Lookup Experts",
+      "authors": "Shibo Jie, Yehui Tang, Kai Han, Yitong Li, Duyu Tang, Zhi-Hong Deng, Yunhe Wang",
+      "rank": "Oral",
+      "sha256": "85faf0ada60f4622c47d0d0be3a94380c3dda8154361761b3f898c025080738f",
+      "sourcePdfSha256": "fccfedcb46eaebd71ca326929004738ebd3967b409d30a9c84c4b5cf6cc9de76",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/1c824f6bc87a.png",
+      "paper": "https://proceedings.mlr.press/v267/jie25b.html",
+      "conference": "https://icml.cc/virtual/2025/oral/47174",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Dense Average Accuracy Latency (ms/step)",
+      "content": {
+        "zh-CN": {
+          "heading": "四种模型的精度显存与延迟横条",
+          "analysis": "三个横条图逐行对应相同模型，橙、青、蓝、绿顺序固定。左图比较平均准确率，中图量化驻留显存的参数量，右图用每步毫秒数表示延迟。",
+          "draw": "把模型名称集中到下方四色图例，主体横排三组等高水平条。让精度图采用局部范围，显存参数量和每步延迟各从零起算，单位随横轴标出。",
+          "revise": "在精度图左端标清非零起点，加宽中栏轴标题与相邻标题的间隔。保持专家卸载前后的精度条等长，勿把显存参数量单位改成存储字节。"
+        }
+      }
+    },
+    {
+      "id": "817a9428c652",
+      "title": "ECLIPSE: A Resource-Efficient Text-to-Image Prior for Image Generations",
+      "authors": "Maitreya Patel and Changhoon Kim and Sheng Cheng and Chitta Baral and Yezhou Yang",
+      "rank": "Poster",
+      "sha256": "e3f4c23a12386e7fec304d36f8d73d7e4ef6521b2c214547a41abe364062c165",
+      "sourcePdfSha256": "87342392f6dd636ddbd5e579b64dff9e3dd837c9d1663e40c572e103046dbd3c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2312.04655",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/817a9428c652.png",
+      "paper": "https://arxiv.org/abs/2312.04655",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/30613",
+      "pdf": "https://arxiv.org/pdf/2312.04655#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "ECLIPSE Wurstchen Karlo",
+      "content": {
+        "zh-CN": {
+          "heading": "星标模型的参数与组合性能散点",
+          "analysis": "横轴为参数量，纵轴为组合性能，右侧色条编码训练数据量。两根金箭头分别从右侧和左下参照点朝红星汇合，对应参数缩减和性能变化。",
+          "draw": "在参数量与组合性能平面标出各模型并就近写名，用连续色条编码数据规模。重点方法改用红星，分别绘制水平向左和斜向上的比较箭头。",
+          "revise": "让竖斜的提升注记顺着金箭平移，避开左侧邻近模型点。把色条下界旁的小星与绘图区明确隔开，维持两支箭各自的参照模型与百分比。"
+        }
+      }
+    },
+    {
+      "id": "1a8bd65de106",
+      "title": "Early-Bird Diffusion: Investigating and Leveraging Timestep-Aware Early-Bird Tickets in Diffusion Models for Efficient Training",
+      "authors": "Lexington Whalen, Zhenbang Du, Haoran You, Chaojian Li, Sixu Li, Yingyan (Celine) Lin",
+      "rank": "Poster",
+      "sha256": "81bdcff738322041bfef39d944998173639e8f7bf06c3c4aba9bc68de458851b",
+      "sourcePdfSha256": "6b19056f8466052a2931e79d58ac41f3d0f3c7b1ff5912a7a5132f35e1168201",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.09606",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/1a8bd65de106.png",
+      "paper": "https://arxiv.org/abs/2504.09606",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/32857",
+      "pdf": "https://arxiv.org/pdf/2504.09606#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "剪枝气泡与未剪枝十字基线",
+          "analysis": "相对训练时间和生成质量指标构成坐标平面，红色十字参考线交于灰色未剪枝气泡中心。两枚绿泡位于左侧，右上多组剪枝结果部分叠合。",
+          "draw": "在相对训练时间与生成距离指标平面放置半透明描边气泡，用红色水平和竖直线定位未剪枝基线。图例分两列列出方法与剪枝率，绿色突出两种变体。",
+          "revise": "把大图例移出右上方气泡区域，降低重合圆面的填充浓度并保留各自黑边。两处方法注记避开红色基线文字，不移动气泡中心或改变原半径。"
+        }
+      }
+    },
+    {
+      "id": "4b3b36a4310a",
+      "title": "Efficient Depth Estimation for Unstable Stereo Camera Systems on AR Glasses",
+      "authors": "Yongfan Liu, Hyoukjun Kwon",
+      "rank": "Poster",
+      "sha256": "f088904d082c73cc4aba637b9b52c6095a8369c3d827bebdd5e651f25b3e597d",
+      "sourcePdfSha256": "f0e322895800f00d625a7e3f8f5661db0c24ab3a8c7c5f80dff7676c4089c86c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.10013",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/4b3b36a4310a.png",
+      "paper": "https://arxiv.org/abs/2411.10013",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33885",
+      "pdf": "https://arxiv.org/pdf/2411.10013#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双目深度模型推理延迟分段横条",
+          "analysis": "三条水平堆叠条用总长表示单次推理耗时，浅蓝和黄段代表预处理与其他模块。两种绿色区分代价体计算，底行最右另有窄橙段表示位置编码。",
+          "draw": "按三个深度模型排三行共用毫秒轴的堆叠条，固定处理环节与颜色的对应。未采用的环节不留空段，顶部横排五项图例，便于逐段比较。",
+          "revise": "为最末行窄橙段添加细引线标注位置编码，勿为醒目而加宽该段。拉开普通与多头代价体两种绿色的明度，保持前两行预处理边界对齐。"
+        }
+      }
+    },
+    {
+      "id": "a84e4e61d720",
+      "title": "Efficient Transfer Learning for Video-language Foundation Models",
+      "authors": "Haoxing Chen and Zizheng Huang and Yan Hong and Yanshuo Wang and Zhongcai Lyu and Zhuoer Xu and Jun Lan and Zhangxuan Gu",
+      "rank": "Poster",
+      "sha256": "2ca820f47424607192664805f0f9ad3e88add4bcb9131f4546baf53a42056502",
+      "sourcePdfSha256": "9209ffbb60ef78a4b4e7cb477e2f55349b7e69139c4c008c24a49654f3d96a83",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.11223",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/a84e4e61d720.png",
+      "paper": "https://arxiv.org/abs/2411.11223",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/34228",
+      "pdf": "https://arxiv.org/pdf/2411.11223#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "可调参数与四数据集调和均值",
+          "analysis": "横轴按百万计可调参数，纵轴为四个数据集上的调和均值表现。彩色气泡旁直接标方法与出处，左上红星让读者定位低参数量区域的目标方法。",
+          "draw": "用浅虚网格承托参数量与表现散点，将两种零参数方法对准零刻线，其他方法按给定坐标和圆径落点。目标方法采用描边五角星，名称与出处分行置于点旁。",
+          "revise": "把零参数两点的标签稍向右移，右边界附近的两组标签向内收。网格置于半透明气泡下方并减淡，保持星心、圆心及各气泡相对尺寸不变。"
+        }
+      }
+    },
+    {
+      "id": "696ea04c866e",
+      "title": "Prime Once, then Reprogram Locally: An Efficient Alternative to Black-Box Service Model Adaptation",
+      "authors": "Yunbei Zhang, Chengyi Cai, Feng Liu, Jihun Hamm",
+      "rank": "Highlight",
+      "sha256": "a5a5801a8aa8d479f9af7757b5bebfa1c746b8b4ff0260bd93b3504bc75071d0",
+      "sourcePdfSha256": "9dcdb1cc3937bce5051886cd8a5a59aefa1686a3af4c9f29928e702862fe60e4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.01474",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/696ea04c866e.png",
+      "paper": "https://arxiv.org/abs/2604.01474",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/37437",
+      "pdf": "https://arxiv.org/pdf/2604.01474#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Zero-shot Ours Inference Cost",
+      "content": {
+        "zh-CN": {
+          "heading": "费用、调用量和时长下的准确率",
+          "analysis": "三栏统一用紫星指示目标方法，蓝色异形点区分基线。前两栏用对数轴展开费用和调用量，末栏用断轴容纳时长差距，蓝色参考线的含义随栏变化。",
+          "draw": "横排三张准确率散点图，依次用美元、调用次数和训练小时作横轴。费用图给推理成本画竖虚线，时间图用断轴及零样本水平点线，中图保留零样本方点。",
+          "revise": "中栏蓝三角与圆点靠得很近，将两侧名称错层并用短引线定位。左栏成本字样避开竖线，右栏加宽断轴斜杠间隙，维持三栏各自的量程。"
+        }
+      }
+    },
+    {
+      "id": "204f8f0e9b9e",
+      "title": "Scaling Laws for Precision",
+      "authors": "Tanishq Kumar, Zachary Ankner, Benjamin F. Spector, Blake Bordelon, Niklas Muennighoff, Mansheej Paul, Cengiz Pehlevan, Christopher Ré, Aditi Raghunathan",
+      "rank": "Oral",
+      "sha256": "38b438d3f1dcd0db371fe4c03247d4cdef9454b87f2d1fc0d5923d3488d6fd2b",
+      "sourcePdfSha256": "a1ce8890b1ec505a309b081330d4d76f2762fc09af22bfbeb5e9dbd292b43761",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.04330",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/204f8f0e9b9e.png",
+      "paper": "https://arxiv.org/abs/2411.04330",
+      "conference": "https://iclr.cc/virtual/2025/poster/27832",
+      "pdf": "https://arxiv.org/pdf/2411.04330#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "No PTQ Token/Parameter Ratio More pretraining compute",
+      "content": {
+        "zh-CN": {
+          "heading": "训练后量化折线与量化训练柱图",
+          "analysis": "左边用深浅蓝比较不同整数精度的量化后验证损失，深蓝线中段转向。右边把训练精度和模型大小配成一组横标，双箭头指向两根较低的柱。",
+          "draw": "一侧以词元与参数之比为对数横轴，叠绘四种位宽和灰色未量化参照。另一侧按训练精度排柱，逐柱标损失并在下方列模型规模，给转折和低值各配箭注。",
+          "revise": "把左图说明缩至深蓝线下方，避开下一条曲线，用空心点辨认贴近灰线的浅蓝系列。右图两支箭头等高起笔、停在数字上方，保留柱顶小数位。"
+        }
+      }
+    },
+    {
+      "id": "6d7deb7e4ff0",
+      "title": "InfoNet: Neural Estimation of Mutual Information without Test-Time Optimization",
+      "authors": "Zhengyang Hu, Song Kang, Qunsong Zeng, Kaibin Huang, Yanchao Yang",
+      "rank": "Oral",
+      "sha256": "b990ea7a9f9178126b6392f29680d4405a1e51cd2422dcb2065a9147af4a2c96",
+      "sourcePdfSha256": "2ed82188ab30cf354cd7325b3d474bbda0ad08ea1393ae8d8ce18a6d6e353487",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/6d7deb7e4ff0.png",
+      "paper": "https://proceedings.mlr.press/v235/hu24h.html",
+      "conference": "https://icml.cc/virtual/2024/poster/35040",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "序列长度与对数耗时双线图",
+          "analysis": "两排圆点在相同序列长度上垂直对齐，蓝线为 MINE，橙线为 InfoNet。纵轴使用秒数的常用对数，让两种方法的数量级差异和局部变化同时可读。",
+          "draw": "在同一线性长度轴上按采样位置标出两组圆点，分别用蓝橙细线连接。纵刻度直接显示以十为底的耗时对数，图例横置于上方，留出两条轨迹之间的间隔。",
+          "revise": "减小圆点以露出橙线中段的小幅回落，深灰刻度靠近轴线。纵题把对数底数排成下标，并保留负刻度，避免把已取对数的值再做对数缩放。"
+        }
+      }
+    }
+  ]
+}

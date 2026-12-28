@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 13,
+  "pages": 26,
+  "next": "data/agent/pipeline/14.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "62198ae6a5ee",
+      "title": "AdjointDEIS: Efficient Gradients for Diffusion Models",
+      "authors": "Zander W. Blasingame and Chen Liu",
+      "rank": "Poster",
+      "sha256": "3f82e1fe237dfe357f94845261b6b4cf304382b3731e0fb4947d36928caa1d46",
+      "sourcePdfSha256": "8b243afc83f5f54669f5fc38ce9ab1a13722f97d4cce4707f3555771bf90e9ae",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.15020",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/62198ae6a5ee.png",
+      "paper": "https://arxiv.org/abs/2405.15020",
+      "conference": "https://neurips.cc/virtual/2024/poster/94225",
+      "pdf": "https://arxiv.org/pdf/2405.15020#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "square",
+      "featured": false,
+      "keywords": "AdjointDEIS Diffusion Sampling",
+      "content": {
+        "zh-CN": {
+          "heading": "扩散采样与伴随梯度的反向双轨",
+          "analysis": "上方紫色路径从噪声状态向右经过多个预测块，终点折入红色损失圆。下框内状态与伴随量分作两行向左行进，竖线标出预测模块对梯度路径的关联。",
+          "draw": "把扩散采样与伴随求解置于上下圆角框。上层从初始状态画至采样终点并接损失，下层以平行的状态轨和梯度轨反向返回，使用淡紫和粉色竖条标示各时刻。",
+          "revise": "加宽损失圆下方的导数标注区，避免分母靠近左行箭头。让状态和伴随量的时刻竖向对齐，保留上下时间网格的波浪号以及 N、M 两个不同终点索引。"
+        }
+      }
+    },
+    {
+      "id": "daead133fbbd",
+      "title": "AgentKVShift: Efficient KV Cache Reuse for Agentic Memory Systems",
+      "authors": "Nilesh Prasad Pandey, Jason Kong, Lanxiang Hu, Quanling Zhao, Yujie Zhao, Onat Gungor, Hao Zhang, Tajana Rosing",
+      "rank": "Poster",
+      "sha256": "7aa6288db496cdfb9fa4833fb5d8dbffb4106885c3a4a54d923f236c470f0680",
+      "sourcePdfSha256": "f94ab734bbd3f875d26e944d318cb4bc5925a2e5a8abc6ae021d8e6960c49615",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.21604",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/daead133fbbd.png",
+      "paper": "https://arxiv.org/abs/2607.21604",
+      "conference": "https://neurips.cc/virtual/2026/poster/155404",
+      "pdf": "https://arxiv.org/pdf/2607.21604#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Reuse Probe tokens Estimation",
+      "content": {
+        "zh-CN": {
+          "heading": "探针残差对缓存键值的分路修正",
+          "analysis": "左侧红虚框圈出检索记忆，橙色和紫色行分别标记键、值探针。中部提取各自平均残差，右侧弧箭头将其送到灰色复用行，末栏列出更新特点。",
+          "draw": "从三条记忆卡中框选一条，分别展开缓存键和值矩阵。抽出两种颜色的探针行表示新旧差值的平均量，再用分叉箭头指向更新矩阵里的非探针行，旁列简短说明。",
+          "revise": "收紧记忆 B 的红虚框以避开相邻条目，把键值平均残差标签移到矩阵外。沿各自颜色逐行检查探针位置，确保更新箭尖落在灰行，彩色行保留新算的值。"
+        }
+      }
+    },
+    {
+      "id": "7f2ab10c159b",
+      "title": "Prismatic Synthesis: Gradient-based Data Diversification Boosts Generalization in LLM Reasoning",
+      "authors": "Jaehun Jung, Seungju Han, Ximing Lu, Skyler Hallinan, David Acuna, Shrimai Prabhumoye, Mostafa Patwary, Mohammad Shoeybi, Bryan Catanzaro, Yejin Choi",
+      "rank": "Spotlight",
+      "sha256": "afe4c3a33e40fa58e6cae07e78c450b25350f0c31517da939e9781f539591b4c",
+      "sourcePdfSha256": "0b7d8e7b260e6a3e6698b93499e666c66c361265f98e037c6a2f1289ecc4fe7e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.20161",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/7f2ab10c159b.png",
+      "paper": "https://arxiv.org/abs/2505.20161",
+      "conference": "https://neurips.cc/virtual/2025/poster/118069",
+      "pdf": "https://arxiv.org/pdf/2505.20161#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Clusters New Samples Prismatic Synthesis",
+      "content": {
+        "zh-CN": {
+          "heading": "梯度聚类扩充数据与规模曲线",
+          "analysis": "左边点线回路把梯度聚类、生成、筛选和回填串起，浅黄块标记样本流转。右边用带数值的紫色折线对照两条粉色曲线，展示扩充规模与测试表现。",
+          "draw": "把数据池分成两路，一路经代理模型得到梯度簇，另一路生成新样本。在稀疏簇筛选处汇合并回填数据池，右半幅用三条准确率曲线展示不同数据规模。",
+          "revise": "挪开穿过聚类说明的点线，让新样本和梯度簇通向筛选的线路清晰可追。将首个紫点数值移离坐标轴，保留两条基线色带及原来的规模刻度间距。"
+        }
+      }
+    },
+    {
+      "id": "c6865280aea8",
+      "title": "FedP3: Federated Personalized and Privacy-friendly Network Pruning under Model Heterogeneity",
+      "authors": "Kai Yi, Nidham Gazagnadou, Peter Richtárik, Lingjuan Lyu",
+      "rank": "Poster",
+      "sha256": "ec920bb456c3418ff7818363eecd2b70263324200d2c1c12fb0353a967997a1a",
+      "sourcePdfSha256": "9f185138612fdb8a8440e457a1f1435d58f12985f8380050a7e1e11e310a67c8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.09816",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/c6865280aea8.png",
+      "paper": "https://arxiv.org/abs/2404.09816",
+      "conference": "https://iclr.cc/virtual/2024/poster/18092",
+      "pdf": "https://arxiv.org/pdf/2404.09816#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "W out Server model Wt Server model Wt+1",
+      "content": {
+        "zh-CN": {
+          "heading": "异构客户端剪枝与分层回传",
+          "analysis": "左列是相邻两轮服务器模型，右侧三列用四色方块和空位表示各客户端剪枝前后的层结构。底部虚框各选不同层与输出层回传，沿折线聚合到左下。",
+          "draw": "搭建四列联邦剪枝流程。顶边由服务器分发至三个客户端，逐列向下画本地更新，用固定槽位中的缺块表现剪枝，底部框出回传层并串联到下一轮服务器。",
+          "revise": "加深灰色分发和回传箭头，给顶端三组参数公式留足横向间隔。按列对照本地更新前后的空槽，确认底部各自保留黄色输出层及对应的另一层。"
+        }
+      }
+    },
+    {
+      "id": "b588157a0b1b",
+      "title": "PABBO: Preferential Amortized Black-Box Optimization",
+      "authors": "Xinyu Zhang, Daolang Huang, Samuel Kaski, Julien Martinelli",
+      "rank": "Spotlight",
+      "sha256": "1aa2d36cb3d0c7b91486781cf967adb23a508407207e4b4274a7b93438f81956",
+      "sourcePdfSha256": "5982b7fb3163033cc201f65dcc19fae3f32d5e0a66772f11e4aeac6483563175",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.00924",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/b588157a0b1b.png",
+      "paper": "https://arxiv.org/abs/2503.00924",
+      "conference": "https://iclr.cc/virtual/2025/poster/29251",
+      "pdf": "https://arxiv.org/pdf/2503.00924#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "square",
+      "featured": false,
+      "keywords": "PABBO Acquisition Preference",
+      "content": {
+        "zh-CN": {
+          "heading": "偏好候选生成闭环与耗时曲线",
+          "analysis": "左上虚框展示预训练数据与双头网络，甜点候选对经偏好查询回写历史。右侧沿交互步数上下对照简单遗憾和推理耗时，底部用勾叉比较三项方法特性。",
+          "draw": "左上画数据嵌入、共享主干和双头，左下以甜点二选一串起候选生成、偏好反馈和历史更新。右侧上下画对数遗憾与线性耗时曲线，底部列方法特性表。",
+          "revise": "拉开预训练虚框与下方回路的间距，减淡右上图重叠色带，给下图贴近零的粉线留出空间。底表以细横线隔开末行，三列勾叉各自居中。"
+        }
+      }
+    },
+    {
+      "id": "69c3bf3795d7",
+      "title": "GOAt: Explaining Graph Neural Networks via Graph Output Attribution",
+      "authors": "Shengyao Lu, Keith G. Mills, Jiao He, Bang Liu, Di Niu",
+      "rank": "Poster",
+      "sha256": "7eec243f9f017f04c098efffd17e9120354922d9832bb0248ccdea4f101348df",
+      "sourcePdfSha256": "675595b813e3f9466986e97148b1840453622c029bd8513f80a41da0ac04772e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2401.14578",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/69c3bf3795d7.png",
+      "paper": "https://arxiv.org/abs/2401.14578",
+      "conference": "https://iclr.cc/virtual/2024/poster/19551",
+      "pdf": "https://arxiv.org/pdf/2401.14578#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "图网络输出的乘积项归因",
+          "analysis": "橙色网络下方以括号拆出三个乘积项，右侧虚框逐项展开橙色连线，把每项系数均分到所含邻接矩阵元素，再按元素汇总贡献。",
+          "draw": "先画图网络输入输出及一个可展开的输出表达式，用下括号标出各乘积项。右侧构造二部连线，左列放乘积项，右列逐个列出矩阵元素与分摊加和公式。",
+          "revise": "增大右框各行间距，将三组连线的起点分别对准对应项末端。逐项核查每个三因子乘积恰有三条分支，保留同一矩阵元素收到多项贡献的加法表达。"
+        }
+      }
+    },
+    {
+      "id": "0198d07af71b",
+      "title": "Preference Optimization for Reasoning with Pseudo Feedback",
+      "authors": "Fangkai Jiao, Geyang Guo, Xingxing Zhang, Nancy F. Chen, Shafiq Joty, Furu Wei",
+      "rank": "Spotlight",
+      "sha256": "0639a03970294181b31437afd47d233f62a3c9a967514b942531cd0eda399730",
+      "sourcePdfSha256": "1c0861e4c7ec091dc4bfd9562ee38813f7b7c3952f1acf7a1286ab48855caaa5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.16345",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/0198d07af71b.png",
+      "paper": "https://arxiv.org/abs/2411.16345",
+      "conference": "https://iclr.cc/virtual/2025/poster/28622",
+      "pdf": "https://arxiv.org/pdf/2411.16345#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Outputs Frequency Output",
+      "content": {
+        "zh-CN": {
+          "heading": "多数投票生成伪测试用例",
+          "analysis": "策略模型产生多份候选程序，通用模型从上方提供两组测试输入。两张绿色频数表分别汇总运行输出，右侧蓝框收录高频结果，底部回线返回候选验证。",
+          "draw": "以向量相加为例，将候选程序竖排在左，中央放两组生成的输入。逐组连接输出频数表并选择众数，右端组成输入输出对，再沿图底画回验箭头。",
+          "revise": "按上下两路对齐输入、频数表与伪测试卡，分别强调每张表的最高频行。检查入选结果来自各自表格，底部验证箭头仍回到候选程序一侧。"
+        }
+      }
+    },
+    {
+      "id": "e56b20b4285b",
+      "title": "From Concepts to Components: Concept-Agnostic Attention Module Discovery in Transformers",
+      "authors": "Jingtong Su, Julia Kempe, Karen Ullrich",
+      "rank": "Poster",
+      "sha256": "2a89a7c4812ee33cc35d05567a88fc561611104903c7b54f36e197373ba53bac",
+      "sourcePdfSha256": "3d77c61814cfe8fad8dedb6758c2d61e769ec254c93c5f89f87089be2b6ab6d1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.17052",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/e56b20b4285b.png",
+      "paper": "https://arxiv.org/abs/2506.17052",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009129",
+      "pdf": "https://arxiv.org/pdf/2506.17052#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Representation Scalar Attention Module Scalable Attention Module",
+      "content": {
+        "zh-CN": {
+          "heading": "注意力头相似度定位与干预",
+          "analysis": "左上两格分别说明残差流中的注意力贡献和概念向量，左下将两者做余弦相似度映射。右边相同问题分为两路，用方框标出干预单元并对读回答。",
+          "draw": "采用左侧上下拼格与右侧整栏布局。将各头贡献排为九宫格，与概念图标计算相似度并绘成色块。右侧复制两份相同矩阵，仅在干预分支框选对应单元并列出回答。",
+          "revise": "统一热图与两份干预矩阵的行列及下标方向，加粗第六、第八个头的对应边框。缩小左下相似度公式与图标，留出右下回答换行空间，保留变动词的红色标记。"
+        }
+      }
+    }
+  ]
+}

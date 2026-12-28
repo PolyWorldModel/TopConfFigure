@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 17,
+  "pages": 20,
+  "next": "data/agent/architecture/18.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "cbfc407abb5f",
+      "title": "What needs to go right for an induction head? A mechanistic study of in-context learning circuits and their formation",
+      "authors": "Aaditya K Singh, Ted Moskovitz, Felix Hill, Stephanie C.Y. Chan, Andrew M Saxe",
+      "rank": "Spotlight",
+      "sha256": "1230356e1b2ef017884319be56578eb254924a6b3b2664636d4269794c397341",
+      "sourcePdfSha256": "08d43624155dead3e5ead22888ee7685e79ff7aadcdb650efa7a96448ba7ad49",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/cbfc407abb5f.png",
+      "paper": "https://proceedings.mlr.press/v235/singh24c.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34176",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "label Previous token head",
+      "content": {
+        "zh-CN": {
+          "heading": "归纳头的绿色匹配与蓝色复制",
+          "analysis": "左侧由下往上读，第一层把前一项与当前标签并置，第二层的绿弧连接查询与匹配键，蓝箭把对应值送到输出。右侧用多行手写符号展示上下文与目标。",
+          "draw": "下排交替放手写样例和数字标签，末位重复查询符号。将前词元头和归纳头画成两层灰带，以绿线连接查询和键、蓝线追踪值到输出，右附同格式题例。",
+          "revise": "挪开紧贴竖箭头的 Q、K、V 标记，检查绿色匹配落在正确样例、蓝色复制取自其相邻标签。将右侧每行的查询和目标分别对准底部分组线。"
+        }
+      }
+    },
+    {
+      "id": "0c3a2e44ae2c",
+      "title": "Information-Theoretic Disentangled Latent Modeling with Conditional Diffusion for Incomplete Multi-View Clustering",
+      "authors": "Wenlan Chen, Lu Gao, Daoyuan Wang, Cheng Liang, Fei Guo",
+      "rank": "Spotlight",
+      "sha256": "a50993743d5bc430e84dd7be987494345dfd92c8bc4e0c476466ba2b97982ba5",
+      "sourcePdfSha256": "cc8face9c6fb040baa5c80bace036a6bb7824712208ecd389e87124838d7b24e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/0c3a2e44ae2c.png",
+      "paper": "https://proceedings.mlr.press/v306/chen26ag.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63485",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Mixture of Wasserstein barycenter Disentangling",
+      "content": {
+        "zh-CN": {
+          "heading": "共享与私有潜变量引导多视图补全",
+          "analysis": "主框上路叠放多视图并汇合共享分布，中路提取单视图私有变量。两路向下接入从右往左的去噪网络，右边两幅小图分别解释解耦与对齐。",
+          "draw": "用彩色条纹卡表示多视图，分层画瓦瑟斯坦重心聚合与私有先验匹配。底部反向绘制噪声经去噪网络回到重建视图的路径，右侧辅以分离圆和推拉箭头。",
+          "revise": "把两种潜变量下接注意力块的长线分出间距，在真实分叉点标小圆点。放大局部查询、键和值的插图，检查右侧推拉箭头的起止视图和底部去噪方向。"
+        }
+      }
+    },
+    {
+      "id": "faeb1ae683ee",
+      "title": "Greener GRASS: Enhancing GNNs with Encoding, Rewiring, and Attention",
+      "authors": "Tongzhou Liao, Barnabás Póczos",
+      "rank": "Poster",
+      "sha256": "8c983fd79dd875397b92ce1401744c1ec14cadcf29295db7bcbb7ea2dd441ccf",
+      "sourcePdfSha256": "2a4cc0c4bab12c8a98d08ffcc87d953b1119ff56fae967fc0164ac112d37118c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.05649",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/faeb1ae683ee.png",
+      "paper": "https://arxiv.org/abs/2407.05649",
+      "conference": "https://iclr.cc/virtual/2025/poster/28209",
+      "pdf": "https://arxiv.org/pdf/2407.05649#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Input Graph Encoding Embedding",
+      "content": {
+        "zh-CN": {
+          "heading": "随机重连图中的双色边嵌入",
+          "analysis": "四节点图先叠加随机游走编码，再进入虚框内的随机重连与注意力层。蓝色原边和橙色新增边分别对应右侧两行向量，两行都加上灰色编码分量。",
+          "draw": "把输入图与预计算编码留在训练框外，框内重复同一节点布局并用橙色交叉边表示随机重连，后接多层注意力和可选池化。右侧拆画两类边表示的加法。",
+          "revise": "让两条橙边的交点保留清楚的跨越关系，避免读作第五个节点。右侧两行向量等宽对齐，保留各自的灰色编码色阶，并以独立虚框标示池化可选。"
+        }
+      }
+    },
+    {
+      "id": "795c86c9e021",
+      "title": "GPAS: Accelerating Convergence of LLM Pretraining via Gradient-Preserving Activation Scaling",
+      "authors": "Tianhao Chen, Xin Xu, Zijing Liu, Pengxiang Li, Xinyuan Song, Ajay Kumar Jaiswal, Fan Zhang, Jishan Hu, Yang Wang, Hao Chen, Shizhe Diao, Shiwei Liu, Yu Li, Lu Yin, Can Yang",
+      "rank": "Poster",
+      "sha256": "5b66a293c30b9522d85b634658d9bf5aec765a36e913678b507a3efcdf78395e",
+      "sourcePdfSha256": "17422463cc88ce4d2cb1a5d9c2ecf523a91c8cdff24f33e5c9835315184543ce",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.22049",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/795c86c9e021.png",
+      "paper": "https://arxiv.org/abs/2506.22049",
+      "conference": "https://neurips.cc/virtual/2025/poster/115815",
+      "pdf": "https://arxiv.org/pdf/2506.22049#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "GPAS Scale Attention/FFN",
+      "content": {
+        "zh-CN": {
+          "heading": "激活缩放块的前向与梯度旁路",
+          "analysis": "前两格对比残差求和后是否增加缩放块，第三格展开停止梯度与缩放分支。末格反转读图方向，用红线表示梯度绕行，以红点线标出缩放参数的可选状态。",
+          "draw": "横排四格画预归一化、加入缩放块、内部前向和反向传播。前三格用黑箭自下而上，末格以红箭从上方沿右侧旁路返回，灰化停止梯度模块。",
+          "revise": "对齐第三、四格缩放框与停止梯度框的位置，拉开红色点线和实线旁路。保留可训练与固定两种图标，确保红色梯度路径没有穿过停止梯度层。"
+        }
+      }
+    },
+    {
+      "id": "30d2362c5378",
+      "title": "Trusted Multi-View Classification  with Expert Knowledge Constraints",
+      "authors": "Xinyan Liang, Shijie Wang, Yuhua Qian, Qian Guo, Liang Du, Bingbing Jiang, Tingjin Luo, Feijiang Li",
+      "rank": "Spotlight",
+      "sha256": "acde00ba57107afd2dc3ece958232f9cae4b29f603901e7b0a8416830281f9f2",
+      "sourcePdfSha256": "7261bc518944d8e0ac702864a17ff1f2e0e74e3c7866580bb7ecbba55a879801",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/30d2362c5378.png",
+      "paper": "https://proceedings.mlr.press/v267/liang25p.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45140",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Time domain: Xt Differentiable parametrized",
+      "content": {
+        "zh-CN": {
+          "heading": "脑电时频双路证据融合",
+          "analysis": "脑电信号沿上路进入参数化滤波核，下路经短时傅里叶变换形成频谱。两排卷积块各接证据向量和信念几何图，青蓝折线在右端汇入分类结果柱图。",
+          "draw": "从同一脑电输入分出时域和频域通路，用立体薄片标卷积尺寸，小符号标激活与池化。各路接独立分类器及信念分配图，经融合算子输出类别和不确定性柱。",
+          "revise": "扩大右端柱图区，给类别与不确定性标签留出倾斜空间。将上下信念图的顶点标记稍向外移，统一证据向量高度，保留两路各自的特征维度和激活符号。"
+        }
+      }
+    },
+    {
+      "id": "809170d2418a",
+      "title": "HollowFlow: Efficient Sample Likelihood Evaluation using Hollow Message Passing",
+      "authors": "Johann Flemming Gloy, Simon Olsson",
+      "rank": "Poster",
+      "sha256": "c6be15049390f65f11463f2cec95e710ad592102f083ad79f2403ed85a819ea3",
+      "sourcePdfSha256": "cbd9dfd9df6ded0c66be17f897db8088362d4fa78d98a5eb071c206a8e5f8efa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.21542",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/809170d2418a.png",
+      "paper": "https://arxiv.org/abs/2510.21542",
+      "conference": "https://neurips.cc/virtual/2025/poster/118626",
+      "pdf": "https://arxiv.org/pdf/2510.21542#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "NoBGNN diagonal) hollow)",
+      "content": {
+        "zh-CN": {
+          "heading": "空心分块雅可比与三次反传",
+          "analysis": "左上按行连接变量、非回溯图网络和向量场分量，右上将雅可比拆成紫色块空心与橙色块对角矩阵。下方三组绿色选择向量按块内位置轮换，展示迹的求法。",
+          "draw": "用重叠色框画图网络消息和逐分量变换，旁列互补的块空心与块对角网格。以五个三阶块为例，在底部画三项向量矩阵乘积，用绿色格分别选出块内三个位置。",
+          "revise": "加大两张雅可比网格并略加粗三阶块边界，保留紫色矩阵的白色对角空块。底部三对选择向量与网格逐行对齐，确认每项的左右绿格同位且三项依次错一格。"
+        }
+      }
+    },
+    {
+      "id": "dd791d3ceae8",
+      "title": "Learning Coupled Continuous-Time Latent Dynamics from Irregular Events",
+      "authors": "Jiankai Zuo, Yang Zhang, Yu Zhang, Jiarui Liang, Yaying Zhang",
+      "rank": "Spotlight",
+      "sha256": "4ddab151dbd5469ad720003499c8b8120d7aedf1b00bad4aa5e1adc6b9e548ad",
+      "sourcePdfSha256": "a197d610a5e5f9ce36103a7d91efd521321857ed71da6831fa9ed55a69abc183",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/dd791d3ceae8.png",
+      "paper": "https://proceedings.mlr.press/v306/zuo26d.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65023",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Time Latent Dynamics",
+      "content": {
+        "zh-CN": {
+          "heading": "不规则事件插值与双层动力学",
+          "analysis": "左侧橙色群体曲线与蓝色个体事件分列输入，中间用相反箭头展示潜空间加噪和去噪。右侧两个求解器沿同一时间区间耦合，再汇入融合节点和任务解码器。",
+          "draw": "画出群体动态与不规则个体时间线，经潜变量编码、时间引导的扩散插值，接入上下两条神经常微分方程通路。用竖虚箭表示跨层作用，底部回弧表示联合优化。",
+          "revise": "在上下求解器之间留出独立的交互示意带，错开波纹和三条双向虚线。将起止时间对准两端竖线，底部一致性损失回路避开时间标记并仍指向插值模块。"
+        }
+      }
+    },
+    {
+      "id": "adc5080b471f",
+      "title": "Learning Generalizable Skills from Offline Multi-Task Data for Multi-Agent Cooperation",
+      "authors": "Sicong Liu, Yang Shu, Chenjuan Guo, Bin Yang",
+      "rank": "Poster",
+      "sha256": "e368fd1d53ed781a4dd6ae5c2310ebedc0dee71d3ad0d0ce46a42661564fbb33",
+      "sourcePdfSha256": "a67b3502b2a2255f55cfbd448a426010cbcd716e6a64eae1a40cc2d94b44a3e3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.21200",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/adc5080b471f.png",
+      "paper": "https://arxiv.org/abs/2503.21200",
+      "conference": "https://iclr.cc/virtual/2025/poster/30225",
+      "pdf": "https://arxiv.org/pdf/2503.21200#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "共用技能横接双层控制器",
+          "analysis": "浅蓝规划区和浅粉控制区均从底部观测向上读。蓝色共用编码栈输出横穿分栏，与右侧红色任务技能一起进入橙色动作解码器。",
+          "draw": "把分层协作模型排成左右两列，左列共用技能向上连预测器和价值网络，同时侧接右列动作解码器。上沿各放一项损失，用折箭头汇入各自的优化目标。",
+          "revise": "将穿过分栏的共用技能线与右侧观测旁路的汇合点加实心标记，拉开任务技能符号和右方分支，确保价值网络只接左侧规划目标。"
+        }
+      }
+    }
+  ]
+}

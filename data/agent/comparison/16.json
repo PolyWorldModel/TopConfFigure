@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 16,
+  "pages": 32,
+  "next": "data/agent/comparison/17.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "f847660cece4",
+      "title": "Lean-STaR: Learning to Interleave Thinking and Proving",
+      "authors": "Haohan Lin, Zhiqing Sun, Sean Welleck, Yiming Yang",
+      "rank": "Spotlight",
+      "sha256": "1e4b989891f17b52f9ce551fd96929ec09dcfe8e5f4eb32484647ecfaacd8622",
+      "sourcePdfSha256": "39ad15a6fcdbd1009d4f3b89bd628c8ec8ab9217b45ccd5852f7576868aa09b6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.10040",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/f847660cece4.png",
+      "paper": "https://arxiv.org/abs/2407.10040",
+      "conference": "https://iclr.cc/virtual/2025/poster/29611",
+      "pdf": "https://arxiv.org/pdf/2407.10040#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "证明策略预测的中间说明框",
+          "analysis": "左右两路共享浅蓝标签的证明状态与浅绿标签的下一步策略。左侧直箭连接首尾，右侧在中间插入横向展开的浅黄说明框，突出自然语言环节。",
+          "draw": "用窄左栏表示直接预测，宽右栏表示带中间说明的证明步骤。两边复制同一组已给出的 Lean 状态与策略，在右侧扩出黄色标题的说明框，用向下箭头串联。",
+          "revise": "把两侧输入与输出框分别对齐同一高度，让中间说明独占右栏宽度。给等宽文本增加左边距，检查假设下标、目标符号与最终策略在两栏完全相同。"
+        }
+      }
+    },
+    {
+      "id": "79f1845a5304",
+      "title": "X-Ray: A Sequential 3D Representation For Generation",
+      "authors": "Tao Hu, Wenhang Ge, Yuyang Zhao, Gim Hee Lee",
+      "rank": "Spotlight",
+      "sha256": "f7ca910ba9fbab249a62ccab2eaf994760475c7311fc0fd14381e49b38b6c6c1",
+      "sourcePdfSha256": "27ba6b3e78d761776f8bd77f35866ce15c59fc729c3f76a28d3f7804794ef8f2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.14329",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/79f1845a5304.png",
+      "paper": "https://arxiv.org/abs/2404.14329",
+      "conference": "https://neurips.cc/virtual/2024/poster/96771",
+      "pdf": "https://arxiv.org/pdf/2404.14329#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Outer Surface Outer and Inner Surfaces Generated Mesh",
+      "content": {
+        "zh-CN": {
+          "heading": "车体射线采样与内部网格对照",
+          "analysis": "左侧多视角相机射线终止于车身外层，右侧单视角射线穿过剖面并标出多色交点。下方各放整车与内部视图，红虚框指向车舱网格缺失或完整的区域。",
+          "draw": "用同一车身轮廓对照外表面深度采样和贯穿式射线采样，右边依次排列各自的序列缩图。下方按同一观察角度展示生成网格及切开后的座舱，虚框强调内部。",
+          "revise": "收紧上方留白，给底部两行说明留出边距。保持两列相机数量与交点颜色，放大胶片式序列和下排座舱，使红框覆盖可比位置。"
+        }
+      }
+    },
+    {
+      "id": "f0314776bbb3",
+      "title": "VOLD: Reasoning Transfer from LLMs to Vision-Language Models via On-Policy Distillation",
+      "authors": "Walid Bousselham, Hilde Kuehne, Cordelia Schmid",
+      "rank": "Poster",
+      "sha256": "77c2f90bd69cb9bf11fc86e901a4a7bac097303bf53629fdd6fadc6544bc847a",
+      "sourcePdfSha256": "959bc79f6359ef2ed60d7875c4d795add46f335c718f211636d464e27cc79086",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.23497",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/f0314776bbb3.png",
+      "paper": "https://arxiv.org/abs/2510.23497",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/36362",
+      "pdf": "https://arxiv.org/pdf/2510.23497#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Correct solution Qwen2.5-VL-3B SFT + RL",
+      "content": {
+        "zh-CN": {
+          "heading": "内切圆例题的三路解答批注",
+          "analysis": "左栏列题干、标准答案和内切圆几何图。右边三列按模型分组，用彩色虚框和框顶短评定位假设、公式与转折，最右栏以绿色收尾标出正确解答。",
+          "draw": "将同一道内切圆例题放在最左侧，准确标出三处切点和待求角。右侧给三种模型各设一列，引用已提供的解答片段，按关键步骤框选并在框顶添加简短评注。",
+          "revise": "加宽最右栏外边距，增加虚框之间的纵向净空，把短评固定在各自片段上方。检查切点字母与题干一致，保留中列错误关系与有效步骤的各自标注。"
+        }
+      }
+    },
+    {
+      "id": "d087a3649a7f",
+      "title": "Determining Layer-wise Sparsity for Large Language Models Through a Theoretical Perspective",
+      "authors": "Weizhong Huang, Yuxin Zhang, Xiawu Zheng, Fei Chao, Rongrong Ji",
+      "rank": "Spotlight",
+      "sha256": "1946f69b0636cc3ab9e086cd2fa1929c1e4e8b5996ac33deab308f1385441f4f",
+      "sourcePdfSha256": "cce2514df6fc77f8c6916e71fc1efee45f5c5e58a126dc11d3dcfad48d339c19",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/d087a3649a7f.png",
+      "paper": "https://proceedings.mlr.press/v267/huang25ax.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44037",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Time-consuming Iterative search Layer Index",
+      "content": {
+        "zh-CN": {
+          "heading": "逐层重构误差与稀疏率分配",
+          "analysis": "左图五条重构误差曲线在深层陡升，右侧稠密与稀疏模型之间按行列出指标、搜索、理论三种路径。第三行以两幅小图把误差分析接到递增稀疏率。",
+          "draw": "左栏绘制重构误差随层号变化的多方法曲线。右栏以首尾对齐的层堆栈夹住三条分配路线，用公式、循环图标和误差小图解释依据，虚框标出各层裁去部分。",
+          "revise": "放大左图纵轴倍率及下方两幅小图的刻度，给红色路线标题单独留行。保持首层在底、末层在顶，核对右侧虚框长度随图示稀疏率方向变化。"
+        }
+      }
+    },
+    {
+      "id": "b42020d5f096",
+      "title": "Learning local equivariant representations for quantum operators",
+      "authors": "Zhanghao Zhouyin and Zixi Gan and MingKang Liu and Shishir Kumar Pandey and Linfeng Zhang and Qiangqiang Gu",
+      "rank": "Spotlight",
+      "sha256": "c976d174d9d53b4a9758264694397cad89bbeea3055a78efb82691c503dc0062",
+      "sourcePdfSha256": "99f0ead45d4e9fc1afb6e39ae9f97daa17ac373d1f40d34591c054f4cbcb70ef",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.06053",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/b42020d5f096.png",
+      "paper": "https://arxiv.org/abs/2407.06053",
+      "conference": "https://iclr.cc/virtual/2025/poster/28559",
+      "pdf": "https://arxiv.org/pdf/2407.06053#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "rcut reff",
+      "content": {
+        "zh-CN": {
+          "heading": "三层链图里的聚合范围",
+          "analysis": "左右各摆三列五节点链，蓝色扇形从五个起点收向中心，红色扇形只覆盖中间三点。双向标尺把预设截断距离与两层后的有效范围放在同一节点间距下比较。",
+          "draw": "让 MPNN 与 SLEM 各占半幅，从零层到第二层按相同高度画一维链。沿真实聚合方向连箭头，以蓝红半透明色覆盖参与区域，在输入列外标两种半径。",
+          "revise": "将两图的中间节点置于同一水平线，箭头尖停在圆周。检查左侧有效半径跨两个节点间隔、右侧只跨一个，右图跨层长箭头不要被中间圆点盖住。"
+        }
+      }
+    },
+    {
+      "id": "64d0aac56381",
+      "title": "Towards Sub-Second Molecular Docking as a Structural Primitive: A Quantized Consistency Diffusion Framework",
+      "authors": "Kexin Zhang, Weichen Qin, Yue Teng, Jiale Yu, Yuanyuan Ma, Jinyu Lin, Liping Sun, Jie Zheng, Jingyi Yu",
+      "rank": "Oral",
+      "sha256": "9f17fcedce4ab9a040d026b96141372ecec8fa9af539408a27fb0161757cf979",
+      "sourcePdfSha256": "2d0eb0feec7b51b8b5f5959e7f63bb07f8f8365a4b6e62c7ed76d1181ba550e2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/64d0aac56381.png",
+      "paper": "https://proceedings.mlr.press/v306/zhang26ew.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71070",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "长短帧序列对照推理开销",
+          "analysis": "上排用输入图标、蓝色服务框和笔记本屏幕串起展示场景。下排把弯折的密集帧列与短直帧列隔在两侧，中央弧箭头和时钟、闪电图标强调计算量差别。",
+          "draw": "画两层计算开销示意图，上层横排输入、量化服务和显示终端。下层用回形缩略图队列与短排缩略图对照，在各自下方写明原图中的函数求值次数。",
+          "revise": "降低中央大弧箭头的饱和度，将弧形文字与两侧标题分开。让长帧列的首尾轮廓清楚可见，短帧间的小箭头与帧边留缝，保留两组 NFE 标注。"
+        }
+      }
+    },
+    {
+      "id": "664200b94ad6",
+      "title": "A Tensor Decomposition Perspective on Second-order RNNs",
+      "authors": "Maude Lizaire, Michael Rizvi-Martel, Marawan Gamal, Guillaume Rabusseau",
+      "rank": "Spotlight",
+      "sha256": "e12eb0f2cb9cea4ff0cb8668195f4fe2bbfb165bb0e1ca5619c8a37520e8a2cf",
+      "sourcePdfSha256": "2164ce667ff5f0e89a87f45faeb967041e72144fa0650291c45092bb3bee5c53",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/664200b94ad6.png",
+      "paper": "https://proceedings.mlr.press/v235/lizaire24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34560",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "多重闭合线描绘循环网络表达力",
+          "analysis": "蓝色外轮廓包住多类循环网络，绿色闭合线随秩的变化逐层扩张。右侧黄圈位于红圈内部，左侧紫线穿入若干绿色区域，表达包含与交叠两种关系。",
+          "draw": "以二阶循环网络为蓝色外边界，沿四条绿色等秩轮廓标注对应秩。右侧嵌套黄色和红色模型域，左下绘制与其部分相交的紫色域，标签颜色跟随曲线。",
+          "revise": "把靠近蓝色外圈的最大秩绿线改为间断描边，让重合段可同时辨色。紫色交叉处保持原有穿越次序，核对零秩与黄色边界的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "fbdc6471ee23",
+      "title": "Dynamic Sparse Training with Structured Sparsity",
+      "authors": "Mike Lasby, Anna Golubeva, Utku Evci, Mihai Nica, Yani Ioannou",
+      "rank": "Poster",
+      "sha256": "82be9ccf39ccd73e913d1de89e8c6de58e2ce11f9dd7e78e6510f98b4c80512e",
+      "sourcePdfSha256": "61a19bc7492de9575bc1eeb3f4193d09dbfdec3050cc98d6b788af65876a8af2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.02299",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/fbdc6471ee23.png",
+      "paper": "https://arxiv.org/abs/2305.02299",
+      "conference": "https://iclr.cc/virtual/2024/poster/17975",
+      "pdf": "https://arxiv.org/pdf/2305.02299#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "剪枝分叉图与输出范数方差",
+          "analysis": "左半从中间的两层网络向两侧分出剪枝方案，连边与下方矩阵用橙灰和虚线互相映射。右图以颜色区分稀疏度，以线型和圆点填充分别标出理论与实测。",
+          "draw": "让原网络居中，左引非结构化剪枝，右引固定扇入剪枝，下面各放对应权重格并展示右路压缩结果。旁图按层宽排列方差曲线，叠加三档稀疏度的实验点。",
+          "revise": "将两支黄色方向箭头与下方矩阵列中心对齐，确保虚线边对应空格且右端压缩块仍为两行两列。把右图线型与稀疏度图例分区，露出重合的空心点。"
+        }
+      }
+    }
+  ]
+}

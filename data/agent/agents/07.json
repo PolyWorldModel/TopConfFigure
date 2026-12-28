@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 7,
+  "pages": 11,
+  "next": "data/agent/agents/08.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "468d0af1b78b",
+      "title": "FlowSteer: Towards Agents Designing Agentic Workflows via Reinforced Progressive Canvas Editing",
+      "authors": "Mingda Zhang, Wenjin Liu, Tiesunlong Shen, Qika Lin, Rui Mao, Erik Cambria, Xiaoying Tang, Haoran Luo",
+      "rank": "Poster",
+      "sha256": "0c5072ebc72c1e66d057624536c140a8453a209aab7a2fc0f372f7941687dae5",
+      "sourcePdfSha256": "8388699083f2a31c594118ceb71f0aa57a7988452932285158843690b5463b8d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.01664",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/468d0af1b78b.png",
+      "paper": "https://arxiv.org/abs/2602.01664",
+      "conference": "https://neurips.cc/virtual/2026/poster/152705",
+      "pdf": "https://arxiv.org/pdf/2602.01664#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "工作流画布从空白到反馈",
+          "analysis": "三格漫画重复使用机器人和等距画布，空板、施工与成图表示状态变化。中格弧形箭头表现多轮修改，末格用红叉和绿勾区分答案与多样性的判定组合。",
+          "draw": "用三幅连续场景画智能体编辑流程图。首格摆出操作库和空画布，中格画机械臂添加节点并沿运行反馈回转，末格以两条评判路径展示强化学习信号。",
+          "revise": "简化机器人反光与画布阴影，放大中格反馈箭头和末格逻辑连接词。红叉分别贴近单项判定，绿勾靠近同时满足两项的路径，保留阶段顺序。"
+        }
+      }
+    },
+    {
+      "id": "c35621e030f0",
+      "title": "Lean4Agent: Formal Modeling and Verification for Agent Workflow and Trajectory",
+      "authors": "Ruida Wang, Jerry Huang, Pengcheng Wang, Xuanqing Liu, Luyang Kong, Tong Zhang",
+      "rank": "Poster",
+      "sha256": "610d1a19cb417649bb8c78599a336be4668e6586474065e0dc100c082ef3ebd5",
+      "sourcePdfSha256": "7e7efd572485224e603a16deb37b80ed4d49c4b7a8769929145297bf351183a3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.06523",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/c35621e030f0.png",
+      "paper": "https://arxiv.org/abs/2606.06523",
+      "conference": "https://neurips.cc/virtual/2026/poster/153964",
+      "pdf": "https://arxiv.org/pdf/2606.06523#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "consistency verification Predicate",
+      "content": {
+        "zh-CN": {
+          "heading": "工作流三层验证与双路修订",
+          "analysis": "左侧工作流文件与执行轨迹分别进入中央的蓝色静态验证区和橙色轨迹验证区。点线右侧上下对照两套修订路径，可见错误定位在流程中的位置。",
+          "draw": "按输入、验证、修订三列组织智能体工作流。中央自上而下画图结构、谓词语义和执行轨迹三层，用虚框圈住前两层。右栏上下对照形式验证辅助和单用语言模型的修订过程。",
+          "revise": "减细静态验证区外框，将第二层前置条件、步骤与后置条件排成一线，放大上下文回路的小字。让第三层可选验证结果保留虚线，勿与错误步骤实线合并。"
+        }
+      }
+    },
+    {
+      "id": "c4b24fcce780",
+      "title": "RL of Thoughts: Navigating LLM Reasoning with Inference-time Reinforcement Learning",
+      "authors": "Qianyue Hao, Sibo Li, Jian Yuan, Yong Li",
+      "rank": "Poster",
+      "sha256": "861b4d87fdc1f6af41857dc3a0f098e2911bbc3a08ece53e91b79f3f8b36097d",
+      "sourcePdfSha256": "d06c95181953e940533d7196853d37fdad8cbc1aba074062a6469b45f46017eb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.14140",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/c4b24fcce780.png",
+      "paper": "https://arxiv.org/abs/2505.14140",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010732",
+      "pdf": "https://arxiv.org/pdf/2505.14140#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Reasoning process Basic logic blocks RL agent",
+      "content": {
+        "zh-CN": {
+          "heading": "推理导航器与五种逻辑动作",
+          "analysis": "上部推理步骤向自评框送出状态，圆形导航器据此选择下一动作，点线把过程奖励送回。右列五种彩色动作在底栏逐项展开，展示不同的模型交互方式。",
+          "draw": "沿水平推理轴放取题、辩论、修订和待选步骤，上方接自评状态与导航器。用实线表示训练和推理共用路径，点线画奖励回传，下排按动作表配色展开五种提示与响应。",
+          "revise": "拉开导航器旁的奖励点线和动作空间实线，给所选蓝色分解动作与下一步之间的箭头留白。底栏分别对齐蓝色子任务链和绿色多方案分支。"
+        }
+      }
+    },
+    {
+      "id": "d332a685e8b2",
+      "title": "DelTA: An Online Document-Level Translation Agent Based on Multi-Level Memory",
+      "authors": "Yutong Wang, Jiali Zeng, Xuebo Liu, Derek F. Wong, Fandong Meng, Jie Zhou, Min Zhang",
+      "rank": "Poster",
+      "sha256": "fd0713356051eb850973f1815ad3d382b741650339972ad32d258c25b0676f33",
+      "sourcePdfSha256": "6277c6bfb2b651bda581a76b5a56e16ac425cad111e29ded5d07597acc464a41",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.08143",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/d332a685e8b2.png",
+      "paper": "https://arxiv.org/abs/2410.08143",
+      "conference": "https://iclr.cc/virtual/2025/poster/28742",
+      "pdf": "https://arxiv.org/pdf/2410.08143#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Document Translator Source",
+      "content": {
+        "zh-CN": {
+          "heading": "双文档夹持的翻译记忆金字塔",
+          "analysis": "蓝色源文档与红色译文位于两端，中央从短期、长期记忆逐层上升到双侧摘要与专名记录。各层同色箭头连接侧边模块，顶部折线呈现反馈方向。",
+          "draw": "以四层金字塔组织文档翻译记忆，摘要层左右分源文与译文，顶层集中专名。两侧用渐深短条模拟句序，将检索、摘要、翻译模块贴近相应层并接出反馈线。",
+          "revise": "把左右摘要模块中被拆开的英文单词完整换行，缩小靠近斜边的人物图标。顶部两条回线错开高度，逐一确认专名提取与文档翻译的箭头落点。"
+        }
+      }
+    },
+    {
+      "id": "dab1914ae622",
+      "title": "AgentNet: Decentralized Evolutionary Coordination for LLM-based Multi-Agent Systems",
+      "authors": "Yingxuan Yang, Huacan Chai, Shuai Shao, Yuanyi Song, Siyuan Qi, Renting Rui, Weinan Zhang",
+      "rank": "Poster",
+      "sha256": "d9b0f86d743c38ed6ad0fc30f75417d3fb9f38ed71bd2d4df5cdba48de73a28a",
+      "sourcePdfSha256": "f26099e5503b4f36eb0ba03b5e096675d5f6df489d52bf1c89d63512320c841c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.00587",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/dab1914ae622.png",
+      "paper": "https://arxiv.org/abs/2504.00587",
+      "conference": "https://neurips.cc/virtual/2025/poster/115584",
+      "pdf": "https://arxiv.org/pdf/2504.00587#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "中央调度与分布式改道对照",
+          "analysis": "左侧三个固定角色围绕红色中央控制器，叉号指出故障。右侧三节点各含执行与路由功能，绿色自环配合编号蓝箭头，展示任务改道后如何送出答案。",
+          "draw": "用竖虚线分隔两个三智能体系统。左图从控制器向下分派固定角色，右图把执行器与路由器放入每个节点，画出任务入口、受阻虚线、替代实线和答案出口。",
+          "revise": "拉开右图两条标为第四步的弧线，把红叉固定在受阻虚线上，避免误伤改道实线。缩小节点旁的存储图标，留出绿色自环及第三步箭头的空间。"
+        }
+      }
+    },
+    {
+      "id": "15983ba66806",
+      "title": "AutoData: A Multi-Agent System for Open Web Data Collection",
+      "authors": "Tianyi Ma, Yiyue Qian, Zheyuan Zhang, Zehong Wang, Xiaoye Qian, Feifan Bai, Yifan Ding, Xuwei Luo, Shinan Zhang, Keerthiram Murugesan, Chuxu Zhang, and Yanfang Ye",
+      "rank": "Poster",
+      "sha256": "a948a1e3df16f104c9cdd8d6fa5f21b695c9eab3e82ef596dd06416ccef2c7aa",
+      "sourcePdfSha256": "47deadc38e83102b01b7f45022a27a031196f2f0c2e6761488ee5dc319e68917",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.15859",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/15983ba66806.png",
+      "paper": "https://arxiv.org/abs/2505.15859",
+      "conference": "https://neurips.cc/virtual/2025/poster/115276",
+      "pdf": "https://arxiv.org/pdf/2505.15859#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双小组围绕消息超图缓存协作",
+          "analysis": "顶行串起采集指令、管理者和输出数据集。下方左侧研究组生成蓝图，右侧开发组反复测试验证，中央以有向超图、消息格式化及本地缓存说明两组共享信息的方式。",
+          "draw": "顶端由管理者分派研究与开发两步，两侧窄栏分别画规划到蓝图、工程到验收的回路。中间宽栏放智能体到消息超图的转换与检索，下排并列格式化和缓存编号。",
+          "revise": "将灰色辅助图标淡化并移开黑色反馈箭头，凸显两侧橙色蓝图交接标记。中央超图中只加深当前超边，核准被划掉的消息与保留消息的编号对应。"
+        }
+      }
+    },
+    {
+      "id": "c14390b8bce6",
+      "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+      "authors": "John Yang, Carlos E. Jimenez, Alexander Wettig, Kilian Lieret, Shunyu Yao, Karthik Narasimhan, Ofir Press",
+      "rank": "Poster",
+      "sha256": "c3bad6cbe9d31d89512d851abaaee58fb863d35637f14006d958669bb5ae8ecf",
+      "sourcePdfSha256": "d171e0693060b910ceb2cddd0fd4bc7cae302005d42d0d8059bfdbe056c3adba",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.15793",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/c14390b8bce6.png",
+      "paper": "https://arxiv.org/abs/2405.15793",
+      "conference": "https://neurips.cc/virtual/2024/poster/93753",
+      "pdf": "https://arxiv.org/pdf/2405.15793#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "命令与环境反馈的双色回路",
+          "analysis": "左侧浅色容器内含语言智能体与灰色接口区，右侧橙框列终端和文件系统。上路蓝箭头将命令送往计算机，下路橙箭头把环境反馈送回智能体。",
+          "draw": "把智能体和接口置于同一外框，计算机独立靠右。接口上方用图标列导航、查找、查看与编辑功能，沿蓝线发送命令，下方沿橙线回传适合模型读取的反馈。",
+          "revise": "将上方四类操作排成等宽两列，使图标和首字对齐。蓝线从智能体边缘引出，橙线在下沿回接，保留接口隶属范围及计算机内终端与目录的层次。"
+        }
+      }
+    },
+    {
+      "id": "688dc56d7467",
+      "title": "SR-Scientist: Scientific Equation Discovery With Agentic AI",
+      "authors": "Shijie Xia, Yuhan Sun, Pengfei Liu",
+      "rank": "Poster",
+      "sha256": "e92cea8f0cb0db3c7e5cc164da4eb4c250c6a3ea8031c9d1c4c11dc934970445",
+      "sourcePdfSha256": "b7acf9b0f94197ddc39f8ccfbb99c007f98d529b201f854a7f89ae7707fa0735",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.11661",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/688dc56d7467.png",
+      "paper": "https://arxiv.org/abs/2510.11661",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010150",
+      "pdf": "https://arxiv.org/pdf/2510.11661#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Experience Buffer Optimization Update",
+      "content": {
+        "zh-CN": {
+          "heading": "方程探索与经验池回流",
+          "analysis": "左边长箭头标出优化进程，中间交替排列科学家图标的绿色思路、灰色代码及终端反馈。右侧方程与评分成对入池，顶部长回线把优选项带回任务框。",
+          "draw": "沿纵向排出探索数据、提出方程、评估误差和继续探索的对话。左右分置终端与智能体图标，将候选方程和分数并列写入经验池，向上回取排名靠前的候选。",
+          "revise": "给第二段代码的末行增加下边距，统一灰底上的语法字色对比度。将经验池回路线与任务框对齐，区分横向更新箭头和顶部返回箭头的方向。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 15,
+  "pages": 19,
+  "next": "data/agent/inference/16.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "76bda20b3f7a",
+      "title": "RT-J: Large-Scale Pretraining of Relational Transformers for Context-Efficient Predictions",
+      "authors": "Rishabh Ranjan, Vignesh Kothapalli, Harshvardhan Agarwal, Charilaos Kanatsoulis, Roshan Upendra, Tom Palczewski, Carlos Guestrin, Jure Leskovec",
+      "rank": "Poster",
+      "sha256": "a7ce2d3b08776767c9c66fbae11db9015be6af682f2ce8e0f5084011155f3a5d",
+      "sourcePdfSha256": "7cd50c6db309de1bf0d672d5b8950e81b5abd31386f5a55b58df1fbaa5a52a25",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.17867",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/76bda20b3f7a.png",
+      "paper": "https://arxiv.org/abs/2610.17867",
+      "conference": "https://neurips.cc/virtual/2026/poster/149169",
+      "pdf": "https://arxiv.org/pdf/2610.17867#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "sampled Time target table",
+      "content": {
+        "zh-CN": {
+          "heading": "从关系表采样到掩码预测的六步图",
+          "analysis": "黑色编号引导读者从上排向右、下排向左读。绿色跟随目标表、目标行和游走路径，红色在局部检索后接管，串起掩码单元格、预测结果及损失。",
+          "draw": "用两行蛇形流程呈现关系数据库预训练。先画任务抽样、按时间筛行和带访问次数的随机游走，再向左依次画局部广度优先搜索、带问号的上下文和上下对齐的预测与真值表。",
+          "revise": "加清晰的右侧转向提示，让第三步和第四步顺接。缩淡游走图的背景边，留出访问次数列；末步将虚线逐格对准预测和真值，保证红色损失标记仅对应被遮单元。"
+        }
+      }
+    },
+    {
+      "id": "44ec427719aa",
+      "title": "Federated Continual Learning Goes Online: Uncertainty-Aware Memory Management for Vision Tasks and Beyond",
+      "authors": "Giuseppe Serra, Florian Buettner",
+      "rank": "Poster",
+      "sha256": "7ed72f46c5bed17aab5320d99bbdb66bec09371f7e49935f49dbc19d5d0d3780",
+      "sourcePdfSha256": "e2246ddc0ae3373d43690dda06ab5780ede935e1db34f0a6f0d5e779b181533f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.18925",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/44ec427719aa.png",
+      "paper": "https://arxiv.org/abs/2405.18925",
+      "conference": "https://iclr.cc/virtual/2025/poster/28896",
+      "pdf": "https://arxiv.org/pdf/2405.18925#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Memory Update Training + Replay Sampling",
+      "content": {
+        "zh-CN": {
+          "heading": "双客户端的在线回放与联邦聚合",
+          "analysis": "两家医院从画面两端接收彩色批次，与下方记忆库抽出的灰块合并训练。中央模型通过成对斜箭头交换参数，底部更新回路显示新样本如何进入各自的记忆库。",
+          "draw": "以中央聚合器为镜像轴布置两家医院、本地批次和网络。各端用加号合并新批与回放样本，在下方画采样及记忆更新路径，用成对粗箭头标出本地上传和全局回传。",
+          "revise": "把参数上下标移到对应斜箭头外侧，给上传与回传留出等宽通道。下方灰色抽样块和新增彩块分别连到训练入口、更新后的记忆条，检查左右客户端编号没有串用。"
+        }
+      }
+    },
+    {
+      "id": "9d7f5ff44948",
+      "title": "Encoder-Decoder Diffusion Language Models for Efficient Training and Inference",
+      "authors": "Marianne Arriola, Yair Schiff, Hao Phung, Aaron Gokaslan, Volodymyr Kuleshov",
+      "rank": "Poster",
+      "sha256": "ab2fb8bcba393d39e7ee782b0c5cfa43112b8a3e7e2cff98c8d45cdd564d05ee",
+      "sourcePdfSha256": "34cf83f330588cf32cfc1d2a20ce0917ea21a95d6cb7d403ad08c243909489a1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.22852",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/9d7f5ff44948.png",
+      "paper": "https://arxiv.org/abs/2510.22852",
+      "conference": "https://neurips.cc/virtual/2025/poster/119836",
+      "pdf": "https://arxiv.org/pdf/2510.22852#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "tokens encoder representations",
+      "content": {
+        "zh-CN": {
+          "heading": "大编码器与小解码器去噪回环",
+          "analysis": "浅蓝大块接收干净词元，紫色表示经蓝箭头送入浅绿小解码器。上下两排词元由黑色回路相连，黄色掩码的变化说明哪些去噪步骤可在解码器内重复。",
+          "draw": "把编码器和解码器画成大小有别的蓝绿圆角框。底部并列提示词与含掩码的输入块，顶部给出去噪后词元；右侧回箭头只绕解码器，另设勾选栏概括效率特点。",
+          "revise": "将解码器右侧竖排说明改成回路旁的两行横注，拉开勾选栏与回线。上下词元格逐列对齐，检查黄色掩码消失的位置，蓝色编码表示箭头仍只指入解码器。"
+        }
+      }
+    },
+    {
+      "id": "21c98c233d56",
+      "title": "Fiddler: CPU-GPU Orchestration for Fast Inference of Mixture-of-Experts Models",
+      "authors": "Keisuke Kamahori, Tian Tang, Yile Gu, Kan Zhu, Baris Kasikci",
+      "rank": "Poster",
+      "sha256": "b7ed376f79822d3ee61e9dd7c807f0541aedeeeb4f211c7c556062675456891a",
+      "sourcePdfSha256": "40c1502e197c29470a92566716fea8642b0eed38139da24e2c4ecfbdd32674c9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.07033",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/21c98c233d56.png",
+      "paper": "https://arxiv.org/abs/2402.07033",
+      "conference": "https://iclr.cc/virtual/2025/poster/29900",
+      "pdf": "https://arxiv.org/pdf/2402.07033#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "专家权重驻留与双处理器调度",
+          "analysis": "左图用橙绿底区分权重存放位置，路由器下方粗细不同的箭头呼应各专家输入量。右图改用两条浅黄横带列出实际执行分配，末位专家展示了存放与执行位置的差别。",
+          "draw": "画一个混合专家推理调度示例，左侧分支框按权重所在设备着色，在路由器右上补各专家输入量小柱图。用空心大箭头引出处理器和显卡两行执行清单。",
+          "revise": "把小柱图的专家顺序与下方路由分支对齐，图例明确橙绿仅指权重存放。右侧执行卡保持白底，特别保留末位专家左边为绿色、右边列在显卡行的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "689fa3060a6b",
+      "title": "Training Large Reasoning Models Efficiently via Progressive Thought Encoding",
+      "authors": "Zeliang Zhang, Xiaodong Liu, Hao Cheng, Hao Sun, Chenliang Xu, and Jianfeng Gao",
+      "rank": "Poster",
+      "sha256": "0d57364766cb4e3367bc2ed1fd464b45788003a0ca8af4d969bb9621f259af21",
+      "sourcePdfSha256": "d9989f668cf5a9927323952c30a444d51f36a197fad10a1f420870403caa799a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.16839",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/689fa3060a6b.png",
+      "paper": "https://arxiv.org/abs/2602.16839",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007286",
+      "pdf": "https://arxiv.org/pdf/2602.16839#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "逐轮移出词元与参数更新",
+          "analysis": "同一问题分成四条横向采样轨迹，红框竖列装移出的浅蓝词元，蓝括号内是保留的橙色窗口。上方红色回折线通向后续模型，展示生成期间的参数更新。",
+          "draw": "以四行并行序列呈现两次缓存更新。每次把移出词元单列，用蓝括号包住四格缓存，黑箭头向右传递采样结果，红箭头从移出列上方连到模型，末尾接各行答案。",
+          "revise": "把两轮模型图标和缓存格严格按行居中，红色更新线与顶部说明留出间距。放大表示结束的斜杠，逐行核对它在移出列和窗口里的位置，避免与数字一混淆。"
+        }
+      }
+    },
+    {
+      "id": "5b80366c05e0",
+      "title": "Unsupervised Zero-Shot Reinforcement Learning via Functional Reward Encodings",
+      "authors": "Kevin Frans, Seohong Park, Pieter Abbeel, Sergey Levine",
+      "rank": "Spotlight",
+      "sha256": "8fa762b3796205172af8a011150b49057c3e54aa0cc8271341f1d6cfa114aee7",
+      "sourcePdfSha256": "ca11aace80f8fd333812174fec399785918a8c5d8a68482f4217de5d2bcbc38e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/5b80366c05e0.png",
+      "paper": "https://proceedings.mlr.press/v235/frans24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33701",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "跨训练与评估的共享奖励编码器",
+          "analysis": "一条横虚线隔开训练和评估，中央米黄色编码器贯穿两层。上方三类随机奖励映射到多个紫色潜变量，下面新任务只引出一个编码，右侧括号分别说明通用策略训练和零样本执行。",
+          "draw": "以通高的奖励编码器为中心，左上用迷宫小图演示目标到达、随机网络与线性函数，左下放新方向任务。右侧把训练期多个潜变量与评估期单个变量分组括起。",
+          "revise": "拉开左侧三枚训练圆图，整理交叉进入编码器的细线。让训练与评估分界线在黄色模块边缘断开，右下只保留新任务对应的一个紫色方块，避免与训练括号重叠。"
+        }
+      }
+    },
+    {
+      "id": "d03a1db939cd",
+      "title": "Sample Efficient Generative Molecular Optimization with Joint Self-Improvement",
+      "authors": "Serra Korkmaz and Adam Izdebski and Jonathan Pirnay and Rasmus Møller-Larsen and Michal Kmicikiewicz and Pankhil Gawade and Dominik G. Grimm and Ewa Szczurek",
+      "rank": "Poster",
+      "sha256": "0f15400926c0a32da44c1eb57cc5fe6fc7724b3acf0426a4e07d9a6b49d77ec9",
+      "sourcePdfSha256": "7ddfcefa53b857cf7bf9a1647d515a11e03aebfb0ba9a44dbe44ddeee87f9946",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.10984",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/d03a1db939cd.png",
+      "paper": "https://arxiv.org/abs/2602.10984",
+      "conference": "https://neurips.cc/virtual/2026/poster/148401",
+      "pdf": "https://arxiv.org/pdf/2602.10984#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Offline Dataset Head",
+      "content": {
+        "zh-CN": {
+          "heading": "双预测头与推理期候选树变色",
+          "analysis": "左侧圆柱内的结构图与绿色分数点成对出现，中间共享网络分出蓝绿两头。虚线框中的两棵同构树以蓝边深浅和绿色节点边圈表示两类信号，右端展示输出样本。",
+          "draw": "横向画离线样本库、共享网络与双输出头、候选树对照和结果四段。保持两棵树节点位置相同，用蓝色连线表达下一词元概率，用绿色末端描边表达预测分数，下方各配渐变图例。",
+          "revise": "加深两棵树最浅的末端描边，拉开紫色节点填充与绿色分数圈的明度。让蓝绿图例对准各自输出头的颜色，保留左右树相同的拓扑及深色路径的变化。"
+        }
+      }
+    },
+    {
+      "id": "4ed06fe60ec7",
+      "title": "FedMGP: Personalized Federated Learning with Multi-Group Text-Visual Prompts",
+      "authors": "Weihao Bo, Yanpeng Sun, Yu Wang, Xinyu Zhang, Zechao Li",
+      "rank": "Poster",
+      "sha256": "cece6e5309524b5eff0595d661b624f180cb17756d3270b0ea10388de78845ad",
+      "sourcePdfSha256": "6a783f74d0d4aacfbb4721d2915f9daa16a1e69b1fd32781af417ee28727c4d9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.00480",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/4ed06fe60ec7.png",
+      "paper": "https://arxiv.org/abs/2511.00480",
+      "conference": "https://neurips.cc/virtual/2025/poster/119165",
+      "pdf": "https://arxiv.org/pdf/2511.00480#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "多组图文提示的联邦聚合",
+          "analysis": "从左侧多客户端结构中放大第二个客户端，图文提示分上下两路进入冻结编码器。右侧以分布曲线和抽样符号承接本轮提示，虚箭头回指上一轮聚合值。",
+          "draw": "用总览、单客户端细节、跨轮聚合三栏解释联邦图文学习。浅橙与浅紫区分两类提示，雪花标冻结编码器，乘积节点接双路输出，右边分层绘出采样和回传。",
+          "revise": "加宽客户端放大箭头所在的栏间距，统一各提示小格的下标字号。把轮次贴近实虚连线，检查抽样后的文本与视觉提示各自回到同模态的分布图。"
+        }
+      }
+    }
+  ]
+}

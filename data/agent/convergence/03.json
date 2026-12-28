@@ -1,0 +1,264 @@
+{
+  "purpose": "convergence",
+  "page": 3,
+  "pages": 14,
+  "next": "data/agent/convergence/04.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "a68592266201",
+      "title": "Adaptive Non-Uniform Timestep Sampling for Accelerating Diffusion Model Training",
+      "authors": "Myunsoo Kim, Donghyeon Ki, Seong-Woong Shim, Byung-Jun Lee",
+      "rank": "Poster",
+      "sha256": "00caa3fd54d06a7c3c3960ca338c814ca52d505f0c64af08eeada0516af29ba3",
+      "sourcePdfSha256": "c545448301a9dc594c45df608c3bf8a79a4922824d00c0e8d8fd478f98db945e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.09998",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/a68592266201.png",
+      "paper": "https://arxiv.org/abs/2411.09998",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/34841",
+      "pdf": "https://arxiv.org/pdf/2411.09998#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Wall Clock Time (D) Baseline (DDPM) Min-SNR",
+      "content": {
+        "zh-CN": {
+          "heading": "基准收敛时刻前后的六条曲线",
+          "analysis": "横轴按基准收敛所需时间归一化，灰色竖虚线定位一个基准周期。粗红圆点线从多条细线间穿过，读者可在竖线两侧比较生成质量指标。",
+          "draw": "用相对实际耗时作横轴、生成图像的分布距离作纵轴。以粗红圆点线突出目标采样法，细星标线代表基准，其余方法各配点形，在一个基准周期处加竖向参考。",
+          "revise": "将图例略向上收紧，避开橙色平台段。为后程重合的青色、紫色曲线选空心与实心符号，保留原始时间位置，并明确上界截取的显示区间。"
+        }
+      }
+    },
+    {
+      "id": "83180154ee1b",
+      "title": "Behavior Cloning is Not All You Need: The Optimality of On-Policy Distillation for Noisy Expert Feedback",
+      "authors": "Ved Sriraman, Peihan Liu, Daniel Hsu, Adam Block",
+      "rank": "Spotlight",
+      "sha256": "03dcd9f9076433477c419d659d389bda67df3c84dfcf3c6daf0dc4906c60c640",
+      "sourcePdfSha256": "454c7f4c00cafe5066fae6445b64b3e5ca3a66178868e1f86c56f638a6f9a305",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.30923",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/83180154ee1b.png",
+      "paper": "https://arxiv.org/abs/2606.30923",
+      "conference": "https://neurips.cc/virtual/2026/poster/150673",
+      "pdf": "https://arxiv.org/pdf/2606.30923#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Offline BC OPD-F OPD-R",
+      "content": {
+        "zh-CN": {
+          "heading": "模加法与数学推理在两档噪声下的准确率",
+          "analysis": "竖线隔开模加法与 GSM-8K，每组左低噪声、右高噪声。高噪声下，蓝色 NAIL 曲线在模加法图陡升至顶，在数学推理图先降后升，黑色点线和红色虚线则贴近底部。",
+          "draw": "以专家轨迹数为横轴画两组准确率图，左组通过扰动概率、右组通过温度标明噪声条件。组内共用纵轴，以同色深浅区分正反方向，底部合并五项图例。",
+          "revise": "给零值附近的多条虚线留出轴下空间，减淡蓝线陡升段重叠的阴影。保持两组准确率刻度独立，保留模加法图中间平台与跳变，避免平滑掉原始折点。"
+        }
+      }
+    },
+    {
+      "id": "1b705b3d90ec",
+      "title": "Focus and Dilution: The Multi-stage Learning Process of Attention",
+      "authors": "Zheng-An Chen, Pengxiao Lin, Zhi-Qin John Xu, Tao Luo",
+      "rank": "Oral",
+      "sha256": "b24730c593792597b4d27f3e5981c27fba359d4c90beefbe8765e77e3b2a686a",
+      "sourcePdfSha256": "9b71fb901c0cbbf52dc38b7ca109e02868d343c1908d2f0e6031a98205a5f784",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/1b705b3d90ec.png",
+      "paper": "https://proceedings.mlr.press/v306/chen26by.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71193",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三组序列损失与注意力四阶段",
+          "analysis": "左列列出马尔可夫数据生成式、按末位区分的三组序列及模型公式。右侧三条深浅蓝损失曲线配两条灰基线，曲线上彩色空心圈对应周围的四阶段解释。",
+          "draw": "用左窄右宽的框架组织训练图。左上画末位带下划线的三路序列，左下排注意力公式。右侧居中绘制三组损失，将四段机制说明分置两边，用同色圆圈落在相关训练位置。",
+          "revise": "加深最浅色损失曲线并留出顶部图例带，避免图例遮住早期变化。拉开底部灰虚线与刻度短线，核实后两阶段的同色圈分别保持在原曲线和对应训练步上。"
+        }
+      }
+    },
+    {
+      "id": "5d57001d0e11",
+      "title": "DiGIT: Multi-Dilated Gated Encoder and Central-Adjacent Region Integrated Decoder for Temporal Action Detection Transformer",
+      "authors": "Ho-Joong Kim, Yearang Lee, Jung-Ho Hong, Seong-Whan Lee",
+      "rank": "Poster",
+      "sha256": "7a965c0f35eb00e64cb960e40799a7748084744899fbe7b0e748cca4b4f99708",
+      "sourcePdfSha256": "d9063eca072191884db42cf1e4bbc44f20626ffdb3423162f4b9b831ae2cdbf2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.05711",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/5d57001d0e11.png",
+      "paper": "https://arxiv.org/abs/2505.05711",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/32743",
+      "pdf": "https://arxiv.org/pdf/2505.05711#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "square",
+      "featured": false,
+      "keywords": "TE-TAD TadTR Epoch",
+      "content": {
+        "zh-CN": {
+          "heading": "双色虚实线对照检测精度收敛",
+          "analysis": "横轴为训练轮次，纵轴为平均精度。红蓝两组各有深色实线与浅色虚线，圆点标记评测轮次，灰色水平线方便比较各线何时越过既有基准。",
+          "draw": "对两种时序检测器分别选红、蓝色系，基础模型用浅色虚线，加入方法后改深色实线。按实际轮次放圆点，水平虚线左端注明先前最佳精度。",
+          "revise": "把基准文字移离红色上升段，灰虚线置于圆点后方，确保右端粉线擦过基准的位置可辨。保留各曲线在纵轴下界处不同的入图位置。"
+        }
+      }
+    },
+    {
+      "id": "61d67eebaf54",
+      "title": "Pre-training under infinite compute",
+      "authors": "Konwoo Kim and Suhas Kotha and Percy Liang and Tatsunori Hashimoto",
+      "rank": "Oral",
+      "sha256": "88a0ab569e63e1b89db27d162572ac1da8cc6d27fcc788751e4dbf1fbe99bc36",
+      "sourcePdfSha256": "25802861d3962f237a3561b31b6671f7732f21f5b34cad6c956c45eef39c9ee7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.14786",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/61d67eebaf54.png",
+      "paper": "https://arxiv.org/abs/2509.14786",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008473",
+      "pdf": "https://arxiv.org/pdf/2509.14786#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "参数缩放曲线与效率渐近线",
+          "analysis": "红实线连接标准训练的观测点，紫青虚线给出正则化与集成的拟合走势。横向点线延至右轴，以同色倍数把验证损失与数据效率对应起来。",
+          "draw": "以总参数量和验证损失作图，实心圆记录各配方的实测值，虚线延伸拟合趋势。右轴对齐各条水平参考线，联合缩放的极限单独用金色点线。",
+          "revise": "把带公式的图例移至右上空白，露出左下被遮的极限线。分开拟合虚线和水平点线的节距，核对紫青公式分别使用参数量与集成规模。"
+        }
+      }
+    },
+    {
+      "id": "17a598517aac",
+      "title": "Model Immunization from a Condition Number Perspective",
+      "authors": "Amber Yijia Zheng, Site Bai, Brian Bullins, Raymond A. Yeh",
+      "rank": "Oral",
+      "sha256": "ce4c262b2def664de71b9996bdd9c8a75cd795c6047e75429916d722688468be",
+      "sourcePdfSha256": "a1a12710dbd7b4eb2f6a30b22d30260f2295ceac43ed03e994e6baf41261f060",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/17a598517aac.png",
+      "paper": "https://proceedings.mlr.press/v267/zheng25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43720",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Epochs Identity Ours",
+      "content": {
+        "zh-CN": {
+          "heading": "两组数据上的范数比衰减曲线",
+          "analysis": "两栏采用相同轮次和范数比刻度，对照五种方法。蓝实线在左图很快贴近底轴，在右图却与绿点线相邻，颜色与线型让跨栏追踪更容易。",
+          "draw": "给两组数据各画一幅范数比随轮次变化的折线图，以相同色序和线型贯穿两图。保留起点附近陡降与后期缓降的形态，标题标明数据下标。",
+          "revise": "把右上角遮挡曲线尾部的两份图例合并至图外。给左图早期轮次增设局部放大窗，分辨贴底的粉蓝曲线，主图仍与右图同尺度。"
+        }
+      }
+    },
+    {
+      "id": "5f53b7819541",
+      "title": "Scaling and evaluating sparse autoencoders",
+      "authors": "Leo Gao, Tom Dupré la Tour, Henk Tillman, Gabriel Goh, Rajan Troll, Alec Radford, Ilya Sutskever, Jan Leike, Jeffrey Wu",
+      "rank": "Oral",
+      "sha256": "f9f0896fa7cf245f10891a972b6fb00185e45d8a9274108e42bf42b44f676cb2",
+      "sourcePdfSha256": "af4f4901be724a4f1874b1dda311ecaea3c38dba3586bc61aec4b207b08a3352",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.04093",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/5f53b7819541.png",
+      "paper": "https://arxiv.org/abs/2406.04093",
+      "conference": "https://iclr.cc/virtual/2025/oral/31752",
+      "pdf": "https://arxiv.org/pdf/2406.04093#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Number of Latents",
+      "content": {
+        "zh-CN": {
+          "heading": "稀疏自编码器双尺度损失拟合",
+          "analysis": "左图按潜变量总数着色，黑虚线贴着不同计算预算下的损失下沿。右图改用激活数着色，五组圆点与各自拟合线显示规模和稀疏度的联合关系。",
+          "draw": "并列两张归一化均方误差图。左侧横轴为预训练计算量占比，保留各段训练轨迹和下沿拟合式。右侧横轴改为潜变量总数，每档激活数叠绘采样点与虚线。",
+          "revise": "把左上公式框移出短轨迹密集区，拉开中间色条标题和右图纵题。右侧圆点改半透明描边以露出黑色拟合线，两根色条分别保留原有刻度映射。"
+        }
+      }
+    },
+    {
+      "id": "77f5bf9ebbe4",
+      "title": "From Prototypes to General Distributions: An Efficient Curriculum for Masked Image Modeling",
+      "authors": "Jinhong Lin, Cheng-En Wu, Huanran Li, Jifan Zhang, Yu Hen Hu, Pedro Morgado",
+      "rank": "Poster",
+      "sha256": "c68ec40d68be2489a9303cc098875cdf660e5ca50fbc5df1a26f20c69cf4895d",
+      "sourcePdfSha256": "70790cb05707ebd0cca7259255f5956935cfe645fcc61cd6346643e46ff4b2c9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.10685",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/77f5bf9ebbe4.png",
+      "paper": "https://arxiv.org/abs/2411.10685",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33302",
+      "pdf": "https://arxiv.org/pdf/2411.10685#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Epoch",
+      "content": {
+        "zh-CN": {
+          "heading": "课程训练的近邻与线性探测曲线",
+          "analysis": "左右两幅用同一轮数刻度对照近邻和线性探测准确率。红色原型课程线只到第三个观测点，浅紫色无课程线继续延伸，顶部图例供两栏共用。",
+          "draw": "以训练轮数作连续横轴，给近邻和线性探测准确率各设纵轴。分别按记录绘红紫圆点折线，让相同轮数的点纵向对齐，并以共享图例说明课程条件。",
+          "revise": "增加最左两个轮数刻度之间的文字间距，稍加深浅紫线以保留左图中段的平台。两栏红线都在已有末点收笔，横坐标间距按真实轮数差保留。"
+        }
+      }
+    }
+  ]
+}

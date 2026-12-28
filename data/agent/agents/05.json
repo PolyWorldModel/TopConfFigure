@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 5,
+  "pages": 11,
+  "next": "data/agent/agents/06.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "b2a40d09402b",
+      "title": "AutoScientists: Self-Organizing Agent Teams for Long-Running Scientific Experimentation",
+      "authors": "Shanghua Gao, Ada Fang, Marinka Zitnik",
+      "rank": "Poster",
+      "sha256": "b9c9be65d5b6468738d67520b2f119c6c12d8fb5cc74842c2e00405545572a67",
+      "sourcePdfSha256": "a7acbb210898b7e85fdd6365066f06e2e08ce6aef8385bd8e3b0d7b54bbcc1a7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.28655",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/b2a40d09402b.png",
+      "paper": "https://arxiv.org/abs/2605.28655",
+      "conference": "https://neurips.cc/virtual/2026/poster/151734",
+      "pdf": "https://arxiv.org/pdf/2605.28655#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "SELF-ORGANIZING TEAMS PARALLEL",
+      "content": {
+        "zh-CN": {
+          "heading": "停滞期触发团队重组循环",
+          "analysis": "彩色圆点从自由讨论区进入三支双人队，停滞后重新分成两支三人队。下方共享状态栏连接各阶段，最底部用灰色试验点、彩色纪录点和阴影区对应实验进展。",
+          "draw": "左右窄栏列输入与产出，中间交替排讨论和并行实验框。让六枚不同颜色的智能体圆点先两两组队，再于停滞期重新分组。下接共享记录栏及最佳表现阶梯，灰带标出停滞期。",
+          "revise": "将重组回箭头与共享状态的浅色连线分层错开，加深状态栏小字。核查重组前后每个颜色各出现一次，并让底部停滞阴影的引线准确指向重组触发处。"
+        }
+      }
+    },
+    {
+      "id": "6e9244f6d051",
+      "title": "Goal-Aware Identification and Rectification of Misinformation in Multi-Agent Systems",
+      "authors": "Zherui Li, Yan Mi, Zhenhong Zhou, Houcheng Jiang, Guibin Zhang, Kun Wang, Junfeng Fang",
+      "rank": "Poster",
+      "sha256": "2cfb8b02d03625fd794bb72cd3d01189c5ccd6f4b1c6438fe55c64de9899f2ed",
+      "sourcePdfSha256": "391fb3c3bcdb1c254fc7bc47fb1430d307fad21ce9cd72af8856860d56459665",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.00509",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/6e9244f6d051.png",
+      "paper": "https://arxiv.org/abs/2506.00509",
+      "conference": "https://iclr.cc/virtual/2026/poster/10011369",
+      "pdf": "https://arxiv.org/pdf/2506.00509#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "information Injection Misinformation",
+      "content": {
+        "zh-CN": {
+          "heading": "误导信息分类与防御回路",
+          "analysis": "左上双色条按语义危害与误导性区分信息类型，左下粉色连边展示错误传播。右侧淡黄区通过放大镜、盾牌和绿色箭头，串起定位异常与恢复任务的过程。",
+          "draw": "用斜切分区展示多智能体信息防御，左侧先列两类内容属性，再画受影响的节点网络。右下用放大镜圈出需检查的链接，右上在对应拓扑叠加蓝盾与绿色连边，用弧箭头表示反复检查。",
+          "revise": "将左下重复提示气泡移到节点圈外，缩小中央表情图标，避免遮挡连接。右栏拉开盾牌与箭头尖端的距离，核对两次网络快照中红色节点的相对位置。"
+        }
+      }
+    },
+    {
+      "id": "831799bc983d",
+      "title": "G-Designer: Architecting Multi-agent Communication Topologies via Graph Neural Networks",
+      "authors": "Guibin Zhang, Yanwei Yue, Xiangguo Sun, Guancheng Wan, Miao Yu, Junfeng Fang, Kun Wang, Tianlong Chen, Dawei Cheng",
+      "rank": "Spotlight",
+      "sha256": "897891b4216e259b849e4fc00e814811482e45917ff25c84237b0ebe25f5bc18",
+      "sourcePdfSha256": "2221b723defe0a0b9338379dc84f9dd05f29f169559992a6b562d368565e8c06",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/831799bc983d.png",
+      "paper": "https://proceedings.mlr.press/v267/zhang25cu.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45567",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Chain Star Tree",
+      "content": {
+        "zh-CN": {
+          "heading": "八种通信拓扑分区图谱",
+          "analysis": "淡色背景按链、树、图与动态通信划区，圆框内的像素角色表示不同智能体。右栏重复角色展示分轮交互，环绕群体的空心箭头强调迭代过程。",
+          "draw": "用相同的像素角色圆章绘制八种通信拓扑，上排放链、星和树，下排并列完全图、分层图与随机图。右侧独立竖栏以重复节点列和环形箭头分别表达两种动态结构。",
+          "revise": "拉开完全图中心交叉的虚线，避开角色外圈的箭头尖端。右栏分轮节点按角色顺序逐列对齐，给迭代弧旁的文字留白，避免把外环当成通信边。"
+        }
+      }
+    },
+    {
+      "id": "65fa46f41386",
+      "title": "Coevolving with the Other You: Fine-Tuning LLM with Sequential Cooperative Multi-Agent Reinforcement Learning",
+      "authors": "Hao Ma, Tianyi Hu, Zhiqiang Pu, Boyin Liu, Xiaolin Ai, Yanyan Liang, Min Chen",
+      "rank": "Poster",
+      "sha256": "affae6cba6af4455c19bb6eddb495660877dac9420bdb98ee76979b16dd52869",
+      "sourcePdfSha256": "5648d292d904c976e5e142a10ee2c5a6fc2df5d1877d6e992ed82a147b1a183e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.06101",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/65fa46f41386.png",
+      "paper": "https://arxiv.org/abs/2410.06101",
+      "conference": "https://neurips.cc/virtual/2024/poster/95347",
+      "pdf": "https://arxiv.org/pdf/2410.06101#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Training Pioneer Observer",
+      "content": {
+        "zh-CN": {
+          "heading": "单体微调与双角色协作",
+          "analysis": "蓝色窄栏展示单个模型的奖励回路，绿色宽栏将两名智能体置于奖励模型两侧。粉色双向弧代表角色互换，蓝色底线传递先行者的回答。",
+          "draw": "用同一任务纸张和奖励图标并列画传统强化微调与协作微调。将先行者和观察者分置两边，向两者标注相同的合并奖励，再分别画出角色交换和回答传递。",
+          "revise": "把粉色交换弧下移到任务分叉线内侧，避开灰色纵线上的文字。蓝色知识传递线从第一份回答底边引出，只在观察者端落箭头，防止看成双向通信。"
+        }
+      }
+    },
+    {
+      "id": "24fe7a683ddb",
+      "title": "Graph Diffusion for Robust Multi-Agent Coordination",
+      "authors": "Xianghua Zeng, Hang Su, Zhengyi Wang, Zhiyuan Lin",
+      "rank": "Spotlight",
+      "sha256": "70cd075bab75bc14ab78af456fe0990cddc88fa868627c35832c7d3f432eeeab",
+      "sourcePdfSha256": "ee2884befa4b085440ee6c21d2fb7eaa90ba40d2047067f557ea952d6e30a314",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/24fe7a683ddb.png",
+      "paper": "https://proceedings.mlr.press/v267/zeng25f.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45189",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "speed attribute controlled vehicle adversary vehicle",
+      "content": {
+        "zh-CN": {
+          "heading": "四车协作的速度与连边变化",
+          "analysis": "两排从相同四车围捕场景出发，橙色深浅表示速度。中列上排只有节点属性，下排另画协作边，右侧的四边形和三角形展示队形变化。",
+          "draw": "复制同一红色目标与四辆协作车作两排起点，中间把车辆映射为四个深浅不同的橙色圆点。普通扩散只展示属性变化，图扩散同时显示边的增减，右列还原对应队形。",
+          "revise": "把车身航向与轨迹箭头分开，保持各位置车辆和中列圆点同色。下排右侧单独留出白色车辆的位置，核对三角协作边仅连接其余三个参与节点。"
+        }
+      }
+    },
+    {
+      "id": "c844379018aa",
+      "title": "Helmsman: Autonomous Synthesis of Federated Learning Systems via Collaborative LLM Agents",
+      "authors": "Haoyuan Li, Mathias Funk, Aaqib Saeed",
+      "rank": "Poster",
+      "sha256": "587dd5d7453eff8e4269b6ef5e886ea8ba3b26cb5f31c3af508b772e4fac6062",
+      "sourcePdfSha256": "82614197536213be6358b209c691418ad07ff885da4ab792690f7ea238a33e9d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.14512",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/c844379018aa.png",
+      "paper": "https://arxiv.org/abs/2510.14512",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009105",
+      "pdf": "https://arxiv.org/pdf/2510.14512#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "User Code Simulation",
+      "content": {
+        "zh-CN": {
+          "heading": "联邦学习开发的三组协作回路",
+          "analysis": "蓝栏让用户、规划与反思角色形成反馈，绿栏由监督者分派四色模块并放大服务器小组，红栏展示仿真、报错、调试与再评估的循环。",
+          "draw": "将联邦学习开发拆成蓝绿红三栏，用获批计划和代码库连接阶段。中栏保留任务、策略、客户端、服务器四色小组，抽出服务器的编写测试细节，右栏画日志回流。",
+          "revise": "为首栏需求气泡按整词换行，避免切断英文。缩细服务器小组到放大窗的两条粉线，将末栏成功出口与错误提取回路分开，保持修复和日志箭头方向相反。"
+        }
+      }
+    },
+    {
+      "id": "7ec9970c49fc",
+      "title": "HeuriGym: An Agentic Benchmark for LLM-Crafted Heuristics in Combinatorial Optimization",
+      "authors": "Hongzheng Chen, Yingheng Wang, Yaohui Cai, Hins Hu, Jiajie Li, Shirley Huang, Chenhui Deng, Rongjian Liang, Shufeng Kong, Haoxing Ren, Samitha Samaranayake, Carla P. Gomes, Zhiru Zhang",
+      "rank": "Poster",
+      "sha256": "d5d626b328db2165238a78efb2d9a468dd76c8080249c8ca67182a737d60d415",
+      "sourcePdfSha256": "47957d54c53f7f0ea74884e42ba55abf4e89173c02e2aaf988b36263be907656",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.07972",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/7ec9970c49fc.png",
+      "paper": "https://arxiv.org/abs/2506.07972",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010384",
+      "pdf": "https://arxiv.org/pdf/2506.07972#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Problem Description Heuristic Solution File",
+      "content": {
+        "zh-CN": {
+          "heading": "启发式程序的执行验证反馈",
+          "analysis": "左侧问题卡列背景、形式化目标和输入输出，中间模型生成程序。右侧依次执行、产生解文件、验证及评估，三路红线把错误、约束结果和成本送回模型。",
+          "draw": "以调度问题说明卡连接语言模型和启发式代码框。代码下方纵排执行器、解文件、验证器及评估器，右侧数据源分线供给，左侧汇总三类反馈，虚线另引最终结果。",
+          "revise": "加深左栏等宽正文并让目标式单独居中。把返回模型的红色竖线与三条反馈标签分开，右上最终评估虚线避开数据分支，保留解文件在验证之前的位置。"
+        }
+      }
+    },
+    {
+      "id": "dc8be456e726",
+      "title": "Federated Behavioural Planes: Explaining the Evolution of Client Behaviour in Federated Learning",
+      "authors": "Dario Fenoglio, Gabriele Dominici, Pietro Barbiero, Alberto Tonda, Martin Gjoreski, Marc Langheinrich",
+      "rank": "Poster",
+      "sha256": "8f8beb769a7b5e6dd84d142861765b5ee049ae5382543d9baddb867ff96457ed",
+      "sourcePdfSha256": "566d0e80260f9bebf90c7c82c03d7e7505e9c4d436d06e015a62c8489b963c67",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.15632",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/dc8be456e726.png",
+      "paper": "https://arxiv.org/abs/2405.15632",
+      "conference": "https://neurips.cc/virtual/2024/poster/96602",
+      "pdf": "https://arxiv.org/pdf/2405.15632#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Client 1 Client 2 Attacker",
+      "content": {
+        "zh-CN": {
+          "heading": "联邦客户端在双行为平面上的轨迹",
+          "analysis": "左侧彩色客户端接入服务器，中央上下两张倾斜平面分别追踪反事实和误差行为。黑点、星标及橙圈标示起点、终点和聚类，右边用不同点形比较准确率。",
+          "draw": "为客户端分配固定颜色并连向中心服务器。将同一客户端轨迹画在两个投影平面中，星标之间用同色点线关联。右侧另列两种条件下各聚合方法的准确率。",
+          "revise": "放大两个平面左侧相邻的紫色星标和聚类圈，确保跨平面点线接回同色终点。右边为重叠的方法点做轻微水平错位，保留误差棒与红色基准带高度。"
+        }
+      }
+    }
+  ]
+}

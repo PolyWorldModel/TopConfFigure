@@ -1,0 +1,264 @@
+{
+  "purpose": "metrics",
+  "page": 5,
+  "pages": 15,
+  "next": "data/agent/metrics/06.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "de74b72cd765",
+      "title": "Monitoring Monitorability",
+      "authors": "Melody Y. Guan, Miles Wang, Micah Carroll, Zehao Dou, Annie Y. Wei, Marcus Williams, Benjamin Arnav, Joost Huizinga, Ian D Kivlichan, Amelia Glaese, Jakub Pachocki, Bowen Baker",
+      "rank": "Oral",
+      "sha256": "b54ad42109ca5e76e7cbfc97632fa6ad29ccc04f6179ffb7125a24ee08bbb32c",
+      "sourcePdfSha256": "66752bfc1a123fa189578cf0f288aa4571844a8dc765a86575afbc8cb2cd72d6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/de74b72cd765.png",
+      "paper": "https://proceedings.mlr.press/v306/guan26h.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71064",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "可监测性的双折线与跨模型柱图",
+          "analysis": "左窗按思维链长度比较模型，中窗按输出长度比较监测可见范围并画随机基线，右窗给出限定评测子集的模型柱图。三个面板均以误差线呈现估计的不确定性。",
+          "draw": "用两张带误差棒的折线图和一张分模型柱图展示可监测性。前两图各自标清词元类型和图例，中图另加随机参照，柱图标题中保留推理强度及评测子集限定。",
+          "revise": "把两张折线图的图例紧靠所属面板，避免同色在不同面板中被当作同一类别。给右栏长模型名增加底部留白，逐项核对误差棒端点与各图纵轴起点。"
+        }
+      }
+    },
+    {
+      "id": "2e7afac0adfd",
+      "title": "Mitigating Object Hallucinations in Large Vision-Language Models with Assembly of Global and Local Attention",
+      "authors": "Wenbin An, Feng Tian, Sicong Leng, Jiahao Nie, Haonan Lin, QianYing Wang, Ping Chen, Xiaoqin Zhang, Shijian Lu",
+      "rank": "Poster",
+      "sha256": "889218173a9949c147ed825fead619c787abd316a37e7dc1c1f8dd4153637a5a",
+      "sourcePdfSha256": "3d2a1cdfb9da7ad2e9315bb3747129c5dcdf88b47d7e02299b4c4f91a2bc3cb2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.12718",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/2e7afac0adfd.png",
+      "paper": "https://arxiv.org/abs/2406.12718",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33641",
+      "pdf": "https://arxiv.org/pdf/2406.12718#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Random Popular Adversarial",
+      "content": {
+        "zh-CN": {
+          "heading": "三种采样设置下的成对纹理柱",
+          "analysis": "三组柱从左到右对应随机、热门和对抗采样。橙蓝区分两种模型，各色内部又用斜纹柱和实色柱并排展示原模型与加入 AGLA 后的 F1。",
+          "draw": "按采样设置分三组，每组先放橙色模型对，再放蓝色模型对，原配置填斜纹，新增模块后用实色。共享 F1 纵轴和细横网格，图例按柱序排列。",
+          "revise": "把右上图例移出绘图区，降低斜线密度以免小尺寸出现摩尔纹。稍增同组橙蓝之间的空隙，明确标出纵轴从 70 起，保持每对柱顶的原始差值。"
+        }
+      }
+    },
+    {
+      "id": "ffffecc05d2a",
+      "title": "Multimodal Nested Learning for Decoupled and Coordinated Optimization",
+      "authors": "Yanglin Feng, Yang Qin, Dezhong Peng, Rui Wang, Xiaomin Song, Peng Hu",
+      "rank": "Oral",
+      "sha256": "b9db821e14621e2f847d8c86271abfd8be6fcb90e5724165be09ba3ffc3269ce",
+      "sourcePdfSha256": "8b15d85d276fe3ec52e387d677b36453a77ca45a32cfbba23506cc4b3155ab1f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/ffffecc05d2a.png",
+      "paper": "https://proceedings.mlr.press/v306/feng26m.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71041",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Concat MoNet InfoReg",
+      "content": {
+        "zh-CN": {
+          "heading": "单模态贡献柱线与跨数据集雷达",
+          "analysis": "左图每种方法下空心柱表示音视频贡献，方点线叠加单模态准确率，数值颜色标明读法。右侧八轴雷达以多边形轮廓对照同批方法的多模态表现。",
+          "draw": "左栏按方法排列音频、视频双柱，将对应准确率折线的方点对准各自柱心。右栏用八个数据集作雷达轴，为每种方法叠一层浅色多边形，在目标方法外圈标注分数。",
+          "revise": "为左侧低位紫点和红色数值留出基线间隙，右图压低各填充层的不透明度。将靠近圆周的数字沿半径错开，避免与数据集名相连，保留各轴原有刻度映射。"
+        }
+      }
+    },
+    {
+      "id": "52ac14eedbcf",
+      "title": "Distilling LLM Agent into Small Models with Retrieval and Code Tools",
+      "authors": "Minki Kang, Jongwon Jeong, Seanie Lee, Jaewoong Cho, Sung Ju Hwang",
+      "rank": "Spotlight",
+      "sha256": "5bba811c80fc640a48510967566e282226b60081450d643edc5d9fa1bc7cbd03",
+      "sourcePdfSha256": "32f50380df5c2f008d635ae867d70cbcf9ee10bbdfca795db611a30a5c6aedd7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.17612",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/52ac14eedbcf.png",
+      "paper": "https://arxiv.org/abs/2505.17612",
+      "conference": "https://neurips.cc/virtual/2025/poster/117657",
+      "pdf": "https://arxiv.org/pdf/2505.17612#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Model Size Agent Prompting Agent Distillation (Ours)",
+      "content": {
+        "zh-CN": {
+          "heading": "学生模型五柱与教师双柱的准确率",
+          "analysis": "横轴依模型规模排列，前四组各有五根柱，以红蓝区分思维链与智能体，斜纹指示蒸馏。最右教师组仅列两种提示结果，所有柱顶都标出准确率。",
+          "draw": "按学生规模递增排列等宽柱组，依次给出三种思维链配置和两种智能体配置，蒸馏柱加对角纹。教师模型单列一组，只呈现已有的两项测量，在规模下方标注身份。",
+          "revise": "加深浅蓝低柱上方的小数字，将接近等高的红色三柱标签稍作错位。图例按红蓝分两行排列，教师两柱保留与对应提示方法相同的颜色和宽度。"
+        }
+      }
+    },
+    {
+      "id": "2380cb96dc97",
+      "title": "Localized Zeroth-Order Prompt Optimization",
+      "authors": "Wenyang Hu, Yao Shu, Zongmin Yu, Zhaoxuan Wu, Xiangqiang Lin, Zhongxiang Dai, See-Kiong Ng, Bryan Kian Hsiang Low",
+      "rank": "Spotlight",
+      "sha256": "173b2dc250ee6c81271130890677d313885d99d124737a25da7a50238842ff9a",
+      "sourcePdfSha256": "d118f0d1738206b00f22d2933381d64b2cc362e80157d2432bcdcda9e8090baf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.02993",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/2380cb96dc97.png",
+      "paper": "https://arxiv.org/abs/2403.02993",
+      "conference": "https://neurips.cc/virtual/2024/poster/94068",
+      "pdf": "https://arxiv.org/pdf/2403.02993#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "InstructZero INSTINCT EvoPrompt",
+      "content": {
+        "zh-CN": {
+          "heading": "距最优容差与任务覆盖率阶梯图",
+          "analysis": "横轴表示允许偏离最优的距离，纵轴表示落在容差内的任务比例。五种标记跟随各色阶梯，红色五边形在上方形成平台，橙色加号与紫色方框在低容差处重叠。",
+          "draw": "按容差从小到大累计各方法覆盖的任务比例，用水平段和竖直跳变连接，采样位置分别标加号、方框、圆、三角和五边形。右侧图例与各线保持相同形状。",
+          "revise": "减淡穿过多个平台的黑色点线网格，缩小紫色空心框的描边使内部橙色加号可见。保留右侧图例顺序，检查阶梯跳变仍落在原容差位置。"
+        }
+      }
+    },
+    {
+      "id": "b34e498a3dd0",
+      "title": "TD-MPC2: Scalable, Robust World Models for Continuous Control",
+      "authors": "Nicklas Hansen, Hao Su, Xiaolong Wang",
+      "rank": "Spotlight",
+      "sha256": "94045fbd4a8dfd795677c5af2f9ceb27933354318e03466f0bae5c21bd91de5c",
+      "sourcePdfSha256": "99832c555b66665ad1e26cd48e75ea9dda4f3750175b993e7ed5b8dfe399b9e0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.16828",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/b34e498a3dd0.png",
+      "paper": "https://arxiv.org/abs/2310.16828",
+      "conference": "https://iclr.cc/virtual/2024/poster/18722",
+      "pdf": "https://arxiv.org/pdf/2310.16828#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "TD-MPC2 TD-MPC Multi-task",
+      "content": {
+        "zh-CN": {
+          "heading": "模型规模折线与六域单任务柱图",
+          "analysis": "左侧红蓝折线按对数参数轴展开多任务得分，右侧六个小柱图按领域分组。红、蓝两色跨板块对应同一对算法，标题下的任务数说明各组覆盖范围。",
+          "draw": "左侧用带叉号的折线标示模型大小和多任务得分，逐点注明参数量。右侧按两行三列排布单任务柱图，保持四种方法的顺序并沿用折线配色。",
+          "revise": "把左侧重叠在起始点上的 1M 标签上移，将右侧短柱上难以容纳的竖排方法名移到柱顶。分别保留各域原有纵轴起点并突出刻度，避免误读柱高。"
+        }
+      }
+    },
+    {
+      "id": "6fc2e06e0b43",
+      "title": "Parameterized Physics-informed Neural Networks for Parameterized PDEs",
+      "authors": "Woojin Cho, Minju Jo, Haksoo Lim, Kookjin Lee, Dongeun Lee, Sanghyun Hong, Noseong Park",
+      "rank": "Oral",
+      "sha256": "f0d22432af282264009b2551cc1a6bec22561ad9c65f096308fbce4e0e71744b",
+      "sourcePdfSha256": "19c134c620bfa161402df47c8fbccbe4f02e376d38232fa0b4968f72ec87bd0c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/6fc2e06e0b43.png",
+      "paper": "https://proceedings.mlr.press/v235/cho24b.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35468",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "PINN P2INN PINN-R",
+      "content": {
+        "zh-CN": {
+          "heading": "对数轴上的绝对与相对误差双柱",
+          "analysis": "四种方法各有深蓝和青绿两根并列柱，分别表示绝对与相对误差。纵轴采用十的幂次刻度，最右一组短柱与前三组的数量级差别一目了然。",
+          "draw": "按模型排列四组误差柱，用蓝、绿两色并列呈现反应方程的平均绝对和相对 L2 误差。纵轴设对数刻度，右上留图例，将新方法的归属说明换行放置。",
+          "revise": "在最低主刻度以下补上可读的次刻度，给最右短柱保留与轴线的清晰分界。右移或折行较长的序列模型名，核对蓝、绿两柱的排列全图一致。"
+        }
+      }
+    },
+    {
+      "id": "250a99f823df",
+      "title": "MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark",
+      "authors": "Yubo Wang, Xueguang Ma, Ge Zhang, Yuansheng Ni, Abhranil Chandra, Shiguang Guo, Weiming Ren, Aaran Arulraj, Xuan He, Ziyan Jiang, Tianle Li, Max Ku, Kai Wang, Alex Zhuang, Rongqi Fan, Xiang Yue, Wenhu Chen",
+      "rank": "Spotlight",
+      "sha256": "300238acd4eb2326443e1933a057ce1c563623a8cf8d95027a090c5dc5b83665",
+      "sourcePdfSha256": "e8f695db151fc8820f20c2864e6f6e27769fd94a307b7e60e211912cc9a3ef59",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.01574",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/250a99f823df.png",
+      "paper": "https://arxiv.org/abs/2406.01574",
+      "conference": "https://neurips.cc/virtual/2024/poster/97435",
+      "pdf": "https://arxiv.org/pdf/2406.01574#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "基准得分、提示波动与答题方式",
+          "analysis": "两条竖虚线分出三块证据。左侧双柱比较两个基准的准确率，中部三行密度图展示不同提示下的波动，右侧四宫格区分逐步推理与直接回答。",
+          "draw": "用左中右三栏展示基准评估，左栏按模型配对画准确率，中栏叠加提示试验的分布并列出均值与标准差，右栏按模型分面比较两种答题方式。",
+          "revise": "将中栏统计数值移入独立注释带，避免贴住相邻图框。统一左、中栏同一基准的颜色，右栏给答题策略另设图例，保留各栏实际参评模型名单。"
+        }
+      }
+    }
+  ]
+}

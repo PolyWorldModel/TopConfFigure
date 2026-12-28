@@ -1,0 +1,233 @@
+{
+  "purpose": "inference",
+  "page": 19,
+  "pages": 19,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "85e9c3d4f034",
+      "title": "UniDetox: Universal Detoxification of Large Language Models via Dataset Distillation",
+      "authors": "Huimin Lu, Masaru Isonuma, Junichiro Mori, Ichiro Sakata",
+      "rank": "Poster",
+      "sha256": "6ca8328c95e4db586805d8671bc6bc213a1fa8279e22846cf433fef7223ecf5f",
+      "sourcePdfSha256": "8eb454f0df878de7cc27b02ed5e6264fb95fa57bac04d2c5d3141d145606eb93",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.20500",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/85e9c3d4f034.png",
+      "paper": "https://arxiv.org/abs/2504.20500",
+      "conference": "https://iclr.cc/virtual/2025/poster/28932",
+      "pdf": "https://arxiv.org/pdf/2504.20500#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "contrastive decoding text aligns with the direction",
+      "content": {
+        "zh-CN": {
+          "heading": "对比解码与相反参数方向",
+          "analysis": "两端的参数坐标系以红蓝向量表示从基础模型出发的相反方向。中间并排的蓝红条形图通过减号汇合，向下指向蒸馏文本，串起三步过程。",
+          "draw": "用三段图说明文本蒸馏与模型去毒。左画基础点到偏移点的红向量，中间对齐两组对数概率条并用减号连接至文本卡片，右画蓝色反向更新和灰色梯度示意。",
+          "revise": "将右侧灰色虚箭头稍微错开，避免遮住蓝色主方向，移开压近坐标轴的梯度公式。复核中间减号两边模型次序及两端向量的正负号。"
+        }
+      }
+    },
+    {
+      "id": "0b2c689f66b3",
+      "title": "UniMotion: A Unified Motion Framework for Simulation, Prediction and Planning",
+      "authors": "Nan Song, Junzhe Jiang, Jingyu Li, Xiatian Zhu, Li Zhang",
+      "rank": "Poster",
+      "sha256": "da00a0f88c145b73a7eeca97cd5ca16f832817b67f9a0c15f9885d2eb089ce1c",
+      "sourcePdfSha256": "fbe8d78cf51d144461f210636315dd58a981d17eacc0820edc86cd15c16bc029",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.00566",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/0b2c689f66b3.png",
+      "paper": "https://arxiv.org/abs/2602.00566",
+      "conference": "https://neurips.cc/virtual/2025/poster/118194",
+      "pdf": "https://arxiv.org/pdf/2602.00566#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "UniMotion traffic scenario RL for sim",
+      "content": {
+        "zh-CN": {
+          "heading": "交通运动模型的双头训练与三路微调",
+          "analysis": "左区从路口场景经词元化进入绿色模型块，主体词元分流到蓝色与橙色监督框。右区重复同一模型块，再以三个黄色条框列出仿真、预测和规划微调。",
+          "draw": "将自动驾驶运动建模拆成联合训练与任务微调两个圆角区。左侧用地图、词元序列和柱图及曲线图标说明两种监督，右侧从共享模型并行引出三类专门策略。",
+          "revise": "放宽虚线词元框，避免竖排文字压到三个占位方块。右侧三行图标按同一右边距排列，检查训练区仅有两条监督支路、微调区的三条箭头各接对应任务。"
+        }
+      }
+    },
+    {
+      "id": "1dc37cf5761a",
+      "title": "zip2zip: Inference-Time Adaptive Tokenization via Online Compression",
+      "authors": "Saibo Geng, Nathan Ranchin, Yunzhen yao, Maxime Peyrard, Chris Wendler, Michael Gastpar, Robert West",
+      "rank": "Poster",
+      "sha256": "1d7d827b2454488faeab660c2d06cd7f7e9253ee5ffed719ee5471a9199d4abc",
+      "sourcePdfSha256": "c838668f4466715f1193a2167914b3e1f9d5da5dc1249d6f187b4443a88c5b1c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.01084",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/1dc37cf5761a.png",
+      "paper": "https://arxiv.org/abs/2506.01084",
+      "conference": "https://neurips.cc/virtual/2025/poster/118871",
+      "pdf": "https://arxiv.org/pdf/2506.01084#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "递增词表与超词元展开码本",
+          "analysis": "左侧上下文随解码步逐行增长，中间固定词表与绿色阶梯状动态词表并列。右侧码本将新编号展开为短序列，底部箭头还原超词元对应的基础词元和文本。",
+          "draw": "按解码步对齐上下文、静态词表、动态词表和码本。红色标记特殊词元，蓝色标记基础词元，绿色新增项形成阶梯。在最后一步下方演示两处超词元解压。",
+          "revise": "拉开末行与解压行的垂直距离，让编号七和十一的扇出箭头分别落到两格与三格。核对码本中递归引用的绿色编号以及首尾特殊词元与文本的对应。"
+        }
+      }
+    },
+    {
+      "id": "e04b01fe8f79",
+      "title": "Reinforced Sequential Monte Carlo for Amortised Sampling",
+      "authors": "Sanghyeok Choi, Sarthak Mittal, Víctor Elvira, Jinkyoo Park, Esmeralda S. Whitammer",
+      "rank": "Spotlight",
+      "sha256": "260c447ca04808f803cae4c8a19682142b8a513ed7acc2b9d22e33fb81f043aa",
+      "sourcePdfSha256": "6946eb05c1ad3a0f7255d5bfefe48ea5ed82c4ec68ae04626b17ff8fea7a3c0d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/e04b01fe8f79.png",
+      "paper": "https://proceedings.mlr.press/v306/choi26l.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65452",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "Flows targets Policies",
+      "content": {
+        "zh-CN": {
+          "heading": "加权缓冲与正反轨迹回流",
+          "analysis": "粉色上层分列流与策略，淡紫中层展示序贯蒙特卡洛和策略展开，两路加权结果进入绿色缓冲区。右侧长线把正反轨迹接回顶部的损失更新。",
+          "draw": "用三层纵向流程画强化序贯蒙特卡洛训练。顶部策略同时接入采样器和展开模块，两类加权样本分别进入底部缓冲区，正向与反向轨迹沿右边框回到两个更新入口。",
+          "revise": "拉开缓冲区上方两支向下箭头，把样本与终点的公式置于各自线旁。右下折线分层布置，辨明来自展开模块和缓冲区的轨迹来源，保留概率符号上的方向标。"
+        }
+      }
+    },
+    {
+      "id": "9b517491289d",
+      "title": "Train for Truth, Keep the Skills: Binary Retrieval-Augmented Reward Mitigates Hallucinations",
+      "authors": "Tong Chen, Akari Asai, Luke Zettlemoyer, Hannaneh Hajishirzi, Faeze Brahman",
+      "rank": "Spotlight",
+      "sha256": "ea1c0951f94c3bcc99c3e9e125ac2f44266bb222ff483214539768a8c0f2dca1",
+      "sourcePdfSha256": "e965f2371a9102507ac62d840a2dd3c5733cb73b6152020ad42ec871773c104e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/9b517491289d.png",
+      "paper": "https://proceedings.mlr.press/v306/chen26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65671",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "二元检索奖励闭环与效用散点",
+          "analysis": "左上画策略与二元奖励的反馈环，下面用红字串起回复、检索证据和核验中的差异。右侧以黑圈标基础模型，彩色箭头通向不同训练结果，幻觉指标刻度向下递增。",
+          "draw": "把检索核验的二值奖励公式放在策略回路中，下面选同一案例分三块标出回复、证据和判分。右栏以效用为横轴、反向幻觉刻度为纵轴，从共同起点引出多种方法的散点。",
+          "revise": "将右图基线附近的几组标签用短引线错开，红色方法名挪离向上箭头。保留左下证据与核验框中同一字段的红色强调，检查纵轴上小下大及右上改进方向。"
+        }
+      }
+    },
+    {
+      "id": "515dd2250bc1",
+      "title": "Training Diffusion Language Models for Black-Box Optimization",
+      "authors": "Zipeng Sun, Can Chen, Ye Yuan, Haolun Wu, Jiayao Gu, Christopher Pal, Xue Liu",
+      "rank": "Spotlight",
+      "sha256": "7a406d89757fab6becf46f4e232cad34494176e6cc34920042330ec5e8b19115",
+      "sourcePdfSha256": "3a661f69f5344efea5fb15f340206588c195dcab534ade78785d8c106f85ac9b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/515dd2250bc1.png",
+      "paper": "https://proceedings.mlr.press/v306/sun26g.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63202",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "异构语料色带与掩码去噪方格",
+          "analysis": "顶部用橙、绿、蓝色带区分自然语言、离线样本和响应，并以括号归并输入输出。下方将相同颜色换成方格，灰色纹理标出域适配和后训练阶段各自的掩码位置。",
+          "draw": "用抽象符号表示异构记录，将指令、带标签示例与响应依序排成波形色带并汇入语料库。下方分区绘制掩码恢复前后的小矩阵，右侧另用菱形图例解释奖励差值。",
+          "revise": "将横跨两块虚框的条件括号放到独立横带，留出向下分流的空间。统一底部方格和图例的橙绿蓝色值，保留灰色纹理所在行列及正负奖励分支的顺序。"
+        }
+      }
+    },
+    {
+      "id": "f35734aa3b06",
+      "title": "h1: Bootstrapping LLMs to Reason over Longer Horizons via Reinforcement Learning",
+      "authors": "Alesia Ivanova, Sumeet Ramesh Motwani, Ziyang Cai, Philip Torr, Riashat Islam, Shital Shah, Christian Schroeder De Witt, Charles London",
+      "rank": "Spotlight",
+      "sha256": "244b46c5ba1d862062286ebf59747c0959d1fb5ce1f18000e5904bc0c7b8cff7",
+      "sourcePdfSha256": "6415bd32d46a0db1897cf2de3868adca170ecfcb55c5a7693c30ec5810abf6ea",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/f35734aa3b06.png",
+      "paper": "https://proceedings.mlr.press/v306/ivanova26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/66494",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "算式逐段串联与长程推理评估",
+          "analysis": "三栏黑色标题带下依次呈现逐步加长的算式链、随采样数变化的三条准确率曲线，以及难题迁移的蓝色柱图。绿色圆圈与弧箭头标出前题输出如何接入后题。",
+          "draw": "用三张并列卡片组织课程学习实验，先把短题逐级串联，以绿色圈出复用数值。中栏画不同采样数下的准确率并标出两端差距，右栏在统一测试任务上按方法列柱。",
+          "revise": "使每级算式的连接弧线避开数字，压缩黑色标题带给中图纵轴留白。将两处差距标注分别贴近对应虚线段，保留中图的示意尺度及右图真实柱顶数值。"
+        }
+      }
+    }
+  ]
+}

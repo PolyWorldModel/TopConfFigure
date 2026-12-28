@@ -1,0 +1,264 @@
+{
+  "purpose": "convergence",
+  "page": 7,
+  "pages": 14,
+  "next": "data/agent/convergence/08.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "b15c111ebce9",
+      "title": "SAMformer: Unlocking the Potential of Transformers in Time Series Forecasting with Sharpness-Aware Minimization and Channel-Wise Attention",
+      "authors": "Romain Ilbert, Ambroise Odonnat, Vasilii Feofanov, Aladin Virmaux, Giuseppe Paolo, Themis Palpanas, Ievgen Redko",
+      "rank": "Oral",
+      "sha256": "456b272c09d6a2dc8bf4563c7821eb929d6a2e6ef64383786176ac7ffbd3b648",
+      "sourcePdfSha256": "131eee97a109af742072435d29fe41e020ced8709657d07ae62bfcf8502491f4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/b15c111ebce9.png",
+      "paper": "https://proceedings.mlr.press/v235/ilbert24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35563",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Oracle Transformer Reparam",
+      "content": {
+        "zh-CN": {
+          "heading": "周期尖峰与最优损失参考线",
+          "analysis": "灰色网格上，三条深浅不同的紫色训练轨迹与粉色水平虚线相对照。紫红线带有数次高尖峰，深紫线后段贴近参考线，浅紫线则在两者之间波动。",
+          "draw": "按训练轮次绘制三种优化设置的验证损失，使用深紫、紫红与淡紫区分轨迹，以粉色短虚线标示最优参考值。保留骤降后的周期起伏，将双列图例置于图外上方。",
+          "revise": "把较粗的深紫线稍微收细，让后段粉色虚线的间隙可见。首段超出纵轴范围的位置加越界标记，紫红色尖峰保持原高度及出现轮次，不补绘未知起点。"
+        }
+      }
+    },
+    {
+      "id": "4bfca70c3910",
+      "title": "Stacking Your Transformers: A Closer Look at Model Growth for Efficient LLM Pre-Training",
+      "authors": "Wenyu Du, Tongxu Luo, Zihan Qiu, Zeyu Huang, Yikang Shen, Reynold Cheng, Yike Guo, Jie Fu",
+      "rank": "Spotlight",
+      "sha256": "217ac94315c6464072752b09c7d938507f0cd74cb6317889db49b84e54add6c4",
+      "sourcePdfSha256": "81ee644f270d160b680f1913d2b90121c062620b0f5f00019a04697c41c2f6b9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.15319",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/4bfca70c3910.png",
+      "paper": "https://arxiv.org/abs/2405.15319",
+      "conference": "https://neurips.cc/virtual/2024/poster/95968",
+      "pdf": "https://arxiv.org/pdf/2405.15319#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "square",
+      "featured": false,
+      "keywords": "scratch FLOPs (1e+20) Gdirect(Gstack)",
+      "content": {
+        "zh-CN": {
+          "heading": "双横轴损失曲线与等损失放大窗",
+          "analysis": "主图上下横轴分别表示词元量和计算量，蓝橙两线展示训练损失。红虚框圈出后段，由灰点线连至放大窗，窗内黑色水平线标记相同损失下的比较位置。",
+          "draw": "画一张上下双横轴的训练损失图，蓝橙两色区分从头训练与模型增长。圈出后段计算范围并向上引出嵌图，复用两套横轴，在同一损失高度标出两条曲线的对应百分比。",
+          "revise": "把嵌图内百分比从黑色水平线下沿稍向下移，避免遮住橙线交点。将灰色引线对准红框两上角，核实上下横轴换算关系及两处标注各自的横向位置。"
+        }
+      }
+    },
+    {
+      "id": "c1eb9c7c9116",
+      "title": "RecTok: Reconstruction Distillation along Rectified Flow",
+      "authors": "Qingyu Shi, Size Wu, Jinbin Bai, Kaidong Yu, Yujing Wang, Yunhai Tong, Xiangtai Li, Xuelong Li",
+      "rank": "Poster",
+      "sha256": "b6f1fabf785fa6257b4e7bef71109681710d1013198f1495e77da083fe3cbe56",
+      "sourcePdfSha256": "c5dace98c03ca24344f2ae8f317cbad3cb32ed10bb976c78a3b8b68d58c67014",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.13421",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/c1eb9c7c9116.png",
+      "paper": "https://arxiv.org/abs/2512.13421",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/36717",
+      "pdf": "https://arxiv.org/pdf/2512.13421#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Previous Works Linear Probing Ours",
+      "content": {
+        "zh-CN": {
+          "heading": "从重建蒸馏到生成指标收敛",
+          "analysis": "左侧用火焰和雪花区分可训练与冻结模块。中间两图显示潜在维度增大时，以往方法的 gFID 先降后升，本文方法持续下降。右侧五条曲线对照训练进度。",
+          "draw": "在一张宽图内串起重建蒸馏设计和两组验证。先用掩码色块、前向流箭头及冻结特征模型示意对齐，再并排画维度与生成指标的关系，最后给各方法绘按轮次变化的曲线。",
+          "revise": "拉开前向流公式与竖虚线的距离，放大两张维度小图的纵轴数字。将右图的加速倍数移到箭头上方空白处，错开前几个轮次的刻度，保留两条参考线及读数。"
+        }
+      }
+    },
+    {
+      "id": "fa7adabac630",
+      "title": "ComputerRL: Scaling End-to-End Online Reinforcement Learning for Computer Use Agents",
+      "authors": "Hanyu Lai, Xiao Liu, Yanxiao Zhao, Han Xu, Hanchen Zhang, Bohao Jing, Yanyu Ren, Shuntian Yao, Yuxiao Dong, and Jie Tang",
+      "rank": "Poster",
+      "sha256": "c240f5b4b74888eb68e94a486a63331e4631b36bf92b4dfe4711c6ea6b874743",
+      "sourcePdfSha256": "a95adc5d1039637e0ec73fc98c2681409fb7b1d19468d5d6473ec6aede1692ae",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2508.14040",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/fa7adabac630.png",
+      "paper": "https://arxiv.org/abs/2508.14040",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007435",
+      "pdf": "https://arxiv.org/pdf/2508.14040#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Step Baseline Entropulse (Ours)",
+      "content": {
+        "zh-CN": {
+          "heading": "分阶段成功率柱与奖励分叉曲线",
+          "analysis": "左图仅首柱以双色拆开监督微调与强化学习阶段，柱顶给出成功率。右图红线在训练中途从蓝线附近起步，两条曲线周围的半透明带标出置信区间。",
+          "draw": "左边用首根分段蓝柱和四根灰柱比较界面智能体成功率，直接标出总百分比。右边按步数画奖励，基线贯穿全程，改进方法自实际起始步出现，叠加两组置信带。",
+          "revise": "拉开左图倾斜的长模型名，明确纵轴从20起并保留蓝柱分界。右图把图例放在曲线上方空区，红线只从约180步开始，交叠区的两层置信带都需可辨。"
+        }
+      }
+    },
+    {
+      "id": "1fab666d8b02",
+      "title": "Discovering Temporally-Aware Reinforcement Learning Algorithms",
+      "authors": "Matthew Thomas Jackson, Chris Lu, Louis Kirsch, Robert Tjarko Lange, Shimon Whiteson, Jakob Nicolaus Foerster",
+      "rank": "Poster",
+      "sha256": "8fc09976183982a0b55072f016762bdd2b4c16b69ccd30ef23ff8a3b4cd906e3",
+      "sourcePdfSha256": "4bfe085b3287770b96faf851e5a89ef0dd9badc17b87f638fcd848581d44d764",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.05828",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/1fab666d8b02.png",
+      "paper": "https://arxiv.org/abs/2402.05828",
+      "conference": "https://iclr.cc/virtual/2024/poster/18831",
+      "pdf": "https://arxiv.org/pdf/2402.05828#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "TA-LPG Train Step Standard maze",
+      "content": {
+        "zh-CN": {
+          "heading": "六环境训练轨迹与预算终点",
+          "analysis": "两排各三图展示归一化回报。淡蓝绿线展开不同训练预算下的轨迹，深色圆点连起各自终点，红黄线显示另一方法，右侧双渐变条共用步数刻度。",
+          "draw": "以二乘三布局排列环境，横轴采用二次幂刻度。用蓝至绿的浅线展示各次训练，在实际停止步标实心点并连线，旁置红黄基线与双色标尺。",
+          "revise": "给右侧两条渐变带各加方法简称，避免只凭图例起始色猜测对应关系。降低中间轨迹的不透明度，保留稀疏环境顶部重合的终点位置。"
+        }
+      }
+    },
+    {
+      "id": "019d7ebc247c",
+      "title": "Learning from negative feedback, or positive feedback or both",
+      "authors": "Abbas Abdolmaleki, Bilal Piot, Bobak Shahriari, Jost Tobias Springenberg, Tim Hertweck, Rishabh Joshi, Junhyuk Oh, Michael Bloesch, Thomas Lampe, Nicolas Heess, Jonas Buchli, Martin Riedmiller",
+      "rank": "Spotlight",
+      "sha256": "a732500b997848b7554d59048f9ecb92a97cff0fe5ed2bd499a5794aa90664e6",
+      "sourcePdfSha256": "13abe6effc14ea45c52c8d67796a3ae8703928651bd5445ad40381010430b150",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.04166",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/019d7ebc247c.png",
+      "paper": "https://arxiv.org/abs/2410.04166",
+      "conference": "https://iclr.cc/virtual/2025/poster/31025",
+      "pdf": "https://arxiv.org/pdf/2410.04166#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三种目标函数的四色收敛线",
+          "analysis": "三幅横向小图共用步数范围，纵轴量级随目标函数变化。蓝橙绿三线分别编码反馈组合，红线作为参照，横看可辨初期爬升与零值附近的波动。",
+          "draw": "依次排出 Rosenbrock、Schwefel 和 Sphere 的优化曲线，分别设定纵轴范围，把零值线放在各图近顶端，用统一的四种线色追踪方法。",
+          "revise": "将中图图例移到三图下方，给靠近零值且常交叠的红橙曲线分配不同虚实节奏。保持绿色曲线的局部起伏，不对轨迹作平滑。"
+        }
+      }
+    },
+    {
+      "id": "3d75f715de79",
+      "title": "Mitigating Information Loss in Tree-Based Reinforcement Learning via Direct Optimization",
+      "authors": "Sascha Marton, Tim Grams, Florian Vogt, Stefan Lüdtke, Christian Bartelt, Heiner Stuckenschmidt",
+      "rank": "Spotlight",
+      "sha256": "1c370ca9d1d0de49b8856d2315f38b3158269292f536532a212bc44bfe43d7ff",
+      "sourcePdfSha256": "f3ff0c309ae106d00f7f9ff4cc5338a12436de90fdb976795ddece80dcb02059",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.08761",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/3d75f715de79.png",
+      "paper": "https://arxiv.org/abs/2408.08761",
+      "conference": "https://iclr.cc/virtual/2025/poster/28234",
+      "pdf": "https://arxiv.org/pdf/2408.08761#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Global Timestep SYMPOL Train SYMPOL Test",
+      "content": {
+        "zh-CN": {
+          "heading": "树策略训练与测试回报分离",
+          "analysis": "三个面板以相同时间步和回报尺度展示策略学习，密集蓝线对应训练，稀疏橙线对应测试。各自的半透明波动带让符号策略转换前后的差距易于辨认。",
+          "draw": "横排三种树策略方法的学习曲线，在每幅内用蓝色画训练回报、橙色画符号策略测试回报，按各自采样频率连线并加波动带，图例写明各阶段所用模型。",
+          "revise": "缩小下方方法大标题，把图例移出低回报区域，给早期急降的蓝线留出空间。保留橙线原有评估节点和带宽，切勿用相同平滑强度抹去训练振荡。"
+        }
+      }
+    },
+    {
+      "id": "b150e1b8e697",
+      "title": "Accelerating Nash Equilibrium Convergence in Monte Carlo Settings Through Counterfactual Value Based Fictitious Play",
+      "authors": "Ju Qi, Falin Hei, Ting Feng, Dengbing Yi, Zhemei Fang, Yunfeng Luo",
+      "rank": "Poster",
+      "sha256": "0dc5d709566d5f4183de5ebefa74f88554523c18f0156f34404a48ee853b33a4",
+      "sourcePdfSha256": "4cfc76beb0c8d1cefb404206f461d4a38904f987a5f4a3028140c2c30bd5f21c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2309.03084",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/b150e1b8e697.png",
+      "paper": "https://arxiv.org/abs/2309.03084",
+      "conference": "https://neurips.cc/virtual/2024/poster/94289",
+      "pdf": "https://arxiv.org/pdf/2309.03084#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两类收益矩阵的收敛交叉",
+          "analysis": "左右两图分别展示部分动作收益提高和普通随机矩阵下的收敛轨迹。蓝方块与红三角在双对数坐标中标出两算法，左图曲线交叉，右图间距较明显。",
+          "draw": "按收益矩阵构造方式排两幅折线图，横纵坐标分别取迭代次数和可利用度的常用对数。用蓝方块、红三角区分虚拟博弈和遗憾匹配，配同色半透明带。",
+          "revise": "弱化右上图例的红色外框，将两图横轴标签统一排成带下标的对数表达式。左图交叉处缩窄点形描边，保留两色波动带重叠和原始纵轴范围。"
+        }
+      }
+    }
+  ]
+}

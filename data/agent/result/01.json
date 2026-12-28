@@ -1,0 +1,140 @@
+{
+  "purpose": "result",
+  "page": 1,
+  "pages": 1,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "memory",
+      "title": "Quantized Side Tuning: Fast and Memory-Efficient Tuning of Quantized Large Language Models",
+      "authors": "Zhengxin Zhang, Dan Zhao, Xupeng Miao, Gabriele Oliaro, Zhihao Zhang, Qing Li, Yong Jiang, Zhihao Jia",
+      "rank": "Special",
+      "sha256": "3a03a6d8f993893780067bf7a494275fb7c61903d1681a4abb35fdf5c3b82a58",
+      "sourcePdfSha256": "94cd077715e7b13a75841b89d3bc46713fdaa9fd80842822524b7811b034a89d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/memory.png",
+      "paper": "https://aclanthology.org/2024.acl-long.1",
+      "conference": "https://aclanthology.org/2024.acl-long.1/",
+      "pdf": "https://aclanthology.org/2024.acl-long.1.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "result",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "堆叠柱状图散点图",
+      "content": {
+        "zh-CN": {
+          "heading": "节省的显存去了哪里，精度如何？",
+          "analysis": "左图用蓝、粉、黄拆分权重、优化器状态和中间激活，数字直接放进色块。右图改用圆、三角和菱形区分方法，点的大小另编码模型规模。先看组成，再看相同内存附近能达到的准确率。\n\n左图固定为 70B，右图含三种模型规模。左侧第一根柱有断口，两侧颜色含义也不同。复用时应把条件和图例分开，避免跨图按颜色或柱高直接推断。",
+          "draw": "请从我的实验数据中选一个固定条件做资源分解，左图按互斥组成堆叠并标单位。右图用资源总量和性能作横纵轴，形状区分方法。若有多个规模，给出尺寸图例。说明两边的样本范围，缺少组成的数据不要补齐。交付脚本和矢量图。",
+          "revise": "核对我图中每个堆叠总量与同条件的散点横坐标。保留数据、单位和坐标范围，分开标注组成图例与方法图例，避免同色异义。若有断轴，保留并突出断口。列出无法一一匹配的条件，不改正文。"
+        }
+      }
+    },
+    {
+      "id": "heads",
+      "title": "A Simple and Effective L₂ Norm-Based Strategy for KV Cache Compression",
+      "authors": "Alessio Devoto, Yu Zhao, Simone Scardapane, Pasquale Minervini",
+      "rank": "Special",
+      "sha256": "3559e91706fada6ec5f6d2eb5e7a2ba82ad09c41af5f8146948dd0a1a1476f12",
+      "sourcePdfSha256": "0bbc2e7c6471f330e104750aa1ab2fd9dc89a11a7e9dd4ee6dc39c6aa0dd87a9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "EMNLP",
+      "year": 2024,
+      "image": "gallery/heads.png",
+      "paper": "https://aclanthology.org/2024.emnlp-main.1027",
+      "conference": "https://aclanthology.org/2024.emnlp-main.1027/",
+      "pdf": "https://aclanthology.org/2024.emnlp-main.1027.pdf#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "result",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "热力图矩阵",
+      "content": {
+        "zh-CN": {
+          "heading": "异常集中在某一层，还是某一个头？",
+          "analysis": "每行是一层，每列是一个注意力头。深紫背景中，中段偏红的横带比单个亮格更容易先被看见。右侧连续色标把亮度还原为数值。\n\n原图注说明指标越低，相关性越强。最亮处对应较大的指标值，读者很容易把它误读为最强相关。自己的图要让色标说明方向。",
+          "draw": "请按原始行列顺序把我的二维指标画成热力图。先确认每个轴的对象、索引起点、数值范围和指标方向。用单调亮度色带和连续色标，缺失值单独编码。保留可定位的刻度，不标满格内数字。交付脚本和矢量图。",
+          "revise": "保留矩阵、索引顺序、色标范围和原有归一化方式。减淡抢眼的网格线，调整色标和刻度间距。在原始数据中各选一个高值和低值，核对行列、颜色及指标含义，检查是否发生转置或上下翻转。只改图。"
+        }
+      }
+    },
+    {
+      "id": "nodes",
+      "title": "SpecHub: Provable Acceleration to Multi-Draft Speculative Decoding",
+      "authors": "Ryan Sun, Tianyi Zhou, Xun Chen, Lichao Sun",
+      "rank": "Special",
+      "sha256": "2ec1c93ba0be31b500bde08c527399ed419f432677a18f59d5d524e183994f47",
+      "sourcePdfSha256": "522e8c1d09ab02c961e00e0ad75f0b1b0208af02b417e179620b07e220f70651",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "EMNLP",
+      "year": 2024,
+      "image": "gallery/nodes.png",
+      "paper": "https://aclanthology.org/2024.emnlp-main.1148",
+      "conference": "https://aclanthology.org/2024.emnlp-main.1148/",
+      "pdf": "https://aclanthology.org/2024.emnlp-main.1148.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "result",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "折线图多面板",
+      "content": {
+        "zh-CN": {
+          "heading": "同一组方法在两种设置下走势如何？",
+          "analysis": "两个面板共用 3、7、15、31 四个横坐标。蓝色空心方块、红色实心圆和绿色空心圆跨图复用。读者可以认准一个标记，从左图一路追到右图。\n\n两幅图的纵轴刻度不同，适合分开观察各组方法的排名与增幅。图例靠近曲线，缩小时要检查是否遮住相邻采样点。",
+          "draw": "请把我的两组实验并排画出，按真实数值间距放置横轴采样点。每种方法固定颜色、点形和线型。标清两组的条件和纵轴单位。若目标是比较绝对差异，请用共同纵轴范围。输出脚本和矢量图。",
+          "revise": "请保留已有轴范围、采样点、误差棒和方法映射。把重复图例移到公共留白区，给相近曲线增加不同点形。若纵轴范围不同，在检查报告中明确说明。缩到最终栏宽后查最靠近的两个点能否分辨。"
+        }
+      }
+    },
+    {
+      "id": "threshold",
+      "title": "A Simple and Effective L₂ Norm-Based Strategy for KV Cache Compression",
+      "authors": "Alessio Devoto, Yu Zhao, Simone Scardapane, Pasquale Minervini",
+      "rank": "Special",
+      "sha256": "5e595a237fa9916bfe18d3c9e90b4b1575f471aa8a509312179f70c4f3d3d8ee",
+      "sourcePdfSha256": "0bbc2e7c6471f330e104750aa1ab2fd9dc89a11a7e9dd4ee6dc39c6aa0dd87a9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "EMNLP",
+      "year": 2024,
+      "image": "gallery/threshold.png",
+      "paper": "https://aclanthology.org/2024.emnlp-main.1027",
+      "conference": "https://aclanthology.org/2024.emnlp-main.1027/",
+      "pdf": "https://aclanthology.org/2024.emnlp-main.1027.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 3",
+      "version": "ACL",
+      "category": "result",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "折线图折点",
+      "content": {
+        "zh-CN": {
+          "heading": "曲线从什么时候开始分开？",
+          "analysis": "三幅图按模型分列，横轴都是输入长度，纵轴都是 log PPL。红色基线和不同颜色的压缩策略贯穿三图，前段重叠与后段分离形成视觉重点。\n\n横轴终点和纵轴范围都不完全一致。读分叉位置时要看实际刻度。左图图例附近有曲线穿过，复用时宜把图例移出数据区。",
+          "draw": "请用我的原始数据按模型横排曲线图，固定基线样式和各策略映射，保留真实横坐标与指标变换。仅在实验设置给出明确阈值时标参考线。若需要报告首次分离点，先说明判定标准，不能目测后当作测量结果。交付绘图脚本和矢量图。",
+          "revise": "把我图中每个面板的图例移到公共区域，保留每条曲线的采样点、范围、线性或对数变换。重叠曲线用线型区分，不人为平移。检查图例文字、模型名和横轴终点，核对差异发生在相同的真实坐标还是相同的相对位置。"
+        }
+      }
+    }
+  ]
+}

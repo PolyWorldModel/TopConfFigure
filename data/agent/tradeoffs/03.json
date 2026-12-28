@@ -1,0 +1,264 @@
+{
+  "purpose": "tradeoffs",
+  "page": 3,
+  "pages": 19,
+  "next": "data/agent/tradeoffs/04.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "1cc26fa25af2",
+      "title": "High-Dynamic Radar Sequence Prediction for Weather Nowcasting Using Spatiotemporal Coherent Gaussian Representation",
+      "authors": "Ziye Wang, Yiran Qin, Lin Zeng, Ruimao Zhang",
+      "rank": "Oral",
+      "sha256": "095478d76ae384dd301f99343cb8f8c73e992ff9c1288f90e0cc0762cc260e26",
+      "sourcePdfSha256": "e2df3f9efe582001c878de3ba225da724e3282475026c5021f37059cb5e77082",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.14895",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/1cc26fa25af2.png",
+      "paper": "https://arxiv.org/abs/2502.14895",
+      "conference": "https://iclr.cc/virtual/2025/poster/30500",
+      "pdf": "https://arxiv.org/pdf/2502.14895#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "MOSAIC NEXRAD Extend",
+      "content": {
+        "zh-CN": {
+          "heading": "雷达切片升维与高斯表示存储对照",
+          "analysis": "左侧三排以彩色雷达切片展示二维预测、直接升维和高斯表示，红色倍率标出尺寸变化。右侧按数据集分组的三色柱在对数轴上比较单帧输入大小。",
+          "draw": "用三条横向路径画雷达序列输入和预测结果，逐层添加垂直维度、提高分辨率，再用彩色椭球表现高斯重表示与渲染。旁置两组存储量柱图，按 MB 标注柱顶。",
+          "revise": "加宽高分辨率输入和高斯框之间的箭头区，避免压住红色缩减倍率。对齐各排输入输出维度中的时间下标，右图保持对数刻度和三种表示的柱序。"
+        }
+      }
+    },
+    {
+      "id": "b159a205b70d",
+      "title": "Evidential Transformation Network: Turning Pretrained Models into Evidential Models for Post-hoc Uncertainty Estimation",
+      "authors": "Yongchan Chun, Chanhee Park, Jeongho Yoon, Jaehyung Seo, Heuiseok Lim",
+      "rank": "Highlight",
+      "sha256": "88f4af39ffed736befbdf7ce0464146640e6fe26892ec55bbb273b83a1890e12",
+      "sourcePdfSha256": "c3b63ee80b5b658bb29ba6893561163e5e4f6e6262062c966437dc9c0220d2df",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.08627",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/b159a205b70d.png",
+      "paper": "https://arxiv.org/abs/2604.08627",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/37191",
+      "pdf": "https://arxiv.org/pdf/2604.08627#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "准确率与推理耗时双轴散点",
+          "analysis": "两幅散点图共享纵向 AUPR 范围，横向分别读准确率和对数耗时。顶端图例同时用色彩与形状编码方法，红星在两图都可快速定位。",
+          "draw": "将不确定性评估结果拆成同高双图，左侧以准确率作线性横轴，右侧以秒为单位用对数横轴，同一方法复用点形和颜色，以红星突出目标方法。",
+          "revise": "收紧上方图例的列间空白并补齐右边界，给耗时图左上角相邻的圆点和星形加细描边，维持真实坐标和两图一致的纵轴刻度。"
+        }
+      }
+    },
+    {
+      "id": "18485229a6a3",
+      "title": "Inference Scaling for Long-Context Retrieval Augmented Generation",
+      "authors": "Zhenrui Yue, Honglei Zhuang, Aijun Bai, Kai Hui, Rolf Jagerman, Hansi Zeng, Zhen Qin, Dong Wang, Xuanhui Wang, Michael Bendersky",
+      "rank": "Oral",
+      "sha256": "6d09152e9b41a90195ec5bda9e3e3ec968beb16d47923fe1f42de3c2d2cee11e",
+      "sourcePdfSha256": "c705224cc247f18b0d0e8bf23ac56e745ca9fd02ae1c7f6ba616b878c5af4cce",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.04343",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/18485229a6a3.png",
+      "paper": "https://arxiv.org/abs/2410.04343",
+      "conference": "https://iclr.cc/virtual/2025/oral/31886",
+      "pdf": "https://arxiv.org/pdf/2410.04343#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "上下文扩展曲线与最优配置",
+          "analysis": "左右以相同对数刻度展开有效上下文长度，紫、蓝、绿三角折线表示不同方法的固定配置，红点和深灰拟合虚线显出平台与持续上升的区别。",
+          "draw": "用并排双图比较检索增强方法随上下文增长的表现，左图单列基础方法，右图叠加两种扩展方案，淡色连出各配置，再加最优点和拟合线。",
+          "revise": "右图长上下文区的绿色三角重叠密集，可减小标记并调淡普通配置的连线，红点放在虚线上方，保留低分轨迹及左图拟合平台的延伸范围。"
+        }
+      }
+    },
+    {
+      "id": "208ea1dcd79b",
+      "title": "A Simple Baseline for Efficient Hand Mesh Reconstruction",
+      "authors": "Zhishan Zhou, Shihao.zhou, Zhi Lv, Minqiang Zou, Yao Tang, Jiajun Liang",
+      "rank": "Poster",
+      "sha256": "6333be9d65b31a15d81627b382cc6ddf04d55a943a2a8d1abf203c52288b9466",
+      "sourcePdfSha256": "7965d5a541ebb630b70ed57825f4983752740b75e22aeefda40ce05e947a73cf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.01813",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/208ea1dcd79b.png",
+      "paper": "https://arxiv.org/abs/2403.01813",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31061",
+      "pdf": "https://arxiv.org/pdf/2403.01813#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "I2L-MeshNet Ours(HRNet) Ours(FastViT-MA36)",
+      "content": {
+        "zh-CN": {
+          "heading": "手网格重建帧率与误差双星图",
+          "analysis": "横轴是指定显卡上的帧率，纵轴是 FreiHAND 的关节误差。圆点旁直接标注方法，两颗橙红星在不同速度区间标出本文的两种骨干配置。",
+          "draw": "按帧率从左到右、关节误差从下到上绘制手部网格方法散点，基线用等大异色圆，两个待比较的骨干用同色星形和粗体名称，轴名写明设备与数据集。",
+          "revise": "减淡贯穿 FastMETRO 等标签的网格线，给右侧星形名称预留足够边距，检查图标中心仍落在原始帧率与误差坐标，保持低误差在下。"
+        }
+      }
+    },
+    {
+      "id": "81b39c53f358",
+      "title": "Mixture-of-Experts Can Surpass Dense LLMs Under Strictly Equal Resource",
+      "authors": "Houyi Li, Ka Man Lo, Shijie Xuyang, Ziqi Wang, Wenzhen Zheng, Haocheng Zhang, Zhao Li, Shuigeng Zhou, Xiangyu Zhang, Daxin Jiang",
+      "rank": "Oral",
+      "sha256": "6a56ee7f8db86ab58632a0f16e3479ee5976144d99c7d3a601a8a1f0d9840a86",
+      "sourcePdfSha256": "fbf41f84b0d05c3f4e6aa0c707f1bbaac8977dc2666209a86f2aef66c4474c93",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.12119",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/81b39c53f358.png",
+      "paper": "https://arxiv.org/abs/2506.12119",
+      "conference": "https://iclr.cc/virtual/2026/oral/10007429",
+      "pdf": "https://arxiv.org/pdf/2506.12119#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Total Compute C Activation rate ra",
+      "content": {
+        "zh-CN": {
+          "heading": "专家激活率与计算预算气泡线",
+          "analysis": "两图均以 BPC 为纵轴、圆点大小表示数据量，左图用实虚线区分固定数据量与固定激活率，右图在固定算力下用两条水平线对照稠密模型。",
+          "draw": "并排绘制计算量和激活率对 BPC 的影响，左图沿总计算量叠加固定数据量实线及多档激活率虚线，右图连接等预算结果，设置稠密模型水平参照与气泡图例。",
+          "revise": "把右图气泡图例移出红色点划线的穿越区域，调亮左图底部浅色虚线与底板的反差，复核圆点大小映射的数据量及两幅图不同的纵轴范围。"
+        }
+      }
+    },
+    {
+      "id": "b1525d1afd1f",
+      "title": "ECHO: Elastic Speculative Decoding with Sparse Gating for High-Concurrency Scenarios",
+      "authors": "Xinyi. Hu, Yuhao Shen, Zhang Baolin, Hengxin Zhang, Jun Dai, Shuang Ge, Chen Lei, Yue Li, Mingcheng Wan",
+      "rank": "Oral",
+      "sha256": "972cf07019b93873481b164f0560af44f2f65f9baffbfbbc2223f200e2b9329b",
+      "sourcePdfSha256": "99e2db150b6c5428a75f27cd71e14799d1ce062041a2a9b0a506c70a2bc09d08",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/b1525d1afd1f.png",
+      "paper": "https://proceedings.mlr.press/v306/hu26ar.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71057",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "EAGLE-3 Batch Size (BS) TAR (per token)",
+      "content": {
+        "zh-CN": {
+          "heading": "高并发下的时延拆分与吞吐柱图",
+          "analysis": "左侧以星、方、菱三种点形拆开批量增长时的各项延迟，右侧红蓝成对柱比较另一模型的吞吐量，最大批量处两种方法的柱高次序发生反转。",
+          "draw": "以批量大小贯穿两幅模型图，左侧用红色星号点线、蓝方线和绿菱线区分三项时延，右侧逐批并列推测解码与自回归吞吐柱，分别标明毫秒和每秒词元。",
+          "revise": "让左图近零绿线与轴框留出间隙，加宽两图之间的纵轴标题区域，保留左图到 256、右图到 128 的不同批量上限与末组红蓝柱高。"
+        }
+      }
+    },
+    {
+      "id": "de3d277399fe",
+      "title": "ExCP: Extreme LLM Checkpoint Compression via Weight-Momentum Joint Shrinking",
+      "authors": "Wenshuo Li, Xinghao Chen, Han Shu, Yehui Tang, Yunhe Wang",
+      "rank": "Oral",
+      "sha256": "04fbc65dc00b3d365f93f80aef6ac10d23a9f5a76a5bc1bbcd2a29ad1856fddc",
+      "sourcePdfSha256": "085e0b10460018ee36f1f494e8e8d83e03a6a879f07eef601b3c7e8ddc68956f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/de3d277399fe.png",
+      "paper": "https://proceedings.mlr.press/v235/li24m.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35484",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "data High Capacity Storage Pre-training",
+      "content": {
+        "zh-CN": {
+          "heading": "参数气泡图串联检查点存储",
+          "analysis": "左图按年份和参数量放置浅绿气泡，空白处嵌入模型清单。右图沿竖向展开三个训练阶段，多条弧线汇入同一组硬盘，解释存储压力的来源。",
+          "draw": "让模型规模气泡与参数明细表共占左半幅。右侧用虚框逐层容纳预训练、微调和提示阶段的文件与检查点图标，分开画出各阶段和数据至存储阵列的连线。",
+          "revise": "把靠近横轴的小模型名称移至气泡外用短引线标识，保留圆心坐标和尺寸。收窄右图的数据标签，给检查点弧线与存储框交点留出间隔。"
+        }
+      }
+    },
+    {
+      "id": "c672233e1e72",
+      "title": "Accurate Scene Text Recognition with Efficient Model Scaling and Cloze Self-Distillation",
+      "authors": "Andrea Maracani, Savas Ozkan, Sijun Cho, Hyowon Kim, Eunchung Noh, Jeongwon Min, Cho Jung Min, Dookun Park and Mete Ozay",
+      "rank": "Poster",
+      "sha256": "6da21f2f90549291701109aae19e6988682d2958f1d2da22999e7d3d9fb71a00",
+      "sourcePdfSha256": "a604f58abc5e51633db60f0a52492d3394c1d5f23de0f2f824972f9cdd531a3b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.16184",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/c672233e1e72.png",
+      "paper": "https://arxiv.org/abs/2503.16184",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/33535",
+      "pdf": "https://arxiv.org/pdf/2503.16184#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "成对线型展示文字识别精度与规模",
+          "analysis": "三组彩色曲线按编码器分组，用圆点实线和菱形虚线区分训练数据。右侧灰黑参考曲线位于更大的参数区间，对数横轴将不同规模纳入同一坐标系。",
+          "draw": "在对数参数量与平均识词准确率平面上，分别连接三种视觉编码器的解码器规模点。同一编码器共用色系，按训练集切换线型和点形，右侧放灰黑参照。",
+          "revise": "淡化穿过红色密集点列的主网格，增加实虚线图例，让编码器名避开最低圆点。保留参照方法的各自采样数量，勿把末端补成等长线。"
+        }
+      }
+    }
+  ]
+}

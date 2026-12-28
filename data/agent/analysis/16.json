@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 16,
+  "pages": 20,
+  "next": "data/agent/analysis/17.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "3218747c67da",
+      "title": "Stochastic Localization via Iterative Posterior Sampling",
+      "authors": "Louis Grenioux, Maxence Noble, Marylou Gabrié, Alain Oliviero Durmus",
+      "rank": "Spotlight",
+      "sha256": "c6616911749f2be87cb116fb4efef2baf931de0dfa8bb9c5f827e4b61c7f56e6",
+      "sourcePdfSha256": "24f6d610d4f2b114eb9f604b369134c5f5c13d5486b3ea8eede52b0ead0e4758",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/3218747c67da.png",
+      "paper": "https://proceedings.mlr.press/v235/grenioux24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/35113",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Standard",
+      "content": {
+        "zh-CN": {
+          "heading": "双侧刻度对比几何定位信噪比",
+          "analysis": "两图共用归一化时间，纵刻度分别排在外侧。左图三线在起点陡升后逐渐分离，右图多条曲线在末端接近，蓝橙绿各自对应本图图例中的参数方案。",
+          "draw": "并排画两族定位方案的对数信噪比曲线，时间从零到一，左图加入标准方法，右图比较三种参数组合。用独立纵轴和内嵌图例保留各组的起止尺度。",
+          "revise": "在两个面板上方分别补充方案族名称和对数信噪比标识。给右图蓝橙线增加可辨线型，使早期重合段仍可追踪，保留左右独立刻度及末端陡升幅度。"
+        }
+      }
+    },
+    {
+      "id": "54f4e403bf0f",
+      "title": "Scaling Laws for Task-Optimized Models of the Primate Visual Ventral Stream",
+      "authors": "Abdulkadir Gokce, Martin Schrimpf",
+      "rank": "Spotlight",
+      "sha256": "cedc021bdad4b09da10535d06075a8f484af2a8af2a5cc323f97a3774d08d460",
+      "sourcePdfSha256": "743bde9be0e60a0b1a907f44e0b6ed739d50e1db9a734c36d96362cb948d4492",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/54f4e403bf0f.png",
+      "paper": "https://proceedings.mlr.press/v267/gokce25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44987",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "算力分配示意与双重对齐曲线",
+          "analysis": "上图把算力分给样本和参数两路，再汇入模型预测脑区。下图在对数算力轴上叠加两色散点和拟合带，浅青曲线趋平，深青曲线在右部穿过它。",
+          "draw": "上层用计算设备、样本、网络与脑区线稿串联预算分配和预测，在两支弧线上标幂律。下层以深浅青区分行为和神经对齐，分别叠加散点、拟合线、色带与公式。",
+          "revise": "两种青色在交点附近较难分辨，可给神经对齐拟合线加长虚线样式并同步更新图例。把公式框移离高密度点群，保留负分区间和原来的幂指数。"
+        }
+      }
+    },
+    {
+      "id": "447793ef1879",
+      "title": "fairret: a Framework for Differentiable Fairness Regularization Terms",
+      "authors": "Maarten Buyl, MaryBeth Defrance, Tijl De Bie",
+      "rank": "Poster",
+      "sha256": "99fa5ef5e38a8db41c4620c47983c345c011bce1600ce5408030cdd9eddd0d7b",
+      "sourcePdfSha256": "4a59daa3b239732a97318a5cf6aa6accc48e890bda75bb86a92eb542010dc0c0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.17256",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/447793ef1879.png",
+      "paper": "https://arxiv.org/abs/2310.17256",
+      "conference": "https://iclr.cc/virtual/2024/poster/18770",
+      "pdf": "https://arxiv.org/pdf/2310.17256#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "SmoothMax DKL-projection DJS-projection",
+      "content": {
+        "zh-CN": {
+          "heading": "两组个体的公平正则梯度曲线",
+          "analysis": "两幅图用粗灰零线分开梯度正负，彩色点型区分四种正则项。总体正例率的黑实线位置固定，群体正例率的虚线分居其两侧，提示两组得分调整方向的差别。",
+          "draw": "并列绘制两个敏感属性组的得分与归一化梯度，纵轴共享正负范围。用四种点型和颜色编码正则项，以实虚竖线分别标总体和组内正例率，图例贯穿顶部。",
+          "revise": "减薄灰色零线，沿重合曲线交替放置绿圆和棕菱形标记。给横轴两端留微小外边距，让紧贴零分与满分的急转段露出，同时保留两条正例率线的相对位置。"
+        }
+      }
+    },
+    {
+      "id": "f64781241461",
+      "title": "FedGPS: Statistical Rectification Against Data Heterogeneity in Federated Learning",
+      "authors": "Zhiqin Yang, Yonggang Zhang, Chenxin Li, Yiu-ming Cheung, Bo Han, Yixuan Yuan",
+      "rank": "Poster",
+      "sha256": "a1032d57ae58dafb7343c4380fb618cbbce41a869d48cc56cfa68b817dc931a7",
+      "sourcePdfSha256": "0161be7b114001659a8acb1377ab83dc4b82b7fff71699d25fd621b1067b7a17",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.20250",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/f64781241461.png",
+      "paper": "https://arxiv.org/abs/2510.20250",
+      "conference": "https://neurips.cc/virtual/2025/poster/116476",
+      "pdf": "https://arxiv.org/pdf/2510.20250#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双数据集临界距离秩图",
+          "analysis": "两幅图上方都放置秩刻度和临界距离标尺，细折线把两侧的算法名接到各自平均秩，轴下多层粗横线标示检验中差异不显著的算法组。",
+          "draw": "为两个数据集并排绘制Nemenyi 检验秩图。统一刻度方向，轴上画各自的临界距离，轴下用分层粗线连接同组秩位置，再向左右分引算法名。",
+          "revise": "把平均秩相近的引线在下方分层折出，保留它们在刻度轴上的真实落点。缩细竖引线，检查每根粗横线的起止端与组内首末算法对应。"
+        }
+      }
+    },
+    {
+      "id": "5df256a3a234",
+      "title": "GraphEval: A Lightweight Graph-Based LLM Framework for Idea Evaluation",
+      "authors": "Tao Feng, Yihang Sun, Jiaxuan You",
+      "rank": "Poster",
+      "sha256": "549c10b1a5380b42b8aa38ba0e69f378a3eb8c3894a3fca1712e6a9470bbb51d",
+      "sourcePdfSha256": "aa669cc73ba88a3224bba7417dee401d857a60f0cbcce06cdcba5f0456a0ea73",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.12600",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/5df256a3a234.png",
+      "paper": "https://arxiv.org/abs/2503.12600",
+      "conference": "https://iclr.cc/virtual/2025/poster/30947",
+      "pdf": "https://arxiv.org/pdf/2503.12600#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "提示措辞与评审结果的同色对照",
+          "analysis": "竖虚线把提示差异与固定评审对象分开。左侧将变动语句分成粉蓝两类，右侧三行结果沿用黑、粉、蓝标识，可横向追踪不同措辞对应的分数和决定。",
+          "draw": "做一张双栏文本对照图。左边保留共用提示背景，仅给两处措辞变体加不同底色；右边放固定摘要和三行评审结果，以对应色块连接各条件与评价。",
+          "revise": "把左上过浅的粉蓝字改成深色字配浅底，左右栏都给高亮条留内边距。让右栏分数和决定按列排齐，核对每种颜色关联的提示条件和结果。"
+        }
+      }
+    },
+    {
+      "id": "2f55fceb0bd6",
+      "title": "TimeBase: The Power of Minimalism in Efficient Long-term Time Series Forecasting",
+      "authors": "Qihe Huang, Zhengyang Zhou, Kuo Yang, Zhongchao Yi, Xu Wang, Yang Wang",
+      "rank": "Spotlight",
+      "sha256": "9573b45ba353de1ce22b465f10b26166e7e2f4c4f02e04623282a05911ce5414",
+      "sourcePdfSha256": "ae49fe3272953047be604abc49e0670657a21544c1fb292119a30219f5384f25",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/2f55fceb0bd6.png",
+      "paper": "https://proceedings.mlr.press/v267/huang25az.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45815",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "分段相关矩阵与奇异值尾部放大",
+          "analysis": "青色序列由竖虚线切成十二段，下方同编号矩阵用蓝绿色展示两两相关。右侧多种空心标记描出不同数据集的奇异值衰减，嵌图放大接近零的尾部。",
+          "draw": "将时序片段和相关热图上下对齐，框出一对相似片段并指向相应系数。旁边绘制各数据集的奇异值谱，用同形同色的标记在嵌图中重画低值区间。",
+          "revise": "把两段斜体说明移出片段编号所在行，细化矩阵中的高亮框，按底色明暗切换数字颜色。缩小右图主曲线点标，保留嵌图对应的索引起点和独立纵轴。"
+        }
+      }
+    },
+    {
+      "id": "0f195f531c38",
+      "title": "Towards Robustness and Explainability of Automatic Algorithm Selection",
+      "authors": "Xingyu Wu, Jibin Wu, Yu Zhou, Liang Feng, Kc Tan",
+      "rank": "Spotlight",
+      "sha256": "2d17fd0c50fd7b447b9e6148a669002e8fc5c7fa5166267b6e73173bd713dca2",
+      "sourcePdfSha256": "ce202793225dee976732d8cadcab8a2641f94fbfde7a0a8150256ffd2f0125d3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/0f195f531c38.png",
+      "paper": "https://proceedings.mlr.press/v267/wu25aj.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45808",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Dimension Training Testing",
+      "content": {
+        "zh-CN": {
+          "heading": "算法选择的分布迁移与决策变化",
+          "analysis": "左上用四条曲线展示模型热度变化，左下在两幅同心圆坐标中对比训练和测试样本。右栏以特征平面上的位移和锥体上方的红箭关联输入干预与算法选择变化。",
+          "draw": "将时间趋势和样本偏移分上下两图，训练点云沿水平方向散布，测试点云按原分布上移。在右栏以两处特征位置对应两个算法锥体，分别标模型解释和实例解释。",
+          "revise": "减少左上折线圆点对相邻曲线的遮挡，将长图例分两行。使两张点云的轴向和圆心高度一致，右侧将灰色特征位移箭头与顶部红色选择变化箭头对齐。"
+        }
+      }
+    },
+    {
+      "id": "856ccdcb330b",
+      "title": "When and How Does CLIP Enable Domain and Compositional Generalization?",
+      "authors": "Elias Kempf, Simon Schrodi, Max Argus, Thomas Brox",
+      "rank": "Spotlight",
+      "sha256": "e9e94d9056c06b28a6eeaaa534c3dad15138a2e46403b66ddfb12e20d1eb3454",
+      "sourcePdfSha256": "3312f5d57674943fb472fcefc36e423089299053ab42cb564779b07a3b881a37",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/856ccdcb330b.png",
+      "paper": "https://proceedings.mlr.press/v267/kempf25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45573",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Natural-only CG low-diversity Leave-out-domain",
+      "content": {
+        "zh-CN": {
+          "heading": "四种训练域组合与域外测试",
+          "analysis": "左侧四个网格用颜色区分图像域、形状区分类别组、深浅表示是否纳入训练。右侧蓝色圆点限定测试组合，下方横条比较四种训练配置的域外表现。",
+          "draw": "画二乘二训练集矩阵，固定方块和圆点位置，仅改变自然域、测试域及其他域的可见组合。中间放三层图例，右侧先画蓝圆测试集，再用同名横条展示各配置得分。",
+          "revise": "强化未纳入训练的浅色符号轮廓，保留深浅差别。在四个网格标题与右侧同名横条旁加配对编号，避免阅读顺序不同造成误读，测试集仍只出现蓝色圆点。"
+        }
+      }
+    }
+  ]
+}

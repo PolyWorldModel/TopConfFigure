@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 16,
+  "pages": 19,
+  "next": "data/agent/inference/17.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "caa2d62bc83c",
+      "title": "The Synergy of LLMs & RL Unlocks Offline Learning of Generalizable Language-Conditioned Policies with Low-fidelity Data",
+      "authors": "Thomas Pouplin, Kasia Kobalczyk, Hao Sun, Mihaela Van Der Schaar",
+      "rank": "Spotlight",
+      "sha256": "88bbdc2a790441a866c28faf4692fe8a3db296f7e1253da9818a8f2862ae52cb",
+      "sourcePdfSha256": "50cfc1316526833ecebebe7cbe7fba373a140583c021f9e28316fc0c07e3d0a2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/caa2d62bc83c.png",
+      "paper": "https://proceedings.mlr.press/v267/pouplin25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46412",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "policies state transitions Unseen state",
+      "content": {
+        "zh-CN": {
+          "heading": "从未标注轨迹到新目标策略",
+          "analysis": "左侧虚框把未标注转移与自然语言目标送去事后标注，中央离线学习生成多张策略卡。右侧经监督微调后汇入新目标和未见状态，输出动作。",
+          "draw": "用两块淡紫虚框区分语言模型增强数据和泛化策略的角色。沿横向粗箭放三个编号步骤，用同色标签将自然语言目标、抽象轨迹和学习到的策略一一串联。",
+          "revise": "加宽竖排步骤条，拉开文字与箭头尖端的间距。把右上方新目标和未见状态的汇合线完整露出，确认它们只进入微调后的策略评估环节。"
+        }
+      }
+    },
+    {
+      "id": "7057bc04970e",
+      "title": "d$^2$Cache: Accelerating Diffusion-Based LLMs via Dual Adaptive Caching",
+      "authors": "Yuchu Jiang, Yue Cai, Xiangzhong Luo, Jiale Fu, Jiarui Wang, Chonghan Liu, Xu Yang",
+      "rank": "Poster",
+      "sha256": "b847fdeb0c861b77f3ef73ea6d11ad929742d5331b89d1bc096109e32089e04e",
+      "sourcePdfSha256": "133dcaa73873ac1a25cd96345e309972755c23a37518a7f4e808b03c958bdb5c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.23094",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/7057bc04970e.png",
+      "paper": "https://arxiv.org/abs/2509.23094",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009386",
+      "pdf": "https://arxiv.org/pdf/2509.23094#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Masked token Decoded token Cached token",
+      "content": {
+        "zh-CN": {
+          "heading": "双向注意力的两轮选词缓存",
+          "analysis": "左侧对齐相邻时间步，黄实弧和灰虚弧区分新算与复用的注意力。右侧以红、紫两行按不同依据勾选更新位置，蓝块标出下一步的缓存项。",
+          "draw": "并排放因果和双向注意力的小序列，用上下弧线表示交互方向。右侧扩成十列，先按置信度筛遮盖词，再按注意力筛剩余词，逐列对齐勾选与缓存状态。",
+          "revise": "把竖排缓存计数移至右面板下方，给紫色筛选行的留空位置加浅色列引导。逐列核对两轮勾选互斥，末行五个蓝块与未勾选位置一致。"
+        }
+      }
+    },
+    {
+      "id": "33e1d427620c",
+      "title": "Subliminal Learning as Trait-Direction Drift: A Mechanism and Targeted Control under SFT Distillation",
+      "authors": "Zhixuan Liu, Zhichen Dong, Yuyu Fan, Xiangtian Li, Chao Yang",
+      "rank": "Poster",
+      "sha256": "fa5c64c36dd222a36a05d10cc6c7c83ef62725bc989972abdece967d296fa489",
+      "sourcePdfSha256": "6a6b2779edf1d7b021061e9e30fc5cb854af78bba74dce786604b1dcf794ccbd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.01091",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/33e1d427620c.png",
+      "paper": "https://arxiv.org/abs/2609.01091",
+      "conference": "https://neurips.cc/virtual/2026/poster/154775",
+      "pdf": "https://arxiv.org/pdf/2609.01091#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "猫头鹰偏好沿特质方向迁移",
+          "analysis": "四栏从教师偏好走到学生回答，蓝橙机器人呼应起始与偏置状态。中间用两个样本在同一方向的投影表示偏好差，再用学生状态点的位移解释行为变化。",
+          "draw": "用猫头鹰图标串联教师提示与学生评测，中间插入仅含数字的蒸馏任务。在两组等高圈上画样本向量及沿特质方向的投影，邻栏画监督微调前后的状态点。",
+          "revise": "移开压在同心圈上的偏好差标题，将两个样本的蓝色虚向量和红色投影分层。缩窄跨栏的浅橙色箭身，让学生的初末状态和特质轴箭头完整露出。"
+        }
+      }
+    },
+    {
+      "id": "ee7fcb99c2a1",
+      "title": "Ground-Compose-Reinforce: Grounding Language in Agentic Behaviours using Limited Data",
+      "authors": "Andrew C. Li, Toryn Q. Klassen, Andrew Wang, Parand A. Alamdari, Sheila A. McIlraith",
+      "rank": "Poster",
+      "sha256": "012afef7c441d7d566dbc44d8f40d1ed7cfa7750a5e2193fb35cfe79819e8eb1",
+      "sourcePdfSha256": "eb4c692550fd76daf22f8741cccbbbe568630d0145e87acc07ca09ac553d4d1e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2507.10741",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/ee7fcb99c2a1.png",
+      "paper": "https://arxiv.org/abs/2507.10741",
+      "conference": "https://neurips.cc/virtual/2025/poster/118635",
+      "pdf": "https://arxiv.org/pdf/2507.10741#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "积木抓取任务的奖励生成",
+          "analysis": "上层轨迹和命题标签监督网络输出真值及进度。下层按蓝绿红顺序画出奖励机，绿色虚线将网络、奖励机与环境观测汇入奖励云，再送入智能体回路。",
+          "draw": "以上下两个点线框分隔预训练和行为学习。上方让机械臂观测与抓取命题共同进网，下方将可选语言指令接到彩色积木状态链，居中汇总奖励并连到右侧强化学习环。",
+          "revise": "加深左下可选指令的浅粉字与浅蓝折箭，用细虚框保留可选含义。下移奖励机转移标签，分清三个色块和对应奖励值，绿色反馈线避开环境观测文字。"
+        }
+      }
+    },
+    {
+      "id": "4e497501515c",
+      "title": "Latent Spherical Flow Policy for Reinforcement Learning with Combinatorial Actions",
+      "authors": "Lingkai Kong, Anagha Satish, Hezi Jiang, Akseli Kangaslahti, Andrew Ma, Wenbo Chen, Mingxiao Song, Lily Xu, Milind Tambe",
+      "rank": "Spotlight",
+      "sha256": "0aa2b70b01f41562e1d5fcef33cb2638cdbd2dbe70ce495ce9802ce45d00143c",
+      "sourcePdfSha256": "24ae95b470de300c5aac9935269fe5c490e499d24268d030989e232108753d7e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/4e497501515c.png",
+      "paper": "https://proceedings.mlr.press/v306/kong26e.html",
+      "conference": "https://icml.cc/virtual/2026/poster/66809",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Weighted flow Weight Bellman",
+      "content": {
+        "zh-CN": {
+          "heading": "球面策略与组合求解器双回路",
+          "analysis": "上层蓝线从状态经过球面策略和组合优化求解器到动作。下层把采样方向分给价值评估和扰动核，绿色目标更新与紫色加权流匹配形成两条不同的反传路径。",
+          "draw": "用带热斑的球体表示代价方向分布，向右连接推理求解器。向下分支送入评价器及球面扰动核，经另一求解器与环境交互，再画平滑贝尔曼目标和加权流匹配反馈。",
+          "revise": "将横跨绿紫分区的评价器置于独立白底节点，错开蓝色采样分线和绿色反传端点。上下求解器保持同宽，突出下层代价变量的波浪号，避免混淆原方向与扰动方向。"
+        }
+      }
+    },
+    {
+      "id": "81e362e2c367",
+      "title": "Iterative Tool Usage Exploration for Multimodal Agents via Step-wise Preference Tuning",
+      "authors": "Pengxiang Li, Zhi Gao, Bofei Zhang, Yapeng Mi, Xiaojian Ma, Chenrui Shi, Tao Yuan, Yuwei Wu, Yunde Jia, Song-Chun Zhu, Qing Li",
+      "rank": "Poster",
+      "sha256": "611f7bdadb75def4e72486225662e03a02fb68fdf60f4a250fcf42639e0fae76",
+      "sourcePdfSha256": "652595d5b58ca7b15e132c293e6c5d817cbba31610170168b0cc79b7697095b8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.21561",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/81e362e2c367.png",
+      "paper": "https://arxiv.org/abs/2504.21561",
+      "conference": "https://neurips.cc/virtual/2025/poster/115154",
+      "pdf": "https://arxiv.org/pdf/2504.21561#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Task Task Generation Step Sampling",
+      "content": {
+        "zh-CN": {
+          "heading": "逐步工具调用的偏好训练环",
+          "analysis": "四个横向圆角框依次生成任务、采样步骤、核验和调优。橙色思路与代码对应绿色工具结果，获奖步骤在右侧组成两组偏好对，底部粗回线连接两个控制器。",
+          "draw": "从任务种子生成查询、文件和图片，画出控制器提出的三组思路与代码及工具返回值。以奖章标出核验选中的步骤，将其分别与其他候选配对训练，再回到采样控制器。",
+          "revise": "缩小采样与核验边界上的装饰机器人，避免遮住框线。对齐三行代码与结果，右侧两组偏好对之间增加间距，检查回路箭头落在采样控制器而非任务生成器。"
+        }
+      }
+    },
+    {
+      "id": "caf6081c71ab",
+      "title": "Knowledge Distillation of Uncertainty using Deep Latent Factor Model",
+      "authors": "Sehyun Park, Jongjin Lee, Yunseop Shin, Ilsang Ohn and Yongdai Kim",
+      "rank": "Poster",
+      "sha256": "e78cb88c1fde27ed8e036e4179fe9f3810d3ada31c0f72307d7f7f7bf2afdc68",
+      "sourcePdfSha256": "e8e161eb7b43392a81695944cc3f1624e7afea86133b2f06b76d283ee5f3ac77",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.19290",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/caf6081c71ab.png",
+      "paper": "https://arxiv.org/abs/2510.19290",
+      "conference": "https://neurips.cc/virtual/2025/poster/118932",
+      "pdf": "https://arxiv.org/pdf/2510.19290#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "教师集成到潜因子高斯蒸馏",
+          "analysis": "三个虚线面板分别展示教师训练、潜因子蒸馏与新样本推理。中栏共享主干分出均值和因子两支，乘加符号沿上升箭头排布，右栏用新采样的潜变量生成预测。",
+          "draw": "先将训练样本分送多个教师，再把教师集成接入共享主干和均值、因子双头。用自下而上的箭头串起潜变量、因子乘法与均值加法，最后单列新样本与高斯采样的预测过程。",
+          "revise": "减细中栏黑色上箭头，将乘号和加号分别对准因子头与均值头，给顶端学生输出留白。右栏将带撇号的采样变量与新数据入口分开，保留训练和推理的配色切换。"
+        }
+      }
+    },
+    {
+      "id": "da93aea99c0b",
+      "title": "Tracing Agentic Failure from the Flow of Success",
+      "authors": "Samuel Yeh, Yiwen Zhu, Shaleen Deep, Sharon Li",
+      "rank": "Poster",
+      "sha256": "e0586671bcef8c448df09353fc5e320bcc9e8329a7e8033f7ae9dafebdefba14",
+      "sourcePdfSha256": "66bab1884186e5a290f782d8d8e305c1f67efa541799f83b5c8bb70d2db8badb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.12747",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/da93aea99c0b.png",
+      "paper": "https://arxiv.org/abs/2607.12747",
+      "conference": "https://neurips.cc/virtual/2026/poster/151046",
+      "pdf": "https://arxiv.org/pdf/2607.12747#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Failure Trajectory Hidden Path Failure-Contributing Step",
+      "content": {
+        "zh-CN": {
+          "heading": "双栏隐路径定位异常步骤",
+          "analysis": "左右上排将动作映成虚线连接的隐状态，下排用深绿曲线描出隐路径。推理栏的橙色动作对应离开曲线的点，双向虚线标出偏差。",
+          "draw": "并排展示成功轨迹训练和失败轨迹推理，动作与状态用不同色块交替排放。左下写重建损失，右下冻结模型，用橙色竖向距离连接异常实测点与预测点。",
+          "revise": "压低水平参考轴的明度，给训练损失公式让出净空。把右侧两对橙色偏差端点分别与上排异常动作对齐，保留火焰和雪花的训练状态区分。"
+        }
+      }
+    }
+  ]
+}

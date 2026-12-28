@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 14,
+  "pages": 20,
+  "next": "data/agent/architecture/15.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "ab024b635b38",
+      "title": "DeepGate4: Efficient and Effective Representation Learning for Circuit Design at Scale",
+      "authors": "Ziyang Zheng, Shan Huang, Jianyuan Zhong, Zhengyuan Shi, Guohao Dai, Ningyi Xu, Qiang Xu",
+      "rank": "Poster",
+      "sha256": "f3fa86abb0a727e8b128e8124996769d9fbdb16d59e53865f9d5793364dbbedb",
+      "sourcePdfSha256": "507504110b159a6a124fd8e0f65eab8f8b921169d8573c775107ff6fa7850354",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.01681",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/ab024b635b38.png",
+      "paper": "https://arxiv.org/abs/2502.01681",
+      "conference": "https://iclr.cc/virtual/2025/poster/29131",
+      "pdf": "https://arxiv.org/pdf/2502.01681#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "DeepGate2 DeepGate3 Gate-Level",
+      "content": {
+        "zh-CN": {
+          "heading": "嵌套灰框中的电路表征模型",
+          "analysis": "左侧两幅门电路向右输送图结构，深灰内框演示逐节点消息传递，绿黄两列嵌入接入浅灰外框的变换器。顶部连接模式另走一条长线参与细化。",
+          "draw": "将早期图网络画成新版模型内部的深灰模块，用两幅有向图和红色短箭头展示消息传递次序。并列两类嵌入，将连接矩阵从上方送入细化层，分出图级与门级任务。",
+          "revise": "缩短两块变换器内竖排文字的阅读路径，可改用加宽横排。保留连接矩阵到细化层的下行箭头，给绕过池化层的门级分支留出清楚的通道。"
+        }
+      }
+    },
+    {
+      "id": "1b0aba06c724",
+      "title": "SEA: State-Exchange Attention for High-Fidelity Physics Based Transformers",
+      "authors": "Parsa Esmati, Amirhossein Dadashzadeh, Vahid Goodarzi, Nicolas Larrosa, Nicolò Grilli",
+      "rank": "Poster",
+      "sha256": "77b27fed5a78e61856c2637942a079104d742088841bdf96c1ca138e4fdf8d50",
+      "sourcePdfSha256": "0d90f492c2fbb5367671b533da75ddd3f3a05165224e559a06bedde09722ef8c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.15495",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/1b0aba06c724.png",
+      "paper": "https://arxiv.org/abs/2410.15495",
+      "conference": "https://neurips.cc/virtual/2024/poster/96727",
+      "pdf": "https://arxiv.org/pdf/2410.15495#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "square",
+      "featured": false,
+      "keywords": "MHSA Mesh MLP (On patch)",
+      "content": {
+        "zh-CN": {
+          "heading": "从绕流网格到注意力嵌入",
+          "analysis": "左上三帧绕流场沿时间错叠，下方彩色分块保留圆柱附近的密网格。逐块映射与波形编码相加后，路线向右折返上行，穿过归一化与多头注意力。",
+          "draw": "采用折返式布局，从连续流场快照下引出分块网格，在圆柱周围画出局部加密。下接逐块映射和位置编码加法节点，再向右上布置归一化、注意力和残差汇合。",
+          "revise": "压低各网格块底色饱和度以显出细网，尤其保留圆柱边界的密度变化。将右侧旁路与主干分开走线，使两次加法和进入注意力的三路箭头各自可辨。"
+        }
+      }
+    },
+    {
+      "id": "ecd660a5e272",
+      "title": "End-to-End Compression for Tabular Foundation Models",
+      "authors": "Guri Zabërgja, Rafiq Kamel, Arlind Kadra, Christian Frey, Josif Grabocka",
+      "rank": "Spotlight",
+      "sha256": "f03114bf40929022cd4cf3431834bf0780948c41c3bdf84a3e38cd4f35a85d1d",
+      "sourcePdfSha256": "ccf9bc26f4246ee1c5e3ce91a705f4e171ee0f3f72d8ceeabe2a37a5cd1109f4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/ecd660a5e272.png",
+      "paper": "https://proceedings.mlr.press/v306/zabergja26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65994",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Transpose Bi-Directional Transformer",
+      "content": {
+        "zh-CN": {
+          "heading": "表格压缩与预测的双塔连接",
+          "analysis": "两座自下而上的变换器由虚框标出重复层，左塔接训练表与占位表，压缩结果经中央感知机绕至右塔底部，与测试嵌入汇合后向上输出预测。",
+          "draw": "用两座独立竖塔展示联合训练，蓝框放嵌入层，黄绿交替表示注意力与转置。左塔顶部截取压缩数据，经折线和感知机送往右塔输入，外侧标明各步张量维度。",
+          "revise": "将分散的维度公式按左右塔对应层对齐，给中间折线路径留出完整空白。区分两套嵌入的下标，核对压缩行数与测试行数在右塔拼接后的维度。"
+        }
+      }
+    },
+    {
+      "id": "2e69be7a1015",
+      "title": "SAVE: A Generalizable Framework for Multi-Condition Single-Cell Generation with Gene Block Attention",
+      "authors": "Jiahao Li, Jiayi Dong, Peng Ye, Xiaochi Zhou, Haohai Lu, Fei Wang",
+      "rank": "Poster",
+      "sha256": "3f5d43e1ee66464c601479f4fe7851882cd6ebf58171a82cbbc90305e70deae2",
+      "sourcePdfSha256": "f9e7bb6853f2e06622cf2b53f0b4a3ee82a57180e5470de7a09b962be964a9a8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.16776",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/2e69be7a1015.png",
+      "paper": "https://arxiv.org/abs/2604.16776",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007716",
+      "pdf": "https://arxiv.org/pdf/2604.16776#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Latent Prior Noise",
+      "content": {
+        "zh-CN": {
+          "heading": "分块张量串联压缩与条件生成",
+          "analysis": "左栏从嵌入聚类和输入矩阵形成彩色分块张量，底部蓝橙编解码器夹住潜变量。上方绿色网络注入条件，虚线将生成潜变量接入解码器并通向右侧重建。",
+          "draw": "用左中右三区组织分块、潜空间建模与重建。中央下层画压缩和解码，上层画条件流轨迹。实线示确定性计算或训练，虚线示推理，粗绿线专门追踪条件与时间输入。",
+          "revise": "把穿过自编码器标题的竖虚线平移到空白处再折回解码器，检查两端张量的分块颜色和维度标记一致。右上图例分别示范黑实线、黑虚线和粗绿线。"
+        }
+      }
+    },
+    {
+      "id": "9099dfc0687d",
+      "title": "Bayesian Ego-graph inference for Networked Multi-Agent Reinforcement Learning",
+      "authors": "Wei Duan, Jie Lu, Junyu Xuan",
+      "rank": "Poster",
+      "sha256": "6ff918a337b80757f50d3ee154ba3cd0674c717e9f23fe18ac509fde29b82112",
+      "sourcePdfSha256": "1625113e8a144d9bac33d6d8168bd83c29b5bfd21a9fda9b16b6df9d9560d5cc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.16606",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/9099dfc0687d.png",
+      "paper": "https://arxiv.org/abs/2509.16606",
+      "conference": "https://neurips.cc/virtual/2025/poster/119992",
+      "pdf": "https://arxiv.org/pdf/2509.16606#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "从全局图到双邻域采样推断",
+          "analysis": "虚线左侧全局网络向下连接两项损失，右侧在同一网络中突出两个局部中心。上下两行各用双色分布、采样箭头和灰化邻边展示推断出的个体交互图。",
+          "draw": "左端画全局状态及损失，右端从原网络选出两个中心和各自邻居。按行连接局部数据公式、分布拟合、采样后的星形图与策略端，借灰边保留未选邻居的位置。",
+          "revise": "在两行分布曲线下方为散度公式预留独立高度，防止与长折线相碰。逐行核准中心节点、掩码下标和策略下标，灰色未选边与有效入边区分粗细。"
+        }
+      }
+    },
+    {
+      "id": "78b733beb533",
+      "title": "TESTAM: A Time-Enhanced Spatio-Temporal Attention Model with Mixture of Experts",
+      "authors": "Hyunwook Lee, Sungahn Ko",
+      "rank": "Poster",
+      "sha256": "5b3ef0a054fc9cb78d99ff94528ac82bd84b9feaf7d8692041c7f5cc00c58074",
+      "sourcePdfSha256": "26fce232252b793c24abd97c6bb1f114352700f9faeaea2118596977a8bbd92a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.02600",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/78b733beb533.png",
+      "paper": "https://arxiv.org/abs/2403.02600",
+      "conference": "https://iclr.cc/virtual/2024/poster/18800",
+      "pdf": "https://arxiv.org/pdf/2403.02600#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "时空专家路由与跨层连边",
+          "analysis": "左列展开专家内部的时间输入和残差层，中列三路专家接入门控与单路选择，点划线回传误差。右列用成对斜平面区分层内黑色连接和跨层红色信息流。",
+          "draw": "将时空专家网络分成单个专家、三专家路由和空间算子三栏。输入自下而上，旁接元节点库及距离模块，右栏用同色节点对齐三种算子的上下层。",
+          "revise": "给中栏通往成对距离的三条横线留出不同高度，明确它们与竖线交叉处的接入关系。加粗右栏细红线，逐一核对恒等、自适应和注意力的来源节点。"
+        }
+      }
+    },
+    {
+      "id": "30bc808585e5",
+      "title": "SPREAD: Sampling-based Pareto front Refinement via Efficient Adaptive Diffusion",
+      "authors": "Sedjro Salomon Hotegni, Sebastian Peitz",
+      "rank": "Poster",
+      "sha256": "8ca6d69bc247f22ac7f9e836baefeb666cb707636e7d44eccf413d4f40994832",
+      "sourcePdfSha256": "ecd8b071c983943f6acd4cbd0212198f217534dc18b250d9fc58e57a986cf69c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.21058",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/30bc808585e5.png",
+      "paper": "https://arxiv.org/abs/2509.21058",
+      "conference": "https://iclr.cc/virtual/2026/poster/10011578",
+      "pdf": "https://arxiv.org/pdf/2509.21058#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Input Projection Layer Norm Embed",
+      "content": {
+        "zh-CN": {
+          "heading": "双条件拼接的扩散残差块",
+          "analysis": "顶部横贯三处加号的通路串起自注意力、交叉注意力和前馈层。下方时间与目标值分别嵌入，粉橙双路在拼接符号汇合后向上进入交叉注意力。",
+          "draw": "画横向重复的扩散Transformer块，每个子层先归一化再绕回主路相加。把带噪点输入与噪声预测放在两端，双条件从下接入，逐层标出张量形状。",
+          "revise": "加深输入输出框内较淡的数学下标，将拼接尺寸移到汇合点左侧独立位置。确保双色支路仅并入交叉注意力，并使拼接符号和逐元素加号清楚有别。"
+        }
+      }
+    },
+    {
+      "id": "9f94ba47f9d6",
+      "title": "ClusterFusion: Expanding Operator Fusion Scope for LLM Inference via Cluster-Level Collective Primitive",
+      "authors": "Xinhao Luo, Zihan Liu, Yangjie Zhou, Shihan Fang, Ziyu Huang, Yu Feng, Chen Zhang, Shixuan Sun, Zhenzhe Zheng, Jingwen Leng, Minyi Guo",
+      "rank": "Poster",
+      "sha256": "bc6c5a790be01eab03991190628024f09007469ef67bcea2a172acb2888dfde3",
+      "sourcePdfSha256": "c5817c2672ed33944546712b9a5fe1db6b77dc40ef03e87d0cf5773eabb03bc9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2508.18850",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/9f94ba47f9d6.png",
+      "paper": "https://arxiv.org/abs/2508.18850",
+      "conference": "https://neurips.cc/virtual/2025/poster/116910",
+      "pdf": "https://arxiv.org/pdf/2508.18850#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Proj Attention Output",
+      "content": {
+        "zh-CN": {
+          "heading": "残差双回路与推理延迟构成",
+          "analysis": "左图从归一化和QKV投影进入橙色注意力块，底部两条旁路分别接加号。右图三根堆叠柱按序列长度排列，浅黄解码段与浅绿预填充段共同构成延迟。",
+          "draw": "左宽右窄布局展示Transformer块和耗时分解，分开标出进入注意力的三条输入及两次残差相加。右图按序列长度画毫秒堆叠柱，另标各柱解码占比。",
+          "revise": "将残差折线和虚框底边拉开，保持第二段旁路从首个加号之后引出。放大右侧短柱的百分比引线，让最底部绿色薄段仍按真实比例显示。"
+        }
+      }
+    }
+  ]
+}

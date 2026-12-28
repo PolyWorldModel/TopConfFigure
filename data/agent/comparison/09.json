@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 9,
+  "pages": 32,
+  "next": "data/agent/comparison/10.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "eda14d2327ad",
+      "title": "Masks, Signs, And Learning Rate Rewinding",
+      "authors": "Advait Gadhikar and Rebekka Burkholz",
+      "rank": "Spotlight",
+      "sha256": "93d9ec81a2cfdbe567715d08c0675ccf38888923ee5f78f4e1d46c7e4c8cfc6a",
+      "sourcePdfSha256": "b368c68e631da97a06baf023a2f50b9186f7c6143987da4a5608486bb644659c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.19262",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/eda14d2327ad.png",
+      "paper": "https://arxiv.org/abs/2402.19262",
+      "conference": "https://iclr.cc/virtual/2024/poster/17734",
+      "pdf": "https://arxiv.org/pdf/2402.19262#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "剪枝回绕的符号象限与网络序列",
+          "analysis": "上排黄红象限与蓝勾红叉标记不同初始符号下的成败。下排橙色目标网络旁，两组蓝色节点图用虚实边展示剪枝过程，弧形回箭头只出现在中组。",
+          "draw": "将目标网络、IMP 和 LRR 分三组排版。每组上方以权重和输出系数为坐标画成功区域，下方逐步展示保留连接，在首末网络标出关键权重的初始正负。",
+          "revise": "放大象限图中的变量与零时刻括号，让中组两条回箭头错开落点。保持左上象限在两种方法中的颜色差别，核对末步虚实边和权重符号。"
+        }
+      }
+    },
+    {
+      "id": "07eba763629f",
+      "title": "Composite Flow Matching for Reinforcement Learning with Shifted-Dynamics Data",
+      "authors": "Lingkai Kong, Haichuan Wang, Tonghan Wang, Guojun Xiong, Milind Tambe",
+      "rank": "Spotlight",
+      "sha256": "e2ea8360e09af40858b4769df4e4a675f67d145a30dfb1c23ce37e7825beb62e",
+      "sourcePdfSha256": "4a194448feddcd98d00a48f7b0f2e10ce2ceb1bbcd515b61fa79ff1495407f42",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.23062",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/07eba763629f.png",
+      "paper": "https://arxiv.org/abs/2505.23062",
+      "conference": "https://neurips.cc/virtual/2025/poster/119685",
+      "pdf": "https://arxiv.org/pdf/2505.23062#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Composite Flow Dynamics Gap Direct Flow",
+      "content": {
+        "zh-CN": {
+          "heading": "直接流与复合流的分布迁移",
+          "analysis": "两幅图都从左下蓝色潜分布走向右上红色在线分布。右图额外经过绿色离线分布，红色双向虚线沿第二段标注动力学差距，与黑色运输方向区分。",
+          "draw": "在两块等宽背景上复用蓝红渐变密度团，左侧一支直箭头连接两端，右侧插入绿色中间态并分段运输。沿后半程平移画双向虚线，旁注对应距离符号。",
+          "revise": "提高浅底上分布名称的对比度，把红色距离说明移到双向线的左上方。保持中间态两支黑箭头首尾可辨，核对左右在线终点采用不同的步序下标。"
+        }
+      }
+    },
+    {
+      "id": "64c808578a77",
+      "title": "Exploring the Deep Fusion of Large Language Models and Diffusion Transformers for Text-to-Image Synthesis",
+      "authors": "Bingda Tang, Boyang Zheng, Xichen Pan, Sayak Paul, Saining Xie",
+      "rank": "Poster",
+      "sha256": "2971d4a03e6178e61a0531b523d480b469db649de8f0cac825ac49b3336fe65d",
+      "sourcePdfSha256": "49613e3ff30264fc19abf5d7c232863c53e0afcf3a1d3443dd30f15646bcb748",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.10046",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/64c808578a77.png",
+      "paper": "https://arxiv.org/abs/2505.10046",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/32543",
+      "pdf": "https://arxiv.org/pdf/2505.10046#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Attention Shared-Attention",
+      "content": {
+        "zh-CN": {
+          "heading": "浅层注入与深层共享注意力",
+          "analysis": "左半蓝色语言模块以折箭头向红色扩散模块的注意力层送入表示。右半灰色共享注意力横跨两支，雪花和火焰逐层说明冻结与可训练部分。",
+          "draw": "用上下两行前馈层和投影层夹住灰色注意力条。浅融合保留两套独立模块及单向注入线，深融合把中条连通，蓝侧配雪花、红侧配火焰，底部标重复层数。",
+          "revise": "把左上折线起点对准语言模块上缘，补出走线留白。两栏的中间灰条等高，确保左边仍有分隔、右边完整贯通，分别核实重复次数的字母。"
+        }
+      }
+    },
+    {
+      "id": "1be333375058",
+      "title": "On Path to Multimodal Generalist: General-Level and General-Bench",
+      "authors": "Hao Fei, Yuan Zhou, Juncheng Li, Xiangtai Li, Qingshan Xu, Bobo Li, Shengqiong Wu, Yaoting Wang, Junbao Zhou, Jiahao Meng, Qingyu Shi, Zhiyuan Zhou, Liangtao Shi, Minghe Gao, Daoan Zhang, Zhiqi Ge, Siliang Tang, Kaihang Pan, Yaobo Ye, Haobo Yuan, Tao Zhang, Weiming Wu, Tianjie Ju, Zixiang Meng, Shilin Xu, Liyu Jia, Wentao Hu, Meng Luo, Jiebo Luo, Tat-Seng Chua, Shuicheng Yan, Hanwang Zhang",
+      "rank": "Oral",
+      "sha256": "c678aa5adbf81b24c92178efafeb68d425f80daee6e026452d01d2ca32f1f047",
+      "sourcePdfSha256": "87d0a193edb03f562a4bc3934e6cb2e44138c731f7f13013eda58fa5148783a6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/1be333375058.png",
+      "paper": "https://proceedings.mlr.press/v267/fei25a.html",
+      "conference": "https://icml.cc/virtual/2025/oral/47215",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "多模态单向支撑与双向协同",
+          "analysis": "语言、视频、音频、图像和省略节点在两侧位置相同。左边四支箭头从绿色语言节点向外发散，右边各节点双向相连，黄色椭圆将整体协同范围圈出。",
+          "draw": "以五个不同颜色的椭圆构成上下错开的节点组，左半仅突出底部语言节点并向其余节点发箭，右半沿相同坐标补齐双向关系，以淡黄背景区分理想模式。",
+          "revise": "减弱右图每个节点周边的发光效果，将多条连线在椭圆边缘的入点扇形错开。交叉处避免出现像节点的色斑，检查左图箭头均朝外、右图两端均有箭头。"
+        }
+      }
+    },
+    {
+      "id": "7f8109ed7675",
+      "title": "G-Zero: Self-Play for Open-Ended Generation from Zero Data",
+      "authors": "Chengsong Huang, Haolin Liu, Tong Zheng, Runpeng Dai, Langlin Huang, Jinyuan Li, Zongxia Li, Zhepei Wei, Yu Meng, Jiaxin Huang",
+      "rank": "Spotlight",
+      "sha256": "3cd367db141ded3dbdc665f016beba38017c922df7444b8b9771024f5fa8a167",
+      "sourcePdfSha256": "97ba152b7208e1d8d2f0f1bcf4fe293419e485a568217a6ed8ea50214f5357c9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.09959",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/7f8109ed7675.png",
+      "paper": "https://arxiv.org/abs/2605.09959",
+      "conference": "https://neurips.cc/virtual/2026/poster/152249",
+      "pdf": "https://arxiv.org/pdf/2605.09959#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "投票打分与提示偏好三栏图",
+          "analysis": "三栏共用蓝色问题框、绿色回答框和黄色输出框。左栏汇票，中栏侧接红色裁判，右栏虚线引入提示，两个答案之间的不等号点出偏好方向。",
+          "draw": "用手绘斜线填充的方框比较三类监督。第一栏三条回答汇成伪标签，第二栏裁判给出标量分，第三栏并列有无提示的回答，用小于号指向更受偏好的一侧。",
+          "revise": "把底部红字下移并为右栏换行留足宽度，避免压住黄色偏好框。缩小回答框内斜纹的对比度，确认虚线只标提示支路且小于号开口朝有提示的回答。"
+        }
+      }
+    },
+    {
+      "id": "c61e005020c6",
+      "title": "GENIUS: A Generative Framework for Universal Multimodal Search",
+      "authors": "Sungyeon Kim, Xinliang Zhu, Xiaofan Lin, Muhammet Bastan, Douglas Gray, Suha Kwak",
+      "rank": "Poster",
+      "sha256": "29fe67a69562fcbddeccd0ae74d441f2374ccbec3eefa7616898d328a5212dfb",
+      "sourcePdfSha256": "7cec3d5164da587c366fb219c70da563ef68c230d30702dcf6dfedd0a2e8ed0b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.19868",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/c61e005020c6.png",
+      "paper": "https://arxiv.org/abs/2503.19868",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/34701",
+      "pdf": "https://arxiv.org/pdf/2503.19868#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "Task-Specific Text IDs: 1 9 1 4 image with the",
+      "content": {
+        "zh-CN": {
+          "heading": "多模态检索的首位编码",
+          "analysis": "上半幅两栏分别输出相似度和单种图像编号，下半幅粉色长条贯穿三个指令实例。三组编号首位带下划线，对应文本、图像和图文对三种检索目标。",
+          "draw": "把检索方法画成自下而上阅读的两层图。上层并排双编码器和专用生成器，下层让三种输入穿过同一个多模态模型，在输出编号首位和指令目标词下加线呼应。",
+          "revise": "放宽上层两栏标题与灰色分隔线之间的缝隙，减轻模型块阴影。让下层三根箭头与各自编号居中对齐，检查首位下划线没有延伸到后续共享数字。"
+        }
+      }
+    },
+    {
+      "id": "315a3610986e",
+      "title": "ODE Discovery for Longitudinal Heterogeneous Treatment Effects Inference",
+      "authors": "Krzysztof Kacprzyk, Samuel Holt, Jeroen Berrevoets, Zhaozhi Qian, Mihaela van der Schaar",
+      "rank": "Spotlight",
+      "sha256": "2be3ffe267c00fe527d9002a8f899e814d1921459ec30af3eca74044e18cc329",
+      "sourcePdfSha256": "b2f4554886a958348e5ab4adc81a8ba705ea115097e1004dbb20e5b0d03f05f5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.10766",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/315a3610986e.png",
+      "paper": "https://arxiv.org/abs/2403.10766",
+      "conference": "https://iclr.cc/virtual/2024/poster/17759",
+      "pdf": "https://arxiv.org/pdf/2403.10766#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "边缘密度与个体治疗轨迹",
+          "analysis": "三个时间轴左缘都贴有红蓝密度，左图显示两组原始散点，中图密度重叠且每组配一条虚线，右图在淡化的样本上叠画成束实线，突出个体差异。",
+          "draw": "绘制三联纵向治疗示意图，在纵轴左侧填充两组条件密度。中间面板换成表征空间密度并配两条虚线，右侧恢复原空间，用同色多条微分方程轨迹表达个体拟合。",
+          "revise": "压缩三图间过宽的横向空白，给左侧竖排密度公式留足边距。把右图实线略微细化以看清交叉轨迹，核实只有中图的条件分布含表征映射符号。"
+        }
+      }
+    },
+    {
+      "id": "a8bd72ddaba0",
+      "title": "Learning to Theorize the World from Observation",
+      "authors": "Doojin Baek, Gyubin Lee, Junyeob Baek, Hosung Lee, Sungjin Ahn",
+      "rank": "Oral",
+      "sha256": "7e80866246f34756a22fb536aaf58272bd1ee0cdb04700ae71cf5af36f657885",
+      "sourcePdfSha256": "2b58ee2f383f275869b62e50c250b5c50cc52432604e36d6c66652511955a535",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/a8bd72ddaba0.png",
+      "paper": "https://proceedings.mlr.press/v306/baek26b.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71176",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "彩色积木变换的基元组合",
+          "analysis": "左侧黑底方格列出观察对，右侧上下两路用相同色码区分位移、旋转和上色。上路逐步组合后与目标相等，下路把动作捆绑，两个候选均与目标有别。",
+          "draw": "以彩色折角积木为例，左列摆放输入输出对，中间上行拆出可复用动作并配颜色词典，下行画绑定动作。右侧让两路处理同一新形状，分别用等号和不等号核对目标。",
+          "revise": "给动作箭头上方的彩色下标加高留白，拉开下路两条分叉线。沿上路逐格核查下移、变绿、旋转的次序，保留下路复合箭头的双色分段和两个候选。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 16,
+  "pages": 24,
+  "next": "data/agent/geometry/17.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "12784dda509a",
+      "title": "Is Complex Query Answering Really Complex?",
+      "authors": "Cosimo Gregucci, Bo Xiong, Daniel Hernández, Lorenzo Loconte, Pasquale Minervini, Steffen Staab, Antonio Vergari",
+      "rank": "Spotlight",
+      "sha256": "4cbbaa6034aec5155be4ef81c69ba957c6bb2f6ff46cd6eed345b99a72bfec29",
+      "sourcePdfSha256": "8881774091a95221f80455dc3ef49df004186e88399cfd149879f51a78d589d8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/12784dda509a.png",
+      "paper": "https://proceedings.mlr.press/v267/gregucci25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45905",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "training link missing link in a movie filmed in New",
+      "content": {
+        "zh-CN": {
+          "heading": "缺边组合拆解交汇查询难度",
+          "analysis": "青色双起点汇入橙色电影节点，再指向紫色演员节点。上方全虚线查询配自然语言与逻辑式，下方三例以实线替换不同已知边，展示剩余查询形态。",
+          "draw": "先画两个条件交汇后再投影的查询图，把变量颜色同步到右侧公式。下排固定拓扑，用实线标训练中已有的边、点线标缺边，分别标出三种剩余结构。",
+          "revise": "给下排电影名和演员名各留独立文字区，避免相邻引号粘连。统一虚边的点距并保留箭头，逐例核对一跳、两跳与交汇标签对应的缺边组合。"
+        }
+      }
+    },
+    {
+      "id": "dd5bd95532f1",
+      "title": "CSPO: Constraint-Sensitive Policy Optimization for Safe Reinforcement Learning",
+      "authors": "Ayoub Belouadah, Sylvain Kubler, Yves Le Traon",
+      "rank": "Spotlight",
+      "sha256": "37ced3966d920f7a38818b9351d8a2b632a305150c4c9ef74bc1f9b6d31e8771",
+      "sourcePdfSha256": "16bb42eb400a18f1b509d719fe65e42d56184f04a38ece8fab4e66cb443cb87e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.14415",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/dd5bd95532f1.png",
+      "paper": "https://arxiv.org/abs/2606.14415",
+      "conference": "https://icml.cc/virtual/2026/poster/66410",
+      "pdf": "https://arxiv.org/pdf/2606.14415#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "CSPO Primal-dual Steep constraint surface",
+      "content": {
+        "zh-CN": {
+          "heading": "约束边界两侧的策略迭代轨迹",
+          "analysis": "紫色粗线和浅色阴影区分约束边界与不可行域，虚线椭圆和密集点线分别标识目标与约束等值线。蓝色虚线路径左右摆动，橙色实线从同一起点靠近绿点。",
+          "draw": "在二维等值图上叠加两类线型，突出零约束边界并单侧着色。用同一蓝色起点绘制原始对偶与约束敏感更新轨迹，在点线密集区引箭头说明梯度特征。",
+          "revise": "减淡背景等值线，保留粗紫边界与蓝虚线交叉处的断续节奏。将陡峭区域注释移到上方空白处，确保橙色路径末端箭头和绿色安全点均可见。"
+        }
+      }
+    },
+    {
+      "id": "d5039732b33b",
+      "title": "ActSafe: Active Exploration with Safety Constraints for Reinforcement Learning",
+      "authors": "Yarden As, Bhavya Sukhija, Lenart Treven, Carmelo Sferrazza, Stelian Coros, Andreas Krause",
+      "rank": "Poster",
+      "sha256": "5954bd32677e69955c38ff2c70ef80c54bd842b10be1a0a4d152d4b532e77149",
+      "sourcePdfSha256": "7d8564ef0286a0266b195108a0df2b385fa57ab2a7fdbb47db9659ffa431c7c6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.09486",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/d5039732b33b.png",
+      "paper": "https://arxiv.org/abs/2410.09486",
+      "conference": "https://iclr.cc/virtual/2025/poster/29177",
+      "pdf": "https://arxiv.org/pdf/2410.09486#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "固定可达域内的安全集逐轮扩张",
+          "analysis": "三幅不规则轮廓和蓝星位置保持一致，浅色内区标出可达域。左图嵌套画出初始两轮安全集，随后橙色区域沿弯曲通道扩张，末图覆盖星形目标。",
+          "draw": "复制同一策略空间外廓和浅色可达域三次，固定最优策略星标。首幅在下端叠放两个小安全集并画探索虚箭头，后两幅让橙色边界逐步沿内区延伸。",
+          "revise": "增强可达域和外部底色之间的明度差，挪开首幅初始集合标记与虚箭头的重叠。末幅放大星标周围的局部留白，确保星心仍位于橙色边界内。"
+        }
+      }
+    },
+    {
+      "id": "7ea5776f2920",
+      "title": "Learning to Reason Efficiently with Discounted Reinforcement Learning",
+      "authors": "Alex Ayoub, Kavosh Asadi, Dale Schuurmans, Csaba Szepesvári, Karim Bouyarmane",
+      "rank": "Poster",
+      "sha256": "6da5677b5796631ae27a8d69ae93f98ee6267141b1da5b390f1980aae9ca4513",
+      "sourcePdfSha256": "1d9c39c195f6e096e2e8a6525ecd706b94478526cc5a69ca9f6c379e2ac7a598",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.23486",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/7ea5776f2920.png",
+      "paper": "https://arxiv.org/abs/2510.23486",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009533",
+      "pdf": "https://arxiv.org/pdf/2510.23486#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "sabs cont",
+      "content": {
+        "zh-CN": {
+          "heading": "长短路径分流的有限时域决策图",
+          "analysis": "起始状态伸出四条动作边，长弧直达目标或失败圆，另两条经中间状态继续。绿红节点以不同奖励通往同一灰色吸收态，最右自环标明后续回报。",
+          "draw": "用弧高区分同一起点发出的四种动作，在水平中线上放两个过渡状态。将成功、失败圆上下错开，分别标注进入吸收态的奖励，并给零回报自环留空间。",
+          "revise": "把最长上弧的动作标记移离画布顶边，错开两条指向中间状态的箭头。奖励文字紧贴各自终止边，保留吸收态的灰色虚轮廓与右侧自环方向。"
+        }
+      }
+    },
+    {
+      "id": "4e6b771e31f6",
+      "title": "Causal Modeling of Selection in Evolution",
+      "authors": "Haoyue Dai, Zeyu Tang, Peter Spirtes, Kun Zhang",
+      "rank": "Spotlight",
+      "sha256": "855a63ee7e7d90d679f5c5728c9064893e2ec392fc995ba03d1cfb24602577ae",
+      "sourcePdfSha256": "822fcfc9f403cec54faf2d69c76a11d134269bc6a18ed088da1d8b9d56c47929",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/4e6b771e31f6.png",
+      "paper": "https://proceedings.mlr.press/v306/dai26i.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61842",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "静态选择因果图的跨代展开",
+          "analysis": "左侧白圆变量汇向双圈选择节点，右侧虚线框展开初代、次代与末代。灰方块对应未观测变量，三条横向扰动链穿过代际间隔，末代观测变量恢复白圆。",
+          "draw": "先画紧凑静态选择图，再按代次展开为三列虚框。列内保留因果方向，列间用同下标的扰动变量串接并以省略号跳代，区分灰方块、白圆和点纹双圈。",
+          "revise": "使三条扰动传递线分别与对应方块中心等高，在跨过竖直因果边时留出可辨交叉。核查前两代选择节点的双圈点纹，末代保持原有观测节点构成。"
+        }
+      }
+    },
+    {
+      "id": "52413b6610cf",
+      "title": "Localizing Task Recognition and Task Learning in In-Context Learning via Attention Head Analysis",
+      "authors": "Haolin Yang, Hakaze Cho, Naoya Inoue",
+      "rank": "Poster",
+      "sha256": "30ab77cbe0c1550ef99b519508896c3a3827d7af60f5abb7520809171a7c9462",
+      "sourcePdfSha256": "88eafd7e0edd8505cba50a50ec57c113d1e006e02be51f72bfedd4666210c463",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.24164",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/52413b6610cf.png",
+      "paper": "https://arxiv.org/abs/2509.24164",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008131",
+      "pdf": "https://arxiv.org/pdf/2509.24164#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Task Recognition Task Learning TR Heads",
+      "content": {
+        "zh-CN": {
+          "heading": "任务识别和标签学习的两幅几何投影",
+          "analysis": "左栏以情感样例区分识别标签空间与学习标签映射。中栏蓝箭头把测试样本引向灰色子空间，右栏红色弧箭头与黑色虚轴展示两类样本的分离方向。",
+          "draw": "用三栏讲解注意力头作用，先以小型示例表配蓝红两条任务说明，再画带标签向量的斜平面和投影点云，最后放大平面视图，用相反弧箭头标两类移动。",
+          "revise": "将中图识别头文字移到蓝箭头上方，分开测试样本标题与正负类别色标。右图为红弧和边缘散点留间距，维持两类标签向量的朝向及对应点色。"
+        }
+      }
+    },
+    {
+      "id": "e71489baef21",
+      "title": "Clustering in Deep Stochastic Transformers",
+      "authors": "Lev Fedorov, Michael Eli Sander, Romuald Elie, Pierre Marion, Mathieu Lauriere",
+      "rank": "Spotlight",
+      "sha256": "f828fd2f65b451d9f7b38efdb92b02f1a398c8f4b227f7082559c4950b591311",
+      "sourcePdfSha256": "5310381b9971d5b59e2e0336431e27f9c451d725a46538832682792a3f329239",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/e71489baef21.png",
+      "paper": "https://proceedings.mlr.press/v306/fedorov26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61570",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "单位圆上的注意力场与切向投影",
+          "analysis": "黑色单位圆和右上、右下两个标记点在两图中保持不动，左图洋红箭头向圆外展开，右图箭头转沿圆周切线，直观呈现投影对方向的影响。",
+          "draw": "在两个等比例坐标系中复用单位圆、样本点及圆周采样位置。左侧绘原始注意力向量，右侧绘对应切空间投影，保留方向与相对长度，并把算子写在各图上方。",
+          "revise": "同步扩大两幅坐标图的外边距，使左侧最长向量的尖端离开边框。将右图短箭头置于圆线前方，保持箭尾落在圆周，两个黑点及上下标位置不动。"
+        }
+      }
+    },
+    {
+      "id": "d490d9a1ec8c",
+      "title": "Learning Causal Relations from Subsampled Time Series with Two Time-Slices",
+      "authors": "Anpeng Wu, Haoxuan Li, Kun Kuang, Zhang Keli, Fei Wu",
+      "rank": "Spotlight",
+      "sha256": "4a8abbee95dabb6bd7c6adfce1399c1126ebdc4b0fc821e6f2262f8d4e9eb9b7",
+      "sourcePdfSha256": "408eff95cd408827d2bc675e87b62164eb5208b5c90306838e6c77782c6d41cb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/d490d9a1ec8c.png",
+      "paper": "https://proceedings.mlr.press/v235/wu24p.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34953",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Time-Slices Spurious Edge to Descendant",
+      "content": {
+        "zh-CN": {
+          "heading": "双次观测下的因果图展开与排序",
+          "analysis": "上排从五节点摘要图展开四个时间片，实框保留两次观测，虚框夹住未测时刻。下排对照逐次移叶与后代分层，红色虚边揭示排序中的伪边。",
+          "draw": "画出带自环的因果图及其四时刻展开，分色表示片内和跨片箭头，将首末访视与中间缺测列区隔。下排左侧展示移叶列表和完整排序，右侧分层列出后代判定关系。",
+          "revise": "给跨时间片的蓝色箭头错开入点，保留首个时间片红色干预的作用位置。下排为红色虚边注释留独立空隙，避免与分层虚线或右侧条件独立符号重叠。"
+        }
+      }
+    }
+  ]
+}

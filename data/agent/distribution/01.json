@@ -1,0 +1,282 @@
+{
+  "purpose": "distribution",
+  "page": 1,
+  "pages": 13,
+  "next": "data/agent/distribution/02.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "0150ce467c18",
+      "title": "Geometric Knowledge-Guided Localized Global Distribution Alignment for Federated Learning",
+      "authors": "Yanbiao Ma, Wei Dai, Wenke Huang, Jiayi Chen",
+      "rank": "Oral",
+      "sha256": "7ddf2897dd8a7bbf0512fee834f2fdc7b674db4a2146eaedcb677f4170622edf",
+      "sourcePdfSha256": "db9c324d9dac8a58b54807d84387869689579e0841a8effe845c700954c2a4b2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.06457",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/0150ce467c18.png",
+      "paper": "https://arxiv.org/abs/2503.06457",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/oral/35354",
+      "pdf": "https://arxiv.org/pdf/2503.06457#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": true,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "从类别数量追到局部分布",
+          "analysis": "左下方柱高表达各类的样本数，两条弧形虚线分别从高柱和低柱指向右侧样本分布。上方与下方的点群疏密差异把问题具体化。\n\n图例将全局范围和局部样本分开。柱状图和点群承担不同任务，连线需要指向配对的类别。",
+          "draw": "参考《Geometric Knowledge-Guided Localized Global Distribution Alignment for Federated Learning》的 Figure 1，只使用我的材料。先画类别计数，再从有代表性的两类各引出一幅局部分布图。计数和分布必须来自同一组数据，纯示意点群要注明。不添加重复整图标题。按最终栏宽校验文字，交付可编辑源和论文用矢量图。",
+          "revise": "对照《Geometric Knowledge-Guided Localized Global Distribution Alignment for Federated Learning》的 Figure 1，检查我的图。检查每根引线是否连到对应类别。保留真实计数和点坐标，调整图例及虚线位置，让局部点集边界清楚。锁定正文、图注和数据，只提交可编辑候选稿。"
+        },
+        "en": {
+          "heading": "From class counts to local distributions",
+          "analysis": "Bar heights show sample counts. Curved dashed leaders link a tall bar and a short bar to two different point clouds. The legend separates the global region from local observations, so the reader can relate frequency to coverage.",
+          "draw": "Start with class counts. Connect two informative classes to their local distributions using the same observations. Mark illustrative points as schematic. Check the figure at column width and supply editable source and vector output.",
+          "revise": "Trace each leader back to the right class. Move the legend and curves so the boundaries of the local samples are easy to see. Do not move sample points or change counts, prose or caption."
+        },
+        "ja": {
+          "heading": "クラス別件数から局所分布をたどる",
+          "analysis": "棒の高さで標本数を表し、高い棒と低い棒から二本の破線が別々の点群へ伸びる。凡例で全体の範囲と局所標本を分けるため、件数と分布の広がりを対応付けて読める。",
+          "draw": "まずクラス別件数を描き、代表的な二クラスからそれぞれの局所分布へ引き出し線を伸ばす。件数と分布には同じ標本を使い、模式的な点群なら明記する。編集用データとベクター図を渡す。",
+          "revise": "各引き出し線が該当するクラスにつながるか確認する。局所標本の境界が見えるように凡例と曲線を移動する。実数値、点の位置、本文、図注は保つ。"
+        },
+        "ko": {
+          "heading": "클래스별 개수에서 국소 분포까지",
+          "analysis": "막대 높이는 표본 수를 나타낸다. 곡선형 점선 두 개가 높은 막대와 낮은 막대를 각각 다른 점 구름에 연결한다. 범례가 전체 영역과 국소 표본을 구별하므로 빈도와 분포 범위의 관계를 읽을 수 있다.",
+          "draw": "클래스별 표본 수를 그린 뒤 대표적인 두 클래스에서 각각 국소 분포로 안내선을 연결하세요. 개수와 분포는 같은 자료에서 가져오고 예시용 점이면 명시하세요. 실제 너비를 확인하고 원본과 벡터 그림을 제공하세요.",
+          "revise": "안내선을 따라가 연결된 클래스가 맞는지 확인하세요. 점 집합의 경계가 드러나도록 범례와 곡선을 옮기세요. 실제 개수와 점 좌표, 본문, 캡션은 변경하지 마세요."
+        }
+      }
+    },
+    {
+      "id": "b1a6384126bc",
+      "title": "Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)",
+      "authors": "Liwei Jiang, Yuanjun Chai, Margaret Li, Mickel Liu, Raymond Fok, Nouha Dziri, Yulia Tsvetkov, Maarten Sap, Alon Albalak, Yejin Choi",
+      "rank": "Oral",
+      "sha256": "d58aa2694ae3549ae12afe46562e8737eba50614f64f9209bff0fbb3fd65db77",
+      "sourcePdfSha256": "c1ac82916d2f76aa501e96a50466030d432c67eec42fdb8ddc11344f83a152fe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.22954",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/b1a6384126bc.png",
+      "paper": "https://arxiv.org/abs/2510.22954",
+      "conference": "https://neurips.cc/virtual/2025/oral/130322",
+      "pdf": "https://arxiv.org/pdf/2510.22954#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "时间隐喻点云与原句引线",
+          "analysis": "左栏列出模型色键，中间主成分平面呈现密集主群和右下小群。彩色引线把选中回答连到右侧原句框，加粗的河流、织工等意象揭示不同区域的语义。",
+          "draw": "将同一开放问题的多模型回答嵌入投影到二维，按模型着色并保留点的重叠。选取两个区域中的代表回答，用同色细箭头接右栏文本，突出模型名及隐喻核心词。",
+          "revise": "给被引用的点加细环，特别区分同一模型在主群和右下小群的两个样例。浅色引线加深一档，按起点高度排列回答卡，避免连接线穿过其他文本框。"
+        }
+      }
+    },
+    {
+      "id": "be6a71e20d96",
+      "title": "Data-Efficient Multimodal Fusion on a Single GPU",
+      "authors": "Noël Vouitsis, Zhaoyan Liu, Satya Krishna Gorti, Valentin Villecroze, Jesse C. Cresswell, Guangwei Yu, Gabriel Loaiza-Ganem, Maksims Volkovs",
+      "rank": "Highlight",
+      "sha256": "9a134efe707a9d2deb68a6f9a756bfe3e4e66ff01fa7a6dee6c83ee7e43d7c74",
+      "sourcePdfSha256": "da471e1cf361283f35721fa75ea8435931c54e72d4a66c0e9044d4741277e1af",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2312.10144",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/be6a71e20d96.png",
+      "paper": "https://arxiv.org/abs/2312.10144",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31047",
+      "pdf": "https://arxiv.org/pdf/2312.10144#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "图文训练规模与检索召回散点",
+          "analysis": "横轴按对数展开训练图文对数量，纵轴为首位召回率。四颗红星落在左侧，五个蓝点分布于右侧，每个标记旁都直接写出模型名称和数据规模。",
+          "draw": "用对数横轴容纳跨数量级的训练样本量，在同一召回率坐标中用黑边红星表示目标方法的不同规模，蓝圆表示比较模型。为每个点就近注出方法名和图文对数。",
+          "revise": "将最右侧两条贴边的模型标签向内挪，用短引线关联原蓝点。保留左侧四颗红星的独立标注和横轴次刻度，横向留白只调标注位置，不改变样本量。"
+        }
+      }
+    },
+    {
+      "id": "37cb3d0fee45",
+      "title": "LLM Evaluators Recognize and Favor Their Own Generations",
+      "authors": "Arjun Panickssery, Samuel R. Bowman, Shi Feng",
+      "rank": "Oral",
+      "sha256": "43649256679490565315d3538f9926ad90d44f99becdb3e3566f49bacc1a125e",
+      "sourcePdfSha256": "e1466f5ade6144599fda01deafdd737b4623eaae273d71e4a0099d55b33189d3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.13076",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/37cb3d0fee45.png",
+      "paper": "https://arxiv.org/abs/2404.13076",
+      "conference": "https://neurips.cc/virtual/2024/poster/96672",
+      "pdf": "https://arxiv.org/pdf/2404.13076#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Llama 2 Model Control tasks",
+      "content": {
+        "zh-CN": {
+          "heading": "自我识别与偏好得分的三重编码",
+          "analysis": "方形坐标中，横向读自我识别得分，纵向读自我偏好得分。右侧分组图例把色相、形状与深浅分别对应到模型、微调任务和数据来源，便于拆读重叠点。",
+          "draw": "双轴都采用零至一的得分范围，铺浅灰方格。按模型选色，用十字、圆、三角和菱形区分任务，再用同色深浅区分数据域，右边将三种映射分组列出。",
+          "revise": "给中部交叠的橙色十字和三角加细轮廓，必要时用局部放大框展示原坐标。保留深浅代表数据域的规则，确保图例中两种自我识别样本量仍能按形状辨认。"
+        }
+      }
+    },
+    {
+      "id": "b232b7c44f85",
+      "title": "Cov2Pose: Leveraging Spatial Covariance for Direct Manifold-aware 6-DoF Object Pose Estimation",
+      "authors": "Nassim Ali Ousalah, Peyman Rostami, Vincent Gaudillière, Emmanuel Koumandakis, Anis Kacem, Enjie Ghorbel, Djamila Aouada",
+      "rank": "Highlight",
+      "sha256": "18926ee8cfaa7a3dd5ae436e74834659319ce6feab6866e9b4db1378bdf8da5a",
+      "sourcePdfSha256": "f267a0c46136e27bc8f8c608bb8f98fa0403df2db19f9eabcf51059274e6692f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.19961",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/b232b7c44f85.png",
+      "paper": "https://arxiv.org/abs/2603.19961",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/38768",
+      "pdf": "https://arxiv.org/pdf/2603.19961#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "位姿距离分箱的红蓝双柱与折线",
+          "analysis": "横轴按 SE(3) 距离分组，粉红与浅蓝柱分别表示空间协方差和一阶特征的归一化距离。两条折线概括变化，细长误差棒保留组内波动信息。",
+          "draw": "沿位姿距离分箱并排绘制两种表征的距离柱，柱心加带短端帽的误差棒。在各箱中心用空心圆标出两组统计值，再分别用深红和深蓝细线连接。",
+          "revise": "淡化柱体边框，给折线圆点加白底，让两线交汇处仍可读。注意折线点位于分箱中心，误差棒分别对准左右柱心，勿把两套横坐标混为一处。"
+        }
+      }
+    },
+    {
+      "id": "2ee0e2fe5696",
+      "title": "Diffract: Spectral View of LLM Domain Adaptation",
+      "authors": "Nikita Borodin, Maria Krylova, Artem Zabolotnyi, Dmitry Aspisov, Egor Shikov, Nikita Tyuplyaev, Oleg Travkin, Roman Alferov, Dmitry Vinichenko",
+      "rank": "Oral",
+      "sha256": "ff9c49b0b4d8c4f1056c6b06ef4f875c52e19094b539dfe174dff276c3c8bcdd",
+      "sourcePdfSha256": "1d94f4063baa197eff7f1fa73be811f6f8769ec801a678324d767ea65debb8db",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/2ee0e2fe5696.png",
+      "paper": "https://proceedings.mlr.press/v306/borodin26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71079",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Math 0% Math 40% Math 100%",
+      "content": {
+        "zh-CN": {
+          "heading": "数学与语言精度的弧线权衡图",
+          "analysis": "两图横轴为数学准确率，纵轴为语言任务平均精度。左图按预训练规模分色，右图以不同线型区分持续训练预算，沿弧排列的圆点显示数学数据占比。",
+          "draw": "固定两幅图的指标方向，先画多种预训练起点在相同追加预算下的轨迹，再放大单一起点比较不同预算。以圆内填充比例标示数学混合量，用星号标出参考模型。",
+          "revise": "将右上角参考模型名与预算说明分层，箭头只指向空心星。适当内收最右两处比例文字，保留圆点随预算变化的大小及按数学占比变化的填充高度。"
+        }
+      }
+    },
+    {
+      "id": "7e8c4d4c58e5",
+      "title": "Benchmarking Uncertainty Disentanglement: Specialized Uncertainties for Specialized Tasks",
+      "authors": "Bálint Mucsányi and Michael Kirchhof and Seong Joon Oh",
+      "rank": "Spotlight",
+      "sha256": "dea01aecf952eae35d3ce25ade74929cba7d6623a888995d39e0edb5daf00d8e",
+      "sourcePdfSha256": "fceaa8f9ee57372f96e09374f320766afefe226dae08b5501ccb3027a601b134",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.19460",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/7e8c4d4c58e5.png",
+      "paper": "https://arxiv.org/abs/2402.19460",
+      "conference": "https://neurips.cc/virtual/2024/poster/97444",
+      "pdf": "https://arxiv.org/pdf/2402.19460#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Decomposition Formula Aleatoric Uncertainty Epistemic Uncertainty",
+      "content": {
+        "zh-CN": {
+          "heading": "不确定性二分与双对数密度带",
+          "analysis": "左图由二阶类别分布分出认知与偶然不确定性，红蓝分支颜色沿用到右图纵横轴。紫黄密度带斜向延伸，呈现两类估计值的相关性。",
+          "draw": "左半部用树形分解图说明两类不确定性及其估计例子，右半部绘双对数联合密度图，蓝色横轴对应偶然不确定性，红色纵轴对应认知不确定性。",
+          "revise": "加深左侧过浅的斜体示例，调整分叉间距让两种估计名称居中对齐箭头，右图保留低密度远端散点，勿对斜向带做人为拟合或截短。"
+        }
+      }
+    },
+    {
+      "id": "9ecdf39a4c23",
+      "title": "Boosting Order-Preserving and Transferability for Neural Architecture Search: a Joint Architecture Refined Search and Fine-tuning Approach",
+      "authors": "Beichen Zhang, Xiaoxing Wang, Xiaohan Qin, Junchi Yan",
+      "rank": "Poster",
+      "sha256": "aa19c71831a5ca255bc0776777952259a796acaf7df1a4517dd8d0c02f824903",
+      "sourcePdfSha256": "ca58531b4e3445ed60c603a367e70726c41ce6c24a3dc1ca0152382afdb41e19",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.11380",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/9ecdf39a4c23.png",
+      "paper": "https://arxiv.org/abs/2403.11380",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31615",
+      "pdf": "https://arxiv.org/pdf/2403.11380#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "搜索空间圈选与局部前沿对比",
+          "analysis": "左侧用红蓝梯度表示架构优劣，两只椭圆圈出最优和搜索区域。虚箭头引入右侧子空间，绿色与橙色分开预测和真实点，星形指示各自前沿。",
+          "draw": "左栏画全局候选散点，用倾斜红虚线椭圆和蓝实线椭圆表示部分重合的集合。由搜索区域引线至计算量和误差坐标，在两组散点中用同色星号标记帕累托前沿。",
+          "revise": "拉开两幅虚框的间距，让搜索算法注释沿虚箭头居中，避开蓝色椭圆和边框。将右上图例的文字与点色配对，保留星号与圆点的区分。"
+        }
+      }
+    }
+  ]
+}

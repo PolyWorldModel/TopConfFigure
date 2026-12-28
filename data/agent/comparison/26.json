@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 26,
+  "pages": 32,
+  "next": "data/agent/comparison/27.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "b2571d806ac3",
+      "title": "From Denoising to De-Channeling: Integrating Physical Channel Priors into Diffusion Models for Radio Signal Understanding",
+      "authors": "Yaoqi Liu, Jin Wang, Chunchen Wang, Hui Wang, Chuan Shi",
+      "rank": "Spotlight",
+      "sha256": "8ad5a034d2581c11d58a09be7dcdebc0286761d70127962a6b32e7c2cc6df83d",
+      "sourcePdfSha256": "56fb98f2daba2f28f60e10048bc11385b4b8db6ba8f760f8ca0c327ecd18d85e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/b2571d806ac3.png",
+      "paper": "https://proceedings.mlr.press/v306/liu26em.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64451",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Original Data Noisy Data Received Data",
+      "content": {
+        "zh-CN": {
+          "heading": "镜像波形对照两种信号扩散",
+          "analysis": "蓝绿两栏的外缘均由干净波形向下过渡到受扰波形，内侧用流程框标注数据状态。右栏在高斯噪声上方多出无线信道模块，旁配两种分布示意。",
+          "draw": "将传统扩散与学习信道扩散镜像并排。外侧画上下对齐的正弦波和受扰波，内侧从初始数据连到时刻数据。右栏以橙色斜框标出信道，并列展示瑞利效应与高斯噪声。",
+          "revise": "把右栏两张分布小图的标题分行居中，连接符放在两图间隙。加深绿色细波形和信道到噪声的箭头，保持左栏单一噪声与右栏两步顺序的差异。"
+        }
+      }
+    },
+    {
+      "id": "9560f7e0e20f",
+      "title": "Enhancing Clustered Federated Learning: Integration of Strategies and Improved Methodologies",
+      "authors": "Yongxin Guo, Xiaoying Tang, Tao Lin",
+      "rank": "Poster",
+      "sha256": "e012814078a1c600c411921dfe48790efb5538f15374124a641c314f144b79a7",
+      "sourcePdfSha256": "4603743c9e21d5f9b3bebda18d87cf2616045be63121ba7a3161d38cd169b094",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.05397",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/9560f7e0e20f.png",
+      "paper": "https://arxiv.org/abs/2310.05397",
+      "conference": "https://iclr.cc/virtual/2025/poster/27669",
+      "pdf": "https://arxiv.org/pdf/2310.05397#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "relationship Hard Clustering Soft Clustering",
+      "content": {
+        "zh-CN": {
+          "heading": "四层菜单拆分联邦聚类策略",
+          "analysis": "左边四个浅绿框由蓝色空心箭头串接，右边虚框分别收纳聚类公式、权重分配、簇数调整和距离度量。中间两层通过云朵与客户端连线呈现选项差异。",
+          "draw": "设计四行联邦聚类策略总览，左侧列决策步骤，右侧用字母编号排布候选方案。首末行放公式与度量，中间画硬软归属差异及固定、新增、合并前后的簇结构。",
+          "revise": "增加第三层相邻方案之间的白色间隔，避免相邻云朵被看成同一簇。软聚类交叉线改用错位弧线，逐条对照客户端归属，保留多重连接。"
+        }
+      }
+    },
+    {
+      "id": "fa974f82ec3b",
+      "title": "TGM: A Modular and Efficient Library for Machine Learning on Temporal Graphs",
+      "authors": "Jacob Chmura, Shenyang Huang, Tran Gia Bao Ngo, Ali Parviz, Farimah Poursafaei, Jure Leskovec, Michael Bronstein, Guillaume Rabusseau, Matthias Fey, Reihaneh Rabbany",
+      "rank": "Poster",
+      "sha256": "6fad3354098b49ae2f76275dd12fcdc8bcf19692502617982c1b29113be71859",
+      "sourcePdfSha256": "2f5046def23bfee1d9af88ab9b44646940fb0413ecc08c105e753c0d154ebfac",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.07586",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/fa974f82ec3b.png",
+      "paper": "https://arxiv.org/abs/2510.07586",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007809",
+      "pdf": "https://arxiv.org/pdf/2510.07586#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Node Events Time TPNet",
+      "content": {
+        "zh-CN": {
+          "heading": "四格卡片展示时序图工具库",
+          "analysis": "深蓝橙色标识下方排成四个圆角面板。左上以横轴分隔边事件与节点事件，左下列时间操作，右上四种钩子围绕管理器，右下按类别排列网络层。",
+          "draw": "以时序图标识和全称起头，下方做两列两行功能图。左列用带时标的节点连边和特征条配合迭代选项，右列围绕中心图标排布钩子，再用三种底色列出模型家族。",
+          "revise": "压缩顶部标识与全称占用的高度，给事件图的时间标注和下方特征条腾出空间。统一四个钩子框的文字基线，保持右下三个类别与模型清单逐列对应。"
+        }
+      }
+    },
+    {
+      "id": "a43b0b53d2fe",
+      "title": "GR-LoRA: Gradient-Recycling Low-Rank Adaptation for Class-Incremental Learning",
+      "authors": "Yipeng Lin, Fengqiang Wan, Yang Yang",
+      "rank": "Spotlight",
+      "sha256": "d84df7e83a39098ca18b066bb55fedbc388ce107d93f8eddc2db47404daba4b6",
+      "sourcePdfSha256": "62b09fcd1ecd46cf4d95481739924b04f66190211128fa39c71a9e8e3be0f91a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/a43b0b53d2fe.png",
+      "paper": "https://proceedings.mlr.press/v306/lin26aj.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64527",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Task Repository update Gradient",
+      "content": {
+        "zh-CN": {
+          "heading": "梯度分量从丢弃到任务库存储",
+          "analysis": "底部灰椭圆表示旧特征空间，虚线梯度分为垂直与平行分量。左栏斜纹条连向垃圾桶，右栏蓝色斜纹条经独立路径更新任务库中带火焰的当前模块。",
+          "draw": "左右各从旧空间上的梯度分解起笔，上方用实色条和斜纹条追踪两个分量。传统分支画出舍弃去向，新分支将正交更新留在共享侧，另一分量送至任务库。",
+          "revise": "右移任务库，给蓝色回折线留出完整转角，箭头只指向当前模块。加深旧模块的雪花图标并保留底部直角标记，使条纹分量能追溯至平面内箭头。"
+        }
+      }
+    },
+    {
+      "id": "4464341a490c",
+      "title": "THE END OF MANUAL DECODING: TOWARDS TRULY END-TO-END LANGUAGE MODELS",
+      "authors": "Zhichao Wang, Dongyang Ma, Xinting Huang, Deng Cai, Tian Lan, Jiahao Xu, Haitao Mi, Xiaoying Tang, and Yan Wang",
+      "rank": "Poster",
+      "sha256": "314524fe3dbf10a5bea5f2fbc997bf8d616c2671ca8a2031c14964ba30d90ab4",
+      "sourcePdfSha256": "bdb3346618afe96c2a9776ee84e7dc94952c97f1e06094182130660791c86993",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.26697",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/4464341a490c.png",
+      "paper": "https://arxiv.org/abs/2510.26697",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008510",
+      "pdf": "https://arxiv.org/pdf/2510.26697#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "动态双预测头对照手动采样",
+          "analysis": "下方左侧模型产生隐藏状态和初始概率分布。棕色虚框内两个预测头分别给出采样参数，灰框内由人设定固定值，两路均以阶梯柱形分布通向下一词元。",
+          "draw": "共用输入前缀与末层表示，上支用两个带激活函数的预测头生成温度和核采样阈值，下支用人物图标标示固定参数。将调整后分布和下一词元输出上下对齐。",
+          "revise": "拉开共享网络周围交叠的棕灰虚框，凸显隐藏状态至双预测头的通路。加深下方手动参数文字，逐项核对两预测头数值和右侧参数名对应关系。"
+        }
+      }
+    },
+    {
+      "id": "2e89eafaf769",
+      "title": "Effortless, Simulation-Efficient Bayesian Inference using Tabular Foundation Models",
+      "authors": "Julius Vetter, Manuel Gloeckler, Daniel Gedon, Jakob H. Macke",
+      "rank": "Poster",
+      "sha256": "f0dfaebd2f2bf820682bc83b5176c9770988075500cc6cdffa0fd5f830c6604c",
+      "sourcePdfSha256": "4f5fce82f3c207fd3dc5ba242200b2d4ddecc67168d8d3f28bbf3b2bde5dfefc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.17660",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/2e89eafaf769.png",
+      "paper": "https://arxiv.org/abs/2504.17660",
+      "conference": "https://neurips.cc/virtual/2025/poster/116390",
+      "pdf": "https://arxiv.org/pdf/2504.17660#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "NPE-PFN simulation dataset Evaluate",
+      "content": {
+        "zh-CN": {
+          "heading": "模拟数据分流与自回归后验",
+          "analysis": "先验和模拟器汇成一份样本集，左支分训练、评估两步得到直接后验。右支经过漏斗后按参数列组织数据，回折箭头把已生成的分量送回下一次预测。",
+          "draw": "从共用的先验靶心和模拟器图标起笔，让模拟数据分流。左边列损失求和与观测输入，右边画筛选漏斗、条件列和双层表格网络，用反馈箭头表示后验逐维生成。",
+          "revise": "拉开右侧条件列与待预测列，按灰底深浅对应下方公式中的数据和观测。让反馈线沿右栏外缘回到条件输入，避免与左栏训练、评估之间的分隔虚线相接。"
+        }
+      }
+    },
+    {
+      "id": "2d4364e7b758",
+      "title": "Test-Time Efficient Pretrained Model Portfolios for Time Series Forecasting",
+      "authors": "Mert Kayaalp, Caner Turkmen, Oleksandr Shchur, Pedro Mercado, Abdul Fatir Ansari, Michael Bohlke-Schneider, Bernie Wang",
+      "rank": "Poster",
+      "sha256": "c2f3567e6f153aa320207b863667d6a62baece1d11478bf189f8292c9ad33c3a",
+      "sourcePdfSha256": "e5637bdb5d36d7db7b6f033f5a07e0322488a006404d8905b1915740f4bd1977",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.06419",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/2d4364e7b758.png",
+      "paper": "https://arxiv.org/abs/2510.06419",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007930",
+      "pdf": "https://arxiv.org/pdf/2510.06419#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Model Forecasts Specialist",
+      "content": {
+        "zh-CN": {
+          "heading": "三种预训练方案与专家选用过程",
+          "analysis": "虚线将画面切为训练、测试两列和三种方案。下两行沿用相同的专家颜色和橙星测试样本，左侧连线交代专家的训练来源，右侧缩减的模型组显示选择结果。",
+          "draw": "用三行并列单一大模型、从头训练专家、由通用模型继续训练专家三种方案。训练列让数据形状与专家颜色呼应，测试列分开画候选选择和入选组合的预测。",
+          "revise": "将底行通用模型分出的斜箭头改走独立折线路径，避开各色数据的水平箭头。右侧对齐候选专家与入选组合，保留中行选紫色、底行选蓝色的示例差别。"
+        }
+      }
+    },
+    {
+      "id": "29d68c01e400",
+      "title": "Every Rollout Counts: Optimal Resource Allocation for Efficient Test-Time Scaling",
+      "authors": "Xinglin Wang, Yiwei Li, Shaoxiong Feng, Peiwen Yuan, Yueqi Zhang, Jiayi Shi, Chuyi Tan, Boyuan Pan, Yao Hu, Kan Li",
+      "rank": "Poster",
+      "sha256": "c6685bd5764209797999cbdff011fa6f368347cf4be498447a2dc75d27629742",
+      "sourcePdfSha256": "95267f09b6fa29b70de840549e19d2aff1485fc93e1801480d144adcb1275f41",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.15707",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/29d68c01e400.png",
+      "paper": "https://arxiv.org/abs/2506.15707",
+      "conference": "https://neurips.cc/virtual/2025/poster/115239",
+      "pdf": "https://arxiv.org/pdf/2506.15707#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Answer Question N beams",
+      "content": {
+        "zh-CN": {
+          "heading": "四种并行搜索树的分支与投票",
+          "analysis": "四列从黄色问题出发，到底部投票和橙色答案汇合。红绿节点标记路径去留，圆和方区分中间步与答案步，橙色虚框标出评分位置，便于比较各列如何筛选分支。",
+          "draw": "并排展示温度采样、束搜索、双组独立搜索和按质量分配资源四种树。对齐问题、两轮中间步和最终投票，第三列用虚线隔开两组，在各自节点旁保留质量分数。",
+          "revise": "把浅绿节点上的粉色数字改成深色，红底分数用白字。第三列分界线在共同投票框前收住，检查橙色虚框仅套住已评分步骤，并保持四列原有分叉数量。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 9,
+  "pages": 24,
+  "next": "data/agent/geometry/10.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "2c6877192a25",
+      "title": "On the Nonlinearity of Learning Rate Scaling for LLM Training",
+      "authors": "Zaiwen Yang, Huaqing Zhang, Jing Xu, Jingzhao Zhang",
+      "rank": "Spotlight",
+      "sha256": "81979d445618a744fb59c39da05c2d137683680da25b98fd232ce26bed01483b",
+      "sourcePdfSha256": "4c5b94791892248ff5851755adc6f3d34a6410490c71c920acc191e8cf8e023e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.29158",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/2c6877192a25.png",
+      "paper": "https://arxiv.org/abs/2606.29158",
+      "conference": "https://neurips.cc/virtual/2026/poster/155689",
+      "pdf": "https://arxiv.org/pdf/2606.29158#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Extrapolation Dtest Ntest",
+      "content": {
+        "zh-CN": {
+          "heading": "固定计算预算下的双轴外推",
+          "analysis": "横轴是数据量，纵轴是模型规模。绿点沿等模型规模的横线排列，橙点沿等数据量的竖线排列，两条虚线汇于红星，左下公式列出共同预算约束。",
+          "draw": "在数据量与参数量平面右上方用红星标出预测目标。从左侧布置缩减数据的绿色训练点，从下方布置缩小模型的橙色训练点，标明各点坐标及总预算公式。",
+          "revise": "缩小红色预算标题并向左下移动，使它与右侧训练点坐标分离。将两组缩放系数逐一对齐轴刻度，检查红星仍落在两条满规模虚线的交点。"
+        }
+      }
+    },
+    {
+      "id": "826684b44ef0",
+      "title": "Credal Wrapper of Model Averaging for Uncertainty Estimation in Classification",
+      "authors": "Kaizheng Wang, Fabio Cuzzolin, Keivan Shariatmadar, David Moens, Hans Hallez",
+      "rank": "Spotlight",
+      "sha256": "8c9679c90a0d785ff621ee1ecda0465a3e4c874e2f3dff457e63e6e74ec3c85e",
+      "sourcePdfSha256": "1c46f9bde1e1ebdb5ccae909de40e9b7201c9495915f311c5f070d5235238207",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.15047",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/826684b44ef0.png",
+      "paper": "https://arxiv.org/abs/2405.15047",
+      "conference": "https://iclr.cc/virtual/2025/poster/29022",
+      "pdf": "https://arxiv.org/pdf/2405.15047#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Intersection Probability Transform",
+      "content": {
+        "zh-CN": {
+          "heading": "概率单纯形中的区间与交点预测",
+          "analysis": "三个顶点相同的三角形依次展示多次预测、由平行虚线限定的概率集合及红色单点预测。两条黑虚线把中间集合和最终点分别接到右侧的不确定性与预测栏。",
+          "draw": "横排三个顶点为 A、B、D 的概率单纯形，用彩点表示样本，以每类上下界画成对平行线，再单独标出交点概率。步骤框嵌在图间，末端双层框接收两种结果。",
+          "revise": "给底部回折虚线留出边距，避免贴住集合说明。中图略降低边界虚线的饱和度以露出彩点，核对红点在后两幅的重心坐标一致，保留上下界符号。"
+        }
+      }
+    },
+    {
+      "id": "3e9d883314cb",
+      "title": "On the Tightness and Computational Tractability of Higher-Dimensional Confidence Sequences",
+      "authors": "Fabian Denoodt, Sibylle Hess, Joaquin Vanschoren, Christian A. Naesseth",
+      "rank": "Spotlight",
+      "sha256": "6ba55b693f9db09ddd58dbb28311092bee8de5ebfb6850ddf7ee268a7d6aa6e0",
+      "sourcePdfSha256": "d5b313e1d823ec0a33321775636b6bcb46eecf6118e0e36f305e2711a062ce37",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.03727",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/3e9d883314cb.png",
+      "paper": "https://arxiv.org/abs/2610.03727",
+      "conference": "https://neurips.cc/virtual/2026/poster/154185",
+      "pdf": "https://arxiv.org/pdf/2610.03727#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "置信区域全景与圆角边界放大",
+          "analysis": "左图在灰色叉点云中以蓝圆圈出局部，黑色虚线框将中心小区域引到右图。放大图叠有浅蓝点纹、圆角轮廓和橙色矩形，角部空隙显示边界差别。",
+          "draw": "先在二维样本散点中画出多层置信区域，再从最小区域的右上、右下角引出虚线接到横向放大框。放大图叠画点纹集合、彩色边界和外接框，保留空心与实心点。",
+          "revise": "减轻黑色虚线外框的线重，适当放大右图四角，使蓝红轮廓与橙色直角框的间隙可见。保持两种中心点的相对位置，左侧定位框仍指向同一范围。"
+        }
+      }
+    },
+    {
+      "id": "c0f5633f79ba",
+      "title": "Measuring Goal-Directedness",
+      "authors": "Matt MacDermott, James Fox, Francesco Belardinelli, Tom Everitt",
+      "rank": "Spotlight",
+      "sha256": "0d1f6d779b42c1c862b375fcdcdb31e4d17f652b7603831266284bd47a501d40",
+      "sourcePdfSha256": "8e3106ecf67a7b58c203fd07ff352520a05dc1db104d4d082bc5d0cfc0814353",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.04758",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/c0f5633f79ba.png",
+      "paper": "https://arxiv.org/abs/2412.04758",
+      "conference": "https://neurips.cc/virtual/2024/poster/93645",
+      "pdf": "https://arxiv.org/pdf/2412.04758#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Bayesian network Posit decision",
+      "content": {
+        "zh-CN": {
+          "heading": "从鼠与奶酪到效用预测图",
+          "analysis": "红色粗箭头将鼠与奶酪的格子场景、因果网络、决策图和预测检验依次串起。方形决策与黄色菱形效用突出节点角色，最后的蓝色虚弧独立表示反向预测。",
+          "draw": "横排四格展示目标导向性度量。先画鼠与奶酪，再将场景抽象为三节点因果图，把决策改成方框并由结果引出效用菱形，末格用标问号的蓝虚弧从效用指向决策。",
+          "revise": "固定后三格状态与结果节点的相对位置，将末格预测弧下移，给蓝色问句留白。黑色实箭头仍从结果指向效用，勿把预测虚线并入因果边。"
+        }
+      }
+    },
+    {
+      "id": "0bc1b2f1ec62",
+      "title": "On the Identifiability of Poisson Branching Structural Causal Model Under Latent Confounding",
+      "authors": "Jie Qiao, Zihuai Zeng, Ruichu Cai, Zhengming Chen, Zhifeng Hao",
+      "rank": "Oral",
+      "sha256": "2dc56833b12e7c4e71e6c67ca5a234c8a607b4cb325c82f24dd12f687d6134a7",
+      "sourcePdfSha256": "534ea55b9dd2b6d2ca87ba74267ff54a05e27f9a5ddd937ad1708de96d9a672d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/0bc1b2f1ec62.png",
+      "paper": "https://proceedings.mlr.press/v306/qiao26k.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71126",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "branching Unobservable Observable",
+      "content": {
+        "zh-CN": {
+          "heading": "广告曝光与潜在意图因果分叉",
+          "analysis": "左图灰色放大镜代表潜在意图，以虚线分别连到广告曝光和购买，蓝色广告再用实线连向分享与购买。右图上下拆开含潜变量的分支和只含观测事件的分支。",
+          "draw": "以广告服务的事件计数为例，画四节点因果图，曝光、购买和分享分别配蓝橙绿图标，潜在意图用灰色虚圈。右侧把两类分叉展开成小树，沿用相同的颜色和边型。",
+          "revise": "适当加深潜在意图发出的灰虚线，箭头止于图标外缘。右上树的两个购物车保留为不同分支上的事件，右下树只从曝光出发，避免为节省空间把两树接到一起。"
+        }
+      }
+    },
+    {
+      "id": "ecfbb510a5c8",
+      "title": "SphereUFormer: A U-Shaped Transformer for Spherical 360 Perception",
+      "authors": "Yaniv Benny, Lior Wolf",
+      "rank": "Poster",
+      "sha256": "79ec8de8fb994e6c6ec2e10676374bb21602a098c9380b0f51a876b052c6b219",
+      "sourcePdfSha256": "7c6d94e7dd9ccf5698b7b5c24f0bd60fd818c08d55b3a2cabf6f50db0702f4f8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.06968",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/ecfbb510a5c8.png",
+      "paper": "https://arxiv.org/abs/2412.06968",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/35001",
+      "pdf": "https://arxiv.org/pdf/2412.06968#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四种球面离散网格并排对照",
+          "analysis": "四个大小相近的线框球从左至右依次显示经纬网、立方映射网、三角剖分和以六边形为主的网格。统一的白底黑线让极区汇聚和多边形接缝清楚可比。",
+          "draw": "在一条水平线上等距放置四种球面网格，分别绘出经纬球、立方球、二十面体细分球和六边形球。采用相同的投影尺度与细黑线，露出极点或面交界，正下方标注子图序号。",
+          "revise": "适当减细经纬球靠近极点的线条，保留真实的经线汇聚。让四球外轮廓等高，下方字母居中，仔细保留立方球的角部接缝和最右球面中的非六边形面。"
+        }
+      }
+    },
+    {
+      "id": "efb09f8d5832",
+      "title": "Decentralized Sporadic Federated Learning: A Unified Algorithmic Framework with Convergence Guarantees",
+      "authors": "Shahryar Zehtabi, Dong-Jun Han, Rohit Parasnis, Seyyedali Hosseinalipour, Christopher G. Brinton",
+      "rank": "Spotlight",
+      "sha256": "20eb04bad4bc5e50ebc39758cee5a5eb27ca80cc69cd1bb7bc0d931369648a15",
+      "sourcePdfSha256": "a1bdac9075f018e5d2ecb3718c061a11df281ad60a7db8bb336e9a84fb20acbb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.03448",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/efb09f8d5832.png",
+      "paper": "https://arxiv.org/abs/2402.03448",
+      "conference": "https://iclr.cc/virtual/2025/poster/29019",
+      "pdf": "https://arxiv.org/pdf/2402.03448#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "local update inter-client communication",
+      "content": {
+        "zh-CN": {
+          "heading": "五种联邦学习通信拓扑与自环",
+          "analysis": "左端黑方块通过红线连接四个客户端，虚线右边四组网络均以四个黑圆排成方形。绿色自环表示本地更新，红色双向边表示通信，线宽和虚实随方案改变。",
+          "draw": "横排中心服务器与四种去中心化方案，后四图固定客户端位置，以绿色自环、红色双箭头区分更新和通信。按各方案的频率或概率改变边的粗细和虚实，顶部逐图放对应条件。",
+          "revise": "扩大最后一组右边的注释区，让局部更新和客户端通信两根引线分别落在绿环与红边。顶部公式按方案居中，并保留末图每条边不同的粗细，避免统一线宽抹去异质性。"
+        }
+      }
+    },
+    {
+      "id": "c6cff194fa02",
+      "title": "A Closer Look at Multimodal Representation Collapse",
+      "authors": "Abhra Chaudhuri, Anjan Dutta, Tu Bui, Serban Georgescu",
+      "rank": "Spotlight",
+      "sha256": "74544fb6071a52c22de1ebd245a567358334764e5f672309ad9a647e89faeedb",
+      "sourcePdfSha256": "837da8c2467e4f7d964dda17bdb98d44505e560368fca4991281213641596a3b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/c6cff194fa02.png",
+      "paper": "https://proceedings.mlr.press/v267/chaudhuri25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45060",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "entanglement bottlenecks Loss",
+      "content": {
+        "zh-CN": {
+          "heading": "鞍形损失面上的编码与去噪",
+          "analysis": "暖色网格曲面上，紫色联合编码路径靠近蓝色节点，绿色箭头沿不同方向展开。右侧虚引线把受限维度下的解和释放维度后的去噪路径标回曲面。",
+          "draw": "绘制带两条斜向维度轴的三维损失鞍面，蓝点表示受秩限制时的次优位置。分别用紫绿箭头描出联合编码和去噪，另用线型编码损失上升与下降。",
+          "revise": "淡化曲面网格并给绿箭头加细白边，防止路径淹没在橙色网格中。右侧说明引线改用较细灰线，与损失上升的断续路径分开，保持蓝点处各箭头方向。"
+        }
+      }
+    }
+  ]
+}

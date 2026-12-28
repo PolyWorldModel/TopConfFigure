@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 8,
+  "pages": 19,
+  "next": "data/agent/inference/09.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8908e9bf02a7",
+      "title": "ThreadWeaver: Adaptive Threading for Efficient Parallel Reasoning in Language Models",
+      "authors": "Long Lian, Sida Wang, Felix Juefei-Xu, Tsu-Jui Fu, Xiuyu Li, Adam Yala, Trevor Darrell, Alane Suhr, Yuandong Tian, Xi Victoria Lin",
+      "rank": "Oral",
+      "sha256": "d92a6d7361977c89684b715b8b32bdcc45276d493e9384634711c1a2814d4ff9",
+      "sourcePdfSha256": "7f0f4e957126bef7da3c2015ad6be5242c88aad65cdbb53b02182a5ba31809b6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/8908e9bf02a7.png",
+      "paper": "https://proceedings.mlr.press/v306/lian26b.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71140",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Compute Compute remainders answer is 2714",
+      "content": {
+        "zh-CN": {
+          "heading": "并行推理的两次分叉与合流",
+          "analysis": "顶部题目下方，上排串行箭头逐步延伸至等待图标，下排在两块浅蓝区域内先分两路计算、再分三路复核。空心与实心菱形分别标记线程创建与汇合。",
+          "draw": "把同一推理任务画成上下时间线。串行过程沿单线顺次推进，另一行先并发处理两个子问题，合并后再开三条复核支路。用显卡编号标明每条支路占用的资源。",
+          "revise": "将空心菱形放在分支入口、黑实菱形放在出口，让每条汇合箭头都落到对应节点。缩小显卡缩图避免压住虚框文字，保留上方等待与下方完成的横向位置差。"
+        }
+      }
+    },
+    {
+      "id": "04325acf08a6",
+      "title": "$\\textit{Trans-LoRA}$: towards data-free Transferable Parameter Efficient Finetuning",
+      "authors": "Runqian Wang, Soumya Ghosh, David Cox, Diego Antognini, Aude Oliva, Rogerio Feris, Leonid Karlinsky",
+      "rank": "Poster",
+      "sha256": "5125e05669dcd40b41592c152e5cf37f48a23910c80ca80b213e60f5c5e38f3d",
+      "sourcePdfSha256": "3d4fc16e73b3bd8a75952819d28765ab88532e934a7b8b37ce92a61e244a2871",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.17258",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/04325acf08a6.png",
+      "paper": "https://arxiv.org/abs/2405.17258",
+      "conference": "https://neurips.cc/virtual/2024/poster/94447",
+      "pdf": "https://arxiv.org/pdf/2405.17258#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "跨越微调与迁移两区的判别器",
+          "analysis": "水平虚线隔开源任务微调和目标迁移，判别器卡片恰好跨线。四块绿色表头样本框展示数据的不同来源和过滤前后变化，右下黄边框落在目标适配器上。",
+          "draw": "把源模型与任务样例放在上排起点，用弧线分别连到合成训练集和源 LoRA。让判别器跨两排接入下方筛选步骤，过滤样例与源适配器共同指向目标 LoRA。",
+          "revise": "收窄顶部两条长弧箭头，错开指向判别器的短箭头。将下排原始与筛后样例按行对齐，保留布尔表达式的重复和差异，别让虚线穿过文字。"
+        }
+      }
+    },
+    {
+      "id": "7a691e998a29",
+      "title": "Dyna-Mind: Learning to Simulate from Experience for Better AI Agents",
+      "authors": "Xiao Yu, Baolin Peng, Michel Galley, Hao Cheng, Qianhui Wu, Janardhan Kulkarni, Suman Nath, Zhou Yu, Jianfeng Gao",
+      "rank": "Poster",
+      "sha256": "8448244fc2bb9211def6c1ce1a688e48f2d953260b268d872796b02cf62fc293",
+      "sourcePdfSha256": "db18334a50463dde37b79d38be73810682058f35336d0135a0abf7ba2edc3e51",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.09577",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/7a691e998a29.png",
+      "paper": "https://arxiv.org/abs/2510.09577",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010625",
+      "pdf": "https://arxiv.org/pdf/2510.09577#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Simulation Score Success Rate Sokoban",
+      "content": {
+        "zh-CN": {
+          "heading": "环境模拟评估与两阶段训练",
+          "analysis": "左侧双轴柱图对应两种环境的模拟分和成功率。中间用地球、思考云与评价手势配对真实和模拟分支，右侧机器人与环境之间的弧线表示行动和两种改进反馈。",
+          "draw": "把环境表现小图置于左侧，随后画 ReSim 对照轨迹，让真实地球与云中模拟状态沿相同动作分叉。以虚线进入第二阶段，用方向相反的弧箭连接策略与环境。",
+          "revise": "将双轴柱图图例移到柱顶以外，标清两组指标各读哪侧刻度。加深思考云中的动作标记，分开右图的模拟与策略更新箭头，确保行动箭头仍朝向环境。"
+        }
+      }
+    },
+    {
+      "id": "c9b1bd4f89a8",
+      "title": "Efficient Source-free Unlearning via Energy-Guided Data Synthesis and Discrimination-Aware Multitask Optimization",
+      "authors": "Xiuyuan Wang, Chaochao Chen, Weiming Liu, Xinting Liao, Fan Wang, Xiaolin Zheng",
+      "rank": "Spotlight",
+      "sha256": "7a7ac132dfeb980a1522927960eba11fcfab2dfa8a054875e65e6af42b16c454",
+      "sourcePdfSha256": "ce08468a4bee716314ee9f249508f236be307a2005bec727d4ec82e599add249",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/c9b1bd4f89a8.png",
+      "paper": "https://proceedings.mlr.press/v267/wang25m.html",
+      "conference": "https://icml.cc/virtual/2025/poster/43757",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Original model Synthetic data",
+      "content": {
+        "zh-CN": {
+          "heading": "能量引导合成与遗忘梯度合并",
+          "analysis": "上下虚线框分别描绘合成采样和多任务遗忘。上层蓝色回路表示迭代，下层以绿色特征簇、红色冲突箭头与粉色优化框串起三个梯度到参数更新的过程。",
+          "draw": "把冻结原模型、能量函数和带动量的采样示意排在上层，合成的保留集与遗忘集折返送入下层。并列画双重遗忘及特征对齐目标，三路梯度合成后回接模型。",
+          "revise": "为跨层数据折线和下层参数回路分别留通道，移开压近标题的线段。放大优化框内向量标记，逐条检查三个损失的梯度去向与特征空间中拉近、推远符号。"
+        }
+      }
+    },
+    {
+      "id": "6e23cb1bda10",
+      "title": "Accelerating Pre-training of Multimodal LLMs via Chain-of-Sight",
+      "authors": "Ziyuan Huang, Kaixiang Ji, Biao Gong, Zhiwu Qing, Qinglong Zhang, Kecheng Zheng, Jian Wang, Jingdong Chen, Ming Yang",
+      "rank": "Poster",
+      "sha256": "8ea0b33bfa24cda0c83734ed9666507d41cac6c5c5d03b703043c01028c44649",
+      "sourcePdfSha256": "73f39450a91be211ee69fb0721282a0915552ce113924033ad6ddc28626a1444",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.15819",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/6e23cb1bda10.png",
+      "paper": "https://arxiv.org/abs/2407.15819",
+      "conference": "https://neurips.cc/virtual/2024/poster/95674",
+      "pdf": "https://arxiv.org/pdf/2407.15819#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Pre-training Chain-of-Sight Token scaling",
+      "content": {
+        "zh-CN": {
+          "heading": "视觉词元从预训练到微调的扩展",
+          "analysis": "虚线左边用单色圆点展示固定视觉序列，右边以深浅紫色表示多尺度词元。预训练短序列经箭头连至微调长序列，蓝色文本词元数量保持不变。",
+          "draw": "在三个等高语言模型条下排列词元，左栏画传统单尺度输入，右两栏画预训练和微调阶段的多尺度输入。用蓝点固定文本部分，在分隔线旁嵌入预训练耗时双柱。",
+          "revise": "合并重复的多尺度图例，给耗时柱图单独留白，使竖虚线避开柱体和降幅注释。按图逐个核对紫点深浅与顺序，保持每组末尾两个文本词元。"
+        }
+      }
+    },
+    {
+      "id": "c098e2aed6e3",
+      "title": "Exploring Diverse Generation Paths via Inference-time Stiefel Activation Steering",
+      "authors": "Dongxuan Zhu, Ly Tran Ho Khanh, Andy Yat-Ming Cheung, Man-Chung Yue, Viet Anh Nguyen",
+      "rank": "Poster",
+      "sha256": "015e6ff5115e9c83fdf12b5307257290e56ee67612fc9096829c394dad0b5278",
+      "sourcePdfSha256": "4f0f99970310f92f8df7a79892c24d7eb77383c80627336824b65b472ec408c5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.22010",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/c098e2aed6e3.png",
+      "paper": "https://arxiv.org/abs/2601.22010",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006851",
+      "pdf": "https://arxiv.org/pdf/2601.22010#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Generate new token in parallel Final answers",
+      "content": {
+        "zh-CN": {
+          "heading": "并行解码的结束分流与向量反馈",
+          "analysis": "问题进入浅绿并行生成框，各候选词元以颜色区分。粉色菱形判断是否结束，完成的路径进入右侧答案列，其余路径向下计算引导向量并返回下一轮。",
+          "draw": "将问题、并行词元栈、结束判断与答案列从左至右展开，候选和对应答案用同色边框。未结束的分支落入带多色向量的坐标示意，再用折线回接生成框底部。",
+          "revise": "降低黄色答案边框的亮度，使它在白底上仍清晰。把判断标签贴近各自箭头，明确逐条路径检查结束词元，确保反馈线只连接仍在解码的候选集合。"
+        }
+      }
+    },
+    {
+      "id": "a149a1ab7ab6",
+      "title": "Principled Data Augmentation for Learning to Solve Quadratic Programming Problems",
+      "authors": "Chendi Qian, Christopher Morris",
+      "rank": "Spotlight",
+      "sha256": "988453099d2629281846339cc37369276634c86d91f7672e1b78bd5682bae0db",
+      "sourcePdfSha256": "fda9ab185f0dbdbdbd8135b1a2a2e69e75a3f83cb0f75da2a109ea5aa062c0d3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.01728",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/a149a1ab7ab6.png",
+      "paper": "https://arxiv.org/abs/2506.01728",
+      "conference": "https://neurips.cc/virtual/2025/poster/116164",
+      "pdf": "https://arxiv.org/pdf/2506.01728#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Supervised learning NT-Xent Self-supervised learning",
+      "content": {
+        "zh-CN": {
+          "heading": "二次规划增广矩阵与学习目标",
+          "analysis": "左侧蓝色虚框列出二次目标和约束，中间以行列深浅及比例条示意变量、约束的调整。右上并列监督与自监督损失，向下连接求解预测和分支评分。",
+          "draw": "将二次规划表达式放在左侧大框，突出目标矩阵 Q。中间用两块网格和缩放条展示实例变换，双向箭头连接原问题，右侧竖排两类学习损失与预测任务。",
+          "revise": "增加中栏网格的行列色差，将比例标签与对应小条左对齐。加深蓝色公式中的转置和约束下标，保持中段双向映射、末段单向训练输出的箭头区别。"
+        }
+      }
+    },
+    {
+      "id": "4ca4a25279a5",
+      "title": "Code as Reward: Empowering Reinforcement Learning with VLMs",
+      "authors": "David Venuto, Mohammad Sami Nur Islam, Martin Klissarov, Doina Precup, Sherry Yang, Ankit Anand",
+      "rank": "Spotlight",
+      "sha256": "76414d95df5e7814cd4cf81fdbeb48a9f96afebeaade293f75b22e4ff83f338a",
+      "sourcePdfSha256": "0ade442891bdfbf55293e72c7463f3da06a12e5f27d318aab06a81059b5cd271",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/4ca4a25279a5.png",
+      "paper": "https://proceedings.mlr.press/v235/venuto24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34923",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "视觉奖励脚本的生成验证与训练",
+          "analysis": "左上用初始和目标画面引出子任务，绿框表示物体识别和完成判断脚本。右栏用红紫轨迹分别验证，左下的观察与奖励箭头把脚本接到策略更新环。",
+          "draw": "围绕机械臂场景排出三个区域，上方从两帧图像生成任务和目标检查程序，右边用随机与专家轨迹验证，底部画策略采样循环，以观测和奖励连通上下两区。",
+          "revise": "把任务检查和目标检查两组绿框错开，避免标题互相遮挡。将跨越训练边界的观测与奖励线成对排开，核对随机、专家轨迹的方向和各自次数。"
+        }
+      }
+    }
+  ]
+}

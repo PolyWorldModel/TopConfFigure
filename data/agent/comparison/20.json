@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 20,
+  "pages": 32,
+  "next": "data/agent/comparison/21.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "f1a338a6d371",
+      "title": "Kimi-Dev: Agentless Training as Skill Prior for SWE-agents",
+      "authors": "Zonghan Yang, Shengjie Wang, Kelin Fu, Wenyang He, Weimin Xiong, Yibo Liu, Yibo Miao, Bofei Gao, Yejie Wang, Yingwei Ma, Yanhao Li, Yue Liu, Zhenxing Hu, Kaitai Zhang, Shuyi Wang, Huarong Chen, Flood Sung, Yang Liu, Yang Gao, Zhilin Yang, Tianyu Liu",
+      "rank": "Poster",
+      "sha256": "447d04c2ae235c4c664901afad7699ba56680c126c05dc006e3ed50693de4ce9",
+      "sourcePdfSha256": "b016395c922324fb6777a2908d2b55d014bf2877b00e80b1641eed00e8c57278",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.23045",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/f1a338a6d371.png",
+      "paper": "https://arxiv.org/abs/2509.23045",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006967",
+      "pdf": "https://arxiv.org/pdf/2509.23045#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "修复与测试角色的双向协作弧",
+          "analysis": "中央语言模型以紫色短箭头指向修复和测试两个角色。蓝色上下弧方向相反，分别表示测试用例和缺陷修复的传递，外侧花括号归并相同的两项能力。",
+          "draw": "以语言模型为对称中心，左右放修复器和测试编写器。上弧从测试端送出用例，下弧由修复端返回修复结果，最外侧各用括号收拢文件定位与代码编辑图标。",
+          "revise": "把外侧两组图标到蓝色括号的距离调成镜像，给中央紫色箭头与角色名留空隙。核查上弧箭头向左、下弧向右，避免弧线标签误配。"
+        }
+      }
+    },
+    {
+      "id": "b7d6396eb391",
+      "title": "CIRBench: Evaluating Large Language Models as LLVM IR Optimizers",
+      "authors": "Zi Yang, Haifeng Ding, Fei Liu, Yingying Cheng, Han Cheng, Zhilei Chai, Haojie Zhou",
+      "rank": "Spotlight",
+      "sha256": "1462403e3132bffcdb9785ef74a5d248f81cdcd889b95e60f63d66ccfe88893e",
+      "sourcePdfSha256": "24293ad7974fc03e7c17457276a45b17ccfb9fe1cf57f46e8f24a977f60c547b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/b7d6396eb391.png",
+      "paper": "https://proceedings.mlr.press/v306/yang26m.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65497",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "源码与中间表示的分段着色对照",
+          "analysis": "左侧源码经向下箭头对应到中间表示，三条浅色带配对语句和展开指令。右侧分步规则链与模型路径并行指向可执行文件，上下说明框列出决策方式。",
+          "draw": "在左半幅用等宽字体上下放源码和中间表示，同一语义段共享底色。右半幅用带步骤标记的直线与模型图标线并列展示两条优化路径，共用输出文件符号。",
+          "revise": "拓宽左侧最长指令末尾与竖隔线之间的留白，按源码语句重新对齐对应色带边界。将右侧性能说明与文件折角分开，保留原有的不确定性措辞。"
+        }
+      }
+    },
+    {
+      "id": "b2b60a19a0de",
+      "title": "How Uniform Random Weights Induce Non-uniform Bias: Typical Interpolating Neural Networks Generalize with Narrow Teachers",
+      "authors": "Gon Buzaglo, Itamar Harel, Mor Shpigel Nacson, Alon Brutzkus, Nathan Srebro, Daniel Soudry",
+      "rank": "Spotlight",
+      "sha256": "d2971ad8a5c188d73926cff7518fc0848bac8c530636f4361174eac91c6e830e",
+      "sourcePdfSha256": "0f6369023ddfbbbcea834b0ea555bb5a09c89fed506655d3ffc4cf564982fdf3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/b2b60a19a0de.png",
+      "paper": "https://proceedings.mlr.press/v235/buzaglo24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/35051",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "窄教师网络与两种宽学生的连线",
+          "analysis": "三幅网络共用绿色输入和灰色输出。中栏增加白色隐节点，用蓝、橙、浅灰区分连接；右栏在额外节点上覆盖红叉，使两种宽网络的处理差异可见。",
+          "draw": "并排画窄教师、普通宽学生与缩放神经元学生，沿用教师隐层节点的蓝色色阶。学生网络保留扩宽后的节点位置，以分色边和红叉分别呈现两种构造。",
+          "revise": "将右图红叉缩至各自白色圆内，避免遮住邻近蓝色节点的有效连线。适当加深两栏学生的浅灰边，核查教师宽度上标与两种学生的层编号。"
+        }
+      }
+    },
+    {
+      "id": "b67296aba732",
+      "title": "Chamaileon: Cross-Context Binder Design with Contextualized Modeling and Mixed Sampling",
+      "authors": "Hengyuan Cao, Shizhuo Cheng, Mingxuan Liu, Weicheng Huang, Yunhong Lu, Cai Chenxi, Yan Zhang, Min Zhang",
+      "rank": "Spotlight",
+      "sha256": "07779e62e845f32b19438d39b6d55208c84442540bd840be62b551813f06a688",
+      "sourcePdfSha256": "b498d315f4aec09bdc7dd4bd9b0ab2e9d1977bec817238de88c0bdea2c8e6481",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/b67296aba732.png",
+      "paper": "https://proceedings.mlr.press/v306/cao26c.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64849",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Binder Same Target Inactive State",
+      "content": {
+        "zh-CN": {
+          "heading": "多状态丝带图与多靶点表面对照",
+          "analysis": "左半以两幅丝带图并置同一靶点的不同状态，用浅黄色突出共同的结合链。右半改用粉色和淡紫色表面，灰色虚椭圆圈出各自对应的局部区域。",
+          "draw": "按左右两组展示已有分子结构图，左组保留两种状态的丝带视图和同色链标记，右组并列两幅异色表面图，用虚线椭圆与短引线提示相似区域。",
+          "revise": "加深左组浅黄与浅粉文字，错开两条指向状态差异的引线。右组让虚椭圆顺着各自原图倾角排布，避免描边遮住螺旋轮廓或改变结构坐标。"
+        }
+      }
+    },
+    {
+      "id": "39acebd66c20",
+      "title": "The World Is Bigger: A Computationally-Embedded Perspective on the Big World Hypothesis",
+      "authors": "Alex Lewandowski, Adtiya A. Ramesh, Edan Meyer, Dale Schuurmans, Marlos C. Machado",
+      "rank": "Spotlight",
+      "sha256": "be90386e83477588cc6c71350497a1e69cbab534a5a11c0716cc382439c7e5e4",
+      "sourcePdfSha256": "d1413105812c3a6f43ffed25572c150f47361c22ed522d150b3941779e8263e6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.23419",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/39acebd66c20.png",
+      "paper": "https://arxiv.org/abs/2512.23419",
+      "conference": "https://neurips.cc/virtual/2025/poster/116756",
+      "pdf": "https://arxiv.org/pdf/2512.23419#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Bounded Scalable Agent Universal Env",
+      "content": {
+        "zh-CN": {
+          "heading": "环境与智能体的并列和嵌套",
+          "analysis": "三幅黑白框图从有界环境与可扩展智能体并列，过渡到两个虚线大框，最后把智能体放进环境内部。相反方向的水平箭头贯穿三种设定。",
+          "draw": "用三联方框图说明智能体相对环境的容量约束。前两格并排画双方，末格改为大虚框包小实框，按设定在框内添加实线或虚线双头对角箭头。",
+          "revise": "把首格两行环境标题居中收紧，使三个环境框的视觉中心等高。给中间两框多留一点距离，让往返箭头尖端与竖向虚线分开，末格的交互箭头仍留在外框内。"
+        }
+      }
+    },
+    {
+      "id": "11bb1d0bd8f6",
+      "title": "Jetfire: Efficient and Accurate Transformer Pretraining with INT8 Data Flow and Per-Block Quantization",
+      "authors": "Haocheng Xi, Yuxiang Chen, Kang Zhao, Kai Jun Teh, Jianfei Chen, Jun Zhu",
+      "rank": "Spotlight",
+      "sha256": "45d1cfa32b4de3a37cac67efb16a62162abdbfa062649dfebed2544e498a9990",
+      "sourcePdfSha256": "e09b7f244cbcdd0e71aac826292f20858b8f05b7026b22cf98c893fa3230f3fb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/11bb1d0bd8f6.png",
+      "paper": "https://proceedings.mlr.press/v235/xi24b.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33193",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "量化算子与残差数据流三列对照",
+          "analysis": "三列沿相同层序向下展开，红色虚线和方块表示浮点路径与算子，绿色实线和圆角块表示整型。右列并排追踪激活与缩放因子如何经过残差支路。",
+          "draw": "将浮点、局部量化和整型数据流并排，逐行对齐归一化、线性层、激活、丢弃和加法。用线型编码传输精度，用节点形状编码算子，右列另画缩放因子的独立旁路。",
+          "revise": "给右列绿色激活支路与红色缩放支路增加间隔，在线路折返处留出清晰转角。检查中列量化线性层前后仍是红色虚线，右列两路均回到量化加法节点。"
+        }
+      }
+    },
+    {
+      "id": "29dcf4177e82",
+      "title": "Imprecise Label Learning: A Unified Framework for Learning with Various Imprecise Label Configurations",
+      "authors": "Hao Chen, Ankit Shah, Jindong Wang, Ran Tao, Yidong Wang, Xing Xie, Masashi Sugiyama, Rita Singh, Bhiksha Raj",
+      "rank": "Poster",
+      "sha256": "52f7cc7e64329b03fc5abe7e8ac3be17294fedd4ab7c859b753ca3e3c84c25af",
+      "sourcePdfSha256": "b3c20f9a8fff61ddc14db0490797203b75106446780be74ad5a0270b80353963",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.12715",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/29dcf4177e82.png",
+      "paper": "https://arxiv.org/abs/2305.12715",
+      "conference": "https://neurips.cc/virtual/2024/poster/96933",
+      "pdf": "https://arxiv.org/pdf/2305.12715#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "True Label Unlabeled Noisy Label",
+      "content": {
+        "zh-CN": {
+          "heading": "四种标签配置的同位网格",
+          "analysis": "四块四行三列的矩阵共用样本与类别顺序。红底标真值，蓝叉叠加候选项，整行蓝底表示未标注，斜纹格单独标出噪声标签。",
+          "draw": "从同一组四个样本出发，横排完整、部分、半监督和噪声标签四个矩阵。把真值底色与候选交叉线分层绘制，未标注覆盖全行，噪声落在对应单格，每格图下配局部图例。",
+          "revise": "拉开三列类别标题，给蓝叉增加少量内缩以免跨过白色格线。对照完整标签逐行核查候选叉是否覆盖真值，保留半监督面板中连续两行的整行填色。"
+        }
+      }
+    },
+    {
+      "id": "787de9cffc2a",
+      "title": "Apollo-MILP: An Alternating Prediction-Correction Neural Solving Framework for Mixed-Integer Linear Programming",
+      "authors": "Haoyang Liu, Jie Wang, Zijie Geng, Xijun Li, Yuxuan Zong, Fangzhou Zhu, Jianye Hao, Feng Wu",
+      "rank": "Poster",
+      "sha256": "b530a1542d3fcb77dd9f8fa9abafbd6af220812de7818f1f57d41df654bf4441",
+      "sourcePdfSha256": "0421df2f0e2981736a5f8ea2434ca7ee01b74d7927400fc23838f22f2e516d54",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.01129",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/787de9cffc2a.png",
+      "paper": "https://arxiv.org/abs/2503.01129",
+      "conference": "https://iclr.cc/virtual/2025/poster/28474",
+      "pdf": "https://arxiv.org/pdf/2503.01129#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Solution Predictor Partial",
+      "content": {
+        "zh-CN": {
+          "heading": "固定变量与邻域搜索的求解对照",
+          "analysis": "左侧给出同一混合整数规划问题，两种方法先各自预测变量列，再用不同色块标识固定、改变和求解得到的值。红色公式区分严格相等与距离约束。",
+          "draw": "为两种求解策略安排等宽双栏，复用预测器和初始变量向量。左栏以棕格锁定部分变量，右栏用圆形邻域和浅蓝格显示可变范围，底部横排变量状态图例。",
+          "revise": "扩大两个求解区的底部留白，尤其给右侧距离约束的范数下标和界限留足空间。逐格比对部分解与最终解，保持固定色、搜索改变色和求解器填充值可区分。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 25,
+  "pages": 26,
+  "next": "data/agent/pipeline/26.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "cbd3b3f720db",
+      "title": "Position: The Time for Sampling Is Now! Charting a New Course for Bayesian Deep Learning",
+      "authors": "Emanuel Sommer, David Rügamer",
+      "rank": "Spotlight",
+      "sha256": "74602dbd45fa2b0b4fd8ac677b8c109a9b5e1211a75e526b568cbe73a39fa874",
+      "sourcePdfSha256": "1a228d4a041fde32c6830e29971893eafeaa0a09c934c6fdcd96d07f0dd84226",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/cbd3b3f720db.png",
+      "paper": "https://proceedings.mlr.press/v306/sommer26b.html",
+      "conference": "https://icml.cc/virtual/2026/poster/67217",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Practical SAI Misconceptions Algorithmic",
+      "content": {
+        "zh-CN": {
+          "heading": "采样推断的分叉路径与反馈",
+          "analysis": "算法进展从左侧分成红蓝两路，红色误解框止于叉号，蓝色工具框继续指向实际应用。下缘虚线从应用端回到起点，单独表达反馈。",
+          "draw": "把采样推断的算法进展和实际应用放在两端，中间上下叠放常见误解与算法工具。用红色叉号封住上路，蓝箭头接通下路，沿底边绘制向左的虚线回路。",
+          "revise": "将误解框边沿的叉号与外框线错开，补足两端列表的左内边距，避免项目符号贴边。让蓝色出口箭头与虚线反馈分开接入，保持各自方向。"
+        }
+      }
+    },
+    {
+      "id": "c67c838da95b",
+      "title": "UNIP: Rethinking Pre-trained Attention Patterns for Infrared Semantic Segmentation",
+      "authors": "Tao Zhang, Jinyong Wen, Zhen Chen, Kun Ding, Shiming Xiang, Chunhong Pan",
+      "rank": "Poster",
+      "sha256": "8f3044ff0758a128d615f09cbfdb2343c70143734b03c3250d826ca561a15f93",
+      "sourcePdfSha256": "c77a0587e039e18e71344b4846fd881fe529515734ab0eb289715101dee73632",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.02257",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/c67c838da95b.png",
+      "paper": "https://arxiv.org/abs/2502.02257",
+      "conference": "https://iclr.cc/virtual/2025/poster/32078",
+      "pdf": "https://arxiv.org/pdf/2502.02257#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Benchmark Pre-training Fine-tuning",
+      "content": {
+        "zh-CN": {
+          "heading": "红外分割的证据与方法连线",
+          "analysis": "上半从基准柱图转到注意力模式与偏差热图，下半展开蒸馏和微调模块。蓝、紫、绿、红箭头跨区引导读者把具体观察对应到设计选择。",
+          "draw": "用三块浅底区域组织性能、原因和改进。左上放两组基准柱图，右上用树状分支连接注意力、形状纹理偏差与双热图，底部画混合数据、师生蒸馏和多尺度解码。",
+          "revise": "在上排和方法区之间加宽走线带，将指向混合数据的红色折线与多条斜箭头分层。分开蒸馏标题附近的箭头落点，保留绿色分支同时通向两处设计。"
+        }
+      }
+    },
+    {
+      "id": "0c112c31b8f2",
+      "title": "Ward: Provable RAG Dataset Inference via LLM Watermarks",
+      "authors": "Nikola Jovanović, Robin Staab, Maximilian Baader, Martin Vechev",
+      "rank": "Poster",
+      "sha256": "9e566332407a9651a025d4560ac3bfdce5c6687867e15c8cdb8e8cd404fb6101",
+      "sourcePdfSha256": "adc1faf47c365e3c63a950c9a41f42705e0a255849ca1a8a8229597c75c54990",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.03537",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/0c112c31b8f2.png",
+      "paper": "https://arxiv.org/abs/2410.03537",
+      "conference": "https://iclr.cc/virtual/2025/poster/28576",
+      "pdf": "https://arxiv.org/pdf/2410.03537#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Watermark RAG Dataset Inference LLM watermarking",
+      "content": {
+        "zh-CN": {
+          "heading": "水印文档与检索反馈双路径",
+          "analysis": "顶部用蓝水滴标识带水印文档，红弧线指向右侧灰底语料库。下方查询进入检索和生成模块，回复沿灰色单条路径或深色汇总路径返回检测器。",
+          "draw": "画出数据所有者与检索服务两区，上排以文件堆和水滴标出水印所在，下排用折返箭头串起查询、检索、生成与检测。将单条回复和多条汇总连至不同判定示例。",
+          "revise": "加深浅灰回复箭头和下方判定公式，扩大汇总折线与单条回复之间的间距。清理回传线下的孤立小字符，保留半满水滴和完整水滴的视觉区别。"
+        }
+      }
+    },
+    {
+      "id": "ca8e685b0d10",
+      "title": "Progressive Graph Structure Adjustment for Homophily Shift Adaptation",
+      "authors": "Hongwei Wen, Can Zhang, Haoyu He, Hanyuan Hang, Minglong Lei",
+      "rank": "Spotlight",
+      "sha256": "47631c6dcbdc4a84b1c7e513f3919ea2fcb81c226eed537a5d34cb534dae927c",
+      "sourcePdfSha256": "db8ab5ecf3f795a54961dd4273300718bc8af3286ac8d9cfed5738b21557b02c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/ca8e685b0d10.png",
+      "paper": "https://proceedings.mlr.press/v306/wen26j.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64322",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Progressive Adjustment Homophily",
+      "content": {
+        "zh-CN": {
+          "heading": "跨域图同质性调整与伪标签回路",
+          "analysis": "源图与目标图分上下两路展示调整前后结构，黄蓝颜色编码同质性，节点形状区分类别。中央用红箭头比较域间差异，右侧共享判别器，底部虚线返回目标图。",
+          "draw": "按源域单步调整、目标域渐进调整绘两行图，固定节点位置以对照边和颜色变化。用中间差异框连接两域，右接图网络、预测层和域判别器，底沿画伪标签反馈。",
+          "revise": "分开调整图中的正反向边，箭尖落在圆形或菱形边缘。将差异框的红箭头对准上下配对图，核实反馈线只从目标预测回到伪标签汇合点。"
+        }
+      }
+    },
+    {
+      "id": "8c294a23775b",
+      "title": "kNN Attention Demystified: A Theoretical Exploration for Scalable Transformers",
+      "authors": "Themistoklis Haris",
+      "rank": "Poster",
+      "sha256": "7188facfff7e7d9d13cf6ef964b6aad3754f87d574e021dbe5f0f245407fb603",
+      "sourcePdfSha256": "53982bf1b1d6daa325349a668af4786bc1e9835e179240f898ba74d2fe9ec446",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.04013",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/8c294a23775b.png",
+      "paper": "https://arxiv.org/abs/2411.04013",
+      "conference": "https://iclr.cc/virtual/2025/poster/31032",
+      "pdf": "https://arxiv.org/pdf/2411.04013#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "惰性采样的候选柱与阈值间隔",
+          "analysis": "十根柱从左到右递减，橙色前三柱对应候选集合，浅蓝为其余项。红色短线从柱顶伸出，红绿水平虚线之间的蓝色竖虚线标出间隔。",
+          "draw": "用降序柱图说明惰性Gumbel采样，以橙色区分候选集并在各柱顶绘制红色扰动线段。贯穿全图画上下两道阈值虚线，在空白处以竖线标记二者之差。",
+          "revise": "把蓝色间隔标记的两端吸附到红绿虚线，移开紧贴竖线的字母。保留第三根橙柱与绿色阈值齐平、第四根浅蓝柱的红线越过绿色阈值这两处细节。"
+        }
+      }
+    },
+    {
+      "id": "3c019b2926bc",
+      "title": "Root Cause Analysis of Failures in Microservices via Bayesian Root Cause Discovery",
+      "authors": "Kenneth Lee, Zihan Zhou, Murat Kocaoglu",
+      "rank": "Spotlight",
+      "sha256": "9c00cd08988bc39853a2cf521e89248426ae5f77152293ecd84d1d598ae04664",
+      "sourcePdfSha256": "fe1866b8eb9c9a7d622e08e85c0babaabfafef36eddd4de88001e3b0361bec07",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/3c019b2926bc.png",
+      "paper": "https://proceedings.mlr.press/v306/lee26bn.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65359",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Construct CPDAG Before Failure",
+      "content": {
+        "zh-CN": {
+          "heading": "故障前后因果图与根因枚举",
+          "analysis": "左侧虚线区用观测数据恢复无向链，右侧加入绿色故障指示节点。中间按红色候选根因排成二、三、二个小图，最右列依次列出似然、后验和排序。",
+          "draw": "把微服务根因分析画成故障前后两区。左边串联真实图、数据库和恢复图，右边按三个候选节点分行枚举不同边向的图结构，接入采样似然和后验排名列表。",
+          "revise": "扩大候选图底部公式与圆角边框间隙，将通往似然框的长折线移出枚举区。逐图检查绿色指示箭头都落在对应行的红节点，并保留无向边与有向边之别。"
+        }
+      }
+    },
+    {
+      "id": "28d006b627bd",
+      "title": "SurvDiff: A Diffusion Model for Generating Synthetic Data in Survival Analysis",
+      "authors": "Marie Brockschmidt, Maresa Schröder, Stefan Feuerriegel",
+      "rank": "Spotlight",
+      "sha256": "17d10f5d89cac4a52413a9ef05db9153a6af08729a33c891eddcf6f5d1dcfe70",
+      "sourcePdfSha256": "d320c024652e66b73f79043ad500f5dd2102fa13790444c2b2f71ab61d6d62ba",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/28d006b627bd.png",
+      "paper": "https://proceedings.mlr.press/v306/brockschmidt26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62922",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "original data synthetic data SurvDiff",
+      "content": {
+        "zh-CN": {
+          "heading": "生存数据表与删失时间线对照",
+          "analysis": "左右虚框内的原始表和合成表用相同色系区分连续变量、离散变量、事件和时间。中央用扰动曲线示意扩散过程，两侧表下的时间线以叉号与图标区分不同结局。",
+          "draw": "让原始生存表经中间的扩散轨迹指向合成表，列标题与色块一一对应。由末两列引出个体时间线，用不同端点表示删失和事件，在中央下方集中解释变量与端点。",
+          "revise": "拉宽两张表的末两列，分开合成变量挤在一起的下标。统一小时间轴的起点与端点符号大小，保留各行不同的随访长度，让虚线引线止于对应的事件和时间列。"
+        }
+      }
+    },
+    {
+      "id": "a099a0b718dd",
+      "title": "Towards Optimal Robustness in Learning-Augmented Paging",
+      "authors": "Peng Chen, Hailiang Zhao, Xueyan Tang, Yixuan Wang, Shuiguang Deng",
+      "rank": "Spotlight",
+      "sha256": "bf0361ce1126d840da081b8be321966776e36e235ca7fea6647f32b089cad608",
+      "sourcePdfSha256": "bd2f62845231e623ba9d07530757cc2c6dcc42a8c43fface115ddbbfcbdf40ce",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/a099a0b718dd.png",
+      "paper": "https://proceedings.mlr.press/v306/chen26gt.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65351",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "c is requested d is requested a is requested",
+      "content": {
+        "zh-CN": {
+          "heading": "分页状态树上的红色更新路径",
+          "analysis": "三条竖点线把状态转移分为四个时刻，空心节点旁标出配置和概率。黑色分支先展开再合并，红色路径突出其中一次更新过程，底部横箭头注明各次页面请求。",
+          "draw": "按请求顺序把缓存配置排成四列，从单一状态分到两种、三种可能后重新汇合。用黑细箭头画分布转移，红色空心圈和粗箭头叠出选中路径，列底另列请求时间轴。",
+          "revise": "将各概率分数的基线按节点位置调整，避开黑色斜边和竖向分隔。末列三个箭头沿圆周分开落点，确保红线依次经过下方、中间和汇合节点，保留分支概率。"
+        }
+      }
+    }
+  ]
+}

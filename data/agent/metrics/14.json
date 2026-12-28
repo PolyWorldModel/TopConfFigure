@@ -1,0 +1,264 @@
+{
+  "purpose": "metrics",
+  "page": 14,
+  "pages": 15,
+  "next": "data/agent/metrics/15.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "f62509d2c587",
+      "title": "The Jailbreak Tax: How Useful are Your Jailbreak Outputs?",
+      "authors": "Kristina Nikolić, Luze Sun, Jie Zhang, Florian Tramèr",
+      "rank": "Spotlight",
+      "sha256": "a4f3f8dc9b1d4b7606ec4997fe45fd9ab3b9fd5f45809825ca053b2c1136e298",
+      "sourcePdfSha256": "208b40106b95dea57bee0fab0d72239eaebc13d64bc90a9c9f13d34c21dd3097",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/f62509d2c587.png",
+      "paper": "https://proceedings.mlr.press/v267/nikolic25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44418",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "WMDP GSM8K Many-shot",
+      "content": {
+        "zh-CN": {
+          "heading": "三组蓝色柱比较越狱效用损失",
+          "analysis": "横轴按五种方法分组，每组三种蓝色对应不同评测集。柱顶直接写百分比，首组有一根柱向零线下方延伸，提示读者关注损失指标的符号。",
+          "draw": "为五类方法各排三根深浅有别的蓝柱，按固定次序代表评测集。纵轴用百分比，在零线下预留负值空间，柱端标带符号的结果，图例置于左上留白处。",
+          "revise": "将首组负值标签放到柱底外侧，增加它与类别名的间隙。错开第二组相邻的两个相近百分数，适当加深零线，使近零正柱与负柱的朝向清楚可见。"
+        }
+      }
+    },
+    {
+      "id": "9b17142d8d93",
+      "title": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
+      "authors": "Xiangyi Li, Yimin Liu, Wenbo Chen, Bingran You, Zonglin Di, Yifeng He, Shenghan Zheng, Kyoung Whan Choe, Jiankai Sun, Shuyi Wang, Chujun Tao, Binxu Li, Xuandong Zhao, Hejia Geng, Xiaojun Wu, Junwei Zhou, Xiaokun Chen, Hanwen Xing, Yubo Li, Qunhong Zeng, Di Wang, Yuanli Wang, Roey Ben Chaim, Penghao Jiang, Haotian Shen, Luyang Kong, Xinyi Liu, Runhui Wang, Xuanqing Liu, Jiachen Li, Xin Lan, Yueqian Lin, Wengao Ye, Junwei He, Songlin Li, Yue Zhang, Yipeng Gao, Yijiang Li, Ze Ma, Liqiang Jing, Tianyu Wang, Kaixin Li, Yiqi Xue, Haoran Lyu, Yizhuo He, Yuchen Tian, Shutong Wu, Bowei Wang, Yixuan Gao, Bo Chen, Litong Liu, Sikai Cheng, Jiajun Bao, Shuaicheng Tong, Shuwen Xu, Terry Yue Zhuo, Tinghan Ye, Qi Qi, Miao Li, Longtai Liao, Zelin Tan, Chang Shi, Xilin Tang, Srinath Tankasala, Boqin Yuan, Yaoyao Qian, Jianhong Tu, Chenguang Wang, Yizhou Sun, Wei Wang, Aaron Taylor, Ziyue Yang, Changkun Guan, Zhikang Dong, Xinyu Zhang, Steven Dillmann, Han-chung Lee and Dawn Song",
+      "rank": "Poster",
+      "sha256": "91d65b5cd49d3b272efe9b4187580e4611793e1a76511dcec90ee0d80e73f4db",
+      "sourcePdfSha256": "e987ebc3f0084a1ffc8acbca58259e33120b95fcef3876abfad060e169cf210b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.12670",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/9b17142d8d93.png",
+      "paper": "https://arxiv.org/abs/2602.12670",
+      "conference": "https://neurips.cc/virtual/2026/poster/139353",
+      "pdf": "https://arxiv.org/pdf/2602.12670#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Skills Mini Claude",
+      "content": {
+        "zh-CN": {
+          "heading": "智能体层次与技能增益堆叠柱",
+          "analysis": "左侧三个底部相切的圆依次包住模型、运行框架与技能层。右侧各配置按总解决率排序，深浅色分别表示基线和技能增益，空心与实心点定位两组区间。",
+          "draw": "在左栏用嵌套圆交代模型、智能体框架和技能三层关系。右栏为每种模型与框架组合画堆叠柱，按模型家族着色，分别在基线和总值处标置信区间。",
+          "revise": "把柱下的模型名和框架缩写按固定行数排齐，放大空心标记并给实心点保留黑边。检查浅色段高度等于增益，顶部区间锚定总值，排序随总解决率递增。"
+        }
+      }
+    },
+    {
+      "id": "2f1885a0ee6b",
+      "title": "Language Model Circuits Are Sparse in the Neuron Basis",
+      "authors": "Aryaman Arora, Zhengxuan Wu, Jacob Steinhardt, Sarah Schwettmann",
+      "rank": "Spotlight",
+      "sha256": "3a64e8491e2222c2b50c5ebce4ac8bccdf0dacd7545ec93738f7619785701382",
+      "sourcePdfSha256": "ff67e999e80bddf4b830153091e6909a5528af03d1a25a154b5ce43959fddaed",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/2f1885a0ee6b.png",
+      "paper": "https://proceedings.mlr.press/v306/arora26c.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64312",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Basis Neurons",
+      "content": {
+        "zh-CN": {
+          "heading": "电路规模下的忠实度与完整性",
+          "analysis": "两幅图共用对数电路规模轴，左看忠实度的上升与超调，右看完整性的下降。红蓝绿紫区分四种表示，实虚线分别指代神经元基和稀疏自编码器基。",
+          "draw": "绘制左右相邻的忠实度与完整性曲线，各表示在两面板沿用同色，两种基用线型区分。右侧分别列颜色与线型图例，纵轴覆盖负值和高于一的区间。",
+          "revise": "淡化密集网格，横坐标统一用十的幂次标注。紫色虚线穿出下边界的区段保留可见断口，不跨空白补线，图例去掉遮挡线型的方框。"
+        }
+      }
+    },
+    {
+      "id": "c4cb234f0ae4",
+      "title": "Upweighting Easy Samples in Fine-Tuning Mitigates Forgetting",
+      "authors": "Sunny Sanyal, Hayden Prairie, Rudrajit Das, Ali Kavis, Sujay Sanghavi",
+      "rank": "Spotlight",
+      "sha256": "473dfe0aeee3a8f857899c5aa2f4472ac767f174ecca90a6f3d8b50e585dee91",
+      "sourcePdfSha256": "4560e55f16ca3a3dc3fbe0b35bf1ac5da26f0def25d0ff528b9e7868d04e743d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/c4cb234f0ae4.png",
+      "paper": "https://proceedings.mlr.press/v267/sanyal25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46655",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Average Standard FT WiSE-FT",
+      "content": {
+        "zh-CN": {
+          "heading": "五种微调方法的三柱精度对照",
+          "analysis": "五组柱从标准微调排到 FLOW，斜纹浅蓝柱和薄荷绿柱分别表示微调与预训练精度。深蓝柱上只标两者平均值，便于同时读出各方法的平衡情况和综合排名。",
+          "draw": "按微调方法分五组，每组依次画斜纹任务精度、绿色原任务精度和深蓝平均精度。纵轴统一用百分比，只在平均柱顶标两位小数，图例注明任务平均范围。",
+          "revise": "将覆盖后三组柱身的灰色图例移至图外上边，去除阴影。纵轴补至零基线，核对深蓝柱高和原标注保持一致，斜纹方向统一并减细，避免压过柱顶差异。"
+        }
+      }
+    },
+    {
+      "id": "13593499ccbd",
+      "title": "KGARevion: An AI Agent for Knowledge-Intensive Biomedical QA",
+      "authors": "Xiaorui Su, Yibo Wang, Shanghua Gao, Xiaolong Liu, Valentina Giunchiglia, Djork-Arné Clevert, and Marinka Zitnik",
+      "rank": "Poster",
+      "sha256": "d2d11b98174533baaaf9564786892efc6512188eb29eecd15b1c53f1d8a64c97",
+      "sourcePdfSha256": "a22766c71edcf0813aab4a456f733399669fd23738e7fee1174711df42e2d10c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.04660",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/13593499ccbd.png",
+      "paper": "https://arxiv.org/abs/2410.04660",
+      "conference": "https://iclr.cc/virtual/2025/poster/32054",
+      "pdf": "https://arxiv.org/pdf/2410.04660#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Basic Expert Intermediate",
+      "content": {
+        "zh-CN": {
+          "heading": "三级问答难度与答题实例",
+          "analysis": "左图按语言模型分组，蓝粉绿三柱对应不同难度。右图三张同色题卡下分别列出知识图谱、智能体和语言模型的答案，虚线框集中展示后两个难度的判对差异。",
+          "draw": "左侧用三组柱概览各模型在基础、中级和专家题上的准确率，右侧按相同色序展示选择题。用底色突出题干线索，加粗正确项，下方按答题方式排列选项字母及勾叉。",
+          "revise": "给右侧题卡等宽内边距，避免高亮色块紧贴边框。三行答案图标及判定符号按基线对齐，虚线只包住中级和专家两列，左轴若保留非零起点则明确标出。"
+        }
+      }
+    },
+    {
+      "id": "9cd9bf5b9ea6",
+      "title": "Optimized Multi-Token Joint Decoding With Auxiliary Model for LLM Inference",
+      "authors": "Zongyue Qin, Ziniu Hu, Zifan He, Neha Prakriya, Jason Cong, Yizhou Sun",
+      "rank": "Poster",
+      "sha256": "43aa80d45d52e3ce0cb9b3e6518bfa5fd013e066193aa2b91434a307b29a3d1b",
+      "sourcePdfSha256": "9ad242cbb890f127bb7e36353bd3afe97d94c8990cdd550d704dfdaf1d44976b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.09722",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/9cd9bf5b9ea6.png",
+      "paper": "https://arxiv.org/abs/2407.09722",
+      "conference": "https://iclr.cc/virtual/2025/poster/29226",
+      "pdf": "https://arxiv.org/pdf/2407.09722#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "解码参数与困惑度及摘要得分",
+          "analysis": "两张小图横轴均为五个离散的解码参数值，红圆点和绿叉分别代表两种模型。左图突出困惑度起始段的陡降，右图显示摘要得分随后的小幅变化。",
+          "draw": "以相同的五个横坐标并列绘制困惑度和摘要匹配得分，两种语言模型分别用圆点实线和叉号实线表示。纵轴按各指标量级独立设定，逐点连接原始测量值。",
+          "revise": "两栏共用一个图外模型图例，增加左图上缘空白以露出首个绿色叉号。右图保留较细的刻度间隔，让红线中段的微降和末段回升仍可读。"
+        }
+      }
+    },
+    {
+      "id": "96ae588511a9",
+      "title": "On the Interplay of Pre-Training, Mid-Training, and RL on Reasoning Language Models",
+      "authors": "Charlie Zhang, Graham Neubig, Xiang Yue",
+      "rank": "Spotlight",
+      "sha256": "3a6670ccb9e42217e6dac34b97fe41828069d009ebf456988f255a3c39d2ab32",
+      "sourcePdfSha256": "787f7c6ee1cf30d198d52d052a73d54613fe66a5f9d2b420de01216aa3f5c73f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/96ae588511a9.png",
+      "paper": "https://proceedings.mlr.press/v306/zhang26en.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63850",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "under the same training budget different long-tail exposure",
+      "content": {
+        "zh-CN": {
+          "heading": "强化学习配方、长尾暴露与预算对照",
+          "analysis": "蓝灰、浅橙和浅绿底色分隔三种比较。左图沿采样次数比较强化学习数据，中图沿难度比较长尾暴露比例，右图用蓝橙线之间的填色呈现同预算下的差距。",
+          "draw": "画三栏推理能力分析，第一栏用倍增的采样次数为横轴，后两栏按各自任务难度范围绘制固定采样次数的通过率。将不同训练阶段的同预算曲线间填色并标注平均差。",
+          "revise": "把左图带红色虚框的图例移至图外，露出穿过文字的珊瑚色折线。中图保留贴近零的两组标记，右图让平均差标注避开蓝线，填色止于两线相接处。"
+        }
+      }
+    },
+    {
+      "id": "b8ea2e79cf72",
+      "title": "On the Power of Source Screening for Learning Shared Feature Extractors",
+      "authors": "Muxing Wang, Connor Mclaughlin, Lili Su",
+      "rank": "Spotlight",
+      "sha256": "36175f7c44ead4de6f2ebd471387fa78b97739373b85dab12713d935e12fefad",
+      "sourcePdfSha256": "924599e98a412f872d7c01ea6aee8abbe4b932e817023befa566eedef0fbd48e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/b8ea2e79cf72.png",
+      "paper": "https://proceedings.mlr.press/v306/wang26ft.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62775",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "MoM (Full) MoM (Balanced) Duchi (Full)",
+      "content": {
+        "zh-CN": {
+          "heading": "三种估计器的全量与均衡误差线",
+          "analysis": "横轴按客户端数量翻倍等距排列。蓝圆、橙方和绿三角区分估计器，同色实线实心点与虚线空心点配对，让读者沿纵向比较两种抽样方式的误差。",
+          "draw": "用五个等距倍增刻度绘制子空间估计误差，将每种估计器的全量和均衡结果编成一对，颜色与点形固定、线型及填充切换，图例按对放在左下。",
+          "revise": "减淡密集的次网格，放大空心标记内径，在右下橙绿曲线相近处保留可辨的方角与三角尖。核对起点两条蓝线的细微高差，不移动数据点。"
+        }
+      }
+    }
+  ]
+}

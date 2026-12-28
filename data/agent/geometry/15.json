@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 15,
+  "pages": 24,
+  "next": "data/agent/geometry/16.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "eb67bcb26f8c",
+      "title": "SORTeD Rashomon Sets of Sparse Decision Trees: Anytime Enumeration",
+      "authors": "Elif Arslan, Jacobus G. M. van der Linden, Serge Hoogendoorn, Marco Rinaldi and Emir Demirović",
+      "rank": "Spotlight",
+      "sha256": "815ab6ff9f8c9275bb459806571de13d61007d102888e66861d981739905055c",
+      "sourcePdfSha256": "9766eb37819f649132a9bce07147fdbc2cdc9d90c328aa6e0ec9eb1faf538160",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.03344",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/eb67bcb26f8c.png",
+      "paper": "https://arxiv.org/abs/2511.03344",
+      "conference": "https://neurips.cc/virtual/2025/poster/118948",
+      "pdf": "https://arxiv.org/pdf/2511.03344#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "搜索树节点与有序候选清单",
+          "analysis": "竖线左边是当前搜索节点及汇总表，右边依次排两个分支方框和一个紫色叶圆。表中文字颜色对应节点边框，虚框中的下一项与已排序解分开展示。",
+          "draw": "横向排搜索节点、两个带特征名的分支节点和叶节点，在非叶节点下画虚线子框。各列下方列出按目标值排序的解，以特征色追踪汇总表条目，分支表外另放下一候选的虚框。",
+          "revise": "统一各表序号列宽和公式基线，将两个下一候选的虚框顶边对齐。保留左表中无对应展示分支的黑色条目，紫色空特征解仍与叶节点同色。"
+        }
+      }
+    },
+    {
+      "id": "8b1bbec7070e",
+      "title": "Asymptotic Optimality of the High-Dimensional Gaussian Mechanism and Improved Low-Dimensional Mechanisms for Differential Privacy",
+      "authors": "Yu Wei, Alexander Bienstock, Antigoni Polychroniadou",
+      "rank": "Spotlight",
+      "sha256": "d557800bc4fb32036907e3942dbb032d893c215b728e3801bb7eabb4d2bd2e5a",
+      "sourcePdfSha256": "e29554c407a2d1bf552424181e96901b106209f903e3fc2273fcf8de8a93ac81",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/8b1bbec7070e.png",
+      "paper": "https://proceedings.mlr.press/v306/wei26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65999",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "球面方向与径向密度族",
+          "analysis": "左图以灰色经线和黑色赤道勾出单位球，红向量配蓝色虚投影表示方向。右图把半径密度拆成五条曲线，借不同线型及尾部注释比较参数影响。",
+          "draw": "让球面几何与概率密度左右对读。从球心引出红色单位向量并示意平面投影，右边以黑粗线为参照，叠加四组变参密度，在图例中列清固定项和变化项。",
+          "revise": "减细中央分隔线与赤道轮廓，提升投影虚线辨识度。清理密度图左上孤立空括号，把轻尾、重尾引线分别移近相关曲线，保持尾部高度与横轴范围。"
+        }
+      }
+    },
+    {
+      "id": "7d8e2d2d75d4",
+      "title": "HOTA: Hamiltonian framework for Optimal Transport Advection",
+      "authors": "Nazar Buzun, Daniil Shlenskii, Maxim Bobrin, Dmitry V. Dylov",
+      "rank": "Poster",
+      "sha256": "e8b6df0c0a022488107ef1646565ed16fc4066dea5e27695f805eac63cdb8383",
+      "sourcePdfSha256": "1c68f4e467f46048c3df2785c204464e71c2a73cedc1ad6186cbb2463febeba8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2507.17513",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/7d8e2d2d75d4.png",
+      "paper": "https://arxiv.org/abs/2507.17513",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009758",
+      "pdf": "https://arxiv.org/pdf/2507.17513#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "六种势场中的二维输运轨迹",
+          "analysis": "上下两排分别展示平滑和非平滑势场。浅色轨迹从红点延伸至绿点，黑点表示目标分布，蓝色高势区让窄缝穿越、绕行和多向分流的区别清晰可见。",
+          "draw": "画两行三列二维输运示例，上排用渐变势场，下排用边界清晰的障碍。以红、黑、绿点区分源、目标和映射分布，半透明曲线保留每条路径的实际弯折。",
+          "revise": "为六个面板补一组共用色标，说明蓝色势场与三类散点的含义。把目标黑点改为空心细圈以露出重叠的绿色映射点，保持狭缝宽度及原始路径坐标。"
+        }
+      }
+    },
+    {
+      "id": "490ad617b55a",
+      "title": "Towards a Unified and Verified Understanding of Group-Operation Networks",
+      "authors": "Wilson Wu, Louis Jaburi, Jacob Drori, Jason Gross",
+      "rank": "Spotlight",
+      "sha256": "272d8188ecb8d2ede51cbf29af25922cc731f22dd02924e1e3b9ac13f07bce01",
+      "sourcePdfSha256": "f55502f9ba22bcdf06e271a797fe213ee5f3897979661716c23d2d005fea4c22",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.07476",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/490ad617b55a.png",
+      "paper": "https://arxiv.org/abs/2410.07476",
+      "conference": "https://iclr.cc/virtual/2025/poster/30732",
+      "pdf": "https://arxiv.org/pdf/2410.07476#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "群表示向量的两种多面体",
+          "analysis": "两幅淡蓝三维坐标图把权重中提取的向量画成蓝点，左侧四面体较疏，右侧二十面体连线密集。细边辅助辨认几何轮廓，向量位置由点给出。",
+          "draw": "分别将两组原始三维向量投到等比例坐标箱，以深蓝点标顶点，浅蓝细线辅助勾勒四面体和二十面体。选择能分开前后顶点的观察角度，保留原坐标轴。",
+          "revise": "将右图坐标箱稍向左收，给右侧边线和外侧刻度补足空间。压低辅助边的不透明度并放大轴字，保留靠近主顶点的淡色散点，避免将其吸附到理想顶点。"
+        }
+      }
+    },
+    {
+      "id": "85f84eeb7591",
+      "title": "Sharper Convergence Rates for Nonconvex Optimisation via Reduction Mappings",
+      "authors": "Evan Markou, Thalaiyasingam Ajanthan, Stephen Gould",
+      "rank": "Spotlight",
+      "sha256": "df128cd7593e49a3e687db61fc64f9702ad8c1834feda51874c1b361b458f730",
+      "sourcePdfSha256": "025b8253237b1d4807c2fc2acbf39226337880e75000eb145af0c868b6ead1d4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.08428",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/85f84eeb7591.png",
+      "paper": "https://arxiv.org/abs/2506.08428",
+      "conference": "https://neurips.cc/virtual/2025/poster/117312",
+      "pdf": "https://arxiv.org/pdf/2506.08428#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Ambient Surface of f",
+      "content": {
+        "zh-CN": {
+          "heading": "曲面上的三条约化路径与投影",
+          "analysis": "左侧渐变曲面悬在灰色参数平面上方，蓝、橙、黑实线与同色虚线成对展示限制函数及对应路径。两个黑点间的竖向点线连接极小位置和它的投影。",
+          "draw": "斜视绘制抬高的二次函数曲面与下方定义域，分别描出两条直线路径和一条起伏路径的曲面像。右侧图例按颜色将实线公式与虚线集合逐对排列。",
+          "revise": "调淡曲面靠近灰平面的色带，让黑色起伏线跨过蓝线时仍可辨认。将极小点标签移到竖向投影线下方，逐对核准图例实虚线与路径的对应。"
+        }
+      }
+    },
+    {
+      "id": "bd0be5ed05ca",
+      "title": "Exponential Quantum Communication Advantage in Distributed Inference and Learning",
+      "authors": "Dar Gilboa, Hagay Michaeli, Daniel Soudry and Jarrod R. McClean",
+      "rank": "Poster",
+      "sha256": "f5a6e89f76af9210423dff1c2192186bdc6fe3f40237c08100ad5ee9aeb13f49",
+      "sourcePdfSha256": "63b47d6d05b107680efa2bc3598b291fd793f580299d15783d39c06847970c4f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.07136",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/bd0be5ed05ca.png",
+      "paper": "https://arxiv.org/abs/2310.07136",
+      "conference": "https://neurips.cc/virtual/2024/poster/94157",
+      "pdf": "https://arxiv.org/pdf/2310.07136#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "跨设备函数组合与双向消息链",
+          "analysis": "左图用金色输入、蓝色函数节点和绿色复合表达式跨越灰色设备分隔线。右边两幅图各以紫框居中，上下两串节点沿斜向箭头传递并向本列紫框汇合。",
+          "draw": "画一组由下而上连接的分布式函数依赖图，设备之间用竖虚线分开。右侧并排两条折返消息路径，一条粗灰、一条细金，上下节点分别连向本列输出。",
+          "revise": "缩小灰色斜箭头头部，在圆形节点边界前收笔，避免盖住上下标。让三列紫框等高，设备虚线置于线条底层，保留灰色与金色路径各自的折返点。"
+        }
+      }
+    },
+    {
+      "id": "efcbbfd4d264",
+      "title": "Beyond ReLU: Bifurcation, Oversmoothing, and Topological Priors",
+      "authors": "Erkan Turan, Gaspard Abel, Maysam Behmanesh, Emery Pierson, Maks Ovsjanikov",
+      "rank": "Spotlight",
+      "sha256": "5cb8387d437b064b4290594d3fe2bbf8729feb85f3d669cec47b890a5e4cc266",
+      "sourcePdfSha256": "278aff26af06b06746ccaa32f216fc2acc8f8346507ccc239a242cf69acf9ae6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/efcbbfd4d264.png",
+      "paper": "https://proceedings.mlr.press/v306/turan26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65739",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Subcritical Supercritical Transcritical",
+      "content": {
+        "zh-CN": {
+          "heading": "两类分岔前后的势阱与稳定点",
+          "analysis": "左组蓝色势能曲线由单谷变成对称双谷，右组橙线的极值在原点两侧变化。绿色实心点与灰色空心点区分稳定性，红箭头标出越过临界值后的流向。",
+          "draw": "分两组各绘临界前后两幅势能图，上方给对应多项式。蓝色叉形分岔画对称双阱，橙色跨临界分岔保留曲线非对称性，以虚线十字标原点。",
+          "revise": "缩小空心圆外径并加宽相邻极值点之间的画面间隔，使右组浅谷可见。红箭头悬在曲线上方，左组超临界时指向两侧，右组仅指向右侧。"
+        }
+      }
+    },
+    {
+      "id": "f08a140fafe6",
+      "title": "FAFE: Immune Complex Modeling with Geodesic Distance Loss on Noisy Group Frames",
+      "authors": "Ruidong Wu, Ruihan Guo, Rui Wang, Shitong Luo, Yue Xu, Jiahan Li, Jianzhu Ma, Qiang Liu, Yunan Luo, Jian Peng",
+      "rank": "Spotlight",
+      "sha256": "7e066c28de1139a6344b43208331f3dd3d306804629785c153f8fc4f8621b9d5",
+      "sourcePdfSha256": "bf6e51125cd91cedc8347d549e2c6389bc5ebdd3047667379c3b59f3235ca8d9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/f08a140fafe6.png",
+      "paper": "https://proceedings.mlr.press/v235/wu24g.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34273",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "结构叠合与旋转误差的几何表示",
+          "analysis": "左边灰绿两套带状结构叠放，红色弧箭标出姿态偏差。中间折线按旋转角展示样本占比，右图先画两点之间的连线，再用三角标记和延长虚线示意方向夹角。",
+          "draw": "沿横轴安排结构叠合图、角度频率折线和一对几何示意。沿用灰绿两色区分已有姿态，折线以弧度标刻度，末幅用虚线与圆弧标出角度。",
+          "revise": "缩细左图红弧，避开两套结构的交叠处。加深中间占比刻度和右图灰色轮廓，把向量标签放到连线外侧，保持角弧端点贴合两条方向虚线。"
+        }
+      }
+    }
+  ]
+}

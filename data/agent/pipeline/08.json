@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 8,
+  "pages": 26,
+  "next": "data/agent/pipeline/09.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "3b85655d844d",
+      "title": "E2Former: An Efficient and Equivariant Transformer with Linear-Scaling Tensor Products",
+      "authors": "Yunyang Li, Lin Huang, Zhihao Ding, Chu Wang, Xinran Wei, Han Yang, Zun Wang, Chang Liu, Yu Shi, Peiran Jin, Tao Qin, Mark Gerstein, Jia Zhang",
+      "rank": "Spotlight",
+      "sha256": "52f484be8f448973e79fbeb58a8cebff755bc232fddd5a9df6b3293386d864d9",
+      "sourcePdfSha256": "d36d6a24d69e9cff2fba41774aa53d92073b35905b6c040baed180b18ff3d112",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2501.19216",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/3b85655d844d.png",
+      "paper": "https://arxiv.org/abs/2501.19216",
+      "conference": "https://neurips.cc/virtual/2025/poster/116254",
+      "pdf": "https://arxiv.org/pdf/2501.19216#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Tensor Product Equivalent Representation",
+      "content": {
+        "zh-CN": {
+          "heading": "从边张量积到节点重耦合",
+          "analysis": "左上分子示意把边方向写成位置之差，中部按行展开和重排卷积公式。右侧括号逐层标出张量积计数，底部用两种加括号方式图解重耦合等价性。",
+          "draw": "从分子邻域和球谐表示起笔，纵向排出二项展开与 Wigner 6j 重耦合。用淡色底块区分依赖项，右栏对齐每步的边级或节点级计数，底部用积木展示等价变换。",
+          "revise": "加深浅橙色步骤标题，把末行公式左端完整纳入虚线框。将右栏三个计数括号对准对应推导行，逐项保留求和范围、张量积上标和底部等价箭头。"
+        }
+      }
+    },
+    {
+      "id": "d34ecb090680",
+      "title": "PACT: Pruning and Clustering-Based Token Reduction for Faster Visual Language Models",
+      "authors": "Mohamed Dhouib, Davide Buscaldi, Sonia Vanier, and Aymen Shabou",
+      "rank": "Poster",
+      "sha256": "2fd6433362b8c47fe99f94a6f44b0e9e2622446e6c1a4cb0f046a31363ef0e8f",
+      "sourcePdfSha256": "6a9c2b27d7d90c6f04ac7653ce77fc758f5959f6f14395de058fd4fac1f44ecc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.08966",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/d34ecb090680.png",
+      "paper": "https://arxiv.org/abs/2504.08966",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/poster/32558",
+      "pdf": "https://arxiv.org/pdf/2504.08966#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "PACT Pruning (EUTI) Clustering (DBDPC)",
+      "content": {
+        "zh-CN": {
+          "heading": "视觉词元剪枝聚类与回收三步图",
+          "analysis": "浅紫竖条标出网络层，橙色六边形在中段分流进入三格处理区。红叉、彩色虚圆和新增实点展示剪枝、聚类与回收，绿色文本词元沿下方直通。",
+          "draw": "把视觉和文本词元画成上下两条路径，在第 L 层与下一层之间放大视觉压缩模块。连续三格沿用同一组点位，用红叉标剔除项、虚圆划簇、着色点表示回收。",
+          "revise": "放大中央三格并减细外围虚线，让小红叉与簇内六边形清晰分离。逐格核对被回收点的位置，保持视觉输出数缩减及下方文本路径连续。"
+        }
+      }
+    },
+    {
+      "id": "98c912b93079",
+      "title": "Accelerating Benchmarking of Functional Connectivity Modeling via Structure-aware Core-set Selection",
+      "authors": "Ling Zhan, Zhen Li, Junjie Huang, Tao Jia",
+      "rank": "Poster",
+      "sha256": "2f9765ef01b8c6b3653d441e3f16432849b059de39bbb7d8f6e65d9ce8817891",
+      "sourcePdfSha256": "87190ecb29bd5e689083c9560b4bb8eda3779b230dbbc2ceec6a7921f64e8da2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.05667",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/98c912b93079.png",
+      "paper": "https://arxiv.org/abs/2602.05667",
+      "conference": "https://iclr.cc/virtual/2026/poster/10011941",
+      "pdf": "https://arxiv.org/pdf/2602.05667#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Rank Core-set Clf Model",
+      "content": {
+        "zh-CN": {
+          "heading": "保留指标排名的核心集选样流程",
+          "analysis": "上排灰框展示分类取样，蓝框以全量和子集两组柱形比较指标排名。下排红框串起多头注意力、结构矩阵、跨轮扰动得分和密度采样，解释子集如何产生。",
+          "draw": "用两个上栏区分分类准确率目标与排名保持目标，将全量和子集的排名柱形上下对齐。下方通栏从多变量时序出发，依次画加权注意力矩阵、扰动曲线和采样密度。",
+          "revise": "放大右上两组排名柱与中间的排名评价标记，给下排公式和曲线标签分层留白。保留全量与子集的颜色对应，以及相邻训练轮次两根竖虚线。"
+        }
+      }
+    },
+    {
+      "id": "5606ddfb8cae",
+      "title": "Position: Automatic Environment Shaping is the Next Frontier in RL",
+      "authors": "Younghyo Park, Gabriel B. Margolis, Pulkit Agrawal",
+      "rank": "Oral",
+      "sha256": "1f6da6d6e762b0fab0cdab09b566febaf5f55d9bb7622f0eecebe899ba3333f1",
+      "sourcePdfSha256": "93856efe51ce5f53bdddfa15caa775201c9acb4c3ace3324e96684b19f4cff47",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/5606ddfb8cae.png",
+      "paper": "https://proceedings.mlr.press/v235/park24i.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35495",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Sample Environment Modeling",
+      "content": {
+        "zh-CN": {
+          "heading": "环境塑形与策略评估外循环",
+          "analysis": "蓝色环境建模框分出参考环境和测试环境。上路经绿色塑形与黄色控制求解得到策略，下方虚线把策略评估接回塑形模块，公式说明下一轮如何更新。",
+          "draw": "用三块横向色框串起环境建模、环境塑形和最优控制求解。在第一块后分出测试环境，让末端策略沿底部虚线返回评估位置，在回路下方列出塑形函数的更新关系。",
+          "revise": "加宽测试环境符号附近的折返通道，使实线分支与虚线反馈清楚分离。将底部更新式与评估标题居中对齐，保留当前轮与下一轮的不同下标。"
+        }
+      }
+    },
+    {
+      "id": "a047fa45ad0f",
+      "title": "On Minimum Depth and Width of Floating-Point Neural Networks for Representing Floating-Point Functions",
+      "authors": "Sejun Park, Yeachan Park, Geonho Hwang",
+      "rank": "Oral",
+      "sha256": "b32af777dfe81436562fc4385dc64781692d9330a0c717060cdba3a3111dfb6c",
+      "sourcePdfSha256": "990ed2a53931248d108235e3eec88bc8e193015f5c2dad7303d81af730dbb831",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/a047fa45ad0f.png",
+      "paper": "https://proceedings.mlr.press/v306/park26t.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71081",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "五行状态向量的递推构造",
+          "analysis": "两排方括号向量由箭头串联，首行保留输入，中间两行从零展开激活与累积计算。下排引入指示量，末端等号将底部两行的更新结果收回短记号。",
+          "draw": "用两行连续的五维列向量说明构造证明，让输入和两项累积量保持固定行位。依次写出初始零值、激活、递推、中间省略和指示量，最后用等号给出简化状态。",
+          "revise": "对齐每排矩阵的五条公式基线，给宽公式两侧的方括号和跨步省略号留白。逐个复核带帽变量、带圈运算符和嵌套下标，保持末步使用等号。"
+        }
+      }
+    },
+    {
+      "id": "1f1529ddb5de",
+      "title": "EuroSpeech: A Multilingual Speech Corpus",
+      "authors": "Samuel Pfisterer, Florian Grötschla, Luca A. Lanzendörfer, Florian Yan, Roger Wattenhofer",
+      "rank": "Spotlight",
+      "sha256": "9b25185cbaa2803f858bd10271a234cc4929f121dd03fcb9f18bfe4d226d8d05",
+      "sourcePdfSha256": "57277b3e97380b9d0dd65f5b8ff2c08d3780cd0dc686e3711cd3522f8748ccd2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.00514",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/1f1529ddb5de.png",
+      "paper": "https://arxiv.org/abs/2510.00514",
+      "conference": "https://neurips.cc/virtual/2025/poster/121862",
+      "pdf": "https://arxiv.org/pdf/2510.00514#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Data Sourcing Download Pipeline transcripts",
+      "content": {
+        "zh-CN": {
+          "heading": "语音采集与对齐的交错流水线",
+          "analysis": "浅绿处理框在上，紫色数据框错开半列排在下方。黑色折箭头带读者反复上下切换，从链接表走到录音和转录稿，再到右端逐条配对的短音频与文本。",
+          "draw": "把议会语音处理画成上下交错的六站流程，上排按采集、下载、对齐放图标，下排依次放链接表、长音频与转录稿、对齐数据集。末端画三对扬声器和纸张表示分段匹配。",
+          "revise": "给采集和下载图标留统一的顶部空间，缩小下排文件图标并避开说明行。对齐末端三组声文小图标，核对每条折线从产物进入下一步处理，保留片段时长说明。"
+        }
+      }
+    },
+    {
+      "id": "20e60c927aae",
+      "title": "DeLLMa: Decision Making Under Uncertainty with Large Language Models",
+      "authors": "Ollie Liu, Deqing Fu, Dani Yogatama, Willie Neiswanger",
+      "rank": "Spotlight",
+      "sha256": "84a87fcddef929f336e6a77c47722b1eaf15c4d6ac2cfa2dbb780013632cf061",
+      "sourcePdfSha256": "13e3a00c5f797ca39b49b8267c20233b53e6ce920160e7ff7188bbe8b2f31ee2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.02392",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/20e60c927aae.png",
+      "paper": "https://arxiv.org/abs/2402.02392",
+      "conference": "https://iclr.cc/virtual/2025/poster/30624",
+      "pdf": "https://arxiv.org/pdf/2402.02392#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Decision Context Utility",
+      "content": {
+        "zh-CN": {
+          "heading": "两类决策案例的预期效用对照",
+          "analysis": "浅蓝双框按上下两行对齐种植和投资案例。左边依次列出目标、行动、情境，右边用分布小图、带星柱形和输出气泡呈现未知因素、效用与选择的关系。",
+          "draw": "用两行案例讲解不确定性决策。把目标气泡、候选图标和背景资料排在左框，粗箭头引向预测分布、效用比较和模型输出。每个候选沿用自身配色，星标对应示例选择。",
+          "revise": "将两框中间的行间点线对齐，分散叠放的背景资料，露出每个候选的标识。效用柱内星标与右端输出逐行核对，保留上下案例不同的目标描述与候选顺序。"
+        }
+      }
+    },
+    {
+      "id": "560247e4a420",
+      "title": "Aegis: Automated Error Generation and Attribution for Multi-Agent Systems",
+      "authors": "Fanqi Kong, Ruijie Zhang, Huaxiao Yin, Guibin Zhang, Xiaofei Zhang, Ziang Chen, Zhaowei Zhang, Xiaoyuan Zhang, Song-Chun Zhu, and Xue Feng",
+      "rank": "Poster",
+      "sha256": "e5931f3633cd3e4f0c7eb6f4a5d90d6b5e54d9640d7de56d6c0b9870308c6a42",
+      "sourcePdfSha256": "733a746c8a42721ec59009c85a5d1d04213f3b1b643fd49176dc588a2b05cbd1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.14295",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/560247e4a420.png",
+      "paper": "https://arxiv.org/abs/2509.14295",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006419",
+      "pdf": "https://arxiv.org/pdf/2509.14295#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Task Data Construction Learning Method",
+      "content": {
+        "zh-CN": {
+          "heading": "多智能体错误样本构造与归因学习",
+          "analysis": "左侧绿底区域上排展示多种协作结构、任务及正确轨迹，下排展示情境与错误类别的组合。中间按最终答案区分保留和丢弃的样本，右栏并列展示三种归因学习方式。",
+          "draw": "用宽左栏组织多智能体轨迹的构造与筛选，以结构图、任务列表和带角色色标的日志卡表示来源。将产生错误答案的带标签样本与仍答对的样本分开，右栏纵排对比学习、强化学习和监督微调。",
+          "revise": "为中部两张结果卡增加宽度，按角色、判定和最终答案分行，长示例改用省略号保留位置。灰底丢弃卡与上方入选卡拉开间距，确保右侧三种学习方法都能辨认其输入标签。"
+        }
+      }
+    }
+  ]
+}

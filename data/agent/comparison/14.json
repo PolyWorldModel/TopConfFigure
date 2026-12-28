@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 14,
+  "pages": 32,
+  "next": "data/agent/comparison/15.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "20a6f438ba6e",
+      "title": "Beyond URLs: Metadata Diversity and Position for Efficient LLM Pretraining",
+      "authors": "Dongyang Fan, Diba Hashemi, Sai Praneeth Karimireddy, Martin Jaggi",
+      "rank": "Poster",
+      "sha256": "f5f8a5ddb12169bf86adffd100ca4a97afc500d25f771d8d3df06af9d2a40b7c",
+      "sourcePdfSha256": "5065d3cb9394aaf7811bd60ab6d621461d4dbfc257fe2efbef788269b5bf6159",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.21613",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/20a6f438ba6e.png",
+      "paper": "https://arxiv.org/abs/2511.21613",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008226",
+      "pdf": "https://arxiv.org/pdf/2511.21613#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "元数据前置与后置的拼色序列",
+          "analysis": "左右各三行等长序列都以紫色起始块开头。左组黄色元数据紧随起始块，右组移至深灰正文之后，横条宽度的变化同时显示不同样本内两部分的占比。",
+          "draw": "用圆角拼色条演示分词顺序。每行固定紫色起始标记，按样本长度分配金色上下文段与灰色文本段，左右互换后两段的位置，在底部图例写全上下文起止符号。",
+          "revise": "让左右对应行使用完全相同的段长与段间白缝，只交换正文和元数据的位置。缩小底部图例间距，确保金色色块旁的两个边界标记完整包住元数据名称。"
+        }
+      }
+    },
+    {
+      "id": "5b18a20b0120",
+      "title": "Generative Trajectory Stitching through Diffusion Composition",
+      "authors": "Yunhao Luo, Utkarsh A. Mishra, Yilun Du, Danfei Xu",
+      "rank": "Spotlight",
+      "sha256": "a3e2b49657faa5c2296fc56ac6cc0b884d44a60ef5291c42dab47ebeab8ef259",
+      "sourcePdfSha256": "dd919e5a5ff1d884a39c3d2dea218782d926f88bbdb60a0c5dc15862e137b19e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.05153",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/5b18a20b0120.png",
+      "paper": "https://arxiv.org/abs/2503.05153",
+      "conference": "https://neurips.cc/virtual/2025/poster/117705",
+      "pdf": "https://arxiv.org/pdf/2503.05153#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Model Compositional (Our Method)",
+      "content": {
+        "zh-CN": {
+          "heading": "迷宫里的单段规划与多段拼接",
+          "analysis": "两幅迷宫共享相同墙体与起终位置。左图浅色轨迹集中在中部，右图多色足迹沿通道曲折延伸至右下。下方整条灰带和错位搭接的三条色带解释生成方式。",
+          "draw": "以同一迷宫底图对照长程规划，左边绘制整体规划器的原始采样点，右边按短轨迹分色叠放。图下用一根长条对比三根首尾重叠的短条，标出各段序号。",
+          "revise": "减淡通道的棋盘纹理，缩小相邻足迹的覆盖面积，使拐角和接合处可见。锁定两个迷宫的墙体和坐标，保留左图原有的离散点与跨墙位置，不补成连续路径。"
+        }
+      }
+    },
+    {
+      "id": "1f39469fb9e9",
+      "title": "HippoMM: Hippocampal-inspired Multimodal Memory for Long Audiovisual Event Understanding",
+      "authors": "Yueqian Lin, Jingyang Zhang, Qinsi Wang, Hancheng Ye, Yuzhe Fu, Yudong Liu, Hai \"Helen\" Li, Yiran Chen",
+      "rank": "Poster",
+      "sha256": "29d5436ecee710074718e7a86deb0d07e680ca087a3b9d6ec32dbc6121d73de8",
+      "sourcePdfSha256": "ef9a14759e9323c0f4006237309e9ea2f6f4c7d6d81ea4f5a66b850bb8d4bb08",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.10739",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/1f39469fb9e9.png",
+      "paper": "https://arxiv.org/abs/2504.10739",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/41090",
+      "pdf": "https://arxiv.org/pdf/2504.10739#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Dentate Gyrus Visual Stream Auditory Stream",
+      "content": {
+        "zh-CN": {
+          "heading": "海马结构与视听记忆模型的上下类比",
+          "analysis": "横虚线分开生物海马与河马形模型。上方眼耳经曲线接入棕色脑区，下方相机、话筒和交叉图标由大括号归组，两侧思维气泡分别展示几何形状与记录图标。",
+          "draw": "以双行插画说明生物记忆对多模态架构的启发。第一行用标注脑区的海马示意接收视听流，第二行用卡通河马承接三类输入，右端各画一枚回忆气泡。",
+          "revise": "把上图较长的内嗅皮层名称移至轮廓外并用细线定位，避免白字压到连线。对齐两排气泡中心，保留下图独有的跨模态输入，勿将脑区逐一硬连到模型图标。"
+        }
+      }
+    },
+    {
+      "id": "673f657a768b",
+      "title": "GraLoRA: Granular Low-Rank Adaptation for Parameter-Efficient Fine-Tuning",
+      "authors": "Yeonjoon Jung, Daehyun Ahn, Hyungjun Kim, Taesu Kim, and Eunhyeok Park",
+      "rank": "Spotlight",
+      "sha256": "987868be440a6d44764d83f4ad6118a01f9e9317ebbc420662e030752acb33b8",
+      "sourcePdfSha256": "7ae8f50d7162c4081d0cbfa29a4be69e8f32a1e85da2688b1366fc3583a35896",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.20355",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/673f657a768b.png",
+      "paper": "https://arxiv.org/abs/2505.20355",
+      "conference": "https://neurips.cc/virtual/2025/poster/119584",
+      "pdf": "https://arxiv.org/pdf/2505.20355#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "整块低秩适配与四块权重更新",
+          "analysis": "两道竖虚线分出标准适配、细粒度适配和权重更新。前两栏由下往上读取，蓝色方阵保持固定，橙色梯形在中栏分组堆叠求和，右栏用四个小矩阵解释分块方式。",
+          "draw": "对照画出单对低秩因子和分块因子工作流，均保留冻结的蓝色主路。中栏把输入分段，分组汇总后拼接输出；右栏在完整乘积下方排二乘二因子乘积网格。",
+          "revise": "拉大中栏重叠梯形的错位距离，露出背层边界并给求和符号独立空隙。四种橙色按右栏分块次序对应，复核各乘积的因子下标与转置位置，保留输入分段。"
+        }
+      }
+    },
+    {
+      "id": "649706a33998",
+      "title": "Safety Reconstructed: Generative Modeling via Masked Diffusion Builds Strong Safety Guardrails",
+      "authors": "Gert Lek, Abele Malan, Chaoyi Zhu, Pin-Yu Chen, Robert Birke, Lydia Chen",
+      "rank": "Spotlight",
+      "sha256": "731baefcc11ba178467863f60de57d7cb3535e271ce151aaa85653e7640084cf",
+      "sourcePdfSha256": "871b1fcedf51bf5d217b5492867fd4e1446ea359cb608a737fee388938e2d2f9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.33634",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/649706a33998.png",
+      "paper": "https://arxiv.org/abs/2609.33634",
+      "conference": "https://neurips.cc/virtual/2026/poster/149672",
+      "pdf": "https://arxiv.org/pdf/2609.33634#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "safe unsafe Trigger token",
+      "content": {
+        "zh-CN": {
+          "heading": "判别标签与条件重建的遮挡对照",
+          "analysis": "左侧红框把掩码放在句末判定位置，右侧绿框让标签可见，在两行词块内遮住不同片段。黄色闪电标出触发词，底行用似然比串起两次评分。",
+          "draw": "将两种审核方式画成一窄一宽的双栏，灰色词块中叠加闪电和交叉掩码。左栏预测末尾标签，右栏按两种假设排列重建行，再用比值公式导向结论。",
+          "revise": "拉开右栏词块与条件标签的间距，缩淡被遮闪电并保留交叉线。逐行核对似然值对应的假设、比值的分子分母及负号，避免交换两行后改变判定。"
+        }
+      }
+    },
+    {
+      "id": "67eb8b03d62b",
+      "title": "MergeVLA: Cross-Skill Model Merging Toward a Generalist Vision-Language-Action Agent",
+      "authors": "Yuxia Fu, Zhizhen Zhang, Yuqi Zhang, Zijian Wang, Zi Huang, Yadan Luo",
+      "rank": "Poster",
+      "sha256": "9897f6ca47696eb5775870373118b56e16e5264b662d90845fc6bd660dec912c",
+      "sourcePdfSha256": "2d20f68a8b3965a18cfca8368bb7bc7f002e58882115460e954194904f1ce75d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.18810",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/67eb8b03d62b.png",
+      "paper": "https://arxiv.org/abs/2511.18810",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/36357",
+      "pdf": "https://arxiv.org/pdf/2511.18810#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "OpenVLA MergeVLA Action Expert",
+      "content": {
+        "zh-CN": {
+          "heading": "斜纹标出可合并的动作模块",
+          "analysis": "三组底色从左到右区分架构，后两组把视觉语言模型与动作专家并列，用横箭头连接对应层。浅蓝斜纹标出可合并模块，右端仅列交叉注意力块。",
+          "draw": "以三组柔和色框展示动作生成架构，首组画纵向语言链，后两组画主干与专家的层间连接。展开专家首层，分别排列两种注意力组合，以斜纹覆盖可合并区域。",
+          "revise": "减淡斜纹并增大纹理间距，使其与模块组的灰色虚框清楚分离。核对中栏并列交叉注意力下方仍有自注意力，右栏两块交叉注意力保持纵向排列。"
+        }
+      }
+    },
+    {
+      "id": "eaaed3b438e9",
+      "title": "Multi-Scale Local Speculative Decoding for Image Generation",
+      "authors": "Elia Peruzzo, Guillaume Sautière, Amirhossein Habibian",
+      "rank": "Poster",
+      "sha256": "6c0206bcef1eb3665127e53da14f065a0aee8a77946667807e3593828093484d",
+      "sourcePdfSha256": "cede825fc14f321168ec2f189a9ac66cecfcd284b5de60bd8a44a38f39fa2c49",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.05149",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/eaaed3b438e9.png",
+      "paper": "https://arxiv.org/abs/2601.05149",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/38412",
+      "pdf": "https://arxiv.org/pdf/2601.05149#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Draft Target Sample",
+      "content": {
+        "zh-CN": {
+          "heading": "单尺度逐格草拟与多尺度局部验证",
+          "analysis": "左上四行草拟框逐个接续色块，右上从单一渐变方块经上采样形成四色网格。下半部目标模块各接四行输入，右侧放大镜图标标识局部验证，末行菱形突出拒绝位置。",
+          "draw": "以左右两栏比较草拟与验证，上半左侧画逐格传递，右侧将同一渐变块放大为二乘二网格。下半两列都以四色方块输入目标模型，局部验证列加放大镜，末行用菱形。",
+          "revise": "对齐两栏目标框和四个输出中心，让右上网格按左侧逐格顺序配色。增大局部放大镜与文字的距离，保留两侧相同的末行拒绝符号及不同的验证标题。"
+        }
+      }
+    },
+    {
+      "id": "2508d3606528",
+      "title": "How Feature Learning Can Improve Neural Scaling Laws",
+      "authors": "Blake Bordelon, Alexander Atanasov, Cengiz Pehlevan",
+      "rank": "Spotlight",
+      "sha256": "ec0740dcd368b7080fedd8ee6d6b1ac10e5148cc3f8c85105b23a5d7f81c0606",
+      "sourcePdfSha256": "dea4d29f6615724b67bb45ecd30780bd75cc304e3076e8981014cadb577639e8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.17858",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/2508d3606528.png",
+      "paper": "https://arxiv.org/abs/2409.17858",
+      "conference": "https://iclr.cc/virtual/2025/poster/28996",
+      "pdf": "https://arxiv.org/pdf/2409.17858#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Lazy Limit Hard Rich Regime",
+      "content": {
+        "zh-CN": {
+          "heading": "缩放指数曲线与两幅难度相图",
+          "analysis": "左图红实线与蓝虚线在β达到1后重合。中右两幅相图以同一竖虚线分开难易区域，左区换色和公式，右区保留绿色三角与黄色噪声区。",
+          "draw": "先画指数随β变化的两条曲线，再并列惰性极限和丰富特征学习情形下的α、β相图。对齐β等于1的边界，分别在各色区域写出随时间转变的标度公式。",
+          "revise": "让蓝虚线略细于红实线，使重合段仍能辨认两条曲线。等宽排齐两幅相图的斜边与分界线，放大黄色区分式的上标，逐项保留转变箭头两端的指数。"
+        }
+      }
+    }
+  ]
+}

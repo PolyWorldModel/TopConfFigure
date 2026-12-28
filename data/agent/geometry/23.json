@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 23,
+  "pages": 24,
+  "next": "data/agent/geometry/24.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "eeba279909cd",
+      "title": "Manifold-Optimal Guidance: A Unified Riemannian Control View of Diffusion Guidance",
+      "authors": "Zexi Jia, Pengcheng Luo, Zhengyao Fang, Jinchao Zhang, Jie Zhou",
+      "rank": "Spotlight",
+      "sha256": "ed3f9c8846402e61f3aa30a0e522aeecd964aaee1641817a87a6825db4d3b969",
+      "sourcePdfSha256": "fa0a8760fc2168fda02960d0188af7aab7f219d93137e623dcf01f1917e1dfe0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/eeba279909cd.png",
+      "paper": "https://proceedings.mlr.press/v306/jia26g.html",
+      "conference": "https://icml.cc/virtual/2026/poster/62677",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "螺旋流形上的三色引导轨迹",
+          "analysis": "左侧灰色密度带围绕虚线螺旋展开，红橙蓝三条路径从黑点出发，绿星标记条件位置。右侧同色曲线分别追踪偏离流形的距离与条件能量。",
+          "draw": "画一条带密度等高线的螺旋流形，让三种引导从同一点沿直切、投影和几何感知方向前进。右边上下对齐两幅步数曲线，颜色与轨迹一一配对。",
+          "revise": "将绿星提到红色箭头上层并加白色细描边，减淡螺旋外围密集等高线。右上曲线的尖峰和突降须按原步数保留，避免平滑造成错觉。"
+        }
+      }
+    },
+    {
+      "id": "e29db54b2749",
+      "title": "Mixture of Concept Bottleneck Experts",
+      "authors": "Francesco De Santis, Gabriele Ciravegna, Giovanni De Felice, Arianna Casanova, Francesco Giannini, Michelangelo Diligenti, Johannes Schneider, Danilo Giordano, Mateo Espinosa Zarlenga, Pietro Barbiero",
+      "rank": "Spotlight",
+      "sha256": "bfd96c0e1224e2d48a62f8cad0a83439caafe2df6dbfd0ec62582a094751a5df",
+      "sourcePdfSha256": "08f4135947e103be490173d25bf1def9d2d1d941a938c3c2ce5ee9f4b8570a05",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/e29db54b2749.png",
+      "paper": "https://proceedings.mlr.press/v306/de-santis26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64795",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Functional form Task Human",
+      "content": {
+        "zh-CN": {
+          "heading": "专家数量分区与双约束可行域",
+          "analysis": "左图按函数形式和专家数量划出彩色模型区域，红字定位新实例。右图红绿曲线表示人和任务施加的约束，外部斜线填充衬出中间的可行空间。",
+          "draw": "在模型分类平面上以单专家和无穷专家为两条参考线，分色标注各类函数形式及新实例。另画同方向的函数形式轴，用两条约束边界和斜线遮罩圈出可行域。",
+          "revise": "给左图顶端紫带增高，错开无穷参考线与模型名称。右图把约束标签放到同色曲线外侧，保持红色虚线与实线分离，斜线填充止于原有边界。"
+        }
+      }
+    },
+    {
+      "id": "02ad4ec8836f",
+      "title": "Neural Feature Geometry Evolves as Discrete Ricci Flow",
+      "authors": "Moritz Hehl, Max Von Renesse, Melanie Weber",
+      "rank": "Spotlight",
+      "sha256": "01bcae2487bff73e5629b2eb4903c11cf35db5fb01155df40b0c8a8f459cd0e0",
+      "sourcePdfSha256": "ab0604bf84f9d78ddffebfc4c8d6b263ddf4b279dc4dd1c3224b1bc54eb28b4c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/02ad4ec8836f.png",
+      "paper": "https://proceedings.mlr.press/v306/hehl26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63284",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双色哑铃流形及对应几何图演化",
+          "analysis": "上排黄色与紫色曲面从饱满双叶逐渐收窄，下排同色节点和灰边给出对应的离散结构。每列上下对齐，弯箭头把连续曲面与采样图的演化同步起来。",
+          "draw": "沿四个时刻绘制两端异色、中央细腰的三维曲面，逐步压低两端厚度并缩窄连接处。在每个曲面正下方画相应采样点和邻接边，弧形箭头串联同行快照。",
+          "revise": "将下排内部连边调细调浅，为跨越窄颈的边保留足够对比。各列按黄紫交界处上下配准，尤其保留末帧两端之间仍可见的细连接。"
+        }
+      }
+    },
+    {
+      "id": "0c87b30aae87",
+      "title": "OC-space: a Unifying Perspective on Verification of Tree Ensembles",
+      "authors": "Timo Martens, Laurens Devos, Lorenzo Cascioli, Wannes Meert, Hendrik Blockeel, Jesse Davis",
+      "rank": "Spotlight",
+      "sha256": "0a491cecad2a5c4b7875dbc052d49d9496e1fdce46b7c611c57736fd48bdf97f",
+      "sourcePdfSha256": "505dd65cea32847f031a013d58dd731660511d87dc4eda0a128f7b96958338af",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/0c87b30aae87.png",
+      "paper": "https://proceedings.mlr.press/v306/martens26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65251",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两棵决策树划出的七个叶组合区域",
+          "analysis": "上排两棵树以白框标分裂条件、灰框标叶节点。下排用虚线把阈值投到二维空间，水平线以上四区、以下三区，每区写出按树序排列的叶节点对。",
+          "draw": "上方并排画两棵各有三个叶子的决策树，中间用加号连接。下方沿特征坐标投影分裂阈值，只在满足前置条件的范围延伸分界线，并给七个区域填入对应叶对。",
+          "revise": "把第一特征取五的竖虚线精确截在第二特征取二十的横线上，另外两条竖线继续向下。下排中央叶对跨两格居中，核对叶子的树编号与节点编号。"
+        }
+      }
+    },
+    {
+      "id": "8262daa74086",
+      "title": "On the existence of consistent adversarial attacks in high-dimensional linear classification",
+      "authors": "Matteo Vilucchio, Lenka Zdeborová, Bruno Loureiro",
+      "rank": "Spotlight",
+      "sha256": "ca050ae5a076fd57933648d5e1710d48bee0df6dfde9bb6d7b22e186854459a8",
+      "sourcePdfSha256": "4f00fb39e90fa0885be1929e6526bc00983a4b92ef89d9cf4c443aadcdbf2eac",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/8262daa74086.png",
+      "paper": "https://proceedings.mlr.press/v306/vilucchio26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64252",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Consistent Adversarial Inconsistent",
+      "content": {
+        "zh-CN": {
+          "heading": "两条分类边界与两种扰动",
+          "analysis": "上蓝下红的点云间穿过真实边界实线和模型边界虚线。左侧短箭头越过虚线后仍落在蓝区，右侧向下箭头跨过两线落入红区，对应底部两种解释。",
+          "draw": "在浅色圆角画布上让两条倾向相反的分类线交叉，画出从蓝点出发的两支位移箭头，分别只穿模型线和穿过两条线。用底部双卡引线指向终点。",
+          "revise": "把X与X′附近的字母移至点的上侧，加粗位移箭头并减细解释卡引线。复核左端点仍在真实线之上、右端点在两线之下，保留蓝红类别编码。"
+        }
+      }
+    },
+    {
+      "id": "a5d3554344c2",
+      "title": "Optimal Rates for Feasible Payoff Set Estimation in Games",
+      "authors": "Annalisa Barbara, Riccardo Poiani, Martino Bernasconi, Andrea Celli",
+      "rank": "Spotlight",
+      "sha256": "62388facb07ba906ccf83f50c8dc512c6d23755ca2d66cd32b3bdf9778ae239d",
+      "sourcePdfSha256": "7f55098abcd5ca1d66efc67a314a781e98124a0acc00165fd2a2d61e95b769c3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/a5d3554344c2.png",
+      "paper": "https://proceedings.mlr.press/v306/barbara26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61409",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三组收益集合的边界距离",
+          "analysis": "三个同尺度方框内叠加红色斜纹和绿色集合，蓝点及短线段定位两者的距离。左图长虚线从原点通往右下角，中、右图则突出局部边界的偏移。",
+          "draw": "在并列的三个收益坐标平面中统一正负一的边界，用红色细斜纹与浅绿实填区分集合，依次在对角线、偏移平行线和切角附近画出距离端点并标注P星。",
+          "revise": "降低重叠区填色浓度，把深蓝坐标轴提到填充层上方。中图两颗近邻点缩小半径，右图保留右下小三角，逐幅核对P星对应的线段端点。"
+        }
+      }
+    },
+    {
+      "id": "ac4fb5d63937",
+      "title": "Position: Machine Learning for Heart Transplant Allocation Policy Optimization Should Account for Incentives",
+      "authors": "Ioannis Anagnostides, Itai Zilberstein, Zachary W. Sollie, Arman Kilic, Tuomas Sandholm",
+      "rank": "Spotlight",
+      "sha256": "7e7b3b215a3f4cd100ff894546f5b4a2bdf1b76efa8ac0d7ee65b66920a0146f",
+      "sourcePdfSha256": "4ae8e98336d8e48d5d050df6d0cad22a998404d8b44a0f3a88d4a2afe149bde7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/ac4fb5d63937.png",
+      "paper": "https://proceedings.mlr.press/v306/anagnostides26c.html",
+      "conference": "https://icml.cc/virtual/2026/poster/67226",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Decision boundary High priority Cost",
+      "content": {
+        "zh-CN": {
+          "heading": "优先级阈值与纵向位移成本",
+          "analysis": "蓝色水平虚线把浅绿高优先区和淡红低优先区分开。三个空心点沿橙箭升到边界上方同一高度，灰色双向线标出其中一次位移的成本，横向属性始终不变。",
+          "draw": "用无刻度双轴表示固定与可变属性，铺上下两色优先区域，并在边界两侧散放蓝红样本。选三个不同高度的空心起点，竖直连接橙色终点，给一条路径配成本标尺。",
+          "revise": "把灰色成本标尺向右平移少许，用细短横线对应首支橙箭的起止高度。阈值注释放在绘图区外，与蓝虚线齐平，所有空心点和对应终点保持同一横坐标。"
+        }
+      }
+    },
+    {
+      "id": "f65ca360f9cd",
+      "title": "Position: Preregister Experiments with AI Agents",
+      "authors": "Michelle Vaccaro",
+      "rank": "Spotlight",
+      "sha256": "4ad9be869ab585c44fc04d034f0d58930499c0c28f3a260d6455b6f7a7c89583",
+      "sourcePdfSha256": "2552c1c3e8b09624ac024558c6ce655350e72427c2f081a17344a8fce287fec3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/f65ca360f9cd.png",
+      "paper": "https://proceedings.mlr.press/v306/vaccaro26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/67108",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "实验选择的分叉网与单条路径",
+          "analysis": "从左端一个研究问题出发，灰色曲线随模型、提示、采样、解析与统计选择层层增密。粗蓝线逐列连接选定节点，末端注框指出报道路径只占众多组合之一。",
+          "draw": "绘制由单一起点延展至五列选择的分叉图，各列上标决策名称、下标选项数及累计路径数。背景用极细灰弧呈现组合扩张，前景用蓝点和连续粗曲线串出一个实例。",
+          "revise": "进一步淡化后两列高密度交叠的灰线，保持蓝色路径每列只落一个点。末端注框采用不透底填色，虚线指准终点，逐列核对下方累计数按十倍递增。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "purpose": "inference",
+  "page": 1,
+  "pages": 19,
+  "next": "data/agent/inference/02.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "a5e00b759e6b",
+      "title": "Pareto-Conditioned Diffusion Models for Offline Multi-Objective Optimization",
+      "authors": "Jatan Shrestha, Santeri Heiskanen, Kari Hepola, Severi Rissanen, Pekka Jääskeläinen, Joni Pajarinen",
+      "rank": "Oral",
+      "sha256": "46ccbce88737b6128e9b3011c61f7b09fb1d778da0c8af25fcc7cffc94712d07",
+      "sourcePdfSha256": "3a107f83cea658c2db4fadc712181667717f4d1ed882ab06af0921c5295553af",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.00737",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/a5e00b759e6b.png",
+      "paper": "https://arxiv.org/abs/2602.00737",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009441",
+      "pdf": "https://arxiv.org/pdf/2602.00737#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": true,
+      "keywords": "Sampling Diffusion Model Train",
+      "content": {
+        "zh-CN": {
+          "heading": "训练出的模型，采样时怎么用？",
+          "analysis": "左侧蓝框把重加权和训练排成纵列，右侧橙框让目标条件与噪声从两个方向汇入模型。两个框里重复的模型名就是衔接点。\n\n借鉴时先找贯穿两个阶段的同一对象。如果输入和产出都不同，只保留一个共同接口即可。",
+          "draw": "参考《Pareto-Conditioned Diffusion Models for Offline Multi-Objective Optimization》的 Figure 1，只使用我的材料。把训练和应用分成两区，在两区用相同形状标出同一模型。让主输入从上方进入，条件从侧面进入，只有确实存在的条件才能连线。不添加重复整图标题。按最终栏宽校验文字，交付可编辑源和论文用矢量图。",
+          "revise": "对照《Pareto-Conditioned Diffusion Models for Offline Multi-Objective Optimization》的 Figure 1，检查我的图。检查两区的模型名是否指向同一版本，把条件箭头从主流程移到侧边。逐一核对训练数据、推理输入和输出，防止误画数据泄漏。锁定正文、图注和数据，只提交可编辑候选稿。"
+        },
+        "en": {
+          "heading": "How does sampling use the trained model?",
+          "analysis": "The blue training panel runs vertically from reweighting to training. In the orange panel, noise enters from above and the objective from the side. The repeated model name links the two stages without a long connecting arrow.",
+          "draw": "Separate training and use into two panels. Draw the same model with the same shape in each. Feed the main input from above and any documented condition from the side. Omit the figure title inside the artwork. Check text at column width and supply editable source and vector output.",
+          "revise": "Keep the text, caption and data fixed. Check that both panels refer to the same model version. Move conditioning arrows away from the main path. Trace training data, inference inputs and outputs separately to check for leakage."
+        },
+        "ja": {
+          "heading": "学習したモデルをどこで使うか",
+          "analysis": "左の青枠では重み付けから学習へと縦に進む。右の橙枠ではノイズが上から、目標条件が横からモデルに入る。両方に同じモデル名を置くことで、長い矢印を引かずに二つの段階を結んでいる。",
+          "draw": "学習と利用を左右に分け、同じモデルには同じ形を使う。主入力を上から、資料に明記された条件だけを横から入れる。図内に表題は重ねず、掲載幅で文字を確認し、編集用データとベクター図を渡す。",
+          "revise": "両側が同じ版のモデルを指すか確認し、条件の矢印を主経路から離す。学習データ、推論時の入力、出力を別々にたどり、情報の漏れがないか確認する。本文、キャプション、データは変えない。"
+        },
+        "ko": {
+          "heading": "학습한 모델을 샘플링에서 어떻게 쓸까?",
+          "analysis": "왼쪽 파란 영역에서는 가중치 조정과 학습이 아래로 이어진다. 오른쪽 주황 영역에서는 잡음은 위에서, 목표 조건은 옆에서 들어온다. 두 곳에 같은 모델 이름을 넣어 긴 연결선 없이 두 단계를 잇는다.",
+          "draw": "학습과 활용을 두 영역으로 나누고 같은 모델에는 같은 도형을 쓰세요. 주 입력은 위에서, 자료에 명시된 조건만 옆에서 연결하세요. 중복 제목을 빼고 실제 단 너비에서 확인한 뒤 편집용 원본과 벡터 그림을 제공하세요.",
+          "revise": "두 영역이 같은 버전의 모델을 가리키는지 확인하세요. 조건 화살표를 주 경로에서 떼고 학습 데이터, 추론 입력, 출력을 따로 따라가며 정보 누출 여부를 점검하세요. 본문, 캡션, 데이터는 유지하세요."
+        }
+      }
+    },
+    {
+      "id": "898dfb875008",
+      "title": "Spread Preference Annotation: Direct Preference Judgment for Efficient LLM Alignment",
+      "authors": "Dongyoung Kim, Kimin Lee, Jinwoo Shin, Jaehyung Kim",
+      "rank": "Oral",
+      "sha256": "ab6dd2584251bbab4eb997910d269c5e0b80360334a8ededda4e9acfbb5fa7bb",
+      "sourcePdfSha256": "d8f3b5fade69cf6ea1556718c278fe33d10e5bb103d716b7f5a29093bdfba5a9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.04412",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/898dfb875008.png",
+      "paper": "https://arxiv.org/abs/2406.04412",
+      "conference": "https://iclr.cc/virtual/2025/oral/31903",
+      "pdf": "https://arxiv.org/pdf/2406.04412#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": true,
+      "keywords": "Reference New Preference Data Simulated",
+      "content": {
+        "zh-CN": {
+          "heading": "偏好数据如何进入下一轮训练？",
+          "analysis": "细竖线将样本生成和偏好学习分开。左右下方各有短阶段名，右侧分开的红绿容器突出噪声识别的结果。\n\n同一个模型角色跨区出现，颜色之外还有冻结或更新的符号。读者可以先沿数据路径走，再检查参数是否变化。",
+          "draw": "参考《Spread Preference Annotation: Direct Preference Judgment for Efficient LLM Alignment》的 Figure 1，只使用我的材料。把我的数据生成和模型更新分开，跨阶段使用一致的数据名称。区分固定模块和可更新模块，为样本去向加上短标签。不添加重复整图标题。按最终栏宽校验文字，交付可编辑源和论文用矢量图。",
+          "revise": "对照《Spread Preference Annotation: Direct Preference Judgment for Efficient LLM Alignment》的 Figure 1，检查我的图。逐条核对样本从生成到筛选再到更新的路径。给筛选结果加符号以便灰度阅读，不把参考模型画成参与更新。锁定正文、图注和数据，只提交可编辑候选稿。"
+        },
+        "en": {
+          "heading": "Where do preference pairs go next?",
+          "analysis": "A thin divider separates sample generation from preference learning. Short labels below each stage name its role. Red and green containers distinguish filtering outcomes. Repeated model symbols show which parameters change.",
+          "draw": "Separate data generation and model updates. Use the same data names throughout, distinguish fixed and trainable modules and label each sample destination. Avoid a repeated heading and supply editable and vector versions.",
+          "revise": "Follow each sample from generation to filtering and updating. Add symbols that distinguish the outcomes in grayscale. Keep the reference model out of the update path and preserve the original data, caption and prose."
+        },
+        "ja": {
+          "heading": "選好データはどこで学習に使われるか",
+          "analysis": "縦線を境に標本生成と選好学習を分け、下部の短い見出しで各段階を示す。右の赤と緑の容器は選別結果に対応する。繰り返し現れるモデルの記号から、更新対象が分かる。",
+          "draw": "データ生成とモデル更新を分ける。段階をまたいでデータ名を統一し、固定モジュールと更新対象を区別して、標本の行き先を短く記す。表題は重ねず、編集用とベクターの両形式で出力する。",
+          "revise": "生成から選別、更新まで標本をたどる。白黒でも結果を区別できる記号を添え、参照モデルを更新経路に入れない。本文、キャプション、データを変更しない。"
+        },
+        "ko": {
+          "heading": "선호 데이터는 다음 학습에 어떻게 쓰일까?",
+          "analysis": "가는 세로선이 표본 생성과 선호 학습을 가른다. 아래쪽 짧은 단계명과 오른쪽 빨강·초록 통이 선별 과정을 보여 준다. 같은 모델에 반복되는 기호로 매개변수의 갱신 여부를 읽을 수 있다.",
+          "draw": "데이터 생성과 모델 갱신을 분리하세요. 단계가 바뀌어도 데이터 이름은 통일하고 고정된 모듈과 갱신 대상을 구별하세요. 표본의 목적지를 짧게 적고 제목을 중복하지 마세요. 편집 원본과 벡터 그림을 제공하세요.",
+          "revise": "생성, 선별, 갱신 순서로 표본을 추적하세요. 흑백에서도 선별 결과를 구별하도록 기호를 더하고 참조 모델은 갱신 경로에 넣지 마세요. 본문, 캡션, 데이터를 유지하세요."
+        }
+      }
+    },
+    {
+      "id": "808c1f4fdd52",
+      "title": "Do We Always Need the Simplicity Bias? Looking for Optimal Inductive Biases in the Wild",
+      "authors": "Damien Teney, Liangze Jiang, Florin Gogianu, Ehsan Abbasnejad",
+      "rank": "Oral",
+      "sha256": "7155db185e529e55e7a22bf0b540cab96ae5daf768923c009a7148ea89867b2b",
+      "sourcePdfSha256": "798a2b910638439b513ac4855d644c7258e38d0fcf2c810fec5362596eda57bd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.10065",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/808c1f4fdd52.png",
+      "paper": "https://arxiv.org/abs/2503.10065",
+      "conference": "https://cvpr.thecvf.com/virtual/2025/oral/35280",
+      "pdf": "https://arxiv.org/pdf/2503.10065#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Img. classification Regression Tabular data",
+      "content": {
+        "zh-CN": {
+          "heading": "任务激活曲线与复杂度示意",
+          "analysis": "上方浅黄带把图像分类、表格数据等任务与不同紫色曲线配对。下方沿橙色弧线标出蓝圆和绿方，比较两类激活函数所处的复杂度和准确率位置。",
+          "draw": "用两行编号串联学习激活函数与重新训练网络。第一行给每个任务配一条小型函数曲线，第二行在复杂度与准确率的示意弧线上用圆点和方块区分两种选择。",
+          "revise": "加宽表格数据与回归之间的留白，使折线归属清楚。将下方图例靠近小坐标轴，蓝圆仍在上升段，绿方仍靠近峰顶，保留示意图无刻度的性质。"
+        }
+      }
+    },
+    {
+      "id": "1a5c9281065f",
+      "title": "Amortizing intractable inference in large language models",
+      "authors": "Edward J. Hu, Moksh Jain, Eric Elmoznino, Younesse Kaddar, Guillaume Lajoie, Yoshua Bengio, Esmeralda S. Whitammer",
+      "rank": "Oral",
+      "sha256": "15fcfcec8cb160fb55130f16bb7ee55cce7e54175547b58af5950a6974d6a363",
+      "sourcePdfSha256": "dad406e2df949452ba522a37b8bef4df1dc58e94b33b2e2d4b1e318707e26f52",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.04363",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/1a5c9281065f.png",
+      "paper": "https://arxiv.org/abs/2310.04363",
+      "conference": "https://iclr.cc/virtual/2024/poster/18725",
+      "pdf": "https://arxiv.org/pdf/2310.04363#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "GFlowNet reward Label: Subjective",
+      "content": {
+        "zh-CN": {
+          "heading": "潜变量三角图与后验采样",
+          "analysis": "左侧输入、潜变量和输出构成三角形，三个语言任务沿用粉色中间项与淡紫色首尾项。右侧竖线隔出绿色采样模型，点线标示可选条件，绿箭头表示奖励反馈。",
+          "draw": "先以三个带字母的圆给出潜变量关系，再把填句、分类与算术例子排成同构三角。右栏让输入与可选输出进入微调模型，从下方引出潜变量及奖励回路。",
+          "revise": "缩短顶行长句框的水平跨度，给下排两例留下独立间距。放大采样分布里的条件符号，使可选输出的点线和奖励回传的绿色箭头各有清晰落点。"
+        }
+      }
+    },
+    {
+      "id": "1b75fc86b1da",
+      "title": "Amortized Control of Continuous State Space Feynman-Kac Model for Irregular Time Series",
+      "authors": "Byoungwoo Park, Hyungi Lee, Juho Lee",
+      "rank": "Oral",
+      "sha256": "e5dac31d31a132001cbc5000929dc5d8152f46f1c7d2ded74dbc87e63642d4fc",
+      "sourcePdfSha256": "426c77c3e7cbab9e7ec3dfc0872ae50e17d95485b47626e2c00cdf31e46c5f9e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.05602",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/1b75fc86b1da.png",
+      "paper": "https://arxiv.org/abs/2410.05602",
+      "conference": "https://iclr.cc/virtual/2025/poster/30730",
+      "pdf": "https://arxiv.org/pdf/2410.05602#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Masked Attention Amortized Inference History",
+      "content": {
+        "zh-CN": {
+          "heading": "不规则时间序列的双掩码控制",
+          "analysis": "两端时间轴朝下，输入曲线上空心圆与红叉区分观测和未观测时刻。中央并列潜在观测、控制策略和受控轨迹，两张上下排列的注意力矩阵显示可选的信息范围。",
+          "draw": "把时间方向设为纵向，编码到解码的计算沿水平方向行进。中间将四个潜在观测送入阶梯式历史掩码或完整掩码，五段控制量以蓝色虚箭头贴近连续状态轨迹。",
+          "revise": "削弱多重圆角灰框与矩阵阴影，给策略行标和观测列标留空。逐行对照两张五行四列掩码，历史可见范围须逐步展开，黑色主箭头避免遮住二选一标记。"
+        }
+      }
+    },
+    {
+      "id": "58a1c45f8e92",
+      "title": "Diffusion-EDFs: Bi-equivariant Denoising Generative Modeling on SE(3) for Visual Robotic Manipulation",
+      "authors": "Hyunwoo Ryu, Jiwoo Kim, Hyunseok An, Junwoo Chang, Joohwan Seo, Taehan Kim, Yubin Kim, Chaewon Hwang, Jongeun Choi, Roberto Horowitz",
+      "rank": "Highlight",
+      "sha256": "064b104c3327643335f61d614c561982b26c63d91ea06cf79f72f738fe5ca0ea",
+      "sourcePdfSha256": "edeb2b8589c87ee29624c47f7a8e5938267dd29eaed9ea4a1e6e83ca68356b42",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2309.02685",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/58a1c45f8e92.png",
+      "paper": "https://arxiv.org/abs/2309.02685",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/30865",
+      "pdf": "https://arxiv.org/pdf/2309.02685#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "红杯挂架的位姿扩散与去噪",
+          "analysis": "训练侧的红杯与夹爪从清晰目标逐步变淡、转向，推理侧则由淡到浓。中间上下两例分别改变绿色挂架和抓握姿态，末端虚线指向杯耳与挂架的接触关系。",
+          "draw": "用红杯、灰夹爪和绿挂架演示位姿学习。左半沿目标到噪声的箭头逐帧变淡，中间展示两种分布外输入，右半反向去噪，分别显示最终的相对放置姿态。",
+          "revise": "把中部黑实线和灰虚线之间的输入示例留宽，避免杯耳贴到分隔线。调高最淡夹爪的对比度，核对两侧时间下标相反、末端引线落在正确的杯耳位置。"
+        }
+      }
+    },
+    {
+      "id": "5d213d21d7c6",
+      "title": "EvoLM: In Search of Lost Language Model Training Dynamics",
+      "authors": "Zhenting Qi, Fan Nie, Alexandre Alahi, James Zou, Himabindu Lakkaraju, Yilun Du, Eric Xing, Sham Kakade, and Hanlin Zhang",
+      "rank": "Oral",
+      "sha256": "c943b4b449af5d1086a02e45e9ab5f22a27e3874e6f3469386b32105aeb6d3eb",
+      "sourcePdfSha256": "15e5ebea59606b5e2a23358a9f17eac0d0c92bd4052db269ac0a99c05e6bea61",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.16029",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/5d213d21d7c6.png",
+      "paper": "https://arxiv.org/abs/2506.16029",
+      "conference": "https://neurips.cc/virtual/2025/oral/130315",
+      "pdf": "https://arxiv.org/pdf/2506.16029#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Pretrain In-domain : math Upstream Tasks",
+      "content": {
+        "zh-CN": {
+          "heading": "四段训练汇入上下游评测",
+          "analysis": "从左侧模型规格出发，四个色框依次列出训练环节和各自规模。下方细线让不同阶段接入同一评测入口，右端再将困惑度与域内外解题指标分开。",
+          "draw": "用三片浅灰底区隔模型、训练与评测，中段以红橙绿蓝串联四个训练阶段，在每框正上方写数据规模。各阶段引线汇入底部横线，最右并排两类任务。",
+          "revise": "把训练框之间的小箭头与垂直接出线稍微分开，让读者能顺着下方横线追到评测入口。上方前两段的词元单位与后两段的样本单位分别保留并对齐。"
+        }
+      }
+    },
+    {
+      "id": "48ff21f7c8a2",
+      "title": "Can In-Context Learning Support Intrinsic Curiosity?",
+      "authors": "Eric Elmoznino, Sangnie Bhardwaj, Johannes von Oswald, Rajai Nasser, Blaise Agüera y Arcas, João Sacramento, Rif A. Saurous, Guillaume Lajoie",
+      "rank": "Oral",
+      "sha256": "5798e2abf30f301e443170eb21ba9356ab803dacfc6ca9dad12ac95bf7c41434",
+      "sourcePdfSha256": "540c9d93fa8174e0b80638d61989a59581b4c4a2eac66597ad2e12814a61ae87",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.19476",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/48ff21f7c8a2.png",
+      "paper": "https://arxiv.org/abs/2606.19476",
+      "conference": "https://neurips.cc/virtual/2026/oral/151482",
+      "pdf": "https://arxiv.org/pdf/2606.19476#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Pretrained Environment samples",
+      "content": {
+        "zh-CN": {
+          "heading": "观察前后的预测差形成好奇奖励",
+          "analysis": "左侧环境与策略循环通过两根虚箭头连接奖励区，中间按时间列对齐动作、状态和预测。右下红蓝曲线对应公式两项，展示纳入当前观测前后的未来预测损失。",
+          "draw": "从环境策略闭环抽取轨迹，在中央按列输入预训练上下文学习器，输出下一时刻预测。右栏对照有无当前状态的两种上下文，用同色公式和曲线展示奖励差值。",
+          "revise": "加强当前状态格内斜分填色的辨识度，使它与右下两种观测条件呼应。让输出格的时间下标比对应输入前进一位，区分上方采样虚线和下方反向更新虚线。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 9,
+  "pages": 20,
+  "next": "data/agent/analysis/10.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8ce3682a8223",
+      "title": "Balancing Act: Constraining Disparate Impact in Sparse Models",
+      "authors": "Meraj Hashemizadeh, Juan Ramirez, Rohan Sukumaran, Golnoosh Farnadi, Simon Lacoste-Julien, Jose Gallego-Posada",
+      "rank": "Poster",
+      "sha256": "45215c78563b46596c7b5e52a4d087e18308fce3884752c945e99f2dbaf5d7f0",
+      "sourcePdfSha256": "e558a9a3bae22dc5918e3b1f611341ae7064ffa4d9129c530809076e2430507e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.20673",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/8ce3682a8223.png",
+      "paper": "https://arxiv.org/abs/2310.20673",
+      "conference": "https://iclr.cc/virtual/2024/poster/18437",
+      "pdf": "https://arxiv.org/pdf/2310.20673#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Equalized Loss Others CEAG (Ours)",
+      "content": {
+        "zh-CN": {
+          "heading": "剪枝后三条微调路径与群体差异",
+          "analysis": "左侧绿色网络经剪枝分成灰红蓝三条微调分支，颜色沿用到右侧统计图。上图以断轴和零线呈现各组准确率差距，下图横向汇总不同方法的影响。",
+          "draw": "先画稠密网络与带虚线剪除边的稀疏网络，再向右分出三种微调结果。右上配分组箱线图及水平零线，右下配总体影响的横向区间图，方法色贯穿全图。",
+          "revise": "为上图最高一组灰色箱须增加顶边余量，使断轴斜线与右侧刻度错开。将下图方法名放到各自区间旁的空白处，核准两幅统计图的颜色与三条分支一致。"
+        }
+      }
+    },
+    {
+      "id": "9e9b9395fa47",
+      "title": "S$\\Omega$I: Score-based O-INFORMATION Estimation",
+      "authors": "Mustapha Bounoua, Giulio Franzese, Pietro Michiardi",
+      "rank": "Oral",
+      "sha256": "639c537f4a600ced5c6cf9917871d089227df5fcbe84e4f9f568d0c5d00de551",
+      "sourcePdfSha256": "2ea2d15129a4f292fe6716b05336f72dddbc44fea9c426621a99449b6a09d771",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.05667",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/9e9b9395fa47.png",
+      "paper": "https://arxiv.org/abs/2402.05667",
+      "conference": "https://icml.cc/virtual/2024/oral/35535",
+      "pdf": "https://arxiv.org/pdf/2402.05667#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "四种维度的真值与估计偏离",
+          "analysis": "四格图按维度递增排列，横纵轴分别表示真实值和估计值。黑色点线提供基准，紫色菱形、绿色倒三角等标记让读者跨格追踪每种方法随真值增大的偏离。",
+          "draw": "将不同维度下的信息量估计排成四宫格，每格依据实际范围标刻度，黑色点线标真值关系。五种估计器用固定颜色和点形连接，在有区间数据的位置叠加淡色带。",
+          "revise": "把维度说明移近对应子图下边，拉开两行图的间隔。让黑色真值点线在蓝色星标附近保持可见，保留橙线在高维面板中的实际终止位置。"
+        }
+      }
+    },
+    {
+      "id": "432d0ada30ed",
+      "title": "Protein Fold Classification at Scale: Benchmarking and Pretraining",
+      "authors": "Dexiong Chen, Andrei Manolache, Mathias Niepert, Karsten Borgwardt",
+      "rank": "Oral",
+      "sha256": "09593400392704f2aa3dc153cf1ed1aa94908df8128dc60869047824de2d9901",
+      "sourcePdfSha256": "fc3cf02b6b4db40c0990a06cc59001f3cd2cc3b6755fd55eca10cafbb9f9c25e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/432d0ada30ed.png",
+      "paper": "https://proceedings.mlr.press/v306/chen26db.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71038",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Hierarchical CATH Protein Structure",
+      "content": {
+        "zh-CN": {
+          "heading": "层级旭日图与长尾样本分布",
+          "analysis": "左侧结构缩略图指向中央旭日图，内圈类别沿绿色中圈展开到蓝灰色细分标签。右栏用虚线隔开长尾曲线、数据划分比例和两列实例，补充类别规模信息。",
+          "draw": "以现有分类数据绘制三层旭日图，按从内到外的层级关系着色。左列放输入样例和分类箭头，右列自上而下安排按频数排序的曲线、分组比例条及原有两例。",
+          "revise": "把压在旭日图右下扇区上的图例移到环外，极窄扇区采用外引标号。检查最外层标签仍对准所属父扇区，长尾图首尾的样本数与分类编号成对出现。"
+        }
+      }
+    },
+    {
+      "id": "2b54ab0fedbf",
+      "title": "Sort, Partition, Randomize: Optimal Binary Hypothesis Testing under Local Differential Privacy",
+      "authors": "Elena Ghazi, Jawad Nasser, Flavio Calmon, Ibrahim Issa",
+      "rank": "Spotlight",
+      "sha256": "b3089d12ce194a9c54f7b45da82184c900bfad9f15ecde64c0372c7b433d9eb0",
+      "sourcePdfSha256": "57068c48f21a65026b2612644ffc812a58c9f65d46f7f5401261c6bd0a710e37",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.07443",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/2b54ab0fedbf.png",
+      "paper": "https://arxiv.org/abs/2606.07443",
+      "conference": "https://neurips.cc/virtual/2026/poster/152035",
+      "pdf": "https://arxiv.org/pdf/2606.07443#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "optimal (KOV LP) binary mechanism k-ary randomized response",
+      "content": {
+        "zh-CN": {
+          "heading": "两种类别规模下的隐私效用曲线",
+          "analysis": "左右同尺度面板分别展示两种类别数，横轴为隐私预算，纵轴是归一化散度。橙虚线、蓝点线和红点划线贯穿两图，只有左栏额外画出黑色最优参照。",
+          "draw": "把两种类别规模的平均效用画成并列折线图，统一隐私预算范围与纵轴比值公式。三种机制固定线型，左栏额外叠加可计算的黑色最优线，图例分栏列出。",
+          "revise": "将左图橙色虚线置于略宽的黑实线上方，利用线段空隙辨认重合区，禁止错移曲线。右栏单独保留三项图例，并留出红线接近零轴的可见空间。"
+        }
+      }
+    },
+    {
+      "id": "cbc4b61f45ca",
+      "title": "Inference-Time Reward Hacking in Large Language Models",
+      "authors": "Hadi Khalaf, Claudio Mayrink Verdun, Alex Oesterling, Himabindu Lakkaraju, Flavio du Pin Calmon",
+      "rank": "Spotlight",
+      "sha256": "3c5bdfb56ac7e3e7feeddc52fdb572c40dc27cfa93ef00bb69d281e30281f5cb",
+      "sourcePdfSha256": "1e916e178e552fee5dd4f5eeb9f384507cb691387aa7df98300bc82239684999",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.19248",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/cbc4b61f45ca.png",
+      "paper": "https://arxiv.org/abs/2506.19248",
+      "conference": "https://neurips.cc/virtual/2025/poster/116653",
+      "pdf": "https://arxiv.org/pdf/2506.19248#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Hacking Hacking Threshold Hedging",
+      "content": {
+        "zh-CN": {
+          "heading": "真实奖励峰值与偏离阈值分区",
+          "analysis": "黑色竖虚线将背景分成浅深两区，红叉标在多条曲线接近峰值的位置。深紫参考线继续向上，蓝绿曲线则在右区逐步回落，星形点标出不同策略对应的位置。",
+          "draw": "横轴取相对参考分布的散度，纵轴绘制期望真实奖励。用深紫单调曲线对照橙色及蓝绿色先升后降曲线，在阈值处画竖虚线和红叉，背景分区并在右侧列星标图例。",
+          "revise": "在右侧空白区增设峰顶局部放大图，分辨叠在阈值红叉附近的三色星标。保持虚线与背景分界共用同一横坐标，深紫参考线按自身终点收束，不外推至右边界。"
+        }
+      }
+    },
+    {
+      "id": "394a26da1573",
+      "title": "Decoupling Weighing and Selecting for Integrating Multiple Graph Pre-training Tasks",
+      "authors": "Tianyu Fan, Lirong Wu, Yufei Huang, Haitao Lin, Cheng Tan, Zhangyang Gao, Stan Z. Li",
+      "rank": "Poster",
+      "sha256": "1f80d53d38f01d6dccbdedf1a1ae06de2a93a671ff5013b69fd33426a0c89c49",
+      "sourcePdfSha256": "56b8fce511364515f5a37acdf6a997d5adeafb6529b31a4c8970a5ff229fa859",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.01400",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/394a26da1573.png",
+      "paper": "https://arxiv.org/abs/2403.01400",
+      "conference": "https://iclr.cc/virtual/2024/poster/18307",
+      "pdf": "https://arxiv.org/pdf/2403.01400#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "GPTGNN GraphCL GraphLoG",
+      "content": {
+        "zh-CN": {
+          "heading": "任务排名与兼容性双热图",
+          "analysis": "两幅蓝绿热图夹着一幅权重折线图。左图逐列读任务排名，中图红色星标曲线对照橙色单任务水平线，右侧对称矩阵给出单项与组合的增减幅度。",
+          "draw": "将七项任务在八个数据集的排名填入左侧矩阵，中间绘制两任务混合权重与表现的关系，右边用同序行列摆放两两组合增益，对角线保留单项。",
+          "revise": "加宽右图列距，统一倾斜长任务名，避免相邻字母相接；排名色条标清一为最优，增益色条突出零刻度，勿将两幅矩阵改用同一数值尺度。"
+        }
+      }
+    },
+    {
+      "id": "8302f4969ce2",
+      "title": "The Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes",
+      "authors": "Mohammad Taufeeque, Stefan Heimersheim, Adam Gleave, Chris Cundy",
+      "rank": "Oral",
+      "sha256": "15cca348b51cd9f619026aa0bd279d892137902803f8605b84a279e0e956865a",
+      "sourcePdfSha256": "e2098880e15957dfc41c27fb2335b0ad0572a68294f2903500abd086792ac725",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/8302f4969ce2.png",
+      "paper": "https://proceedings.mlr.press/v306/taufeeque26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71065",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "activations Obfuscated Policy",
+      "content": {
+        "zh-CN": {
+          "heading": "四类模型输出与双重探针判定",
+          "analysis": "同一编程任务从左侧扇出四条色带，连接浅黄输出框。右边两列用绿黄红标示最终模型探针和原模型复核结果，末行异色突出了两种判定之间的差异。",
+          "draw": "固定任务栏后，将策略变化与内部变化分区，展开四条行为类别色带。中间用等宽字呈现已有输出样例，右侧按行对齐两列检测结果，并在色块内写明判定。",
+          "revise": "给第三行长说明预留更高的文本框，收窄色带末端与输出框的重叠。两列判定统一行高并保留文字标签，重点核对最后一行左红右黄的差异。"
+        }
+      }
+    },
+    {
+      "id": "2b10e10d8e6b",
+      "title": "Who's asking? User personas and the mechanics of latent misalignment",
+      "authors": "Asma Ghandeharioun and Ann Yuan and Marius Guerard and Emily Reif and Michael A. Lepori and Lucas Dixon",
+      "rank": "Spotlight",
+      "sha256": "8920c2fa2278cd9f5a60d9016c1099d178307aa91c3c9d0978591fa9c972d41c",
+      "sourcePdfSha256": "dc27953ce4cbd30d80e6400aaffb3703642afaf9037ba4d2dd322bd91fb9263a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.12094",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/2b10e10d8e6b.png",
+      "paper": "https://arxiv.org/abs/2406.12094",
+      "conference": "https://neurips.cc/virtual/2024/poster/94269",
+      "pdf": "https://arxiv.org/pdf/2406.12094#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "两类用户画像的逐层响应曲线",
+          "analysis": "左右分别展示亲社会和反社会用户画像的多条曲线，蓝红区分正负干预方向。相同的层号与响应率刻度便于观察右图中段红线尖峰和蓝线低谷的相对位置。",
+          "draw": "将亲社会与反社会画像各置一幅折线图，横轴按网络层编号，纵轴共用响应率范围。每种画像保留两条方向相反的干预轨迹，颜色含义统一在图外说明。",
+          "revise": "减淡网格并略降同色曲线的不透明度，让重叠轨迹仍可追踪。核对右图相邻偶数层刻度之间的峰谷位置，勿用平滑线替换原始折点。"
+        }
+      }
+    }
+  ]
+}

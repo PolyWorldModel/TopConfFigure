@@ -1,0 +1,264 @@
+{
+  "purpose": "convergence",
+  "page": 6,
+  "pages": 14,
+  "next": "data/agent/convergence/07.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "c17999a9acff",
+      "title": "A Framework and Benchmark for Deep Batch Active Learning for Regression",
+      "authors": "David Holzmüller, Viktor Zaverkin, Johannes Kästner, Ingo Steinwart",
+      "rank": "Poster",
+      "sha256": "1e8b95886d304bc61eb3ae3c82baf6f4861317252423afc595a47a8db7d747b8",
+      "sourcePdfSha256": "5163524dae77c4f5df7b6044872b0731dac98d93d2d93cfedabd97bbc9f6cc4c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2203.09410",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/c17999a9acff.png",
+      "paper": "https://arxiv.org/abs/2203.09410",
+      "conference": "https://iclr.cc/virtual/2024/poster/20667",
+      "pdf": "https://arxiv.org/pdf/2203.09410#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "square",
+      "featured": false,
+      "keywords": "No BMAL BALD BatchBALD",
+      "content": {
+        "zh-CN": {
+          "heading": "共同起点下的误差下降曲线",
+          "analysis": "八条带不同点形的虚线从同一起点分开，横轴按倍增刻度表示训练集规模。黑色水平线经过基线末点，可沿线比较各方法达到该误差时的数据量。",
+          "draw": "以训练集规模为对数横轴，平均对数均方根误差为纵轴，用不同方向三角形、方块等标记各主动学习方法。将无主动学习基线的终点水平向左延展作参考。",
+          "revise": "减细黑色水平参考线并在左端标明来源，让它与黑圆点基线容易区分。右下密集区适度缩小标记，检查粉色与紫色曲线的交会位置及末点次序。"
+        }
+      }
+    },
+    {
+      "id": "2e6df661333c",
+      "title": "Differentiation and Specialization of Attention Heads via the Refined Local Learning Coefficient",
+      "authors": "George Wang, Jesse Hoogland, Stan van Wingerden, Zach Furman, Daniel Murfet",
+      "rank": "Spotlight",
+      "sha256": "662ac4ce77c1068153a3147d1f19e6cae8894e4d9665eb882bef0837589caf2a",
+      "sourcePdfSha256": "8fa76f2838a60017795b0043b5d8057a16e97919010769b99cbb883f8fec8324",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.02984",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/2e6df661333c.png",
+      "paper": "https://arxiv.org/abs/2410.02984",
+      "conference": "https://iclr.cc/virtual/2025/poster/29600",
+      "pdf": "https://arxiv.org/pdf/2410.02984#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "注意力头曲线末端连接功能分组",
+          "analysis": "左图按对数训练步画出各注意力头的复杂度变化，尾部框选区域由箭头接到中间功能卡。右边小散点图联系多元组数量与最终系数，上下标出解释方向。",
+          "draw": "给不同注意力头分配同系深浅色，在训练曲线末端按功能分框。旁边列出多元组、括号匹配和归纳示例，以相同色签标头编号，最右嵌入末步散点及拟合线。",
+          "revise": "扩大曲线尾段与功能卡片之间的空白，让三支指引箭头分别落到对应框边。右侧小图放大头编号与拟合注记，保留上下复杂度方向和训练步标记。"
+        }
+      }
+    },
+    {
+      "id": "323f69c7f384",
+      "title": "Adaptive Federated Learning with Auto-Tuned Clients",
+      "authors": "Junhyung Lyle Kim, Mohammad Taha Toghani, César A. Uribe, Anastasios Kyrillidis",
+      "rank": "Poster",
+      "sha256": "317eaffb18a54d007b3e6ee81c8b2534846b6e0ad26069ac1cc0284ffc3034b5",
+      "sourcePdfSha256": "b09904474e0cf9a5f230c9643d08439cd6479f04479023b38f926edfe977070e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.11201",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/323f69c7f384.png",
+      "paper": "https://arxiv.org/abs/2306.11201",
+      "conference": "https://iclr.cc/virtual/2024/poster/18162",
+      "pdf": "https://arxiv.org/pdf/2306.11201#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三组联邦任务复用步长的精度轨迹",
+          "analysis": "三栏按数据集和网络组合区分训练环境，七种优化器共用底部图例。各图以通信轮数对测试准确率，稀疏点形叠在细折线上，能同时观察趋势和突降。",
+          "draw": "横排三个联邦学习环境，标出首组选择步长、其余两组沿用的关系。用固定颜色和点形追踪同一优化器，保留每轮准确率的尖峰，并按各自训练长度设置横轴。",
+          "revise": "缩小高准确率区的星形和三角标记，让中图顶部接近的轨迹露出线身。加深细字体与刻度，保持中图五百轮与两侧两千轮的横轴差异，避免平滑掉短时下跌。"
+        }
+      }
+    },
+    {
+      "id": "a77e69c1c46e",
+      "title": "Addressing Loss of Plasticity and Catastrophic Forgetting in Continual Learning",
+      "authors": "Mohamed Elsayed, A. Rupam Mahmood",
+      "rank": "Poster",
+      "sha256": "368d9a468f9897b676a26e166b3dee227f63ace5cb749cdb2c18b9bd6d248a54",
+      "sourcePdfSha256": "8ea4fbc5df9da3fc84e8ea49970142b69f4f24534caf349d26ff87ace8f381ea",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.00781",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/a77e69c1c46e.png",
+      "paper": "https://arxiv.org/abs/2404.00781",
+      "conference": "https://iclr.cc/virtual/2024/poster/17656",
+      "pdf": "https://arxiv.org/pdf/2404.00781#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "UPGD Adam Adam-Restarts",
+      "content": {
+        "zh-CN": {
+          "heading": "持续学习的长程轨迹与四段特写",
+          "analysis": "左图用实虚线区分离线和在线平均准确率，中图延长任务轴观察可塑性，右图取早晚各两项任务并列局部学习曲线。底部三色图例让同一方法可跨图追踪。",
+          "draw": "做一张由总体遗忘到局部学习速度的三联图。左侧叠加在线与离线轨迹，中间画长程在线均值，右侧顺排四个选定任务的重学曲线，颜色绑定优化方法。",
+          "revise": "在任务十一和二百四十之间加入断轴留白，将四段起点的陡降与任务分隔线错开。保留各面板原有纵轴范围，左图线型图例与底部方法图例分层摆放。"
+        }
+      }
+    },
+    {
+      "id": "6b170be1dc20",
+      "title": "Provable Multi-Task Representation Learning by Two-Layer ReLU Neural Networks",
+      "authors": "Liam Collins, Hamed Hassani, Mahdi Soltanolkotabi, Aryan Mokhtari, Sanjay Shakkottai",
+      "rank": "Oral",
+      "sha256": "1b5a7d9196d8d36c0041d66071117beecbd2f8b3b166bd46541ecfd9e86ba3c6",
+      "sourcePdfSha256": "b9e6a19064cc1b0e5f0f90b2fb3098b261966e43f7dc4ab97edb01f230450b3f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/6b170be1dc20.png",
+      "paper": "https://proceedings.mlr.press/v235/collins24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35533",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Number of Iterations",
+      "content": {
+        "zh-CN": {
+          "heading": "不同任务数下的表征误差分岔",
+          "analysis": "四组折线从接近的误差值出发，蓝方点抬升、橙圆点多次起伏，绿小点与红三角向下分离。迭代次数沿横轴展开，对数纵轴兼顾高位波动与低位缓降。",
+          "draw": "比较四种任务数量下的表征学习误差轨迹。纵轴按十倍量级标注，横轴保留采样迭代位置，以方块、大小圆点和三角逐点区分任务数，左上放简短图例。",
+          "revise": "减小蓝方块和橙圆点的直径，增大绿点辨识度，让起步阶段相近的四条线露出轮廓。保留橙线的局部尖峰、绿色平台和红线尾部，不对离散迭代样本做平滑。"
+        }
+      }
+    },
+    {
+      "id": "e6009383078c",
+      "title": "An Analysis for Reasoning Bias of Language Models with Small Initialization",
+      "authors": "Junjie Yao, Zhongwang Zhang, Zhi-Qin John Xu",
+      "rank": "Spotlight",
+      "sha256": "eadfe6b3461031194a4ba8407a3736d40e79426642b2a5d94adcdf587323d8e7",
+      "sourcePdfSha256": "23d5bd4f6ad2959202e20bab5b3f771a901a0fecf55beaaaccf5e171f2c10fc4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/e6009383078c.png",
+      "paper": "https://proceedings.mlr.press/v267/yao25g.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46492",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "混合训练中两条损失波动带",
+          "analysis": "横轴共享训练步数，纵轴以十的幂标出损失。蓝色轨迹起始峰高且后期仍有尖峰，粉色轨迹较早进入低位密集区，细密折线展示了各步起伏。",
+          "draw": "把一次混合训练中两套数据的逐步损失叠画在同一对数纵轴上，蓝粉细线从同步起点展开，保留首段陡降和后段尖峰，在上方空白处放两项图例。",
+          "revise": "将贴近右边缘的末步刻度向内留出字宽，补充少量等距中间步数刻度。细化后段密集笔画，保持两条轨迹实际终点及蓝线孤立峰值，不做平滑。"
+        }
+      }
+    },
+    {
+      "id": "2d216ec43974",
+      "title": "Scaling Laws for Multimodal Data Mixtures",
+      "authors": "Aditi Khandelwal, Ayush K. Tarun, Yixuan Xu, Imanol Schlag, Golnoosh Farnadi, Siva Reddy, Luke Zettlemoyer, Antoine Bosselut",
+      "rank": "Spotlight",
+      "sha256": "0c6a2c1e88c0f32a4930596a745326b6e43ae2b3eb42981b597e8370892b1b46",
+      "sourcePdfSha256": "8acbb06d1769a17767cf687f2799e878f919b45c3618a1491352d1bfacdb2231",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.14423",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/2d216ec43974.png",
+      "paper": "https://arxiv.org/abs/2610.14423",
+      "conference": "https://neurips.cc/virtual/2026/poster/148475",
+      "pdf": "https://arxiv.org/pdf/2610.14423#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Observed Val Scratch: 12.6B Training tokens Dtotal",
+      "content": {
+        "zh-CN": {
+          "heading": "三模态损失预测线与实测叉点",
+          "analysis": "文本、视觉和音频三栏分别使用蓝、橙、绿，同一栏以深浅区分三种训练设置。带黑边的叉点叠在预测曲线附近，可沿相同训练量读取实测偏差。",
+          "draw": "横排三个模态面板，以对数横轴表示训练词元总量，每个面板用同色系三条预测线对应从头训练和两种持续预训练设置。用同色叉点叠加实测值，保留独立纵轴。",
+          "revise": "把顶部重复图例的字号和线段长度统一，视觉栏和音频栏末段相近的叉点加浅色外缘。保持实测横坐标，尤其保留文本栏离开预测线的观测点。"
+        }
+      }
+    },
+    {
+      "id": "52e5d60022c3",
+      "title": "Byzantine-Robust Federated Learning with Learnable Aggregation Weights",
+      "authors": "Javad Parsa, Amir Hossein Daghestani, André M. H. Teixeira, Mikael Johansson",
+      "rank": "Poster",
+      "sha256": "32529304c59b095d46c3859ffbf2056f9825e3485be54fb006923083c8b98382",
+      "sourcePdfSha256": "c50fe70a148c1c105833345bf1a5dc8431fd0ea8d95c1b967aa0d237631b620a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.03529",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/52e5d60022c3.png",
+      "paper": "https://arxiv.org/abs/2511.03529",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007671",
+      "pdf": "https://arxiv.org/pdf/2511.03529#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Benign Malicious Inverse Gradient Attack",
+      "content": {
+        "zh-CN": {
+          "heading": "联邦准确率与个体聚合权重轨迹",
+          "analysis": "左栏彩色均值线叠加浅色波动带，比较多种方法的测试准确率。右栏用橙实线与黑虚线区分两类客户端权重，横轴覆盖的轮数仅为左栏的一半。",
+          "draw": "把全局准确率与客户端权重分成左右两个面板。左栏展示两百轮均值和一个标准差范围，右栏逐条绘出前百轮个体权重，两张图分别列方法与客户端类型图例。",
+          "revise": "压紧左栏多行图例的行距，防止其跨入右栏。为右图前十轮权重分离段加局部放大窗，保留贴近零值的黑色虚线及两图各自的轮数范围。"
+        }
+      }
+    }
+  ]
+}

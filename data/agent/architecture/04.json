@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 4,
+  "pages": 20,
+  "next": "data/agent/architecture/05.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "dcd76333cc3c",
+      "title": "Deep Submodular Peripteral Networks",
+      "authors": "Gantavya Bhatt, Arnav Das, Jeff Bilmes",
+      "rank": "Spotlight",
+      "sha256": "9de685a59481857c7fd45b17a84b9ba040d8609f4e1d8f02d15587e8aff655dc",
+      "sourcePdfSha256": "e020db84afa7eea6bf8af68c211d2607a6711a5bdba0ebdb0a8660a837640703",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.08199",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/dcd76333cc3c.png",
+      "paper": "https://arxiv.org/abs/2403.08199",
+      "conference": "https://neurips.cc/virtual/2024/poster/93329",
+      "pdf": "https://arxiv.org/pdf/2403.08199#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "DSPN for an E set parameterized DSPN for an M set",
+      "content": {
+        "zh-CN": {
+          "heading": "五柱双塔网络与集合配对反馈",
+          "analysis": "两座同构网络各由五根细柱汇入蓝色三角形聚合区，顶部绿色优化框接收两塔输出和目标函数信号。右侧点线绕到底部，表示集合对的生成反馈。",
+          "draw": "并排绘制处理两个集合的共享参数网络，每塔底部五个子网向上汇入置换不变聚合器。将梯度更新公式置顶，右侧另画目标函数及集合配对反馈回路。",
+          "revise": "降低塔内密集细边的不透明度，移开覆盖聚合节点的黄色说明。将底部点线两支箭尖分别对准集合名称，保留顶部两路参数同名与右侧双向连线。"
+        }
+      }
+    },
+    {
+      "id": "1e9ec63ba962",
+      "title": "MOTOR: A Time-to-Event Foundation Model For Structured Medical Records",
+      "authors": "Ethan Steinberg, Jason Fries, Yizhe Xu, Nigam Shah",
+      "rank": "Spotlight",
+      "sha256": "1828bf53900202d764d25403a114c92ad53a2f913210b156622da38ea889ef4e",
+      "sourcePdfSha256": "b26fc4ade425ab8b19681439c205f66c4c3857d34f6c55f3dd3f7a41cfa7256e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2301.03150",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/1e9ec63ba962.png",
+      "paper": "https://arxiv.org/abs/2301.03150",
+      "conference": "https://iclr.cc/virtual/2024/poster/18777",
+      "pdf": "https://arxiv.org/pdf/2301.03150#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "病历事件序列与生存曲线矩阵",
+          "analysis": "底部病历事件向上转为编码和日龄嵌入，经橙色 Transformer 送到任务头。上方按行区分事件类型、按列展开病程位置，中间放大特定用药的红色生存曲线。",
+          "draw": "沿底边按就诊顺序排日期卡片，将编码和年龄分层送入共享模型。上方铺设蓝红绿三行曲线小图，为选中时间步腾出放大框，写明条件概率和以天计的时间轴。",
+          "revise": "减细放大框粗黑边和两侧虚线，使红色生存曲线成为焦点。对齐上下时间步编号与省略号，保留同日两项输入独立的位置，区分日龄和预测天数。"
+        }
+      }
+    },
+    {
+      "id": "aa0ac2a945e6",
+      "title": "Learning Useful Representations of Recurrent Neural Network Weight Matrices",
+      "authors": "Vincent Herrmann, Francesco Faccio, Jürgen Schmidhuber",
+      "rank": "Oral",
+      "sha256": "998961d33de6c378ca901bd37e8e6858c94592aa0d9e05ad4270eca5865333c0",
+      "sourcePdfSha256": "7ee6833db0dc4f78f1ca6fb1134e16dd4eed4b17b0178f31af3d288f3ca6d17d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/aa0ac2a945e6.png",
+      "paper": "https://proceedings.mlr.press/v235/herrmann24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35527",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "LSTM Transformer DWSNet",
+      "content": {
+        "zh-CN": {
+          "heading": "六种循环网络权重编码器",
+          "analysis": "两行三列均从权重矩阵堆出发，以青色竖条表示输出。左列比较统计与展平，中列展示参数变换与等变处理，右列靠有无额外回路辨认两种探测方式。",
+          "draw": "将六种编码器排成三组上下对照，每幅输入均为两组四门权重及输出投影。用彩条示意不同粒度的编码，黄色突出处理模块，探测列画清循环网络和被测函数之间的连线。",
+          "revise": "放大等变模块与池化模块上的倾斜文字，分开右下外回路和局部自环。保持六处输出符号一致，逐组确认权重堆末端独立的投影矩阵未被遮住。"
+        }
+      }
+    },
+    {
+      "id": "f5c1061ebf7e",
+      "title": "Integrating Efficient Optimal Transport and Functional Maps For Unsupervised Shape Correspondence Learning",
+      "authors": "Tung Le, Khai Nguyen, Shanlin Sun, Nhat Ho, Xiaohui Xie",
+      "rank": "Poster",
+      "sha256": "4c5b3e048a5605ff3db5c9018b7673c68e9a53f136ee4d98d1342311d25b477c",
+      "sourcePdfSha256": "f1dabc47cb4272cb25c035e150f25e6c091207de8a14a424263018587b2d4e92",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.01781",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/f5c1061ebf7e.png",
+      "paper": "https://arxiv.org/abs/2403.01781",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/29794",
+      "pdf": "https://arxiv.org/pdf/2403.01781#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "形状对应的函数映射与传输双路",
+          "analysis": "两个人体形状共用黄色特征提取器，彩条特征分别进入蓝色函数映射路径和绿色最优传输路径。两路损失在右上汇总，最右用相同渐变标示跨姿态点对应。",
+          "draw": "以两个不同姿态网格为上下输入，经过共享提取器后各输出顶点特征。上路绘制带对角结构的映射矩阵，下路绘制随机投影与点对连线，旁边用一致色场展示匹配结果。",
+          "revise": "减弱人体脚下投影，把蓝绿交叉连线错开并补清各自箭头。核对下路彩点的连线仍连接对应颜色，右侧两种姿态的手足配色一致，合并损失保留三项。"
+        }
+      }
+    },
+    {
+      "id": "a3b572b9806a",
+      "title": "Listenable Maps for Audio Classifiers",
+      "authors": "Francesco Paissan, Mirco Ravanelli, Cem Subakan",
+      "rank": "Oral",
+      "sha256": "abee226e590b5e23ce9e448fb8480661a13a7c6d8f8dbf5fe3c280e89423db47",
+      "sourcePdfSha256": "b3309ef449f7d81939413225642eb243c1ffe77f967f57c5327bbfcac9bac306",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/a3b572b9806a.png",
+      "paper": "https://proceedings.mlr.press/v235/paissan24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/33268",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Classifier Decoder Loss",
+      "content": {
+        "zh-CN": {
+          "heading": "音频分类的可听掩码双支路",
+          "analysis": "左侧原始频谱经分类器得到隐表示，一支向上输出类别，一支解码掩码。底部长线把原频谱送至乘法节点，结果既可逆变换供试听，也可再次分类计算损失。",
+          "draw": "从原频谱引出特征变换与直通两条路径，灰框画分类器及输出头，淡紫框画掩码解码器。让掩码与直通频谱逐点相乘，向上接逆短时傅里叶变换，向右接复分类。",
+          "revise": "加粗两张深色频谱中的坐标小字并增加底部走线边距。把乘号与上方频谱居中对准，核对隐表示分支接类别预测、重分类分支接掩码损失，防止箭头串接。"
+        }
+      }
+    },
+    {
+      "id": "204329267025",
+      "title": "$R^2$-Guard: Robust Reasoning Enabled LLM Guardrail via Knowledge-Enhanced Logical Reasoning",
+      "authors": "Mintong Kang and Bo Li",
+      "rank": "Spotlight",
+      "sha256": "b17f601e4127bd3d7eef06991c7696cf2854c61f3e4063c5dc7cf4a3a837c799",
+      "sourcePdfSha256": "ea0fd05abd3d71e199be747a441bb1005c2e410fdc1a7b583522fa8302d2e6d2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.05557",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/204329267025.png",
+      "paper": "https://arxiv.org/abs/2407.05557",
+      "conference": "https://iclr.cc/virtual/2025/poster/30497",
+      "pdf": "https://arxiv.org/pdf/2407.05557#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Category variables self-harm unsafe",
+      "content": {
+        "zh-CN": {
+          "heading": "风险分支与两种逻辑推理路径",
+          "analysis": "左边橙色类别分支和蓝色目标分支分别输出概率，中段上层用赋值表演示马尔可夫逻辑网络，下层用有向图展示概率电路。右侧并列同一示例的两种风险估计。",
+          "draw": "从待评估文本分出类别与总风险预测，沿用橙蓝两色标记概率。右侧上下平行排布逻辑赋值表及知识规则驱动的概率电路，共用输出定义，以紫色串联示例读数。",
+          "revise": "扩宽上层因子值公式列，给下层规则连线分配独立起点，避免遮住概率节点。将右侧紫色结果按两种推理方式分行，保留二选一的关系。"
+        }
+      }
+    },
+    {
+      "id": "4f4a6bb1739f",
+      "title": "Diffusion-Based Hierarchical Graph Neural Networks for Simulating Nonlinear Solid Mechanics",
+      "authors": "Tobias Würth, Niklas Freymuth, Gerhard Neumann, Luise Kärger",
+      "rank": "Spotlight",
+      "sha256": "66a7dc667f689c5394f5e9d3fb7b3b986ed80c574b1f6b965028e3ba93642aeb",
+      "sourcePdfSha256": "255d1c935704a33db4f66e41bf070b78cf8ea3e29420a371a3bfd088f7a24043",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.06045",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/4f4a6bb1739f.png",
+      "paper": "https://arxiv.org/abs/2506.06045",
+      "conference": "https://neurips.cc/virtual/2025/poster/118446",
+      "pdf": "https://arxiv.org/pdf/2506.06045#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Scheduler Mesh Coarsening Algebraic MPN",
+      "content": {
+        "zh-CN": {
+          "heading": "网格粗化与分层去噪调度",
+          "analysis": "左侧网格逐级变粗，中间黑色与蓝灰方块组成下探再回升的消息传递网络，虚线跨接同层。预测速度和顶部旁路共同进入调度器，右侧输出重建状态。",
+          "draw": "从带缺口的细网格向下画两次粗化，将层级送入对称的代数消息传递网络。用两色模块区分层内和跨层操作，画同层跳连，再把预测速度与输入旁路接到扩散调度器。",
+          "revise": "提高左下粗网格线的对比度，区分层间短点线与同层长虚线。给调度器下方的速度箭头留出净空，核对输入输出扩散步下标和物理时间上标。"
+        }
+      }
+    },
+    {
+      "id": "9ccfe59b3012",
+      "title": "SNIP: Bridging Mathematical Symbolic and Numeric Realms with Unified Pre-training",
+      "authors": "Kazem Meidani, Parshin Shojaee, Chandan K. Reddy, Amir Barati Farimani",
+      "rank": "Spotlight",
+      "sha256": "c5c9bd9cd961e68e75e6896048793ac8d5018b8407115f9829b1085bd389145f",
+      "sourcePdfSha256": "20eb9240cc24194ded22e63c3fd8a0d7e19d3ddec0591b92191b6b01030b7e2c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.02227",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/9ccfe59b3012.png",
+      "paper": "https://arxiv.org/abs/2310.02227",
+      "conference": "https://iclr.cc/virtual/2024/poster/18896",
+      "pdf": "https://arxiv.org/pdf/2310.02227#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "符号与数值双编码器的配对矩阵",
+          "analysis": "上路黄色公式序列与下路蓝色观测曲线经过各自的嵌入、编码和注意力池化，分别排到绿矩阵的列头和行头，深绿色对角格串起同序配对。",
+          "draw": "左侧上下排列公式表和函数采样小图，用黄蓝两路串起各自预处理和梯形编码器。将池化向量转成横竖两排，围绕点积矩阵排布，以深色标出对应样本。",
+          "revise": "把列向量索引移到各列中心，行索引贴齐对应行，减小虚线卡片的堆叠偏移。复查右上角转折箭头仍指向符号向量，公式分数线与表格横线分开。"
+        }
+      }
+    }
+  ]
+}

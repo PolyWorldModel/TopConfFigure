@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 31,
+  "pages": 32,
+  "next": "data/agent/comparison/32.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "af089c6c4430",
+      "title": "Rethinking LLM Ensembling from the Perspective of Mixture Models",
+      "authors": "Jiale Fu, Yuchu Jiang, Peijun Wu, Chonghan Liu, Joey Tianyi Zhou, Xu Yang",
+      "rank": "Spotlight",
+      "sha256": "31117d0ded5d7c6d9a6636e5475c979b5cc9560ca6c434d3807adc67292fe2ba",
+      "sourcePdfSha256": "61d9921259e30922a3a53041b1e5fae18d11dfbec7befbce24602304b14826dd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/af089c6c4430.png",
+      "paper": "https://proceedings.mlr.press/v306/fu26j.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63272",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Prefix Average Sample",
+      "content": {
+        "zh-CN": {
+          "heading": "分布平均与随机择模的采样分流",
+          "analysis": "上排将同一前缀分给两个模型，蓝绿直方图汇成黄色平均分布。下排在入口随机选择模型，未选路径淡化，选中分布直接采样，两行末端标出相同混合式。",
+          "draw": "画上下两组语言模型集成流程，以蓝绿小直方图表示两个候选分布。上图先计算等权平均再采样，下图在模型前随机分路，突出单次选中的蓝色路径，保留总体分布式。",
+          "revise": "将下排灰色分支的轮廓略加深但维持弱化，让随机选择点与上排平均汇合点处在不同阶段。核对黄色直方图只在上排出现，两行末端权重均为等分。"
+        }
+      }
+    },
+    {
+      "id": "a23726839b31",
+      "title": "Reward Redistribution for CVaR MDPs using a Bellman Operator on L-infinity",
+      "authors": "Aneri Muni, Vincent Taboga, Esther Derman, Pierre-Luc Bacon, Erick Delage",
+      "rank": "Spotlight",
+      "sha256": "d782af0bedf6d1f8e6b7fa6cfc046d99e644ca5edb8b002945cc9c145d82b7a1",
+      "sourcePdfSha256": "669f9d534e73dee3f0f905a5ea47eeb460f12cfd37e464706f1fd1cf9b99ec19",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/a23726839b31.png",
+      "paper": "https://proceedings.mlr.press/v306/muni26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65973",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Nominal MDP",
+      "content": {
+        "zh-CN": {
+          "heading": "三行状态轨迹的逐步奖励重分配",
+          "analysis": "三条状态链纵向对齐，首行用圆圈表示原状态，下面两行用粉色双层框容纳增广量。蓝色奖励放在每条边上方，便于逐步比较相同轨迹的奖励安排。",
+          "draw": "对齐三行马尔可夫状态轨迹，上排画原始状态，中下两排并列比较两种增广方案。每个粉框上方写状态、下方写增广值，边上用蓝字列奖励，末端保留自环。",
+          "revise": "把自环上的零值移到环线正上方，统一其余奖励与箭杆的距离。检查中下两行粉框内的值逐列一致，同时保留下排相邻两条边的一负一正奖励。"
+        }
+      }
+    },
+    {
+      "id": "bce62a2b6fc0",
+      "title": "SWING: Unlocking Implicit Graph Representations for Graph Random Features",
+      "authors": "Alessandro Manenti, Kumar Avinava Dubey, Arijit Sehanobish, Cesare Alippi, Krzysztof Marcin Choromanski",
+      "rank": "Spotlight",
+      "sha256": "47a97ed2c165466eb3b7222884ea1c70db8cc3b68c5913ac04dc1548fb4652a2",
+      "sourcePdfSha256": "f5d8b49b6a5242c75ccf03e3e77e0b219e04963cec5d15bedd4239c44306054e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/bce62a2b6fc0.png",
+      "paper": "https://proceedings.mlr.press/v306/manenti26b.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64659",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "兔形点云的显式与隐式游走",
+          "analysis": "兔形彩色点云的局部由红圈放大，顶部经显式连边后以蓝箭头描出游走。下方用彩条和放射状向量说明方向组合，红弧线把局部点集直接引到无边点阵。",
+          "draw": "从兔形点云圈出一小片邻域，设计两条路线。上排先建图再沿边画蓝色游走，下排并置权重条、候选向量和无边点阵，以橙色标出合成方向，再衔接蓝色路径。",
+          "revise": "将红色长弧移至两排之间的空白，避开放射图最顶端的系数标记。逐一匹配九个色条和向量端点，保留下方路径转折偏离节点中心的特点。"
+        }
+      }
+    },
+    {
+      "id": "0def9ad16ad3",
+      "title": "Self-Soupervision: Cooking Model Soups without Labels",
+      "authors": "Anthony Fuller, James R Green, Evan Shelhamer",
+      "rank": "Spotlight",
+      "sha256": "7c4869209fa3d53bbac5a753027211e1eb9bd83d8e694a721873af48a0f1fd5a",
+      "sourcePdfSha256": "911c71369a8c1a26b2dff09204f1e6e76fe2a2edd3d03c51cb46b3afcf54acee",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/0def9ad16ad3.png",
+      "paper": "https://proceedings.mlr.press/v306/fuller26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/60559",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Model Soup stock soup",
+      "content": {
+        "zh-CN": {
+          "heading": "三种模型混合树与监督来源",
+          "analysis": "三棵树从初始模型向下分叉，再由黑色点线汇成单一混合模型。中图增加一层分支，右图将首层改为绿色，并在下方公式中用同色与括号标出无需额外标签的部分。",
+          "draw": "依次绘制直接微调、两阶段监督和自监督三种模型混合树。用紫色表示带标签训练，绿色表示无额外标签阶段，黑色点线汇聚模型。树下按相同色序排各自的求和式。",
+          "revise": "给右图长公式补足右边距，缩短树间粗箭头以放开节点文字。核对绿色首层只对应内层训练与索引，下括号只圈出免标签阶段，外层监督信息仍保留。"
+        }
+      }
+    },
+    {
+      "id": "4188320e72cb",
+      "title": "SlaClip: Gradient Norm Slacks can be Indicator for Adaptive Clipping in DP-SGD",
+      "authors": "Shuyan Zou, Shaowei Wang, Zhanxing Zhu, Jin Li, Changyu Dong, Vladimiro Sassone, Han Wu",
+      "rank": "Spotlight",
+      "sha256": "37b020c4a733f340712ccb2720d7d4802549bca2176a01558b347018affda03a",
+      "sourcePdfSha256": "80a46bf0c71053bf72f8f969d963d762a6fcba4d41c37b530dd122914cb87d13",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/4188320e72cb.png",
+      "paper": "https://proceedings.mlr.press/v306/zou26n.html",
+      "conference": "https://icml.cc/virtual/2026/poster/66390",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Clip Slack Average",
+      "content": {
+        "zh-CN": {
+          "heading": "双排裁剪圆中的梯度余量",
+          "analysis": "两行各用三个圆表示裁剪、平均、加噪。上排红色双箭头量出梯度到圆周的空隙，下排红色延伸段随蓝色梯度进入后两步，标出余量信号的去向。",
+          "draw": "让两种差分隐私训练方法共用三列等径圆，在首列以相同蓝色向量和灰虚线画出裁剪边界内外的分量，用红色区分原始余量与编码后随聚合、加噪传递的信号。",
+          "revise": "削弱黑色圆环的内阴影，外移上排沿弧书写的阈值标签。放大下排红色端点，留出它和蓝箭头的交界，保留上排余量双向标记与下排编码单向箭头的区别。"
+        }
+      }
+    },
+    {
+      "id": "b5b856a8c03c",
+      "title": "Stable-GFlowNet: Toward Diverse and Robust LLM Red-Teaming via Contrastive Trajectory Balance",
+      "authors": "Minchan Kwon, Sunghyun Baek, Minseo Kim, Jaemyung Yu, Dongyoon Han, Junmo Kim",
+      "rank": "Spotlight",
+      "sha256": "79fbf4f3e9261ea161a99aea824cc31ec48961c67727b0ec01fd29bf9f821491",
+      "sourcePdfSha256": "f704c163797dff13298d68fab7275743e204b1e7980951417f1e42bc360d2516",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/b5b856a8c03c.png",
+      "paper": "https://proceedings.mlr.press/v306/kwon26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64302",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Modify Sampling Update",
+      "content": {
+        "zh-CN": {
+          "heading": "四种评测回路与双指标散点",
+          "analysis": "四块浅色虚框以红色前向线和蓝色反馈线对比评测机制，附加参数、记忆格与双分支各占一格。右侧散点用红星标出目标方法在数量与成功率两轴上的位置。",
+          "draw": "用二乘二分区并列语言模型安全评测方法，统一两端机器人位置，突出反馈路径、辅助模块和成对输出的差异。右侧以圆点和星形对照样本多样性与评测成功率。",
+          "revise": "压低卡片底色饱和度，给下排记忆格及公式多留底边。将散点图左上两个相邻标签错层引出，让水平比较箭头避开星形与方法名，并保留右侧百分比轴。"
+        }
+      }
+    },
+    {
+      "id": "cdcbbec548fe",
+      "title": "TD3B: Transition-Directed Discrete Diffusion for Allosteric Binder Generation",
+      "authors": "Hanqun Cao, Aastha Pal, Sophia Tang, Yinuo Zhang, Jingjie Zhang, Pheng-Ann Heng, Pranam Chatterjee",
+      "rank": "Spotlight",
+      "sha256": "492463b80f488b02a061815b098ed0eb77182be8f643b56311d0a7d268db6dc6",
+      "sourcePdfSha256": "d7031a6a2b31ea780bfb06ba68a8373299b1132c52d2f06f2ec41c301de75abf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/cdcbbec548fe.png",
+      "paper": "https://proceedings.mlr.press/v306/cao26r.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64049",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Agonist binding Active State Inactive State",
+      "content": {
+        "zh-CN": {
+          "heading": "双色蛋白飘带的结合状态对照",
+          "analysis": "两行分别以蓝色和青色飘带表现蛋白结构，中央箭头上方单独展示红色或黄色配体。右栏把对应颜色嵌入结构内部，并在留白处标明活性与非活性状态。",
+          "draw": "将两组成对分子结构按结合前、独立配体、结合后三列摆放，主链用冷色飘带，配体用暖色突出。每行沿视线方向对齐结构，在水平箭头下写结合类型，末端标状态。",
+          "revise": "固定同一行两幅结构的视角和缩放，给右列口袋处的黄、红配体增加细描边。把状态标签移到轮廓外侧的等高位置，避免遮挡飘带或改动原有构象。"
+        }
+      }
+    },
+    {
+      "id": "3f4fe01db776",
+      "title": "Thinking in Flow: A Dissipative Stabilization Operator for Robust Autoregressive Reasoning",
+      "authors": "Yujie Huang, Wenwu He, Zhuo-Xu Cui",
+      "rank": "Spotlight",
+      "sha256": "64bced76a72467801d0db423ae8fc26777d15a9fd0c1c78782cc5a8309da4fc9",
+      "sourcePdfSha256": "42ea1474cc76d3439c2e066a53abec5ed7f43676548fd1682361931e50e2dfc5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/3f4fe01db776.png",
+      "paper": "https://proceedings.mlr.press/v306/huang26m.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65866",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "stable band inference drift",
+      "content": {
+        "zh-CN": {
+          "heading": "稳定带内外的离散点与连续轨迹",
+          "analysis": "左侧浅橙带内的离散圆点向上下两端散开，红色引线标出误差与干扰。右侧蓝色波形在对应区间内起伏，黄色弯箭头分别指向波峰、波谷和过渡段的干预位置。",
+          "draw": "将相同宽度的稳定区横铺在左右两栏，左边以逐渐偏离区间的暖色散点表现离散推理漂移，右边在蓝带内画带节点的连续曲线，沿上下两边批注稳定机制。",
+          "revise": "加深左边贴近边界的稳定带文字，给左上方朝外的箭头和标题之间留空。右图错开多支黄色引线的弯曲位置，保持每条说明原来对应的曲线区段。"
+        }
+      }
+    }
+  ]
+}

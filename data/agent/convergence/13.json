@@ -1,0 +1,264 @@
+{
+  "purpose": "convergence",
+  "page": 13,
+  "pages": 14,
+  "next": "data/agent/convergence/14.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "b1afb5443cf1",
+      "title": "Large Stepsizes Accelerate Gradient Descent for Regularized Logistic Regression",
+      "authors": "Jingfeng Wu, Pierre Marion, Peter Bartlett",
+      "rank": "Poster",
+      "sha256": "764013bf5be74156ad031fc164d60f3ad7cbfb3ac82e26494188afeed94f187a",
+      "sourcePdfSha256": "9c41ade462154607dbd7d0276cebb8a67fffe27a88c691ff7cb2dc4224ce415a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.02336",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/b1afb5443cf1.png",
+      "paper": "https://arxiv.org/abs/2506.02336",
+      "conference": "https://neurips.cc/virtual/2025/poster/115359",
+      "pdf": "https://arxiv.org/pdf/2506.02336#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "CV (descent lemma) faster CV",
+      "content": {
+        "zh-CN": {
+          "heading": "步长数量级与收敛条件分区",
+          "analysis": "一条向右的步长轴由五个数量级刻度切成区间，黑字列出收敛、加速、局部收敛或发散情形。橙字只放在相应区间下方，区分已知条件与尚无结论的部分。",
+          "draw": "沿水平箭轴由小到大排出随正则系数变化的五个步长尺度，轴上用分式标数量级，轴下对齐各段收敛性质和定理编号。另用橙色补充一般条件下的未知情形。",
+          "revise": "减去箭轴投影，给含对数项的长分式足够横向间隔。下方按刻度间区间居中排结论，把橙色未知条件紧接对应黑字，保留局部、全局和支持向量条件的区别。"
+        }
+      }
+    },
+    {
+      "id": "7c98e00d87f0",
+      "title": "Let Me Grok for You: Accelerating Grokking via Embedding Transfer from a Weaker Model",
+      "authors": "Zhiwei Xu, Zhiyu Ni, Yixin Wang, Wei Hu",
+      "rank": "Poster",
+      "sha256": "010ba1afb78fc3db91c55d3808cb7b1db48ca1032dda5cdd746cfde1434d8b6d",
+      "sourcePdfSha256": "752e89465befc0f123f321a0c2c00e6bf7cc3db6921a5875af7ae38d34b5a5a3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.13292",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/7c98e00d87f0.png",
+      "paper": "https://arxiv.org/abs/2504.13292",
+      "conference": "https://iclr.cc/virtual/2025/poster/30991",
+      "pdf": "https://arxiv.org/pdf/2504.13292#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Training Data Weaker Model Target Model",
+      "content": {
+        "zh-CN": {
+          "heading": "嵌入迁移五步与双指标曲线",
+          "analysis": "左图沿编号箭头展示弱模型提取嵌入、线性映射和注入目标模型。右侧准确率与损失共用对数轮次轴，红蓝区分方案，实虚线区分训练和测试。",
+          "draw": "用环形五步图串联两种规模的模型和橙色嵌入块，训练数据居中向两端供给。旁排准确率和损失曲线，以相同颜色与虚实组合追踪两方案的训练及测试。",
+          "revise": "将重复图例合并移到双图上方，露出损失图左端的蓝色尖峰。左图把映射标签平移离开箭杆，核对注入箭头朝向目标模型、两图轮次刻度一致。"
+        }
+      }
+    },
+    {
+      "id": "85ee555663e5",
+      "title": "PLD: A Choice-Theoretic List-Wise Knowledge Distillation",
+      "authors": "Ejafa Bassam, Dawei Zhu, Kaigui Bian",
+      "rank": "Poster",
+      "sha256": "4c711f25b63f2952d9f2a2ea00f366df126e3488d6abe246ebabcf282cd69938",
+      "sourcePdfSha256": "3319c4d354a647be5d3152827ecf4ce013f9d14a6fb1e3e6b3f979226a48edc1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.12542",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/85ee555663e5.png",
+      "paper": "https://arxiv.org/abs/2506.12542",
+      "conference": "https://neurips.cc/virtual/2025/poster/120213",
+      "pdf": "https://arxiv.org/pdf/2506.12542#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "DIST Teacher (79.61%) Training Duration",
+      "content": {
+        "zh-CN": {
+          "heading": "交叉熵权重折线与训练轮次柱组",
+          "analysis": "左图权重从左向右递减，蓝圆和绿方折线与三条水平虚线对照。右边将两种训练时长分组，用四色柱及柱顶读数对照Top-1 准确率。",
+          "draw": "左图以递减交叉熵权重为横轴，绘两条带点折线和三条有名称的虚线基准。右图按百轮与三百轮各排四根柱，复用两条折线的方案色，在柱顶标准确率。",
+          "revise": "缩小底部两段长标题并放大图内刻度，把左图图例挪离底部虚线。保留权重逆序和右图非零纵轴起点，核对两组柱的方案顺序与数值标签。"
+        }
+      }
+    },
+    {
+      "id": "0287b26464ec",
+      "title": "Multiagent Finetuning: Self Improvement with Diverse Reasoning Chains",
+      "authors": "Vighnesh Subramaniam, Yilun Du, Joshua B. Tenenbaum, Antonio Torralba, Shuang Li, Igor Mordatch",
+      "rank": "Poster",
+      "sha256": "e2d6feab17d336bc20666fb957b956d40cd48195d699d704b3b230aaa0f601b7",
+      "sourcePdfSha256": "62d0372d7ba06b28cc9759a7aef5205ff12ae846c789bfb00832982303e2f46d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2501.05707",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/0287b26464ec.png",
+      "paper": "https://arxiv.org/abs/2501.05707",
+      "conference": "https://iclr.cc/virtual/2025/poster/30086",
+      "pdf": "https://arxiv.org/pdf/2501.05707#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Single-agent FT Multiagent FT (Ours)",
+      "content": {
+        "zh-CN": {
+          "heading": "三模型五轮微调准确率对照",
+          "analysis": "三栏分别以蓝、红、绿标记模型，各栏用实线和虚线区分多智能体与单智能体微调。五个圆点定位迭代轮次，半透明带呈现各轮估计的波动范围。",
+          "draw": "并排展示三种模型在同一任务上五轮微调的准确率。每个模型指定一种颜色，两种微调策略用实虚线和同色区间带表示，纵轴按各模型实际范围标刻度。",
+          "revise": "将三处位置不一的策略图例合并到图外，用中性灰线样说明虚实含义。保持各栏原有纵轴范围及五轮区间端点，减小下方重复轴标题的占用。"
+        }
+      }
+    },
+    {
+      "id": "60d590765085",
+      "title": "ORSO: Accelerating Reward Design via Online Reward Selection and Policy Optimization",
+      "authors": "Chen Bo Calvin Zhang, Zhang-Wei Hong, Aldo Pacchiano, Pulkit Agrawal",
+      "rank": "Poster",
+      "sha256": "c870a77ef8610e26910710301ec3e8b0d46899b63697ff3adb1ae72f159a5ee7",
+      "sourcePdfSha256": "ee80e867bc1cf02473d75751e3526b41fb9a6ee057741c7034b345d3f82066bd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.13837",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/60d590765085.png",
+      "paper": "https://arxiv.org/abs/2410.13837",
+      "conference": "https://iclr.cc/virtual/2025/poster/31232",
+      "pdf": "https://arxiv.org/pdf/2410.13837#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Interaction Budget Too Exploitative Too Explorative",
+      "content": {
+        "zh-CN": {
+          "heading": "三种探索强度下的奖励切换曲线",
+          "analysis": "横向三图共用交互预算刻度，红蓝实线交替描出不同奖励函数下的策略表现。黄色虚线跟踪阶段最优奖励，绿色水平虚线标记全局最优参照。",
+          "draw": "在同一预算范围内并排画过早利用、持续探索和适时切换三种情形。保留红蓝曲线换手时的陡降和回升，沿阶段最佳表现叠黄虚线，顶部用绿虚线标出目标。",
+          "revise": "将黄色虚线改为短划长间隔，使被覆盖的红蓝实线仍能辨认。三图绿虚线保持等高，核对中图后期反复切换与右图末段持续上升的差别。"
+        }
+      }
+    },
+    {
+      "id": "679f78fa4aa0",
+      "title": "SAS: Simulated Attention Score",
+      "authors": "Chuanyang Zheng, Jiankai Sun, Yihang Gao, Yuehao Wang, Peihao Wang, Jing Xiong, Liliang Ren, Hao Cheng, Janardhan Kulkarni, Yelong Shen, Atlas Wang, Mac Schwager, Anderson Schneider, Xiaodong Liu, Jianfeng Gao",
+      "rank": "Poster",
+      "sha256": "8f48d3666c29b3d116f1b6df5276689da1b87c07ffee97139f4d688d2343d5a2",
+      "sourcePdfSha256": "d4e4b58e760b69285e317b3dd6ea5d2fcebead7bd195b661dca91dc3d248a9e3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2507.07694",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/679f78fa4aa0.png",
+      "paper": "https://arxiv.org/abs/2507.07694",
+      "conference": "https://neurips.cc/virtual/2025/poster/115300",
+      "pdf": "https://arxiv.org/pdf/2507.07694#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Validation Step MHA-Head1 MHA-Head2",
+      "content": {
+        "zh-CN": {
+          "heading": "九种注意力头数的验证困惑度轨迹",
+          "analysis": "九条彩色虚线展示同一序列长度下不同注意力头数的困惑度，早期下降幅度差异明显，后期多线聚集在狭窄区间，三万五千步附近的低点便于横向对读。",
+          "draw": "给固定训练长度的语言模型画验证曲线，横轴按五千步标记，纵轴为困惑度。按注意力头数在图例中升序列出九条轨迹，使用辨识度高的颜色和短划线。",
+          "revise": "将右上角九项图例移到绘图区外，增设后半程局部放大窗，给紧邻曲线配稀疏异形点。对准三万五千步后的回升位置，避免以平滑线合并近邻轨迹。"
+        }
+      }
+    },
+    {
+      "id": "bce9b5e6b380",
+      "title": "Stochastic variance-reduced Gaussian variational inference on the Bures-Wasserstein manifold",
+      "authors": "Hoang Phuc Hau Luu, Hanlin Yu, Bernardo Williams, Marcelo Hartmann, Arto Klami",
+      "rank": "Poster",
+      "sha256": "be4c20b92eb97ec4a21efbe42207d9c6eb9231ef28c49f2a39c663092f007fb6",
+      "sourcePdfSha256": "73be3a5738eacb0a1413534cf027ce577ef64495a7ace8b4b22613577859d365",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.02490",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/bce9b5e6b380.png",
+      "paper": "https://arxiv.org/abs/2410.02490",
+      "conference": "https://iclr.cc/virtual/2025/poster/28700",
+      "pdf": "https://arxiv.org/pdf/2410.02490#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "convergence",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "SGVI BWGD time elapsed (",
+      "content": {
+        "zh-CN": {
+          "heading": "高斯等高线轨迹与散度收敛",
+          "analysis": "左侧三张窄图以黑椭圆标起点、红椭圆标目标，灰色中间轮廓呈现不同方法的移动与波动。右侧宽图改以红蓝黑区分算法，在对数纵轴上比较散度演化。",
+          "draw": "给三种优化方法各画一列前两维高斯边缘等高线，保持坐标范围和初末轮廓一致。右侧用两倍以上宽度绘制随迭代折算时间变化的KL散度，保留随机波动。",
+          "revise": "降低灰椭圆不透明度，让红色目标轮廓始终压在最上层。右侧图例仅对应散度曲线，移开蓝色尖峰密集处，复核黑线的方法归属与左侧黑色初态标记分开。"
+        }
+      }
+    },
+    {
+      "id": "178d54f87b30",
+      "title": "Post-Training with Policy Gradients: Optimality and the Base Model Barrier",
+      "authors": "Alireza Mousavi-Hosseini, Murat A Erdogdu",
+      "rank": "Spotlight",
+      "sha256": "21c0442a11fad51a5228c4a558957a4388100cf0cfa3cf85f2a2b7303367607e",
+      "sourcePdfSha256": "4d6e5772f1424fe5a9034b08a0e8c3bc1d5aa24f2ebb5089f33c394ab4639f5d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/178d54f87b30.png",
+      "paper": "https://proceedings.mlr.press/v306/mousavi-hosseini26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61683",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "convergence",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "PG Step Outcome Reward Model Process Reward Model",
+      "content": {
+        "zh-CN": {
+          "heading": "策略梯度的奖励对照与似然轨迹",
+          "analysis": "左中两图用蓝橙线比较结果奖励与过程奖励下的平均似然和测试误差。右图改按初始似然着色，深蓝起步的轨迹既有贴近零的，也有向上攀升的。",
+          "draw": "横排三幅策略梯度曲线，左右用对数步数轴，中间保留线性步数轴。前两幅共用奖励类型图例，右幅为不同上下文逐条绘线，以蓝紫至黄色条编码初始似然。",
+          "revise": "把右图色条与双线图例在空间上分开，防止橙色被误读为同一奖励类型。让底部零值轨迹与坐标边框留出距离，保留中图蓝线骤降处的原始采样。"
+        }
+      }
+    }
+  ]
+}

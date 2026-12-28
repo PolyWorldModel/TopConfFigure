@@ -1,0 +1,264 @@
+{
+  "purpose": "tradeoffs",
+  "page": 14,
+  "pages": 19,
+  "next": "data/agent/tradeoffs/15.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "666b37f144bd",
+      "title": "Web-Shepherd: Advancing PRMs for Reinforcing Web Agents",
+      "authors": "Hyungjoo Chae, Sunghwan Kim, Junhee Cho, Seungone Kim, Seungjun Moon, Gyeom Hwangbo, Dongha Lim, Minjin Kim, Yeonjun Hwang, Minju Gwak, Dongwook Choi, Minseok Kang, Gwanhoon Im, ByeongUng Cho, Hyojun Kim, Jun Hee Han, Taeyoon Kwon, Minju Kim, Beong-woo Kwak, Dongjin Kang, Jinyoung Yeo",
+      "rank": "Spotlight",
+      "sha256": "d003be84136f78d05efc29708d0d3657d5fbc728d6706166dc19b07c477f6373",
+      "sourcePdfSha256": "d830620b71ea467fe76ff0fe763cd1efa49c64909648034817d6e6d319681463",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.15277",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/666b37f144bd.png",
+      "paper": "https://arxiv.org/abs/2505.15277",
+      "conference": "https://neurips.cc/virtual/2025/poster/118996",
+      "pdf": "https://arxiv.org/pdf/2505.15277#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "网页评测柱组与成本效率散点",
+          "analysis": "左图按步骤和轨迹指标分成三组柱，橙色突出目标方法。右图改用成本对数轴与排序得分，叉号旁直接写方法名，浅橙楔形标出低成本高得分一侧。",
+          "draw": "以左右联图展示网页智能体评测。左边每个指标并排六根柱，灰蓝基线衬托橙柱。右边按成本与排序得分落叉号，在左上区域加浅色楔形和简短效率说明。",
+          "revise": "将右图相近的两条模型标签上下错排，给左上叉号与楔形边线留出对比。核对各散点纵坐标取自左图对应方法的排序指标，保留成本的对数刻度。"
+        }
+      }
+    },
+    {
+      "id": "8d8f0419367d",
+      "title": "Practical Performance Guarantees for Pipelined DNN Inference",
+      "authors": "Aaron Archer, Matthew Fahrbach, Kuikui Liu, Prakash Prabhu",
+      "rank": "Spotlight",
+      "sha256": "8d30efdcd737771e614de378dc68492d753b1f9b48388c26eaf1a146de0273a7",
+      "sourcePdfSha256": "5d8417c69d22c4d4870dcd95dd052a3a6d987d597bd30adb2a24336d59bfb909",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/8d8f0419367d.png",
+      "paper": "https://proceedings.mlr.press/v235/archer24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34028",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "time",
+      "content": {
+        "zh-CN": {
+          "heading": "三阶段推理流水线的空闲间隙",
+          "analysis": "三行时间带自下而上对应三个阶段，同色批次沿对角线推进。每段以浅深浅分隔输入、处理和输出，第二行连续占满周期，两侧的白缝揭示空闲时间。",
+          "draw": "绘制从启动到稳态的三行甘特图，横轴按周期等距刻度。每个批次指定一种色相，按耗时切成浅色输入、深色处理和浅色输出三块，未占用区保持白底。",
+          "revise": "将周期边界与批内细分线区分粗细，放大窄块中的双下标，必要时用引线外标。逐周期查看第二阶段是否连续，保住第一、三阶段末端的短白缝。"
+        }
+      }
+    },
+    {
+      "id": "8c4a85c2acce",
+      "title": "Skip-Attention: Improving Vision Transformers by Paying Less Attention",
+      "authors": "Shashanka Venkataramanan, Amir Ghodrati, Yuki M. Asano, Fatih Porikli, Amirhossein Habibian",
+      "rank": "Poster",
+      "sha256": "40563594a4529ac2aba07cc9e40bf509dbe91447ecb96f02e8bb57a3f2dea86b",
+      "sourcePdfSha256": "fd035cd98ee57c119244a51f8acdacbe88520b0ad5153a8490ed44dddc9a93a0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2301.02240",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/8c4a85c2acce.png",
+      "paper": "https://arxiv.org/abs/2301.02240",
+      "conference": "https://iclr.cc/virtual/2024/poster/17541",
+      "pdf": "https://arxiv.org/pdf/2301.02240#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Base Tiny Small",
+      "content": {
+        "zh-CN": {
+          "heading": "五类视觉任务的双色气泡对照",
+          "analysis": "五个灰底小图分列不同视觉任务，青色基线和紫色改进模型按规模或训练轮次配对。吞吐量、训练时长、计算量与模型类别各有横轴，无监督分割只画散点。",
+          "draw": "将五项视觉实验排成横向气泡小图，统一基线和改进模型的色彩。按任务标明分类、分割或去噪指标，连续横轴连点，模型类别轴只放成对气泡。",
+          "revise": "向内移动贴框的规模标签，降低大气泡填充浓度，使分类面板重叠点可辨。保留自监督学习面板的等大圆点，沿紫色曲线逐点标出训练轮次。"
+        }
+      }
+    },
+    {
+      "id": "c744945b3a5e",
+      "title": "Distributed Speculative Inference (DSI): Speculation Parallelism for Provably Faster Lossless Language Model Inference",
+      "authors": "Nadav Timor, Jonathan Mamou, Daniel Korat, Moshe Berchansky, Oren Pereg, Moshe Wasserblat, Tomer Galanti, Michal Gordon, David Harel",
+      "rank": "Poster",
+      "sha256": "4cf6ddee5c686051829b4013490abd2f036dac94ce9c312aa12d50610f0143de",
+      "sourcePdfSha256": "87ad1a1266f7419e0e37ff8a60d5609189324465c87cd5da8a49d3e603bf8d94",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.14105",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/c744945b3a5e.png",
+      "paper": "https://arxiv.org/abs/2405.14105",
+      "conference": "https://iclr.cc/virtual/2025/poster/29058",
+      "pdf": "https://arxiv.org/pdf/2405.14105#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Timeline",
+      "content": {
+        "zh-CN": {
+          "heading": "多卡推测推理的错峰时间带",
+          "analysis": "三组时间带共用底部时轴，黄短块与蓝长块分别表示草稿和目标模型前向延迟。下组连续黄块下方，多张卡的蓝带逐行错开，显出并行执行的重叠区间。",
+          "draw": "按自回归、串行推测和分布式推测分组绘制设备时序图。保持两种前向耗时的块宽比例，沿各卡行排布黄短块和蓝长块，用跨组竖虚线标出比较时刻。",
+          "revise": "把设备编号与方法名分为两列，补一组蓝黄时长图例。降低块边线的粗细，避免密集草稿块连成黑带，核准下方每行启动偏移和末端不同的结束时刻。"
+        }
+      }
+    },
+    {
+      "id": "171a17e9aafd",
+      "title": "SVFT: Parameter-Efficient Fine-Tuning with Singular Vectors",
+      "authors": "Vijay Lingam, Atula Tejaswi, Aditya Vavre, Aneesh Shetty, Gautham Krishna Gudur, Joydeep Ghosh, Alex Dimakis, Eunsol Choi, Aleksandar Bojchevski, Sujay Sanghavi",
+      "rank": "Poster",
+      "sha256": "97ede5dc39901e40ab1ca9f60099e816b703c4f2b447cca8e90ca1cc2f208fd7",
+      "sourcePdfSha256": "276f27838c09c0eeca773cb6e705d43c2dda45b2e1b3ae00862ca66879575e9e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.19597",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/171a17e9aafd.png",
+      "paper": "https://arxiv.org/abs/2405.19597",
+      "conference": "https://neurips.cc/virtual/2024/poster/93272",
+      "pdf": "https://arxiv.org/pdf/2405.19597#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "SVFTB SVFTP SVFTR",
+      "content": {
+        "zh-CN": {
+          "heading": "星形轨迹对照微调参数预算",
+          "analysis": "两幅任务图横轴按对数间距列可训练参数量，纵轴为准确率。蓝星由黑色点线相连，其他微调方案以不同形状散布，顶部红色点线标出全量微调参考。",
+          "draw": "为数学与常识推理任务并排画参数效率图。用蓝星串联奇异向量微调配置，圆、三角、方块和五边形区分基线，逐点写配置下标，以红色水平点线标全量微调。",
+          "revise": "把左图近乎重合的方块和五边形改成一空一实，分别引出配置名。分开同一预算下的两颗蓝星标签，维持其竖直接线，两图全量微调线按各自准确率定位。"
+        }
+      }
+    },
+    {
+      "id": "bb5207d811ed",
+      "title": "EntroKV: Entropy-Guided Dynamic Budget Allocation for KV-Cache Compression",
+      "authors": "Wenhao Gao, Haoran Cao, Yueyan Li, Yonggao Xiao, Caixia Yuan, Xiaojie Wang",
+      "rank": "Spotlight",
+      "sha256": "e8a0a7d430034714a2f961a3e375eb3ae9932fddc305d7854cc7ee8fce5f3400",
+      "sourcePdfSha256": "a255eee643e732470f46379fc729fb12785b57dbfd11dfaefd3601ecba1e208a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/bb5207d811ed.png",
+      "paper": "https://proceedings.mlr.press/v306/gao26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/60679",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "CWE-L0H5 NIAH-L0H5 CWE-L0H7",
+      "content": {
+        "zh-CN": {
+          "heading": "分层分头的缓存召回曲线",
+          "analysis": "横轴增加缓存预算，纵轴读取注意力召回。暖色实线与蓝色虚线分开两种任务，同形空心标记配对同一层头，既能比较起步段也能辨认高位平台。",
+          "draw": "把两项任务下四组层头的召回画在同一坐标系，圆、方、三角、菱形固定对应层头，任务用冷暖及虚实双编码，右下角图例按层头配对。",
+          "revise": "上沿两条蓝虚线几乎重合，将深浅蓝的三角与菱形错开采样显示，在图例中同步符号。保留原始曲线，检查左端陡升段未被纵轴覆盖。"
+        }
+      }
+    },
+    {
+      "id": "ec10c8c6799f",
+      "title": "Dynamic Mixture of Experts: An Auto-Tuning Approach for Efficient Transformer Models",
+      "authors": "Yongxin Guo, Zhenglin Cheng, Xiaoying Tang, Zhaopeng Tu, Tao Lin",
+      "rank": "Poster",
+      "sha256": "c6b9eb5b495499abd636cec04f82b2a1c0273dccf9bec698f1742757d3c049b9",
+      "sourcePdfSha256": "b7c2607c048d4cf052f595f36b9eb4b40d3ad8928ae2d40212246611e03cf41e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.14297",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/ec10c8c6799f.png",
+      "paper": "https://arxiv.org/abs/2405.14297",
+      "conference": "https://iclr.cc/virtual/2025/poster/29566",
+      "pdf": "https://arxiv.org/pdf/2405.14297#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "MoE (Avg.): 64.30 DynMoE: 65.17 COLA",
+      "content": {
+        "zh-CN": {
+          "heading": "动态专家波动与参数效率",
+          "analysis": "左栏绿线串起不同专家配置的准确率，绿点划线和红虚线分示平均值及星标方法。右栏散点按激活参数量与问答准确率定位，灰色十字虚线穿过红星。",
+          "draw": "将配置波动与参数效率并排，左侧用绿点折线、两条水平参考线及箭头标注，右侧给各模型散点直接标名，沿红星向两轴作虚线辅助读数。",
+          "revise": "放大右图刻度，以短引线错开右上三处模型名和左下密集文字。左图保持红星与红虚线等高，右图保留原斜线位置，避免将其接成散点路径。"
+        }
+      }
+    },
+    {
+      "id": "58a495e642e6",
+      "title": "Excited Pfaffians: Generalized Neural Wave Functions Across Structure and State",
+      "authors": "Nicholas Gao, Till Grutschus, Frank Noe, Stephan Günnemann",
+      "rank": "Spotlight",
+      "sha256": "cd4ec26e083f5cbd5ff80a67475c924e3f11c71d860815d1d9757d312ba27aef",
+      "sourcePdfSha256": "2342bba362377bd98c598c41bf5383316aba42af0fb94196d0fd815c69955235",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/58a495e642e6.png",
+      "paper": "https://proceedings.mlr.press/v306/gao26j.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61823",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Number of states Pfau et al. (2024) Szabo et al. (2024)",
+      "content": {
+        "zh-CN": {
+          "heading": "状态数与迭代耗时的幂律散点",
+          "analysis": "双对数坐标将状态数和每次迭代秒数关联起来。橙三角、绿圆、蓝菱形旁各有同色幂次注记，右端逐渐拉开的点列便于比较耗时增长速度。",
+          "draw": "用双对数散点图展示三个算法的迭代耗时随状态数变化，点形同时区分方法。在各自趋势旁放同色复杂度表达式，图例置左上，次网格淡化。",
+          "revise": "为右上橙色三角增加顶端余量，缩小高状态数处的标记并保留白描边，避免蓝菱形连片。逐一对照幂次与点列，维持对数轴上的实际间距。"
+        }
+      }
+    }
+  ]
+}

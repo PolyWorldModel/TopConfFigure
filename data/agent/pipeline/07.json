@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 7,
+  "pages": 26,
+  "next": "data/agent/pipeline/08.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "0166c33ffc64",
+      "title": "Locality-Sensitive Hashing-Based Efficient Point Transformer with Applications in High-Energy Physics",
+      "authors": "Siqi Miao, Zhiyuan Lu, Mia Liu, Javier Duarte, Pan Li",
+      "rank": "Oral",
+      "sha256": "8cd738cb76a2a4bba4b11991ace8a701b48d40cd1c8fbdb18f284ceca89ddc8f",
+      "sourcePdfSha256": "d0e46da14f20b3e12dc8355391be2e9f7499d668a200f372bf69589073e01f2c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/0166c33ffc64.png",
+      "paper": "https://proceedings.mlr.press/v235/miao24b.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35445",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "哈希分桶对齐与块注意力",
+          "analysis": "蓝绿橙标识局部邻域，圆角条和方块区分查询与键，空白形状标出噪声。右侧将对齐和未对齐两路排成上下矩阵，黑框显示计算块是否覆盖深色项。",
+          "draw": "从三色点集展开多组局部敏感哈希桶，画出组合筛选后保留的查询与键，再分为对齐和未对齐两路。将两路桶号贴到注意力矩阵行列边，勾出各对角计算块。",
+          "revise": "给桶内的空白噪声符号加足留白，减淡矩阵细网格并保留粗黑分块框。逐行逐列复核重排后的桶号，确保下图漏在框外的高权重格仍可辨认。"
+        }
+      }
+    },
+    {
+      "id": "e0782730cd38",
+      "title": "Mixtures Closest To A Given Measure: A Semidefinite Programming Approach",
+      "authors": "Srecko Durasinovic, Jean B. Lasserre, Victor Magron",
+      "rank": "Oral",
+      "sha256": "c40ff0b24efcdf9f836754b4ef5fbd682473a0a1d51c9be8cd53d35bab522398",
+      "sourcePdfSha256": "00ce8d28718fa78b5603ec8d11dcbef099d32dd8c8b793b704eddb8a1a49c6b5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/e0782730cd38.png",
+      "paper": "https://proceedings.mlr.press/v306/durasinovic26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71052",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Input Measures Write the problem",
+      "content": {
+        "zh-CN": {
+          "heading": "从测度到有限阶矩的求解链",
+          "analysis": "五个圆角框在一条水平线上从输入推向混合测度估计。测度和矩问题上方的红叉与半正定规划层级上方的绿勾，点明哪一步开始得到可处理的形式。",
+          "draw": "从给定测度与分布族出发，用箭头串起测度表述、广义矩问题、截断到指定阶数的半正定规划和输出估计。框顶标出可解性，浅紫与浅绿仅用于首尾。",
+          "revise": "适当增加矩问题和半正定规划两框宽度，让专业词完整换行。将红叉绿勾对齐在同一高度，逐个核对蓝色公式引用与截断阶数，保留箭头中心线。"
+        }
+      }
+    },
+    {
+      "id": "783dd10d1a58",
+      "title": "Motion Attribution for Video Generation",
+      "authors": "Xindi Wu, Despoina Paschalidou, Jun Gao, Antonio Torralba, Laura Leal-Taixé, Olga Russakovsky, Sanja Fidler, Jonathan Lorraine",
+      "rank": "Oral",
+      "sha256": "1dbb8840f6752e74ae2306f074ce9a39cea6046d7121fdf2109a6fd788100999",
+      "sourcePdfSha256": "e641957148e8d75d846632fcb01ba956d5553c31058353c7f05d2e8a270f4537",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/783dd10d1a58.png",
+      "paper": "https://proceedings.mlr.press/v306/wu26aq.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71049",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "运动区域加权与视频影响力排序",
+          "analysis": "上方绿框用运动图块和带权损失说明梯度来源。下框将训练视频与查询视频分别标黄、标绿，投影后的两组方格相乘得到影响矩阵，最终指向排序柱。",
+          "draw": "用上下两条流程解释视频归因，先从带字幕视频画到运动检测、网格加权和梯度公式。再让训练与查询两路共享投影，接入矩阵乘积和高影响样本筛选。",
+          "revise": "减细绿色外框，增加浅灰箭头对比度。把投影符号和固定随机量分别安放在双路箭头下方和上方，校对粉底内积公式中查询向量的转置位置。"
+        }
+      }
+    },
+    {
+      "id": "3c60e6381e32",
+      "title": "Learned Lagrangian Models of PDEs via Euler–Lagrange Residual Minimization",
+      "authors": "Lyra Zhornyak, Eric Forgoston, M. Ani Hsieh",
+      "rank": "Spotlight",
+      "sha256": "c5b7e1e7a351a077fec316c8573db383bf688dd854eaf07f42e8ad638ad23324",
+      "sourcePdfSha256": "58b8c0cf1411f96197b102988e80e81d122275551a3d70707ff9ae26d7e3abf6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.07157",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/3c60e6381e32.png",
+      "paper": "https://arxiv.org/abs/2605.07157",
+      "conference": "https://neurips.cc/virtual/2026/poster/151132",
+      "pdf": "https://arxiv.org/pdf/2605.07157#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Patch Local Learned Lagrangian",
+      "content": {
+        "zh-CN": {
+          "heading": "三层残差计算与牛顿更新回路",
+          "analysis": "绿、橙、蓝色带自上而下区分全局、局部块和采样点。顶层从先验走向下一时刻，右侧下行经插值与采样，左侧由残差聚合误差并向上反馈。",
+          "draw": "把时间推进画成顶层水平主线，在牛顿更新下方布置顺时针回路，经过插值、采样、欧拉–拉格朗日残差和块误差。左下另接学习得到的拉格朗日量。",
+          "revise": "将块误差及一、二阶导数标记移到反馈线的空白段，避开绿橙色带交界。迭代次数贴在从更新到插值的下行线上，放大残差和求和公式的上下标。"
+        }
+      }
+    },
+    {
+      "id": "30ca6edcacef",
+      "title": "Statistical Test for Feature Selection Pipelines by Selective Inference",
+      "authors": "Tomohiro Shiraishi, Tatsuya Matsukawa, Shuichi Nishino, Ichiro Takeuchi",
+      "rank": "Oral",
+      "sha256": "80385cd80fc45d26b376bc74c0fc825062c418c6e3dcff4992e53711673afe0d",
+      "sourcePdfSha256": "3dc94a4c321c5b73f53d85e9022181c58b4373c1669b9b4b3ff06fb4caaf9844",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/30ca6edcacef.png",
+      "paper": "https://proceedings.mlr.press/v267/shiraishi25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/46495",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "regression marginal screening",
+      "content": {
+        "zh-CN": {
+          "heading": "特征筛选双支路的并集与交集",
+          "analysis": "两套黑白有向图都从三个串行处理节点分出上下两路，分别进入套索回归与逐步筛选。观察分叉前的节点次序和最右圆内文字，可以分辨两套流程的差异。",
+          "draw": "用等径圆表示预处理与特征选择操作，圆内上行放原有编号和缩写，下行放方法名。两例左右并排，分叉后都以上下两路收束，末端分别标出并集与交集。",
+          "revise": "给两个示例之间增加一段明显空白，拉宽长方法名所在节点的文字区。将两例上下分叉角度对齐，编号按来源保留，勿把相似支路的两种合并操作互换。"
+        }
+      }
+    },
+    {
+      "id": "03736d620f1c",
+      "title": "On the Test-Time Zero-Shot Generalization of Vision-Language Models: Do We Really Need Prompt Learning?",
+      "authors": "Maxime Zanella, Ismail Ben Ayed",
+      "rank": "Poster",
+      "sha256": "539aa032bc95349424799758ee5b2fa79f3664418d09884886b93f9531e077a1",
+      "sourcePdfSha256": "dd0f62ce7ccaca51f0b7a287e190388586c1f89a6a215d849f5bd5353e73bac8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.02266",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/03736d620f1c.png",
+      "paper": "https://arxiv.org/abs/2405.02266",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/30379",
+      "pdf": "https://arxiv.org/pdf/2405.02266#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "square",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "内点评分着色与均值漂移方向",
+          "analysis": "上排同一片散点从单色转为深浅蓝，深色表示更高的内点评分。下排在粉色同心轮廓中比较白色和橙色更新方向，灰色旧轮廓串出向右移动的过程。",
+          "draw": "把同一组二维散点复制成四格，先呈现初始点和按内点评分着色的点，再在起始中心画两种方法的更新箭头。末格以灰色残影保留历次位置，粉色突出最后中心。",
+          "revise": "给白箭头加细灰轮廓，让它在浅粉环带上也清晰。将末格图例挪离上方点群，色条注明深端代表高分，橙箭头逐段对齐旧轮廓中心，保持散点坐标不变。"
+        }
+      }
+    },
+    {
+      "id": "6e2de3677a44",
+      "title": "Can Watermarked LLMs be Identified by Users via Crafted Prompts?",
+      "authors": "Aiwei Liu, Sheng Guan, Yiming Liu, Leyi Pan, Yifei Zhang, Liancheng Fang, Lijie Wen, Philip S. Yu, Xuming Hu",
+      "rank": "Spotlight",
+      "sha256": "7ef8272a96e8eec191389dd7f85efab9bae0075b9da65b2b9d33bdbc4567affc",
+      "sourcePdfSha256": "399cbc986a42a665b796972038d9be85220be682179c584809683ad7c21e7bb3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.03168",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/6e2de3677a44.png",
+      "paper": "https://arxiv.org/abs/2410.03168",
+      "conference": "https://iclr.cc/virtual/2025/poster/27962",
+      "pdf": "https://arxiv.org/pdf/2410.03168#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Watermarked Name a country with a large",
+      "content": {
+        "zh-CN": {
+          "heading": "双提示镜像采样与分布差比对",
+          "analysis": "浅蓝和浅绿区域从两端向中央汇合，同色钥匙标识两侧对应的采样条件。每侧上下两幅直方图经减号汇成差值图，中心双向箭头指示比较对象。",
+          "draw": "让两段提示分居画面两端，各自分叉到金、蓝钥匙标记的模型框。直方图朝内排列，经减法节点连到带零线的差值小图，底部用大括号划分采样和比较。",
+          "revise": "将中部相似性文字移到两张差值图旁，缩短双向箭头，避免文字压在分色边界。拉开右侧候选词表和下方柱形，核对两侧相减次序一致。"
+        }
+      }
+    },
+    {
+      "id": "417c72797d68",
+      "title": "AQER: A Scalable and Efficient Data Loader for Digital Quantum Computers",
+      "authors": "Kaining Zhang, Xinbiao Wang, Yuxuan Du, Min-Hsiu Hsieh, Dacheng Tao",
+      "rank": "Poster",
+      "sha256": "535ccd4a4a4f6f7d5786db985116251e4c76ca3f3053d39d622a80cacce5e892",
+      "sourcePdfSha256": "9ca1cc3f2d42723eb424b79bfdb28ba443de04a1eb8c0aee41894dce96928a96",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.02165",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/417c72797d68.png",
+      "paper": "https://arxiv.org/abs/2602.02165",
+      "conference": "https://iclr.cc/virtual/2026/poster/10011880",
+      "pdf": "https://arxiv.org/pdf/2602.02165#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "近似量子加载器的两条构建路线",
+          "analysis": "上排把多类输入经近似量子加载器连到量子线路，下排虚线框拆出两类方法。左边由张量网络得到门序列，右边用两条回弧区分不同更新方式。",
+          "draw": "用小图标集合表示待加载数据，中央蓝框经粗箭头输出多线量子电路。向下分出两个虚线分区，分别画张量链到门块的映射和电路与目标曲面间的反馈。",
+          "revise": "把左下方的参数、架构并集公式分行对齐，给下标留足底边。右框的变分与非变分注释分别靠近对应回弧，保持每个门跨越的线路数。"
+        }
+      }
+    }
+  ]
+}

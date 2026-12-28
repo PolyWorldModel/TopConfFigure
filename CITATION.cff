@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite TopConfFigure when using the library and cite each original paper separately when using its figures."
+title: "TopConfFigure: Scientific Figure Design Pattern Library"
+type: software
+authors:
+  - name: "TopConfFigure contributors"
+version: "0.1.0-rc.5"
+keywords:
+  - scientific visualization
+  - figure design
+  - research communication
+  - prompts

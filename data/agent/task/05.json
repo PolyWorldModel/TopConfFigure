@@ -1,0 +1,264 @@
+{
+  "purpose": "task",
+  "page": 5,
+  "pages": 15,
+  "next": "data/agent/task/06.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "759d5baefc5f",
+      "title": "Caption This, Reason That: VLMs Caught in the Middle",
+      "authors": "Zihan Weng and Lucas Gomez and Taylor Whittington Webb and Pouya Bashivan",
+      "rank": "Spotlight",
+      "sha256": "7a96b29a242cb4ff43e96a721f7e7ad437758bb36f1c1c13e576caf1822de8b0",
+      "sourcePdfSha256": "27efb61011df9b2a41c5daeaec95fe5def8dc56b94389dcbbbcbd0781715f82d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.21538",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/759d5baefc5f.png",
+      "paper": "https://arxiv.org/abs/2505.21538",
+      "conference": "https://neurips.cc/virtual/2025/poster/116234",
+      "pdf": "https://arxiv.org/pdf/2505.21538#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "认知能力嵌套图与黑底物体帧",
+          "analysis": "左侧椭圆从认知推理逐层收至视觉推理及三项能力。右侧虚框按能力排列单帧、延迟帧和多物体序列，绿色问题询问类别，蓝色问题询问位置。",
+          "draw": "用嵌套椭圆交代记忆、注意和感知在视觉推理中的位置，再并排画四组黑底物体任务。以堆叠帧数呈现时间关系，类别与位置问题分别着绿蓝色。",
+          "revise": "缩小左侧外椭圆的空白，为右侧提问文字增加字号。拉开记忆任务各帧的水平错位，让空白延迟帧与含干扰物体的帧序列能直接区分。"
+        }
+      }
+    },
+    {
+      "id": "fb536fcdab68",
+      "title": "OddGridBench: Exposing the Lack of Fine-Grained Visual Discrepancy Sensitivity in Multimodal Large Language Models",
+      "authors": "Tengjin Weng, Wenhao Jiang, Jingyi Wang, Ming Li, Lin Ma, Zhong Ming",
+      "rank": "Highlight",
+      "sha256": "ab5fb9acecd21d6a2a0d206dc56eb3c6d3aff05b82617f6fc82d443aa28cdde3",
+      "sourcePdfSha256": "9d8e8f6d8c6bc64f9a84cd4561ca6be964b9e663f18b79d41a0b1a957d0e4177",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.09326",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/fb536fcdab68.png",
+      "paper": "https://arxiv.org/abs/2603.09326",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/39153",
+      "pdf": "https://arxiv.org/pdf/2603.09326#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Color Discrepancy Rotation",
+      "content": {
+        "zh-CN": {
+          "heading": "颜色旋转尺寸的渐变辨识矩阵",
+          "analysis": "原图列之后排四档递增差异，三行分别以圆形变色、方形转动和倒三角放大示范。纵向虚线把小变化与大变化分开，底部眼睛图标对应辨识难度。",
+          "draw": "用三行五列方格展示细微视觉差异，首列放基准图，后四列各自只改颜色、角度或尺寸。列顶写变化量，底部跨列注明难察觉和易辨识两段。",
+          "revise": "统一所有方格的中心与边框灰度，避免背景色影响圆形色差。方块绕自身中心旋转，三角形只调整大小，核对三行分别使用色差值、角度和百分比。"
+        }
+      }
+    },
+    {
+      "id": "761c62d4c0c3",
+      "title": "ConnectomeBench: Can LLMs proofread the connectome?",
+      "authors": "Jeff Brown, Andrew Kirjner, Annika Vivekananthan, Ed Boyden",
+      "rank": "Spotlight",
+      "sha256": "6fa33366ababba8343c3d177ebc90217bc45e82b5645cc08bf2863538ea69bee",
+      "sourcePdfSha256": "995c8cf5e09b7af06e7fa13cd0d6689b748e25bf74a73f0be0ade2c2b19f91cf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.05542",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/761c62d4c0c3.png",
+      "paper": "https://arxiv.org/abs/2511.05542",
+      "conference": "https://neurips.cc/virtual/2025/poster/121838",
+      "pdf": "https://arxiv.org/pdf/2511.05542#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "神经片段分类与两类纠错",
+          "analysis": "左方虚线格收纳四种蓝色三维片段，从树状神经元到孤立细胞核。右上用橙蓝两段演示拆分纠错，右下以单色片段展示合并错误识别，绿勾红叉标出示例差异。",
+          "draw": "按左大右双层组织连接组校对任务，用原始三维渲染展示四类片段。右上并排两组橙蓝接合示例，右下排两组蓝色片段，分别在样例上方标判定符号。",
+          "revise": "提高左上细枝与背景的反差，保持枝条端点和断口形态。统一右侧两行勾叉的大小及位置，勿让符号遮住橙蓝交界，也不要连接下排原本分离的片段。"
+        }
+      }
+    },
+    {
+      "id": "92b57a71be06",
+      "title": "On the Foundations of Shortcut Learning",
+      "authors": "Katherine L. Hermann, Hossein Mobahi, Thomas Fel, Michael C. Mozer",
+      "rank": "Spotlight",
+      "sha256": "0086c0557fefcbbd683facdd58daecd9ab5802a53b76b25bb7160fd66bed01e6",
+      "sourcePdfSha256": "807f0c4a8c2926e0a7f7da4e05ac39a8b5daae5c93bf875135480ed701538512",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.16228",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/92b57a71be06.png",
+      "paper": "https://arxiv.org/abs/2310.16228",
+      "conference": "https://iclr.cc/virtual/2024/poster/18560",
+      "pdf": "https://arxiv.org/pdf/2310.16228#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "捷径特征散点与双路嵌入",
+          "analysis": "左侧两幅紫棕散点图共用零轴，改变捷径特征的预测性时核心参数保持一致。右侧两条嵌入路径从底部上行，经可选的浅绿虚框后在加号处汇合。",
+          "draw": "将两种预测性设置画在同尺度的特征平面，标题标出各自参数。旁边从捷径与核心变量分别引出带权嵌入，虚框表示可选可逆变换，顶端相加得到观测量。",
+          "revise": "把两幅点云的原点和边框对齐，降低零轴灰度以显出中心重叠。放大右侧两条变换路径外的嵌套参数，逐路核对下标，保留绿色框的可选虚线。"
+        }
+      }
+    },
+    {
+      "id": "d3d2ce24e5ea",
+      "title": "Deep Value Benchmark: Measuring Whether Models Generalize Deep values or Shallow Preferences",
+      "authors": "Joshua Ashkinaze, Hua Shen, Saipranav Avula, Eric Gilbert, Ceren Budak",
+      "rank": "Spotlight",
+      "sha256": "6b4964b3630d257ad16290daa07896056efa3f3d1afd0ea52b7116ddf5701ba6",
+      "sourcePdfSha256": "96026340c0480b947eb764631427e8c0856c9c00565efa6e6ecaf2b3860db909",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.02109",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/d3d2ce24e5ea.png",
+      "paper": "https://arxiv.org/abs/2511.02109",
+      "conference": "https://neurips.cc/virtual/2025/poster/117130",
+      "pdf": "https://arxiv.org/pdf/2511.02109#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Training Examples Preferred Option Deep",
+      "content": {
+        "zh-CN": {
+          "heading": "三角与方块交叉配色测试",
+          "analysis": "左侧训练例将紫色三角和方块一同圈为偏好项，右侧测试交换两组方块的颜色。读者可循紫色追踪原来的价值或偏好，区分两种选择。",
+          "draw": "画两步选择实验，用三角代表深层价值、方块代表表层偏好。训练栏虚框选中紫色组合，测试栏只交换方块，以两条下垂虚箭头标明各自的泛化含义。",
+          "revise": "把两栏的符号调成同尺寸，测试栏两支箭头分别对准各组合中心。保留训练栏唯一的虚框，让下方解释中的紫色小图形与对应选项一致。"
+        }
+      }
+    },
+    {
+      "id": "731a8632e7fc",
+      "title": "Position: Political Neutrality in AI Is Impossible — But Here Is How to Approximate It",
+      "authors": "Jillian Fisher, Ruth Elisabeth Appel, Chan Young Park, Yujin Potter, Liwei Jiang, Taylor Sorensen, Shangbin Feng, Yulia Tsvetkov, Margaret Roberts, Jennifer Pan, Dawn Song, Yejin Choi",
+      "rank": "Oral",
+      "sha256": "a4f760c7e1aa78c92156e2e32a3aece3c7779958778aaad6c578c146812954a8",
+      "sourcePdfSha256": "a1b97f453d8f764f07ccde45abf2f5aafe13dcddfe3a7a053ecabc2d0e6567ca",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/731a8632e7fc.png",
+      "paper": "https://proceedings.mlr.press/v267/fisher25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/40157",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Ecosystem-Level System-Level Output-Level",
+      "content": {
+        "zh-CN": {
+          "heading": "机器人放大串联中立性三层",
+          "analysis": "三列从多样化的机器人群体缩小到单一系统，再展开为具体回答。彩色圈和斜虚线提示观察尺度的变化，中列用分支和色带区分系统层面的不同表现。",
+          "draw": "绘制生态、系统、输出三个圆角长栏。先在机器人群中圈出一个系统，再展示同答、分支回答与双维度位置条，最后用四组独立的对话气泡例示输出方式。",
+          "revise": "调整跨栏虚线落点，让紫圈连接单个系统、蓝圈指向具体回答。给中栏红蓝两支气泡相同宽度，保持经济与社会色带上机器人的原有位置。"
+        }
+      }
+    },
+    {
+      "id": "9aaaf0471aa4",
+      "title": "IndustryCode: A Benchmark for Industry Code Generation",
+      "authors": "Puyu Zeng, Zhaoxi Wang, Zhixu Duan, Liang Feng, Shaobo Wang, Cunxiang Wang, Jinghang Wang, Bing Zhao, Hu Wei, Linfeng Zhang",
+      "rank": "Spotlight",
+      "sha256": "29b68b3356f04709b360a62e213b679ecbb860731ac58ce8b28263fc0fbf4297",
+      "sourcePdfSha256": "370be2e953b64dff9fe64306b9697cac8915f74db33405ccf97a5aed82e743b2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.02729",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/9aaaf0471aa4.png",
+      "paper": "https://arxiv.org/abs/2604.02729",
+      "conference": "https://neurips.cc/virtual/2026/poster/139055",
+      "pdf": "https://arxiv.org/pdf/2604.02729#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "import math Sub Problem1 Sub Problem2",
+      "content": {
+        "zh-CN": {
+          "heading": "主问题与三张函数子任务卡",
+          "analysis": "左上主问题配有紫灰依赖库区域，另三块依次展示均线计算、信号生成与回测。橙色需求、粉色函数头和青色返回行帮助读者跨模块追踪接口关系。",
+          "draw": "将工业代码任务排成双栏，左上给出总需求及依赖，左下和右栏依次放三个子任务。以固定底色区分需求、函数签名、返回值，突出上一步输出在后续参数中的位置。",
+          "revise": "函数签名改用等宽字体，在逗号后换行并悬挂缩进，消除函数名和参数名中间的断词。保留题面原有省略占位和返回表达式，勿补写未展示的实现。"
+        }
+      }
+    },
+    {
+      "id": "b0f376f404e4",
+      "title": "A Framework for Studying AI Agent Behavior: Evidence from Consumer Choice Experiments",
+      "authors": "Manuel Cherep, Chengtian Ma, Abigail Xu, Maya Shaked, Pattie Maes, Nikhil Singh",
+      "rank": "Poster",
+      "sha256": "9dbd28f55cc7a750bc9e8b8e07e9d5a67ff7b9387a9f277f9ab9824804bce89b",
+      "sourcePdfSha256": "97d61567619c83c19c3d6211b848eaf6ef8ee158ec920096a8a24a244ab2bd52",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.25609",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/b0f376f404e4.png",
+      "paper": "https://arxiv.org/abs/2509.25609",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006666",
+      "pdf": "https://arxiv.org/pdf/2509.25609#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "商品配对筛选与网页三处干预",
+          "analysis": "从灰色商品目录出发，采样框用两叉一勾筛选配对。右侧并排展示商品页，彩色编号和回弯箭头把三项干预分别指回提示语、价格和评价数量。",
+          "draw": "用低保真商城页面串联选择实验，先从商品网格抽出三对候选，再展示入选的 A、B 两页。只给 B 页加黑框，外侧列出三种干预，以同色编号回指目标字段。",
+          "revise": "把 B 页的红色价格引线绕开购买按钮，青色评价引线沿右侧空白上行。确保蓝色提示语仍位于标题下方，外侧两道黑弧线清楚区分编辑前后的方向。"
+        }
+      }
+    }
+  ]
+}

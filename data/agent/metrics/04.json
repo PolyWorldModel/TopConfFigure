@@ -1,0 +1,264 @@
+{
+  "purpose": "metrics",
+  "page": 4,
+  "pages": 15,
+  "next": "data/agent/metrics/05.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "ec95a3fa4c45",
+      "title": "Hybrid$^2$ Neural ODE Causal Modeling and an Application to Glycemic Response",
+      "authors": "Bob Junyi Zou, Matthew E Levine, Dessi P. Zaharieva, Ramesh Johari, Emily Fox",
+      "rank": "Oral",
+      "sha256": "39f19c58ba09675ffebd37a0e6aa67935f6ffebe440873539fe6e65ce8521bba",
+      "sourcePdfSha256": "4500cbe359bfda48b8124ac0b2267d3a52bd03b5dbc785ebcd9693cdc0248ffb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/ec95a3fa4c45.png",
+      "paper": "https://proceedings.mlr.press/v235/zou24b.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34506",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "预测误差与因果误判率双色柱图",
+          "analysis": "蓝柱呈现预测均方根误差及标准误，橙柱展现因果误判率的中位数及分位范围。两栏模型顺序一致，右图另有横向虚线供参照。",
+          "draw": "按同一模型顺序并排排布蓝、橙两幅柱图，蓝柱叠标准误，橙柱以中位数定高度、两端标十分位与九十分位，右侧单独保留水平参考线。",
+          "revise": "加大两图纵轴刻度，给倾斜的长模型名留足底边。右图误差棒接近上界处多留空隙，保持分位区间的不对称性，勿按左图标准误重绘。"
+        }
+      }
+    },
+    {
+      "id": "ab447d4fe661",
+      "title": "Reasoning with Sampling: Your Base Model is Smarter Than You Think",
+      "authors": "Aayush Karan, Yilun Du",
+      "rank": "Oral",
+      "sha256": "a2853f631847f6aab1ceed001d1b0d6cbaface31bb1613db9289b725d104ed61",
+      "sourcePdfSha256": "8f029968f20292b320dda95d253911a187e34a18d33aa6cdc65883b9cc1a47d4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.14901",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/ab447d4fe661.png",
+      "paper": "https://arxiv.org/abs/2510.14901",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009093",
+      "pdf": "https://arxiv.org/pdf/2510.14901#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "MATH500 HumanEval GPQA",
+      "content": {
+        "zh-CN": {
+          "heading": "三档蓝柱分列推理与通用评测",
+          "analysis": "宽面板横排三组推理准确率，窄面板单列通用任务得分。浅至深蓝对应基础模型、强化学习和免训练采样，深蓝柱顶数值统一加粗。",
+          "draw": "以宽窄双栏容纳三项推理任务和一项通用任务，分别设置百分比与得分纵轴。每组按方法固定三档蓝色，柱顶精度随指标改变，底部共用图例。",
+          "revise": "缩小右栏单组柱宽，使其与左栏柱形比例接近。两栏分别注明纵轴起点，错开接近水平网格的数字，保留加粗对应方法身份的排版规则。"
+        }
+      }
+    },
+    {
+      "id": "4af91dae1705",
+      "title": "Is Your LLM Overcharging You? Tokenization, Transparency, and Incentives",
+      "authors": "Ander Artola Velasco, Stratis Tsirtsis, Nastaran Okati, Manuel Gomez Rodriguez",
+      "rank": "Oral",
+      "sha256": "2ac499381b85039dfe86149a142cbdd3755306df98c72eeaae2077978d8b0a76",
+      "sourcePdfSha256": "e973e84f00eab30b9ab6d5f38a853282dfce0a5bd55b77090b46906de2d360e1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/4af91dae1705.png",
+      "paper": "https://proceedings.mlr.press/v306/velasco26a.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71102",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Gemma-3-1B-It Llama-3.2-1B-Instruct Ministral-8B-Instruct-2410",
+      "content": {
+        "zh-CN": {
+          "heading": "分词多计比例与可行序列曲线",
+          "analysis": "顶部共用青绿、灰蓝和橙色模型图例。左图用长迭代区间展现多计比例的累积变化，右图将较短区间的可行序列占比画成带圆点和色带的下降曲线。",
+          "draw": "将两项分词评估并排，横轴都写迭代次数但分别配置量程。左侧用细实线区分趋于平缓的三条轨迹，右侧标出每次采样并在折线后铺同色区间带。",
+          "revise": "增大左图高迭代端三条线的颜色反差，用不同点形区分右图贴近零的尾部。保留两边独立的百分比刻度，避免把左侧超过百分之百的部分截平。"
+        }
+      }
+    },
+    {
+      "id": "f3e1a44a9c3e",
+      "title": "ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data",
+      "authors": "Zhaoyang Liu, Jingjing Xie, Zichen Ding, Zehao Li, Bowen Yang, Zhenyu Wu, Xuehui Wang, Qiushi Sun, Shi Liu, Weiyun Wang, Shenglong Ye, Qingyun Li, Xuan Dong, Yue Yu, Chenyu Lu, YunXiang Mo, Yao Yan, Zeyue Tian, Xiao Zhang, Yuan Huang, Yiqian Liu, Weijie Su, Gen Luo, Xiangyu Yue, Biqing Qi, Kai Chen, Bowen Zhou, Yu Qiao, Qifeng Chen, Wenhai Wang",
+      "rank": "Oral",
+      "sha256": "c9cd5c362a31e29bc6496590cd87ea6cfdeafb81cf3266f7e88a5962c232465e",
+      "sourcePdfSha256": "459c687f7579ee4a7a9772277dea7b1be38bb8dccd50ffb10533d49e0711b9f9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.15221",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/f3e1a44a9c3e.png",
+      "paper": "https://arxiv.org/abs/2509.15221",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006583",
+      "pdf": "https://arxiv.org/pdf/2509.15221#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "GUI Understanding GUI Grounding MMBench-GUI L1-Hard",
+      "content": {
+        "zh-CN": {
+          "heading": "界面智能体排名与数据增益双排柱图",
+          "analysis": "上排四项基准分别按得分排列彩柱，用徽标辨认模型。下排八组蓝灰双柱比较两种数据条件，绿色括号给出差值，底部大括号再按任务类型分组。",
+          "draw": "用四宽八窄的上下两排展示界面智能体评测。上排同一模型跨图复用色块与符号，下排固定蓝柱在左、灰柱在右，在蓝柱顶写分数及绿色增益，分别配图例。",
+          "revise": "缩小右上图最矮柱的徽标，使其不跨越基线。下排长基准名分行，检查三个分组括号分别覆盖一、三、四幅小图，保留每格独立纵轴起点。"
+        }
+      }
+    },
+    {
+      "id": "7da71021661f",
+      "title": "GLID: Pre-training a Generalist Encoder-Decoder Vision Model",
+      "authors": "Jihao Liu and Jinliang Zheng and Yu Liu and Hongsheng Li",
+      "rank": "Poster",
+      "sha256": "6d6d9f83024d8d7eab32ce9cc14712d7fd30052f2c7dab856f14b0f004e70d02",
+      "sourcePdfSha256": "938eb80537024f4d57bc67fb051bff73b48fb5614f4257071f83130237165f16",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.07603",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/7da71021661f.png",
+      "paper": "https://arxiv.org/abs/2404.07603",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31815",
+      "pdf": "https://arxiv.org/pdf/2404.07603#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "MAE Backbone-only GLID Object",
+      "content": {
+        "zh-CN": {
+          "heading": "六项视觉任务的成对柱图",
+          "analysis": "六组短横基线分别托起斜纹柱和实色柱，每组使用一种任务色。前三类指标用向上箭头，最右深度估计以向下箭头提醒读者误差越低越好。",
+          "draw": "为六种视觉任务分别排一对预训练方法柱，任务内同色，用斜纹和实填区分模型，柱顶标原值。在各自任务名下写指标与优劣箭头，给深度误差保留三位小数。",
+          "revise": "让底部图例的实心样块与柱身填充方式一致，统一两行任务名基线。保持各组局部尺度，特别核对末组误差箭头向下，别为整齐而交换两柱顺序。"
+        }
+      }
+    },
+    {
+      "id": "c8d7bb123206",
+      "title": "Improving Generalization via Meta-Learning on Hard Samples",
+      "authors": "Nishant Jain, Arun S. Suggala and Pradeep Shenoy",
+      "rank": "Poster",
+      "sha256": "6b6420d2cb95d9debf8ce12c793116263e363d55fc4f715154b5242a17e472a2",
+      "sourcePdfSha256": "2cf14f780ea9243f35c4545553af33c4a72514dee99e1da9962e6456ff5cd927",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.12236",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/c8d7bb123206.png",
+      "paper": "https://arxiv.org/abs/2403.12236",
+      "conference": "https://cvpr.thecvf.com/virtual/2024/poster/31273",
+      "pdf": "https://arxiv.org/pdf/2403.12236#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "七组数据上的正负准确率增益",
+          "analysis": "左右两图按相同顺序排列七个数据集，黑色竖虚线隔开各组。左图对比验证集选择，右图扩展到多种重加权方法，蓝底白点柱贯穿两图，增益可跨越零线。",
+          "draw": "把相对经验风险最小化基线的准确率变化画成两幅分组柱图，左列四种变体，右列七种方法。按数据集分段，正负柱从零线向两侧生长，两图共享主方法的色纹。",
+          "revise": "减淡竖向分隔虚线并加深各自零线，把两套图例移出柱群。保持同一数据集的蓝柱数值相符，勿因两面板负值范围不同而对齐柱底或截去负增益。"
+        }
+      }
+    },
+    {
+      "id": "87bea45a3a79",
+      "title": "The Geometry of Robustness: Optimizing Loss Landscape Curvature and Feature Manifold Alignment for Robust Finetuning of Vision-Language Models",
+      "authors": "Shivang Chopra, Shaunak Halbe, Chengyue Huang, Brisa Maneechotesuwan, Zsolt Kira",
+      "rank": "Highlight",
+      "sha256": "835e6e95b90a7721df9f9e975c17cae3fc1da524ae91c0515d9fea30916dbf7a",
+      "sourcePdfSha256": "fa233a6bbe10b0eff4fab9d4ab8277557e62b2d0c6b70f80f8e33fd12a17b1f3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.27139",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/87bea45a3a79.png",
+      "paper": "https://arxiv.org/abs/2603.27139",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/36307",
+      "pdf": "https://arxiv.org/pdf/2603.27139#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Adversarial Three-Way Tradeoff GRACE",
+      "content": {
+        "zh-CN": {
+          "heading": "损失谷与三类鲁棒性三角图",
+          "analysis": "左半幅把尖窄和宽平的损失谷放到同一曲面，下接两个球形特征分布示例。右半幅以三角雷达图并列分布内、分布外和对抗表现，颜色与点形区分方法。",
+          "draw": "在左栏网格曲面上标记两类极小值与优化路径，下方并置散开和紧聚的特征点球。右栏以三项鲁棒性为顶点叠画四种方法的半透明三角形，顶部给出点形图例。",
+          "revise": "把三角图顶端与右下角相近的分数分列引出，左下角留出数字与中线的距离。左栏用浅底托住球面注释，保持原箭头归属和各方法在三轴上的数值。"
+        }
+      }
+    },
+    {
+      "id": "c9db0bbcdb95",
+      "title": "Position: The AI Conference Peer Review Crisis Demands Author Feedback and Reviewer Rewards",
+      "authors": "Jaeho Kim, Yunseok Lee, Seulki Lee",
+      "rank": "Oral",
+      "sha256": "874e3ce80119e4c12e6f300a2e82da57b397baed119c9dbc9957cbdb64b705d0",
+      "sourcePdfSha256": "517064cf99897b87b58a463e4294449ec83c377c2391815de3dcb4ebbf6cd9d3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/c9db0bbcdb95.png",
+      "paper": "https://proceedings.mlr.press/v267/kim25am.html",
+      "conference": "https://icml.cc/virtual/2025/oral/40109",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "NeurIPS CVPR AAAI",
+      "content": {
+        "zh-CN": {
+          "heading": "会议投稿折线与万篇门槛",
+          "analysis": "五色带圆点折线按年度描绘各会议投稿量，红色水平虚线强调一万篇门槛。右侧图例固定会议配色，粉线比其他系列提前一年结束，体现各自的数据覆盖范围。",
+          "draw": "用年度为横轴、投稿数量为纵轴画五场会议的带点折线，在一万处叠红色虚线，与其他灰色参考线拉开层次。按各会议最后有数据的年份收笔，图例放右侧。",
+          "revise": "将红色门槛线置于圆点下层，在侧边补上门槛标签。末年橙绿点靠近，可加不同形状或空心边缘，保持坐标不动，也不延长提前结束的粉色系列。"
+        }
+      }
+    }
+  ]
+}

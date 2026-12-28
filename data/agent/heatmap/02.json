@@ -1,0 +1,264 @@
+{
+  "purpose": "heatmap",
+  "page": 2,
+  "pages": 6,
+  "next": "data/agent/heatmap/03.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "2e99b423214a",
+      "title": "Mechanisms of Object Localization in Vision–Language Models",
+      "authors": "Timothy Schaumlöffel, Martina G. Vilas, Gemma Roig",
+      "rank": "Highlight",
+      "sha256": "83f2a4c747e74008434eaf753f2e56317cc9055a1437345a23f282eb68fa8044",
+      "sourcePdfSha256": "dea4f854cd87fd00c13558ac927e0dae45373c00aaa2253837a115ca5729c45d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.19792",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/2e99b423214a.png",
+      "paper": "https://arxiv.org/abs/2605.19792",
+      "conference": "https://cvpr.thecvf.com/virtual/2026/poster/40045",
+      "pdf": "https://arxiv.org/pdf/2605.19792#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Scaled Ground Truth",
+      "content": {
+        "zh-CN": {
+          "heading": "目标外扩与真值缩放的对角热图",
+          "analysis": "两个模型各占一张三阶方阵，行表示目标外扩，列表示真值框缩放。共享紫黄渐变编码准确率，各格写均值及标准差，红框与粗字突出同级匹配的对角线。",
+          "draw": "横向并置两张三乘三热图，行列都依次标零、加一、加二。以同一百分比色条映射均值，格内排均值和标准差，只在行列等级相等的三个位置描红框并加粗。",
+          "revise": "将模型标题上移，避免贴住第一行红框。按背景明度设置深浅字色，保留黄色高亮格的深字。核查两图共用色域，红框仍标匹配等级，即使相邻格数值接近也不移动。"
+        }
+      }
+    },
+    {
+      "id": "79e872f9ac4b",
+      "title": "Retrieval Head Mechanistically Explains Long-Context Factuality",
+      "authors": "Wenhao Wu, Yizhong Wang, Guangxuan Xiao, Hao Peng and Yao Fu",
+      "rank": "Oral",
+      "sha256": "e60b5cea9b0a415f874060a3a368e8fcaf95455711a6ec1116974725e03411c7",
+      "sourcePdfSha256": "4b8e8c3a76339fc608d0a73c24216bcebf51094be7d45111b5498efd028d46fd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.15574",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/79e872f9ac4b.png",
+      "paper": "https://arxiv.org/abs/2404.15574",
+      "conference": "https://iclr.cc/virtual/2025/poster/30373",
+      "pdf": "https://arxiv.org/pdf/2404.15574#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "屏蔽检索头与随机头的成对热图",
+          "analysis": "两幅热图共用横向上下文长度和纵向相对位置。左图屏蔽检索头后出现多片暖色区域，右图随机屏蔽时多为青绿，标题分别给出总体准确率。",
+          "draw": "按相同长度与位置网格并排画两幅热图，分别屏蔽等量的高排名检索头与随机头。两面板共用颜色映射，标题写干预对象与准确率，纵轴仅左侧标数。",
+          "revise": "在不遮挡最右列的空白处补共用色标，刻度须来自原始映射。对齐两图的网格边线，保留纵向位置自上而下递增的顺序，勿平滑零散暖色格。"
+        }
+      }
+    },
+    {
+      "id": "ef0927a69a66",
+      "title": "Procedural Fairness Through Decoupling Objectionable Data Generating Components",
+      "authors": "Zeyu Tang, Jialu Wang, Yang Liu, Peter Spirtes, Kun Zhang",
+      "rank": "Spotlight",
+      "sha256": "44ece4967462f1bce008e18b7951b02a36ac489b15c0e61ba16efc21e3378ff2",
+      "sourcePdfSha256": "edb575bea2cd12d5f86d6cdaa7079928b480f96c454a66a79f25302e69cfe351",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2311.14688",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/ef0927a69a66.png",
+      "paper": "https://arxiv.org/abs/2311.14688",
+      "conference": "https://iclr.cc/virtual/2024/poster/18279",
+      "pdf": "https://arxiv.org/pdf/2311.14688#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "因果路径与三组约束矩阵",
+          "analysis": "左端五节点因果图用红黑箭头区分路径，右侧三组矩阵沿用节点字母。下三角用红蓝填色，上三角列数值，绿虚框和橙实框帮助跨约束追踪单元。",
+          "draw": "把五变量有向图置于左端，按统一变量顺序绘三张上下三角含不同信息的方阵。下三角配以零为中心的发散色标，叠加两种边框，按原分组在底部排约束公式。",
+          "revise": "加宽矩阵间距并将色条贴近所属矩阵，淡色格改用深字。让绿虚框与橙实框在共边处各自内缩，逐项核对上下三角的数值方向与底部约束分组。"
+        }
+      }
+    },
+    {
+      "id": "42c88a53548d",
+      "title": "Proximal Policy Gradient Arborescence for Quality Diversity Reinforcement Learning",
+      "authors": "Sumeet Batra, Bryon Tjanaka, Matthew C. Fontaine, Aleksei Petrenko, Stefanos Nikolaidis, Gaurav Sukhatme",
+      "rank": "Spotlight",
+      "sha256": "7ce6c0630c752e1b4224d601558b8bcd92f0f4ff21677129f09fc4626a389233",
+      "sourcePdfSha256": "4e46f7fa81652f3346627bf2062f4e9010e0cecc7fd6e4a5f22ed29cc8fa01ce",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.13795",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/42c88a53548d.png",
+      "paper": "https://arxiv.org/abs/2305.13795",
+      "conference": "https://iclr.cc/virtual/2024/poster/18581",
+      "pdf": "https://arxiv.org/pdf/2305.13795#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Archive Jumping Walking",
+      "content": {
+        "zh-CN": {
+          "heading": "双足触地热图与四类步态",
+          "analysis": "中央档案以左右脚触地时间比例为两个坐标，明暗色块表示移动速度。四周分列行走、跳跃等姿势截图，绿色引线将动作及其数值对定位到对应网格。",
+          "draw": "让双足触地比例构成二维行为档案，用深紫到亮黄映射移动速度，未覆盖格留白。在两侧各放两张人形体动作快照，附坐标对，并以空心圆和引线定位。",
+          "revise": "将左侧坐标对与纵轴标签错开，给穿过亮区的绿色引线加细浅边。按原始速度映射补充色标并单列空白含义，复核四个空心圆所指的横纵顺序。"
+        }
+      }
+    },
+    {
+      "id": "b16d5874ac52",
+      "title": "Model Fusion through Bayesian Optimization in Language Model Fine-Tuning",
+      "authors": "Chaeyun Jang, Hyungi Lee, Jungtaek Kim, Juho Lee",
+      "rank": "Spotlight",
+      "sha256": "d5aaad4d5abecf1e70db8deb998f5e9375163fbb756f6680921c7537ce94a72d",
+      "sourcePdfSha256": "7e62dbcb2a6fb9548f7df89234235d52eb5028d0a00cd4b774bb4150ff7b28e3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.06710",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/b16d5874ac52.png",
+      "paper": "https://arxiv.org/abs/2411.06710",
+      "conference": "https://neurips.cc/virtual/2024/poster/93827",
+      "pdf": "https://arxiv.org/pdf/2411.06710#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "模型融合权重三角形与等高线",
+          "analysis": "上排为视觉模型，下排为语言模型，左列画损失，右列画任务指标。白色虚线三角形标出三组权重，黄边菱形标示平均权重，右下角额外出现黄色星标。",
+          "draw": "按模型分行、按损失和任务指标分列绘制四幅地形图，以紫到黄的填色等高线表现参数平面。叠加三组权重的虚线三角形和平均权重菱形，仅在语言指标图增加融合星标。",
+          "revise": "将右下角两种融合标记的名称分置左右，用短引线避开菱形和星标。四根色条独立保留原始刻度，同一行内两个三角形顶点对齐，不跨模型复制顶点次序。"
+        }
+      }
+    },
+    {
+      "id": "26f5e097ba9e",
+      "title": "Paloma: Phase-Conditioned Residual Modulation for Time Series Forecasting",
+      "authors": "Jingru Fei, Wei Fan, Kun Yi, Qi Zhang, Zhendong Niu",
+      "rank": "Spotlight",
+      "sha256": "bfa251e63d2aa1d6c16080d9d459e32f1dd61f5fe065c2e555aa89f5c7d8b7fb",
+      "sourcePdfSha256": "bef0789da1c136ea2cc74950c40d87b7b9226c903bc2b5bf5a4171ef15d6120f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.25392",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/26f5e097ba9e.png",
+      "paper": "https://arxiv.org/abs/2610.25392",
+      "conference": "https://neurips.cc/virtual/2026/poster/154087",
+      "pdf": "https://arxiv.org/pdf/2610.25392#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "residual mean time",
+      "content": {
+        "zh-CN": {
+          "heading": "电力序列周期与残差双热条",
+          "analysis": "三列对照两个电力通道和一组合成序列，每列从七条采样曲线下移到学习周期与均值带，再由两条细长热图分别读取各相位的残差均值及标准差。",
+          "draw": "沿一百六十八个相位对齐四层图，彩色采样线上叠黑色均值，下一层比较红色学习周期与均值加减标准差的阴影。底部拆画残差均值和标准差热条，末列以周期加噪作对照。",
+          "revise": "把左侧残差定义和弧形箭头移入独立说明栏，为每条热图的细色标留出刻度宽度。上下各层共享相位位置，绿色双箭头仍对应原选中区间，保留各热条不同的数值范围。"
+        }
+      }
+    },
+    {
+      "id": "c4519d02c80b",
+      "title": "What does the Knowledge Neuron Thesis Have to do with Knowledge?",
+      "authors": "Jingcheng Niu, Andrew Liu, Zining Zhu, Gerald Penn",
+      "rank": "Spotlight",
+      "sha256": "754a503cf13f436216d3d9462d5da1e845f0cc9e60fc0b5f5402b28a912a55c9",
+      "sourcePdfSha256": "ba58586cc3e087dbf8975bebf0e4542a0598c2b3afbb2847e9f5ef31dce6eacd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.02421",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/c4519d02c80b.png",
+      "paper": "https://arxiv.org/abs/2405.02421",
+      "conference": "https://iclr.cc/virtual/2024/poster/19556",
+      "pdf": "https://arxiv.org/pdf/2405.02421#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Erasing the neuron Average Integral of Gradients of Different MLP Activations",
+      "content": {
+        "zh-CN": {
+          "heading": "限定词神经元定位与擦除前后概率",
+          "analysis": "中央四块热图按单复数分列，红圈圈出两组限定词各自共享的激活位置。弧线引向两侧神经元标签，擦除图标外侧的对数柱图用红绿箭头提示不同词的概率变化。",
+          "draw": "把四个英文限定词的积分梯度排成二乘二热图，同列圈出共用的层号和神经元编号。左右各配一个擦除示意和一幅四组概率柱图，分别使用单数与复数名词的填空语境。",
+          "revise": "给两端柱图增加经核实的擦除前后配色说明，把外侧红绿箭头收进坐标框。中央红圈与层号、列号逐格对准，单数和复数例句的词尾差别用下划线保留。"
+        }
+      }
+    },
+    {
+      "id": "74d06b275698",
+      "title": "Neglected Hessian component explains mysteries in sharpness regularization",
+      "authors": "Yann N. Dauphin, Atish Agarwala, Hossein Mobahi",
+      "rank": "Spotlight",
+      "sha256": "599382855541da2c6079e62a54e4c08fffb09772b53ffc497bbadd81927c3961",
+      "sourcePdfSha256": "53d2d8b579b40c3b41e33cf6a41256e98f536f9656566f6386cd798b89f9b49f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2401.10809",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/74d06b275698.png",
+      "paper": "https://arxiv.org/abs/2401.10809",
+      "conference": "https://neurips.cc/virtual/2024/poster/93774",
+      "pdf": "https://arxiv.org/pdf/2401.10809#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "折面损失谷与交叉亮带",
+          "analysis": "左图以蓝色网格曲面显示两参数变化时的损失起伏，右图把参数平面铺成深底热图，交叉亮带凸显非线性建模误差范数的局部变化。",
+          "draw": "并排呈现同一对参数的损失曲面与误差热图，左侧选择能看清折痕的斜视角，右侧以暖色渐变和青色细线描出带状结构，色条单列并标出数量级。",
+          "revise": "弱化左图背景网格，给右图青色线减细描边，让窄亮带的内部颜色露出。核对两图各自的参数轴朝向，保留色条底部零值和上方幂次刻度。"
+        }
+      }
+    }
+  ]
+}

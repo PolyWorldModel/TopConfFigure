@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 14,
+  "pages": 26,
+  "next": "data/agent/pipeline/15.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "058daf48759a",
+      "title": "ROOT: Rethinking Offline Optimization as Distributional Translation via Probabilistic Bridge",
+      "authors": "Manh Cuong Dao, The Hung Tran, Phi Le Nguyen, Thao Nguyen Truong, Trong Nghia Hoang",
+      "rank": "Spotlight",
+      "sha256": "0c67ec3918d58788b1d23501c932f05d7be236ca7cbf4d7a8f3ece996718dab8",
+      "sourcePdfSha256": "72f7dcf5e251aa34ac472577b72025263aa2263c15cac155a3be0fc689d38a77",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.16300",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/058daf48759a.png",
+      "paper": "https://arxiv.org/abs/2509.16300",
+      "conference": "https://neurips.cc/virtual/2025/poster/118155",
+      "pdf": "https://arxiv.org/pdf/2509.16300#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Mean Functions Gaussian",
+      "content": {
+        "zh-CN": {
+          "heading": "高低值样本与概率桥三阶段",
+          "analysis": "灰色虚框将合成、训练、模拟横向分开。紫蓝两组后验均值沿实虚箭头生成高低值样本，橙色桥模型跨接后两区，底部蓝线另从离线库送入筛选结果。",
+          "draw": "按三段画离线优化流程。多组高斯过程先提取均值函数，以实线和虚线分流至高低值样本，汇入合成库后连接概率桥。另从原库沿底边接入模拟端并标出输出。",
+          "revise": "让梯度升降标签沿各自分支平行放置，增大高低值上下标，避免与数据库图标相挤。核查底部筛选线起自离线库，训练双向连线与模拟输出箭头分别保留。"
+        }
+      }
+    },
+    {
+      "id": "26d48c7558fe",
+      "title": "Fishers for Free? Approximating the Fisher Information Matrix by Recycling the Squared Gradient Accumulator",
+      "authors": "Yu Xin Li, Felix Dangel, Derek Tam, Colin Raffel",
+      "rank": "Spotlight",
+      "sha256": "0281b5be9f440aebc321bbcfb8eccb085363aa15203ca89415d5a43e07023987",
+      "sourcePdfSha256": "d25af94f164774a942c0edb1c56b3ce2920e57bf04c3febda046368642a55840",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/26d48c7558fe.png",
+      "paper": "https://proceedings.mlr.press/v267/li25j.html",
+      "conference": "https://icml.cc/virtual/2025/poster/44175",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "diagonal Square square",
+      "content": {
+        "zh-CN": {
+          "heading": "费舍尔近似双路与梯度累积复用",
+          "analysis": "粉色上排与蓝色下排对照先平方或先求和的两条路径，弧线串起经验近似和对角提取。右侧绿色框经尺度还原相连，回收标记突出梯度累积量的复用。",
+          "draw": "按运算顺序画上下两排费舍尔矩阵公式，列间用带标签的弧箭头表示经验化及取对角。把移动平均、梯度平方累积与还原尺度的估计放到右端，蓝色标出均值缩放因子。",
+          "revise": "拉宽联合矩阵的公式框，保持求和号、平方和转置符号的作用范围。将回收图标置于两框间隙，逐式核对蓝色尺度因子及从累积量向上还原的箭头。"
+        }
+      }
+    },
+    {
+      "id": "cc24870ddba6",
+      "title": "Generating Directed Graphs with Dual Attention and Asymmetric Encoding",
+      "authors": "Alba Carballo-Castro, Manuel Madeira, Yiming Qin, Dorina Thanou, Pascal Frossard",
+      "rank": "Poster",
+      "sha256": "254c79c278359a66f9c4cf56e6a2c856756b7f1dd5c23e364773f6ca7a55a649",
+      "sourcePdfSha256": "699ce6d54912d3cf1519512b80d7914aa1c569ad4884ed5cd40d6853a5d1a12e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.16404",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/cc24870ddba6.png",
+      "paper": "https://arxiv.org/abs/2506.16404",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007092",
+      "pdf": "https://arxiv.org/pdf/2506.16404#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Undirected Directed Dual Attention",
+      "content": {
+        "zh-CN": {
+          "heading": "有向图规模曲线与去噪时间轴",
+          "analysis": "左图以蓝紫两线对比节点增加时无向与有向图结构数的对数。右图沿时间轴排列彩色节点快照，灰线串联共享计算，红黄虚线分别表示训练对照和采样转移。",
+          "draw": "先画随节点数变化的两组结构计数曲线，右侧展开从含噪图到原图的时间轴。由中间快照向下接有向位置编码和双注意力模型，预测图用两色虚线分接原图与采样更新。",
+          "revise": "放大中间快照的短边箭头，把反向边错开成平行线。将黄色采样弧线移离转移公式，红色训练双箭头仍只连接预测与原图，节点颜色继续表示类别。"
+        }
+      }
+    },
+    {
+      "id": "4a6ecce7f9b9",
+      "title": "CE-NAS: An End-to-End Carbon-Efficient Neural Architecture Search Framework",
+      "authors": "Yiyang Zhao, Yunzhuo Liu, Bo Jiang, Tian Guo",
+      "rank": "Poster",
+      "sha256": "7bc16d1e9ede064a2d3953d5b221e76d131d5c0c9c2beb8dba7592d54e852281",
+      "sourcePdfSha256": "73db68cd0d3adfde3c333293ec80c6e1ba75be65e9998ce6167b309f1d25f540",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.01414",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/4a6ecce7f9b9.png",
+      "paper": "https://arxiv.org/abs/2406.01414",
+      "conference": "https://neurips.cc/virtual/2024/poster/93227",
+      "pdf": "https://arxiv.org/pdf/2406.01414#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "square",
+      "featured": false,
+      "keywords": "Search Architecture RL state",
+      "content": {
+        "zh-CN": {
+          "heading": "碳强度预测驱动算力分配",
+          "analysis": "顶部时序曲线以红虚线划分历史与未来。中段强化学习智能体接收状态与奖励，将一排芯片分配给下方采样和评估两路，右缘粗箭头把评估结果送回奖励区。",
+          "draw": "从碳强度时间曲线引出预测器，将预测、预算与搜索进度编入状态框，奖励框置于智能体另一侧。用黑白芯片组表示两类算力配额，下接低耗采样和高耗评估，并画出样本更新及奖励回路。",
+          "revise": "把当前时刻文字移到红色分界线一侧，为左右芯片组分隔线留隙。沿右边界布置粗灰奖励回路，避开向外输出的架构箭头，底部黑色样本更新线仍指回搜索空间。"
+        }
+      }
+    },
+    {
+      "id": "add7b90c9559",
+      "title": "Sparse components distinguish visual pathways & their alignment to neural networks",
+      "authors": "Ammar I Marvi, Nancy G Kanwisher, Meenakshi Khosla",
+      "rank": "Spotlight",
+      "sha256": "ca048bfa85e058f2737ff9fc72a855c35309281ca9171247aa61b532cebdaa31",
+      "sourcePdfSha256": "4dc99bb4040be6f18e5857a9d376d3d6c79959050ad1b77e38f685fc2718b269",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.08858",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/add7b90c9559.png",
+      "paper": "https://arxiv.org/abs/2510.08858",
+      "conference": "https://iclr.cc/virtual/2025/poster/30147",
+      "pdf": "https://arxiv.org/pdf/2510.08858#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "稀疏分解与连接矩阵平均",
+          "analysis": "上排把体素与刺激的大矩阵拆成窄高权重矩阵和宽扁响应矩阵，旁配三条成分曲线。下排由两行排序色格过渡到多张黑白连接矩阵，平均后得到灰阶方阵。",
+          "draw": "用灰度方格呈现原矩阵与两个低秩因子的近似乘积，在各边标明体素、成分及刺激维。下排并列两刺激的成分响应排序，用红框圈最高格，再画二值连接矩阵的多次叠放和平均结果。",
+          "revise": "放大下排二值判据的下标与条件文字，将重复次数移离叠放矩阵的右上角。保持两个因子共用的成分维一致，区分黑白单次连接与灰阶平均结果。"
+        }
+      }
+    },
+    {
+      "id": "e9a9b45ce6a1",
+      "title": "AlgoVeri: An Aligned Benchmark for Verified Code Generation on Classical Algorithms",
+      "authors": "Haoyu Zhao, Ziran Yang, Jiawei Li, Mike He, Zenan Li, Chi Jin, Venugopal Veeravalli, Aarti Gupta, Sanjeev Arora",
+      "rank": "Spotlight",
+      "sha256": "9e06e714dbc52d80de19553ae959645a54dd28350e49f9bf9a4a626c87beafcf",
+      "sourcePdfSha256": "371d4b8b62c3d094ad79a2c17d3773b40b3f7e79a36d155bde16f0aab953470c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/e9a9b45ce6a1.png",
+      "paper": "https://proceedings.mlr.press/v306/zhao26bm.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61803",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Dafny Verus Lean",
+      "content": {
+        "zh-CN": {
+          "heading": "三种形式规约汇入双重验证",
+          "analysis": "左侧黄橙绿三叠规约汇成统一算法问题，中央虚框中模型生成实现与证明，编译器返回报错。右侧验证成功的路径再经过语义评判，两个阶段都可通向红叉。",
+          "draw": "将三种形式语言的规约纸叠接到对齐问题框。中间用上下两个节点和相反方向的蓝弧表示生成与编译反馈，编译通过后引到独立语义评判框，右端用勾叉归并判定结果。",
+          "revise": "分开编译器右下角的蓝色通过路径和灰色失败路径，把语义评判下沿文字上移。核对绿色勾仅接收语义评判的通过分支，红叉仍接收两条独立失败线。"
+        }
+      }
+    },
+    {
+      "id": "e8122d685b0d",
+      "title": "SynFlowNet: Design of Diverse and Novel Molecules with Synthesis Constraints",
+      "authors": "Miruna Cretu, Charles Harris, Ilia Igashov, Arne Schneuing, Marwin Segler, Bruno Correia, Julien Roy, Emmanuel Bengio, Pietro Liò",
+      "rank": "Spotlight",
+      "sha256": "4cc799089dd1d0a0eda978baf5d391d7bfabcc908ccac8b6797167767a13dffe",
+      "sourcePdfSha256": "5d05054590be2ba91fe5c5d6c55c8b35850fa9f4816f06114bb2c445057e3655",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.01155",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/e8122d685b0d.png",
+      "paper": "https://arxiv.org/abs/2405.01155",
+      "conference": "https://iclr.cc/virtual/2025/poster/27946",
+      "pdf": "https://arxiv.org/pdf/2405.01155#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Reward Logits Embedding",
+      "content": {
+        "zh-CN": {
+          "heading": "分子反应图与逆向拆分",
+          "analysis": "上方反应图用蓝橙反向箭头连接圆形中间态和矩形终态，右侧策略头沿用双色。下方分开解释指纹采样与逆向路径中不合格的构件。",
+          "draw": "把合成过程画成上宽下双栏。起始三角向右分叉，终态旁放结合奖励；下左对齐有无指纹的采样算子，下右从产物倒推，用绿圈标出可用构件。",
+          "revise": "拉开同一对分子之间的往返箭头，给双反应物动作头的额外分支留宽。把红叉居中压在通往无效拆分的橙色连线上，避开化学键和构件标签。"
+        }
+      }
+    },
+    {
+      "id": "aa34a321434a",
+      "title": "STITCH-OPE: Trajectory Stitching with Guided Diffusion for Off-Policy Evaluation",
+      "authors": "Hossein Goli, Michael Gimelfarb, Nathan Samuel de Lara, Haruki Nishimura, Masha Itkina, Florian Shkurti",
+      "rank": "Spotlight",
+      "sha256": "e78a81ae0c24730a48868e06db0346027cb78a6ed8a80b3d24d270b3a3c688ea",
+      "sourcePdfSha256": "04428440d72b5c2bbd4ae5d4dfa71f19a1e558d5623b773ba510ebc8bc4dff13",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.20781",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/aa34a321434a.png",
+      "paper": "https://arxiv.org/abs/2505.20781",
+      "conference": "https://neurips.cc/virtual/2025/poster/119444",
+      "pdf": "https://arxiv.org/pdf/2505.20781#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Behavior Data Partial Rollouts State + Noise",
+      "content": {
+        "zh-CN": {
+          "heading": "轨迹切片与扩散引导评估",
+          "analysis": "上排从行为轨迹切片走向条件扩散和目标轨迹，下排以两个箭头场的差表示策略引导。橙色长线把奖励预测支路直接带到右下评估式。",
+          "draw": "画出轨迹从连续曲线变成短段的前后小图，将状态和噪声并入扩散框。下方并列策略与行为向量场，以减号相连，再从侧面的奖励预测器接至最终评估。",
+          "revise": "统一上排轨迹小图的网格尺度和起点点径，加深橙色切片与细箭头。让下方两个梯度项分别居中对准向量场，检查减号次序及向上引导箭头。"
+        }
+      }
+    }
+  ]
+}
