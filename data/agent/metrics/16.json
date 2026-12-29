@@ -1,0 +1,264 @@
+{
+  "purpose": "metrics",
+  "page": 16,
+  "pages": 18,
+  "next": "data/agent/metrics/17.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "fb5a0c412174",
+      "title": "LIFBench: Evaluating the Instruction Following Performance and Stability of Large Language Models in Long-Context Scenarios",
+      "authors": "Xiaodong Wu, Minhao Wang, Yichen Liu, Xiaoming Shi, He Yan, Lu Xiangju, Junmin Zhu, Wei Zhang",
+      "rank": "Paper",
+      "sha256": "478fc0975e8bdd34cfc4a365745e7a8ddd8e008d91c32526b4a6377605698682",
+      "sourcePdfSha256": "356f9cce5ef6142704b3dcace4bebb69bd5922252596b783764fef034074b927",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/fb5a0c412174.png",
+      "paper": "https://aclanthology.org/2025.acl-long.803/",
+      "conference": "https://aclanthology.org/2025.acl-long.803/",
+      "pdf": "https://aclanthology.org/2025.acl-long.803.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "多指标对比 从列表指令变体到双维评估",
+      "content": {
+        "zh-CN": {
+          "heading": "从列表指令变体到双维评估",
+          "analysis": "三列圆角框把任务采集、扩展和评估串起来，浅黄底分层展示三类变化，红字标出可替换位置，末列自下而上并置能力与稳定性。",
+          "draw": "先用粗体、常规体和斜体区分情境、上下文与指令，再用细虚线将示例连接至长度、措辞及变量扩展框。把回答放在右下，向上分出两项评估。",
+          "revise": "扩大中列长度示例的行间距，增强顶部浅紫六边形与三角形的对比度。保持序号变量的红字提示，以及评分映射与稳定性各自的上行路径。"
+        }
+      }
+    },
+    {
+      "id": "aa4d019435d8",
+      "title": "Large Language Models for Predictive Analysis: How Far Are They?",
+      "authors": "Qin Chen, Yuanyi Ren, Xiaojun Ma, Yuyang Shi",
+      "rank": "Findings",
+      "sha256": "5f42b3776eea95887b116757aa8c39499f8eafeab6fd45070b5d806284d7deb6",
+      "sourcePdfSha256": "1b403b7b049aafdfe60672e1b06153e33c685aa41b2d951566985a1de6710231",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/aa4d019435d8.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.416/",
+      "conference": "https://aclanthology.org/2025.findings-acl.416/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.416.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "多指标对比 文本与代码分轨评价及对齐检查",
+      "content": {
+        "zh-CN": {
+          "heading": "文本与代码分轨评价及对齐检查",
+          "analysis": "浅灰文本和蓝色代码交替排列，进入中栏后上下分轨，各有绿色对勾和红色叉号。右栏双向箭头单独刻画两者的一致性，避免把单项质量与跨项对齐混为一谈。",
+          "draw": "左侧将用户问题与数据放在同一行，下方逐步交替放置说明和代码。用上下两条水平路径分别连接文本评价与代码评价，在最右列以双向箭头连接两类内容并标注对齐维度。",
+          "revise": "增加中央两条蓝色评价栏的文字对比度，给右栏的覆盖度、准确性和清晰度留出齐整的行距。保留单项评价的正反例、两条水平路径和独立的双向对齐标记。"
+        }
+      }
+    },
+    {
+      "id": "25d10f378e56",
+      "title": "STREAM: Spatio-TempoRal Evaluation and Analysis Metric for Video Generative Models",
+      "authors": "Pum Jun Kim, Seojun Kim, Jaejun Yoo",
+      "rank": "Paper",
+      "sha256": "182dcf42df4ee176775b435c88af410887f0f0666039de1bf5d0a776352efe9f",
+      "sourcePdfSha256": "b31440e45f113b9e80c6c672dd55859bfcc48e680ff85784f4735238d2d50bf6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.09669v3",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/25d10f378e56.png",
+      "paper": "https://arxiv.org/abs/2403.09669v3",
+      "conference": "https://iclr.cc/virtual/2024/poster/19367",
+      "pdf": "https://arxiv.org/pdf/2403.09669v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "多指标对比 视频帧嵌入的空间覆盖与时间频谱评估",
+      "content": {
+        "zh-CN": {
+          "heading": "视频帧嵌入的空间覆盖与时间频谱评估",
+          "analysis": "蓝黄两条轨迹对应真实和生成视频，绿色点单列不一致特征。经频谱图后右上用邻域覆盖展示两种空间统计，右下用拟合线与偏度直方图说明时间统计。",
+          "draw": "沿时间排布两类帧特征并接到对齐的振幅杆图，将空间质量和时间质量分成上下两个出口。上方交换支持集画覆盖关系，下方从幂律拟合引出偏度向量与直方图相关性。",
+          "revise": "增大零频标注和右上分式字号，移开压住拟合曲线的偏度箭头。保留两种空间指标各自的计数分母、非零频率拟合区间和时间指标按维度平均的公式。"
+        }
+      }
+    },
+    {
+      "id": "7dff1a862857",
+      "title": "SaMer: A Scenario-aware Multi-dimensional Evaluator for Large Language Models",
+      "authors": "Kehua Feng, Keyan Ding, Jing Yu, Yiwen Qu, Zhiwen Chen, chengfei lv, Gang Yu, Qiang Zhang, Huajun Chen",
+      "rank": "Paper",
+      "sha256": "b8c39ce8fef8bde8a835161cfb74476c5916e5d99dde1381d86b9a95f6df6b59",
+      "sourcePdfSha256": "e4cd9e399f03fcd634776b5f0de7761d7087578088232f22f03937ab9e9cd9b7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=aBnVU5DL3I",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/7dff1a862857.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/646ca7b994bc46afe33d680dbe7ed67a-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29184",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/646ca7b994bc46afe33d680dbe7ed67a-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "多指标对比 固定评分与按场景选维加权",
+      "content": {
+        "zh-CN": {
+          "heading": "固定评分与按场景选维加权",
+          "analysis": "左右两栏重复橙蓝两组问答，灰蓝色块列出评价维度。左边每项均有双分数，右边曲线只连到选中的维度，末端两列权重解释各场景如何形成总分。",
+          "draw": "用竖虚线隔开固定维度和场景化评价。重复绘制两组不同底色的问答卡，沿用该颜色标记每条选维连线和各项得分，最右按维度对齐两组权重并在底部列出总分。",
+          "revise": "横排显示最右两列权重小数，按问答颜色为列头加识别符。严格区分未给出的评分和数值为零的权重，保持选维连线、各项得分和两栏总分原值。"
+        }
+      }
+    },
+    {
+      "id": "407cba95afc2",
+      "title": "SePer: Measure Retrieval Utility Through The Lens Of Semantic Perplexity Reduction",
+      "authors": "Lu Dai, Yijie Xu, Jinhui Ye, Hao Liu, Hui Xiong",
+      "rank": "Paper",
+      "sha256": "9e3c31eac2d4ec9e70480f6decf585cdf98dc328a7694798c67d2b38d1b103e0",
+      "sourcePdfSha256": "a99c5f80dcdeccd54dc2cb4081cdeaaa4e3d3cd0f98c9dec57c0705391134974",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=ixMBnOhFGd",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/407cba95afc2.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/c44c4afd77d5ee760e7f4bed0c50f878-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28663",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/c44c4afd77d5ee760e7f4bed0c50f878-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "多指标对比 检索效用与答案置信度的三列对照",
+      "content": {
+        "zh-CN": {
+          "heading": "检索效用与答案置信度的三列对照",
+          "analysis": "下方浅蓝文档卡沿检索顺序展开，中间蓝灰双柱表示两种答案的信念，上方以红箭头和虚线基准表现效用，便于追踪答案未变时的增量。",
+          "draw": "将问题与两次检索文档排成三列，每列上方放一对答案概率柱。最上层设置共享时间轴，用不同填充区分两种效用度量，并以箭头显示增量。",
+          "revise": "把三个时间点分别对准文档卡中心及对应双柱，避免未响应标注压近零线。保留两种效用定义、柱高关系、正误标志和文档的先后顺序。"
+        }
+      }
+    },
+    {
+      "id": "d60d76c2423b",
+      "title": "TabStruct: Measuring Structural Fidelity of Tabular Data",
+      "authors": "Xiangjian Jiang, Nikola Simidjievski, Mateja Jamnik",
+      "rank": "Paper",
+      "sha256": "4951a2493fd3a5d682c7c47620cf3e01a93397e48f52c532d1a64a92b0dc4b0d",
+      "sourcePdfSha256": "56cb024094f272ad71b288a22bd8aa55ea3773b905be08db2baae72a673bdb5e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=XOPH34Extq",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/d60d76c2423b.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/447ac93bf22099aa346a45577376492d-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008974",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/447ac93bf22099aa346a45577376492d-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "多指标对比 从双球受力到结构保真度的五区评测",
+      "content": {
+        "zh-CN": {
+          "heading": "从双球受力到结构保真度的五区评测",
+          "analysis": "顶部以蓝橙小球、因果图和条件独立式说明指标来源，中层红标题引出常规分组柱图。底层绿标题对应判定表与汇总柱形，能从总分回查具体哪条关系被违反。",
+          "draw": "用编号串联受力示意、因果结构和条件独立列表，在同一变量跨区出现时沿用青色。下方分两行放常规指标与结构检验，前者按指标组画纹理柱，后者将逐条勾叉矩阵接到汇总柱图。",
+          "revise": "提高柱顶数值和浅色纹理的对比，拉开底栏表格与右侧纵轴标题。保留受力方向、因果边、所有条件集、方法排序和误差棒，区分遵守规律的百分比与右侧评分。"
+        }
+      }
+    },
+    {
+      "id": "ad09564c603f",
+      "title": "AutoMetrics: Approximate Human Judgments with Automatically Generated Evaluators",
+      "authors": "Michael J Ryan, Yanzhe Zhang, Amol Salunkhe, Yi Chu, Di Xu, Diyi Yang",
+      "rank": "Paper",
+      "sha256": "5299148d812d7cee23bd505b49376c647b9c7b82fbe82e66f375cfe41df7491d",
+      "sourcePdfSha256": "33271305a76b4b6125632c91215737b0b61dc7cf7825eea4c000172035f57c04",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=ymJuBifPUy",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/ad09564c603f.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ff73debb82d7581d10363e6ae64e6cba-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006521",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ff73debb82d7581d10363e6ae64e6cba-Paper-Conference.pdf#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "多指标对比 人工反馈样例与指标重要性排行榜",
+      "content": {
+        "zh-CN": {
+          "heading": "人工反馈样例与指标重要性排行榜",
+          "analysis": "绿表头的三列表格用红叉绿勾压缩人工判断，虚线将整表引向五张蓝色标题卡。每卡右上金黄百分数对齐，读者可先比较指标相对重要性，再阅读具体判据。",
+          "draw": "让左表分别容纳对象、生成描述和反馈符号，把最长的文字列留在中央。用上下两根虚线连接整组指标卡，按权重降序叠放，标题条右端固定为百分比列，白底说明区按内容调高。",
+          "revise": "淡化较粗的黑色卡片外框，给第二和第五张卡的多行说明加宽行距。保持人工反馈逐行对应、五项指标原始排序与百分数，并标明其代表回归系数导出的相对重要性。"
+        }
+      }
+    },
+    {
+      "id": "12305370c4a3",
+      "title": "Protein Structure Tokenization: Benchmarking and New Recipe",
+      "authors": "Xinyu Yuan, Zichen Wang, Marcus D. Collins, Huzefa Rangwala",
+      "rank": "Paper",
+      "sha256": "90d010b87e12b5d32aa21502158d5d364400f02082b6d622840abed47455d0d9",
+      "sourcePdfSha256": "59a72fa1a38253ac15817e5381ab271fc7210a11bead0c2b3b4e5a4136d2e1c6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/12305370c4a3.png",
+      "paper": "https://proceedings.mlr.press/v267/yuan25i.html",
+      "conference": "https://proceedings.mlr.press/v267/yuan25i.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "多指标对比 蛋白质结构分词与四维评测",
+      "content": {
+        "zh-CN": {
+          "heading": "蛋白质结构分词与四维评测",
+          "analysis": "左边以橙绿梯形对齐两种编码与解码路径，中央放大分词环节，右边四格分别用探针、双构象、相似度方阵和频数图解释不同评测问题。",
+          "draw": "把两条结构处理路线纵向对齐，用局部放大框展开离散和连续两种表示，另以虚线划出评测区，让每个评测问题都有独立的小示意图。",
+          "revise": "拉宽双构象旁的结构相似度与评分框间距，放大右下角坐标和标记，保留冻结锁、量化分支以及四项评测与各自图形的对应关系。"
+        }
+      }
+    }
+  ]
+}

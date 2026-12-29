@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 7,
+  "pages": 29,
+  "next": "data/agent/method/08.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "ce31aee55b5f",
+      "title": "Efficient Evolutionary Search Over Chemical Space with Large Language Models",
+      "authors": "Haorui Wang, Marta Skreta, Cher Tian Ser, Wenhao Gao, Lingkai Kong, Felix Strieth-Kalthoff, Chenru Duan, Yuchen Zhuang, Yue Yu, Yanqiao Zhu, Yuanqi Du, Alan Aspuru-Guzik, Kirill Neklyudov, Chao Zhang",
+      "rank": "Paper",
+      "sha256": "689f6777036aea3d50969376bf5889bf0d6d959df5bf70bf687bb3ed67a36554",
+      "sourcePdfSha256": "24580a96e32afb6708a858fedbcc941ffd367c33382906503b6b396f22d63987",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=awWiNvQwf3",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/ce31aee55b5f.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/804b5e300c9ed4e3ea3b073f186f4adc-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29136",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/804b5e300c9ed4e3ea3b073f186f4adc-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 候选集合演化的闭环与终止分支",
+      "content": {
+        "zh-CN": {
+          "heading": "候选集合演化的闭环与终止分支",
+          "analysis": "粗灰箭头将粉色选择、橙色候选、蓝色评分和绿色回收节点连成环，左上灰色起点与左下紫色终点彼此分开，便于辨认循环出口。",
+          "draw": "沿顺时针方向布置四个功能色块，给并列方案留出双栏宽度，在环外把初始集合和最终集合上下对齐。用分叉箭头区分回到选择环节和结束两条路线。",
+          "revise": "将橙色双栏内的白色小字换成更高对比度的字色，扩大左下终止标签周围的空隙。保持两种候选路径并列、评分标记与对象对应和分叉箭头朝向。"
+        }
+      }
+    },
+    {
+      "id": "c6d01e46c95f",
+      "title": "In vivo cell-type and brain region classification via multimodal contrastive learning",
+      "authors": "Han Yu, Hanrui Lyu, YiXun Xu, Charlie Windolf, Eric Kenji Lee, Fan Yang, Andrew M Shelton, Olivier Winter, International Brain Laboratory, Eva L Dyer, Chandramouli Chandrasekaran, Nicholas A. Steinmetz, Liam Paninski, Cole Hurwitz",
+      "rank": "Paper",
+      "sha256": "3f8d9a3e22e4ff83fd4b4bb5a8d577f11dee32e7f580629db4eb14befda6f9cb",
+      "sourcePdfSha256": "0a82b704467d65c0937e5039038a08d85c3486f326541d36a221ff99434a4757",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=10JOlFIPjt",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/c6d01e46c95f.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/bfb0920bdcfa44b7411824f43ac8c02a-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/31226",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/bfb0920bdcfa44b7411824f43ac8c02a-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 放电波形与自相关图的双路对齐",
+      "content": {
+        "zh-CN": {
+          "heading": "放电波形与自相关图的双路对齐",
+          "analysis": "上半区以绿、红、蓝三行并排展示各类波形与放电时刻，右端对应三幅紫黄色自相关图。下半区把两种观察形式复用为输入卡片，虚线通往同一嵌入球面，实线另指下游分析。",
+          "draw": "从探针示意和局部放大窗起笔，按类别逐行对齐平均波形、脉冲栅格与自相关热图。下方将波形和热图拆成两条支路，依次画出增强、编码、表示与投影，在球面上用圆点和三角形显示对应关系。",
+          "revise": "为三行栅格预留等宽行距，错开球面下方的对比损失文字与虚线。每幅热图保留各自的色标刻度，波形和放电栅格保留不同时间标尺，下游分析的引线仍从投影前的表示引出。"
+        }
+      }
+    },
+    {
+      "id": "6ea1fd7fbd48",
+      "title": "Learning and aligning single-neuron invariance manifolds in visual cortex",
+      "authors": "Mohammad Bashiri, Luca Baroni, Ján Antolík, Fabian H. Sinz",
+      "rank": "Paper",
+      "sha256": "ed83ed14327ff909e67ffed02e3b3793208c467a6b7988fb8308682c2aac25c6",
+      "sourcePdfSha256": "0b2e44c5662fd8d126cf86f532f80e5bfc2cce4b877c93e3b72d35602fbc0267",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=kbjJ9ZOakb",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/6ea1fd7fbd48.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/39b228b1a83232b14a1c81b0ed5a7a05-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28569",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/39b228b1a83232b14a1c81b0ed5a7a05-Paper-Conference.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "square",
+      "featured": false,
+      "keywords": "方法与过程 神经元模板学习与仿射匹配",
+      "content": {
+        "zh-CN": {
+          "heading": "神经元模板学习与仿射匹配",
+          "analysis": "橙色框内的像素网格与蓝色潜变量环汇入隐式网络，玫红框改用倾斜网格与锁形符号，底部并置两圈刺激图和响应曲线，串起变换与激活的关系。",
+          "draw": "上下对齐两阶段的输入、隐式网络、图像空间及神经元读出，在第二行标出坐标仿射变换和冻结位置，再用对应色描出环状样本与响应线。",
+          "revise": "放大第二行坐标矩阵，拉开底部图例和点线的距离，原样保持共享网络的虚线连接、两种神经元标色及匹配前后三条响应的走势。"
+        }
+      }
+    },
+    {
+      "id": "0ca8c89fb0a2",
+      "title": "MAGNet: Motif-Agnostic Generation of Molecules from Scaffolds",
+      "authors": "Leon Hetzel, Johanna Sommer, Bastian Rieck, Fabian Theis, Stephan Günnemann",
+      "rank": "Paper",
+      "sha256": "c6ce21be911ab1d5a1553297cc177bdaf3eb0fb7a52d3e514653ca2c65efac9b",
+      "sourcePdfSha256": "2097e2bed7b80769ba0b1ae079f2ce796faea266537454dfecc5c4082adce12f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=5FXKgOxmb2",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/0ca8c89fb0a2.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/43d1d3bdd92204c96fa4ac3c578f6a33-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30958",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/43d1d3bdd92204c96fa4ac3c578f6a33-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 从分子片段词表到骨架与特征分离",
+      "content": {
+        "zh-CN": {
+          "heading": "从分子片段词表到骨架与特征分离",
+          "analysis": "左栏用细灰框圈出三组分子中的局部结构，中央用粗黑箭头衔接新旧词表，右栏以红叉和绿钩展示罕见结构的两条处理路径，阅读由实例落到机制。",
+          "draw": "让分子实例占左侧，逐行对齐原结构与生成结构；中央上下放置片段词表和骨架词表，另列特征预测模块，最右以同一少见结构为起点分叉。",
+          "revise": "增大右栏上下标和局部骨架的显示尺寸，减淡中央底色，保留彩色元素、化学键类型、三组实例的对应关系和词表归属判断。"
+        }
+      }
+    },
+    {
+      "id": "a6ff8bf30560",
+      "title": "Not All Heads Matter: A Head-Level KV Cache Compression Method with Integrated Retrieval and Reasoning",
+      "authors": "Yu Fu, Zefan Cai, Abedelkadir Asi, Wayne Xiong, Yue Dong, Wen Xiao",
+      "rank": "Paper",
+      "sha256": "8430d6c393606e9722d2e37fda12dd361af6c077026513ae0a080a5ef5251ff9",
+      "sourcePdfSha256": "200799694546373d1220b0ba59bc577497fcc24e174215f58a58e1fb655ecca4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=FJFVmeXusW",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/a6ff8bf30560.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/f649556471416b35e60ae0de7c1e3619-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30348",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/f649556471416b35e60ae0de7c1e3619-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 从逐词注意力评分到逐头缓存分配",
+      "content": {
+        "zh-CN": {
+          "heading": "从逐词注意力评分到逐头缓存分配",
+          "analysis": "上半幅红蓝细柱与词序对齐，用括号圈出计分区间；下方蓝色层头热图以红框引出局部，压缩前后方块的虚实边界呈现不同预算组成。",
+          "draw": "上栏按原词序排注意力柱，在目标区间上方画求和标记；将评分映射到下栏以层为列、注意力头为行的热图，放大指定列的三个头并对照压缩前后的缓存块。",
+          "revise": "把热图的选列虚框和局部放大引线稍微错开，提高浅粉方块的可见度，保留柱高、求和范围、选中头的位置以及三种预算边框所代表的含义。"
+        }
+      }
+    },
+    {
+      "id": "3c5461797fbc",
+      "title": "OmniCorpus: A Unified Multimodal Corpus of 10 Billion-Level Images Interleaved with Text",
+      "authors": "Qingyun Li, Zhe Chen, Weiyun Wang, Wenhai Wang, Shenglong Ye, Zhenjiang Jin, Guanzhou Chen, Yinan He, Zhangwei Gao, Erfei Cui, Jiashuo Yu, Hao Tian, Jiasheng Zhou, Chao Xu, Bin Wang, Xingjian Wei, Wei Li, Wenjian Zhang, Bo Zhang, Pinlong Cai, Licheng Wen, Xiangchao Yan, Pei Chu, Yi Wang, Min Dou, Changyao Tian, Xizhou Zhu, Lewei Lu, Yushi Chen, Junjun He, Tong Lu, Yali Wang, Limin Wang, Dahua Lin, Yu Qiao, Botian Shi, Conghui He, Jifeng Dai",
+      "rank": "Paper",
+      "sha256": "54a961c361a5cf6b99527dda4b79267b22cdc7cd664adeaabc1b00f747289d19",
+      "sourcePdfSha256": "bc01a118c6d07517d0f4cd1b837f344bbb29210bc69bfa5033c8368ae2b6cc1c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=kwqhn2VuG4",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/3c5461797fbc.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/24015a142377bb08f374714648daafb6-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/32063",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/24015a142377bb08f374714648daafb6-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 流式图文语料的三种组织形式",
+      "content": {
+        "zh-CN": {
+          "heading": "流式图文语料的三种组织形式",
+          "analysis": "左上圆形来源标记和红色规模数字引出左下混排样本，右侧大括号归拢三种格式，彩色方块与黑色文本占位符让同一素材的重排一目了然。",
+          "draw": "把来源符号、图像数与文本词元数放在左上，用向下箭头引到流式样本框，给每幅图固定底色，再向右分列纯文本、图文交错和成对图文三种示例。",
+          "revise": "缩小右侧卡片阴影，统一图像方块的内边距并加宽配对分隔线两侧空白，保留语料规模与单位、占位符编号和各示例内的排列次序。"
+        }
+      }
+    },
+    {
+      "id": "a914e909cb07",
+      "title": "Presto! Distilling Steps and Layers for Accelerating Music Generation",
+      "authors": "Zachary Novack, Ge Zhu, Jonah Casebeer, Julian McAuley, Taylor Berg-Kirkpatrick, Nicholas J. Bryan",
+      "rank": "Paper",
+      "sha256": "50bbefbf899e9e4d031bd6b23cfce0c3377d66ea822d4f22e46b0bec35def624",
+      "sourcePdfSha256": "457db561e2ca9cfff2c853588dee5ba248091035a90ff278003e8d1388cb8944",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Gj5JTAwdoy",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/a914e909cb07.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7f45518991aed25d61a59f7e3735c00d-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30264",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/7f45518991aed25d61a59f7e3735c00d-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 频谱分支串联生成与蒸馏梯度",
+      "content": {
+        "zh-CN": {
+          "heading": "频谱分支串联生成与蒸馏梯度",
+          "analysis": "左侧两幅鲜亮频谱标出真实与生成样本，绿蓝黄虚线把不同加噪路径送到右侧。深蓝和灰色模型框并排对齐，右侧减号清楚交代梯度计算所比较的两路输出。",
+          "draw": "把生成器置于真实和生成频谱之间，沿上中下三条彩色通道摆放中间频谱。在右端分开判别器与两个评分模型，用虚线指代前向扩散、实线指代生成或估计，再沿路径标注步骤号。",
+          "revise": "加深右边浅绿和金色公式，错开步骤号与损失下标，在蓝黄线接入评分模型处留出间距。保持各个噪声分布的训练和推理标记、减法方向及模型冻结状态。"
+        }
+      }
+    },
+    {
+      "id": "dde764e2f6e3",
+      "title": "ProtComposer: Compositional Protein Structure Generation with 3D Ellipsoids",
+      "authors": "Hannes Stark, Bowen Jing, Tomas Geffner, Jason Yim, Tommi Jaakkola, Arash Vahdat, Karsten Kreis",
+      "rank": "Paper",
+      "sha256": "9f00e62b746ae03dca4427ebcbfdf26762b6a92309896bce82448aec4e690772",
+      "sourcePdfSha256": "84a7921d02ad8424c66465ae1aabd66591c032b99964003a40828dc6860f46c7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=0ctvBgKFgc",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/dde764e2f6e3.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/1dccfc3ee01871d05e33457c61037d59-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/31248",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/1dccfc3ee01871d05e33457c61037d59-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 蓝金椭球与带状结构的同色叠映",
+      "content": {
+        "zh-CN": {
+          "heading": "蓝金椭球与带状结构的同色叠映",
+          "analysis": "左栏将蓝金图例嵌入流程上方，中栏用上下配对的半透明椭球和丝带图显示空间对应，右栏独立陈列人工指定布局的两个例子。",
+          "draw": "用两条竖虚线划出宽窄不同的三栏。以蓝、金两色分别标示螺旋和片层，将几何轮廓半透明叠在同色丝带上，按布局来源分组展示实例。",
+          "revise": "减细左侧模块粗黑边框与两条栏间虚线，拉开中央绿色上箭头和椭球边缘的距离，保留蓝金类别映射、上下配对关系和右侧两种视例。"
+        }
+      }
+    }
+  ]
+}

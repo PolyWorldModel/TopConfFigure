@@ -1,7 +1,7 @@
 {
   "purpose": "architecture",
   "page": 8,
-  "pages": 20,
+  "pages": 66,
   "next": "data/agent/architecture/09.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",

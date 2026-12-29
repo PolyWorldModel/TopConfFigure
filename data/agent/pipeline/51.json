@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 51,
+  "pages": 56,
+  "next": "data/agent/pipeline/52.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "a4cd6ae94c2f",
+      "title": "Rethinking RAG in Long Videos: What to Retrieve and How to Use It?",
+      "authors": "Yuho Lee, Jisu Shin, Nicole Hee-Yeon Kim, Jihwan Bang, Juntae Lee, Kyuwoong Hwang, Fatih Porikli, Hwanjun Song",
+      "rank": "Paper",
+      "sha256": "8186602e21dc16afe0e64f3c6bebc70a2fbf58808061afa19e89b68df5c578ae",
+      "sourcePdfSha256": "625fc87566d3911f7b6dc02999afa6a308482a5721bf360d962531909c4de707",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=jl7PfWbfeG",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/a4cd6ae94c2f.png",
+      "paper": "https://openreview.net/forum?id=jl7PfWbfeG",
+      "conference": "https://openreview.net/forum?id=jl7PfWbfeG",
+      "pdf": "https://openreview.net/pdf?id=jl7PfWbfeG#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 四色并行视频检索与片段级重排",
+      "content": {
+        "zh-CN": {
+          "heading": "四色并行视频检索与片段级重排",
+          "analysis": "蓝绿黄粉横条把文本或视觉与片段或关键帧的四种组合贯穿到候选矩阵。红色虚框跨行挑出高分单元，右侧保留各自颜色汇入生成器，展示不同片段可选不同表征。",
+          "draw": "从同一查询分出四条并行检索路径，每路先独立取前列片段，再将配置标签随片段送入候选池。按表征类型分行展示重排结果，用红色虚框圈出入选组合，交错送入生成器。",
+          "revise": "把矩阵右上角的片段编号向单元格内移，避免与红色选框相交。保留四种检索粒度与模态组合、入选的三个片段及其各自配置，勿将示例改成每行固定选一项。"
+        }
+      }
+    },
+    {
+      "id": "f7231296e76a",
+      "title": "ScaleBlind: Point Cloud Completion under Unknown Scale",
+      "authors": "Shenghui Wu, Chen Wang, Yuan Feng, Guangshun Wei, Yuanfeng Zhou, Changjian Li",
+      "rank": "Paper",
+      "sha256": "d80cb81cef450e3f48450a8d1925079291b992a418269c065c595abec35f5045",
+      "sourcePdfSha256": "5cc3fa861a768d3bb2f0fffd11e5a3f33af15f37261716019996f21b280b27e9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=suzWJcwi57",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/f7231296e76a.png",
+      "paper": "https://openreview.net/forum?id=suzWJcwi57",
+      "conference": "https://openreview.net/forum?id=suzWJcwi57",
+      "pdf": "https://openreview.net/pdf?id=suzWJcwi57#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 多视角补全先验与分尺度点云细化",
+      "content": {
+        "zh-CN": {
+          "heading": "多视角补全先验与分尺度点云细化",
+          "analysis": "两组相机弧线和叠放小图在上半部展示投影与差分，用绿色残缺机形对照黑底掩膜。下半部黄框分出三级特征，蓝橙梯形串起由稀到密的粉色飞机点云。",
+          "draw": "把部分点云置于相机弧线中心，用叠片呈现多视角补绘前后图像，再让差分掩膜指向置信场和融合节点。将下方三条尺度支路错开高度，依次把粗轮廓与细化结果连到完整形状。",
+          "revise": "加深上排浅色相机轨道及置信场散点，将右侧融合点云的回接线与下方飞机翼尖错开。保留差分两端的输入、部分点云在各尺度的接入位置，以及粗生成与两次细化的先后。"
+        }
+      }
+    },
+    {
+      "id": "821ff8a6da4f",
+      "title": "LongAudioSpan: Spanning the Duration and Depth of Audio Comprehension",
+      "authors": "Wen Huang, Yunfei Chu, Meng Gao, Haolin He, Jin Xu",
+      "rank": "Paper",
+      "sha256": "d45955147c48c30980f31271cc455888e7805491924754bef73167050d80d770",
+      "sourcePdfSha256": "b6b7d15718699a2171563ebf651b2b9790692e6de429a919fbe7e94090de20f3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=bABvAduSNW",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/821ff8a6da4f.png",
+      "paper": "https://openreview.net/forum?id=bABvAduSNW",
+      "conference": "https://openreview.net/forum?id=bABvAduSNW",
+      "pdf": "https://openreview.net/pdf?id=bABvAduSNW#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 长音频说明与问答生成的双行接力",
+      "content": {
+        "zh-CN": {
+          "heading": "长音频说明与问答生成的双行接力",
+          "analysis": "上排五个蓝色编号模块导出摘要和密集说明，两条异色折线接入下排青绿提问流程。灰蓝反馈虚线与橙色跨步线分别标出回修和跳过评分准则的位置。",
+          "draw": "先画蓝色五步音频说明链，在末端上下分出两种文本。沿行间空隙将两类输出回接六步提问链，在下排上方布置反馈与跳步虚线，人工审核后再分两种题型。",
+          "revise": "增大行间留白，把反馈和跳过评分准则的文字分开放在各自虚线上。保持两类说明的入口、锚点分支跨过的步骤、人工审核位置及四选一与开放题的区别。"
+        }
+      }
+    },
+    {
+      "id": "4342410973c4",
+      "title": "FutureWorld: A Live Reinforcement Learning Environment for Predictive Agents with Real-World Outcome Rewards",
+      "authors": "Zhixin Han, Yanzhi Zhang, Chuyang Wei, Maohang Gao, Xiawei Yue, Kefei Chen, Yu Zhuang, Haoxiang Guan, Jiyan He, Jian Li, Yitong Duan, Yu Shi, Mengting Hu, Shuxin Zheng",
+      "rank": "Paper",
+      "sha256": "9b3929d030e8086f025d019fa92410c3b5c0a5caebedccc968dfc9bb29ac5b22",
+      "sourcePdfSha256": "f32777c11176d56d05641999f9a41e8d361fdffd629c1b7b605f7ce7c07e4be3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=daA3rlGEni",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/4342410973c4.png",
+      "paper": "https://openreview.net/forum?id=daA3rlGEni",
+      "conference": "https://openreview.net/forum?id=daA3rlGEni",
+      "pdf": "https://openreview.net/pdf?id=daA3rlGEni#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 从网络事件到概率问题的七步卡片",
+      "content": {
+        "zh-CN": {
+          "heading": "从网络事件到概率问题的七步卡片",
+          "analysis": "七张等高竖卡用同色编号与边框绑定各自步骤，卡间深灰箭头建立阅读方向。中间的加号组合、过滤漏斗和重采样饼图分别表现配对、剔除与平衡操作。",
+          "draw": "将来源、候选事件、出题、描述配对、过滤、重采样和概率化改写置于七张等高卡片。上缘放步骤号与标题，中部用简化网页和文档图标表现操作，下缘给出该步产物或用途。",
+          "revise": "适度加宽第四和第七张卡，给多行标题和末句增加内边距，淡化编号阴影。保留补充描述的可选性质、过滤与重采样的先后，以及最后转成概率估计问题的要求。"
+        }
+      }
+    },
+    {
+      "id": "4e427b3c02e0",
+      "title": "Learning to Solve, Forgetting to Retain: Correct-Set Turnover in RLVR",
+      "authors": "Chuanyu Qin, Chenxu Yang, Qingyi Si, Naibin Gu, Peng Fu, Zheng Lin",
+      "rank": "Paper",
+      "sha256": "2f688f222f7165b4c606480f63517bbaf644986f869b6a447e431cc03c8f5590",
+      "sourcePdfSha256": "684b3369b1b4005903222f1787c134e3d5acbeed4256a5739ba5125cd972bde2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.03087v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/4e427b3c02e0.png",
+      "paper": "https://arxiv.org/abs/2606.03087v2",
+      "conference": "https://openreview.net/forum?id=XYraMFsPEd",
+      "pdf": "https://arxiv.org/pdf/2606.03087v2#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 新样本与复习队列的双路更新",
+      "content": {
+        "zh-CN": {
+          "heading": "新样本与复习队列的双路更新",
+          "analysis": "蓝色新样本和绿色复习样本在黄色批次框内交错排列，上方灰线回传策略更新，下方绿虚框拆解入队、移除和重新排队，分别交代模型与样本的变化。",
+          "draw": "从训练集和有序复习队列各引一路样本，在中央展示混合批次，再接策略、生成验证及多次解答结果；顶部闭合策略更新，底部分三种情况演示队首与队尾的移动。",
+          "revise": "把队列示例中的首尾标记移至框外，提高回流细线对比度，保留各行勾叉次序、新掌握样本入队、已保持样本移除和退步样本回到队尾的区别。"
+        }
+      }
+    },
+    {
+      "id": "599e39c9c688",
+      "title": "AURA: Always-On Understanding and Real-Time Assistance via Video Streams",
+      "authors": "Xudong Lu, Yang Bo, Jinpeng Chen, Shuhan Li, Xintong Guo, Huankang Guan, Fang Liu, Dunyuan Xu, Peiwen Sun, Heyang Sun, Rui Liu, Hongsheng Li",
+      "rank": "Paper",
+      "sha256": "6fbc755618fc1ae207391b78fc1d714b03e0c0d2ec930b097023aa04259d69f7",
+      "sourcePdfSha256": "a8cb62f087bc91a2d45deb93e695d98e681183bf933bf53599fa7f076b2d3ba9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=T3QNqS7sJH",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/599e39c9c688.png",
+      "paper": "https://openreview.net/forum?id=T3QNqS7sJH",
+      "conference": "https://openreview.net/forum?id=T3QNqS7sJH",
+      "pdf": "https://openreview.net/pdf?id=T3QNqS7sJH#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 两路视频问答合成的折返流程",
+      "content": {
+        "zh-CN": {
+          "heading": "两路视频问答合成的折返流程",
+          "analysis": "蓝色准备区将视频切片送入浅绿双通道，横虚线分开实时与主动问答和多回答合成。两路在右边汇合，下排沿黄、灰、橙三块反向阅读，能连续追到最终训练数据。",
+          "draw": "先画重编码、降帧和切片的折线路径，再从切片处分出普通场景描述与带时间区间的描述。上下分列两种问答生成和验证步骤，于右端合流后向左排润色、流式整理和质检。",
+          "revise": "给多回答通道中的问题核验与答案核验箭头增加横向间距，将底部滑窗截断说明移离边界。保留双分支合流点、问题到答案的改写关系及先截窗再展开再检查的顺序。"
+        }
+      }
+    },
+    {
+      "id": "47188a34d8d0",
+      "title": "Memory Decoder at Scale: A Pretrained, Parametric Long-Term Memory",
+      "authors": "Rubin Wei, Jiaqi Cao, Jiarui Wang, Junming Zhang, Qipeng Guo, Bowen Zhou, Zhouhan Lin",
+      "rank": "Paper",
+      "sha256": "9bb06c2923cfcd8dd71806cc51e502bf54f5d055260f63d191ee86aed93b460f",
+      "sourcePdfSha256": "609c56d90a8d1c56f6a193fa98b1f463fe7414a50b6fae7c89f7ee845548d9a3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=94ymnh9CVL",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/47188a34d8d0.png",
+      "paper": "https://openreview.net/forum?id=94ymnh9CVL",
+      "conference": "https://openreview.net/forum?id=94ymnh9CVL",
+      "pdf": "https://openreview.net/pdf?id=94ymnh9CVL#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 向量压缩与分片检索的上下两层图",
+      "content": {
+        "zh-CN": {
+          "heading": "向量压缩与分片检索的上下两层图",
+          "analysis": "橙色虚线把浅米底划成上二下一的三块，蓝色向量条和分片编号贯穿建索引过程。下排橙色高亮从质心选择延续到分片队列和设备，末端合流后以稀疏柱条呈现结果。",
+          "draw": "上排左端以梯形变换展示向量降维，右端将连续质心编号区间逐一映射到索引分片。下排从词元查询起画出路由、分组、并行检索、按查询合并与稀疏分布缓存，用醒目颜色追踪其中一路。",
+          "revise": "加深下排非高亮设备编号的浅蓝文字，留出合并曲线抵达候选框前的空间。保留从四千零九十六维到二百五十六维的变化、按分片排队和按查询编号合并的差别。"
+        }
+      }
+    },
+    {
+      "id": "1a91a80b31fd",
+      "title": "DyRAD: Radar Novel View Synthesis for Dynamic Driving Scenes",
+      "authors": "Merav Keidar, Tomer Borreda, Rajalakshmi Nandakumar, Or Litany",
+      "rank": "Paper",
+      "sha256": "c43d08f69444d7a905875a83aee351c6c04d02b2ee1138e1decd49b3800cefe6",
+      "sourcePdfSha256": "3309a9e62423356e6e3e0ec8ae13cd7e83cb1582cee72b634556e2b61de564f6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.39841v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/1a91a80b31fd.png",
+      "paper": "https://arxiv.org/abs/2609.39841v2",
+      "conference": "https://openreview.net/forum?id=vRC14XkJkT",
+      "pdf": "https://arxiv.org/pdf/2609.39841v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 动态雷达场景重建与新视角渲染",
+      "content": {
+        "zh-CN": {
+          "heading": "动态雷达场景重建与新视角渲染",
+          "analysis": "青色输入和紫色初始化汇入中央点云，粉色渲染器分别连接训练预测与绿色新视角。灰实线和红虚线分开数据流与梯度流，三组雷达热图可按同轴比较。",
+          "draw": "左侧堆叠雷达张量、物体框和处理链，中间并列初始化与学习后的场景，底部从固定传感器模型单独连向渲染器。右侧上下排预测与新视角，顶部绘制损失反馈。",
+          "revise": "在三组热图的方位角与多普勒轴之间增设空隙，避免单位贴近边框。保留距离和速度单位、固定传感器支路、损失项权重及红色梯度返回学习场景的方向。"
+        }
+      }
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "purpose": "inference",
   "page": 19,
-  "pages": 19,
-  "next": null,
+  "pages": 27,
+  "next": "data/agent/inference/20.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
     "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
@@ -226,6 +226,37 @@
           "analysis": "三栏黑色标题带下依次呈现逐步加长的算式链、随采样数变化的三条准确率曲线，以及难题迁移的蓝色柱图。绿色圆圈与弧箭头标出前题输出如何接入后题。",
           "draw": "用三张并列卡片组织课程学习实验，先把短题逐级串联，以绿色圈出复用数值。中栏画不同采样数下的准确率并标出两端差距，右栏在统一测试任务上按方法列柱。",
           "revise": "使每级算式的连接弧线避开数字，压缩黑色标题带给中图纵轴留白。将两处差距标注分别贴近对应虚线段，保留中图的示意尺度及右图真实柱顶数值。"
+        }
+      }
+    },
+    {
+      "id": "d5fd3aba5d07",
+      "title": "Decentralized Monte Carlo Tree Search for Partially Observable Multi-agent Pathfinding",
+      "authors": "Alexey Skrynnik, Anton Andreychuk, Konstantin Yakovlev, Aleksandr Panov",
+      "rank": "Paper",
+      "sha256": "39120301a3aca8c9ba8b622950e480fe556570a084392c62514c2cda9717ba93",
+      "sourcePdfSha256": "73de84540a41228ca1a38254d1ecf014528dea56977f7a18b3f1930417ad4248",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2312.15908v1",
+      "venue": "AAAI",
+      "year": 2024,
+      "image": "gallery/2024/AAAI/d5fd3aba5d07.png",
+      "paper": "https://arxiv.org/abs/2312.15908v1",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/29703",
+      "pdf": "https://arxiv.org/pdf/2312.15908v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 从全局网格到局部动作采样",
+      "content": {
+        "zh-CN": {
+          "heading": "从全局网格到局部动作采样",
+          "analysis": "灰蓝地图中的虚线方框限定观察范围，中央两张等大矩阵用蓝绿色分开代价与邻居。右侧由浅黄编码器上行到金色解码器，顶端小柱图对应可选动作。",
+          "draw": "先画带障碍和智能体的全局网格，以虚线框标出局部窗口。将坐标经广度优先搜索接到代价矩阵，旁边对齐位置矩阵，两者一同送往空间编码和动作采样。",
+          "revise": "把搜索模块上方的虚线箭头移到代价表格边缘，避免遮挡数值。保留全局坐标、局部窗口范围、两张矩阵的逐格关系和动作图标顺序。"
         }
       }
     }

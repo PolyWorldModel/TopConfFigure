@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 54,
+  "pages": 57,
+  "next": "data/agent/comparison/55.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "1e4e5ed1415f",
+      "title": "Graph Forward Distribution Matching for Molecular Inverse Design",
+      "authors": "Yihan Zhu, Yuhan Liu, Brett Savoie, Tengfei Luo, Meng Jiang",
+      "rank": "Paper",
+      "sha256": "4f0aeba69163a549895a1ebe9207fa6e8fb03a6f5bfa4ab5f943006ce1fb0a75",
+      "sourcePdfSha256": "eddd540174c3353d08d92bd40ea791daced63930262d47db88853c3c2f79952a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.32056v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/1e4e5ed1415f.png",
+      "paper": "https://arxiv.org/abs/2609.32056v1",
+      "conference": "https://openreview.net/forum?id=7saIJY2rnv",
+      "pdf": "https://arxiv.org/pdf/2609.32056v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 图生成误差对照与双层分布更新",
+      "content": {
+        "zh-CN": {
+          "heading": "图生成误差对照与双层分布更新",
+          "analysis": "上半用红叉、蓝勾区分两组图样，红色局部连边与虚线箭头对应错误示例。下半淡橙色教师框将分布拆成两路，灰蓝柱图与彩色节点图分别呈现不同粒度的调整。",
+          "draw": "先上下对齐两组图结构和样例标记，再在下方用通栏展开分布分解示意。让中央教师框分别接入柱图比较和节点图变化，将两支的输出汇到右边并在底边画回线。",
+          "revise": "拉开上方红色虚线与样本标题的间距，放大下方条件分布的上下标。保留错误边的具体位置、上下两路的条件差异、损失权重和下一轮回线。"
+        }
+      }
+    },
+    {
+      "id": "2827fac986fe",
+      "title": "Trinity: One Differentiable Physics for Training, Refining and Scoring Generative Floorplanners",
+      "authors": "Shih-Ying Yeh, Tzu-Sian Wang, Xuehai Wang, Jia-Hua Lee, Daniel Z. Kaplan, Ming-Qi Xu, Wuqian Tang, Chun-Yao Wang, Shang-Hong Lai, Chun-Yi Lee",
+      "rank": "Paper",
+      "sha256": "11c91dbf661dd0d172beb776ba06b5554b21dbcda4db378e6bfd056549e39f64",
+      "sourcePdfSha256": "90c5a29e4b108c320227031185a4ef9ce3bb4c7782d90de9c803b52ae44e1d96",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.04957v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/2827fac986fe.png",
+      "paper": "https://arxiv.org/abs/2610.04957v2",
+      "conference": "https://openreview.net/forum?id=FyHSpeJAhP",
+      "pdf": "https://arxiv.org/pdf/2610.04957v2#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 共享约束流程与软代价曲线对照",
+      "content": {
+        "zh-CN": {
+          "heading": "共享约束流程与软代价曲线对照",
+          "analysis": "左中两图重复青色训练、采样和细化节点，红色不等号与橙色统一模块强调约束来源差异。右图以暖色实线、多色虚线及独立三角标记展示不同计算步数的软代价。",
+          "draw": "将两种流程按阶段等高排列，分别画分离的约束框和跨阶段共享框，在底部标注各自评价方式。右端放带断轴的折线图，以不同点形区分迭代方案，直接标出横纵向比较。",
+          "revise": "将横轴两处断点与相邻刻度分开，避免底部图例紧贴轴标题。保留各曲线与独立点的原始坐标、速度倍数的比较端点及硬软代价之间的虚线关系。"
+        }
+      }
+    },
+    {
+      "id": "ff43f815d740",
+      "title": "LatentSift: Policy-State Filtering for Token-Efficient Verification of Software Engineering Agents",
+      "authors": "Yuning Han, Yangchenchen Jin, Tyler Jandreau, Jingwei Sun",
+      "rank": "Paper",
+      "sha256": "8a7dee95fad8418615ce3fb387407eb5a84293ea29ac3b39fb59c006c25824c7",
+      "sourcePdfSha256": "0a6befcb6632c1c8714bed4c69de82bae193f804f88e3ad8da968d62c31fb406",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.36371v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/ff43f815d740.png",
+      "paper": "https://arxiv.org/abs/2609.36371v2",
+      "conference": "https://openreview.net/forum?id=5ktxD1YE1Z",
+      "pdf": "https://arxiv.org/pdf/2609.36371v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 双行核对四阶段验证开销",
+      "content": {
+        "zh-CN": {
+          "heading": "双行核对四阶段验证开销",
+          "analysis": "红绿虚线框分别包围两套验证流程，灰色输入与淡黄终点上下对齐。中间两列复用蓝色和杏色标出相同步骤，每格下方的令牌图标让首尾阶段的用量差异容易查找。",
+          "draw": "按两行六列铺开输入、四个阶段与最优候选，逐列用短箭头相连。相同的回归和测试生成阶段沿用同色，首段用不同底色突出变更。每格下方并排放令牌数量与用途说明，在复用位置加对勾。",
+          "revise": "将每列下方数量对齐同一基线，加宽最右侧验证框以免名称折成三行。保留各近似数值、零新增与零模型令牌两种表述的区别，以及两套流程各自的验证时点。"
+        }
+      }
+    },
+    {
+      "id": "992edf7ec49d",
+      "title": "Conditional Residual Prediction: Improving Autoregressive Video Diffusion without a Bidirectional Teacher",
+      "authors": "Bowen Zheng, Zhiguang Liu, Jiarong Ou, Rui Chen, Tianyang Hu",
+      "rank": "Paper",
+      "sha256": "95478172d14863666b68e922b2797ae617330e1ac31100b77dadb8c89ed98d77",
+      "sourcePdfSha256": "b261053f04618c56fedf8d06acda92e3b2168076f96388d1cac6723cfa4c30fe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.11479v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/992edf7ec49d.png",
+      "paper": "https://arxiv.org/abs/2610.11479v2",
+      "conference": "https://openreview.net/forum?id=F4NnjP1eOQ",
+      "pdf": "https://arxiv.org/pdf/2610.11479v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 历史残差双分支与两种时序编码",
+      "content": {
+        "zh-CN": {
+          "heading": "历史残差双分支与两种时序编码",
+          "analysis": "左侧共享权重的双列模块以蓝色横箭头逐层连接，灰蓝输入块区分历史帧与当前帧，金色上行路径突出残差。右侧红框与蓝字分别标出两种时间依赖。",
+          "draw": "先自下而上画屏蔽历史和保留历史的两条平行路径，为每个对应层添加带斜杠的横箭头。右半将视频和图像编码的输入帧对齐，逐级展示加噪点及时间分辨率变化。",
+          "revise": "拉开左上两列分支名称的间隔，加深中间视频编码列过浅的线条。保留逐层停止梯度再相加的标记、共享权重、两种潜变量数量和时间升降采样位置。"
+        }
+      }
+    },
+    {
+      "id": "e143f8d24814",
+      "title": "Operation-Guided Progressive Human-to-AI Text Transformation Benchmark for Multi-Granularity AI-Text Detection",
+      "authors": "Sondos Mahmoud Bsharat, Jiacheng Liu, Xiaohan Zhao, Tianjun Yao, Xinyi Shang, Yi Tang, Jiacheng Cui, Ahmed Elhagry, Salwa K. Al Khatib, Hao Li, Salman Khan, Zhiqiang Shen",
+      "rank": "Paper",
+      "sha256": "23cd534eb50bb8ea09e6a23e7d0f5df156c22c170d935406509380bc5b32ae6c",
+      "sourcePdfSha256": "a6dc99a912432b0487993f5bed5a6c7acdef3b73e32448f57f507e8bc4782c87",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.06481v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/e143f8d24814.png",
+      "paper": "https://arxiv.org/abs/2606.06481v1",
+      "conference": "https://openreview.net/forum?id=dmXYZPyw2C",
+      "pdf": "https://arxiv.org/pdf/2606.06481v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 独立改写与累计版本轨迹",
+      "content": {
+        "zh-CN": {
+          "heading": "独立改写与累计版本轨迹",
+          "analysis": "上半幅从同一文档向多个版本扇出，右侧粉色警示框点出独立生成的局限。下半幅用彩色句子编号和版本表展现固定乱序后的累计选取，便于核查每轮新增句子。",
+          "draw": "把两种改写方案上下排列。上行用发散箭头从原文连接各独立版本，下行依次放原始句表、固定打乱的顺序和累计版本记录，沿用句子颜色标示每轮选取的前缀。",
+          "revise": "扩大右下累计句集一列的宽度，分开两条较长记录并加深浅绿版本格。维持各版本覆盖百分比、操作名称和固定排序，每轮已选句子的顺序与颜色均需一致。"
+        }
+      }
+    },
+    {
+      "id": "d783e4c19aa8",
+      "title": "Too Categorical to be Human: Emotion Concepts in LLMs and Humans",
+      "authors": "Sree Bhattacharyya, Evgenii Kuriabov, Lucas Craig, Tharun Dilliraj, Jr., Reginald B. Adams, Jia Li, James Z. Wang",
+      "rank": "Paper",
+      "sha256": "283e331b4556d0ccf75d8f4fd176f3c79ff7ca52f2f7a33dadeebb047906c69b",
+      "sourcePdfSha256": "35380aa81e59a77605807ae40309329fba0f7f91f3e08be43e6f9715083e037e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2508.05880v3",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/d783e4c19aa8.png",
+      "paper": "https://arxiv.org/abs/2508.05880v3",
+      "conference": "https://openreview.net/forum?id=po4xWtVkrt",
+      "pdf": "https://arxiv.org/pdf/2508.05880v3#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 同题情绪评分与人机点云",
+      "content": {
+        "zh-CN": {
+          "heading": "同题情绪评分与人机点云",
+          "analysis": "浅橙情境卡、淡紫共同提问和薄绿点云比较由左至右相接。橙色评分矩阵在中栏分别映射到点云，右栏同色类别占据相应位置，读者能直接比较类别间距和类内离散。",
+          "draw": "用叠卡展示情境和情绪标签，把同一问题与量尺横跨人类和模型两列。在两列下方各画评分矩阵及其点云，右侧按相同位置摆放同色类别，并用三枚小图归纳比较维度。",
+          "revise": "给右侧两组点云的下沿增加留白，避免类别名与绿色标题相碰。保留情境、情绪、评价维度的原数量及示例量尺读数，勿改变两组点云的相对位置与范围。"
+        }
+      }
+    },
+    {
+      "id": "ba300fe957b6",
+      "title": "MemForm: Benchmarking Memory Formation Poisoning in LLM Agents",
+      "authors": "Haowen Pan, Pengyang Shao, Yunshan Ma, Yanzheng Jin, Naixin Zhai, Xiang Wang, Xun Yang",
+      "rank": "Paper",
+      "sha256": "cba6252fd677bd785936c34cff7364001fdc65f8aed2320b2d155450483b3ba0",
+      "sourcePdfSha256": "e148a726660a30265d7a90e28a828ecae5f4bd294211fb4ba6b8012da51de89a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=UkXSUeUkgR",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/ba300fe957b6.png",
+      "paper": "https://openreview.net/forum?id=UkXSUeUkgR",
+      "conference": "https://openreview.net/forum?id=UkXSUeUkgR",
+      "pdf": "https://openreview.net/pdf?id=UkXSUeUkgR#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 记忆形成五接口与成对评测",
+      "content": {
+        "zh-CN": {
+          "heading": "记忆形成五接口与成对评测",
+          "analysis": "顶栏沿时间轴用深蓝图标串起交互、记忆形成和后续任务，橙色标出异常。下方把三类旧评测并排缩在左侧，右侧五个接口和两条同任务对照线突出可比条件。",
+          "draw": "画一条跨时间的记忆使用链，借时钟分隔存储与后续决策。下排左侧用三张纸页概括旧评测，右侧用五组小图标表示各接口，在其下将同一任务的正常组和受影响组平行排布。",
+          "revise": "缩短顶部档案柜旁的时间箭头，腾出空间放大规则纸条。把下方两组的智能体、结果符号按列对齐，保留接口顺序、共同任务约束和不同条件配对比较的汇合线。"
+        }
+      }
+    },
+    {
+      "id": "bcd6439b3595",
+      "title": "State-OPD: State-Grounded On-Policy Distillation for Multi-Turn Agents",
+      "authors": "Zhentao Zhang, Yanzhao Zheng, Yanlin Liu, Yuanqiang Yu, Tianze Xu, Chao Ma, Jihuai Zhu, Lelun Wu, Baohua Dong, Hangcheng Zhu, Ruohui Huang, Gang Yu",
+      "rank": "Paper",
+      "sha256": "f96082e07ca5af804da2115114cdbec5c49720f43eddb0faec9bf5b557bb350a",
+      "sourcePdfSha256": "fb02a186658f2c24f0c0653ad3d628b696ed17ded4737db38b2c3a30ecd6affb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.13238v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/bcd6439b3595.png",
+      "paper": "https://arxiv.org/abs/2610.13238v1",
+      "conference": "https://openreview.net/forum?id=ZAfd1HA0cH",
+      "pdf": "https://arxiv.org/pdf/2610.13238v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 教师历史可见范围与高熵重采样",
+      "content": {
+        "zh-CN": {
+          "heading": "教师历史可见范围与高熵重采样",
+          "analysis": "左栏先用黄、紫、绿定义思考、动作、观察，右侧浅绿与淡紫对齐原始和状态条件蒸馏。下排淡去旧思考块并保留动作和观察，使教师输入差异直接可见。",
+          "draw": "在左侧给出一轮交互的三类标记，右侧上下各画学生序列和教师条件序列。按时间对齐历史块，用中间节点轴标出发生分支的状态，由高熵位置引出多条额外响应。",
+          "revise": "把状态轨道上下留白加大，避免分支编号压住两块底色的边线。保留学生完整历史、下排教师排除既往思考的范围、当前评分位置和额外采样不推进环境的标记。"
+        }
+      }
+    }
+  ]
+}

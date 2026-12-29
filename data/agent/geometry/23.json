@@ -1,7 +1,7 @@
 {
   "purpose": "geometry",
   "page": 23,
-  "pages": 24,
+  "pages": 30,
   "next": "data/agent/geometry/24.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -12,6 +12,37 @@
     "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
   },
   "items": [
+    {
+      "id": "acb1b7a917fa",
+      "title": "Manifold-Aware Perturbations for Constrained Generative Modeling",
+      "authors": "Katherine Keegan, Lars Ruthotto",
+      "rank": "Spotlight",
+      "sha256": "382bffea750375df283b7399480d345dc83801a1d705d1da2baedadebd1bec5c",
+      "sourcePdfSha256": "a75f5cf700267bb14d2c545afdc7d1f693ffa26b916637a55dc88a643b0cebba",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/acb1b7a917fa.png",
+      "paper": "https://proceedings.mlr.press/v306/keegan26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63710",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "直线与螺旋上的法向扰动投影",
+          "analysis": "两行分别展示直线和螺旋，五列从原始密度推进到两种噪声及各自投影。淡蓝点云表示扰动，橙色双向箭头显示局部法向，末两列列出密度误差。",
+          "draw": "按相同尺度复刻两种流形，首列和末两列用紫黄渐变表达曲线上密度。中间对照各向同性散点与仅沿法向的散点，后者附逐点转向的双箭头，投影下方写原误差。",
+          "revise": "增加末两列标题间距，将两行误差值分别对齐到投影图中心。沿螺旋逐个核对橙箭头垂直于局部切线，保持直线与螺旋各自的可达半径标注。"
+        }
+      }
+    },
     {
       "id": "eeba279909cd",
       "title": "Manifold-Optimal Guidance: A Unified Riemannian Control View of Diffusion Guidance",
@@ -226,37 +257,6 @@
           "analysis": "蓝色水平虚线把浅绿高优先区和淡红低优先区分开。三个空心点沿橙箭升到边界上方同一高度，灰色双向线标出其中一次位移的成本，横向属性始终不变。",
           "draw": "用无刻度双轴表示固定与可变属性，铺上下两色优先区域，并在边界两侧散放蓝红样本。选三个不同高度的空心起点，竖直连接橙色终点，给一条路径配成本标尺。",
           "revise": "把灰色成本标尺向右平移少许，用细短横线对应首支橙箭的起止高度。阈值注释放在绘图区外，与蓝虚线齐平，所有空心点和对应终点保持同一横坐标。"
-        }
-      }
-    },
-    {
-      "id": "f65ca360f9cd",
-      "title": "Position: Preregister Experiments with AI Agents",
-      "authors": "Michelle Vaccaro",
-      "rank": "Spotlight",
-      "sha256": "4ad9be869ab585c44fc04d034f0d58930499c0c28f3a260d6455b6f7a7c89583",
-      "sourcePdfSha256": "2552c1c3e8b09624ac024558c6ce655350e72427c2f081a17344a8fce287fec3",
-      "license": "CC-BY-4.0",
-      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
-      "venue": "ICML",
-      "year": 2026,
-      "image": "gallery/2026/ICML/f65ca360f9cd.png",
-      "paper": "https://proceedings.mlr.press/v306/vaccaro26a.html",
-      "conference": "https://icml.cc/virtual/2026/poster/67108",
-      "pdf": "",
-      "pdfPage": 3,
-      "reference": "Figure 1",
-      "version": "PMLR",
-      "category": "geometry",
-      "layout": "landscape",
-      "featured": false,
-      "keywords": "",
-      "content": {
-        "zh-CN": {
-          "heading": "实验选择的分叉网与单条路径",
-          "analysis": "从左端一个研究问题出发，灰色曲线随模型、提示、采样、解析与统计选择层层增密。粗蓝线逐列连接选定节点，末端注框指出报道路径只占众多组合之一。",
-          "draw": "绘制由单一起点延展至五列选择的分叉图，各列上标决策名称、下标选项数及累计路径数。背景用极细灰弧呈现组合扩张，前景用蓝点和连续粗曲线串出一个实例。",
-          "revise": "进一步淡化后两列高密度交叠的灰线，保持蓝色路径每列只落一个点。末端注框采用不透底填色，虚线指准终点，逐列核对下方累计数按十倍递增。"
         }
       }
     }

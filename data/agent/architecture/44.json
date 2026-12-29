@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 44,
+  "pages": 66,
+  "next": "data/agent/architecture/45.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "7e39d393d187",
+      "title": "MICE: Multi-animal Interaction Context Encoder - A Hierarchical Foundation Model for Mouse Behavior",
+      "authors": "Yen-Shuo Su, Weihan Li, Anqi Wu",
+      "rank": "Paper",
+      "sha256": "33eb395db04ad29a4eb4b7dca13442f62b85b68e784285dd92d6f944739edfef",
+      "sourcePdfSha256": "51cb77ed63f31570def598a51c24f9a43461ece307d65869de7c7a932490a99e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.11644v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/7e39d393d187.png",
+      "paper": "https://arxiv.org/abs/2611.11644v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/150591",
+      "pdf": "https://arxiv.org/pdf/2611.11644v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 个体编码到多动物交互的分层结构",
+      "content": {
+        "zh-CN": {
+          "heading": "个体编码到多动物交互的分层结构",
+          "analysis": "左栏三级蓝色由浅入深配合侧面拼接条，区分局部、中程和全局表示。右栏多个个体并行进入黄色投影带，橙色潜码与绿色编解码框相连，成对任务集中在底部紫色虚框。",
+          "draw": "左边从单只动物的连续姿态画到切片层和三级编码器，侧边拼接各级表示并向下连接监督头。右边横排多只动物及冻结编码器，以共享投影带汇合，在下方画潜码表、交互编码和无序配对的两个预测头。",
+          "revise": "给右下双任务分支及其损失框增加高度，把潜码序号排在同一基线上。保留三阶段注意范围、各层输出维度、冻结标记和所有配对共享的逐时间步处理关系。"
+        }
+      }
+    },
+    {
+      "id": "2b627000d37d",
+      "title": "Adaptive Compression and Targeted Perturbation: A Unified Framework for Generalized Audio Deepfake Detection",
+      "authors": "Jianqiao Cui, Haoxian Zhu, Hanbiao Meng, Yanghao Zhang",
+      "rank": "Paper",
+      "sha256": "69177a9949b8c65eb44e0171c6b43a28e219accba7b4bb7f4937b8ca5a4d51ef",
+      "sourcePdfSha256": "3dd0ba1de20915e13495fb8c5c54d3946a3050604797232f5bb03a1b4cea4d81",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.16049v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/2b627000d37d.png",
+      "paper": "https://arxiv.org/abs/2610.16049v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/151194",
+      "pdf": "https://arxiv.org/pdf/2610.16049v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 音频检测网络的双侧模块放大",
+      "content": {
+        "zh-CN": {
+          "heading": "音频检测网络的双侧模块放大",
+          "analysis": "中间自下而上的渐变色主链连接音频输入和特征融合，左侧黄框展开两组频谱，右侧点框展示多色压缩池。顶部连线将融合输出送往各级灰色解码模块。",
+          "draw": "以一列紧凑的编码主链为中心，向左展开频谱对照示意，向右放大自适应路由和并排的压缩池。最右竖排解码层，在顶部和底部用小方格标示序列。",
+          "revise": "在压缩池上沿分开重叠的粉紫路径，增大各权重下标与右端词元格宽度。维持共享与选取特征的拼接关系、乘加节点位置及通往各层的交叉注意力连线。"
+        }
+      }
+    },
+    {
+      "id": "cd87066ab7fe",
+      "title": "Theory Guided and Interpretable Neural Operator Design for Partial Differential Equation Learning",
+      "authors": "Zeyuan Song, Zheyu Jiang",
+      "rank": "Paper",
+      "sha256": "b8b244acb6c2b9084843e609b38b6cd021fc8d06ca83b19ef0ab034222524114",
+      "sourcePdfSha256": "cf5af9eb2556f5ab0f202e7f02797a2962efbff282de4c6a2557dbca48c7c560",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.33715v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/cd87066ab7fe.png",
+      "paper": "https://arxiv.org/abs/2609.33715v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/151006",
+      "pdf": "https://arxiv.org/pdf/2609.33715v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 潜变量分流与动态核解码双层图",
+      "content": {
+        "zh-CN": {
+          "heading": "潜变量分流与动态核解码双层图",
+          "analysis": "左端浅蓝均值与方差汇入绿色潜变量条，上方绿虚框内并列生成蓝色特征图，下方橙虚框用黄色核模块及乘加节点串联，纵向连线逐项对应两层计算。",
+          "draw": "从概率编码器分出均值和方差，引入噪声后汇入潜参数框。上层平行绘制多组网络与特征图，下层按相同横坐标放置动态核模块，接入正交核支路后汇总至右侧两种输出。",
+          "revise": "扩展橙框顶部的公式行距，避免下标贴住求和回线，将右上说明移出绿框边界。保留噪声分布、重参数化公式、各乘加位置与静态和自回归输出的时间索引。"
+        }
+      }
+    },
+    {
+      "id": "2643cea43c48",
+      "title": "PithTrain: A Compact and Agent-Native MoE Training System",
+      "authors": "Ruihang Lai, Hao Kang, Haozhan Tang, Akaash R. Parthasarathy, Zichun Yu, Junru Shao, Todd C. Mowry, Chenyan Xiong, Tianqi Chen",
+      "rank": "Paper",
+      "sha256": "35a182d8dee40e031e19a4ab3ead6ab9d5957de910f742caa044c2e6646001af",
+      "sourcePdfSha256": "c5801ed65ebbf76f1bfe9c6a4257b82c02659161bc064c3cf8ae4c2ab62676ea",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.31463v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/2643cea43c48.png",
+      "paper": "https://arxiv.org/abs/2605.31463v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/148582",
+      "pdf": "https://arxiv.org/pdf/2605.31463v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 代理闭环与训练系统评测三联图",
+      "content": {
+        "zh-CN": {
+          "heading": "代理闭环与训练系统评测三联图",
+          "analysis": "灰色回路把左侧代理动作与反馈分开，中部由黄色设计原则、蓝色训练层和绿色效率框纵向叠放。右栏单列评测设置和三类任务，把系统组成与检验方式分清。",
+          "draw": "在左侧连接代理与训练系统，画上行动下反馈的双向回路。将系统细节向中间展开，分层放置四条原则、混合专家训练结构和两项效率说明，右侧另画任务驱动的评测示意。",
+          "revise": "提高可选技能和效率说明的文字对比度，给中央训练层内前向与反向箭头分配独立间距。保持回路方向、双重效率的含义及右侧三类任务与能力标签的对应。"
+        }
+      }
+    },
+    {
+      "id": "f3b36337e7c4",
+      "title": "PocketVE: Stable and Property-Guided Structure-Based Drug Design with Variance-Exploding Diffusion",
+      "authors": "Peining Zhang, Jinbo Bi",
+      "rank": "Paper",
+      "sha256": "349942fa4c09ad021d60c6d88a2a9ad95e9889c734c638da91cad0235ff5e744",
+      "sourcePdfSha256": "05d4d585a74fb7fc731ceedad3e64ddf01fdc193a675cc3625a11e18da93ee60",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.08101v3",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/f3b36337e7c4.png",
+      "paper": "https://arxiv.org/abs/2609.08101v3",
+      "conference": "https://neurips.cc/virtual/2026/poster/152451",
+      "pdf": "https://arxiv.org/pdf/2609.08101v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 分子状态序列与双层去噪示意",
+      "content": {
+        "zh-CN": {
+          "heading": "分子状态序列与双层去噪示意",
+          "analysis": "顶部四幅浅青背景的小图依次标记状态，灰蓝红球棍突出前景变化。中央蓝绿两层分别呈现坐标和类别，左橙右紫两块说明使训练专用内容与引导信息易于区分。",
+          "draw": "将状态快照按时间标记横排，省略的阶段以间断箭头衔接。下方中央并列展示连续量的图形变化与离散量的色块变化，在两翼各留一个注释框，底部统一列出符号图例。",
+          "revise": "将右侧两条紫色虚线移到小图间隙，避开绿色分区标题，增强浅青轮廓的对比度。保留原始时间下标、训练限定标记、原子配色与引导公式中各项符号。"
+        }
+      }
+    },
+    {
+      "id": "8113c815b584",
+      "title": "EmoTrack: Clinical-Semantic Modeling for Text-Based Depression Severity Estimation",
+      "authors": "Zhaomin Wu, Jiayi Li, Bingsheng He",
+      "rank": "Paper",
+      "sha256": "32ccb46d04260dfccc1f8981264a01ba85cfd5b1247c56c301da29fa4827349f",
+      "sourcePdfSha256": "e67616ec1cd6a6110b1be334235935bfdcc977cdac13f996367aacfff5019df5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.22286v3",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/8113c815b584.png",
+      "paper": "https://arxiv.org/abs/2605.22286v3",
+      "conference": "https://neurips.cc/virtual/2026/poster/152590",
+      "pdf": "https://arxiv.org/pdf/2605.22286v3#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 临床与语义编码接入可选会话记忆",
+      "content": {
+        "zh-CN": {
+          "heading": "临床与语义编码接入可选会话记忆",
+          "analysis": "粉色和浅蓝色矩形区分可训练与冻结组件，当前输入、症状查询和历史记忆自底向上排列，顶部预测头汇集跨栏连线，突出可选记忆的作用位置。",
+          "draw": "左下分列临床评分与语句嵌入，拼接后送入编码器，中列从可学习查询向上画解码器，右列另框历史记忆并将门控更新引回预测头。",
+          "revise": "错开跨栏的键值连线与症状读出标记，放大重复层数及维度下标，维持可选记忆边界、参数冻结状态和预测分数范围。"
+        }
+      }
+    },
+    {
+      "id": "d515064408e2",
+      "title": "Clustering-Free End-to-End Spoof Diarization with Encoder-Decoder Attractors",
+      "authors": "Bongsu Jung, Donghee Kim, Wooil Kim",
+      "rank": "Paper",
+      "sha256": "0912a8a94ce7fc0f5effb916663cad8691f72397f06ea88349edf3b2598fb4af",
+      "sourcePdfSha256": "c7697ad295e76fb1d08d5786c8139d20401a5eeb774c58071657e3f306151ab4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.37187v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/d515064408e2.png",
+      "paper": "https://arxiv.org/abs/2611.37187v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/150333",
+      "pdf": "https://arxiv.org/pdf/2611.37187v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 音频帧归属与吸引子匹配",
+      "content": {
+        "zh-CN": {
+          "heading": "音频帧归属与吸引子匹配",
+          "analysis": "蓝灰、粉、米色三片虚线区依次容纳特征、吸引子和帧归属，绿红橙三色从解码端延伸到波形，红蓝箭头区分训练与推理。",
+          "draw": "把音频特征一路送入时序打乱和编码解码器，另一路直连右侧相似度网格，在上方按帧铺设分类色条，下方单列训练期匹配。",
+          "revise": "将三条通往网格的弯折连线错开，增强停止标记与浅底的反差，保留吸引子存在概率、停止阈值以及两项损失的加权关系。"
+        }
+      }
+    },
+    {
+      "id": "b57b5bbbc2ab",
+      "title": "Differentiable Learning of Lifted Action Schemas for Classical Planning",
+      "authors": "Jonas Reiter, Jakob Elias Gebler, Hector Geffner",
+      "rank": "Paper",
+      "sha256": "e7cc913148f4a433b351119c099a58402e545e204b130af22859bc4d2b631e4a",
+      "sourcePdfSha256": "798042f7c93928aa728102a4235c09f311c8a56afa2c3df6d3d3525cf4993c31",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.13282v4",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/b57b5bbbc2ab.png",
+      "paper": "https://arxiv.org/abs/2605.13282v4",
+      "conference": "https://neurips.cc/virtual/2026/poster/153043",
+      "pdf": "https://arxiv.org/pdf/2605.13282v4#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 动作模式学习的矩阵与符号双出口",
+      "content": {
+        "zh-CN": {
+          "heading": "动作模式学习的矩阵与符号双出口",
+          "analysis": "左上用堆叠积木展示状态切换，彩色连线图与灰色矩阵承接对象选择。上方灰底参数区通往符号表达，下方蓝色矩阵接到底边状态更新，分清训练后导出与作用结果。",
+          "draw": "从成对状态向下引出图和邻接矩阵，把对象嵌入与查询权重接入选择模块。将提升后的参数排成上层，落地矩阵与之上下对齐，下沿绘制前提检查和效果应用，顶端单列模式导出。",
+          "revise": "将上方导出线和参数括线稍微分开，给右侧符号文本更多宽度。保持对象选择参与实例化的方向、训练后导出的时间限定及底部初始矩阵到预测矩阵的路径。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "purpose": "tradeoffs",
+  "page": 21,
+  "pages": 21,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "474be394100e",
+      "title": "LoopQ: Quantization for Looped Language Models",
+      "authors": "Rui Fang, Hsi-Wen Chen, Chia-Ming Cheng, Ming-Syan Chen",
+      "rank": "Paper",
+      "sha256": "c13a2fca77d0a90974d2a50579175180295dcdf97313607dd1f81864ec889067",
+      "sourcePdfSha256": "38533b7d6ccf7f389c23006bdc74459da98fa326672353bd308fbcaba676c6eb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Ww8nQMWeiH",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/474be394100e.png",
+      "paper": "https://openreview.net/forum?id=Ww8nQMWeiH",
+      "conference": "https://openreview.net/forum?id=Ww8nQMWeiH",
+      "pdf": "https://openreview.net/pdf?id=Ww8nQMWeiH#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "资源与性能 循环量化的精度内存权衡与边界误差",
+      "content": {
+        "zh-CN": {
+          "heading": "循环量化的精度内存权衡与边界误差",
+          "analysis": "左上以实空圆点区分精度状态，左下红灰曲线给出四轮解码误差。右上灰蓝矩阵对比共享和分轮变换，右下双轨与紫色箭头标注校准位置，连接现象与机制。",
+          "draw": "左栏上下放置精度内存示意和逐层误差曲线，用竖虚线分隔循环。右栏先展示相似与不同变换的选择，再接入金色量化框和乘法节点，沿底部对齐教师与量化模型的边界轨迹。",
+          "revise": "把左下误差累积文字与曲线错开，增大右侧缩放系数的下标字号。保留示意图的轴向、四轮边界位置、模块比例上限以及中间边界匹配与末端分布校准的差别。"
+        }
+      }
+    },
+    {
+      "id": "426419248564",
+      "title": "The Surprising Effectiveness of Shared Memory in Looped Transformers",
+      "authors": "Giovanni Monea, Keshav Ramji, Yousef El-Kurdi, Luis A. Lastras, Yoav Artzi, Nathan Godey, Ramón Fernandez Astudillo",
+      "rank": "Paper",
+      "sha256": "b01c5ee9a1d41b61e904e27101bb54b51ef27d744f6515bb31d2419e7171c664",
+      "sourcePdfSha256": "b84d43582adf986120f57ecca1f851500281c90ee7ffaed731a4e6a323a5c6e7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=skuMwCVqP9",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/426419248564.png",
+      "paper": "https://openreview.net/forum?id=skuMwCVqP9",
+      "conference": "https://openreview.net/forum?id=skuMwCVqP9",
+      "pdf": "https://openreview.net/pdf?id=skuMwCVqP9#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "资源与性能 共享缓存示意与准确率内存双栏条图",
+      "content": {
+        "zh-CN": {
+          "heading": "共享缓存示意与准确率内存双栏条图",
+          "analysis": "淡紫底把结构与指标分置两侧，左图用蓝圆、空格和实心方块区分缓存状态。右图按注意力类型分组，准确率与内存条逐行对应，颜色深浅标出递归次数。",
+          "draw": "左侧按时间列与状态、两轮预测三行画缓存格，分别用虚线和实线表示共享与隐藏状态传递。右侧对齐两列水平条，按全注意力和混合结构分组，给两项指标各自标出优劣方向。",
+          "revise": "提高浅绿色和粉色条内白字对比度，放大左侧各层编号，并为两列底轴的相邻刻度留空。保持准确率截断起点、内存倍数的对数刻度、基准虚线和原递归次数映射，不补写未标数值。"
+        }
+      }
+    }
+  ]
+}

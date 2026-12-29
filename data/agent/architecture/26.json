@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 26,
+  "pages": 66,
+  "next": "data/agent/architecture/27.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "70ecfb9bb238",
+      "title": "Beyond Prompting: An Efficient Embedding Framework for Open-Domain Question Answering",
+      "authors": "Zhanghao Hu, Hanqi Yan, Qinglin Zhu, Zhenyi Shen, Yulan He, Lin Gui",
+      "rank": "Paper",
+      "sha256": "609f0f5596ad3df692de8d328b241f5314b35898053f6c60b13020983e9e93c1",
+      "sourcePdfSha256": "63e8b07159d1483935ebd0e5bc30e91fb25bc15d6a549d567b4807ed06a0bbac",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/70ecfb9bb238.png",
+      "paper": "https://aclanthology.org/2025.acl-long.981/",
+      "conference": "https://aclanthology.org/2025.acl-long.981/",
+      "pdf": "https://aclanthology.org/2025.acl-long.981.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 检索重排回路与双层阅读器",
+      "content": {
+        "zh-CN": {
+          "heading": "检索重排回路与双层阅读器",
+          "analysis": "左右圆角框以粗箭头相连，左框沿逆时针方向组织检索和重排，右框用蓝、黄、粉三色追踪问题、段落和探索向量。",
+          "draw": "沿左框下沿从语料库画到入选段落，将候选生成与向量层置于上方并回接知识库。右框分两行表现向量筛选与按熵选择候选答案。",
+          "revise": "让两处循环标记与边框略微错开，给右上方汇入隐藏表示的弧线留出空间。原样保留重排返回知识库的方向和两行各自的输入符号。"
+        }
+      }
+    },
+    {
+      "id": "15c21d116f88",
+      "title": "Enhancing NER by Harnessing Multiple Datasets with Conditional Variational Autoencoders",
+      "authors": "Taku Oi, Makoto Miwa",
+      "rank": "Paper",
+      "sha256": "0c26fe68a24d701dac994cf2dcd3d40d9792ab428d38e46c6ea72a43fd7ab5bd",
+      "sourcePdfSha256": "19f98f26ba124571e20c0d412227a000b18389e0123e8deb51284d4525003996",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/15c21d116f88.png",
+      "paper": "https://aclanthology.org/2025.acl-short.87/",
+      "conference": "https://aclanthology.org/2025.acl-short.87/",
+      "pdf": "https://aclanthology.org/2025.acl-short.87.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 跨度分类器与条件变分重建支路",
+      "content": {
+        "zh-CN": {
+          "heading": "跨度分类器与条件变分重建支路",
+          "analysis": "灰底编码器托起绿色词向量，蓝点单列跨度长度。跨度表示向右分类、向下与红色先验汇合，再由右上加号交代两种损失的关系。",
+          "draw": "把输入词序列和数据集标识放在编码器下方，抽出起点、终点和长度三组特征。将跨度表示分接分类头与右下角的变分模块，画出两路参数通往潜变量。",
+          "revise": "扩大右下模块中先验图例与参数分支之间的空隙，让重建标签靠近输出。保留两次出现的红色先验向量、潜变量采样位置及总损失的加法关系。"
+        }
+      }
+    },
+    {
+      "id": "56bbe3df467f",
+      "title": "DiffLM: Controllable Synthetic Data Generation via Diffusion Language Models",
+      "authors": "Ying Zhou, Xinyao Wang, Yulei Niu, Yaojie Shen, Lexin Tang, Fan Chen, Ben He, Le Sun, Longyin Wen",
+      "rank": "Findings",
+      "sha256": "f3901781d38cc29edf591a5e285e2588f103d826126bac182b6c90a4925df108",
+      "sourcePdfSha256": "175bd64f3b90636b11dad0fa25be6f4e203690ed346c544921e96d3655121dd2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/56bbe3df467f.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.1061/",
+      "conference": "https://aclanthology.org/2025.findings-acl.1061/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.1061.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 潜空间扩散的往返双行图",
+      "content": {
+        "zh-CN": {
+          "heading": "潜空间扩散的往返双行图",
+          "analysis": "上排橙色编码器接浅黄前向扩散，下排蓝色去噪器接绿色解码器。两条路径在最右侧共享正态分布，左端字段逐项对齐便于比较。",
+          "draw": "按上行向右、下行向左排布编码与合成。将潜向量画成竖列灰度圆点，用虚线关联右端分布，在返回路线上依次安排去噪器、特征注入器和解码器。",
+          "revise": "提高中间双向虚线与背景的反差，给下缘去噪公式增加留白。保留编码器可训练和解码器冻结的标记、两项损失及正反向过程的原始下标。"
+        }
+      }
+    },
+    {
+      "id": "bc9a3019e79a",
+      "title": "Structural Deep Encoding for Table Question Answering",
+      "authors": "Raphaël Mouravieff, Benjamin Piwowarski, Sylvain Lamprier",
+      "rank": "Findings",
+      "sha256": "a819b598ebe4a7e3f2cf89b31afcc54a587cc5f1aa0a4a2e032f146ee033fc5c",
+      "sourcePdfSha256": "419c13cd3d27085f6791a51a7e597af75657e0fc4a819fd79be0becd144b8b86",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/bc9a3019e79a.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.121/",
+      "conference": "https://aclanthology.org/2025.findings-acl.121/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.121.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 表格问答的五处结构编码入口",
+      "content": {
+        "zh-CN": {
+          "heading": "表格问答的五处结构编码入口",
+          "analysis": "浅蓝色主干串起表格线性化、嵌入和注意力层，五个粉色虚框自上而下标出可选结构信息，灰框中的表格与答案限定输入输出。",
+          "draw": "沿中轴铺开基础编码器，把结构词元、结构嵌入及两项注意力改动分别悬挂在对应步骤上方。用双向符号区分位置编码的替代关系，底排接解码器。",
+          "revise": "加宽两处残差归一化小框，避免文字贴边，分开右上图例和重复次数标注。保留五项结构模块的具体接入点、并用与择一符号以及原问答示例。"
+        }
+      }
+    },
+    {
+      "id": "0ded535f2e99",
+      "title": "Generative Music Models' Alignment with Professional and Amateur Users' Expectations",
+      "authors": "Zihao Wang, Jiaxing Yu, Haoxuan Liu, Zehui Zheng, Yuhang Jin, Shuyu Li, Shulei Ji, Kejun Zhang",
+      "rank": "Findings",
+      "sha256": "39ac432b45020d7ab37551bd5a3915f52af528e168b1b9585b6dcae0428a8fb8",
+      "sourcePdfSha256": "610b2f32da10c91535426723846100c0fdd732bb1e5f027861b5271e41531d40",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/0ded535f2e99.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.360/",
+      "conference": "https://aclanthology.org/2025.findings-acl.360/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.360.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 双扇形数据源与三阶段训练接线图",
+      "content": {
+        "zh-CN": {
+          "heading": "双扇形数据源与三阶段训练接线图",
+          "analysis": "两组半环按模态分色，细线把各扇区引向下方三列模块的同色接点。珊瑚红与青色组件在不同阶段重复出现，火焰和雪花另行标示训练状态。",
+          "draw": "在上沿并排画两组半环，把数据集名放入内圈，外圈按模态切分。下方分列呈现模块准备、预训练和微调，以带色端点的折线接入对应模块，另用黑箭头表示列内计算。",
+          "revise": "将预训练栏重叠的零向量与描述嵌入文字分层排放，明确哪项在本阶段生效。错开顶部平行细线，保持各模态端点、拼接位置和三种训练状态图例不变。"
+        }
+      }
+    },
+    {
+      "id": "8d11b395f2c7",
+      "title": "GLTW: Joint Improved Graph Transformer and LLM via Three-Word Language for Knowledge Graph Completion",
+      "authors": "Kangyang Luo, Yuzhuo Bai, Cheng Gao, Shuzheng Si, Zhu Liu, Yingli Shen, Zhitong Wang, Cunliang Kong, Wenhao Li, Yufei Huang, Ye Tian, Xuantang Xiong, Lei Han, Maosong Sun",
+      "rank": "Findings",
+      "sha256": "467935f33eb3aef11f050294fa7868cef66210a4794c41433d918ce1df0a98a9",
+      "sourcePdfSha256": "df3e20ea965cfcefb49d8610c626e770b828d069ef8149f6b5604f188fb4afc0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/8d11b395f2c7.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.591/",
+      "conference": "https://aclanthology.org/2025.findings-acl.591/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.591.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 知识图谱双路编码与三元组损失分支",
+      "content": {
+        "zh-CN": {
+          "heading": "知识图谱双路编码与三元组损失分支",
+          "analysis": "左侧缺尾实体的三元组向上分出提示、向下分出子图。中部浅绿语言路径与浅蓝图路径由橙色适配器连接，右侧三列样本和三个损失框让监督关系一一可查。",
+          "draw": "让同一待补全三元组分别指向语言提示和局部子图。中栏将图编码器的输出分送至适配器与三元组分组，语言模型的末位状态单独接入右栏，向上排布池化、分类和三类损失。",
+          "revise": "加宽适配器与右侧分类区之间的走线间隔，避免表示末位状态的长折线贴近融合模块的输入箭头。保留不同实体颜色、目标与正负样本分组以及各损失的索引连线。"
+        }
+      }
+    },
+    {
+      "id": "764bd1ba5520",
+      "title": "CoVE: Compressed Vocabulary Expansion Makes Better LLM-based Recommender Systems",
+      "authors": "Haochen Zhang, Tianyi Zhang, Junze Yin, Oren Gal, Anshumali Shrivastava, Vladimir Braverman",
+      "rank": "Findings",
+      "sha256": "6d25f585aeb79ee970b0e0b49f4e1a70e22555c72bcc8bad87ad73f9c66ab1a5",
+      "sourcePdfSha256": "f940f645859df5b23ecc0a33683eb432d1413f2cc7b025a2e268873c8e021558",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/764bd1ba5520.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.651/",
+      "conference": "https://aclanthology.org/2025.findings-acl.651/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.651.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 推荐词表扩展的冻结与训练分区",
+      "content": {
+        "zh-CN": {
+          "heading": "推荐词表扩展的冻结与训练分区",
+          "analysis": "绿色购买示例位于输入上方，蓝红两段网格分别表示原始和物品嵌入，雪花与火焰符号继续标记预训练权重和适配器的训练状态。",
+          "draw": "由左往右画推荐问题、扩展分词器、拼接嵌入表和权重模块，把新增行置于表格下方，让主权重与低秩适配器用加号汇合后指向分数列。",
+          "revise": "调深图例的浅蓝字，给下方物品嵌入标签留出空白，维持示例中的物品编号对应关系、冻结和可训练区域及最右分数列的原值和次序。"
+        }
+      }
+    },
+    {
+      "id": "f1d96a35cc9f",
+      "title": "Lifelong Model Editing with Graph-Based External Memory",
+      "authors": "Yash Kumar Atri, Ahmed Alaa, Thomas Hartvigsen",
+      "rank": "Findings",
+      "sha256": "64651d57d35a34943f1d609a8cacfb9c5fc53ac04053c3b92bd8d680e3ece22c",
+      "sourcePdfSha256": "46717f00dac58032996a9bf52419a3518a169f03a57eccd5b686f75398bc658b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/f1d96a35cc9f.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.690/",
+      "conference": "https://aclanthology.org/2025.findings-acl.690/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.690.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 双曲图记忆与分层权重更新",
+      "content": {
+        "zh-CN": {
+          "heading": "双曲图记忆与分层权重更新",
+          "analysis": "左列以浅紫图网络层连接知识三元组与圆盘树，中列用绿色权重框和红蓝曲线解释几何更新，右列浅蓝层堆栈标出最终权重的接入位置。",
+          "draw": "将知识示例放在左下，向上引出圆盘树和嵌入曲面。用中列上下两个虚线区域分别展开稳定化与曲率空间内的更新，在右侧逐层画出隐状态与权重接入括号。",
+          "revise": "拉开中列右侧最终权重箭头与虚线回路，放大圆盘内各条曲线的变量标记。保留曲率数值、秩一更新、双重稳定化及各层索引的原有对应。"
+        }
+      }
+    }
+  ]
+}

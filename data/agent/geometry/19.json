@@ -1,7 +1,7 @@
 {
   "purpose": "geometry",
   "page": 19,
-  "pages": 24,
+  "pages": 30,
   "next": "data/agent/geometry/20.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -12,6 +12,37 @@
     "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
   },
   "items": [
+    {
+      "id": "010b6da2f622",
+      "title": "Dynamic Programming for Epistemic Uncertainty in Markov Decision Processes",
+      "authors": "Axel Benyamine, Julien Grand-Clément, Marek Petrik, Michael I. Jordan, Alain Oliviero Durmus",
+      "rank": "Spotlight",
+      "sha256": "75fc6c27c473010e1fa2def431664e9ad92431311b029f45fdc5f2481c0eb342",
+      "sourcePdfSha256": "656501023ffd394a6fdd0cdd7fd5bba003b47ead0e1b0631b0732f50713d05dc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/010b6da2f622.png",
+      "paper": "https://proceedings.mlr.press/v306/benyamine26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61611",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Start",
+      "content": {
+        "zh-CN": {
+          "heading": "双状态转移与概率奖励标注",
+          "analysis": "起点和终点各由一个大圆表示，顶部各绕一条自环。唯一的横箭头从起点通向终点，边旁成对的符号分别给出转移概率与奖励。",
+          "draw": "用等大的空心圆横排起止状态，沿两圆中心连单向箭头，在圆顶画同方向自环。每条边按概率在前、奖励在后的次序标注，变量与其补量分别贴近起点的两条出边。",
+          "revise": "把自环标注与圆弧稍拉开，使两处变量上的波浪号清晰。将跨圆标签居中在横箭头上方，保留终点自环的概率和奖励次序，别误添返回边。"
+        }
+      }
+    },
     {
       "id": "8c74447f4eb1",
       "title": "Position: Amazing Things Come From Having Many Good Models",
@@ -226,37 +257,6 @@
           "analysis": "上层、下层与辅助层横排成三组，各组四个渐变椭圆表示可选机制。多条细色带穿过不同高度的椭圆并彼此交叉，沿线可追踪同一算法的跨层选择。",
           "draw": "并列三层机制，每层用相同的二乘二椭圆阵列放置选项。为每个算法绘一条连续曲线，依次穿过所选机制，随层级切换线色，顶部用同色文字标注层序。",
           "revise": "加深过浅的桃色与淡绿线，在交叉处添加窄白衬边以便追踪。将椭圆标签移出色带经过处，尤其避开右上省略号，逐条核对跨层路径未被接错。"
-        }
-      }
-    },
-    {
-      "id": "1f8cd374f1a1",
-      "title": "Attention on the Sphere",
-      "authors": "Boris Bonev, Max Rietmann, Andrea Paris, Alberto Carpentieri, Thorsten Kurth",
-      "rank": "Poster",
-      "sha256": "737ff907124bc8f30335242ca6c6fcf1541b827604103fd601c19bf20f620d30",
-      "sourcePdfSha256": "2d1eda101c63b91f309393c47aa2d901da67bb4d3c4a27371faf9c611ec44765",
-      "license": "CC-BY-4.0",
-      "rightsEvidence": "https://arxiv.org/abs/2505.11157",
-      "venue": "NeurIPS",
-      "year": 2025,
-      "image": "gallery/2025/NeurIPS/1f8cd374f1a1.png",
-      "paper": "https://arxiv.org/abs/2505.11157",
-      "conference": "https://neurips.cc/virtual/2025/poster/117783",
-      "pdf": "https://arxiv.org/pdf/2505.11157#page=3",
-      "pdfPage": 3,
-      "reference": "Figure 1",
-      "version": "arXiv",
-      "category": "geometry",
-      "layout": "wide",
-      "featured": false,
-      "keywords": "",
-      "content": {
-        "zh-CN": {
-          "heading": "球面邻域从形变到加权",
-          "analysis": "三颗深蓝球保持相同视角和白色采样点，左图黄色邻域近极区收窄，中图改为沿球面展开的圆斑，右图在相同斑块内引入渐变，区分位置权重。",
-          "draw": "让三颗等大球共享经纬采样与两处查询位置。先映射平面矩形窗口，再画等测地距离邻域，最后只给这些邻域施加积分权重渐变，保留极区密集采样点。",
-          "revise": "在黄色区域为白点加深色细边，让高纬点密度可辨。为第三球的渐变单列权重色标，复核中右两球的邻域轮廓、球面取向和采样位置完全对齐。"
         }
       }
     }

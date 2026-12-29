@@ -1,8 +1,8 @@
 {
   "purpose": "comparison",
   "page": 32,
-  "pages": 32,
-  "next": null,
+  "pages": 57,
+  "next": "data/agent/comparison/33.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
     "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
@@ -102,6 +102,161 @@
           "analysis": "三栏都从底部输入向上汇入加法节点。左栏以单片表示标准残差，中栏用叠片和橙框展开三类映射，右栏在相同位置换成绿色投影公式，突出流形约束的作用位置。",
           "draw": "并排画标准残差、超连接和流形约束超连接，统一自下而上的主干、蓝色网络层与加法节点。后两栏用叠片表示多路状态，在残差、前置和后置映射框内对照变换公式。",
           "revise": "对齐三栏加法圆点与蓝色网络层，适当加宽绿色公式框，为投影算子的上下标留白。检查残差支路直接上行，前后映射仍分居网络层两侧，叠片层数保持一致。"
+        }
+      }
+    },
+    {
+      "id": "211bb35d2173",
+      "title": "3D Denoisers are Good 2D Teachers: Molecular Pretraining via Denoising and Cross-Modal Distillation",
+      "authors": "Sungjun Cho, Dae-Woong Jeong, Sung Moon Ko, Jinwoo Kim, Sehui Han, Seunghoon Hong, Honglak Lee, Moontae Lee",
+      "rank": "Paper",
+      "sha256": "e90a5a50da3f3b1cf9a5f44ce56a6ef8c54e0714701045d75e04df51cb463061",
+      "sourcePdfSha256": "c1b2276087f4d5b5b1cd736d2a12181fc6158d6d8f1716e39dfcbdf922d491ba",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2309.04062v1",
+      "venue": "AAAI",
+      "year": 2025,
+      "image": "gallery/2025/AAAI/211bb35d2173.png",
+      "paper": "https://arxiv.org/abs/2309.04062v1",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/31986",
+      "pdf": "https://arxiv.org/pdf/2309.04062v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 分子预训练与微调的三行对照表",
+      "content": {
+        "zh-CN": {
+          "heading": "分子预训练与微调的三行对照表",
+          "analysis": "蓝、橙、绿三行依次放二维图、三维构象和两阶段方法。预训练栏最宽，微调栏用禁用符号标出弃置组件，最右栏的红绿手势便于对齐各方案的利弊。",
+          "draw": "建立预训练、微调、结果三列表格，给各方案统一行底色。前两行从分子示意连至相应编码器和预测头，末行上下分层画去噪与蒸馏，弧线串起两个阶段，并注明下游弃置的编码器。",
+          "revise": "给绿色行内的跨阶段弧线留出单独边距，避免三维编码器上的禁用符号遮字。保留二维和三维输入差别、蒸馏指向与各条结果对应的正负标志。"
+        }
+      }
+    },
+    {
+      "id": "a312182d28a6",
+      "title": "VerilogCoder: Autonomous Verilog Coding Agents with Graph-based Planning and Abstract Syntax Tree (AST)-based Waveform Tracing Tool",
+      "authors": "Chia-Tung Ho, Haoxing Ren, Brucek Khailany",
+      "rank": "Paper",
+      "sha256": "53c5e1fbf04c806dd191b0529478778d9578772ed8706944ac2e7d3de86a479c",
+      "sourcePdfSha256": "152d94e8b9742c467203fb499c1795ec4ac3945f97b9244acec70f1df72ce7f8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.08927v2",
+      "venue": "AAAI",
+      "year": 2025,
+      "image": "gallery/2025/AAAI/a312182d28a6.png",
+      "paper": "https://arxiv.org/abs/2408.08927v2",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/32007",
+      "pdf": "https://arxiv.org/pdf/2408.08927v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 硬件代码规划对照与波形回溯",
+      "content": {
+        "zh-CN": {
+          "heading": "硬件代码规划对照与波形回溯",
+          "analysis": "左半部用红叉和绿勾标出两种规划结果，深浅绿标题区分任务和细节。右半部把两次波形检查与语法树层级并排，橙色信号名贯穿追踪过程。",
+          "draw": "从同一状态转移示例向下和向右引出两套规划，分别标出遗漏项与逐步实现。另起一栏画调试流程，按回溯次数将波形和对应信号树逐行配对。",
+          "revise": "为邻近中间虚线的蓝色代码预留换行空间，统一两幅波形的时间标线。保留状态转移条件、报错次数、每次回溯的信号和最终运算符修正。"
+        }
+      }
+    },
+    {
+      "id": "04c80cc55d8f",
+      "title": "Hierarchical Mixture of Experts: Generalizable Learning for High-Level Synthesis",
+      "authors": "Weikai Li, Ding Wang, Zijian Ding, Atefeh Sohrabizadeh, Zongyue Qin, Jason Cong, Yizhou Sun",
+      "rank": "Paper",
+      "sha256": "eafec8bd2e1af825c2abc9c8cea42db6433ceaea08e03c1ef41ae0782ab9026e",
+      "sourcePdfSha256": "442e9c8f251e7f028018104a4211df094b70890e3d138e25170365a6d568f8ea",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.19225v4",
+      "venue": "AAAI",
+      "year": 2025,
+      "image": "gallery/2025/AAAI/04c80cc55d8f.png",
+      "paper": "https://arxiv.org/abs/2410.19225v4",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/34033",
+      "pdf": "https://arxiv.org/pdf/2410.19225v4#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 相似代码块与整图的专家权重对照",
+      "content": {
+        "zh-CN": {
+          "heading": "相似代码块与整图的专家权重对照",
+          "analysis": "两行代码与图结构上下镜像，橙色块指向局部专家，紫色表示指向整图专家。四列权重靠近同一组粉色专家框，便于比较两个样例的路由差异。",
+          "draw": "将两段含相似循环的程序上下排齐，分别向右连到图构建与池化结果。在两行之间布置块级和图级门控，用节点同色标记来源，并在专家框上下写出各自权重。",
+          "revise": "将蓝色粒度说明移到两组专家之间的独立留白处，放大绿色权重数字。保留两段代码的差异、各权重原值和两种粒度仅作对照示意的限定。"
+        }
+      }
+    },
+    {
+      "id": "1c10c23a4db2",
+      "title": "Rethinking Direct Preference Optimization in Diffusion Models",
+      "authors": "Junyong Kang, Seohyun Lim, Kyungjune Baek, Hyunjung Shim",
+      "rank": "Paper",
+      "sha256": "0c086a2a84830af113a89ed944d8e5a498d04339d84fa34cf10996c436705370",
+      "sourcePdfSha256": "353f638516920dff47c81c1ac2481f12c7c7f7d112c6e5ef33a627a1c6c016c6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.18736v2",
+      "venue": "AAAI",
+      "year": 2026,
+      "image": "gallery/2026/AAAI/1c10c23a4db2.png",
+      "paper": "https://arxiv.org/abs/2505.18736v2",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/37480",
+      "pdf": "https://arxiv.org/pdf/2505.18736v2#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "结构对照 四组提示词的五列生成样例",
+      "content": {
+        "zh-CN": {
+          "heading": "四组提示词的五列生成样例",
+          "analysis": "白底窄缝把生成样本排成四行五列，橙色食物与冷色霓虹按行聚集。同行共用一行提示词，方便横向检查风格和物体位置是否吻合。",
+          "draw": "以提示词为行、生成方法为列，依次排入赛车、猫、像素犬与南瓜耳机的方形样本。把提示词居中放在各行上方，方法和文献标识统一列在底端。",
+          "revise": "给首行较长的提示词增加上下留白，把最下方的引用年份另起一行并对齐。保留五种方法的次序和全部原始生成图，避免裁去车轮或耳机等关键细节。"
+        }
+      }
+    },
+    {
+      "id": "7176cf8d928f",
+      "title": "VendorLink: An NLP approach for Identifying & Linking Vendor Migrants & Potential Aliases on Darknet Markets",
+      "authors": "Vageesh Saxena, Nils Rethmeier, Gijs van Dijck, Gerasimos Spanakis",
+      "rank": "Paper",
+      "sha256": "dd57df15839f9ad97881fb59b99444fe741315f85105fa57cffe2a66d14261ae",
+      "sourcePdfSha256": "292a62dc59d8c2054913c743094bfeade40a4984a2092dca0751ef7366f50698",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/7176cf8d928f.png",
+      "paper": "https://aclanthology.org/2023.acl-long.481/",
+      "conference": "https://aclanthology.org/2023.acl-long.481/",
+      "pdf": "https://aclanthology.org/2023.acl-long.481.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 三栏对照跨市场身份识别",
+      "content": {
+        "zh-CN": {
+          "heading": "三栏对照跨市场身份识别",
+          "analysis": "浅蓝、粉、青三块底色分开三种任务，中栏对称路径汇到相似度，左右两栏向上串联市场与身份组，旁侧竖排标记点明训练要求。",
+          "draw": "让三个任务共享人物圆标与市场方框，沿纵轴铺开输入和识别结果，把成对比较画成双支汇合，将跨市场迁移单独放在最宽一栏。",
+          "revise": "把各栏拥挤的竖排说明移到对应箭头的两端，补足小人组之间的间隔，保留开闭集区别、相似度范围及各阶段训练要求。"
         }
       }
     }

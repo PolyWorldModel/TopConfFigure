@@ -1,5 +1,6 @@
 """Offline acceptance tests for the agent's public entry points."""
 import json
+from argparse import Namespace
 from pathlib import Path
 import shlex
 import subprocess
@@ -51,6 +52,8 @@ class AgentTests(unittest.TestCase):
                 link = page['next']
             self.assertEqual(n, info['count'])
         self.assertEqual(desc['size'],len(found))
+        self.assertEqual(desc['full_language_entries'],12)
+        self.assertEqual(desc['facets'],{k:sorted({d[k] for d in self.items}) for k in agent.FIELDS})
         self.assertEqual(found,self.examples)
         print('Matched',len(found),'references on',len(visited),'pages.')
 
@@ -63,11 +66,30 @@ class AgentTests(unittest.TestCase):
             info, results, record = [cli(*c) for c in cmds[:3]]
             self.assertEqual(info['size'],len(self.items))
             self.assertEqual(results['candidates'][0]['id'],EXAMPLE)
+            self.assertEqual(results['candidates'][0]['purpose'],'heatmap')
+            self.assertTrue(results['candidates'][0]['intent_match'])
             self.assertEqual(record['language'],loc)
             self.assertEqual(record['prompt'],self.examples[EXAMPLE]['content'][loc]['draw'])
 
+    def test_ranking(self):
+        # Keep the original top hits against fixed competing entries. New papers
+        # can legitimately outrank old ones on a broad query in the live catalog.
+        pool = [d for d in self.items if d['featured']]
+        pool += [self.examples[k] for k in ('ee6d26d46481','f55d3cf7088c','560247e4a420')]
+        ui = agent.load('data/interface.json')
+        for query,expected in [('shared scale heatmap',EXAMPLE),('多智能体流程图回退验证','1b8702bf7a9c')]:
+            for lang in agent.LANGUAGES:
+                args = Namespace(query=query,lang=lang,offset=0,limit=3,**dict.fromkeys(agent.FIELDS))
+                self.assertEqual(agent.search(pool,args,ui)['candidates'][0]['id'],expected)
+
     def test_retrieval(self):
-        self.assertEqual(cli('search','多智能体流程图回退验证')['candidates'][0]['id'],'1b8702bf7a9c')
+        top=cli('search','多智能体流程图回退验证')['candidates'][0]
+        self.assertTrue(top['intent_match'])
+        self.assertTrue({'回退','验证'} & set(top['matches']))
+        self.assertEqual(cli('search','STAR-PólyaMath 多智能体流程图回退验证')['candidates'][0]['id'],'1b8702bf7a9c')
+        heat=cli('search','shared scale heatmap')['candidates'][0]
+        self.assertEqual(heat['purpose'],'heatmap')
+        self.assertIn('scale',heat['matches'])
         query = ('search','--purpose','heatmap','--venue','CVPR','--year','2024')
         r = cli(*query)
         self.assertTrue(r['candidates'])
@@ -105,6 +127,34 @@ class AgentTests(unittest.TestCase):
                     f.write_bytes(fake)
                 with self.assertRaisesRegex(ValueError,'reference image'):
                     agent.select([d],d['id'],'draw','en')
+
+    def test_detail_crop(self):
+        from test_gate import full_fixture
+        for key in agent.DETAIL_LOCKS:
+            entry=self.examples[key]
+            actual=cli('get',key,'--mode','revise')
+            self.assertEqual(actual.get('detailCrop'),entry.get('detailCrop'))
+            self.assertEqual(actual['prompt'],entry['content']['zh-CN']['revise'])
+            data=(HOME/self.examples[EXAMPLE]['image']).read_bytes()
+            main=full_fixture(entry,agent.digest(data))
+            crop=main['detailCrop']
+            reviewed={key:agent.record_digest(main)}
+            with tempfile.TemporaryDirectory(dir=HOME) as temp, patch.object(agent,'ROOT',Path(temp)), patch.object(agent,'load',return_value=reviewed):
+                f=Path(temp)/main['image']
+                f.parent.mkdir(parents=True)
+                f.write_bytes(data)
+                detail=Path(temp)/crop['image']
+                for bad in (None,data):
+                    if bad:
+                        detail.write_bytes(bad)
+                    with self.assertRaisesRegex(ValueError,'reference image'):
+                        agent.select([main],key,'draw','en')
+                detail.write_bytes((HOME/crop['image']).read_bytes())
+                for mode in ('draw','revise'):
+                    result=agent.select([main],key,mode,'en')
+                    self.assertEqual(result['detailCrop'],crop)
+                    self.assertEqual(result['image'],main['image'])
+                    self.assertEqual(result['prompt'],main['content']['zh-CN'][mode])
 
     def test_structure_scope(self):
         with tempfile.TemporaryDirectory(dir=HOME) as temp:

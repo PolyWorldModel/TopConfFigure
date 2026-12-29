@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 39,
+  "pages": 66,
+  "next": "data/agent/architecture/40.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "02f4ea0755d6",
+      "title": "Runtime Analysis of Evolutionary NAS for Multiclass Classification",
+      "authors": "Zeqiong Lv, Chao Qian, Yun Liu, Jiahao Fan, Yanan Sun",
+      "rank": "Paper",
+      "sha256": "dd1a1f5af1c19993b77da47e1e766bc04259046662faeb540ce3fc0c6f5462d7",
+      "sourcePdfSha256": "8d04d1ddbec15e114f97ddf111e4665b6c144ca264e3c735e3f0b790de35ec59",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/02f4ea0755d6.png",
+      "paper": "https://proceedings.mlr.press/v267/lv25a.html",
+      "conference": "https://proceedings.mlr.press/v267/lv25a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 分类网络骨架与三类逻辑块的展开",
+      "content": {
+        "zh-CN": {
+          "heading": "分类网络骨架与三类逻辑块的展开",
+          "analysis": "左侧各单元用虚框串起模块和或门，密集黑线接到蓝色神经元列，橙色概率条标出输出，右上另框解释三类逻辑结构。",
+          "draw": "从共同输入扇出多组单元，把每组二值输出连入带偏置的神经元和概率层，用弧形引线展开模块选择区，依次绘制三类逻辑块及符号表。",
+          "revise": "增大左侧权重下标与相邻交叉线的距离，右侧注释按门类型分行对齐，保留各块输入数、与或门连接、二值标记和概率输出顺序。"
+        }
+      }
+    },
+    {
+      "id": "7bc9d508ed12",
+      "title": "TabICL: A Tabular Foundation Model for In-Context Learning on Large Data",
+      "authors": "Jingang Qu, David Holzmüller, Gaël Varoquaux, Marine Le Morvan",
+      "rank": "Paper",
+      "sha256": "cf2bfa34e8826419e78fbc03ecaee287f764dff4c48d0527521e69a2e30ea992",
+      "sourcePdfSha256": "0a8b2b370f55a93af346ab889dd699256def80ef967740cfa876277ff9ae8617",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/7bc9d508ed12.png",
+      "paper": "https://proceedings.mlr.press/v267/qu25d.html",
+      "conference": "https://proceedings.mlr.press/v267/qu25d.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 表格的列嵌入、行交互与上下文学习",
+      "content": {
+        "zh-CN": {
+          "heading": "表格的列嵌入、行交互与上下文学习",
+          "analysis": "上方二维表扩为绿色立体阵列，右侧彩色前缀列沿竖向进入行变换器，再向左回到红底样本交互区，折返布局区分了三个处理尺度。",
+          "draw": "从标明样本轴与特征轴的表格起笔，沿列展开嵌入厚度。用四种颜色贯穿新增前缀、位置编码与行表示，最后分组画出有标签和待预测样本。",
+          "revise": "在左下红框内错开跨样本弧线的峰顶，给训练和测试的分界多留间距，保留所有注意力箭头朝向、四个前缀的拼接次序和预测下标。"
+        }
+      }
+    },
+    {
+      "id": "1fe5f7ccf4d4",
+      "title": "ReViT: Rotational-equivariant Vision Transformers for Neural PDE Solvers",
+      "authors": "Hao Wei, Björn List, Nils Thuerey",
+      "rank": "Paper",
+      "sha256": "578eb807f5fee3bbdf78618a0f04858a0dbf897d077fd4e34a1b959a6baeae72",
+      "sourcePdfSha256": "82ea3515b42c7a7ebe00c0fb24486192435f1b388c6ed46722176c0f50bd817d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/1fe5f7ccf4d4.png",
+      "paper": "https://proceedings.mlr.press/v306/wei26p.html",
+      "conference": "https://proceedings.mlr.press/v306/wei26p.html",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 参考基底金字塔连接对称编解码器",
+      "content": {
+        "zh-CN": {
+          "heading": "参考基底金字塔连接对称编解码器",
+          "analysis": "浅蓝大块重复表示不变处理，窄橙条标识合并和展开，左右虚线分组围绕中央块排列。紫色基底金字塔置于下方，使跨阶段供给关系独立可读。",
+          "draw": "将编码端和解码端围绕瓶颈镜像排布，用宽块表示层内变换，窄条表示分辨率切换。下方单列参考基底模块，按层标注其通往各转换点的连接。",
+          "revise": "把各层基底符号与虚线框下边缘拉开，避免上下标和分支箭头重叠。保持合并先于瓶颈、展开位于瓶颈之后，以及末端重新选基的连线。"
+        }
+      }
+    },
+    {
+      "id": "3d0c7998eb94",
+      "title": "Scalable Event Cloud Network for Event-based Classification",
+      "authors": "Hongwei Ren, Fei Ma, Xiaopeng Lin, Yuetong Fang, Hongxiang Huang, Yue Zhou, Yulong Huang, Haotian Fu, Ziyi Yang, Youxin Jiang, Xiangqian Wu, Bojun Cheng",
+      "rank": "Paper",
+      "sha256": "433aff658ea39ef8c0f30d2c2f87121e4cdfa25e478cfaf00c20fc0ffac339d9",
+      "sourcePdfSha256": "8dbde06105e54e77c565e061b95b34fcf565720a56ad73f2d25d511dfaf693f9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/3d0c7998eb94.png",
+      "paper": "https://proceedings.mlr.press/v306/ren26j.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71098",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 3",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 事件云主干与分层模块拆解",
+      "content": {
+        "zh-CN": {
+          "heading": "事件云主干与分层模块拆解",
+          "analysis": "左侧细长时空盒用粉蓝点区分事件极性，上排粗黑框串起嵌入、层级结构和预测，下方按模块色展开局部运算，便于从整体定位细节。",
+          "draw": "把事件点云沿时间轴竖排在输入端，在上方横向画出重复主干和三路预测，中层单列分组采样，下层并排展开频率、聚合和残差运算。",
+          "revise": "减细相邻模块的双重黑边，扩大采样图中均值与标准差连线的距离，保持各级输入输出维度、循环次数和均值最大值拼接方式。"
+        }
+      }
+    },
+    {
+      "id": "86863a692aa7",
+      "title": "Beyond Global Alignment: Fine-Grained Motion-Language Retrieval via Pyramidal Shapley-Taylor Learning",
+      "authors": "Hanmo Chen, Guangtao Lyu, Chenghao Xu, Jiexi Yan, Xu Yang, Cheng Deng",
+      "rank": "Paper",
+      "sha256": "6622ebb60aa53a3f0f81292b198e0faa52dadb3b5017baef4267e2fbf9dee3b9",
+      "sourcePdfSha256": "820f4090293bebf1ad62f04f87c7b1059a0654e53377af36e1b850144e055d91",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/86863a692aa7.png",
+      "paper": "https://proceedings.mlr.press/v306/chen26cx.html",
+      "conference": "https://proceedings.mlr.press/v306/chen26cx.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 动作与语言双侧汇入三级对齐金字塔",
+      "content": {
+        "zh-CN": {
+          "heading": "动作与语言双侧汇入三级对齐金字塔",
+          "analysis": "浅黄动作块与浅蓝文本块从两翼汇向塔心，关节、片段和整体三层自下而上收窄。棕色立方体突出了交互强度，与下方圆点对齐示意分工清晰。",
+          "draw": "用错层透视画出三层金字塔，左右镜像安排动作与文本编码、压缩和分组。让对应粒度的箭头进入各层，在底层和中层分别用深浅立方格表示交互，用成对圆点表示投影后的距离关系。",
+          "revise": "把斜放的三级对齐标签移出边线，给塔心立方体轴名和损失下标留白。保持两侧压缩顺序、各损失的连线端点、深色代表较强交互及实虚箭头的距离含义。"
+        }
+      }
+    },
+    {
+      "id": "9246c37bf876",
+      "title": "Beyond Language Modeling: An Exploration of Multimodal Pretraining",
+      "authors": "Shengbang Tong, David Fan, John Nguyen, Ellis L Brown Ii, Gaoyue Zhou, Shengyi Qian, Boyang Zheng, Théophane Vallaeys, Rob Fergus, Naila Murray, Marjan Ghazvininejad, Mike Lewis, Nicolas Ballas, Amir Bar, Michael Rabbat, Jakob Verbeek, Luke Zettlemoyer, Koustuv Sinha, Yann Lecun, Saining Xie",
+      "rank": "Paper",
+      "sha256": "ff427adc14797febc1b205bd7581039602623b1d4d2868bc96a05c14fcdd9471",
+      "sourcePdfSha256": "a1ffd151462c74ec953f5f6d2728d10f644733401d2bf93257d90ab4f1adc7c4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/9246c37bf876.png",
+      "paper": "https://proceedings.mlr.press/v306/tong26c.html",
+      "conference": "https://proceedings.mlr.press/v306/tong26c.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 双输入双预测共享自回归模型",
+      "content": {
+        "zh-CN": {
+          "heading": "双输入双预测共享自回归模型",
+          "analysis": "虚线框内两端各自对齐输入模块与预测任务，中间一条通栏灰块显示共享模型。框外五枚浅色标签构成研究维度索引，使读者能区分模型结构和实验议题。",
+          "draw": "在圆角虚线边界内排三层，底层并列放文本分词器和视觉编码器，中间用一条跨双栏的共享模块，顶层分列对应的下一步预测目标。沿框外横向箭头平铺五项实验维度。",
+          "revise": "让左右预测标题与下方各自的输入模块严格居中，增加底部浅灰箭头与白底的反差。保留下一文本词元与下一视觉状态的区别，不把五个研究维度接成模型内部步骤。"
+        }
+      }
+    },
+    {
+      "id": "616d75f9dc6f",
+      "title": "End-to-End Compression for Tabular Foundation Models",
+      "authors": "Guri Zabërgja, Rafiq Kamel, Arlind Kadra, Christian M. M. Frey, Josif Grabocka",
+      "rank": "Paper",
+      "sha256": "236d99d71f6992d5c8feb5d9c09e316496f55f3ae6d93145663c183290fd7767",
+      "sourcePdfSha256": "521de07dfdf25949a76cb5f5bcbd97b5afa4470ee4110ef6b0ed9f4dc04f6601",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.05649v2",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/616d75f9dc6f.png",
+      "paper": "https://arxiv.org/abs/2602.05649v2",
+      "conference": "https://icml.cc/virtual/2026/poster/65994",
+      "pdf": "https://arxiv.org/pdf/2602.05649v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 压缩器与预测器双塔连接图",
+      "content": {
+        "zh-CN": {
+          "heading": "压缩器与预测器双塔连接图",
+          "analysis": "浅蓝嵌入层托起两套绿橙交替的变换模块，左塔顶部的压缩数据经粉色感知机向下接入右塔。外围张量形状标注贯穿输入和预测，便于核对拼接前后维度。",
+          "draw": "使压缩与预测两塔都从下向上阅读，以同色方块交替表示注意力和转置操作。把训练数据与占位数据接入左塔，压缩结果绕至右塔测试嵌入上方，再从顶部线性层引出预测。",
+          "revise": "拉开两塔之间的层数标记与折线，将右侧拼接式和尺寸说明分行对齐。保持压缩子集的索引范围、两套独立嵌入记号、转置与注意力顺序及最终测试切片。"
+        }
+      }
+    },
+    {
+      "id": "f4666ed1e2c8",
+      "title": "Learning-to-Optimize via Deep Unfolded Flows",
+      "authors": "Augustinos D Saravanos, Oswin So, H M Sabbir Ahmad, Chuchu Fan",
+      "rank": "Paper",
+      "sha256": "3de43f0f4a7b079c9500c3a034c1c8b58b7063d4ac7f3c44192e98b23eee80b0",
+      "sourcePdfSha256": "afe805e27d5efa7b9ce4c3dbbed8a18c71f3c78547bd49a0b0c6eae0e5bf7e35",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/f4666ed1e2c8.png",
+      "paper": "https://proceedings.mlr.press/v306/saravanos26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63176",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 3",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 流模型迭代展开与上下文支路",
+      "content": {
+        "zh-CN": {
+          "heading": "流模型迭代展开与上下文支路",
+          "analysis": "首轮、中间轮和末轮以相同的橙红双框水平展开，绿色上下文框从下方接入每一轮，最右的淡紫色损失框标出统一训练终点。",
+          "draw": "从左向右挑出首、中、末三个迭代步骤，让每轮输入既沿主线进入流模型又分到下方上下文支路，将最后一轮状态接至训练损失。",
+          "revise": "增加相邻迭代上标与省略号的距离，放大浅绿框中的函数与梯度符号，保留按轮生成上下文的支路及最终状态到损失的单向连接。"
+        }
+      }
+    }
+  ]
+}

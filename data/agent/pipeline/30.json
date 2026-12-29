@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 30,
+  "pages": 56,
+  "next": "data/agent/pipeline/31.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "0e0cf6a8992e",
+      "title": "Small Language Models Need Strong Verifiers to Self-Correct Reasoning",
+      "authors": "Yunxiang Zhang, Muhammad Khalifa, Lajanugen Logeswaran, Jaekyeom Kim, Moontae Lee, Honglak Lee, Lu Wang",
+      "rank": "Findings",
+      "sha256": "b5fb9d6f4e0628d42dde21bc0f86bc49655b8b1481cebcd606b40a1b1a61af30",
+      "sourcePdfSha256": "19a4dd2f5f33b614163c05bcf6e08eb1111295d4e5506d4143f8087b3c001609",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/0e0cf6a8992e.png",
+      "paper": "https://aclanthology.org/2024.findings-acl.924/",
+      "conference": "https://aclanthology.org/2024.findings-acl.924/",
+      "pdf": "https://aclanthology.org/2024.findings-acl.924.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 批评筛选与自我纠错的四步训练",
+      "content": {
+        "zh-CN": {
+          "heading": "批评筛选与自我纠错的四步训练",
+          "analysis": "四列白底模型框共用相同尺度，蓝题、橙解、紫评、绿标串起步骤，漏斗和虚线把筛选后的批评送入下一栏，灰罩指出训练遮蔽区。",
+          "draw": "按采样判分、借助正确解生成批评、尝试纠正和监督微调分四列，用竖向彩条排出每次输入，在第二列下方用漏斗接到第三列。",
+          "revise": "加宽第三列底部批评条与虚线路径的间隙，把图例对齐到最右列下沿，保留正确性标记、待验证问号及最终不计入损失的灰罩边界。"
+        }
+      }
+    },
+    {
+      "id": "d871cd648e04",
+      "title": "Teaching an Old LLM Secure Coding: Localized Preference Optimization on Distilled Preferences",
+      "authors": "Mohammad Saqib Hasan, Saikat Chakraborty, Santu Karmaker, Niranjan Balasubramanian",
+      "rank": "Paper",
+      "sha256": "8fefeecce4033a94c73e65ad9bcd09542033b3a771e68e5d63cca2dda97d8519",
+      "sourcePdfSha256": "03560c37e23ff9a3eff23cb8a5b778162916397f25772a6235fc5a31cd755d29",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/d871cd648e04.png",
+      "paper": "https://aclanthology.org/2025.acl-long.1263/",
+      "conference": "https://aclanthology.org/2025.acl-long.1263/",
+      "pdf": "https://aclanthology.org/2025.acl-long.1263.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 从代码样本修订到偏好配对的三段图",
+      "content": {
+        "zh-CN": {
+          "heading": "从代码样本修订到偏好配对的三段图",
+          "analysis": "上层横排展示两次模型调用及其间的分析环节，下层用虚线分开数据字段和训练示意。粉绿区分两类代码，淡黄标记推理，跨区可追踪同一字段。",
+          "draw": "将样本生成与分析修订串成一条横向主线，前后各放一列等宽色块表示记录内容。在下方左侧按字段拆解记录，右侧以两组纵向小图表现训练目标的变化。",
+          "revise": "放大两列中间发生变化的代码标签，拉开下方偏好比较符与左右色块的间距。保持两次模型调用次序、字段颜色映射和配对优先方向。"
+        }
+      }
+    },
+    {
+      "id": "de84046e9a66",
+      "title": "GigaSpeech 2: An Evolving, Large-Scale and Multi-domain ASR Corpus for Low-Resource Languages with Automated Crawling, Transcription and Refinement",
+      "authors": "Yifan Yang, Zheshu Song, Jianheng Zhuo, Mingyu Cui, Jinpeng Li, Bo Yang, Yexing Du, Ziyang Ma, Xunying Liu, Ziyuan Wang, Ke Li, Shuai Fan, Kai Yu, Wei-Qiang Zhang, Guoguo Chen, Xie Chen",
+      "rank": "Paper",
+      "sha256": "3fc7f72a428b84dff6d26775e621f91f9f51315c22845d14b20268e112b705f5",
+      "sourcePdfSha256": "bc50b80fdc133fb1c00b2d5a8df53b943f34d852c03ffa34b98150a76375c272",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/de84046e9a66.png",
+      "paper": "https://aclanthology.org/2025.acl-long.135/",
+      "conference": "https://aclanthology.org/2025.acl-long.135/",
+      "pdf": "https://aclanthology.org/2025.acl-long.135.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 语音语料的双路转写与标签迭代",
+      "content": {
+        "zh-CN": {
+          "heading": "语音语料的双路转写与标签迭代",
+          "analysis": "红色阶段名搭配虚线框，将采集、划分和转写从左向右展开。自动和人工两路上下分离，绿底过滤区下接蓝底精修区，回折箭头交代教师模型如何更新。",
+          "draw": "左侧竖排语音采集步骤，在数据划分处将训练集引向自动转写、开发测试集引向人工转写。沿上路布置对齐和过滤模块，右下画标签精修回路，在两行末端分别标出原始版和精修版。",
+          "revise": "增加精修区四个步骤的文字空间，将回折箭头抬高以避开人物图标。核对回路落点仍指向教师推断步骤，保留过滤顺序和两路数据集分别对应的转写方式。"
+        }
+      }
+    },
+    {
+      "id": "54bd06c0c82b",
+      "title": "Scalable Vision Language Model Training via High Quality Data Curation",
+      "authors": "Hongyuan Dong, Zijian Kang, Weijie Yin, Xiao Liang, Chao Feng, Jiao Ran",
+      "rank": "Paper",
+      "sha256": "3e117eb7c0c6703a7504d0c4fd4aad3b5201a6275f1d7f8dc22e2b9a583283f0",
+      "sourcePdfSha256": "7ab1d1e604ee25cd83174d9f66a225c6fb1ed8b66ca583a404b00b34997ee8a3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/54bd06c0c82b.png",
+      "paper": "https://aclanthology.org/2025.acl-long.1595/",
+      "conference": "https://aclanthology.org/2025.acl-long.1595/",
+      "pdf": "https://aclanthology.org/2025.acl-long.1595.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 预训练与监督微调的三层横向路线图",
+      "content": {
+        "zh-CN": {
+          "heading": "预训练与监督微调的三层横向路线图",
+          "analysis": "橙色虚线划开预训练和监督微调，两列都从顶部组件状态过渡到蓝底数据处理和绿底趋势图，便于把各步训练与对应的数据准备联系起来。",
+          "draw": "按时间顺序在顶行串联五组模型堆栈，用蓝橙色和图标区分冻结与训练。中层分别展示描述数据生成和指令数据筛选，底层对齐规模趋势曲线与三阶段课程配比饼图。",
+          "revise": "给底部曲线标题和饼图图例增加字号，将跨阶段长箭头放在两块虚框之间的空隙。保留各组件每步的训练状态、配比扇区、趋势曲线及分叉对应关系。"
+        }
+      }
+    },
+    {
+      "id": "6d7c3527483c",
+      "title": "Self-Taught Agentic Long Context Understanding",
+      "authors": "Yufan Zhuang, Xiaodong Yu, Jialian Wu, Ximeng Sun, Ze Wang, Jiang Liu, Yusheng Su, Jingbo Shang, Zicheng Liu, Emad Barsoum",
+      "rank": "Paper",
+      "sha256": "0ef3b0c976619ac2b8c1430efbd3b7343060d92676067b5b3f998b1b2da39c4e",
+      "sourcePdfSha256": "3078015b3c656064c970ac5cb2727af1d39703c0b3c2a61b3370a4bbe3577642",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/6d7c3527483c.png",
+      "paper": "https://aclanthology.org/2025.acl-long.275/",
+      "conference": "https://aclanthology.org/2025.acl-long.275/",
+      "pdf": "https://aclanthology.org/2025.acl-long.275.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 长文问答的澄清回路与路径蒸馏",
+      "content": {
+        "zh-CN": {
+          "heading": "长文问答的澄清回路与路径蒸馏",
+          "analysis": "左侧以红绿答案和黄色段落定位条对照两种答法，中间浅黄椭圆分别容纳单条路径和正负路径对。右侧紫色检索区与下方单向推断链区分数据构造和使用阶段。",
+          "draw": "围绕同一道长文问题，在左边布置直接回答和逐步澄清的实例。中间从带条件回边的采样图分出两类训练数据，分别连到下方两个连续训练阶段，右边配套绘制构造与推断细节。",
+          "revise": "把中央回边的错误条件和终止条件分别移近对应箭头，增大路径对内两行圆点的间距。保留轮数不等式、两个阶段各自的数据来源和推断时不扩展路径的画法。"
+        }
+      }
+    },
+    {
+      "id": "10e652717abc",
+      "title": "DRAG: Distilling RAG for SLMs from LLMs to Transfer Knowledge and Mitigate Hallucination via Evidence and Graph-based Distillation",
+      "authors": "Jennifer Chen, Aidar Myrzakhan, Yaxin Luo, Hassaan Muhammad Khan, Sondos Mahmoud Bsharat, Zhiqiang Shen",
+      "rank": "Paper",
+      "sha256": "2d846243bcee6217133556a5d5116d575e28623fb515f9b6de65219a12d088ab",
+      "sourcePdfSha256": "4bfc9147ff4147d35f354d2bb73a9e4c626d9b28ac085c0ab4a05408b3ae5b76",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/10e652717abc.png",
+      "paper": "https://aclanthology.org/2025.acl-long.358/",
+      "conference": "https://aclanthology.org/2025.acl-long.358/",
+      "pdf": "https://aclanthology.org/2025.acl-long.358.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 证据筛选与关系图蒸馏的折返流程",
+      "content": {
+        "zh-CN": {
+          "heading": "证据筛选与关系图蒸馏的折返流程",
+          "analysis": "上排青色证据条由左向右经过漏斗，下排蓝灰节点从右向左依次简化和筛选。红色虚线单独把证据送到回答模块，说明文本与图关系如何汇合。",
+          "draw": "从左上问题卡展开多条编号证据，穿过滤器后在右侧向下生成实体对与关系。沿底部反向排列多重图、简化图和筛选结果，另从上排选中证据引出虚线直达回答收集区。",
+          "revise": "加宽底排实体对节点，避免长词出现逐字母断行，给红色虚线和黑色折返线各留一条通道。保留筛选前后的编号、多条关系的原始配对及最终评价方向。"
+        }
+      }
+    },
+    {
+      "id": "bf2ed5aef5a6",
+      "title": "Sample-Efficient Human Evaluation of Large Language Models via Maximum Discrepancy Competition",
+      "authors": "Kehua Feng, Keyan Ding, Tan Hongzhi, Kede Ma, Zhihua Wang, Shuangquan Guo, Cheng Yuzhou, Ge Sun, Guozhou Zheng, Qiang Zhang, Huajun Chen",
+      "rank": "Paper",
+      "sha256": "730c4b70bca677f537942755f11b90c3ef85cb207e7c9625a038da47b8f64c87",
+      "sourcePdfSha256": "0205219eeb4d847037dd49daade07a76e423d2ff779bccdbf77fde49803d9ec3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/bf2ed5aef5a6.png",
+      "paper": "https://aclanthology.org/2025.acl-long.535/",
+      "conference": "https://aclanthology.org/2025.acl-long.535/",
+      "pdf": "https://aclanthology.org/2025.acl-long.535.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 从指令演化到模型排名的四栏人评图",
+      "content": {
+        "zh-CN": {
+          "heading": "从指令演化到模型排名的四栏人评图",
+          "analysis": "顶部方框以黑箭头串联四个阶段，蓝色叠卡展现指令池，红色虚线标出所选任务。最宽的淡黄栏并排放两份回答和三种评价选择，右端奖牌栏收束到全局排名。",
+          "draw": "从左到右安排指令演化、竞赛筛选、人工比较和评分排名四栏。将选中的任务卡在评测栏顶部再现，用分叉线接到两份模型输出，下面排列左胜、平局、右胜三个选项。",
+          "revise": "将评测区两张答卷的首行和末行标记对齐，给中间平局选项独立留白。保留题目中行数和韵式约束、两份输出的实际行数及最终排名示例，勿替评审预选胜方。"
+        }
+      }
+    },
+    {
+      "id": "76c21b2ee18c",
+      "title": "Pre^3: Enabling Deterministic Pushdown Automata for Faster Structured LLM Generation",
+      "authors": "Junyi Chen, Shihao Bai, Zaijun Wang, Siyu Wu, Chuheng Du, Hailong Yang, Ruihao Gong, Shengzhong Liu, Fan Wu, Guihai Chen",
+      "rank": "Paper",
+      "sha256": "f7d9cc23c49cab4ffc79bd5a1ca5a581ca08db7aaa8e75a1708513ba7934ba10",
+      "sourcePdfSha256": "57f36514e654be1fe5902210917cbcda84773274590eea381f9560cf257d2c2f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/76c21b2ee18c.png",
+      "paper": "https://aclanthology.org/2025.acl-long.551/",
+      "conference": "https://aclanthology.org/2025.acl-long.551/",
+      "pdf": "https://aclanthology.org/2025.acl-long.551.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 文法到受约束生成的四格回转图",
+      "content": {
+        "zh-CN": {
+          "heading": "文法到受约束生成的四格回转图",
+          "analysis": "蓝底两格分别安放文法输入与生成结果，绿底两格容纳自动机构造及优化。灰色粗箭头沿顺时针方向串联四格，红蓝橙编号把状态图内的改动对应到说明。",
+          "draw": "从左上角的文法片段与状态转移图出发，右上画带栈示意的自动机构造过程。向下接两组边优化小图，最后向左连接状态、掩码、概率和输出向量，用粗箭头区别模块间跳转。",
+          "revise": "将构造区的三种编号紧贴对应边并增大栈操作标注，收窄右侧回转箭头以留白。保留全部状态编号、边的方向和实虚样式，维持生成区各向量的运算关系。"
+        }
+      }
+    }
+  ]
+}

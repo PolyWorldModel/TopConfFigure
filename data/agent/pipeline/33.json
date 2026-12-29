@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 33,
+  "pages": 56,
+  "next": "data/agent/pipeline/34.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "d7def957b331",
+      "title": "Adapt-$\\infty$: Scalable Continual Multimodal Instruction Tuning via Dynamic Data Selection",
+      "authors": "Adyasha Maharana, Jaehong Yoon, Tianlong Chen, Mohit Bansal",
+      "rank": "Paper",
+      "sha256": "f1a810f3bad5f44668563b86f488378edb09997b812462b56000e4438efb0239",
+      "sourcePdfSha256": "abfa733b4fd24caf25dcc8b21ad3e50895de64c15ea26f11d4e1ddd5237accab",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=EwFJaXVePU",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/d7def957b331.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/a6610efd6c767f63343a4ab28505212e-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30379",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/a6610efd6c767f63343a4ab28505212e-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 持续指令微调的数据筛选与回流",
+      "content": {
+        "zh-CN": {
+          "heading": "持续指令微调的数据筛选与回流",
+          "analysis": "左上时间线把多批文件送进蓝色数据池，右侧四色椭圆将梯度聚类与逐簇评分相连。底部训练虚线和剪枝后的实线回流分开，能区分用于训练与长期保留的样本。",
+          "draw": "从时间轴向下收集新数据，向右展开梯度向量矩阵和聚类结果，顺时针转到逐簇选择评分函数。将选中样本的训练路径画成虚线，另把去冗余后的样本接回数据池。",
+          "revise": "调整底部虚线与模型图标的间距，拉开相近样本和远距样本说明的引线。保持四类颜色在各步骤对应、先筛选后永久剪枝的次序以及两条去向不同的路径。"
+        }
+      }
+    },
+    {
+      "id": "638962e11648",
+      "title": "AnoLLM: Large Language Models for Tabular Anomaly Detection",
+      "authors": "Che-Ping Tsai, Ganyu Teng, Phillip Wallis, Wei Ding",
+      "rank": "Paper",
+      "sha256": "859fff1f437e4ff602e1dc7edd1d0270b76bcac9c631d0e528b00ad3034d3d85",
+      "sourcePdfSha256": "89e99f73fde86b3aa15787e137a20aac834128255b70ca49451e7f1e4cafa723",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=7VkHffT5X2",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/638962e11648.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/165bbd0a0a1b9470ec34d5afec582d2e-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30820",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/165bbd0a0a1b9470ec34d5afec582d2e-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 表格行转文本的训练与打分",
+      "content": {
+        "zh-CN": {
+          "heading": "表格行转文本的训练与打分",
+          "analysis": "左侧两张表共享列宽，深绿和浅粉分别对应右栏训练与推理区域。中央灰箭头说明共同预处理，右下成叠的细长文本条将同一行的重复排列具象化。",
+          "draw": "把训练表与测试表上下对齐，在两表右方画贯穿两行的预处理箭头。上排用不同字段次序的句子指向模型，下排用带括号的文本叠片回接模型，以椭圆收束评分输出。",
+          "revise": "提高灰箭头上分箱与排列文字的对比度，放大推理叠片最前一行的字。逐项保留表中数值、转换后的文本示例、重复次数符号和模型到负对数似然的箭头。"
+        }
+      }
+    },
+    {
+      "id": "55d7dcb17ad5",
+      "title": "Bridging and Modeling Correlations in Pairwise Data for Direct Preference Optimization",
+      "authors": "Yuxin Jiang, Bo Huang, Yufei Wang, Xingshan Zeng, Liangyou Li, Yasheng Wang, Xin Jiang, Lifeng Shang, Ruiming Tang, Wei Wang",
+      "rank": "Paper",
+      "sha256": "f49f0450183ce1b69c19a7c0e8e2f8347b0c4f40d62ff20dd5afd9e679381849",
+      "sourcePdfSha256": "c5be2cb701e2c7e2ba117c26783cb129bfa5143272e7d5310c8e7addaca5acc3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=hRwxZmcvW9",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/55d7dcb17ad5.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/d41760ec1e2db105e63e98393648c763-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28762",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/d41760ec1e2db105e63e98393648c763-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 成对回答的局部改写与词元置信度",
+      "content": {
+        "zh-CN": {
+          "heading": "成对回答的局部改写与词元置信度",
+          "analysis": "虚线隔开上方改写和下方建模。蓝框给出参考，橙框与绿框贯穿原回答和改写结果，下排局部底色与同色小数让读者找到差异词及其置信度。",
+          "draw": "上半幅把问题和原回答上下排齐，在改写箭头上方放参考回答，用铅笔芯片表示模型。下半幅将两版文字上下对照，框选变动词元，经过策略网络后在相应词元上方写出置信度。",
+          "revise": "拉开右下两行文字之间的距离，为紧邻的橙色小数预留独立标注行。保持每个数与原词元逐一对应，保留参考回答、原回答、合成回答三种符号和差异双向箭头。"
+        }
+      }
+    },
+    {
+      "id": "f75cf0792760",
+      "title": "DiffPuter: Empowering Diffusion Models for Missing Data Imputation",
+      "authors": "Hengrui Zhang, Liancheng Fang, Qitian Wu, Philip S. Yu",
+      "rank": "Paper",
+      "sha256": "80ec5eed5e0ceafa2930038657963a2c36249f3499998495a26d726766052c03",
+      "sourcePdfSha256": "b9592af7331430d424d83d4ea27504a699d35cd162e1603394a05fa45245f624",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=3fl1SENSYO",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/f75cf0792760.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/9e2ad37b8899366767df9319efc6f4de-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/31061",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/9e2ad37b8899366767df9319efc6f4de-Paper-Conference.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 缺失值表格在扩散模型两步间往返",
+      "content": {
+        "zh-CN": {
+          "heading": "缺失值表格在扩散模型两步间往返",
+          "analysis": "上下两排表格呈回形阅读次序，左上虚框定位缺项，中间按列着浅色表示均值初填。右侧虚线外框分开红蓝两步，表格内对应位置的彩色数值让更新过程可追踪。",
+          "draw": "把原始表、独热编码表和均值初始化表沿上排展开，右侧并列两个迭代框，用相反方向的箭头区分参数同步与缺项同步。下排从右向左经过最大值选择和解码，落到填补后的表格。",
+          "revise": "在迭代框间留出更宽的同步箭头通道，分开首次进入的曲线与返回解码的水平线。逐格保留观测值和填补值、两个阶段各自固定的变量以及迭代次数标识。"
+        }
+      }
+    },
+    {
+      "id": "2702f5d810da",
+      "title": "Direct Post-Training Preference Alignment for Multi-Agent Motion Generation Model Using Implicit Feedback from Pre-training Demonstrations",
+      "authors": "Thomas Tian, Kratarth Goel",
+      "rank": "Paper",
+      "sha256": "5c73b37afd2781ba7604f4f8fa5fe5bb7fa0fd413833c1b9e9e472926a124e44",
+      "sourcePdfSha256": "1b8b7861939ad64c737f861a92ce57eb0f8308e09c481d801b219c6409a5ecfa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=8UFG9D8xeU",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/2702f5d810da.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/cfdeb275d3955a1305f27be1f3589aa4-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30765",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/cfdeb275d3955a1305f27be1f3589aa4-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 交通轨迹采样与偏好对齐回路",
+      "content": {
+        "zh-CN": {
+          "heading": "交通轨迹采样与偏好对齐回路",
+          "analysis": "蓝色长条承载逐步运动预测，灰色外弧表示采样，橙色反向弧表示偏好对齐。右侧深紫热图与轨迹按列配对，红绿边框对应上方偏好表达式。",
+          "draw": "从车辆、信号灯和道路图形引入场景编码，沿预测条上下排布概率曲线与历史输入。在采样库和模型之间画反向双弧，右端并排摆放两个候选与专家轨迹。",
+          "revise": "把绿色与红色候选框内的细道路适当加深，并在上方公式缩略图同步添加勾叉标记。维持专家示例独立位置、候选比较顺序和自回归箭头的时间索引。"
+        }
+      }
+    },
+    {
+      "id": "702c610f7ced",
+      "title": "Divide and Translate: Compositional First-Order Logic Translation and Verification for Complex Logical Reasoning",
+      "authors": "Hyun Ryu, Gyeongman Kim, Hyemin S. Lee, Eunho Yang",
+      "rank": "Paper",
+      "sha256": "f5342415100a4f0b872692cdf932da530606d1ce9fd084856f4a2c9413c1ddd4",
+      "sourcePdfSha256": "25ad6221e8add7ad4433942377659eea7f55ef165dc97591d321eabecb1c3b2f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=09FiNmvNMw",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/702c610f7ced.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/3e592c571de69a43d7a870ea89c7e33a-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/31268",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/3e592c571de69a43d7a870ea89c7e33a-Paper-Conference.pdf#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "ICLR Proceedings",
+      "category": "pipeline",
+      "layout": "square",
+      "featured": false,
+      "keywords": "算法流程 逻辑翻译候选集与反解释检验",
+      "content": {
+        "zh-CN": {
+          "heading": "逻辑翻译候选集与反解释检验",
+          "analysis": "上下两大浅绿面板由一条白色公式带衔接，叠页表示多种依赖解析，红色编号追踪候选式。下方蓝绿分组与相交圆相呼应，便于核查最后的淘汰理由。",
+          "draw": "从目标句和声明两栏开始，分步画出依赖结构、子句累积及逻辑翻译。将候选式汇成编号清单，按等价性分为两色组，下面以两幅集合图展示反解释检验并指向输出。",
+          "revise": "增加白色公式带两列之间的间距，将底部集合图的解释文字对齐。保留六个候选式及各自量词、否定范围、等价分组和被排除的组别，不能把空集与可满足实例互换。"
+        }
+      }
+    },
+    {
+      "id": "186e815c7fb1",
+      "title": "Grounding Video Models to Actions through Goal Conditioned Exploration",
+      "authors": "Yunhao Luo, Yilun Du",
+      "rank": "Paper",
+      "sha256": "53ed4ce73f243e3d792830c75189dfe3e638316b8965e3e2d667447287fcea25",
+      "sourcePdfSha256": "d3ed1e7e509ac9ee8373fcac344586bc2d99a08e4d510162fa70b54b58c31052",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=G6dMvRuhFr",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/186e815c7fb1.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/e6643cfb7da77f9a4349df318e97aa3f-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30300",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/e6643cfb7da77f9a4349df318e97aa3f-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 视频目标与经验回放的策略闭环",
+      "content": {
+        "zh-CN": {
+          "heading": "视频目标与经验回放的策略闭环",
+          "analysis": "蓝绿地球居中分隔深蓝策略图标与右侧回放库，顶部浅蓝视频模块通过目标帧指向策略。底部虚线绕开实体交互箭头，单独标明训练信号的来源和去向。",
+          "draw": "让环境占据中心，左侧策略用两根反向实线分别表示动作和观测，右边接圆柱形回放库。上方模块接收任务文字和环境观测，再把目标帧引向策略，底部用虚线回接训练信号。",
+          "revise": "拉开两根反向实线与动作小图标之间的空隙，把上下两处观测标签紧靠各自箭头。维持视频模型的闭锁、策略的开锁、环境无奖励标记以及从回放库返回的虚线方向。"
+        }
+      }
+    },
+    {
+      "id": "67fbe6c36956",
+      "title": "Improving Large Language Model Planning with Action Sequence Similarity",
+      "authors": "Xinran Zhao, Hanie Sedghi, Bernd Bohnet, Dale Schuurmans, Azade Nova",
+      "rank": "Paper",
+      "sha256": "36cca9d855705fd58a2cad638da81a9b2014458e636a59dd0e986f8fb99b4ecf",
+      "sourcePdfSha256": "919b129b18890d59fa04adc27f025796b2669a4078e79d1a2296031c54a606ec",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=tpGkEgxMJT",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/67fbe6c36956.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/b18c6549c77411d92e645027a25838a8-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28022",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/b18c6549c77411d92e645027a25838a8-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 动作序列筛选与双阈值聚类流程",
+      "content": {
+        "zh-CN": {
+          "heading": "动作序列筛选与双阈值聚类流程",
+          "analysis": "候选样例画成叠卡，黑色栏头区分任务与生成计划。蓝、橙、绿三支箭头把抽取、回查和筛选拆开，右下方的灰绿几何符号与双阈值椭圆说明聚类取样。",
+          "draw": "从左侧浅黄候选池开始，用叠卡呈现样例与参考动作。把测试任务放在三条往返箭头上方，依次接初始计划、单任务候选池和采样池。右下画两圈相似度阈值及样例图例，向上接语言模型并向左输出最终计划。",
+          "revise": "把双阈值标注分别贴近对应的椭圆轮廓，给右上循环符号和计划卡之间留出空隙。保留形状类别、选择状态、反向相似度计算箭头和可选迭代所覆盖的第二至第五步。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 50,
+  "pages": 56,
+  "next": "data/agent/pipeline/51.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "ed9212b277a7",
+      "title": "Learning When and How to Intervene: A Hindsight-Distilled Sentinel for Coding Agents",
+      "authors": "Jiangrui Zhao, Chenglong Li, Meng Zhang, Xiaoting Du",
+      "rank": "Paper",
+      "sha256": "67046793000b36b5e8702e4ad161b808ee44ec3a92d8e3719fb975c63ad33a67",
+      "sourcePdfSha256": "2d46bc2d6591ca13a32d19985189b5a01fa1bdad9408ec047bf79fb5628062f4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.39957v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/ed9212b277a7.png",
+      "paper": "https://arxiv.org/abs/2609.39957v1",
+      "conference": "https://openreview.net/forum?id=fjfeXdBS5s",
+      "pdf": "https://arxiv.org/pdf/2609.39957v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 训练时回看结果与部署时三路干预",
+      "content": {
+        "zh-CN": {
+          "heading": "训练时回看结果与部署时三路干预",
+          "analysis": "上部三栏按证据、蒸馏与反馈展开，用橙色圆点与灰色斜纹区分未来轨迹是否可见。下部通栏只展示历史前缀和待定动作，绿橙红三路决策在执行端重新汇合。",
+          "draw": "在训练区并排设置三个阶段，先上下对齐带结果和遮盖结果的轨迹，再把教师判断及人工监督汇入轻量判别器。另起一条部署路径，从待执行动作引出放行、引导、询问三条分支。",
+          "revise": "给教师的二类判断与轻量判别器的三类输出分别预留标签栏，拉开右下反馈回线与部署区边界的距离。保持未来信息限于训练、人工暂停标签的来源和各类干预去向。"
+        }
+      }
+    },
+    {
+      "id": "9dac0b272e97",
+      "title": "Learning Strategies to Break Judges",
+      "authors": "Guruprerana Shabadi, Aaditya Naik, Rajeev Alur, Mayur Naik",
+      "rank": "Paper",
+      "sha256": "9ff57d710c76ba3d3ddcb9daaa6da4f0ca8f19489957e2484b8733302c1dc2f2",
+      "sourcePdfSha256": "3c5530e94ca5eeb4ed6c948177b9a0e1b410514bee81f0881bd8c45d53f201b0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.33773v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/9dac0b272e97.png",
+      "paper": "https://arxiv.org/abs/2609.33773v1",
+      "conference": "https://openreview.net/forum?id=3JzTSbUpiu",
+      "pdf": "https://arxiv.org/pdf/2609.33773v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 证明错误检测的反馈与对照评估",
+      "content": {
+        "zh-CN": {
+          "heading": "证明错误检测的反馈与对照评估",
+          "analysis": "上排蓝色生成和评判模块间穿插金色校验框，紫色虚线回传两种反馈；下排将轨迹归纳与留出集的平行评估分开，突出有无策略时采用相同检查过程。",
+          "draw": "横排训练证明、候选变换、独立检查和判定模块，末端分成检出与遗漏两种结果；把全部尝试记录下引至归纳区，用同一留出输入分叉画出两组评估。",
+          "revise": "将上排虚线反馈标签与下排边框隔开，等宽对齐两组检查链，保留独立验证节点、每组三次评判标记、策略文件的单向连接和末端两项比较指标。"
+        }
+      }
+    },
+    {
+      "id": "d85c2f09e4ce",
+      "title": "Scaling Verifiable Environments for Long-horizon Work Agents",
+      "authors": "Jiazheng Zhang, Long Ma, Yunxian Yang, Zhiheng Xi, Zhikai Lei, Yajie Yang, Chenyang Liao, Enyu Zhou, Yang Nan, Yuchen Tian, Senjie Jin, Yibo Wang, Wei He, Boyang Liu, Jixuan Huang, Xin Guo, Shutong Jiang, Zhezheng Hao, Xinbing Liang, Zhihao Zhang, Changzhi Zhou, Wiggin Zhou, Tao Gui, Qi Zhang, Xuanjing Huang, Clarenceai",
+      "rank": "Paper",
+      "sha256": "e6a04830b70c1a333e9edbcd771c727d9d78a4257ce43914a3c445a67560d1e0",
+      "sourcePdfSha256": "5ceeeb1d2adb353d8fa1a052358b7b2517423eb352cc11a7a663107fe421cf4f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=HK8y4g9L8Z",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/d85c2f09e4ce.png",
+      "paper": "https://openreview.net/forum?id=HK8y4g9L8Z",
+      "conference": "https://openreview.net/forum?id=HK8y4g9L8Z",
+      "pdf": "https://openreview.net/pdf?id=HK8y4g9L8Z#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 工作蓝图到轨迹评分的四栏流程",
+      "content": {
+        "zh-CN": {
+          "heading": "工作蓝图到轨迹评分的四栏流程",
+          "analysis": "折角标题用红蓝序号排列四个阶段，橙色箭头跨栏传递产物。第二栏以圆环收纳资源获取步骤，第三栏把可见任务与隐藏计划并排，末栏让两种评分落到同一记录。",
+          "draw": "把专家场景蓝图、环境合成、任务生成和轨迹生成排成四列。第二列上半画资源采集循环，下半对接资源池与工作区，第三列拆开任务和验证器，末列把执行轨迹分别送交程序和语义评分。",
+          "revise": "放大获取循环中搜索、预览和下载的文字，缩小装饰折角以给最后一栏标题留白。保留工作区到环境概况的探索方向、可见与隐藏内容的边界以及两路评分的汇合位置。"
+        }
+      }
+    },
+    {
+      "id": "ba0476106b11",
+      "title": "P$^2$O: Joint Policy and Prompt Optimization",
+      "authors": "Xinyu Lu, Kaiqi Zhang, Jinglin Yang, Boxi Cao, Yaojie Lu, Hongyu Lin, Min He, Xianpei Han, Le Sun",
+      "rank": "Paper",
+      "sha256": "d334cc7f4c8c9d6c9e6ad4054cadad5363d403c9cb5b7ba2f737674e96737c2e",
+      "sourcePdfSha256": "d4705d85e8882ff8e69b99c2bcda2f31180cd588ccdb5ebfc946ebc92cde7291",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=XywNH2Ca3U",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/ba0476106b11.png",
+      "paper": "https://openreview.net/forum?id=XywNH2Ca3U",
+      "conference": "https://openreview.net/forum?id=XywNH2Ca3U",
+      "pdf": "https://openreview.net/pdf?id=XywNH2Ca3U#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 困难样本衔接策略与提示的交替优化",
+      "content": {
+        "zh-CN": {
+          "heading": "困难样本衔接策略与提示的交替优化",
+          "analysis": "橙色虚线分隔上下两轮优化，蓝色模型框和粉色奖励框突出采样与打分，蓝色虚线串接困难样本判定。底栏勾选表让提示分配结果可逐行核对。",
+          "draw": "将上排从输入分成多个候选，再依序接奖励、带优势值的样本和比率掩码，给区间内外各画出口。下排从困难样本集出发，经双模型评估进入贪心分配表。",
+          "revise": "将上方区间外分支的掩码说明向右移，避开困难集判定式。保持区间边界、低于阈值的筛选方向及下方每个提示与任务的勾选关系。"
+        }
+      }
+    },
+    {
+      "id": "f2d3d2096771",
+      "title": "FIRE3D: Feed-forward Interactive 3D Scene Reconstruction Within A Minute",
+      "authors": "Hongchi Xia, Tianhang Cheng, Wei-Chiu Ma, Shenlong Wang",
+      "rank": "Paper",
+      "sha256": "5d414cc5db84a4264241d0dfda259b1444c97d7c74adad806a371f262dcd8f73",
+      "sourcePdfSha256": "b735054ed1409330404c6bee9b147ed7f7bbd272379aa5ca8c769b44a641ed3d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=dhCe4Klcq7",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/f2d3d2096771.png",
+      "paper": "https://openreview.net/forum?id=dhCe4Klcq7",
+      "conference": "https://openreview.net/forum?id=dhCe4Klcq7",
+      "pdf": "https://openreview.net/pdf?id=dhCe4Klcq7#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 多视图体素感知与逐物体场景合成",
+      "content": {
+        "zh-CN": {
+          "heading": "多视图体素感知与逐物体场景合成",
+          "analysis": "左侧三列室内渲染与深度图按视角配对，中央用蓝红方块区分体素和物体词元，右侧从两处点云引出平行解码行，再以大幅房间示意汇总结果。",
+          "draw": "将每个视角的彩色图和深度图上下配准，接到点云特征和感知主干。圈出两个实例分别连接占据、形状与材质三列，右下留出整幅场景合成位置。",
+          "revise": "将点云中两个引出圆点与穿过它们的粗线稍作分离，减小叠在重建图上的标题底框，保持视角配对、位姿与掩码分支以及实例到解码行的对应。"
+        }
+      }
+    },
+    {
+      "id": "b9c8fb2d34c2",
+      "title": "PCTD: Preference-Guided Counterfactual Task Decomposition for Agent Tool Retrieval",
+      "authors": "Chu Zhao, Lei Tang, Minghang Li, Jianzhe Zhao, Guibing Guo, Zhengzong Chen, Yuanyuan Zhao, Fei Huang",
+      "rank": "Paper",
+      "sha256": "3c89a32a3975a3057d8e56f7144ab4cc791c6a90c4381545a05cad9060ef99a1",
+      "sourcePdfSha256": "1bc05eff7d1a5bf4bc0d4b6f81a94b1530fc622a999256fc6bc0f853f076d139",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.15696v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/b9c8fb2d34c2.png",
+      "paper": "https://arxiv.org/abs/2607.15696v1",
+      "conference": "https://openreview.net/forum?id=5bN6X1yQE9",
+      "pdf": "https://arxiv.org/pdf/2607.15696v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 上下文继承与话题切换的逐轮生成流程",
+      "content": {
+        "zh-CN": {
+          "heading": "上下文继承与话题切换的逐轮生成流程",
+          "analysis": "蓝、黄、紫、绿四个虚线容器把首轮初始化和后续循环分开。最宽的黄栏用菱形区分保留上下文与更换话题，底边回线从生成栏返回状态演化，显示哪些步骤需要重复。",
+          "draw": "把首轮工具采样、状态初始化和双模型生成放在首列。第二列用菱形分流上下文决策，合并至工具更新。第三列按提问、任务拆分、应答纵排，末列将逐轮标注写入存储。",
+          "revise": "加宽末栏的结构化记录框，将话题切换文字移离转角。保留切换时清空上下文和替换工具、继承时增加任务的分支含义，下一轮回线仍从应答返回状态演化。"
+        }
+      }
+    },
+    {
+      "id": "6a290402db18",
+      "title": "PI-Mem: Pushing Long-Context Reasoning to 3.6M Tokens with Parallel-Iterative Memory",
+      "authors": "Dawei Liu, Haixu Song, Shuang Cheng, Shijie Wang, Haozheng Hou, Kaifeng Liu, Ermo Hua, Zhonghang Yuan, Zhijie Zhong, Yuchen Fan, Biqing Qi, Bowen Zhou",
+      "rank": "Paper",
+      "sha256": "dbf3884c60793f4fe4aade9c8d631d526dc6a597d355ecbe7149dbdff27c95c6",
+      "sourcePdfSha256": "97e1a33b6517bd2ae247aea7da8edbe2effb0ea4098c00965cde6777be8cd6db",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2608.03048v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/6a290402db18.png",
+      "paper": "https://arxiv.org/abs/2608.03048v1",
+      "conference": "https://openreview.net/forum?id=bI6zdvIIbH",
+      "pdf": "https://arxiv.org/pdf/2608.03048v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 并行阅读与全局记忆的逐轮合并",
+      "content": {
+        "zh-CN": {
+          "heading": "并行阅读与全局记忆的逐轮合并",
+          "analysis": "上部绿色轮次框串起记忆更新和退出判据，下部三块放大阅读、筛选、合并操作，蓝色观测圆点用空心和实心区分有效性，便于追查证据去向。",
+          "draw": "先列问题、记忆、文档块和两种观测状态的图例，再横向画多轮更新；下方将同一次迭代拆成并行读取四块、逐项筛选和压缩合并三个等宽面板。",
+          "revise": "拉开末轮框内两项终止条件以及通往答案的出口，确保空实圆点与对错标记逐项相符，维持前后记忆的轮次索引及问题与最终记忆共同作答的连接。"
+        }
+      }
+    },
+    {
+      "id": "392c8272ab1c",
+      "title": "DistScene: Object-to-Scene Distillation for 3D Scene Generation",
+      "authors": "Kunming Luo, Hongyu Yan, Ken Deng, Chengcheng Zhou, Tianyu Liu, Haipeng Li, Haibin Huang, Xuelong Li, Ping Tan",
+      "rank": "Paper",
+      "sha256": "3dd3d7c37ba9140299b7b9abb65718f85fb383b8c3100423f74b52fab9138ad0",
+      "sourcePdfSha256": "edfdad56f4a8d037684af73d951471bb0e75f7676f66d447345bc9ba87a223e7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=lNC9BOoAzT",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/392c8272ab1c.png",
+      "paper": "https://openreview.net/forum?id=lNC9BOoAzT",
+      "conference": "https://openreview.net/forum?id=lNC9BOoAzT",
+      "pdf": "https://openreview.net/pdf?id=lNC9BOoAzT#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 三维物体到室内场景的自蒸馏数据制备",
+      "content": {
+        "zh-CN": {
+          "heading": "三维物体到室内场景的自蒸馏数据制备",
+          "analysis": "蓝灰虚框分开训练总览和样本生成细节，橙色物体潜表示、绿色场景潜表示与蓝色条件图在两边重复出现，能把同一房间的多个数据产物逐一对应。",
+          "draw": "左侧简画物体生成器向场景生成器的适配，右侧从随机提示向下引出物体潜表示，再向上解码并经物理检查放入房间，从组装场景分别接出编码结果和多视角渲染。",
+          "revise": "加深绿色框内半透明场景边缘，把解码和编码文字移离竖箭头，保持三类训练数据的配色对应、物理检查顺序及右端条件视图的视角关系。"
+        }
+      }
+    }
+  ]
+}

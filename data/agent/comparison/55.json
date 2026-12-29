@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 55,
+  "pages": 57,
+  "next": "data/agent/comparison/56.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "139c6222e270",
+      "title": "Rethinking Floorplan Generation with Space Syntax: From Design Theory to Model Improvement",
+      "authors": "Zhuoyang Jiang, Dongqing Zhang, Qingxiang Liu, Yuxuan Liang",
+      "rank": "Paper",
+      "sha256": "f4a2635c933030e958896784e1287d80fea1a2efdc650370bcf84920fb529672",
+      "sourcePdfSha256": "c7a8ea98731ebc884f982a0de041e575fe3018c9ec80c758b98a41c2fa40a870",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.22507v4",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/139c6222e270.png",
+      "paper": "https://arxiv.org/abs/2602.22507v4",
+      "conference": "https://openreview.net/forum?id=uj9KkeqyWK",
+      "pdf": "https://arxiv.org/pdf/2602.22507v4#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 从户型平面到通达图与整合度色块",
+      "content": {
+        "zh-CN": {
+          "heading": "从户型平面到通达图与整合度色块",
+          "analysis": "左端先用绿蓝图例区分设计表征和度量，中段并列现有评价途径，右端将同一户型拆成通达连线与渐变色块，便于逐个房间对照。",
+          "draw": "沿横轴分出生成示意、既有评价和空间句法评价三段。把两幅相同外轮廓的户型放在右端，一幅叠加节点与连线，另一幅按整合度填色并附窄色标。",
+          "revise": "增大右端房间数值和色标刻度，给中央评价箭头旁的缩写留白，保持各房间的边界和通达边、度量数值以及两类评价反馈方向。"
+        }
+      }
+    },
+    {
+      "id": "1ac692089df6",
+      "title": "USA: Update-aware SAM for Cross-domain On-Policy Disitllation of Language Agents",
+      "authors": "Qiyong Zhong, Mao Zheng, Mingyang Song, Huwei Ji, Houcheng Jiang, Jiajie Su, Li Zhang, Gengsheng Li, Junfeng Fang",
+      "rank": "Paper",
+      "sha256": "4910fd990da66ff2338a0ad0be17644959654e2d53fd97205079a8122329d345",
+      "sourcePdfSha256": "1aac8d3a299c814979d1b13b0fa3c7d45fa877c72b468220320e1e61207a19b6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.34225v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/1ac692089df6.png",
+      "paper": "https://arxiv.org/abs/2609.34225v1",
+      "conference": "https://openreview.net/forum?id=d63xcfJTb2",
+      "pdf": "https://arxiv.org/pdf/2609.34225v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 跨领域蒸馏路径与相同合并位移的损失曲面",
+      "content": {
+        "zh-CN": {
+          "heading": "跨领域蒸馏路径与相同合并位移的损失曲面",
+          "analysis": "上排三栏复用蓝橙绿数据图标，分别画混合监督、联合监督和分域训练后合并。下排用彩色曲面配俯视图，在同一位移下比较两侧损失变化。",
+          "draw": "将三种教师到学生的监督拓扑按列并排，始终用紫色标最终模型。下方画一陡一缓两张损失曲面，各配同方位俯视图，用蓝红点表示起止参数，以相同位移箭头和竖向括号比较损失差。",
+          "revise": "给两张曲面的红色损失差标注留足右侧空间，减弱彩虹填色对起止点的遮挡。保持两边合并位移相同、上下视角的点位配对及三种监督路径各自的汇合时机。"
+        }
+      }
+    },
+    {
+      "id": "8e7a2f4a166f",
+      "title": "From Surface to Depth: Towards Cognitive Appraisal Reasoning in Multimodal Emotion Understanding",
+      "authors": "Jia Li, Yichao He, Yangchen Yu, Qiankun Li, Xinyi Li, Baiyi Ye, Zhenzhen Hu, Richang Hong, Erik Cambria",
+      "rank": "Paper",
+      "sha256": "876499491e61d1d5bebb6f3ebbd9aa394e25aabb27d5b1d1f4e955a7fe9f5609",
+      "sourcePdfSha256": "939c5e93a6d573b358bf5497c28dc56ec4c6630ab209dad88a859ff5e91a3fe8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Obn1sVtmBL",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/8e7a2f4a166f.png",
+      "paper": "https://openreview.net/forum?id=Obn1sVtmBL",
+      "conference": "https://openreview.net/forum?id=Obn1sVtmBL",
+      "pdf": "https://openreview.net/pdf?id=Obn1sVtmBL#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 感知线索直连与认知评价中介对照",
+      "content": {
+        "zh-CN": {
+          "heading": "感知线索直连与认知评价中介对照",
+          "analysis": "蓝绿上下双行共用左端编码流程和右端表情列。上行直接配对表层线索与情绪，下行用不同色虚线连接多模态线索和认知评价，便于定位额外推理环节。",
+          "draw": "将两种模型画成上下两条横带，左端注明可训练和冻结组件，中部展开三层彩色线索卡。上排展示直接映射，下排增加认知评价列，共用右侧纵向表情标尺。",
+          "revise": "降低荧光绿标题底纹的饱和度，给下行跨模态虚线腾出独立连接区。保留两种模型的专家初始化关系、训练状态、各线索的指向及最终表情位置。"
+        }
+      }
+    },
+    {
+      "id": "34cf677bb55a",
+      "title": "MPMWorlds: A Dataset of Executable Material-Point-Method Simulations for Inferring and Extrapolating Physical Dynamics",
+      "authors": "Žiga Kovačič, Kevin Ellis",
+      "rank": "Paper",
+      "sha256": "b39f0b409ec9eebe2b2377903996b164396b931f9514589b7f6877c5b262a872",
+      "sourcePdfSha256": "dcc8b31aef8a6874415aaa91bfef4fbe871030ab33d826972d77b9caca5a3099",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=8dPblNkCHj",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/34cf677bb55a.png",
+      "paper": "https://openreview.net/forum?id=8dPblNkCHj",
+      "conference": "https://openreview.net/forum?id=8dPblNkCHj",
+      "pdf": "https://openreview.net/pdf?id=8dPblNkCHj#page=14",
+      "pdfPage": 14,
+      "reference": "Figure 7",
+      "version": "OpenReview Submission",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 物理仿真与像素预测的帧序列对照",
+      "content": {
+        "zh-CN": {
+          "heading": "物理仿真与像素预测的帧序列对照",
+          "analysis": "左侧黑边卡片整合可选场景描述和观测帧，粗黑分叉将输入交给两类模型。浅蓝和粉紫边框分开重建片段与未来片段，下方缓存线和噪声块说明第二路的条件来源。",
+          "draw": "将同一段粒子运动作为两条横向流程的共同输入，上排经仿真程序输出重建与外推两组帧，下排单列缓存支路和噪声入口。为三种帧角色指定固定边框颜色，右端放简短图例。",
+          "revise": "给下方缓存线与重建标题留出净空，拉开右侧时间下标和帧框。保留可选场景信息的限定、观测截止时刻的两侧不等式及三块噪声各自向上的箭头。"
+        }
+      }
+    },
+    {
+      "id": "fe4dd6989a01",
+      "title": "Building World Models from Intrinsic Motivation",
+      "authors": "Reece Keller, Declan Kutscher, Xaq Pitkow, Aran Nayebi",
+      "rank": "Paper",
+      "sha256": "4c86419d3918feac460c01e1e2d645eb6ad2c9d224a1593cb25777861b8d6b4a",
+      "sourcePdfSha256": "98f678cf9cc5e41033afbe2e52f577424ed7e6dc6b5447b70fad8850451318df",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=ToySuo2I0g",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/fe4dd6989a01.png",
+      "paper": "https://openreview.net/forum?id=ToySuo2I0g",
+      "conference": "https://openreview.net/forum?id=ToySuo2I0g",
+      "pdf": "https://openreview.net/pdf?id=ToySuo2I0g#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 树冠上的三类内在动机",
+      "content": {
+        "zh-CN": {
+          "heading": "树冠上的三类内在动机",
+          "analysis": "棕色树干上方的蓝、金、粉叶丛承载好奇心、熵与能力三类动机。冠缘用引线标方法名，冠内白底小窗用误差向量、已访点云和技能分区示意各自的判断依据。",
+          "draw": "用一棵宽冠树组织三类目标，让相邻色叶少量交叠。沿外围分散排布代表方法并用细线定位，中央嵌入三幅同色边框小图，分别画预测差异、状态新颖度和可分辨的技能簇。",
+          "revise": "减淡三幅插图背后的叶脉，加深黄色状态覆盖副标题，疏开右侧密集的方法引线。保留预测与实际端点的区分、已访问点群及技能分区虚线，避免把相邻类别画成互斥集合。"
+        }
+      }
+    },
+    {
+      "id": "8bc5813240cb",
+      "title": "Rethinking the Evaluation of Harness Evolution for Agents",
+      "authors": "Yike Wang, Huaisheng Zhu, Zhengyu Hu, Yige Yuan, Zhengyu Chen, Shakti Senthil, Hannaneh Hajishirzi, Yulia Tsvetkov, Noah A. Smith, Pradeep Dasigi, Teng Xiao",
+      "rank": "Paper",
+      "sha256": "fd6e1380e64eda297951e2e06de09b2f1365bb34b53f7c683c703401781fcbbd",
+      "sourcePdfSha256": "a65805f7a4cc6a522055a3f696b72a787b3deb504d7d855f60b54afc5b696fc7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.12227v4",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/8bc5813240cb.png",
+      "paper": "https://arxiv.org/abs/2607.12227v4",
+      "conference": "https://openreview.net/forum?id=QDdWiaNkk2",
+      "pdf": "https://arxiv.org/pdf/2607.12227v4#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 轨迹扩展与执行框架演化四栏对照",
+      "content": {
+        "zh-CN": {
+          "heading": "轨迹扩展与执行框架演化四栏对照",
+          "analysis": "两组标题统领四种计算图，淡绿轨迹框让并行分支和串行修订一目了然。右半区用紫色回线突出更新过程，橙色火焰和蓝色雪花标明执行框架能否改变。",
+          "draw": "从左到右依次画出多轨迹汇入验证器、单条轨迹逐步细化、批量任务通过经验库更新共享框架、单一任务逐轮更换框架。将黑色求解箭头与紫色更新箭头区分开，底部共用变量和状态图例。",
+          "revise": "加宽第三栏批量学习与单任务应用之间的间距，使紫色分隔线避开更新后框架的下标。保留第一栏独有的验证器、第三栏经验库和第四栏元智能体逐轮反馈的位置。"
+        }
+      }
+    },
+    {
+      "id": "08aa483702dd",
+      "title": "How Jailbreak Attacks Inform LLM Safety Alignment: A Defender-Centric, Shapley-Based Evaluation of Jailbreak Contributions",
+      "authors": "Yukai Zhou, Feiyang Lu, Xiaokai Mao, Jinfei Liu, Wenjie Wang",
+      "rank": "Paper",
+      "sha256": "6b460d4cf9199565da15314723a15f49f670c16bbd3751593024e1e54cefdb09",
+      "sourcePdfSha256": "a4ec9650b95cca975ea45baa64d3a903e99977837c2835e21fb8112846bd4fae",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=ZrZReH7xV1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/08aa483702dd.png",
+      "paper": "https://openreview.net/forum?id=ZrZReH7xV1",
+      "conference": "https://openreview.net/forum?id=ZrZReH7xV1",
+      "pdf": "https://openreview.net/pdf?id=ZrZReH7xV1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 从单次攻击评价到防御效用筛选",
+      "content": {
+        "zh-CN": {
+          "heading": "从单次攻击评价到防御效用筛选",
+          "analysis": "灰色标题带和垂直点划线划分三列，左栏用盾牌大小改变视觉重心，中栏以蓝框圈出筛选条件，右栏顺着下行箭头列出训练与评测环节。",
+          "draw": "把现有视角与防御视角叠放在左栏，以统一盾牌符号相互对应。中栏并排用户设定和两种互补求解器，下列效用条件，右栏从选定子集向下连到评测指标。",
+          "revise": "放宽中列两条效用说明旁的图标留白，右侧分开防御训练和独立测试的长箭头。保持单项贡献与子集效用两层条件，以及末端效用函数的三项输入。"
+        }
+      }
+    },
+    {
+      "id": "8806641607b1",
+      "title": "Constraint-Aware Flow Matching: Decision-Aligned End-to-End Training for Constrained Sampling",
+      "authors": "Jacob K. Christopher, James E. Warner, Ferdinando Fioretto",
+      "rank": "Paper",
+      "sha256": "5f18820dcdcd2088181f4728a456116b2c9e6762d83d37eec9b1248f237e858e",
+      "sourcePdfSha256": "0b0a728b942e82aee63817a4b63b8c126534675bf4b0d13a1f3f6fcadc1eca64",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=zfZscNG2gw",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/8806641607b1.png",
+      "paper": "https://openreview.net/forum?id=zfZscNG2gw",
+      "conference": "https://openreview.net/forum?id=zfZscNG2gw",
+      "pdf": "https://openreview.net/pdf?id=zfZscNG2gw#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 训练与推断中约束投影的位置对照",
+      "content": {
+        "zh-CN": {
+          "heading": "训练与推断中约束投影的位置对照",
+          "analysis": "两行分别展示常规方案和约束感知方案，两列固定为训练与推断。黄绿投影框配合黑色损失虚线突出计算顺序，橙色等高区叠蓝色可行集，直观看到投影点的几何位置。",
+          "draw": "以两行两列排列四个过程，固定源分布、模型和预测点的水平次序。在训练列画出损失比较的两个端点，推断列突出投影算子，每格末端都放同尺度的密度轮廓和可行区域。",
+          "revise": "把下排投影点的公式标签移出点群并用细引线定位，增大四幅几何小图的留白。保留各点与可行集的相对位置、训练损失所在步骤和可微投影的独立标记。"
+        }
+      }
+    }
+  ]
+}

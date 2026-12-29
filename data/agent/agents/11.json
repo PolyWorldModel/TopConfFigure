@@ -1,8 +1,8 @@
 {
   "purpose": "agents",
   "page": 11,
-  "pages": 11,
-  "next": null,
+  "pages": 27,
+  "next": "data/agent/agents/12.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
     "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
@@ -71,6 +71,192 @@
           "analysis": "顶部购物界面给出同一任务，中间蓝橙两栏的机器人气泡分别强调任务语义和界面惯例。两支箭头落到内容相同的搜索动作框，底部共用评分区说明行为可同而依据有别。",
           "draw": "从一个购物任务分出两个智能体视角，用蓝色脑形和橙色界面图标区别判断依据。把两段简短解释放进气泡，下面并排显示完全一致的动作，最后汇入同一评分框。",
           "revise": "缩小淡色背景回转箭头，给底部评分框补足下边距。使两栏动作文本同宽同高，突出右侧气泡中的捷径关键词，让读者先看判断差异再看动作一致性。"
+        }
+      }
+    },
+    {
+      "id": "779290a9e45c",
+      "title": "ConcaveQ: Non-Monotonic Value Function Factorization via Concave Representations in Deep Multi-Agent Reinforcement Learning",
+      "authors": "Huiqun Li, Hanhan Zhou, Yifei Zou, Dongxiao Yu, Tian Lan",
+      "rank": "Paper",
+      "sha256": "4769889e60e81cedc278a89e53afd1fa12980a0106036a165620b7329ce5717f",
+      "sourcePdfSha256": "32c1ee7a88d1935fd0d842da7293d534ae7ee824125b956744a7311102c5fc74",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2312.15555v1",
+      "venue": "AAAI",
+      "year": 2024,
+      "image": "gallery/2024/AAAI/779290a9e45c.png",
+      "paper": "https://arxiv.org/abs/2312.15555v1",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/29695",
+      "pdf": "https://arxiv.org/pdf/2312.15555v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 凹混合网络与联合动作搜索",
+      "content": {
+        "zh-CN": {
+          "heading": "凹混合网络与联合动作搜索",
+          "analysis": "中央大框自下而上连接橙色局部策略与浅蓝混合网络，左侧展开多层感知机。右侧用绿蓝框区分两项价值估计，并配曲面解释动作搜索的位置。",
+          "draw": "以局部执行区为底部起点，将各智能体价值和状态送入顶部混合层。左边用虚线牵出网络细节，右方把联合动作、价值估计、曲面和损失式分列。",
+          "revise": "把长红色指引线与蓝色计算箭头分层布置，增大右下角动作公式的下边距。保留两项损失的权重差异、策略反馈回路和搜索方向。"
+        }
+      }
+    },
+    {
+      "id": "5ccfae23c186",
+      "title": "Understanding Individual Agent Importance in Multi-Agent System via Counterfactual Reasoning",
+      "authors": "Jianming Chen, Yawen Wang, Junjie Wang, Xiaofei Xie, jun Hu, Qing Wang, Fanjiang Xu",
+      "rank": "Paper",
+      "sha256": "c1f4d4c65bc0a82a785c155b244355c1ed1d9b02dffb8d01ee4442e7a3186f83",
+      "sourcePdfSha256": "620904641a143d90a2cd73096c33a3f1c2aabba6acfcd6f21104105b14d0cfe0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.15619v2",
+      "venue": "AAAI",
+      "year": 2025,
+      "image": "gallery/2025/AAAI/5ccfae23c186.png",
+      "paper": "https://arxiv.org/abs/2412.15619v2",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/33733",
+      "pdf": "https://arxiv.org/pdf/2412.15619v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 动作掩码回路与集中评价训练",
+      "content": {
+        "zh-CN": {
+          "heading": "动作掩码回路与集中评价训练",
+          "analysis": "左侧黑色回路将原动作与掩码接到同一运算点，右侧蓝底框内两层黄色模块上下呼应。橙虚线表示损失回传，便于和蓝色估值路径分开阅读。",
+          "draw": "把单步环境交互放在左半页，分出目标智能体与掩码支路并标出重要性读出位置。右半页展开掩码策略和中央评价网络，将奖励、价值和蒙特卡洛估计接入损失。",
+          "revise": "拉开左侧奖励与观测虚线框，放大下方重要性符号。保留动作合并节点、掩码概率与重要性的反向关系，以及损失分别返回两个网络的更新箭头。"
+        }
+      }
+    },
+    {
+      "id": "29d68b7979d0",
+      "title": "LLMs in the Imaginarium: Tool Learning through Simulated Trial and Error",
+      "authors": "Boshi Wang, Hao Fang, Jason Eisner, Benjamin Van Durme, Yu Su",
+      "rank": "Paper",
+      "sha256": "05cfa963846145b8a45e502483a4da326c05d751b10f4d3067567d30a2dcd082",
+      "sourcePdfSha256": "8a737cb2acbfe53a00a07c7b6843d65176db3ec7ec4ef088946fc8f51263b378",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/29d68b7979d0.png",
+      "paper": "https://aclanthology.org/2024.acl-long.570/",
+      "conference": "https://aclanthology.org/2024.acl-long.570/",
+      "pdf": "https://aclanthology.org/2024.acl-long.570.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 工具试错的两级记忆与样例复用",
+      "content": {
+        "zh-CN": {
+          "heading": "工具试错的两级记忆与样例复用",
+          "analysis": "浅蓝竖栏内的回箭头串起单轮调用与观察，桃色横框分别呈现近期试错序列和带勾叉的历史问题。右侧叠页独立成列，显示经验经筛选后分作两种用途。",
+          "draw": "把工具说明放在左上，以下行步骤画单轮探索，用弧线回接观察与思考。在中间叠放短期试验链和长期问题清单，右栏将多轮记录经筛选改写后分为两支。",
+          "revise": "将左侧单轮循环的细弧线与中间跨栏蓝箭头区分线宽，并把长期记忆中的完成标记按问题行居中。保留反思步骤、重复轮次以及微调和上下文示范两个出口。"
+        }
+      }
+    },
+    {
+      "id": "03249c41bbfb",
+      "title": "Book2Dial: Generating Teacher Student Interactions from Textbooks for Cost-Effective Development of Educational Chatbots",
+      "authors": "Junling Wang, Jakub Macina, Nico Daheim, Sankalan Pal Chowdhury, Mrinmaya Sachan",
+      "rank": "Findings",
+      "sha256": "5f598084e5f6e68e61a61e1a54e5cff444aaa318861aaa5606fd48ed018a868c",
+      "sourcePdfSha256": "e19c8cda4b54d261dcbbfb6df2deefaf3f4e75ccbeacf4b6a17f1b9be9543282",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/03249c41bbfb.png",
+      "paper": "https://aclanthology.org/2024.findings-acl.578/",
+      "conference": "https://aclanthology.org/2024.findings-acl.578/",
+      "pdf": "https://aclanthology.org/2024.findings-acl.578.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "ACL",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 师生对话的非对称信息输入",
+      "content": {
+        "zh-CN": {
+          "heading": "师生对话的非对称信息输入",
+          "analysis": "右上方教材原文经深蓝漏斗指向左侧分层提纲，绿蓝底色和嵌套虚线区分信息量。下方反向成对的细箭头呈现师生逐轮问答。",
+          "draw": "在右上放完整文本，向左用收窄的漏斗连接数层嵌套的摘要范围。让两类输入各自垂直连接相应角色，在角色间逐对绘出问题与回答。",
+          "revise": "缩小提纲内斜体信息量标签与正文的重叠风险，给末行单留一条基线。维持三个信息范围的套叠关系、双方条件概率公式和首末轮问答方向。"
+        }
+      }
+    },
+    {
+      "id": "65cab11b8192",
+      "title": "Multiple LLM Agents Debate for Equitable Cultural Alignment",
+      "authors": "Dayeon Ki, Rachel Rudinger, Tianyi Zhou, Marine Carpuat",
+      "rank": "Paper",
+      "sha256": "a86bdbc6db787d10e344fb5718421c67cbb01f2a885536a825d3c388779ccadc",
+      "sourcePdfSha256": "5f8de295d6f2b345922a949beba07835621773fd3b42031275e51e2c2b709aa0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/65cab11b8192.png",
+      "paper": "https://aclanthology.org/2025.acl-long.1210/",
+      "conference": "https://aclanthology.org/2025.acl-long.1210/",
+      "pdf": "https://aclanthology.org/2025.acl-long.1210.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 同一情境下的单模型反思与双模型辩论",
+      "content": {
+        "zh-CN": {
+          "heading": "同一情境下的单模型反思与双模型辩论",
+          "analysis": "顶部浅蓝信息框统一交代场景与规则，淡黄框突出参考标签。左下两种单模型判断纵向排列，右下两种协作方式横向对照，对话气泡的尖角指明发言者。",
+          "draw": "把共同题目、情境规则和参考答案沿顶边排开。下方用窄栏分列直接回答和自我反思，宽栏并排画两套辩论过程，用不同角色气泡追踪意见和最终裁决。",
+          "revise": "把右下两组初始判断和最终裁决分别对齐，为右栏独有的策略选择保留单独一行。维持左右发言者归属、原有判断变化及顶部参考标签。"
+        }
+      }
+    },
+    {
+      "id": "4ef69ab4e50b",
+      "title": "MAIN-RAG: Multi-Agent Filtering Retrieval-Augmented Generation",
+      "authors": "Chia-Yuan Chang, Zhimeng Jiang, Vineeth Rakesh, Menghai Pan, Chin-Chia Michael Yeh, Guanchu Wang, Mingzhi Hu, Zhichao Xu, Yan Zheng, Mahashweta Das, Na Zou",
+      "rank": "Paper",
+      "sha256": "7fa27465e1d99baba81689def4fabe58ea395b08af81bef3f3e6048d3e5ce1f1",
+      "sourcePdfSha256": "c1a987e84a5ed60b5cf244480e3c68a728da636ab90cab315b58bbf203bebde3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/4ef69ab4e50b.png",
+      "paper": "https://aclanthology.org/2025.acl-long.131/",
+      "conference": "https://aclanthology.org/2025.acl-long.131/",
+      "pdf": "https://aclanthology.org/2025.acl-long.131.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 三位代理接力筛选文档并作答",
+      "content": {
+        "zh-CN": {
+          "heading": "三位代理接力筛选文档并作答",
+          "analysis": "浅黄背景将检索、判别和最终回答划为三块，蓝色标题与珊瑚红箭头标出阅读次序。文档编号贯穿问答组合、打分和重排，红叉直接标出被剔除项。",
+          "draw": "从查询框拉出两条线，分别接入检索器和首位预测代理。把每份文档与查询、候选回答排成一行，再由评判代理打分。将保留文档按分数排序后与原问题一同交给末位代理。",
+          "revise": "给右上重排结果和右下回答区增加竖向对齐参照，放大文档编号和负分旁的叉号。保留三个代理的分工、原始分值、被过滤文档以及剩余文档的次序。"
         }
       }
     }

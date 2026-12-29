@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 28,
+  "pages": 29,
+  "next": "data/agent/method/29.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "e14dc1a23c33",
+      "title": "PreSO: Privileged Representation Isolation for On-Policy Self-Distillation",
+      "authors": "Yuhang Yang, Mingxuan Xia, Chao Ye, Shuai Zhu, Shouqing Yang, Haobo Wang, Shenzhi Yang, Zhengqing Zang, Chenglong Wang",
+      "rank": "Paper",
+      "sha256": "93125682d18f7567f350da223bd90517eaf905a8dc1aea424caa398ab43bc6e0",
+      "sourcePdfSha256": "748548108853c1f7a817957220441160d917cf0599c0e93206af88ed7ad0698e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=1fzQJPPIsk",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/e14dc1a23c33.png",
+      "paper": "https://openreview.net/forum?id=1fzQJPPIsk",
+      "conference": "https://openreview.net/forum?id=1fzQJPPIsk",
+      "pdf": "https://openreview.net/pdf?id=1fzQJPPIsk#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 共享参数双塔间的分簇投影蒸馏",
+      "content": {
+        "zh-CN": {
+          "heading": "共享参数双塔间的分簇投影蒸馏",
+          "analysis": "淡黄学生与浅蓝自教师分列两端，顶部红色双箭头突出参数共享。中间三条横框从四色聚类过渡到绿色基矩阵和投影公式，颜色贯穿表示差值的构造。",
+          "draw": "两侧自下而上排相同层数的模型，只在教师输入端标明额外信息。中央从上至下画问题聚类、簇内差值堆叠与截断分解，再将冻结基用于投影并写出目标函数。",
+          "revise": "缩短中间虚框与两边取层箭头的距离，放大差值中的空集和样本上标。保持师生差值相减顺序、按簇冻结的基矩阵、投影转置与目标中的停止梯度符号。"
+        }
+      }
+    },
+    {
+      "id": "393775b17da5",
+      "title": "FrameFold: Response-Guided KV Cache Consolidation for Autoregressive Long Video Generation",
+      "authors": "Muyu Liu, Mingming Liu, Hong Gu, Yuyao Zhang, Qin Lu",
+      "rank": "Paper",
+      "sha256": "100586c11ac76ea2bd5c63c009869fb8805d7d337f90555db89334f7649dd27a",
+      "sourcePdfSha256": "1fe323232d41c67fd02005e41d8883c9ea0c793b5716422cf7e3b73ba1842cfa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=VnRf54qkjE",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/393775b17da5.png",
+      "paper": "https://openreview.net/forum?id=VnRf54qkjE",
+      "conference": "https://openreview.net/forum?id=VnRf54qkjE",
+      "pdf": "https://openreview.net/pdf?id=VnRf54qkjE#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 按响应失真合并相邻缓存项",
+      "content": {
+        "zh-CN": {
+          "heading": "按响应失真合并相邻缓存项",
+          "analysis": "左侧用青蓝粉黄紫色方块追踪缓存溢出前后的条目变化，右侧将合并选择与代表项评分分开。横向失真条配合最小值筛选框，解释紫色替代项的来源。",
+          "draw": "先以多行色块记录缓存写入、溢出、相邻项合并和更新，固定首尾保护项的颜色。右侧给每对候选项画失真条，标出最小值对应位置，再并列比较原始对和代表项在近期查询下的条件响应。",
+          "revise": "增加右栏闭式拟合公式的字号，把预算分支的继续和返回箭头错开。保留相邻候选的下标、首项及近期条目的保护范围、近期查询到评分框的虚线和最小失真判定。"
+        }
+      }
+    },
+    {
+      "id": "4486fdea7efa",
+      "title": "Learning to Optimize Actions with Flows",
+      "authors": "Augustinos D. Saravanos, Oswin So, Chuchu Fan",
+      "rank": "Paper",
+      "sha256": "28bdfc7a71682a682bf0ee45883fd833bf71105623b75eb6f2bd9376f581e643",
+      "sourcePdfSha256": "84fa670db58a57d13a25fc6103042ed3c4b7a799124d02c50bb7a5a928e8ad32",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=4DnF1faD6W",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/4486fdea7efa.png",
+      "paper": "https://openreview.net/forum?id=4DnF1faD6W",
+      "conference": "https://openreview.net/forum?id=4DnF1faD6W",
+      "pdf": "https://openreview.net/pdf?id=4DnF1faD6W#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 动作群体前后快照与策略交集",
+      "content": {
+        "zh-CN": {
+          "heading": "动作群体前后快照与策略交集",
+          "analysis": "两张方形快照共用棕橙成本色条，夹在中间的蓝色下降曲线串起优化前后状态。右边三色半透明圆的公共区域给出策略与三类方法的关系。",
+          "draw": "在等大方框内画初始和末轮的候选动作轨迹，固定黑色目标和浅绿虚线轮廓的位置。用带预测模型回路的代价曲线连接两图，右侧补三圆交集标出策略。",
+          "revise": "淡化密集轨迹中较浅的辅助线，拉开成本条与刻度文字的距离。保留前后同一色标、优化轮次端点、预测模型反馈方向及三圆共有区域的标签。"
+        }
+      }
+    },
+    {
+      "id": "632791a45a4e",
+      "title": "LLMs as Adaptive Meta-Solvers: Strategy-Diverse RL for Industrial-Scale Optimization",
+      "authors": "Shihao Zhang, Weiting Liu, Siyu Shao, Yitian Chen, Jianfeng Feng, Dongdong Ge, Yinyu Ye",
+      "rank": "Paper",
+      "sha256": "ce86262d374dccb660d34e577442507fd89ae5e376d7c9994bf1fbb21a22016d",
+      "sourcePdfSha256": "d3abc15e9991cfb709cdf6389c1f2301534478ef2fa0d33650cebcff6f894595",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=2NEIgj1EPB",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/632791a45a4e.png",
+      "paper": "https://openreview.net/forum?id=2NEIgj1EPB",
+      "conference": "https://openreview.net/forum?id=2NEIgj1EPB",
+      "pdf": "https://openreview.net/pdf?id=2NEIgj1EPB#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 程序执行表与两级多样性奖励",
+      "content": {
+        "zh-CN": {
+          "heading": "程序执行表与两级多样性奖励",
+          "analysis": "中央用橙绿蓝三类执行行连到同色成功轨迹，灰色失败行仍可见。右侧上下分列策略频次柱和运行时间聚类，底边两路奖励汇入公式，再回到模型。",
+          "draw": "从左侧的问题卡引出多条程序记录，在中间逐行列出策略、耗时和正确性。将成功行按颜色汇组，右上比较策略频率，右下在对数时间轴上圈出同类模式，沿页底闭合更新路径。",
+          "revise": "让执行表中的耗时小数点对齐，增强灰色失败行及离群簇边线的对比度，给右侧奖励汇线留白。保留各行实际结果、仅成功轨迹通往分组的连线、稀有与常见模式的奖励方向。"
+        }
+      }
+    },
+    {
+      "id": "0d6737e6126d",
+      "title": "MemoWM: How World Models Change What Agents Need to Remember",
+      "authors": "Bingfan Zeng, Zhisheng Chen, Chenbo Sang, Zhengwei Xie, Jinpeng Wang, Xiangchen Guan, Rui Qian, Zheng Lu, Jingwei Song",
+      "rank": "Paper",
+      "sha256": "29e4b13531915d538806cc9990c2ec3d9bbd8058dcb7ef460f87a731825a5bd1",
+      "sourcePdfSha256": "ac0bfd966356dcfd6fe8522717b21673d8f468e166cd89d6e4976a8b85ca5a8c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Vd7ssRqZxi",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/0d6737e6126d.png",
+      "paper": "https://openreview.net/forum?id=Vd7ssRqZxi",
+      "conference": "https://openreview.net/forum?id=Vd7ssRqZxi",
+      "pdf": "https://openreview.net/pdf?id=Vd7ssRqZxi#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 记忆保留判据与坐标重建实例",
+      "content": {
+        "zh-CN": {
+          "heading": "记忆保留判据与坐标重建实例",
+          "analysis": "顶部从观测编码贯通到检索回答，蓝橙绿分别标记观测、保留与预测。下方紫绿橙三栏逐项拆解判据、历史重建和离线校准，让同组坐标可上下追踪。",
+          "draw": "在总览下方复用四个对齐坐标，先并列风险与存储代价，再按掩码从保留值和预测值中选取。另开右栏列出校准流程，按时间顺序画出历史更新。",
+          "revise": "提高浅黄代价条和绿色预测数字的对比度，放大第三个坐标的差异标注。保持风险判据中的等号、实际掩码、未存储位置及重建结果与观测不一致的实例。"
+        }
+      }
+    },
+    {
+      "id": "d552b20d3e2c",
+      "title": "Representation-Space MMD for Diffusion Language Models",
+      "authors": "Ilya Drobyshevskiy, Ilia Sudakov, Maksim Semenov, Denis Kuznedelev, Maksim Ignatov, Pavel Temirchev, Nikita Balagansky, Viacheslav Meshchaninov, Nikita Gushchin, Dmitry Baranchuk",
+      "rank": "Paper",
+      "sha256": "60d96001de9c977dd1f00ac50b998fef82570d1d3d2f23a746bb80e277d002e5",
+      "sourcePdfSha256": "a3fbaa7a8f6d374a915810444bce36ae13d23746d2338af225e507b6f5cc1c7b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.06648v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/d552b20d3e2c.png",
+      "paper": "https://arxiv.org/abs/2610.06648v1",
+      "conference": "https://openreview.net/forum?id=Ti6dhMzMJ1",
+      "pdf": "https://arxiv.org/pdf/2610.06648v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 离散与连续训练共用的表征距离图",
+      "content": {
+        "zh-CN": {
+          "heading": "离散与连续训练共用的表征距离图",
+          "analysis": "左侧上下两框分别展示离散采样与连续训练，紫色参考支路和珊瑚色生成支路在两框中保持一致。右栏集中展开表征距离计算，实线虚线区分前传和回传。",
+          "draw": "将两种训练流程上下对齐，各自让参考序列绕行至损失端，生成样本从中轴进入。右侧单画冻结的预训练模型，分两色引出特征并汇入词元级距离公式。",
+          "revise": "提高珊瑚虚线在浅灰底上的对比度，拉开离散采样截断符号与回传线。保留分组与批量符号、自举次数、冻结和更新标记以及两种梯度路径。"
+        }
+      }
+    },
+    {
+      "id": "2b08baf85748",
+      "title": "Contextual Distributionally Robust Optimization with Causal and Continuous Structure",
+      "authors": "Fenglin Zhang, Jie Wang",
+      "rank": "Paper",
+      "sha256": "c1a649490c8c1121900619076b1f0100b0f38efaa48924547ce47e8191ec0c8f",
+      "sourcePdfSha256": "0e376aff4932b7e306e99a3043d8b19fb42372c1e35758ab38a7e6f6335750f1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=KC4OkMLTrd",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/2b08baf85748.png",
+      "paper": "https://openreview.net/forum?id=KC4OkMLTrd",
+      "conference": "https://openreview.net/forum?id=KC4OkMLTrd",
+      "pdf": "https://openreview.net/pdf?id=KC4OkMLTrd#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 软回归树与三色局部放大",
+      "content": {
+        "zh-CN": {
+          "heading": "软回归树与三色局部放大",
+          "analysis": "中央黑色二叉树由输入延伸到概率加权平均，红箭头点出特定叶路径。蓝绿橙三组虚线索引把内部节点、叶决策及整段路径分别接到图外，公式可按位置查阅。",
+          "draw": "居中绘制含层号与省略号的软回归树，用红色描出根到指定叶的一条路径。左上放大左右分支的互补概率，左下解释叶端决策，右侧用淡色椭圆标注路径上的两类节点集合。",
+          "revise": "给树底求和式留出更高的上下标空间，移动绿色放大框以免连线靠近相邻叶节点。保留左右分支概率的互补关系、红色路径每次转向和全部叶决策的加权汇总。"
+        }
+      }
+    },
+    {
+      "id": "dce81f46aa6a",
+      "title": "GEMS: Molecular Structure Elucidation as Learned Search over Isomer Graphs",
+      "authors": "Utku Umur Acikalin, Yingheng Wang, Goncalo J. Gouveia, Tyler J. Schwertfeger, Frank C. Schroeder, Carla P. Gomes",
+      "rank": "Paper",
+      "sha256": "a6300936fd967222a8eacdf41c1cf694178a0a711a2d7c8313fdd98912e65d43",
+      "sourcePdfSha256": "3a04280857ff1d2f1c360bd0c82237efe9a0bab03fd00267f0a814a4adaa05e9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.23617v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/dce81f46aa6a.png",
+      "paper": "https://arxiv.org/abs/2610.23617v1",
+      "conference": "https://openreview.net/forum?id=BnxBls3w8x",
+      "pdf": "https://arxiv.org/pdf/2610.23617v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 谱图检索与指纹引导的分子搜索树",
+      "content": {
+        "zh-CN": {
+          "heading": "谱图检索与指纹引导的分子搜索树",
+          "analysis": "淡蓝左栏从质谱下行至五个种子，紫色中栏用三类证据虚线定位结构细节。绿色右栏以紫色路径突出一条搜索分支，树下投票表呼应种子编号。",
+          "draw": "分三栏安放谱图检索、指纹证据与搜索排序。让证据卡以引线指向已有结构位点，旁列概率条，底部展开选中分支。搜索树按深度对齐，在下方按种子列出投票。",
+          "revise": "拉开证据引线与分子键线的间距，给底部候选编号单独留一行。核对化学式、结构键、概率和搜索深度，保留紫色分支及各候选的投票数。"
+        }
+      }
+    }
+  ]
+}

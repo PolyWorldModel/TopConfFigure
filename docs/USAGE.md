@@ -28,3 +28,32 @@ python -B scripts/test_agent.py
 Edit figure content in data/figures.json. The language dictionaries in data/interface.json and data/readme.json contain interface labels and editorial copy only. Do not hand-edit agent.json, data/agent/, catalog.js or the generated README and figure pages. A reviewed content change requires an updated integrity record. After rechecking the sources and languages, run `python -B scripts/check.py --record-review` and inspect the resulting diff. Never use that command just to make a failure disappear.
 
 The technical check and negative tests do not authorize publication. The separate `python -B scripts/check.py --release` command also requires final terms and a local approval record for the exact file manifest. Review records and working copies are kept outside the public tree. No workflow deploys this site.
+
+## Adding reviewed records
+
+Count each figure once. Two existing entries can retain an earlier detail crop when the full figure becomes available. For `ea3b5130be31` and `e80bd6b7c184`, use the original ID, store the complete figure at `gallery/{year}/{venue}/full/{id}.png` and provide its own analysis and prompts. Preserve the entire previous record under `detailCrop` and its PNG at the original path. The previous record is checked against its original review digest even when a new review is recorded. Both images must match their respective digests and refer to the same PDF page and figure. Gallery totals count the main record and its two current prompts only.
+
+Keep the first 12 featured records in their original order. Append new entries with `featured` set to false, content only in `zh-CN`, an integer year from 2023 through 2027, and an image at `gallery/{year}/{venue}/{id}.png`. Use `Paper` for a confirmed publication with no verified presentation designation and `Findings` for ACL Findings. Existing designations are Oral, Poster, Highlight, Spotlight and Special. The README and offline browser show only conferences and years represented in the catalog.
+
+Verify CC BY 4.0 for the exact source version and check embedded material before recording `license` as `CC-BY-4.0`. Use specific HTTPS records. A permitted host is only a technical check. See [Image rights](IMAGE_RIGHTS.md) for the review requirements.
+
+| version | paper and PDF hosts | rightsEvidence hosts |
+| --- | --- | --- |
+| arXiv | arxiv.org | arxiv.org |
+| PMLR | proceedings.mlr.press | proceedings.mlr.press |
+| ACL | aclanthology.org | aclanthology.org |
+| OpenReview Submission | openreview.net | openreview.net |
+| OpenReview | openreview.net | openreview.net, api.openreview.net, api2.openreview.net |
+| ICLR Proceedings | proceedings.iclr.cc | openreview.net |
+| NeurIPS | proceedings.neurips.cc, papers.nips.cc, papers.neurips.cc, neurips.cc | Same as the paper hosts |
+
+The separate `conference` link must identify the conference record, including when the cropped version is an arXiv copy.
+
+| venue | Conference record hosts |
+| --- | --- |
+| ICLR | iclr.cc, proceedings.iclr.cc, openreview.net |
+| ICML | icml.cc, proceedings.mlr.press, openreview.net |
+| NeurIPS | The NeurIPS paper hosts above and openreview.net |
+| CVPR | cvpr.thecvf.com, openaccess.thecvf.com |
+| ACL, EMNLP | aclanthology.org |
+| AAAI | aaai.org, ojs.aaai.org |

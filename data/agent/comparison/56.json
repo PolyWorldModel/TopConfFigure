@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 56,
+  "pages": 57,
+  "next": "data/agent/comparison/57.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "6117275596fc",
+      "title": "Agentic-TTT: Training test-time policy for test-time training",
+      "authors": "Jiahao Lu, Mohan Kankanhalli",
+      "rank": "Paper",
+      "sha256": "c700e4fe1fd733a84a3a485e169613ea95259ed9efcb0d24bdce34af481ca033",
+      "sourcePdfSha256": "91374a0d7e4c1179c11ddd33e944c3438932fa586262e63e485a6272cfa4cb5f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=U6PHmThVsO",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/6117275596fc.png",
+      "paper": "https://openreview.net/forum?id=U6PHmThVsO",
+      "conference": "https://openreview.net/forum?id=U6PHmThVsO",
+      "pdf": "https://openreview.net/pdf?id=U6PHmThVsO#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 技能库的构建与复用双向示意",
+      "content": {
+        "zh-CN": {
+          "heading": "技能库的构建与复用双向示意",
+          "analysis": "左右两个机器人分别面对相同形式的问答输入输出，中央浅蓝云框列出候选训练方法，橙色下箭头表示新增参数，蓝色弧线从技能库引向复用端。",
+          "draw": "用对称布局画出同一策略的两种决策。在上方候选空间框选一种方法，向下连接技能库中的新条目，再从另一项既有技能引出弧形箭头接到右侧执行者。",
+          "revise": "把技能编号与下沿插槽图形分开，稍加深左侧思考轨迹的虚线。保留新增参数与复用参数的不同下标、橙蓝两条箭头方向及两端相同的策略符号。"
+        }
+      }
+    },
+    {
+      "id": "793bf55500ca",
+      "title": "Controlled Knowledge Integration and Graph-Grounded Policy Optimization for Rare-Disease Diagnosis",
+      "authors": "Bo Zhang, Yuchen Wang, Dongbai Li, Matthew Yu Heng Wong, Qingkai Zeng, Lijun Wang, Tien-Yin Wong, Peng Cui, Tianyu Liu",
+      "rank": "Paper",
+      "sha256": "fe41ca917ffab19b59433a1a2563c9c7f7f2e8078c5a168fe90a3a7fdf74a2a8",
+      "sourcePdfSha256": "dfeed035c6fe36a89a496b81fa5d455a1d72346f67490a70d874975f4649067c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Y1xa7cmhcF",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/793bf55500ca.png",
+      "paper": "https://openreview.net/forum?id=Y1xa7cmhcF",
+      "conference": "https://openreview.net/forum?id=Y1xa7cmhcF",
+      "pdf": "https://openreview.net/pdf?id=Y1xa7cmhcF#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 四路诊断检索策略与共用评测",
+      "content": {
+        "zh-CN": {
+          "heading": "四路诊断检索策略与共用评测",
+          "analysis": "左侧青色输入栏收拢不同病例来源，中部蓝红绿橙四行把策略、证据使用方式和排名列表对齐。淡紫色知识库置于行列下方，右侧统一汇总评估，方便区分策略差异与共用环节。",
+          "draw": "将统一任务置于左栏，居中对齐直接推断、静态检索、自适应检索和结构化推理四行。各行末端重复相同的排名符号，下方仅将使用检索的行接至共享资源，右端纵排融合、判别和指标。",
+          "revise": "把穿过策略名的彩色虚线绕至卡片外缘，给两枚工具标签单独留出行间距。保留四种策略各自的证据来源、前十名输出、融合公式及两套名称匹配方法，避免把异类发现当作同一量纲。"
+        }
+      }
+    },
+    {
+      "id": "d1d785fd67ac",
+      "title": "A Unifying View of Attention Sinks: From Mechanisms to Architectural Interventions",
+      "authors": "Lukas Fesser*, Mozes Jacobs*, Thomas Fel*, Andy Keller, Sham Kakade",
+      "rank": "Paper",
+      "sha256": "2ff57012b0f2cb89771c959e5d253c90d73dbd14c924d9d4ffe5563227cd0bb8",
+      "sourcePdfSha256": "479af31a24a482ed27f4fc26329d5aac9763fc6ce44ebe177b267aeb0d1adbbe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.08105v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/d1d785fd67ac.png",
+      "paper": "https://arxiv.org/abs/2606.08105v2",
+      "conference": "https://openreview.net/forum?id=k8FG3HZdQa",
+      "pdf": "https://arxiv.org/pdf/2606.08105v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 同一注意力热图下的抑制与广播机制",
+      "content": {
+        "zh-CN": {
+          "heading": "同一注意力热图下的抑制与广播机制",
+          "analysis": "紫色热图中的深色竖带只画一次，向右分出橙色汇入终点和蓝色一对多传播两种机制。最右同色框分别对应门控和全局通路，底部横条补充寄存器的作用。",
+          "draw": "将一幅列高亮热图置于左侧，分叉连到两行机制示意。上行让三个输入汇入同一终点，下行经共享节点向三端分发。右侧绘制对应的构架干预，最下方留跨行注释带。",
+          "revise": "把中间分叉处的问题文字与引线拉开，并增强蓝色全局状态接入加号的曲线。保留两行共用同一热图的前提及近零、非零数值条件，不将寄存器注释归入单一路径。"
+        }
+      }
+    },
+    {
+      "id": "65fd5c846763",
+      "title": "Learnable composition for neural operators",
+      "authors": "Zituo Chen, Baiming Zhang, Sili Deng",
+      "rank": "Paper",
+      "sha256": "64a116ad1d1e774d682f3d0d0365df93c45cf822811207eea0b1111f259ff52f",
+      "sourcePdfSha256": "3b0cc62c0ec68170811bc8dbffeabc1e99467c0b8ce057f616bfc1ed7d625768",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.03069v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/65fd5c846763.png",
+      "paper": "https://arxiv.org/abs/2609.03069v1",
+      "conference": "https://openreview.net/forum?id=KvcbnN3jHD",
+      "pdf": "https://arxiv.org/pdf/2609.03069v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 带孔计算域上的三种求解路径",
+      "content": {
+        "zh-CN": {
+          "heading": "带孔计算域上的三种求解路径",
+          "analysis": "顶部同形带孔区域让完整域和重叠分域有共同参照，蓝色全域主干、粉色潜在分域与灰色迭代分域分列展开，底部红蓝解场方便横向对应。",
+          "draw": "以同一带孔区域开场，左列列出点、切片和图块三种分词方式，右边两列共用域分解入口。分别绘制一次更新和迭代回路，在底端用一致配色显示解场。",
+          "revise": "加深重叠子域的细边框，把重复次数移离回路转角。保留全域跳接、局部算子的并行数量、一次更新与多轮递归的区别及原解场空间分布。"
+        }
+      }
+    },
+    {
+      "id": "02a160dcbf35",
+      "title": "The Trace Is the State: Unbiased Credit Assignment for LLM Agent Teams",
+      "authors": "Yanjun Chen, Yirong Sun, Hanlin Wang, Jinghan Wang, Xinming Zhang, Xiaoyu Shen, Wenjie Li, Wei Zhang",
+      "rank": "Paper",
+      "sha256": "ca5cc0c529b1b655679331664cee1d0255d174c2c2bee2eeac74b50522fe16e6",
+      "sourcePdfSha256": "057b9549eda943a5ea304957a63f57766ad28ad0446002871e48741ee7f7f829",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.06859v5",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/02a160dcbf35.png",
+      "paper": "https://arxiv.org/abs/2603.06859v5",
+      "conference": "https://openreview.net/forum?id=FcTalRSKPH",
+      "pdf": "https://arxiv.org/pdf/2603.06859v5#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 预测与执行反事实的双路归因图",
+      "content": {
+        "zh-CN": {
+          "heading": "预测与执行反事实的双路归因图",
+          "analysis": "两侧用相同蓝框展开备选分支，左侧红框用评估器输出估值，右侧金框展开多次后续执行。中部角色轨迹提供决策位置，底端紫框对照两类比较量。",
+          "draw": "在画布中心排团队执行轨迹和终局奖励，左右两侧分别纵排预测与实际续跑三步。把相同前缀画在分支起点，按行对齐替代选择、所得估值和底部比较公式。",
+          "revise": "提高中央三种角色圆点的填色对比，增大右侧重复执行次数与均值符号的间距。保持左侧不执行下游的标记、右侧权重定义、柱高及策略更新方向。"
+        }
+      }
+    },
+    {
+      "id": "88b171377a65",
+      "title": "Pretraining Recurrent Networks without Recurrence",
+      "authors": "Akarsh Kumar, Phillip Isola",
+      "rank": "Paper",
+      "sha256": "4eecb6c5df588e6c175c81709ae3a76388908cc48c8658190319a3aec615df8a",
+      "sourcePdfSha256": "a0b95f8ff0f92f6bc102c41cdae8e3dacfcf452af71e1a5d642ca676da0ce4a4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.06479v3",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/88b171377a65.png",
+      "paper": "https://arxiv.org/abs/2606.06479v3",
+      "conference": "https://openreview.net/forum?id=HaZ1wOz3o1",
+      "pdf": "https://arxiv.org/pdf/2606.06479v3#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 循环展开与单步记忆监督的梯度路径",
+      "content": {
+        "zh-CN": {
+          "heading": "循环展开与单步记忆监督的梯度路径",
+          "analysis": "左侧绿色更新器与蓝色记忆节点沿时间反复交替，右侧用两个浅灰编码器夹住单步更新，棕色虚线和红色连杆分别标明梯度与损失。",
+          "draw": "用竖虚线分隔展开训练和记忆监督，左图将每个时间步的读出与目标竖直对齐，右图画出不同长度前缀的编码及一步记忆预测，另标梯度方向。",
+          "revise": "将经过末步读出框的棕色虚线稍向左移，增大右图相邻预测下标的间距，保留两组前缀的末端差异、红色监督连接和梯度回传终点。"
+        }
+      }
+    },
+    {
+      "id": "8e6195314a02",
+      "title": "Plan Canvas: Fixed Reasoning Regions for Continuous Language Flows",
+      "authors": "Miaohe Niu, Pengxiang Li, Jingbo Zhu, Tong Xiao",
+      "rank": "Paper",
+      "sha256": "6bd2f5433cd92225103ca74b48325c4e9da9f4c89cb55e64a1aa85101b907dcc",
+      "sourcePdfSha256": "af8da5d4cb5d61c334cb4d2bdbed975b458dcfd6e32b052797e66666b1c9e9b3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.05815v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/8e6195314a02.png",
+      "paper": "https://arxiv.org/abs/2610.05815v1",
+      "conference": "https://openreview.net/forum?id=GNVxAMiXKu",
+      "pdf": "https://arxiv.org/pdf/2610.05815v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 固定规划区与回答区的训练采样对照",
+      "content": {
+        "zh-CN": {
+          "heading": "固定规划区与回答区的训练采样对照",
+          "analysis": "两张虚线框均从底部向上阅读，蓝色规划块与橙色回答块跨栏对齐。左侧分叉展示两类训练目标，右侧紫色折返线和独立时钟显示更新与最终解码的区别。",
+          "draw": "用并排双栏组织训练与采样，在底部绘制灰、蓝、橙三段序列及冻结编码器。训练端分开两种加噪入口和损失出口，采样端画区域时钟、更新回路与顶部单次解码。",
+          "revise": "扩大右侧循环框顶端时钟注记与解码箭头的间隔，提升底部浅灰说明对比度。保留训练分支的原始概率、规划填充位置、两区时钟以及循环结束才解码的条件。"
+        }
+      }
+    },
+    {
+      "id": "496f45025feb",
+      "title": "Amortizing Causal Sensitivity Analysis via Prior Data-Fitted Networks",
+      "authors": "Emil Javurek, Dennis Frauen, Marie Brockschmidt, Jonas Schweisthal, Stefan Feuerriegel",
+      "rank": "Paper",
+      "sha256": "13a47812eb5de6ae85249385f1642aac690c72c0cfa8e04ff45d3111a3b5946f",
+      "sourcePdfSha256": "d653473300daff1fa241d77f90e020f64235df3fb9c5560d399cacaec93baead",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.10590v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/496f45025feb.png",
+      "paper": "https://arxiv.org/abs/2605.10590v1",
+      "conference": "https://openreview.net/forum?id=LNDn6Nbr2h",
+      "pdf": "https://arxiv.org/pdf/2605.10590v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 灵敏度界限的逐项优化与批量推断",
+      "content": {
+        "zh-CN": {
+          "heading": "灵敏度界限的逐项优化与批量推断",
+          "analysis": "上半部从黄色查询表引出多根蓝色折线，分别落在上下界曲线的不同横坐标。下半部以绿条和橙条分开离线预训练和测试推断，单批输入连接带分布的曲线。",
+          "draw": "把两种计算路径上下对齐，以虚线分隔。第一行从逐项查询表向右引出独立优化结果，第二行先放离线训练区，再将相同的查询组合包成一批送入已训练网络，右侧上下对照界限。",
+          "revise": "让顶端平行折线间距均等，增强右下分布带相对橙底的反差。两图的灵敏度刻度和上下界符号须一一对应，保留第一行独立求解次数与第二行批次标注。"
+        }
+      }
+    }
+  ]
+}

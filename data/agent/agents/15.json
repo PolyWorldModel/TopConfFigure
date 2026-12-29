@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 15,
+  "pages": 27,
+  "next": "data/agent/agents/16.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "d7a9433cae92",
+      "title": "Distilling LLM Agent into Small Models with Retrieval and Code Tools",
+      "authors": "Minki Kang, Jongwon Jeong, Seanie Lee, Jaewoong Cho, Sung Ju Hwang",
+      "rank": "Paper",
+      "sha256": "73b12d774ba8cbecab8af51136b94542670f5a221372954129f325fcf25bac97",
+      "sourcePdfSha256": "32f50380df5c2f008d635ae867d70cbcf9ee10bbdfca795db611a30a5c6aedd7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.17612v2",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/d7a9433cae92.png",
+      "paper": "https://arxiv.org/abs/2505.17612v2",
+      "conference": "https://neurips.cc/virtual/2025/poster/117657",
+      "pdf": "https://arxiv.org/pdf/2505.17612v2#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 首步前缀蒸馏与候选行动筛选",
+      "content": {
+        "zh-CN": {
+          "heading": "首步前缀蒸馏与候选行动筛选",
+          "analysis": "左栏用蓝色虚箭头把教师首步送入轨迹，反向粗箭头连接学生。右栏四条候选中仅选中路径使用蓝框，而两个相同观测以共用虚框圈起，区分了选择与一致性证据。",
+          "draw": "左侧上下排教师与带工具的教师智能体，用虚线标出前缀传递，再将生成轨迹回接学生。右侧从学生展开四个代码候选，逐行配执行结果，用实框标选择、虚框列一致观测。",
+          "revise": "加深右侧灰色未选代码，给红色解释器错误单独留行。保留原代码的变量与行序、两次相同结果、其余结果及蓝色路径的具体归属，不把一致结果都标作选中。"
+        }
+      }
+    },
+    {
+      "id": "bd0efed454ca",
+      "title": "Mean-Field Sampling for Cooperative Multi-Agent Reinforcement Learning",
+      "authors": "Emile Anand, Ishani Karmarkar, Guannan Qu",
+      "rank": "Paper",
+      "sha256": "ca86102ad9b97c90b606b6c5c3bf253c2f781017eb256053d762ac29317c5cfd",
+      "sourcePdfSha256": "5bd8b919f16a651c4a9106bfa174a748e0da169c5f7e43d81a92dd8234e742db",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.00661v4",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/bd0efed454ca.png",
+      "paper": "https://arxiv.org/abs/2412.00661v4",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/0c8d49f2744d8ee4d5948621d6bb5bc0-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2412.00661v4#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 网格限域与路口汇流的协作示例",
+      "content": {
+        "zh-CN": {
+          "heading": "网格限域与路口汇流的协作示例",
+          "analysis": "左侧灰白网格用深绿边框圈出局部智能体的活动区，右侧绿蓝橙三路车辆汇向红色路口。两种空间图形分别说明全局范围如何约束个体、个体行动如何汇总。",
+          "draw": "并排画出带边界的仓库网格与车辆汇流示意。用括弧关联全局选择和局部活动范围，各控制器按颜色连接自己的车辆与公共路口，在车队旁列出总量和目标表达式。",
+          "revise": "增大绿色框内机器人图标与网格线之间的间隙，拉开右侧平行的橙色车辆箭头。保留选区的原始覆盖范围、控制器索引、每路车辆数和图中目标公式。"
+        }
+      }
+    },
+    {
+      "id": "7e0be85bbb2c",
+      "title": "LAMaS: A Modular Platform for Learning Low-Latency Multi-Agent Orchestration",
+      "authors": "Xi Shi, Mengxin Zheng, Qian Lou",
+      "rank": "Paper",
+      "sha256": "6a932a1c4ef1dbce4c1843e1793807590f5dbaf1eac190f0d9626e33c81a1611",
+      "sourcePdfSha256": "7a09181569336d0d0105f6b9831249ac49e8ba01b78dbaebcec4d4b103e1b057",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.10560v3",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/7e0be85bbb2c.png",
+      "paper": "https://arxiv.org/abs/2601.10560v3",
+      "conference": "https://neurips.cc/virtual/2026/poster/150759",
+      "pdf": "https://arxiv.org/pdf/2601.10560v3#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 低时延智能体编排与服务回路",
+      "content": {
+        "zh-CN": {
+          "heading": "低时延智能体编排与服务回路",
+          "analysis": "青绿主框横向串联采样、执行与控制，上下两条蓝灰横栏区分应用和模型服务，虚线回箭头强调运行中可决定停止或继续。",
+          "draw": "以任务输入和答案轨迹作左右端点，在中央排布采样图、算子执行和自适应控制，将训练目标放在上沿，底部用一对反向箭头连接服务。",
+          "revise": "把停止与继续的虚线说明移离下方分隔线，拉开调用和响应两支箭头的标签，保持准确率约束、可替换组件及耗时和成本输出。"
+        }
+      }
+    },
+    {
+      "id": "3b9b30e81896",
+      "title": "Optimize Once, Execute Fast: Latency-Aware Multi-Agent Workflow Learning for Recurrent Queries",
+      "authors": "Enpei Zhang, Feiyu Qu, Zheng Huang, Dawei Zhou, Elynn Chen, Yujun Yan",
+      "rank": "Paper",
+      "sha256": "5564dc814a09887fcb222c738ee6df9ecf1d66b6f507f00d87f85055962d9770",
+      "sourcePdfSha256": "e42bf90ac1132111af1b36ddb74a59f6e26933f988e717346a9b2ad72ce720a0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.14481v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/3b9b30e81896.png",
+      "paper": "https://arxiv.org/abs/2610.14481v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/154709",
+      "pdf": "https://arxiv.org/pdf/2610.14481v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 多智能体工作流的图编辑与候选筛选",
+      "content": {
+        "zh-CN": {
+          "heading": "多智能体工作流的图编辑与候选筛选",
+          "analysis": "左侧绿底逐项演示节点换序、并行改连和删除，中部粉底用虚线构成候选循环，右侧橙蓝两层训练图解释生成器与评估器如何支持筛选。",
+          "draw": "用固定节点颜色展示编辑前后的拓扑，将两种初始化方式汇入候选池，按生成、性能过滤、耗时排序和回选画环路，再接入右栏训练模块。",
+          "revise": "将左上横跨栏界的生成标注移到箭头上方，加深耗时排序的方向标识，保持两种初始化来源、候选评分不等式和监督虚线的去向。"
+        }
+      }
+    },
+    {
+      "id": "8b163f677d92",
+      "title": "Teaching LLMs to Recommend and Defer in Underrepresented Epilepsy Care",
+      "authors": "Shreyas Rajesh, Kartik Sharma, Tonmoy Monsoor, Mehmet Yigit Turali, Richard Idro, Juliana Kayaga, Robert Sebunya, Tracy Tushabe Namata, Jessica Nichole Pasqua, Vwani Roychowdhury, Rajarshi Mazumder",
+      "rank": "Paper",
+      "sha256": "25677b26999031b0649ab8be6b475b7236f9f2c40c737f29542a876b69fd6302",
+      "sourcePdfSha256": "1c424ea08cd39bdd71e456bfce11d73572ca45848ebf20fca8d87846d9cf5cfa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.31036v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/8b163f677d92.png",
+      "paper": "https://arxiv.org/abs/2606.31036v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/154539",
+      "pdf": "https://arxiv.org/pdf/2606.31036v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 三角色适配与新病例分流",
+      "content": {
+        "zh-CN": {
+          "heading": "三角色适配与新病例分流",
+          "analysis": "左侧粉色区域将预测、检查、候选缓冲区串联，再通过米色架构师框进入紫色状态更新区。右侧单列以绿色与红色区分两种置信度出口，清楚划开适配和部署。",
+          "draw": "用竖虚线分开历史记录适配与新样本部署。左栏横排多条输入让预测和复核一一对应，在更新状态下并列单一规则与多专家形式。右栏把历轮状态汇入平均模块，按置信度分叉。",
+          "revise": "把共享缓冲区的竖排长词改为宽框内短行，增大右栏概率条与数字的间距。保留每例三个候选、不同轮次的状态下标、两种更新形式及高低置信度对应的人工处理出口。"
+        }
+      }
+    },
+    {
+      "id": "96e46d2d0cbf",
+      "title": "SCOPE: Self-Play via Co-Evolving Policies for Open-Ended Tasks",
+      "authors": "Wai-Chung Kwan, Aryo Pradipta Gema, Joshua Ong Jun Leang, Pasquale Minervini",
+      "rank": "Paper",
+      "sha256": "63d29c8dcdb65d9e88abf5f41d27cb374fde3db49860bf4f34e1325583442878",
+      "sourcePdfSha256": "8599a6df7e780423020e5d747b9757158e7b12bcae162c228f28a5c5c8b960e1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.31433v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/96e46d2d0cbf.png",
+      "paper": "https://arxiv.org/abs/2605.31433v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/148234",
+      "pdf": "https://arxiv.org/pdf/2605.31433v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 出题者与解题者的双路评分反馈",
+      "content": {
+        "zh-CN": {
+          "heading": "出题者与解题者的双路评分反馈",
+          "analysis": "橙色出题、蓝色解题、紫色评审形成稳定的角色编码，绿色序号标出任务产生到策略更新的次序。底部两个分色反馈框让不同角色采用的评价项可以直接对照。",
+          "draw": "将任务卡和回答卡上下对齐，让评审在右上生成量规、右下结合量规与回答评分。用双向虚线表示文档检索，沿底边从评分表引出两条反馈线，各自返回对应角色。",
+          "revise": "将右边缘的第四步文字向内收，错开文档检索的虚线与出题者更新线。保留评审的两次出现、难度阈值、示例量规得分以及仅更新出题和解题两方的关系。"
+        }
+      }
+    },
+    {
+      "id": "c091a4501e94",
+      "title": "Soteria: Formally Verified Planning with Runtime Enforcement for Safe LLM Agents",
+      "authors": "Mike He, Ankush Desai, Sharad Malik, Aarti Gupta",
+      "rank": "Paper",
+      "sha256": "a8ff10edfacaa04a0f1d524d3f532e4d9e4ad4e64373d9fdb12e29be12a2fbdc",
+      "sourcePdfSha256": "f7a79eabd58ca986aa2213813f43406e8a51368bf3b4077c42e04fc8f64cfdf5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.17880v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/c091a4501e94.png",
+      "paper": "https://arxiv.org/abs/2611.17880v1",
+      "conference": "https://neurips.cc/virtual/2026/oral/154928",
+      "pdf": "https://arxiv.org/pdf/2611.17880v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 规范生成与运行时检查的双层配对",
+      "content": {
+        "zh-CN": {
+          "heading": "规范生成与运行时检查的双层配对",
+          "analysis": "灰色箭带将一次性准备与运行过程分开，黄蓝卡片始终对应策略和工具。右栏绿色规划与执行节点各面对一个紫色检查框，往返虚线显示两种反馈分别送回何处。",
+          "draw": "从左侧政策与工具卡开始，用生成器连接形式规范和可复用子计划。右半排成二乘二方阵，左列放规划器与执行器，右列放对应检查模块，顶边引入子计划库，底部单列外部资源。",
+          "revise": "为右侧两组反向虚线增加垂直间距，把小字号反馈说明置于各自箭头正下方。保留计划与工具调用两级验证、库到规划器的入口以及获准调用才能连接资源的路径。"
+        }
+      }
+    },
+    {
+      "id": "ebcc9d64824c",
+      "title": "AutoManifold: Agentic Design of Data Visualisation Algorithms via Manifold Embedding",
+      "authors": "Burak Susam, Ruiyuan Kang, Tingting Mu",
+      "rank": "Paper",
+      "sha256": "5d996a89f28567847a81bfb2becbf4cd626ddec7b8f03a1fd58d9cce9d56e8b1",
+      "sourcePdfSha256": "d5b78f5c6c97f22b7a0c626fdcd484cb938b58225224f995f3a05bc224909bd7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.13710v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/ebcc9d64824c.png",
+      "paper": "https://arxiv.org/abs/2611.13710v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/154589",
+      "pdf": "https://arxiv.org/pdf/2611.13710v2#page=8",
+      "pdfPage": 8,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 六阶段算法设计智能体分工",
+      "content": {
+        "zh-CN": {
+          "heading": "六阶段算法设计智能体分工",
+          "analysis": "六条浅色竖带分开分析到优化的阶段，白卡表示专项智能体，黑底突出超参数优化核心，顶部两根长线让基线信息的跨阶段传递可见。",
+          "draw": "用六列色带安放不同阶段角色，从数据表征分出两条并行设计路径再合入算法综合，在卡片下沿挂引擎色标，给纠错往返单设虚线。",
+          "revise": "将顶部目标与优胜基线的两条长线进一步分开，调整底部引擎标记与边框间距，保留角色编号、并行关系和纠错环路的双向箭头。"
+        }
+      }
+    }
+  ]
+}

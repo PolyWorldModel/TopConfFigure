@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 38,
+  "pages": 56,
+  "next": "data/agent/pipeline/39.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "6171bfad31b9",
+      "title": "Geometry Informed Tokenization of Molecules for Language Model Generation",
+      "authors": "Xiner Li, Limei Wang, Youzhi Luo, Carl Edwards, Shurui Gui, Yuchao Lin, Heng Ji, Shuiwang Ji",
+      "rank": "Paper",
+      "sha256": "1a8cac8f022e502dfcaa56efbaaaf0868efd97f328d678ae6b131b5136f4a851",
+      "sourcePdfSha256": "98d70dbc395251ef9c703b85cf88dfa1cc3e1e8d3c3b81d475fe9d9f39017a5a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/6171bfad31b9.png",
+      "paper": "https://proceedings.mlr.press/v267/li25cn.html",
+      "conference": "https://proceedings.mlr.press/v267/li25cn.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 从分子球棍图到三维词元序列",
+      "content": {
+        "zh-CN": {
+          "heading": "从分子球棍图到三维词元序列",
+          "analysis": "灰色箭头串起球棍模型、浅粉底的规范标号与球坐标面板，橙色数字序列衔接灰阶词元条，突出了几何信息转换的中间形式。",
+          "draw": "从左侧分子模型引出编号树和带序号的分子图，把全局坐标架与球坐标角度并排画出，再将数值序列分词后接入生成模块。",
+          "revise": "给标号树的末梢和右侧模型结构图分配更多横向空间，保留原子排序、坐标轴方向、距离与双角度数值以及两类生成条件。"
+        }
+      }
+    },
+    {
+      "id": "e51f2d91d6b9",
+      "title": "H-Tuning: Toward Low-Cost and Efficient ECG-based Cardiovascular Disease Detection with Pre-Trained Models",
+      "authors": "Rushuang Zhou, Yuanting Zhang, Yining Dong",
+      "rank": "Paper",
+      "sha256": "8b57bfab95ed1368cfc9124453412f07c7a8e6befa5e0126aa7c86f149df1fec",
+      "sourcePdfSha256": "825f1efbf8c94333d751bd1130c934f0c5d103d9c08fe3cc752da7a006f16c00",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/e51f2d91d6b9.png",
+      "paper": "https://proceedings.mlr.press/v267/zhou25aj.html",
+      "conference": "https://proceedings.mlr.press/v267/zhou25aj.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 心电模型微调与设备部署分层图",
+      "content": {
+        "zh-CN": {
+          "heading": "心电模型微调与设备部署分层图",
+          "analysis": "青色标题条把上方设备部署与下方三块微调细节分开，黑色粗箭头强调模型传递，绿色虚线引出细节，红叉单独标识受限的部署路径。",
+          "draw": "沿顶部画出预训练模型、微调模型、蒸馏学生模型和终端设备，用三条虚线从微调步骤引出混阶优化、低秩适配及分层更新示意。",
+          "revise": "把通向计算机的实线与下方三条绿色虚线再隔开，保留移动端直连限制标记、训练与测试时的参数关系以及深浅层更新的颜色区分。"
+        }
+      }
+    },
+    {
+      "id": "ced6e15930bd",
+      "title": "LowRA: Accurate and Efficient LoRA Fine-Tuning of LLMs under 2 Bits",
+      "authors": "Zikai Zhou, Qizheng Zhang, Hermann Kumbong, Kunle Olukotun",
+      "rank": "Paper",
+      "sha256": "a320beaffeda4db521020440c81baee26639e11ebc1531669854207b2e3b0e17",
+      "sourcePdfSha256": "88b34dc110178e1627e3a1689961f8a34eb4798b1e0b0f4c982c09b1438e9c66",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/ced6e15930bd.png",
+      "paper": "https://proceedings.mlr.press/v267/zhou25ak.html",
+      "conference": "https://proceedings.mlr.press/v267/zhou25ak.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 按通道混合精度与低秩微调流程",
+      "content": {
+        "zh-CN": {
+          "heading": "按通道混合精度与低秩微调流程",
+          "analysis": "薄荷绿圆形代表操作，粉红和不同深度的蓝色矩形表示不同精度张量，弧线把原权重、量化残差与低秩分支的依赖叠在同一主线上。",
+          "draw": "将程序编号写入绿色圆形，张量编号写在对应色块旁，从权重分出映射学习和精度分配两路，再连接按通道量化、低秩初始化与后续微调。",
+          "revise": "为顶部长弧和用户压缩比的竖向引线增添间隙，减少输出附近连线重叠，保持各程序和张量编号、精度色阶以及两条输出路径。"
+        }
+      }
+    },
+    {
+      "id": "6cd1c53f5408",
+      "title": "R*: Efficient Reward Design via Reward Structure Evolution and Parameter Alignment Optimization with Large Language Models",
+      "authors": "Pengyi Li, Jianye Hao, Hongyao Tang, Yifu Yuan, Jinbin Qiao, Zibin Dong, Yan Zheng",
+      "rank": "Paper",
+      "sha256": "6ef413964f2a548d0a6a7af4a6c327a6d5d18a86f91566aac5d03d7ece42b7a3",
+      "sourcePdfSha256": "5d2b6d941a1932774028f77b31a893cb403dc74d09ef87f3ea0dcafafa0e31c3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/6cd1c53f5408.png",
+      "paper": "https://proceedings.mlr.press/v267/li25v.html",
+      "conference": "https://proceedings.mlr.press/v267/li25v.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 奖励函数演化与轨迹投票双回路",
+      "content": {
+        "zh-CN": {
+          "heading": "奖励函数演化与轨迹投票双回路",
+          "analysis": "橙色搜索区用不同色块展示模块交叉，右侧浅绿区逐帧对齐两条机械臂轨迹，投票后的红绿帧通过底部青色优化区接入左侧训练循环。",
+          "draw": "把奖励候选、模块交叉和参数优化沿左半部纵排，训练摘要从外侧折回候选生成及存档。右半部从评判条件向下展开轨迹与逐步标签，再向左连接缓冲区。",
+          "revise": "给左侧摘要更新箭头单独留出横向间隙，右侧投票色层加浅以显出机械臂姿态。保持亲代与子代的模块配色对应，以及原始逐步标签和排序标签的区别。"
+        }
+      }
+    },
+    {
+      "id": "5eee3ed8b0d2",
+      "title": "Reward-Augmented Data Enhances Direct Preference Alignment of LLMs",
+      "authors": "Shenao Zhang, Zhihan Liu, Boyi Liu, Yufeng Zhang, Yingxiang Yang, Yongfei Liu, Liyu Chen, Tao Sun, Zhaoran Wang",
+      "rank": "Paper",
+      "sha256": "c37b418d87f8e3aaa6a0a8bc3a26001610f3f9d74a0ceeffc114254fd16b1583",
+      "sourcePdfSha256": "dc731742fd720208ccd1f9b631865f593b71c992edcb429b8794d3bc1bf138c4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/5eee3ed8b0d2.png",
+      "paper": "https://proceedings.mlr.press/v267/zhang25az.html",
+      "conference": "https://proceedings.mlr.press/v267/zhang25az.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 偏好数据的双路奖励条件构造",
+      "content": {
+        "zh-CN": {
+          "heading": "偏好数据的双路奖励条件构造",
+          "analysis": "首尾绿色圆柱标出数据集，蓝色和浅褐色中间支路上下对称，红紫变量随回答角色互换而移动，便于核对两份样本如何合并。",
+          "draw": "以左侧单个数据集为起点，分出上下两条条件提示路径，逐行对齐分数和两种回答，分别汇入同色圆柱，再经合并节点连到对齐算法。",
+          "revise": "加深浅蓝背景上的紫色变量，给汇合圆圈与圆柱边缘留白，完整保留上下两支的回答排序、奖励下标和合并后的样本规模。"
+        }
+      }
+    },
+    {
+      "id": "ad16add8504c",
+      "title": "AutoCATE: End-to-End, Automated Treatment Effect Estimation",
+      "authors": "Toon Vanderschueren, Tim Verdonck, Mihaela Van Der Schaar, Wouter Verbeke",
+      "rank": "Paper",
+      "sha256": "c0de837dbc6d247f6b232f57d6667432b380a1578c639a8e9993d6745f4f2cb4",
+      "sourcePdfSha256": "22c7399d10632c689e55749b0049fd0f3408c7b4f83f97d64c6f0b4bf77a7418",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/ad16add8504c.png",
+      "paper": "https://proceedings.mlr.press/v267/vanderschueren25a.html",
+      "conference": "https://proceedings.mlr.press/v267/vanderschueren25a.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 彩色阶段条与灰底算法组件库",
+      "content": {
+        "zh-CN": {
+          "heading": "彩色阶段条与灰底算法组件库",
+          "analysis": "橙黄、珊瑚红和薄荷绿依次标出评估、估计与集成，浅底内的胶囊标识各阶段选项。下半部用灰色区分可复用组件，箭头链与矩阵分别表达顺序和备选关系。",
+          "draw": "横铺三块等宽彩色标题条并用尖括箭头串接，在同色浅底上分两行放置候选缩写。下方另开两个灰色栏，左栏画有序预处理链，右栏用三列展示基础学习器。",
+          "revise": "加强黄底白字与两处浅色箭头的对比，统一右下九个算法框的高度并补足底边留白。保留评估和估计各自的缩写归属、集成选项及预处理次序。"
+        }
+      }
+    },
+    {
+      "id": "d189f5514cea",
+      "title": "Don’t Restart, Just Reuse: Reoptimizing MILPs with Dynamic Parameters",
+      "authors": "Sijia Zhang, Shuli Zeng, Shaoang Li, Feng Wu, Shaojie Tang, Xiangyang Li",
+      "rank": "Paper",
+      "sha256": "ec0cb8bd2ff6682a159e6b1628d9c2634b3daced6042995c6a7188e4abf64f94",
+      "sourcePdfSha256": "ef209c6e49bf073f99f14a424558914eb5f7e86d1e9c60e1f259711c8689c953",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/d189f5514cea.png",
+      "paper": "https://proceedings.mlr.press/v267/zhang25cv.html",
+      "conference": "https://proceedings.mlr.press/v267/zhang25cv.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 三色变量通道与求解器回路",
+      "content": {
+        "zh-CN": {
+          "heading": "三色变量通道与求解器回路",
+          "analysis": "三个虚线框自左向右安排问题、初始预测与在线更新，橙绿蓝色块沿变量类型横向延续。求解器上下各绕回一条黑线，把反馈和最终解的去向区分开来。",
+          "draw": "在左框并列展示待解问题和历史求解树，汇入二部图后将三类变量分行送入图网络。用贯穿各列的颜色追踪变量，在浅黄求解器上下绘制返回不同概率框的更新路径。",
+          "revise": "放大网络右侧的上下界标记，把反馈参数文字移到回路与虚线边界之间的空白处。保留二元变量的边际概率、另外两类变量的区间输出及最终解中各分量的位置。"
+        }
+      }
+    },
+    {
+      "id": "692584ebe1d0",
+      "title": "FairPFN: A Tabular Foundation Model for Causal Fairness",
+      "authors": "Jake Robertson, Noah Hollmann, Samuel Müller, Noor Awad, Frank Hutter",
+      "rank": "Paper",
+      "sha256": "976a6641f68808232ee2246d670b82998b5ddaebb3d5d585144ef1620093f451",
+      "sourcePdfSha256": "3202e2cc5345766868b4fa4390f0612e43337bff28dddef454645f24ceba6660",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/692584ebe1d0.png",
+      "paper": "https://proceedings.mlr.press/v267/robertson25a.html",
+      "conference": "https://proceedings.mlr.press/v267/robertson25a.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 因果图配色贯穿观测表与公平预测",
+      "content": {
+        "zh-CN": {
+          "heading": "因果图配色贯穿观测表与公平预测",
+          "analysis": "左侧因果图用蓝紫橙区分属性、特征和观测结果，数据表逐列复用颜色。深浅灰底界定推断与预训练范围，黄色公平目标经底部长箭头直达损失栏，监督来源清晰可辨。",
+          "draw": "把因果图、按变量着色的表格、绿色模型和两列损失输入排成一行。用较深灰底圈出实际推断部分，让公平目标从表格下方绕行至右端，并把三段说明分别对准相应环节。",
+          "revise": "加大模型下方积分公式与绿色长箭头的间隙，提升表格末列中留出样本与训练样本的明度差。保留红色出边的指向、预测值与公平目标的列序和两层灰底覆盖范围。"
+        }
+      }
+    }
+  ]
+}

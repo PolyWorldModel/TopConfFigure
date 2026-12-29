@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 13,
+  "pages": 29,
+  "next": "data/agent/method/14.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "92e1552fbfe7",
+      "title": "Temperature-Annealed Boltzmann Generators",
+      "authors": "Henrik Schopmans, Pascal Friederich",
+      "rank": "Paper",
+      "sha256": "ef0cf6637c0cb735219093743107ef70d6fc078cfeb452120e9ecc862642bc6f",
+      "sourcePdfSha256": "8ab6715f03f17a58c82be07ad21d4feb6bbf0d89dcafc656fffb4a40dee4b1ac",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/92e1552fbfe7.png",
+      "paper": "https://proceedings.mlr.press/v267/schopmans25a.html",
+      "conference": "https://proceedings.mlr.press/v267/schopmans25a.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 沿温度渐变交错展开的五步示意",
+      "content": {
+        "zh-CN": {
+          "heading": "沿温度渐变交错展开的五步示意",
+          "analysis": "红转蓝的水平温度带把上下交错的五个编号框连成一条阅读路线，黑色双峰轮廓展示分布变化，底部并列三个球棍模型。",
+          "draw": "在左侧画出两种分布间的双向映射，右侧围绕渐变温度带交替排布带编号的分布小图，将三组结构示例独立排在底部。",
+          "revise": "为靠近温度带的上行和下行箭头预留文字空间，强化白色分隔线，保持步骤编号、两类散度方向和示例名称的一一对应。"
+        }
+      }
+    },
+    {
+      "id": "52eac87f8891",
+      "title": "TransPL: VQ-Code Transition Matrices for Pseudo-Labeling of Time Series Unsupervised Domain Adaptation",
+      "authors": "Jaeho Kim, Seulki Lee",
+      "rank": "Paper",
+      "sha256": "4c99d8cb7dbe83dfb1ab86a93423591ff3819480ebcd01e611f3edaf12a2fef4",
+      "sourcePdfSha256": "85b09a6742d594e8d144214b4814c5b7ae75e563d1a0d7e0a462c32275f58012",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/52eac87f8891.png",
+      "paper": "https://proceedings.mlr.press/v267/kim25w.html",
+      "conference": "https://proceedings.mlr.press/v267/kim25w.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 多通道时序的两级码本与伪标签推断",
+      "content": {
+        "zh-CN": {
+          "heading": "多通道时序的两级码本与伪标签推断",
+          "analysis": "左上三色波形连接粗细两级码本，左下用有向图和矩阵堆叠表示转移关系。右栏以紫色突出类别结果，分层展示似然和通道对齐如何参与加权。",
+          "draw": "把画面划为左侧上下两框和右侧通高框。先将多通道序列切成对齐的波形片段，再展开两级量化与残差。下方并列按类别和按通道的转移矩阵，右侧分解标签加权过程。",
+          "revise": "加宽右栏似然计算式与小柱图的间隔，给花纹通道块加深轮廓。保留粗码字母与细码数字的区分、转移图边上的概率和三个通道各自的对齐权重。"
+        }
+      }
+    },
+    {
+      "id": "0888284dc904",
+      "title": "A General Graph Spectral Wavelet Convolution via Chebyshev Order Decomposition",
+      "authors": "Nian Liu, Xiaoxin He, Thomas Laurent, Francesco Di Giovanni, Michael M. Bronstein, Xavier Bresson",
+      "rank": "Paper",
+      "sha256": "5d6aab730df144d6d12d0bbd1a89bc782debff9dae9fdf7c2ec7acce14b19a39",
+      "sourcePdfSha256": "7bee89768a853e2cb2ba40c57a6b08cfe959321ec44782dab8e7ede8542f3b71",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/0888284dc904.png",
+      "paper": "https://proceedings.mlr.press/v267/liu25y.html",
+      "conference": "https://proceedings.mlr.press/v267/liu25y.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 奇偶谱变换与小波双支路",
+      "content": {
+        "zh-CN": {
+          "heading": "奇偶谱变换与小波双支路",
+          "analysis": "左侧蓝、黄、绿三组参数块从特征值编码分出，红箭头把奇偶项分别指向尺度函数和多小波；右侧四幅曲线与上下两路对齐，便于追踪变换的作用。",
+          "draw": "将参数生成、函数构造和拼接输出依次排在左区，用上下相反的箭头标明多项式分流。右区按奇偶分行、按变换前后分列，用相同线色对应同一阶次。",
+          "revise": "加深尺度函数和小波图中的浅色曲线，拉开下方公式与横轴的距离。保留原始与变换后的不同坐标范围、每行三个阶次及两路汇入感知机的顺序。"
+        }
+      }
+    },
+    {
+      "id": "a9580c1a9a9e",
+      "title": "Efficient Graph Continual Learning via Lightweight Graph Neural Tangent Kernels-based Dataset Distillation",
+      "authors": "Rihong Qiu, Xinke Jiang, Yuchen Fang, Hongbin Lai, Hao Miao, Xu Chu, Junfeng Zhao, Yasha Wang",
+      "rank": "Paper",
+      "sha256": "23bd81cb7d87c8b5337312722b1ea99489556a65a3be287eb020a58e102622e4",
+      "sourcePdfSha256": "1d1a29342a29e0e1a261fd7477268c195e3a16433b4d4f9568fff61d594e92be",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/a9580c1a9a9e.png",
+      "paper": "https://proceedings.mlr.press/v267/qiu25f.html",
+      "conference": "https://proceedings.mlr.press/v267/qiu25f.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 图任务统一表示与回折选样流程",
+      "content": {
+        "zh-CN": {
+          "heading": "图任务统一表示与回折选样流程",
+          "analysis": "左侧米黄竖栏用三组虚线圆展示节点、图和边任务，右侧浅蓝计算区向下展开至核矩阵，再向左折回浅绿微调区。红色编号使读者能按计算顺序跨栏追踪。",
+          "draw": "用左栏的小图对展示三种任务的统一表示，图例放在下方。把预训练置于中上部，向右接训练和验证图集，向下推至梯度基与相似度矩阵，最后向左回接选样和微调。",
+          "revise": "为正交分解公式和矩阵维度箭头留足行距，将筛选漏斗与左向粗箭头错开。保留训练集与验证集的轴向、梯度乘积以及火焰和雪花分别表示的参数状态。"
+        }
+      }
+    },
+    {
+      "id": "56b395f2d920",
+      "title": "Learning from others’ mistakes: Finetuning machine translation models with span-level error annotations",
+      "authors": "Lily H Zhang, Hamid Dadkhahi, Mara Finkelstein, Firas Trabelsi, Jiaming Luo, Markus Freitag",
+      "rank": "Paper",
+      "sha256": "e5b59071f13e6038942d97f2c3f3515b6735320e4abb4c365188ecae2d5354de",
+      "sourcePdfSha256": "8b5fbd75578a7c33bedbdf58c2d5c4139390dcdb305431d50af4e2889d35437b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/56b395f2d920.png",
+      "paper": "https://proceedings.mlr.press/v267/zhang25p.html",
+      "conference": "https://proceedings.mlr.press/v267/zhang25p.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 从译文错误色块到片段损失",
+      "content": {
+        "zh-CN": {
+          "heading": "从译文错误色块到片段损失",
+          "analysis": "顶部用黄红高亮区分两级错误，弯箭头把整句展开为词元与权重对齐的两行方格。下方绿上箭头、红下箭头和灰叉分别指示三种训练处理，跨格长框强调连续片段。",
+          "draw": "把参考句和带标注译文上下放置，为两级错误建立独立色例。下接逐词元分格和对齐的权重行，合并同一错误片段的指示框，用不同方向箭头及叉号表示损失选择，底部列出片段公式。",
+          "revise": "加宽被拆分单词的两格并让同一红色标注覆盖对应范围，缩短公式旁的引线。保持每个词元的原始权重、两个错误片段的边界以及首个错误前后非错误词元的不同处理。"
+        }
+      }
+    },
+    {
+      "id": "7af746456d09",
+      "title": "Linear Transformers as VAR Models: Aligning Autoregressive Attention Mechanisms with Autoregressive Forecasting",
+      "authors": "Jiecheng Lu, Shihao Yang",
+      "rank": "Paper",
+      "sha256": "19226bcedefeacbc4ec8daaaf02ac47c1dc3b04a746a425a9761dd86dc65af63",
+      "sourcePdfSha256": "712edff07c743845aaea2b621e304ae1b3ee6bbb470b16ece5c88341f6a5eb35",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/7af746456d09.png",
+      "paper": "https://proceedings.mlr.press/v267/lu25r.html",
+      "conference": "https://proceedings.mlr.press/v267/lu25r.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 线性注意力的时序矩阵展开",
+      "content": {
+        "zh-CN": {
+          "heading": "线性注意力的时序矩阵展开",
+          "analysis": "上排用蓝色向量、方格矩阵和黄色向量写出跨时刻求和，右上彩弧补充时间路径。下排从普通模块到紫色并列注意力块再到内部算子，把公式中的对象对应到网络结构。",
+          "draw": "将多个滞后时刻的矩阵乘积横排在同一对括号内，右侧用弧线连接时间节点。下半部并置基础结构与展开结构，沿用紫色边框放大单步运算，并对齐各输入的时间下标。",
+          "revise": "放大右上弧线旁的彩色上下标并拉开不同路径的最高点，加深下方浅黄虚线框。保留矩阵乘法次序、时间索引、跨层残差以及右下归一化所在的两条分支。"
+        }
+      }
+    },
+    {
+      "id": "da5e266dc9dd",
+      "title": "Stochastic Encodings for Active Feature Acquisition",
+      "authors": "Alexander Luke Ian Norcliffe, Changhee Lee, Fergus Imrie, Mihaela Van Der Schaar, Pietro Lio",
+      "rank": "Paper",
+      "sha256": "ebe9e257dd2b4032e5b7c20f75163205a24a10b08902a361a6916f2f6b6e9eaa",
+      "sourcePdfSha256": "cffd4f22b523234c079a141cd43b3dbae42f2d5b44e07b68d6ba5b18d7c3fc13",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/da5e266dc9dd.png",
+      "paper": "https://proceedings.mlr.press/v267/norcliffe25a.html",
+      "conference": "https://proceedings.mlr.press/v267/norcliffe25a.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 随机编码预测与反向特征评分",
+      "content": {
+        "zh-CN": {
+          "heading": "随机编码预测与反向特征评分",
+          "analysis": "上半部三路编码器输出绿色参数对并汇入粉色潜向量，下半部红虚线从类别概率向左回溯，逐步展开梯度分组、取范数和归一化。",
+          "draw": "用横向虚线分隔预测与采集评分，按特征将观测值和掩码送到独立编码器，下排反向排列预测器、梯度列、分组向量、范数及分数。",
+          "revise": "把下方重排标注与梯度公式分开，加宽三组四维向量间的留白，保持正向黑箭头和反向红箭头的方向、每组分量、范数及归一化结果。"
+        }
+      }
+    },
+    {
+      "id": "2e2b275de227",
+      "title": "TimeBase: The Power of Minimalism in Efficient Long-term Time Series Forecasting",
+      "authors": "Qihe Huang, Zhengyang Zhou, Kuo Yang, Zhongchao Yi, Xu Wang, Yang Wang",
+      "rank": "Paper",
+      "sha256": "ecae4e572f47bd2b5468765c7f59c3d4fb796ab53e5ac6e0750f5b8599181d1e",
+      "sourcePdfSha256": "ae49fe3272953047be604abc49e0670657a21544c1fb292119a30219f5384f25",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/2e2b275de227.png",
+      "paper": "https://proceedings.mlr.press/v267/huang25az.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45815",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 时序基提取与分段预测的三幅热图",
+      "content": {
+        "zh-CN": {
+          "heading": "时序基提取与分段预测的三幅热图",
+          "analysis": "历史段和预测段采用相同的紫黄热图，中间较矮的蓝绿矩阵突出基分量的数量差异。下方两组波形等式解释提取与预测，中央虚框单列可选正交约束。",
+          "draw": "将一维输入切段后绘成矩阵，向右依次放置基提取、基矩阵、分段预测和展平。用细线联系选中的矩阵行与运算，在底部左右画波形的加权组合，中央放可选约束公式。",
+          "revise": "将压在矩阵刻度上的放大引线移至边缘，给中央公式的范数下标增加留白。保持历史、基与预测矩阵的维度和顺序，保留噪声项、转置符号及约束的可选性质。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 36,
+  "pages": 57,
+  "next": "data/agent/comparison/37.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "2a5cb1d5e6f9",
+      "title": "Upcycling Instruction Tuning from Dense to Mixture-of-Experts via Parameter Merging",
+      "authors": "Tingfeng Hui, Zhenyu Zhang, Shuohuan Wang, Yu Sun, Hua Wu, Sen Su",
+      "rank": "Paper",
+      "sha256": "4cebb1d90ab4169f20ced5157db58a65a909b34661a65b91a70dcc6090e948fa",
+      "sourcePdfSha256": "ebe383b2122aa7f189c8a75bb6d0c2b82f129f6e1648cda9a53f30d491215553",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/2a5cb1d5e6f9.png",
+      "paper": "https://aclanthology.org/2025.acl-long.637/",
+      "conference": "https://aclanthology.org/2025.acl-long.637/",
+      "pdf": "https://aclanthology.org/2025.acl-long.637.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 三条稠密模型转专家模型的路径",
+      "content": {
+        "zh-CN": {
+          "heading": "三条稠密模型转专家模型的路径",
+          "analysis": "上排两栏比较直接复制与专门化后合并，下排通栏展示检查点、专家扩展和路由初始化。彩色专家卡贯穿中间步骤，重复的灰框与蓝色终点便于看清三条路径的共同结构。",
+          "draw": "上半幅并排画两条基线，下半幅横向展开新方案。固定起点与终点色彩，在下排按检查点、扩展专家、路由器配对和合并依次分组，用同色连线表示专家之间的来源关系。",
+          "revise": "扩大下排专家扩展组两列之间的距离，把路由器小卡与专家块错开一点。保留检查点和扩展后的下标范围、彩线起讫、三种专家模块的实虚连线以及合并后训练步骤。"
+        }
+      }
+    },
+    {
+      "id": "1b6dfb3cd05f",
+      "title": "Recent Advances in Speech Language Models: A Survey",
+      "authors": "Wenqian Cui, Dianzhi Yu, Xiaoqi Jiao, Ziqiao Meng, Guangyan Zhang, Qichao Wang, Steven Y. Guo, Irwin King",
+      "rank": "Paper",
+      "sha256": "1c0c5683258cf36712f154c693a36627fed5800b71d603944258946891833173",
+      "sourcePdfSha256": "ad9a7353b099eab60a7f5a607c7a3be7afb91e920d58aac6decec65fdfa2e296",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/1b6dfb3cd05f.png",
+      "paper": "https://aclanthology.org/2025.acl-long.682/",
+      "conference": "https://aclanthology.org/2025.acl-long.682/",
+      "pdf": "https://aclanthology.org/2025.acl-long.682.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 语音串联系统与双通道模型对照",
+      "content": {
+        "zh-CN": {
+          "heading": "语音串联系统与双通道模型对照",
+          "analysis": "两行金色语言模型居中对齐，上行绿色识别与浅蓝合成之间插入文本，下行波形和灰色文字分轨排列，交叉弧线标出跨模态通路。",
+          "draw": "用相同语句的前后两段贯穿对照图，上方顺次画识别、文本处理与合成，下方围绕同一模型设置语音和文本双轨，将波形转写放入虚线框。",
+          "revise": "把下行两组交叉箭头稍微错开并加深浅色箭头，保留波形对应的转写、上行两处文本中介以及分词器和声码器各自的位置。"
+        }
+      }
+    },
+    {
+      "id": "5d1264292a4a",
+      "title": "SPECTRA: Faster Large Language Model Inference with Optimized Internal and External Speculation",
+      "authors": "Nguyen-Khang Le, Dinh-Truong Do, Le-Minh Nguyen",
+      "rank": "Paper",
+      "sha256": "05648f9d23b6c1fccd095c9f996bd2934bc6db54df520e61a6dfff4e40758b9f",
+      "sourcePdfSha256": "9e1a28b0cd55d631e178bdf89611e44f5f6a2d16a81456a502194ce45549b5e3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/5d1264292a4a.png",
+      "paper": "https://aclanthology.org/2025.acl-long.685/",
+      "conference": "https://aclanthology.org/2025.acl-long.685/",
+      "pdf": "https://aclanthology.org/2025.acl-long.685.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 推测解码加速比与四路机制对照",
+      "content": {
+        "zh-CN": {
+          "heading": "推测解码加速比与四路机制对照",
+          "analysis": "左上分组柱图以四色对照四种方法在不同模型上的加速倍数，右上总图由两个模块共同提供候选。下排四格用紫色候选和浅橙色猜测块区分角色，虚线指向对应改进模块。",
+          "draw": "在左上绘制逐柱标值的分组柱图，右上放两支汇合到候选框的总览。下排按内部生成与外部检索各排一对基线和改进图，把总览的两个模块分别用虚线连到对应详图。",
+          "revise": "为高度接近的柱顶数字留出水平间距，避免总览虚线箭头压住下排标题。保留每组的模型名、各方法倍数及顺序，清楚区分底部缓存回路和检索树的数据来源。"
+        }
+      }
+    },
+    {
+      "id": "8a06f551b62a",
+      "title": "AnCast++: Document-Level Evaluation of Graph-based Meaning Representations",
+      "authors": "Haibo Sun, Jayeol Chun, Nianwen Xue",
+      "rank": "Findings",
+      "sha256": "0de6a7df897dee05883d2d9eaa09476a3a73153dbe153f56866aeacc1124a670",
+      "sourcePdfSha256": "e10826bf24fb4ba585fbef024e5d92d7c6b1de2302826f18bbeb989427111986",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/8a06f551b62a.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.1008/",
+      "conference": "https://aclanthology.org/2025.findings-acl.1008/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.1008.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 并排语义图中的时间、情态与共指",
+      "content": {
+        "zh-CN": {
+          "heading": "并排语义图中的时间、情态与共指",
+          "analysis": "两幅语义图都从浅蓝根节点分向时间和作者节点，红蓝两类有向边交织，黄绿节点分别聚拢共指实体和事件，读者能跨图比较关系归属。",
+          "draw": "将两张关系图放进相邻的圆角框，固定根节点与两个特殊节点的相对位置。把事件和实体分层排列，给时间关系画蓝箭头、情态关系画红箭头，并在边中段嵌入关系名。",
+          "revise": "扩大中部交叉边的间距，让关系标签避开相邻箭头，并适当加宽长词节点。保留左右图各自的节点编号、共指类别、关系极性及每条有向边的起止位置。"
+        }
+      }
+    },
+    {
+      "id": "62505f145ac7",
+      "title": "Bandit-Based Prompt Design Strategy Selection Improves Prompt Optimizers",
+      "authors": "Rin Ashizawa, Yoichi Hirose, Nozomu Yoshinari, Kento Uchida, Shinichi Shirakawa",
+      "rank": "Findings",
+      "sha256": "190bcce7ad60463700af006e51b01585393aa44cbfbfd07c5498a4cfc05687e8",
+      "sourcePdfSha256": "b47da75d65ffcfd9c838ffa5f6e5f18d001be44bae415893c0fb7f8306764af5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/62505f145ac7.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.1070/",
+      "conference": "https://aclanthology.org/2025.findings-acl.1070/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.1070.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 提示策略采样后的改写与直通分支",
+      "content": {
+        "zh-CN": {
+          "heading": "提示策略采样后的改写与直通分支",
+          "analysis": "顶部横栏将前若干个策略臂和额外的直通臂分开。左框用桃、蓝、绿三层拼出改写输入，右框两端重复绿色原句，粉色改写结果形成对照。",
+          "draw": "在总标题下横排选项，给无策略选项单独留一列。左路叠放元提示、选中策略和原始问题，经模型输出高亮改写句，右路用长箭头直连两个相同文本框。",
+          "revise": "把两栏末端输出框的底边对齐，给左栏三个加数组件增加少量垂直间距。维持前面各臂与额外一臂的分组，以及示例中新加短语的着色。"
+        }
+      }
+    },
+    {
+      "id": "3703e9ff60d9",
+      "title": "JsonTuning: Towards Generalizable, Robust, and Controllable Instruction Tuning",
+      "authors": "Chang Gao, Wenxuan Zhang, Guizhen Chen, Wai Lam",
+      "rank": "Findings",
+      "sha256": "68fb4e386b3a3a16484f6c6be2db2bca4d01f23c9fb59c5cfc218f66e80a6fd0",
+      "sourcePdfSha256": "f538744b220b108ed0b569b562974c24a6c0b9cfb68f765ece9eb22cf1559f1d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/3703e9ff60d9.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.1232/",
+      "conference": "https://aclanthology.org/2025.findings-acl.1232/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.1232.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 自然语言与结构化调优的同题双轨对照",
+      "content": {
+        "zh-CN": {
+          "heading": "自然语言与结构化调优的同题双轨对照",
+          "analysis": "蓝色窄行展示自然语言输入和概率回答，橙色宽行展开嵌套字段，中央灰色方法框上下对齐。蓝色细箭头点出输入、控制信息与输出字段，便于对照相同任务。",
+          "draw": "用同一个语言识别样例排成上下两条横向路径，左侧放输入，中间放调优方式，右侧放输出。下方为嵌套字段留足缩进宽度，用引线分别定位任务内容、输出约束和结果键。",
+          "revise": "放宽右下结果框，避免长字段名贴近边线，将控制信息引线落点移到相应键旁。保持两行候选语言、概率数值、字段类型和对象嵌套层次完全对应。"
+        }
+      }
+    },
+    {
+      "id": "e3cef06899fd",
+      "title": "Removing Prompt-template Bias in Reinforcement Learning from Human Feedback",
+      "authors": "Chaojie Wang, Haonan Shi, Long Tian, Bo An, Shuicheng Yan",
+      "rank": "Findings",
+      "sha256": "345c3cea252c22f21e30c6b068e95ff0ab4196a20dc27a7483f746e703cedc24",
+      "sourcePdfSha256": "862a7d2de5f09fcbf03f15b9a978d34392b425fee1dd7de1943f7126b55f10e8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/e3cef06899fd.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.1237/",
+      "conference": "https://aclanthology.org/2025.findings-acl.1237/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.1237.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 双提示样本下的奖励偏差校正对照",
+      "content": {
+        "zh-CN": {
+          "heading": "双提示样本下的奖励偏差校正对照",
+          "analysis": "橙蓝两组偏好样本分列左右，交叉弧线表明两个模型共享输入。中央绿色奖励头和新增橙色偏差头形成对比，底部配色将分数对应回各自提示。",
+          "draw": "在两侧放置提示、偏好回答和拒绝回答三层样例卡，中间并排画两套网络。分别连接单头与双头结构，在两边写出损失函数，下方按样本色列出分数对。",
+          "revise": "抬高顶部一组弧线以分清交叉处的来源，将底部同色数值框排在共同基线上。保留两组回答的偏好次序、全部分数和扣除偏差项的公式。"
+        }
+      }
+    },
+    {
+      "id": "f52c45122c87",
+      "title": "Enhancing Persona Consistency for LLMs' Role-Playing using Persona-Aware Contrastive Learning",
+      "authors": "Ke Ji, Yixin Lian, Linxu Li, Jingsheng Gao, Weiyuan Li, Bin Dai",
+      "rank": "Findings",
+      "sha256": "951a675329b0cc6bfeb280b4015297eee03aeeeb94cc827e2d921b87110dac71",
+      "sourcePdfSha256": "8074843d52da2a772172e6fb98154d0c9f42846a75c9cfc8b773504aef9b2d1b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/f52c45122c87.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.1344/",
+      "conference": "https://aclanthology.org/2025.findings-acl.1344/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.1344.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 有无角色资料的自对弈样本对照",
+      "content": {
+        "zh-CN": {
+          "heading": "有无角色资料的自对弈样本对照",
+          "analysis": "左侧紫红虚框区分任务描述与原始输入，下方用奖杯关联偏好回答。右侧上下两栏对齐角色卡和自我反思框，使资料缺失这一差别醒目。",
+          "draw": "用左右双栏展示角色提示和对齐过程。左下把两种回答连到偏好损失，右上给出角色资料卡，右下在同一位置标记缺省资料，反思和响应区保持同宽。",
+          "revise": "拉开右侧小标题与绿色虚框的距离，统一正负回答的上下标字号。保持无资料组仅有角色姓名的条件、五轮自问自答要求和中间的双向箭头。"
+        }
+      }
+    }
+  ]
+}

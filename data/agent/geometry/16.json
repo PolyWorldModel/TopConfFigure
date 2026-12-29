@@ -1,7 +1,7 @@
 {
   "purpose": "geometry",
   "page": 16,
-  "pages": 24,
+  "pages": 30,
   "next": "data/agent/geometry/17.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -12,6 +12,37 @@
     "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
   },
   "items": [
+    {
+      "id": "f08a140fafe6",
+      "title": "FAFE: Immune Complex Modeling with Geodesic Distance Loss on Noisy Group Frames",
+      "authors": "Ruidong Wu, Ruihan Guo, Rui Wang, Shitong Luo, Yue Xu, Jiahan Li, Jianzhu Ma, Qiang Liu, Yunan Luo, Jian Peng",
+      "rank": "Spotlight",
+      "sha256": "7e066c28de1139a6344b43208331f3dd3d306804629785c153f8fc4f8621b9d5",
+      "sourcePdfSha256": "bf6e51125cd91cedc8347d549e2c6389bc5ebdd3047667379c3b59f3235ca8d9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/f08a140fafe6.png",
+      "paper": "https://proceedings.mlr.press/v235/wu24g.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34273",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "结构叠合与旋转误差的几何表示",
+          "analysis": "左边灰绿两套带状结构叠放，红色弧箭标出姿态偏差。中间折线按旋转角展示样本占比，右图先画两点之间的连线，再用三角标记和延长虚线示意方向夹角。",
+          "draw": "沿横轴安排结构叠合图、角度频率折线和一对几何示意。沿用灰绿两色区分已有姿态，折线以弧度标刻度，末幅用虚线与圆弧标出角度。",
+          "revise": "缩细左图红弧，避开两套结构的交叠处。加深中间占比刻度和右图灰色轮廓，把向量标签放到连线外侧，保持角弧端点贴合两条方向虚线。"
+        }
+      }
+    },
     {
       "id": "12784dda509a",
       "title": "Is Complex Query Answering Really Complex?",
@@ -226,37 +257,6 @@
           "analysis": "黑色单位圆和右上、右下两个标记点在两图中保持不动，左图洋红箭头向圆外展开，右图箭头转沿圆周切线，直观呈现投影对方向的影响。",
           "draw": "在两个等比例坐标系中复用单位圆、样本点及圆周采样位置。左侧绘原始注意力向量，右侧绘对应切空间投影，保留方向与相对长度，并把算子写在各图上方。",
           "revise": "同步扩大两幅坐标图的外边距，使左侧最长向量的尖端离开边框。将右图短箭头置于圆线前方，保持箭尾落在圆周，两个黑点及上下标位置不动。"
-        }
-      }
-    },
-    {
-      "id": "d490d9a1ec8c",
-      "title": "Learning Causal Relations from Subsampled Time Series with Two Time-Slices",
-      "authors": "Anpeng Wu, Haoxuan Li, Kun Kuang, Zhang Keli, Fei Wu",
-      "rank": "Spotlight",
-      "sha256": "4a8abbee95dabb6bd7c6adfce1399c1126ebdc4b0fc821e6f2262f8d4e9eb9b7",
-      "sourcePdfSha256": "408eff95cd408827d2bc675e87b62164eb5208b5c90306838e6c77782c6d41cb",
-      "license": "CC-BY-4.0",
-      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
-      "venue": "ICML",
-      "year": 2024,
-      "image": "gallery/2024/ICML/d490d9a1ec8c.png",
-      "paper": "https://proceedings.mlr.press/v235/wu24p.html",
-      "conference": "https://icml.cc/virtual/2024/poster/34953",
-      "pdf": "",
-      "pdfPage": 2,
-      "reference": "Figure 1",
-      "version": "PMLR",
-      "category": "geometry",
-      "layout": "landscape",
-      "featured": false,
-      "keywords": "Time-Slices Spurious Edge to Descendant",
-      "content": {
-        "zh-CN": {
-          "heading": "双次观测下的因果图展开与排序",
-          "analysis": "上排从五节点摘要图展开四个时间片，实框保留两次观测，虚框夹住未测时刻。下排对照逐次移叶与后代分层，红色虚边揭示排序中的伪边。",
-          "draw": "画出带自环的因果图及其四时刻展开，分色表示片内和跨片箭头，将首末访视与中间缺测列区隔。下排左侧展示移叶列表和完整排序，右侧分层列出后代判定关系。",
-          "revise": "给跨时间片的蓝色箭头错开入点，保留首个时间片红色干预的作用位置。下排为红色虚边注释留独立空隙，避免与分层虚线或右侧条件独立符号重叠。"
         }
       }
     }

@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 51,
+  "pages": 57,
+  "next": "data/agent/comparison/52.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "d94b74bce5cd",
+      "title": "Don't Look Twice: Faster Video Transformers with Run-Length Tokenization",
+      "authors": "Rohan Choudhury, Guanglei Zhu, Sihan Liu, Koichiro Niinuma, Kris M. Kitani, László Jeni",
+      "rank": "Paper",
+      "sha256": "6e7e626c806a4f1ce5efc18aaa2063586093695e2058e528d45206de9f7f70b0",
+      "sourcePdfSha256": "90afc7e2caa4e6863f01f39753f6a281b677a9ad0660bd6324b171c5aef44f2f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.05222v1",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/d94b74bce5cd.png",
+      "paper": "https://arxiv.org/abs/2411.05222v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/3181db351fd3ced43cd589b0b572675d-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2411.05222v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 视频色块的逐帧、掩码与游程表示",
+      "content": {
+        "zh-CN": {
+          "heading": "视频色块的逐帧、掩码与游程表示",
+          "analysis": "顶部六帧按同一网格展开，绿色顶行与下方多色单元标识重复位置。下排用一致透视画出完整、随机缺失和按连续长度保留的三组块阵。",
+          "draw": "先把六个时间帧按横向网格排列，同位置相同内容沿用同色。下方用三组斜向堆栈表现不同词元方案，末组用虚线和数字注明连续重复的跨度。",
+          "revise": "减淡立体块的投影，错开右侧虚线长度和数字，减少后排遮挡。保留原帧的颜色变化、随机缺失位置及每段保留词元对应的具体连续长度。"
+        }
+      }
+    },
+    {
+      "id": "177bb08bb2d7",
+      "title": "Not All Diffusion Model Activations Have Been Evaluated as Discriminative Features",
+      "authors": "Benyuan Meng, Qianqian Xu, Zitai Wang, Xiaochun Cao, Qingming Huang",
+      "rank": "Paper",
+      "sha256": "d299d6c1b5ded6d9c2b0356f38bc81e61570259bf597fc56886c596944254299",
+      "sourcePdfSha256": "43be8894a641deb1bc63645564add9978dfa789a35d56b1613897b3963660327",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.03558v3",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/177bb08bb2d7.png",
+      "paper": "https://arxiv.org/abs/2410.03558v3",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/633780c1344d0c95e4d2dd3431fe08d9-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2410.03558v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 激活范围的嵌套括号与特征评价",
+      "content": {
+        "zh-CN": {
+          "heading": "激活范围的嵌套括号与特征评价",
+          "analysis": "顶部蓝绿粉色带列出三类激活，蓝色短括号和橙色长括号给出不同考察范围。下方两组同题材特征图与同色分数并置，可直接核对视觉和量化差异。",
+          "draw": "在顶部并排画出激活类别，用一长一短两组括号引出评估路径。右路插入性质分析与筛选，左右各放四幅对应特征图，并按相同模型顺序列出分数。",
+          "revise": "上下错开两个括号的左端并给评估箭头留白，将两列指标按小数点对齐。保持原激活图顺序、两条路径的覆盖范围、四个数值和指标阈值及方向。"
+        }
+      }
+    },
+    {
+      "id": "28694582780b",
+      "title": "Shared Autonomy with IDA: Interventional Diffusion Assistance",
+      "authors": "Brandon J. McMahan, Zhenghao Peng, Bolei Zhou, Jonathan C. Kao",
+      "rank": "Paper",
+      "sha256": "5a119f3765b560f421180f8cfb1016fb71c1e448fa6784b7db6aef000c745f7f",
+      "sourcePdfSha256": "79c48d4969c310c5082e438a889a2b1de8760e9dca6990d8c54af6e37c4d9b6e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.15317v1",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/28694582780b.png",
+      "paper": "https://arxiv.org/abs/2409.15317v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e7ba43ea2a7f94d86e69de761e178792-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2409.15317v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 共享控制中的直接辅助与干预回路",
+      "content": {
+        "zh-CN": {
+          "heading": "共享控制中的直接辅助与干预回路",
+          "analysis": "两幅闭环均以米黄环境、蓝色人类和红色助手为参照，绿色原状态与暗红遮蔽状态分流。右图紫底新增干预模块，使最终动作的来源变化一目了然。",
+          "draw": "并排绘制两套环境反馈回路，将完整状态送给人类，把目标遮蔽后的状态送给助手。右图另设干预框，接收遮蔽状态和两种动作，再把输出送回环境。",
+          "revise": "扩大右侧人类动作分叉与助手输出的纵向间距，将动作下标贴近对应箭头。保留左侧直接反馈、右侧经干预反馈的差异和目标遮蔽前后的状态标识。"
+        }
+      }
+    },
+    {
+      "id": "037008731d00",
+      "title": "Vision Model Pre-training on Interleaved Image-Text Data via Latent Compression Learning",
+      "authors": "Chenyu Yang, Xizhou Zhu, Jinguo Zhu, Weijie Su, Junjie Wang, Xuan Dong, Wenhai Wang, Lewei Lu, Bin Li, Jie Zhou, Yu Qiao, Jifeng Dai",
+      "rank": "Paper",
+      "sha256": "db24ce681780bd1c8e91a5e286006619d1e09845b33506caf0f9b1506eb0ea89",
+      "sourcePdfSha256": "b7bb6216fff1c98ea29b57dd195e6f7ec76f0a62dd278111e77d022abcb3faba",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.07543v2",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/037008731d00.png",
+      "paper": "https://arxiv.org/abs/2406.07543v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/2a952768bb85041f95ed06a5b60cf4d5-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2406.07543v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 图文预训练的三栏能力对照",
+      "content": {
+        "zh-CN": {
+          "heading": "图文预训练的三栏能力对照",
+          "analysis": "浅蓝和杏色方块把视觉与文本表示贯穿三栏，顶部两组标题区分预训练和对齐。底部两行红叉绿勾让读者同时核查从头训练与交错数据支持情况。",
+          "draw": "先将两种视觉预训练方案并排，竖虚线外放对齐方案。按输入、编码器和损失自下而上连线，同色小块表示各模态，在每栏底部对应排出两项判断。",
+          "revise": "把训练后可丢弃的图标移到模块右上角，拉开中栏两种损失的箭头与标签。保持底部两项判断逐栏对应及右侧视觉编码器可冻结或微调的标记。"
+        }
+      }
+    },
+    {
+      "id": "aea612342703",
+      "title": "Compact Proofs of Model Performance via Mechanistic Interpretability",
+      "authors": "Jason Gross, Rajashree Agrawal, Thomas Kwa, Euan Ong, Chun Hei Yip, Alex Gibson, Soufiane Noubir, Lawrence Chan",
+      "rank": "Paper",
+      "sha256": "8d9b7d8b6fa0c3e08546e1e5aa62782f21a80e74851b78485379679253b09344",
+      "sourcePdfSha256": "568e1eea5b62d4a53f600af6f3e3efb6c427cab976c2c3c1b036b66c607c55ce",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.11779v14",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/aea612342703.png",
+      "paper": "https://arxiv.org/abs/2406.11779v14",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/90e73f3cf1a6c84c723a2e8b7fb2b2c1-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2406.11779v14#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 模型结构与三种证明方式的并列拆解",
+      "content": {
+        "zh-CN": {
+          "heading": "模型结构与三种证明方式的并列拆解",
+          "analysis": "浅蓝模型框和灰色黑箱共用输入输出基线，右侧亮蓝模块引出奇异值分解示意。底部四行指标与三种证明方式逐列对应，可同时比较计算量和准确率下界。",
+          "draw": "左端绘制完整模型，以竖线隔开三种证明视图。把整体黑箱、并列路径和局部电路放在相同尺寸的框内，最右用虚线放大关键模块，底部按列排齐各项指标。",
+          "revise": "把穿过内层模块的放大虚线向边缘偏移，适当增加底部指标行距。保留四路输入、各电路的内部连接、奇异值量级以及准确率下界和复杂度表达式。"
+        }
+      }
+    },
+    {
+      "id": "f1768a786b75",
+      "title": "Noise-Aware Differentially Private Regression via Meta-Learning",
+      "authors": "Ossi Räisä, Stratis Markou, Matthew Ashman, Wessel P. Bruinsma, Marlon Tobaben, Antti Honkela, Richard E. Turner",
+      "rank": "Paper",
+      "sha256": "02c64b7561f63dc94c0d8538ad5986684b0b188b92f03c4cc4de250f031e8903",
+      "sourcePdfSha256": "a50104b54848d68cae4ea09b091de480f0002b5a232d2fc26e5e59a7e80a4bea",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.08569v2",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/f1768a786b75.png",
+      "paper": "https://arxiv.org/abs/2406.08569v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/74fa9e6bc36aa567fe7cf002b733a30d-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2406.08569v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 差分隐私回归的训练与测试并排视图",
+      "content": {
+        "zh-CN": {
+          "heading": "差分隐私回归的训练与测试并排视图",
+          "analysis": "浅黄叠页表示多项代理训练任务，粉底单页表示敏感数据测试。两栏复用编码器、波浪线和解码器，虚线更新与洋红保护框分别标出各自特有的信息。",
+          "draw": "让两栏的编码器和解码器水平对齐，以波浪线标记裁剪与加噪环节。训练侧从损失画虚线回到前两模块，测试侧只接预测框，并为受保护的上下文列加轮廓。",
+          "revise": "加大上下文和目标数据上标的字号，将测试侧图例与输入列分隔开。保留训练侧两条参数回传、测试侧受保护变量的范围，以及两边裁剪加噪的位置。"
+        }
+      }
+    },
+    {
+      "id": "fda2f8312daa",
+      "title": "Redundancy-Aware Test-Time Graph Out-of-Distribution Detection",
+      "authors": "Yue Hou, He Zhu, Ruomei Liu, Yingke Su, Junran Wu, Ke Xu",
+      "rank": "Paper",
+      "sha256": "d20a462b9e704d938c111ed84797e92cde8f0410a9e7f939ca9a343178d615be",
+      "sourcePdfSha256": "3a8b1109e9e99cb6dd3ea6d2c13dc3350dc4bf20a2085f226a7fe517852dd6e9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.14562v1",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/fda2f8312daa.png",
+      "paper": "https://arxiv.org/abs/2510.14562v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/adc8f8b701b008611b196e00b8e81dab-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2510.14562v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 图分布外检测的三路对照与分数密度",
+      "content": {
+        "zh-CN": {
+          "heading": "图分布外检测的三路对照与分数密度",
+          "analysis": "左侧三条点线框共用从图输入到预测的读序，粉色训练模块、蓝色冻结网络与绿色编码树容易定位。右栏圈出局部模式，再用两张蓝红密度图展示优化前后的分布。",
+          "draw": "把从头训练、图掩码和测试时优化各排为一行，统一预测框的右边线。侧栏上部并列两张标记局部结构的测试图，下部用同一横轴尺度上下排列分数密度图。",
+          "revise": "放大右侧曲线的图例和纵轴标签，避免压缩后蓝红填色难辨。保留原图节点分组、每行训练状态标记、优化前后曲线的峰位与重叠程度。"
+        }
+      }
+    },
+    {
+      "id": "1a0b2bb930e5",
+      "title": "Securing the Language of Life: Inheritable Watermarks from DNA Language Models to Proteins",
+      "authors": "Zaixi Zhang, Ruofan Jin, Le Cong, Mengdi Wang",
+      "rank": "Paper",
+      "sha256": "94392fb9c1489d783114a22d96a098737f6ae6145c768da7a56cd0ca952f85d7",
+      "sourcePdfSha256": "f51ad5c40e2fbdc65bd928e8ecffe9abdef24aae569810f77a45ead24780b225",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.18207v1",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/1a0b2bb930e5.png",
+      "paper": "https://arxiv.org/abs/2509.18207v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c85aaa3996e1dbc35646a17893a54495-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2509.18207v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 双行水印方案与三联背景图",
+      "content": {
+        "zh-CN": {
+          "heading": "双行水印方案与三联背景图",
+          "analysis": "上排把基础关系图、蓝绿圆环和系统示意分成三栏，下排两条灰底流程沿共同列线展开。相同位置的迷你柱图和末端红字，便于比较两种方案的中间表示和检测对象。",
+          "draw": "画成上三栏、下两行的五面板布局。上方依次放概念示意、类别构成和应用场景，下方将两种方法的同类模块对齐，用竖虚线分隔流程和判定区。",
+          "revise": "增大上方环图图例行距，给末端竖排符号和判定说明留出间隔。保留子图编号、类别颜色对应、两行各自的输出对象与原有判定标注。"
+        }
+      }
+    }
+  ]
+}

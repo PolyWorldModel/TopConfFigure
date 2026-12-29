@@ -1,7 +1,7 @@
 {
   "purpose": "geometry",
   "page": 20,
-  "pages": 24,
+  "pages": 30,
   "next": "data/agent/geometry/21.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -12,6 +12,37 @@
     "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
   },
   "items": [
+    {
+      "id": "1f8cd374f1a1",
+      "title": "Attention on the Sphere",
+      "authors": "Boris Bonev, Max Rietmann, Andrea Paris, Alberto Carpentieri, Thorsten Kurth",
+      "rank": "Poster",
+      "sha256": "737ff907124bc8f30335242ca6c6fcf1541b827604103fd601c19bf20f620d30",
+      "sourcePdfSha256": "2d1eda101c63b91f309393c47aa2d901da67bb4d3c4a27371faf9c611ec44765",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.11157",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/1f8cd374f1a1.png",
+      "paper": "https://arxiv.org/abs/2505.11157",
+      "conference": "https://neurips.cc/virtual/2025/poster/117783",
+      "pdf": "https://arxiv.org/pdf/2505.11157#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "球面邻域从形变到加权",
+          "analysis": "三颗深蓝球保持相同视角和白色采样点，左图黄色邻域近极区收窄，中图改为沿球面展开的圆斑，右图在相同斑块内引入渐变，区分位置权重。",
+          "draw": "让三颗等大球共享经纬采样与两处查询位置。先映射平面矩形窗口，再画等测地距离邻域，最后只给这些邻域施加积分权重渐变，保留极区密集采样点。",
+          "revise": "在黄色区域为白点加深色细边，让高纬点密度可辨。为第三球的渐变单列权重色标，复核中右两球的邻域轮廓、球面取向和采样位置完全对齐。"
+        }
+      }
+    },
     {
       "id": "bfa7227304a0",
       "title": "Representing Molecules as Random Walks Over Interpretable Grammars",
@@ -226,37 +257,6 @@
           "analysis": "左图合并所有有向连接，右边三幅环形图按时间余数拆开。节点零发出的黑箭头依次指向一、二、四号节点，其余边置灰，便于追踪通信对象变化。",
           "draw": "固定零至七号节点的环形位置，先画静态指数图，再按三个连续相位分解为单伙伴通信。每幅上方写时间表达式，突出零号节点的出边并保留其余有向边。",
           "revise": "略加深灰色箭头，末相位对向连线做微小平移以显出两个箭头。统一四个环的半径，核查三个时刻从零号发出的边合起来恰好对应左图三条黑边。"
-        }
-      }
-    },
-    {
-      "id": "53b8b59200e3",
-      "title": "Gradient Flow Through Diagram Expansions: Learning Regimes and Explicit Solutions",
-      "authors": "Dmitry Yarotsky, Eugene Golikov, Yaroslav Gusev",
-      "rank": "Spotlight",
-      "sha256": "c50cba08582419bf53e50b0aa581ac9ff1e92de474d1f3dd53714d477907dc5c",
-      "sourcePdfSha256": "d6494cdb0902692ed606bd543a847adb21a0089a8789d39bc28a9cee06530c8e",
-      "license": "CC-BY-4.0",
-      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
-      "venue": "ICML",
-      "year": 2026,
-      "image": "gallery/2026/ICML/53b8b59200e3.png",
-      "paper": "https://proceedings.mlr.press/v306/yarotsky26a.html",
-      "conference": "https://icml.cc/virtual/2026/poster/65650",
-      "pdf": "",
-      "pdfPage": 4,
-      "reference": "Figure 1",
-      "version": "PMLR",
-      "category": "geometry",
-      "layout": "wide",
-      "featured": false,
-      "keywords": "",
-      "content": {
-        "zh-CN": {
-          "heading": "双色节点与多重边的十二幅图式",
-          "analysis": "两排各六幅小图以橙黄方块和青圆区分节点类型。上排用三色边、曲边和虚线超边展示构型，下排扩展到环、星形与黑色多重边结构。",
-          "draw": "将十二种图式按字母排成两行，方形节点代表H类，圆形节点代表p类。用红绿蓝弧线分离多条边，为一般目标加虚线椭圆，末两图保留黑色平行边。",
-          "revise": "把各子图编号移到各自左上角，避免环形图的编号被看作节点。逐对核对平行弧线的条数与端点，交叉处不要新增节点，保留虚线椭圆内的三个青圆。"
         }
       }
     }

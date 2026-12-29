@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 36,
+  "pages": 56,
+  "next": "data/agent/pipeline/37.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "c65f9a898f5c",
+      "title": "BEATs: Audio Pre-Training with Acoustic Tokenizers",
+      "authors": "Sanyuan Chen, Yu Wu, Chengyi Wang, Shujie Liu, Daniel Tompkins, Zhuo Chen, Wanxiang Che, Xiangzhan Yu, Furu Wei",
+      "rank": "Paper",
+      "sha256": "4bb42a4c58b2c3e153a33f4bdde4014b823ea4d6e9f05e5baf1283cb562ca2ee",
+      "sourcePdfSha256": "2ab804c0f9b9ae9b7cd156ee3b69a8fbc6843a8e8d5579903045457091214ce1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/c65f9a898f5c.png",
+      "paper": "https://proceedings.mlr.press/v202/chen23ag.html",
+      "conference": "https://proceedings.mlr.press/v202/chen23ag.html",
+      "pdf": "https://proceedings.mlr.press/v202/chen23ag/chen23ag.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 共享音频输入与双向预训练环",
+      "content": {
+        "zh-CN": {
+          "heading": "共享音频输入与双向预训练环",
+          "analysis": "绿色音频波形居中，向左右两个暖色模块分别送入同一信号。顶部赭黄线传递离散标签，底部蓝线反向传递蒸馏知识，用两种颜色和相反箭头解释迭代关系。",
+          "draw": "在水平中线放置音频波形，两侧等距安排浅橙分词器和浅粉自监督模型。由波形两端向外画输入箭头，再沿上下边缘布置方向相反的直角回路并居中标注用途。",
+          "revise": "加粗浅绿波形中的细小振幅，拉开底部蒸馏标签与蓝色回路的间距。保留同一音频通向两端的黑箭头、标签向右传递和蒸馏向左返回的方向。"
+        }
+      }
+    },
+    {
+      "id": "7124b6d7ed91",
+      "title": "Feature Programming for Multivariate Time Series Prediction",
+      "authors": "Alex Daniel Reneau, Jerry Yao-Chieh Hu, Ammar Gilani, Han Liu",
+      "rank": "Paper",
+      "sha256": "a305c0c6e072c72b05a6b666fb99618b1104ec1d7daf6bac89feea9b9d0fde9b",
+      "sourcePdfSha256": "11a4805046c250d5a88a013499593e5a79e58d71899cc9771ae8bd3ca4fb95b0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/7124b6d7ed91.png",
+      "paper": "https://proceedings.mlr.press/v202/reneau23a.html",
+      "conference": "https://proceedings.mlr.press/v202/reneau23a.html",
+      "pdf": "https://proceedings.mlr.press/v202/reneau23a/reneau23a.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 三阶特征模板与跨阶运算流",
+      "content": {
+        "zh-CN": {
+          "heading": "三阶特征模板与跨阶运算流",
+          "analysis": "左列浅绿模板按阶次向下排列，中列三条淡黄运算带与其逐行对齐，右侧橙色竖框汇集扩展特征。横向实线标出阶内顺序，绕行的虚线揭示跨阶依赖。",
+          "draw": "画出三行等距模板卡片，中间为每行复制一条窗口、移位、差分及省略项组成的运算链。把行内步骤用实线串联，从链尾沿行间空隙折返虚线并向下分支，最右放跨三行的输出框。",
+          "revise": "加宽中列运算带之间的留白，确保虚线折返路径与下一阶操作框的实线边界分离。保留零至二阶编号、各阶两类输入、所有虚线落点和三条独立输出箭头。"
+        }
+      }
+    },
+    {
+      "id": "1f6628f255e5",
+      "title": "Generalizing Neural Wave Functions",
+      "authors": "Nicholas Gao, Stephan Günnemann",
+      "rank": "Paper",
+      "sha256": "027a8326f7f51da6f3f813bae60185333e2b6cb09ff7c6f91c7c8bdc50a3c319",
+      "sourcePdfSha256": "9ad1ea6580c06f429fe36b6be54d9508d2b2ee7b05adcb652bfbdad8e629f8b3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/1f6628f255e5.png",
+      "paper": "https://proceedings.mlr.press/v202/gao23c.html",
+      "conference": "https://proceedings.mlr.press/v202/gao23c.html",
+      "pdf": "https://proceedings.mlr.press/v202/gao23c/gao23c.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 水分子上的三步轨道消息传递",
+      "content": {
+        "zh-CN": {
+          "heading": "水分子上的三步轨道消息传递",
+          "analysis": "红白原子在三幅图中的位置稳定，紫点和灰键在中图出现，彩色竖条分别指示两类嵌入。黑色曲线的终点变化清楚交代消息接收者。",
+          "draw": "沿横向重复同一个折角分子骨架，依次画出核间消息、轨道定位以及核到轨道的消息。用两套离散色条表示嵌入，在底部合并符号图例。",
+          "revise": "错开末图氧核附近的弧线与紫色轨道标记，给箭头尖端留白。保持原图中核间消息的方向、轨道位置和末步单向传递关系，勿补画省略的连线。"
+        }
+      }
+    },
+    {
+      "id": "6471bb2bd15d",
+      "title": "Topological Point Cloud Clustering",
+      "authors": "Vincent Peter Grande, Michael T Schaub",
+      "rank": "Paper",
+      "sha256": "31a0559f023bcf5dd4f614990830b9fcf01b7a503e05102d4b28f486cc915b09",
+      "sourcePdfSha256": "ac3337466e6220b96b411eb55a6d5700fcd500aed216137c04109a7d08850b63",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/6471bb2bd15d.png",
+      "paper": "https://proceedings.mlr.press/v202/grande23a.html",
+      "conference": "https://proceedings.mlr.press/v202/grande23a.html",
+      "pdf": "https://proceedings.mlr.press/v202/grande23a/grande23a.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 双环点云的分维特征与拓扑聚类",
+      "content": {
+        "zh-CN": {
+          "heading": "双环点云的分维特征与拓扑聚类",
+          "analysis": "上排用灰色输入与彩色输出夹住谱特征示意，下排沿蓝灰箭形区块展开三个编号步骤。重复的双环形状让点、边、面三个维度的着色可以直接比较。",
+          "draw": "先画原始点云与单纯复形，在中栏按点、边、面分行展示同一几何对象的特征。放大一个局部邻域，把特征汇集成分段色条，再以向上箭头接到聚类结果。",
+          "revise": "增大顶部零特征向量与矩阵旁的旋转文字，把右下角邻域边名移出彩色三角形。保持各维度的排列顺序、局部单纯形归属和色条至输出的映射。"
+        }
+      }
+    },
+    {
+      "id": "ad0205870a90",
+      "title": "Bridging Environments and Language with Rendering Functions and Vision-Language Models",
+      "authors": "Theo Cachet, Christopher R Dance, Olivier Sigaud",
+      "rank": "Paper",
+      "sha256": "513aa0580cec179261d578dbb35f626776b05b08519649edb14f8d5a1b4dab12",
+      "sourcePdfSha256": "a6121bcb437d0c66a1775a5a0b17a0081c9c00ec710798a19de46493a8a80aca",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/ad0205870a90.png",
+      "paper": "https://proceedings.mlr.press/v235/cachet24a.html",
+      "conference": "https://proceedings.mlr.press/v235/cachet24a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 姿态渲染与文本检索的逐行配对",
+      "content": {
+        "zh-CN": {
+          "heading": "姿态渲染与文本检索的逐行配对",
+          "analysis": "浅蓝大框把预计算与检索并置，各行姿态渲染、粉色图像嵌入和紫色文本嵌入沿水平线对应。右端上下分置交互与微调，便于辨认候选配置的去向。",
+          "draw": "纵向列出候选配置，每行接一叠抽象人偶视图和图像向量，跨栏对接同一文本向量与对应分数。用括线汇总候选，将智能体交互和物理投影循环分区画出。",
+          "revise": "在右栏两蓝框之间扩大候选配置文字的留白，让微调回路与向上选择线分离。保留各配置索引、相似度公式、可选微调路径和状态动作的相反方向。"
+        }
+      }
+    },
+    {
+      "id": "aea8436f0ae0",
+      "title": "Knowledge-aware Reinforced Language Models for Protein Directed Evolution",
+      "authors": "Yuhao Wang, Qiang Zhang, Ming Qin, Xiang Zhuang, Xiaotong Li, Zhichen Gong, Zeyuan Wang, Yu Zhao, Jianhua Yao, Keyan Ding, Huajun Chen",
+      "rank": "Paper",
+      "sha256": "f6089c281b5141f1b2b562e29c1a31bb13b7723715b6d7e916a0162239458374",
+      "sourcePdfSha256": "736eed21e722d9b4271c1b195775fd5da198342bed77f5fb6d825687808e6fc2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/aea8436f0ae0.png",
+      "paper": "https://proceedings.mlr.press/v235/wang24cq.html",
+      "conference": "https://proceedings.mlr.press/v235/wang24cq.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 从氨基酸属性表到关系网络",
+      "content": {
+        "zh-CN": {
+          "heading": "从氨基酸属性表到关系网络",
+          "analysis": "左侧浅色分行表格提供属性示例，黄色氨基酸与淡蓝属性构成星形簇。中段用红色虚线标类型、蓝灰箭头标数值，右端只保留黄色关系节点，层次逐步收束。",
+          "draw": "横排属性表、待确定关系的属性簇、带值的类型图和最终网络。让氨基酸在不同视图中沿用黄色，类型框置于上下两端，属性数值紧邻对应有向边，在阶段间放宽箭头。",
+          "revise": "为最右侧的氨基酸节点补足边距，错开中间相邻的数值标签。保留原表各属性值、待定关系虚线、类型箭头和最终网络的全部连接，避免把类型与属性值混为一类。"
+        }
+      }
+    },
+    {
+      "id": "d264b3aca8d3",
+      "title": "Towards Neural Architecture Search through Hierarchical Generative Modeling",
+      "authors": "Lichuan Xiang, Łukasz Dudziak, Mohamed S Abdelfattah, Abhinav Mehrotra, Nicholas Donald Lane, Hongkai Wen",
+      "rank": "Paper",
+      "sha256": "0062b4059953027b9bd821d31a16ee4a6fc807b44339d0015344c58c2c527b73",
+      "sourcePdfSha256": "9a9277bcc33694be96bff8b8ecddcb74912f2fd4e45125893f43a716a4de121f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/d264b3aca8d3.png",
+      "paper": "https://proceedings.mlr.press/v235/xiang24a.html",
+      "conference": "https://proceedings.mlr.press/v235/xiang24a.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 六步折返式分层架构搜索",
+      "content": {
+        "zh-CN": {
+          "heading": "六步折返式分层架构搜索",
+          "analysis": "上排从左至右展示候选单元、四色聚类和同类单元生成，下排向左折返至最终架构。星、方、圆、三角把聚类身份带入序列，使抽象编号能与候选单元对应。",
+          "draw": "在两行三列中用黑色圆编号和空心宽箭头引导折返阅读。将四类候选符号装入淡色椭圆，标出中心和类别编号，依次绘制条件生成、变异、序列预测及最终解码。",
+          "revise": "加深浅黄方框和浅青圆圈，拉开最下方条件向量与画布底边的距离。保留四类符号对应的编号、变异前后序列、步幅与通道数，以及第六步的解码方向。"
+        }
+      }
+    },
+    {
+      "id": "ee8b340c3409",
+      "title": "Contrastive Predict-and-Search for Mixed Integer Linear Programs",
+      "authors": "Taoan Huang, Aaron M Ferber, Arman Zharmagambetov, Yuandong Tian, Bistra Dilkina",
+      "rank": "Paper",
+      "sha256": "a29126592cdd4f9aaacebd99de350921103c17c3919a279c19a1ccdf75df410b",
+      "sourcePdfSha256": "532ec428dfa3135ece7377cb50e246b8690f3803f0f7569f2e1a0ab839422a1b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/ee8b340c3409.png",
+      "paper": "https://proceedings.mlr.press/v235/huang24f.html",
+      "conference": "https://proceedings.mlr.press/v235/huang24f.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 红蓝正负样本与预测搜索链",
+      "content": {
+        "zh-CN": {
+          "heading": "红蓝正负样本与预测搜索链",
+          "analysis": "四组黑色边框从左至右排开，蓝红框把训练样本分成正负两组，数据库旁的彩色网络连接到编号步骤，读者能看清训练结果如何用于测试。",
+          "draw": "从一叠带约束式的实例卡开始，将每例产生的两类解装入上下排列的彩框。用数据图标引出监督对比学习，再以标明测试阶段的箭头接到三步搜索说明。",
+          "revise": "扩大样本框和网络框之间的空隙，让数据集标签避开箭线。保留最优与近优解的分组、两种负例条件，以及搜索阶段允许改变少量已固定变量的限定。"
+        }
+      }
+    }
+  ]
+}

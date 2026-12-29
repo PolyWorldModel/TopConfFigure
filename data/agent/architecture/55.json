@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 55,
+  "pages": 66,
+  "next": "data/agent/architecture/56.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "bd42882015e7",
+      "title": "SOLAR: A State-Driven Online Learning Rate Scheduler for LLM Pretraining",
+      "authors": "Qiulin Shang, Binyu Wang, Yongqi Qiao, Songde Rao, Zhoutong Wu, Kun Yuan",
+      "rank": "Paper",
+      "sha256": "58af2c07918060a81616618cef328336be52bd16488c87d5fcec23b9a75da073",
+      "sourcePdfSha256": "529b2e68a707ca5b71c0ebf6edbb5065f5f5707d99aa798cbdf880369b262d9f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=UxcLjIHlru",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/bd42882015e7.png",
+      "paper": "https://openreview.net/forum?id=UxcLjIHlru",
+      "conference": "https://openreview.net/forum?id=UxcLjIHlru",
+      "pdf": "https://openreview.net/pdf?id=UxcLjIHlru#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 学习率调制与强化学习双层控制图",
+      "content": {
+        "zh-CN": {
+          "heading": "学习率调制与强化学习双层控制图",
+          "analysis": "上层把蓝色基准曲线、红色调制波形和分组条形图依次展开，紫色菱形与虚线单独标出回滚机制。下层蓝色回路围住环境和调度器，交代动作与状态从哪里来。",
+          "draw": "以横向虚线隔开优化视角和控制视角。上排并置基准曲线、乘性调制公式及分组学习率，右端画损失越阈的菱形判定。下排让动作、环境、状态提取与调度智能体闭环连接。",
+          "revise": "让上排的回滚虚线与中部面板分隔线使用不同划型，在动作采样图和回路间留出公式宽度。保留调制尺度的单位基线、分组学习率对数刻度以及越阈回滚的方向。"
+        }
+      }
+    },
+    {
+      "id": "2312d923f133",
+      "title": "Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience",
+      "authors": "Akash Karthikeyan, Tianwei Ni, Pierre-Luc Bacon",
+      "rank": "Paper",
+      "sha256": "cf3aa0b63560f8cd99d804a5bf34c7859677283df760a5d98502af29ab94b8fe",
+      "sourcePdfSha256": "c8908b0d069fdfdb8fce9660ef0985860cba44c498008b8ebf7e3a3ac8291557",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2612.13513v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/2312d923f133.png",
+      "paper": "https://arxiv.org/abs/2612.13513v1",
+      "conference": "https://openreview.net/forum?id=p5RzOSUXH2",
+      "pdf": "https://arxiv.org/pdf/2612.13513v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 行为模型从预训练到持续适应的参数状态图",
+      "content": {
+        "zh-CN": {
+          "heading": "行为模型从预训练到持续适应的参数状态图",
+          "analysis": "黑色虚线把预训练、任务推断与部署、持续训练分成三栏。黄框编码上下文，蓝框表示策略，紫色叠层表示预测器，雪花和火焰区分各阶段参数状态。",
+          "draw": "在宽左栏展开集成预测器、编码器和策略之间的训练关系，中栏上下排布离线任务推断与部署，右栏复用相同模块并用角标显示哪些部分继续更新。",
+          "revise": "扩大最右侧预测器叠片的边距，分离部署区的三条输入标注。保留损失路径的截断符号、递归信念输入及两个阶段冻结与训练角标的差异。"
+        }
+      }
+    },
+    {
+      "id": "54d40dabb5bb",
+      "title": "Complementary Retrieval Geometries for Enhancing Multivariate Time Series Forecasting",
+      "authors": "Kaipeng Xu, Xiang Liu, Yan Wang, Yanyu Chen, Shan Liu",
+      "rank": "Paper",
+      "sha256": "53269bbcf995435b52e741bd97ebf81414dd1ba7979e3619e206dc9850f38f9c",
+      "sourcePdfSha256": "64322faf379f2fc0c4d7a40f154ef6b2bdb0671967fbc32318dbbb91b57aaf53",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=uIyemdaCxv",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/54d40dabb5bb.png",
+      "paper": "https://openreview.net/forum?id=uIyemdaCxv",
+      "conference": "https://openreview.net/forum?id=uIyemdaCxv",
+      "pdf": "https://openreview.net/pdf?id=uIyemdaCxv#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 时序形状与系统角色双路检索预测",
+      "content": {
+        "zh-CN": {
+          "heading": "时序形状与系统角色双路检索预测",
+          "analysis": "左侧蓝框以共享预测为主干，绿、橙两条记忆检索路径在深蓝融合框相遇。右侧同色分区分别展示多尺度波形和相关矩阵，解释两路检索使用的信息为何不同。",
+          "draw": "从同一历史窗口分出基础预测器及两路冻结编码器，给每路记忆库接上近邻检索、未来片段与分数，再把基础预测同时送入两路读取器。右边补画波形分解和角色键空间，左边用等权平均连接最终输出。",
+          "revise": "为蓝色均值框上下各留出一行箭头空间，拉开右下散点和查询标记旁的说明。保留两路独立读取、冻结符号、目标历史查询方向及固定二分之一的融合系数。"
+        }
+      }
+    },
+    {
+      "id": "c42a79e27d01",
+      "title": "Atom-JEPA: Joint-Embedding Predictive Architecture for 3D Atomistic Systems",
+      "authors": "Kasper Helverskov Petersen, Rasmus Hannibal Tirsgaard, François R J Cornet, Mikkel Jordahn, Mikkel N. Schmidt",
+      "rank": "Paper",
+      "sha256": "af9368a73561515940af05d5740d9ef7e96230878b6eeb003808bdce133d4e49",
+      "sourcePdfSha256": "b5e87f96f2a7e964892aa76a2323964dae3922ab0c559a9a91780b5284f7bb4a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.08400v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/c42a79e27d01.png",
+      "paper": "https://arxiv.org/abs/2610.08400v1",
+      "conference": "https://openreview.net/forum?id=iecHBfO8uc",
+      "pdf": "https://arxiv.org/pdf/2610.08400v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 红蓝子图分区与原子双尺度预测",
+      "content": {
+        "zh-CN": {
+          "heading": "红蓝子图分区与原子双尺度预测",
+          "analysis": "左栏用红蓝球棍同时标识两类原子，底边再分别展示分子和晶体拆分结果。上方绿色模块沿三层路径展开，右端两个圆形损失节点清楚区分逐原子与子结构目标。",
+          "draw": "左侧上下放完整分子和晶体示意，用同一配色在底部复列上下文与目标子图。中央上排画上下文预测与池化，中排接相对位置与原子预测，下排显示目标编码，右侧分别比较两种尺度后相加。",
+          "revise": "加深划分框内浅灰色坐标说明，增大右下图例中两种黑色线宽的差别。保留锚点位置、红蓝节点归属、编码器之间的平均更新关系和两个损失各自的输入。"
+        }
+      }
+    },
+    {
+      "id": "79e221ee75cb",
+      "title": "CacheFlow: Efficient LLM Serving via Automated 3D-Parallel KV Cache Restoration",
+      "authors": "Sean Nian, Hanzhang Shen, Zhiyu Wu, Jiahao Fang, Qilong Feng, Fan Lai",
+      "rank": "Paper",
+      "sha256": "010b34c3f19bbc07b33cd61b8ac2a3049a9e0d46aaaf1e2780fec3e6c2c1bf7a",
+      "sourcePdfSha256": "475a5ad44ae92eda387da865aaa432dd6b7ee8214e1e7d5ecb8ef66f93bdebad",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.25080v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/79e221ee75cb.png",
+      "paper": "https://arxiv.org/abs/2604.25080v2",
+      "conference": "https://openreview.net/forum?id=CXSB8FgWxu",
+      "pdf": "https://arxiv.org/pdf/2604.25080v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 缓存恢复的阶梯网格与设备接力",
+      "content": {
+        "zh-CN": {
+          "heading": "缓存恢复的阶梯网格与设备接力",
+          "analysis": "左侧用蓝色叠片表现批请求进入规划器，右侧橙蓝方格分隔重算与加载，再用紫色小框标出设备间边界激活，三种并行维度就此对应。",
+          "draw": "将缓存和推理引擎画在规划器左侧，用回路串起请求、恢复与调用。右上以层块为纵轴、词元块为横轴画阶梯分界，旁列两种特例，底排连接四台设备。",
+          "revise": "增大规划器内部微型网格和分界线的字号，避免两处缓存标签紧贴箭头。保留左右网格的颜色含义、两种特例约束和各设备之间的激活传递顺序。"
+        }
+      }
+    },
+    {
+      "id": "a2b3f74e3c97",
+      "title": "NeuroLens: Learning Latent Embeddings of Neural Semantics from Chronic Recordings",
+      "authors": "Hanrui Lyu, Baiyuan Chen, Tianshu Tan, Matthew R. Whiteway, Maxwell D. Melin, Ji Xia, Linyang He, Bradly C. Stadie, Anne Churchland, Liam Paninski, Yizi Zhang",
+      "rank": "Paper",
+      "sha256": "191550065a1822620a65275aa75e291622e2a9983a8f70bc6282190a24548dda",
+      "sourcePdfSha256": "beb91632ec4fff092c7b4df085a7b5ae50163d9486cd644e9e3833d43ef7c83d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=lEfFuKX6oA",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/a2b3f74e3c97.png",
+      "paper": "https://openreview.net/forum?id=lEfFuKX6oA",
+      "conference": "https://openreview.net/forum?id=lEfFuKX6oA",
+      "pdf": "https://openreview.net/pdf?id=lEfFuKX6oA#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 神经活动预测与跨日校准的分层示意",
+      "content": {
+        "zh-CN": {
+          "heading": "神经活动预测与跨日校准的分层示意",
+          "analysis": "上方蓝色词元串以虚线分出历史上下文和目标，右端红绿边框区分两项损失。下方左右两框接续呈现校准统计与交叉注意力，让每日变化和跨日共享的部分各有位置。",
+          "draw": "先横排神经放电计数、按日适配编码器和共享自回归预测器，用分叉线接出预测值和目标值。下排左框画三类校准统计与脑区嵌入，右框把神经元投影和身份嵌入相加后送入交叉注意力。",
+          "revise": "加深上排蓝色虚线及下排灰色投影箭头，扩大自相关图和群体耦合图的轴标。保留历史与目标的时间索引、两种损失各自的输入，以及查询词元和键值的区别。"
+        }
+      }
+    },
+    {
+      "id": "c5a6f6a774a8",
+      "title": "PHASE: Multi-Regime Modeling of Incompressible Magnetohydrodynamics",
+      "authors": "Radhika Achikanath Chirakkara, Rajdeep Haldar, Zezheng Song, Jiequn Han",
+      "rank": "Paper",
+      "sha256": "8563b0590ff96092b5cd027a4ac66844662956d83f99a7ded70f6dbd8b201222",
+      "sourcePdfSha256": "79d839c6362f6186b5f6285bceed4491b40232898b08210b1fcc4158d98ae484",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.37609v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/c5a6f6a774a8.png",
+      "paper": "https://arxiv.org/abs/2609.37609v1",
+      "conference": "https://openreview.net/forum?id=zwA9Q9QWQr",
+      "pdf": "https://arxiv.org/pdf/2609.37609v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 双场算子与残差扩散的分层校正",
+      "content": {
+        "zh-CN": {
+          "heading": "双场算子与残差扩散的分层校正",
+          "analysis": "蓝紫双色贯穿编码和解码两翼，绿色适配器从顶部接入各层，橙框单列误差重建。青色投影框在基准预测与最终输出中重复出现，便于追踪约束。",
+          "draw": "以对称梯形块排布主算子，沿下沿补齐跳接，顶部把物理参数分别送入绿色适配器。右侧输出成对场图，下方用橙色支路估计误差并与基准量相加。",
+          "revise": "拉开顶部适配器与各层编号的距离，错开右下相加节点附近的连线和公式。维持两类场的权重配色、两次投影的位置及损失项与相应场图的配对。"
+        }
+      }
+    },
+    {
+      "id": "39270e74922a",
+      "title": "Two-Stage Learned Decomposition for Scalable Routing on Multigraphs",
+      "authors": "Filip Rydin, Morteza Haghir Chehreghani, Balázs Kulcsár",
+      "rank": "Paper",
+      "sha256": "43609963d19fcfeb37210ffe6b623a7de90dd79195ec27ca5b18e5e5542bcef2",
+      "sourcePdfSha256": "b3d8018480eb7335597549895af67690cb7857e7ccf6abccb17671043c5fa0b2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=dGpEyPbJNt",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/39270e74922a.png",
+      "paper": "https://openreview.net/forum?id=dGpEyPbJNt",
+      "conference": "https://openreview.net/forum?id=dGpEyPbJNt",
+      "pdf": "https://openreview.net/pdf?id=dGpEyPbJNt#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 多重图路由的节点排列与选边分解",
+      "content": {
+        "zh-CN": {
+          "heading": "多重图路由的节点排列与选边分解",
+          "analysis": "顶部公式定义两项条件关系，蓝框中的节点排序和红框中的选边分别输出序列。蓝色折线把节点结果送到下一阶段，说明两路如何共同确定路径。",
+          "draw": "将输入多重图放在两行之间，沿上行画聚合、主干与自回归解码，下行按节点顺序展开平行边再做非自回归选择，右端用统一路径框收束两路。",
+          "revise": "将上行回接下行的长折线与虚线边框拉开，增加序列编号间距。保留节点排列对选边的条件依赖、边数与步数的关系及各张量复杂度标记。"
+        }
+      }
+    }
+  ]
+}

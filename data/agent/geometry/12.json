@@ -1,7 +1,7 @@
 {
   "purpose": "geometry",
   "page": 12,
-  "pages": 24,
+  "pages": 30,
   "next": "data/agent/geometry/13.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -12,6 +12,37 @@
     "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
   },
   "items": [
+    {
+      "id": "6ac08ae5570f",
+      "title": "A Geometric Decomposition of Finite Games: Convergence vs. Recurrence under Exponential Weights",
+      "authors": "Davide Legacci, Panayotis Mertikopoulos, Bary Pradelski",
+      "rank": "Spotlight",
+      "sha256": "243a4854681d963f3c08ad4e3dde929ae9bcbb8c449a9f37bebce001beda2cd2",
+      "sourcePdfSha256": "acd7c579e0361069d8f842462562ced50bb2dfa75130053ea71c0f43fb819a24",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/6ac08ae5570f.png",
+      "paper": "https://proceedings.mlr.press/v235/legacci24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34881",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "正象限与单纯形中的度量球",
+          "analysis": "左侧正交虚线网格交点上布满紫色椭圆，右侧三角单纯形中椭圆沿斜边转向。中心十字定位每个度量球，形状随靠近不同边界而发生变化。",
+          "draw": "并置正象限四乘四格点与三角单纯形的分层格点，按 Shahshahani 度量绘出各点单位球的真实轴长和朝向，用浅紫填充并叠加中心十字。",
+          "revise": "保持两幅图各自的等比例坐标，减淡穿过椭圆的辅助虚线。逐一比对三角形两侧镜像位置的倾角，防止缩放时把边缘椭圆拉成圆形。"
+        }
+      }
+    },
     {
       "id": "e450a7439757",
       "title": "Discrepancy Minimization in Input-Sparsity Time",
@@ -226,37 +257,6 @@
           "analysis": "每组先看带方向的立方体，再看相邻的三维轨迹。红边突出对更优回应封闭的策略集合，蓝色细线描出动态路径，两组并置说明偏好与行为可能相符或偏离。",
           "draw": "给两个三人二策略博弈各画一对立方体，左图用边箭头表示单方获益方向，标红封闭子图，右图叠入真实学习轨迹和起点，成对展示偏好与动态。",
           "revise": "拉开投影中前后两层顶点，将重叠边上的数字沿法线错开。减淡轨迹线但保留方向箭头，逐边确认两组红色集合的顶点归属，勿把投影交叉画成新节点。"
-        }
-      }
-    },
-    {
-      "id": "2e06269482e7",
-      "title": "Efficient and Scalable Graph Generation through Iterative Local Expansion",
-      "authors": "Andreas Bergmeister, Karolis Martinkus, Nathanaël Perraudin, Roger Wattenhofer",
-      "rank": "Poster",
-      "sha256": "7f8822f19fb2e3559da8ab13618d7b23e3c8d3f577d89cc03c6b14d1016bdc10",
-      "sourcePdfSha256": "e02b05fa03dbe2e48ba4df5f17f20a7f2b16160d84501414e4683a67ac61ce06",
-      "license": "CC-BY-4.0",
-      "rightsEvidence": "https://arxiv.org/abs/2312.11529",
-      "venue": "ICLR",
-      "year": 2024,
-      "image": "gallery/2024/ICLR/2e06269482e7.png",
-      "paper": "https://arxiv.org/abs/2312.11529",
-      "conference": "https://iclr.cc/virtual/2024/poster/19545",
-      "pdf": "https://arxiv.org/pdf/2312.11529#page=2",
-      "pdfPage": 2,
-      "reference": "Figure 1",
-      "version": "arXiv",
-      "category": "geometry",
-      "layout": "wide",
-      "featured": false,
-      "keywords": "Coarsening",
-      "content": {
-        "zh-CN": {
-          "heading": "节点收缩与反向扩展的四步图",
-          "analysis": "从左至右五个图依次缩为单点，彩色轮廓与连边标出将被合并的节点，下一层填色承接合并关系。上下反向长箭头区分粗化与扩展细化。",
-          "draw": "在浅灰横带上排布从 G₀ 到 G₄ 的五级图，按节点数量逐级收窄白底画框。给同一收缩集配相同描边，下一层沿用作填充色，另绘相向的粗化和生成箭头。",
-          "revise": "减薄上下灰箭头并加深箭头内文字，给最右单点图补足外侧留白。沿层级逐一核对彩色边与下一图节点的映射，尤其保留未合并节点的独立身份。"
         }
       }
     }

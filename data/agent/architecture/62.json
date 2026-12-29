@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 62,
+  "pages": 66,
+  "next": "data/agent/architecture/63.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "30097fa4d470",
+      "title": "Beyond Position Bias: Shifting Context Compression from Position-Driven to Semantic-Driven",
+      "authors": "Jiwei Tang, Zhijing Huang, Xinyu Zhang, Chen Jason Zhang, Jianxing Yu, Libin Zheng, Rui Meng, Jian Yin",
+      "rank": "Paper",
+      "sha256": "f9ff547ef78078ec70e39e0d907308d99abaacc3ce892eb9f0c34ce9e83bace3",
+      "sourcePdfSha256": "a5cbb30926f5af17c5b5d3068ceb24b4fdecb5521472fb0574eb1dd432a0fcd6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.09463v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/30097fa4d470.png",
+      "paper": "https://arxiv.org/abs/2605.09463v1",
+      "conference": "https://openreview.net/forum?id=UVecrvuDvP",
+      "pdf": "https://arxiv.org/pdf/2605.09463v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 上下文压缩与教师强制训练路径",
+      "content": {
+        "zh-CN": {
+          "heading": "上下文压缩与教师强制训练路径",
+          "analysis": "上下两条灰色长框对应冻结编码器与解码器，蓝灰上下文在中部缩为青色词元，浅橙查询和浅蓝答案分别接入解码器，右端损失线将输入监督与响应连起来。",
+          "draw": "把原始上下文和查询铺在底部，以竖箭头接入带适配器的编码器。中间单列压缩模块，上方并排摆压缩词元、查询与教师强制答案，送入解码器后在右端对接监督损失。",
+          "revise": "拉宽右侧损失连线与分词器之间的留白，区分浅蓝答案和灰蓝上下文色块。保留编码器、解码器各自的可训练适配器，以及答案支路直接连至损失的方向。"
+        }
+      }
+    },
+    {
+      "id": "a533e0376df2",
+      "title": "SwiftI2V: Efficient High-Resolution Image-to-Video Generation via Conditional Segment-wise Generation",
+      "authors": "YaoYang Liu, Yuechen Zhang, Wenbo Li, Yufei Zhao, Rui Liu, Long Chen",
+      "rank": "Paper",
+      "sha256": "21f6bd4e64840c4b9b72e8d64dd46b9be099f828a22da0fbf611c1cdb77dd02b",
+      "sourcePdfSha256": "c0e448e891096f86dae6265fdfd0a2455b0a6b7ebb0f72456cc843256c33f2bf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.06356v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/a533e0376df2.png",
+      "paper": "https://arxiv.org/abs/2605.06356v2",
+      "conference": "https://openreview.net/forum?id=gMrJBmCBtl",
+      "pdf": "https://arxiv.org/pdf/2605.06356v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 低分辨率运动参考与逐段细节生成",
+      "content": {
+        "zh-CN": {
+          "heading": "低分辨率运动参考与逐段细节生成",
+          "analysis": "灰底双区由低分辨率大模型过渡到细节小模型，蓝绿透视板呈现帧块的拼接与采样，底部两处展开分别解释参考构造和邻块索引，便于跟踪分段条件。",
+          "draw": "先画首帧降采样、噪声与低分辨率生成模块，把运动参考放在两阶段接口；下方展开解码、混合参考和重新编码，再从邻域按索引取块，与噪声拼接后逐段生成。",
+          "revise": "加粗跨越两阶段的采样弧线，在相邻帧板间给索引留白，保持两种分辨率、训练和推理适配器标注、段起点及噪声块与邻块数量符号。"
+        }
+      }
+    },
+    {
+      "id": "6865389fe935",
+      "title": "Forget Less, Generalize More: Unifying Temporal and Structural Adaptation for Dynamic Graphs",
+      "authors": "Qian Chang, Ciprian Doru Giurcaneanu, Runsong Jia, Xia Li, Guoping Hu, Xiufeng Cheng, Jinqing Yang, Mengjia Wu, Yi Zhang",
+      "rank": "Paper",
+      "sha256": "fb32ce3fd1ec3a4909f802b41aa6ec4996b5199fa7e5e4ceb89d244784493281",
+      "sourcePdfSha256": "dd05ca201448b831e70e40feac5cd7bb281bc08b9c434fb93a84099d87898d67",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=uK4eUwmkBz",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/6865389fe935.png",
+      "paper": "https://openreview.net/forum?id=uK4eUwmkBz",
+      "conference": "https://openreview.net/forum?id=uK4eUwmkBz",
+      "pdf": "https://openreview.net/pdf?id=uK4eUwmkBz#page=20",
+      "pdfPage": 20,
+      "reference": "Figure 5",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 动态图时序邻居与拓扑扩散层拆解",
+      "content": {
+        "zh-CN": {
+          "heading": "动态图时序邻居与拓扑扩散层拆解",
+          "analysis": "左栏按时间向下铺开蓝紫节点，宽弧箭头区分长短期联系。右上蓝色核心层交替连接浅绿归一化块和米色前馈层，右下用同心圈和两张曲线图解释内部计算。",
+          "draw": "把动态图事件放在左侧纵栏，以目标节点为端点标出不同时间跨度。右上重复画两层带残差的计算单元，用虚线连接下方放大框，在其中排列拓扑扩散快照、短期通道与长短期融合。",
+          "revise": "下移左侧两条时间跨度标注，给右下加法和乘法节点补足边距。保留事件时刻、待预测虚线边、扩散步序和查询、键、值进入各运算的实际方向。"
+        }
+      }
+    },
+    {
+      "id": "0401a933011f",
+      "title": "RecipeMoE: Learning Reusable Block Recipes for Full-Participation Mixture-of-Experts",
+      "authors": "Ran Cheng, Longfei Xu, Zheng Liu, Kaikui Liu, Xiangxiang Chu",
+      "rank": "Paper",
+      "sha256": "cff61f3a2a02d39d6b68eafba58c45bb25a94d0ae119d1e1a01a1b469309df4e",
+      "sourcePdfSha256": "6c4eb1353bb3a89a6808b63f6794c81bb527f795a9463234366d570a05f2ef65",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=g9vPJ6jT9C",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/0401a933011f.png",
+      "paper": "https://openreview.net/forum?id=g9vPJ6jT9C",
+      "conference": "https://openreview.net/forum?id=g9vPJ6jT9C",
+      "pdf": "https://openreview.net/pdf?id=g9vPJ6jT9C#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 专家块的参数合成与逐词元稀疏执行",
+      "content": {
+        "zh-CN": {
+          "heading": "专家块的参数合成与逐词元稀疏执行",
+          "analysis": "左侧竖向主干用蓝色虚线放大专家模块，右上浅黄区展示配方与专家池合成参数，右下淡蓝区演示路由和执行。底部共享旁路绕过筛选后相加，清楚区分常开与稀疏路径。",
+          "draw": "在主干的两次加和归一化之间标出专家模块，向右展开上下两层。上层从块编码经超网络生成配方，与逐层专家池融合。下层从词元路由到入选块，再将加权聚合结果和共享分支相加。",
+          "revise": "放大专家池内的层号和配方中的值、门控标识，加深跨区虚线并使其箭头与执行框上沿对齐。保留总块数与逐词元入选数的大小写区分、内部重复层数以及共享支路的加和位置。"
+        }
+      }
+    },
+    {
+      "id": "9ff64c757b7d",
+      "title": "LatentDx: Latent Multi-Agent Communication for Cross-Hospital Rare-Disease Diagnosis",
+      "authors": "Ziqing Wang, Lili Zhao, Kaize Ding",
+      "rank": "Paper",
+      "sha256": "66035e74e2852c39e49736ca769ee24e59e78f4c9243056dc8ea74dd5c58e5e7",
+      "sourcePdfSha256": "79d10702fece5a15ae48c10b2d09493c306e001dfa2bfa7a99b8b1d7c1b5ed19",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=0eBadBSvg5",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/9ff64c757b7d.png",
+      "paper": "https://openreview.net/forum?id=0eBadBSvg5",
+      "conference": "https://openreview.net/forum?id=0eBadBSvg5",
+      "pdf": "https://openreview.net/pdf?id=0eBadBSvg5#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 跨医院潜表示传递与两种部署",
+      "content": {
+        "zh-CN": {
+          "heading": "跨医院潜表示传递与两种部署",
+          "analysis": "上排粉色医院卡片叠放，多个潜表示块经拼接后进入蓝色主机。下排以淡紫和浅绿底并列同骨干蒸馏与跨模型投影，图例标明可训练部件。",
+          "draw": "在顶部将同一查询广播到多家机构，院内串联私有记录、检索和本地智能体，仅让潜表示块连向汇聚点。下方拆开同模型与异模型两种传输接口。",
+          "revise": "将左下蒸馏回线与隐藏状态标注拉开，右侧两条投影线在进入主机前分层对齐。保持原始记录留在本地、首尾标记占位和两个部署方案各自的冻结范围。"
+        }
+      }
+    },
+    {
+      "id": "16620ddce66f",
+      "title": "Spectral-MoE: Heterogeneous Per-Layer Expert Utilization in Dense-to-MoE Conversion",
+      "authors": "Zachary Broveak, Christian Kubicka, Thierry Tambe",
+      "rank": "Paper",
+      "sha256": "e1f44b2be32ed1c62a55d246befbd372058387e9532e7d6db67a2e317193edcf",
+      "sourcePdfSha256": "d60cdc000429b6a387a2a5e4d6d6b82ad584e726ab0531620a4b527f2597270c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.19232v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/16620ddce66f.png",
+      "paper": "https://arxiv.org/abs/2610.19232v1",
+      "conference": "https://openreview.net/forum?id=O3YSEw6s4o",
+      "pdf": "https://arxiv.org/pdf/2610.19232v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 专家预算的前向分配与梯度回传",
+      "content": {
+        "zh-CN": {
+          "heading": "专家预算的前向分配与梯度回传",
+          "analysis": "粉底前向和蓝底反向使用相同的三层位置，黄色分配器悬在绿色专家块上方。反向层额外叠加橙色实虚线，读者可直接比对精确梯度和直通估计的传播范围。",
+          "draw": "把初始层、修订层和末层排成三列，上下复用路由、分区、前馈网络与残差连接。让预算沿上方逐层传递，将末层分配器置灰，下半幅从损失端叠画两种反向传播线型。",
+          "revise": "拉开预算提交节点与橙色虚线的纵向距离，避免冻结标记压住残差加号。保留原层号、末层接收剩余预算的等式，以及精确梯度和直通估计各自回传至哪些参数。"
+        }
+      }
+    },
+    {
+      "id": "191ee6a78efc",
+      "title": "VaryST: Generalizable Spatio-Temporal Forecasting Beyond the Closed-World Setting",
+      "authors": "Shengnan Guo, Jinjun Cheng, Xiaowei Mao, Jianhao Zhang, Haochen Lv, Yang Jiang, YiHeng Huang, Yan Lin, Youfang Lin, Huaiyu Wan",
+      "rank": "Paper",
+      "sha256": "993351966335762c56d6ea1b26b8ef1ba86a96de6ea3ae56c20e8079b90a6ece",
+      "sourcePdfSha256": "70b867b3275894e9dfa736ff3016c018e5d61cc31b087c0f20768ec08c341ba0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.19813v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/191ee6a78efc.png",
+      "paper": "https://arxiv.org/abs/2610.19813v1",
+      "conference": "https://openreview.net/forum?id=NX0xRYJEQf",
+      "pdf": "https://arxiv.org/pdf/2610.19813v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 围绕目标节点的动态检索与时空预测",
+      "content": {
+        "zh-CN": {
+          "heading": "围绕目标节点的动态检索与时空预测",
+          "analysis": "蓝色左框拆开观测值、缺失标记和结构先验，青色右框以红色目标节点和青色邻点展开相似排序，中央从下向上把两侧信息组织成预测上下文。",
+          "draw": "把历史时空曲线放在中央底部，左侧放大联合分块与动态表示，右侧画出相似度邻接示意及排序；中央用不同色块区分全局、支持节点和目标的近期及长期信息。",
+          "revise": "把中央三个输入箭头与上方说明错开，放大右侧排名括号，维持目标节点颜色、候选排序、选取范围以及相对结构编码进入解码器的位置。"
+        }
+      }
+    },
+    {
+      "id": "41d4aa103a09",
+      "title": "HyperReCo: Retrieving and Connecting Evidence with Hypergraph Neural Networks for LLM Multi-hop Reasoning",
+      "authors": "Zicheng Zhao, Linhao Luo, Junnan Dong, Haoran Luo, Xiaoli Li, Shirui Pan, Chen Gong",
+      "rank": "Paper",
+      "sha256": "7dd822074d8c9e30814218a5fdadfe232ef38f34f6382a3f2f4f165ad3430ed5",
+      "sourcePdfSha256": "2e1d2f14dc2d54ff1bd4f15982dbc98ed9fdadc13bc09059ca4f76c922da0f6b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=r4Kz9ZLe05",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/41d4aa103a09.png",
+      "paper": "https://openreview.net/forum?id=r4Kz9ZLe05",
+      "conference": "https://openreview.net/forum?id=r4Kz9ZLe05",
+      "pdf": "https://openreview.net/pdf?id=r4Kz9ZLe05#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 超图证据评分与多跳路径解码",
+      "content": {
+        "zh-CN": {
+          "heading": "超图证据评分与多跳路径解码",
+          "analysis": "上排用相交的彩色椭圆表示超边，蓝点表示共享实体，右侧红蓝条分别量化两类分数。下排再次使用这些图形展示路径筛选，右端独立窄栏明确回答依赖的三类输入。",
+          "draw": "上栏并置查询、文档和实体的编码结果，在重叠超边内画消息传递，末端分组列出分数。下栏从共享实体画到桥接、森林选择和两条路径，把查询、入选超边与路径送进生成器。",
+          "revise": "把上下分区间的蓝色大箭头略向右移，避开解码标题，给交集处节点留出标签空间。保留实体归属、分数、路径代价及两条解码路径的具体端点。"
+        }
+      }
+    }
+  ]
+}

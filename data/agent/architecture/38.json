@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 38,
+  "pages": 66,
+  "next": "data/agent/architecture/39.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "ffe769a27757",
+      "title": "Dynamical Modeling of Behaviorally Relevant Spatiotemporal Patterns in Neural Imaging Data",
+      "authors": "Sayed Mohammad Hosseini, Maryam Shanechi",
+      "rank": "Paper",
+      "sha256": "dadde231fc983c16c073eebf5e0d429526b78953e668c59a8b30339b191d495c",
+      "sourcePdfSha256": "58dad38cb999b7595ae19f24a01db14ecc33ad9f4b730566e58e021c2358a566",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/ffe769a27757.png",
+      "paper": "https://proceedings.mlr.press/v267/hosseini25a.html",
+      "conference": "https://proceedings.mlr.press/v267/hosseini25a.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 蓝橙双循环状态与注意力展开图",
+      "content": {
+        "zh-CN": {
+          "heading": "蓝橙双循环状态与注意力展开图",
+          "analysis": "蓝橙立方块在上下两个虚线椭圆中标出两组隐状态，绿色编码器和解码器分列两侧。右边淡蓝区域展开第一组递推，黄色注意力条把分块与合并两步隔开。",
+          "draw": "在主图上下安放两条循环支路，将行为解码器接在第一支，将两路状态拼接后接入神经图像解码器。旁栏沿纵向展开卷积、分块、注意力与重组，外侧绕出残差线。",
+          "revise": "拉开主图中央反向汇合的两根线和相加符号，为拼接符号加大外圈。保留各状态的时间下标、行为解码器的单路输入以及右栏卷积后接出的残差支路。"
+        }
+      }
+    },
+    {
+      "id": "db08231f1897",
+      "title": "FLAM: Frame-Wise Language-Audio Modeling",
+      "authors": "Yusong Wu, Christos Tsirigotis, Ke Chen, Cheng-Zhi Anna Huang, Aaron Courville, Oriol Nieto, Prem Seetharaman, Justin Salamon",
+      "rank": "Paper",
+      "sha256": "5f1df33f72a13276919bea204cf025b84433ebba6b6dc27c1a32ed43042ee67a",
+      "sourcePdfSha256": "385d9cd962d272baf70c42ab2a08c67289d9507a8443a42a64d364b2c11a2b02",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/db08231f1897.png",
+      "paper": "https://proceedings.mlr.press/v267/wu25ab.html",
+      "conference": "https://proceedings.mlr.press/v267/wu25ab.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 音频文本双粒度对比学习路径",
+      "content": {
+        "zh-CN": {
+          "heading": "音频文本双粒度对比学习路径",
+          "analysis": "虚线左侧用一对编码器和小矩阵概括常规实例对比。右侧让多色波形汇成混合音频，蓝线引向实例框、绿线引向更大的帧级框，矩阵形状进一步区分两种监督粒度。",
+          "draw": "在窄栏中画出音频和文本向上汇入相似度矩阵的基线。宽栏从多条描述和对应波形出发，单列混合步骤，再从编码器分出蓝绿两路，分别展示实例配对和逐帧事件标注。",
+          "revise": "把右上角事件有无图例移到帧级矩阵旁，增大逐帧嵌入下标并拉开蓝绿折线间距。保留实例目标与帧目标的独立路径、混合音频的来源及逐事件偏置和尺度项。"
+        }
+      }
+    },
+    {
+      "id": "db3b56d11879",
+      "title": "How Much Can Transfer? BRIDGE: Bounded Multi-Domain Graph Foundation Model with Generalization Guarantees",
+      "authors": "Haonan Yuan, Qingyun Sun, Junhua Shi, Xingcheng Fu, Bryan Hooi, Jianxin Li, Philip S. Yu",
+      "rank": "Paper",
+      "sha256": "3ae1ab53820e23169986b8e8bb962341e7c5a32be21284c3e6633381d9769748",
+      "sourcePdfSha256": "80ad8553eb3adc5cc67ee51e015266f8cdcab8580e2188630d9ac32411d583da",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/db3b56d11879.png",
+      "paper": "https://proceedings.mlr.press/v267/yuan25h.html",
+      "conference": "https://proceedings.mlr.press/v267/yuan25h.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 多域图对齐与中央谱正则项",
+      "content": {
+        "zh-CN": {
+          "heading": "多域图对齐与中央谱正则项",
+          "analysis": "左边红黄绿三组图域与右边蓝色目标图域从下向上逐层对应，顶部共享学习器接收两侧连线。紫色谱图居中，与横跨两侧的弧线呼应，显示正则项关联的位置。",
+          "draw": "从底部并排铺开多种源图和一组目标图，在其上逐层对齐特征点列、维度对齐和语义对齐模块。中央留出紫色频谱坐标图，上方以彩色路由线连接共享图学习器。",
+          "revise": "分散路由网络两侧交叠的细线和空心节点，增大紫色谱图的频率下标。保留左右域的颜色归属、火焰与雪花的参数状态以及谱曲线两处频率和调整方向。"
+        }
+      }
+    },
+    {
+      "id": "0b32ec676e8f",
+      "title": "Invariant Deep Uplift Modeling for Incentive Assignment in Online Marketing via Probability of Necessity and Sufficiency",
+      "authors": "Zexu Sun, Qiyu Han, Hao Yang, Anpeng Wu, Minqin Zhu, Dugang Liu, Chen Ma, Yunpeng Weng, Xing Tang, Xiuqiang He",
+      "rank": "Paper",
+      "sha256": "a0299bde85be24bbe5f7fd165cf5036a7aea3f08a1df8654cdfd4756f726087e",
+      "sourcePdfSha256": "103493f95dd977241602148b64fe78d4c97bac012eb4486d8e7202ad853de118",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/0b32ec676e8f.png",
+      "paper": "https://proceedings.mlr.press/v267/sun25f.html",
+      "conference": "https://proceedings.mlr.press/v267/sun25f.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "网络结构 双侧旁路围合的三层响应模型",
+      "content": {
+        "zh-CN": {
+          "heading": "双侧旁路围合的三层响应模型",
+          "analysis": "浅绿底托住输入和橙色表征网络，桃色中层嵌入蓝色不变性质模块，灰底顶部并列三项目标。处理指示和表征从两侧绕行，使主干中的充分项与必要项易于辨认。",
+          "draw": "在纵向画布下部放置处理指示与特征输入，中层用上下两个灰框分别接入绿色上界框，将掩码置于其右。顶端用虚框组合双响应头与平衡差异项，外侧留出两条长连线。",
+          "revise": "为表征向量上方的互补变量标记和中心箭头增加间距，右移掩码使逐元素运算符更加清楚。保留两项进入上界框的方向、左右旁路起点和顶部三项目标的符号。"
+        }
+      }
+    },
+    {
+      "id": "cd7790873731",
+      "title": "LipsNet++: Unifying Filter and Controller into a Policy Network",
+      "authors": "Xujie Song, Liangfa Chen, Tong Liu, Wenxuan Wang, Yinuo Wang, Shentao Qin, Yinsong Ma, Jingliang Duan, Shengbo Eben Li",
+      "rank": "Paper",
+      "sha256": "63f87ae3121b517728a35334294b21f9eff0cf6f82ea1f9de98c81663c7a9e36",
+      "sourcePdfSha256": "b7a7a02444a35d1853b0725a733895ba2ddc68cb8a8ea6747ea4020d49382dce",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/cd7790873731.png",
+      "paper": "https://proceedings.mlr.press/v267/song25a.html",
+      "conference": "https://proceedings.mlr.press/v267/song25a.html",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 策略网络两层主轴与同色展开框",
+      "content": {
+        "zh-CN": {
+          "heading": "策略网络两层主轴与同色展开框",
+          "analysis": "米色观测格从底部进入淡紫滤波层，再经粉色历史特征送到浅蓝控制器。右侧两个同色窗口分别展开频域计算和雅可比正则项，把局部运算放回对应层理解。",
+          "draw": "从下往上排布观测序列、傅里叶滤波层、历史特征与控制器，在左侧用嵌套括号注明整体与子模块。右下用频谱面和方格矩阵表示逐元运算，右上并列正则公式和梯度示意。",
+          "revise": "将控制器旁的斜引线与动作输出箭头拉开，加深滤波矩阵和频谱之间的乘法符号。保留历史时标顺序、正逆变换的上下位置及正则窗口中前向与梯度的相反方向。"
+        }
+      }
+    },
+    {
+      "id": "411a13a8d74c",
+      "title": "Multi-View Graph Clustering via Node-Guided Contrastive Encoding",
+      "authors": "Yazhou Ren, Junlong Ke, Zichen Wen, Tianyi Wu, Yang Yang, Xiaorong Pu, Lifang He",
+      "rank": "Paper",
+      "sha256": "5594f0a02b4e18291512166f4b7f45b2fe5a93c56966445287facaee35c226f5",
+      "sourcePdfSha256": "12090c21f4e9d309d64e78673532c4f0d7fba65759cb5b1033939a3d1d6310cd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/411a13a8d74c.png",
+      "paper": "https://proceedings.mlr.press/v267/ren25a.html",
+      "conference": "https://proceedings.mlr.press/v267/ren25a.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 单视图编码展开与跨视图聚类反馈",
+      "content": {
+        "zh-CN": {
+          "heading": "单视图编码展开与跨视图聚类反馈",
+          "analysis": "左侧纵框展开单视图编码，右上用不同节点形状对齐多视图输入与灰阶向量，右下彩色点簇突出聚类结果。底部独立符号表使黑白主图中的相近变量可以逐项核对。",
+          "draw": "把单视图编码细节放在左栏，以两路图网络呈现原始与掩码特征。右栏按视图分行，向右加权融合嵌入，再向下连接聚类与权重计算，底部横向收纳变量释义。",
+          "revise": "拆开右上融合权重、双向对比损失和共识向量附近的密集标注，增大下栏分式的下标。保持反向传播虚箭头、聚类回路以及同质性权重与融合权重的符号区别。"
+        }
+      }
+    },
+    {
+      "id": "5127a631db3c",
+      "title": "Neural Interpretable PDEs: Harmonizing Fourier Insights with Attention for Scalable and Interpretable Physics Discovery",
+      "authors": "Ning Liu, Yue Yu",
+      "rank": "Paper",
+      "sha256": "fbd94c158ddd0f0e70ee9bed39a1cc39916b2e5d68a0e45746257831f9f52868",
+      "sourcePdfSha256": "acf3c2aa5e237b876cf232db21e47889eb728603869c396f7e400980055f9521",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/5127a631db3c.png",
+      "paper": "https://proceedings.mlr.press/v267/liu25cp.html",
+      "conference": "https://proceedings.mlr.press/v267/liu25cp.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 傅里叶注意力与算子核的双层流程",
+      "content": {
+        "zh-CN": {
+          "heading": "傅里叶注意力与算子核的双层流程",
+          "analysis": "左侧成对排列紫黄场图，中央淡黄和橄榄色竖框拆开注意力与输出核计算，底部横向流程帮助读者把局部公式放回整体顺序。",
+          "draw": "把原始训练场和置换后的场按行配对，居中竖排两组从输入到输出的计算模块，以底部横箭头串联处理步骤，右侧分出解释和预测结果。",
+          "revise": "拉开中间两列矩阵乘法框与旁路线的间距，统一右侧场图的外边距，保留配对置换顺序、查询键值支路、残差连接及正逆问题标签。"
+        }
+      }
+    },
+    {
+      "id": "73bbf7400a93",
+      "title": "Protriever: End-to-End Differentiable Protein Homology Search for Fitness Prediction",
+      "authors": "Ruben Weitzman, Peter Mørch Groth, Lood Van Niekerk, Aoi Otani, Yarin Gal, Debora Susan Marks, Pascal Notin",
+      "rank": "Paper",
+      "sha256": "f0ad91bea83e1f768efe044edbada9acd79fe8953bd178a3a460c0329f216b6d",
+      "sourcePdfSha256": "65fd393a949534f6e7f97f2a6c4a92b3d01059800e55e55973c87174358404c5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/73bbf7400a93.png",
+      "paper": "https://proceedings.mlr.press/v267/weitzman25a.html",
+      "conference": "https://proceedings.mlr.press/v267/weitzman25a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 同源序列检索与重建的双模块展开图",
+      "content": {
+        "zh-CN": {
+          "heading": "同源序列检索与重建的双模块展开图",
+          "analysis": "顶排橙色查询序列首尾呼应，彩色序列在检索器与阅读器之间传递，下层左右灰框展开内部运算，中间竖排损失公式说明两个模块如何联合训练。",
+          "draw": "先沿横轴排出查询、检索、候选集、阅读和重建，再用虚线向下引出两个细节框。左框画索引近邻，右框画筛选与解码，候选项跨框沿用原色。",
+          "revise": "把向量近邻小图与索引框分开一些，给损失公式增加行高。维持查询与候选的色码、筛选前后的集合标记及两路损失箭头原有方向。"
+        }
+      }
+    }
+  ]
+}

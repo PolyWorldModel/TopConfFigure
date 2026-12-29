@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 28,
+  "pages": 56,
+  "next": "data/agent/pipeline/29.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "7aa1da836310",
+      "title": "Query Enhanced Knowledge-Intensive Conversation via Unsupervised Joint Modeling",
+      "authors": "Mingzhu Cai, Siqi Bao, Xin Tian, Huang He, Fan Wang, Hua Wu",
+      "rank": "Paper",
+      "sha256": "f4168a36a210a5b81ccb130fcd7616e67530a4b2b568073cc8dab979c2ac656c",
+      "sourcePdfSha256": "ab97f213c2cdc1e935faf8fa38366e02c1fafc21d15f5400c57424e1e3727b3d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/7aa1da836310.png",
+      "paper": "https://aclanthology.org/2023.acl-long.97/",
+      "conference": "https://aclanthology.org/2023.acl-long.97/",
+      "pdf": "https://aclanthology.org/2023.acl-long.97.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 对话检索中的三种查询来源",
+      "content": {
+        "zh-CN": {
+          "heading": "对话检索中的三种查询来源",
+          "analysis": "左侧蓝绿对话和橙色回复夹住输入输出，中间蓝灰模块纵向衔接，右侧蓝色生成查询与金色引导查询分别对齐知识片段。",
+          "draw": "在画面中央串起查询生成、知识选择和回复生成，左边上下放置对话和回复，右边逐行对齐查询来源、检索语句及对应的知识。",
+          "revise": "调深灰色知识选择框以衬托白字，给右栏知识段落留出换行余量，保留三种来源与文本的逐行配对及两个生成器的共享参数标记。"
+        }
+      }
+    },
+    {
+      "id": "a442c0887b8d",
+      "title": "DynaMiTE: Discovering Explosive Topic Evolutions with User Guidance",
+      "authors": "Nishant Balepur, Shivam Agarwal, Karthik Venkat Ramanan, Susik Yoon, Jiawei Han, Diyi Yang",
+      "rank": "Findings",
+      "sha256": "48c0dfecd387a4e8ecc1526383be28ab7069499723390fe64cda893fa7dd5fdb",
+      "sourcePdfSha256": "46906ba0fb7dbfee4c9114ae524209a275128c311f6859cda8800c883ac7a5b3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/a442c0887b8d.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.14/",
+      "conference": "https://aclanthology.org/2023.findings-acl.14/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.14.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 时序语料的三路评分与主题排名",
+      "content": {
+        "zh-CN": {
+          "heading": "时序语料的三路评分与主题排名",
+          "analysis": "左侧以纸张和思维气泡交代语料及偏好，中段把三种评分纵向并置。红蓝类别从散点延续到右侧时间表，方便追踪同一主题的词项变化。",
+          "draw": "先画按时间排列的文档与用户种子，在中央分出词嵌入、时间直连和文档检索三条路径。让评分汇合后再按类别拆成首尾时刻的排名表。",
+          "revise": "加深上下两条虚线回路并标清箭头落点，扩大时间表内文字行距。维持语义、时间、类别三个分数的输入来源和两组词项原始排序。"
+        }
+      }
+    },
+    {
+      "id": "36bf2815b3a9",
+      "title": "TADA: Efficient Task-Agnostic Domain Adaptation for Transformers",
+      "authors": "Chia-Chien Hung, Lukas Lange, Jannik Strötgen",
+      "rank": "Findings",
+      "sha256": "457aa7fe2e00fd5029b65f1ab1f36f329dba84194dee7b9c4332d53c22620671",
+      "sourcePdfSha256": "59426175fa29a0dd651ec590e63cb39a81a5cd06eb27f4bc0cfa2af9c5ad5c98",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/36bf2815b3a9.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.31/",
+      "conference": "https://aclanthology.org/2023.findings-acl.31/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.31.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 跨阶段迁移领域嵌入的虚线桥",
+      "content": {
+        "zh-CN": {
+          "heading": "跨阶段迁移领域嵌入的虚线桥",
+          "analysis": "左半图沿竖轴显示掩码预训练，绿色嵌入经蓝虚线跨到右侧，右半图由多条领域支路汇入两种聚合公式再分流到任务头。",
+          "draw": "从底部词元向上搭建掩码预测流程，用折线把领域嵌入接到微调区相应分支，平行排布各域表示，在共享编码器下并列平均与注意力公式。",
+          "revise": "加大左侧词元框内的小号下标，淡化编码器斜纹并让蓝色迁移箭头避开竖排说明，保留各域权重、两种公式及上方任务分支。"
+        }
+      }
+    },
+    {
+      "id": "3bbd42d637f6",
+      "title": "DUB: Discrete Unit Back-translation for Speech Translation",
+      "authors": "Dong Zhang, Rong Ye, Tom Ko, Mingxuan Wang, Yaqian Zhou",
+      "rank": "Findings",
+      "sha256": "4b327d95e62d3efac49d7a2f1a8a915707ea4ed76973a7bd4aad06079f7fb732",
+      "sourcePdfSha256": "78685e910b52d1ca6df97e03d64a8c11f80f1ef6b4932f488c131c551cbe93b0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/3bbd42d637f6.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.447/",
+      "conference": "https://aclanthology.org/2023.findings-acl.447/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.447.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 语音离散单元与反向翻译闭环",
+      "content": {
+        "zh-CN": {
+          "heading": "语音离散单元与反向翻译闭环",
+          "analysis": "左图从黄色波形向上抽取红色单元，两种翻译模块反向连接文本与序列，右图用四个编号区块串起真实样本与伪样本。",
+          "draw": "用竖线隔开模型构造和训练步骤，左侧把波形、聚类与去重序列逐层堆放，右侧按编号连出反向模型生成伪配对再训练正向模型的流程。",
+          "revise": "让右侧跨区弯箭头避开伪样本的虚线框，并增大样本角标和步骤号，保留去重前后的单元值、翻译方向与真实配对的直连路径。"
+        }
+      }
+    },
+    {
+      "id": "6fdd0f51814e",
+      "title": "AltCLIP: Altering the Language Encoder in CLIP for Extended Language Capabilities",
+      "authors": "Zhongzhi Chen, Guang Liu, Bo-Wen Zhang, Qinghong Yang, Ledell Wu",
+      "rank": "Findings",
+      "sha256": "d89809b6173e626dac9b24b9e594c852d673820cb1287d08193471b02f678064",
+      "sourcePdfSha256": "29ac475e68f94970e91426c3686519251febb163ab7ab28d9d32bfc4caa482d9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/6fdd0f51814e.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.552/",
+      "conference": "https://aclanthology.org/2023.findings-acl.552/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.552.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 双轨对齐的教师学习与图文对比学习",
+      "content": {
+        "zh-CN": {
+          "heading": "双轨对齐的教师学习与图文对比学习",
+          "analysis": "两段虚框均采用上方冻结编码器和下方学生网络的布局。淡青色标记固定参数，淡黄与淡紫边框区分两类训练对，阶段更替时可直接对照损失入口。",
+          "draw": "横向并列两个阶段，每段左侧交错摆放配对样本，上下两路分别经过对应编码器和特征头，在最右端用椭圆收拢损失。把颜色图例集中到顶边。",
+          "revise": "为竖排语言名和投影头增加横向空间，分开样本虚框与阶段边框。保持两阶段冻结区域的不同覆盖范围，以及均方误差和对比损失各自的输入。"
+        }
+      }
+    },
+    {
+      "id": "1488f5c769b7",
+      "title": "Denoising Enhanced Distantly Supervised Ultrafine Entity Typing",
+      "authors": "Yue Zhang, Hongliang Fei, Ping Li",
+      "rank": "Findings",
+      "sha256": "f37db4d11c5a4f14571ca5d085ac4b7ccfde1a251c37f3b8b30706c868658148",
+      "sourcePdfSha256": "775955ea72e3d7a1cf3bc8a431613fb694066502a9f0edd0a2a24d2b69d67545",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/1488f5c769b7.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.626/",
+      "conference": "https://aclanthology.org/2023.findings-acl.626/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.626.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 类型集合的双路扰动与去噪",
+      "content": {
+        "zh-CN": {
+          "heading": "类型集合的双路扰动与去噪",
+          "analysis": "浅黄色标签清单在左栏分成随机丢弃和随机替换两路，中间灰色圆框把蓝色编码器与输入输出隔开。右栏沿用清单样式，便于逐项核对恢复结果。",
+          "draw": "将原始类型集竖排在左侧，从同一列表引出两种扰动并在对应箭头旁标注操作。中间把上下文、提及和类型集合送入编码器，最右列展示去噪后的类型。",
+          "revise": "增大扰动集角标并拉开两条说明文字与箭头的距离。各清单保持原标签、顺序和大小写，完整呈现两类扰动示例及去噪结果中的增删差异。"
+        }
+      }
+    },
+    {
+      "id": "548717e9c8f9",
+      "title": "Hybrid and Collaborative Passage Reranking",
+      "authors": "Zongmeng Zhang, Wengang Zhou, Jiaxin Shi, Houqiang Li",
+      "rank": "Findings",
+      "sha256": "cd4200da72876dc16e0880c47f888e04d0c606bc8cbadee30652e3c47deea48a",
+      "sourcePdfSha256": "513b3ac99d9e576c83c5322738aa790daccedfde043ee78955680e9a19249bd5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/548717e9c8f9.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.880/",
+      "conference": "https://aclanthology.org/2023.findings-acl.880/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.880.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 双层相似度矩阵到段落重排序",
+      "content": {
+        "zh-CN": {
+          "heading": "双层相似度矩阵到段落重排序",
+          "analysis": "蓝绿与土黄色方格错位叠放，显示稀疏和稠密相似度。橙色查询行与蓝灰段落行贯穿投影、交互和聚合，终端细线说明每个分数使用的向量。",
+          "draw": "以查询和段落为行、锚点为列画两层相似度矩阵。投影后保持行序，用两色短条表示序列，再以纵向和横向高亮标示交互与聚合，最后逐对连接得分。",
+          "revise": "扩大最右端各分数节点间距，避免橙色长线遮住蓝色短线箭头。保留五个锚点、查询与段落的行列关系、两层矩阵图例和向量到分数的配对。"
+        }
+      }
+    },
+    {
+      "id": "7377f16a9f7b",
+      "title": "Prompt Optimization via Adversarial In-Context Learning",
+      "authors": "Xuan Long Do, Yiran Zhao, Hannah Brown, Yuxi Xie, James Xu Zhao, Nancy F. Chen, Kenji Kawaguchi, Michael Shieh, Junxian He",
+      "rank": "Paper",
+      "sha256": "39a4a604a3c527cc41002a19a80669df539daa1db036b53cc13ebe7971187ba2",
+      "sourcePdfSha256": "18dc584acd986665e8b00e15fcb6b7f21165396f912c3d5455aafbefb81a83b0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/7377f16a9f7b.png",
+      "paper": "https://aclanthology.org/2024.acl-long.395/",
+      "conference": "https://aclanthology.org/2024.acl-long.395/",
+      "pdf": "https://aclanthology.org/2024.acl-long.395.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 三阶段对抗提示更新回路",
+      "content": {
+        "zh-CN": {
+          "heading": "三阶段对抗提示更新回路",
+          "analysis": "蓝、橙、紫三块浅底依次容纳生成、判别和修改步骤，真实样本从下方接入判别器。紫色折返线沿画布底部跨过两段，清楚交代更新送到哪两处。",
+          "draw": "横向排出三块深色标题栏和浅色操作区。让生成样本沿主轴进入判别器，真实样本从斜下方汇入，末端将损失传给修改器，再沿底边分两支回到两个提示。",
+          "revise": "扩大橙色标题栏，避免单词在行末被拆开，给真实样本的斜接线留出空隙。保留损失旁两种相反的优化方向和紫色回路的两个独立落点。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 56,
+  "pages": 66,
+  "next": "data/agent/architecture/57.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "664cc9041548",
+      "title": "SpikeMoE: Brain-Inspired Competitive Routing for Flexible Spiking Mixture-of-Experts",
+      "authors": "Xiaoli Liu, Yujie Liang, Jialin Li, Chenxiao Dou, Malu Zhang",
+      "rank": "Paper",
+      "sha256": "4b2595476f166057445cefb5faee59156a37d9c865a2eb3d0766b39e94b1a7b5",
+      "sourcePdfSha256": "9d27ac2d3c11cfc38f46d4c63107f04c239b60995589764a663ce5aba1c5c4ca",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=HM2yW3MmCx",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/664cc9041548.png",
+      "paper": "https://openreview.net/forum?id=HM2yW3MmCx",
+      "conference": "https://openreview.net/forum?id=HM2yW3MmCx",
+      "pdf": "https://openreview.net/pdf?id=HM2yW3MmCx#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 脉冲专家路由与神经元内部机制对读",
+      "content": {
+        "zh-CN": {
+          "heading": "脉冲专家路由与神经元内部机制对读",
+          "analysis": "左侧浅蓝主干接收多色模态输入，虚线放大框分别展开脉冲计算、路由和缺失模态。右侧用两行同色波形比较普通神经元与专家神经元。",
+          "draw": "在主干上下布置分类头和各模态编码器，用引线把注意力与专家层接到各自细节框。右栏逐列对齐突触输入、电位波形和阶跃响应并在底部列符号表。",
+          "revise": "扩大路由器至各专家的扇出区域，给右栏不应期波形和侧抑制标记增加垂直间距。保留缺失模态支路、竞争路由分支及两类神经元的响应差异。"
+        }
+      }
+    },
+    {
+      "id": "f15ec39ab0a2",
+      "title": "Channel-Dependent State Space Model for Multivariate Time Series Forecasting",
+      "authors": "Yu-Cheng Wu, Fan-Keng Sun, Li-Chun Lu, Duane S. Boning",
+      "rank": "Paper",
+      "sha256": "8f10430aa68d4150d8d22db9a55640428a315813d3e6c177f685da5180138704",
+      "sourcePdfSha256": "eafb5739a065a585c6b129dee75c7401bbe7339e836a353c894da2f8237e3c93",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=UCys6Fc21w",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/f15ec39ab0a2.png",
+      "paper": "https://openreview.net/forum?id=UCys6Fc21w",
+      "conference": "https://openreview.net/forum?id=UCys6Fc21w",
+      "pdf": "https://openreview.net/pdf?id=UCys6Fc21w#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 时序递推和跨变量校正的双层展开",
+      "content": {
+        "zh-CN": {
+          "heading": "时序递推和跨变量校正的双层展开",
+          "analysis": "顶部灰白渐变模块横接输入和预测，下方三框分别展开时间递推、增益推导与状态校正。青、黄、橙持续标识三条变量，便于追踪先验和观测的组合。",
+          "draw": "先铺设从输入曲线到输出曲线的横向主干，再用引线展开核心模块。灰底展示单变量递推，白底并列协方差、增益和校正式，沿用同色方格表示同一变量。",
+          "revise": "增加右端校正式与后验列之间的距离，放大增益列两侧的括号。维持先验项和观测项的权重关系、变量色序及时间建模与跨变量建模的底色区分。"
+        }
+      }
+    },
+    {
+      "id": "95df82c9a17e",
+      "title": "LinQuant: Functional Invariances for Low-Precision Linear Recurrences",
+      "authors": "Neehal Tumma, Philipp Nazari, Rohan Cherukuri, Daniela Rus, T. Konstantin Rusch",
+      "rank": "Paper",
+      "sha256": "dd318a337eeef0ca5aa2315a96fd06803d33d846b5c91bcee32df43994a8e27c",
+      "sourcePdfSha256": "443c3f9df338d54c25a24dc807ab75054674e8b750ed040c671819167603b837",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.39418v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/95df82c9a17e.png",
+      "paper": "https://arxiv.org/abs/2610.39418v2",
+      "conference": "https://openreview.net/forum?id=6egpMpGwZE",
+      "pdf": "https://arxiv.org/pdf/2610.39418v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 循环网络量化位置的三级展开",
+      "content": {
+        "zh-CN": {
+          "heading": "循环网络量化位置的三级展开",
+          "analysis": "顶端窄条交代嵌入至输出的整体流向，浅紫与浅灰下框逐级展开循环层和线性递推。绿色旋转、黄色权重与细点纹量化标识共用底部图例，便于定位每项变换。",
+          "draw": "先画带残差旁路的一层网络总览，再把该层拆到左下，分行列出投影和卷积。右下单独展开线性递推，将键侧、值侧、局部分数与状态传递连回块内输出。",
+          "revise": "加深顶部至循环层的浅色虚线引导，错开右图键侧和值侧上方的量化标记。保留旋转矩阵转置、缩放逆项、各吸收系数和所有激活量化节点的位置。"
+        }
+      }
+    },
+    {
+      "id": "442bd6d9cb00",
+      "title": "Library of Layers (LoL): Adaptively Ordering Transformer Layers at Runtime",
+      "authors": "Abdellah Rahmani, Sean McLeish, Ang Li, Sanae Lotfi, Pascal Frossard, Micah Goldblum",
+      "rank": "Paper",
+      "sha256": "f9f3a7d0bb5c071c90fb83a58b5b3a1475b6dfcb4de50b93b065acddd08e7b3a",
+      "sourcePdfSha256": "4987f9b481bdebfaff7846cdd547babb3a2b76a3a03031728fdc1fd2542d7674",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=O4y4PcNmYD",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/442bd6d9cb00.png",
+      "paper": "https://openreview.net/forum?id=O4y4PcNmYD",
+      "conference": "https://openreview.net/forum?id=O4y4PcNmYD",
+      "pdf": "https://openreview.net/pdf?id=O4y4PcNmYD#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 共享专家层库与滑动分窗路由",
+      "content": {
+        "zh-CN": {
+          "heading": "共享专家层库与滑动分窗路由",
+          "analysis": "上方彩色专家图例与中间三层窗口同色对应，两侧浅灰模块固定输入和输出。下排把路由概率及三张逐层位移的注意力矩阵拆开，使选择和分窗可分别核对。",
+          "draw": "横排词元、前置层、三层路由区与末置层，用不同高度的色块表示窗口覆盖范围。下方放一路选择概率柱图与三幅注意力格阵，用同色行追踪一个词元。",
+          "revise": "加深上半部细灰路由连线，扩大下方矩阵的行列编号。保持窗口大小、移位步长、被追踪的第五个词元与路由概率和首选专家之间的对应。"
+        }
+      }
+    },
+    {
+      "id": "55fe38639846",
+      "title": "ElasticMem: Latent Memory as a Learnable Resource for LLM Agents",
+      "authors": "Tao Feng, Chongrui Ye, Fangxu Yu, Tianyang Luo, Jingjun Xu, Xueqiang Xu, Haozhen Zhang, Weizhi Zhang, Zijie Lei, Jiaxuan You",
+      "rank": "Paper",
+      "sha256": "bbacfcc6b3b68092c59e96285e39146fa53a851299838983f4cb4b461cf1a005",
+      "sourcePdfSha256": "b885a4260d67f190e20db6b488bc6caa8ff2c89fba906d82a68eed0a3f84f091",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.30690v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/55fe38639846.png",
+      "paper": "https://arxiv.org/abs/2605.30690v2",
+      "conference": "https://openreview.net/forum?id=YFF6GA74hD",
+      "pdf": "https://arxiv.org/pdf/2605.30690v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 只读记忆库与弹性预算分配",
+      "content": {
+        "zh-CN": {
+          "heading": "只读记忆库与弹性预算分配",
+          "analysis": "左栏用雪花和浅绿表格标记冻结记忆库，右栏三个虚框展开检索、配额与注入，底部训练回路把可更新的三类模块并排列出。",
+          "draw": "在左侧为每个记忆块绘制键向量和内容缓存。右侧将查询状态分发至三栏，用不同数量的蓝色方格表示分配结果，在下沿汇入最终输入及策略更新区。",
+          "revise": "把只读连线的浅绿色加深，扩大中间预算求和式下方的间隙。保留分块预算上界与总量约束、只读库的冻结状态以及底栏三条更新箭头。"
+        }
+      }
+    },
+    {
+      "id": "0b67f5981b54",
+      "title": "Latent Bridge: Asking for Help Without Words",
+      "authors": "Qichao Wang, Tingyu Qu, Pengcheng Wu, Yiran Zhong, Feida Zhu, Zhiqi Shen, Peilin Zhao, Steven Hoi",
+      "rank": "Paper",
+      "sha256": "74b4e46c3ac39f4af39def8ce052477eef5627b15573002ad6afbf92c74b62c0",
+      "sourcePdfSha256": "2c3f29ca3403b2a21235c0d66f98475f79b3a6dc755d30da47a06a9f13952cca",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=2LN3rZeePs",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/0b67f5981b54.png",
+      "paper": "https://openreview.net/forum?id=2LN3rZeePs",
+      "conference": "https://openreview.net/forum?id=2LN3rZeePs",
+      "pdf": "https://openreview.net/pdf?id=2LN3rZeePs#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 发送端潜表示桥与分段解码时间线",
+      "content": {
+        "zh-CN": {
+          "heading": "发送端潜表示桥与分段解码时间线",
+          "analysis": "上半部以黄色缓存块和蓝色弯箭头呈现普通解码，绿色底框突出接收端，虚线显示共享潜信息的入口。下半部三行按阶段对齐，直观表现桥接状态如何累积。",
+          "draw": "左上画基准预填充与逐词解码，右上将查询分给发送端和接收端，通过独立桥模块把共享信息引入接收缓存。下方按发送、桥接、接收三行展开多轮生成。",
+          "revise": "拉开接收侧绿色虚线和蓝色回弯箭头，增大底部橙色旧状态框的虚线间隔。保留发送端冻结符号、共享缓存注入点以及部分答案回传后各段词元的下标范围。"
+        }
+      }
+    },
+    {
+      "id": "47ca7b9c86dc",
+      "title": "Graph Domain Adaptation Does Not End with Representation Learning",
+      "authors": "Ziqian Liu, Yongxue Xu, Enze Zhang, Jiaqi Zhang, Hao Wang, Maolin Wang",
+      "rank": "Paper",
+      "sha256": "ad0ce80437fe2a3f0850bd069bc417cb6af0f4b3ea601ad1ae58aaffb3936ad8",
+      "sourcePdfSha256": "fae7f17c02f4bea724c009d55fac0b3c42f2946af1df627ea8876d7facf6faec",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.25692v3",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/47ca7b9c86dc.png",
+      "paper": "https://arxiv.org/abs/2609.25692v3",
+      "conference": "https://openreview.net/forum?id=LF5hSIxRo1",
+      "pdf": "https://arxiv.org/pdf/2609.25692v3#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 双专家独立训练与训练后概率融合",
+      "content": {
+        "zh-CN": {
+          "heading": "双专家独立训练与训练后概率融合",
+          "analysis": "左边用蓝黄两组小图区分有标注源域和无标注目标域。上排保留图边，下排只传特征，两组柱形概率最后在狭长右栏汇合，锁形标志点明融合时机。",
+          "draw": "从两域数据框分别引出图结构与特征路径。上路画图编码器和分类器，下路仅画全连接网络，以成组柱形标出分布，末端在冻结标志后连接加权求和节点。",
+          "revise": "加大右侧融合公式和下方排除条件的间距，避开锁形图标与虚线边界。保持两专家参数独立、下路仅用源域监督及所有目标节点共享系数的设定。"
+        }
+      }
+    },
+    {
+      "id": "9717a7901fb9",
+      "title": "Learning Dynamic Belief Graphs for Theory-of-mind Reasoning",
+      "authors": "Ruxiao Chen, Xilei Zhao, Thomas J. Cova, Frank A. Drews, Susu Xu",
+      "rank": "Paper",
+      "sha256": "1f83cc880b64cce6cccf977b3b04fbfca4ed0edbd485383afcb6a07223662ef2",
+      "sourcePdfSha256": "a3541d9f5594cf868b88443affaa030c9e7a4a22b0ecede19ccb0440bc3e044f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=zqhxh3gtwM",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/9717a7901fb9.png",
+      "paper": "https://openreview.net/forum?id=zqhxh3gtwM",
+      "conference": "https://openreview.net/forum?id=zqhxh3gtwM",
+      "pdf": "https://openreview.net/pdf?id=zqhxh3gtwM#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 动态信念图的跨时刻演化与训练约束",
+      "content": {
+        "zh-CN": {
+          "heading": "动态信念图的跨时刻演化与训练约束",
+          "analysis": "蓝底观测和动作夹住灰色隐变量，三行小图呈现信念随时刻变化。右栏以绿色强调向量投影与上下两图之间的约束，黑线另表信息传递。",
+          "draw": "从场景序列画出连续三个时刻的状态、观测、信念图和动作，跨行连接后继状态。右栏将单点和成对能量放在上方，将观测与动作共同输入的估计放在下方。",
+          "revise": "放大图节点下标并加宽两类蓝色边的图例，避免跨时刻斜线贴近虚框。保持实线表示相互削弱、虚线表示相互增强，以及下方信念图指向上方的约束。"
+        }
+      }
+    }
+  ]
+}

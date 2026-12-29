@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 27,
+  "pages": 66,
+  "next": "data/agent/architecture/28.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "33851efad007",
+      "title": "Multimodal Fusion and Coherence Modeling for Video Topic Segmentation",
+      "authors": "Hai Yu, Chong Deng, Qinglin Zhang, Jiaqing Liu, Qian Chen, Wen Wang",
+      "rank": "Findings",
+      "sha256": "f1d8578b292f58058927a8a052cad6afb41e3f06ae7317cfab6fcb1523d4dd2e",
+      "sourcePdfSha256": "daf5779f91a03bc64317ffa050b500ce5fd504f138add6cb2eb7ae123ff871d3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/33851efad007.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.904/",
+      "conference": "https://aclanthology.org/2025.findings-acl.904/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.904.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 多模态融合层的四种展开",
+      "content": {
+        "zh-CN": {
+          "heading": "多模态融合层的四种展开",
+          "analysis": "左半浅蓝主干从双编码器通往三项损失，右半以橙紫标记两种模态。四宫格横向比较合并和交叉注意力，纵向对照引入专家层前后的结构变化。",
+          "draw": "自下而上绘制视觉和文字分支，在投影之后接入共享融合层。用放大箭头引出两列两行的备选结构，统一每格的输入和输出位置，在下排清楚画出路由、专家与聚合关系。",
+          "revise": "增大交叉注意力模块之间的间距，让橙紫色查询、键和值的下标避开连线。保留冻结与可训练标记、三项损失对应的分支和蓝色虚线指示的主题边界。"
+        }
+      }
+    },
+    {
+      "id": "537a6e5ce559",
+      "title": "ImmersiveTTS: Environment-Aware Text-to-Speech with Multimodal Diffusion Transformer and Domain-Specific Representation Alignment",
+      "authors": "Jun-Hak Yun, Seung-Bin Kim, Seong-Whan Lee",
+      "rank": "Paper",
+      "sha256": "6ecf169778aec17643b269fae8c6ab352c04d6f33dd53afe0af0a3a071e36828",
+      "sourcePdfSha256": "46aced4dae61c843320a6463b1f46a52a87e637ba202f0cafb920f76431ed714",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2026,
+      "image": "gallery/2026/ACL/537a6e5ce559.png",
+      "paper": "https://aclanthology.org/2026.acl-long.1774/",
+      "conference": "https://aclanthology.org/2026.acl-long.1774/",
+      "pdf": "https://aclanthology.org/2026.acl-long.1774.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 环境语音合成的双流与单流解码",
+      "content": {
+        "zh-CN": {
+          "heading": "环境语音合成的双流与单流解码",
+          "analysis": "左侧宽桃色解码器汇集蓝色环境、绿色内容及浅黄音频通路，右侧用黄绿和粉色堆栈展开内部层次，雪花和火焰分别标记参数状态。",
+          "draw": "从底部并列放置音频与文本输入，以对应编码器接入扩散解码器，在上方绘出声音输出。右半幅展开先双流后单流的模块，侧接两处表征对齐分支。",
+          "revise": "拉开右侧时间嵌入、条件输入与双流层的间距，将底部绕行的目标音频虚线与放大区域边界错开，保持训练专用路径、冻结标记和各对齐层来源不变。"
+        }
+      }
+    },
+    {
+      "id": "5466967e1e1b",
+      "title": "Bridging Distance and Spectral Positional Encodings via Anchor-Based Diffusion Geometry Approximation",
+      "authors": "Yan Zimo, Zheng Xie, Runfan Duan, Chang Liu, Wumei Du",
+      "rank": "Paper",
+      "sha256": "677848ff347150eb4a001133ada1852672dde094bad2a6dec4c06f17f3f576f1",
+      "sourcePdfSha256": "798a37769b799d357217e4c9f590548f4505cad8672ef6cb9e1742ec676239b2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2026,
+      "image": "gallery/2026/ACL/5466967e1e1b.png",
+      "paper": "https://aclanthology.org/2026.acl-long.596/",
+      "conference": "https://aclanthology.org/2026.acl-long.596/",
+      "pdf": "https://aclanthology.org/2026.acl-long.596.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 双路位置编码与成对解码",
+      "content": {
+        "zh-CN": {
+          "heading": "双路位置编码与成对解码",
+          "analysis": "蓝、紫、绿三块圆角框对应位置编码、药物表征和成对解码。红蓝连线区分节点和边，底部单独拆开消息传递模块，便于从总流程追到单层细节。",
+          "draw": "把两种位置编码方案上下放入左栏，用矩阵色块表现变换，仅在节点特征处画拼接。中栏并排展示两组多尺度输出，右栏用交叉连线连接两种运算和各自的预测头。",
+          "revise": "将左栏绕行的蓝色边特征线移到框外留白，放大解码器中的运算符和对应图例。保留两种编码的选择关系、跨尺度协同注意力、交互得分与不确定性两条输出。"
+        }
+      }
+    },
+    {
+      "id": "16536da87c12",
+      "title": "A Unified Feature Mixture Framework for Joint Speech and Singing Deepfake Detection",
+      "authors": "Aastha Sharma, Guangjing Wang",
+      "rank": "Findings",
+      "sha256": "9d4012aeec4866ef899bb583ca09a902a567f45220e8aa3b927ff1a727a3d70d",
+      "sourcePdfSha256": "1b49ab146a1280d5532cb19ea42c310cbf34fa7535b3b00d0b5b3952893db42d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2026,
+      "image": "gallery/2026/ACL/16536da87c12.png",
+      "paper": "https://aclanthology.org/2026.findings-acl.1245/",
+      "conference": "https://aclanthology.org/2026.findings-acl.1245/",
+      "pdf": "https://aclanthology.org/2026.findings-acl.1245.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 三路音频专家与软门控融合",
+      "content": {
+        "zh-CN": {
+          "heading": "三路音频专家与软门控融合",
+          "analysis": "蓝、绿、紫三行把不同特征提取器与各自的嵌入堆叠对应起来。中间黄色门控框收拢三路连线，灰底融合区再以橙色标出合成表征，便于追踪每路的去向。",
+          "draw": "从左端波形框分出三路箭头，各行依次放置特征提取器和同色叠片。把软门控模块放在三条支路的交汇点，在右侧融合框内重复三行色序，汇入单个特征块再连接分类器。",
+          "revise": "给融合区的嵌入符号增加留白，把最右侧分类器公式放大并与融合块中线对齐。保留输入采样率、各专家的不同输入、冻结标识、门控权重符号及最终概率表达式。"
+        }
+      }
+    },
+    {
+      "id": "d07c5b8797e5",
+      "title": "Unsupervised Deep Probabilistic Approach for Partial Point Cloud Registration",
+      "authors": "Guofeng Mei, Hao Tang, Xiaoshui Huang, Weijie Wang, Juan Liu, Jian Zhang, Luc Van Gool, Qiang Wu",
+      "rank": "Paper",
+      "sha256": "dca56828778277aabbdb2786fe9136a4e877ce893df41592bd40ae499d485536",
+      "sourcePdfSha256": "0477204787792db2877fbfd3031b815bbf1ac4a86eee1afbe4682f15fd88e45c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2303.13290v1",
+      "venue": "CVPR",
+      "year": 2023,
+      "image": "gallery/2023/CVPR/d07c5b8797e5.png",
+      "paper": "https://arxiv.org/abs/2303.13290v1",
+      "conference": "https://openaccess.thecvf.com/content/CVPR2023/html/Mei_Unsupervised_Deep_Probabilistic_Approach_for_Partial_Point_Cloud_Registration_CVPR_2023_paper.html",
+      "pdf": "https://arxiv.org/pdf/2303.13290v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 上下对称的点云配准与两级匹配",
+      "content": {
+        "zh-CN": {
+          "heading": "上下对称的点云配准与两级匹配",
+          "analysis": "左侧蓝黄点云进入交替排列的注意力层，中部上下两路用青色概率矩阵和金色参数块对齐，右侧两根竖栏把读者视线引向先聚类后逐点的匹配顺序。",
+          "draw": "从左下方放入源、目标点云，画出各自的编码器与三层注意力交互。将解码后的两路特征上下镜像排列，分别展开聚类头和两组混合模型，让分组结果沿外侧送往右端匹配区。",
+          "revise": "将跨越全图的两条分组连线移入上下留白，给中央相交线补足间距，区分交叉与实际连接。保持源和目标上标、四套混合模型参数以及两级匹配间的方向。"
+        }
+      }
+    },
+    {
+      "id": "bbefeee5262d",
+      "title": "HypLiLoc: Towards Effective LiDAR Pose Regression with Hyperbolic Fusion",
+      "authors": "Sijie Wang, Qiyu Kang, Rui She, Wei Wang, Kai Zhao, Yang Song, Wee Peng Tay",
+      "rank": "Paper",
+      "sha256": "39ec114f536ceaae64ff498ff7ac726c7fcf1c7a32b61616d4ba1cb7c6b081a9",
+      "sourcePdfSha256": "832614943b005098f803f8837ec475b3ff8bedd38758214af9525ce77263ee3b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2304.00932v2",
+      "venue": "CVPR",
+      "year": 2023,
+      "image": "gallery/2023/CVPR/bbefeee5262d.png",
+      "paper": "https://arxiv.org/abs/2304.00932v2",
+      "conference": "https://openaccess.thecvf.com/content/CVPR2023/html/Wang_HypLiLoc_Towards_Effective_LiDAR_Pose_Regression_With_Hyperbolic_Fusion_CVPR_2023_paper.html",
+      "pdf": "https://arxiv.org/pdf/2304.00932v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 上层定位主线与下层融合模块展开",
+      "content": {
+        "zh-CN": {
+          "heading": "上层定位主线与下层融合模块展开",
+          "analysis": "上层用绿色和蓝色特征块区分三维与投影分支，橙色标出融合结果。下层将同一图结构拆成空间交互和模态交互两段，能顺着重复的节点配色找到细节与总图的对应关系。",
+          "draw": "以横线分隔总览和细节。上排让点云与球面投影分别经过骨干网络，在图节点处合并，经过重复融合块后接池化与位姿输出。下排先画两种空间的并行交互及逐节点加权和，再拆成图与卷积分支并合回。",
+          "revise": "把右端训练专用的虚线与实线预测路径拉开，放大下层双曲和欧氏嵌入公式。保留融合块的重复次数、两种空间对应的节点关系、解耦后各支路的运算及损失连接。"
+        }
+      }
+    },
+    {
+      "id": "ae38e97ff9b5",
+      "title": "MeshGen: Generating PBR Textured Mesh with Render-Enhanced Auto-Encoder and Generative Data Augmentation",
+      "authors": "Zilong Chen, Yikai Wang, Wenqiang Sun, Feng Wang, Yiwen Chen, Huaping Liu",
+      "rank": "Paper",
+      "sha256": "a334a0dd94d7abd301b779c02419dfb8e089003645573c5cba611e8eac129b4d",
+      "sourcePdfSha256": "40ea3796dafa97a8e584eadccc7f7c52ef878a53239979bcec5a347a40287a75",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.04656v1",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/ae38e97ff9b5.png",
+      "paper": "https://arxiv.org/abs/2505.04656v1",
+      "conference": "https://openaccess.thecvf.com/content/CVPR2025/html/Chen_MeshGen_Generating_PBR_Textured_Mesh_with_Render-Enhanced_Auto-Encoder_and_Generative_CVPR_2025_paper.html",
+      "pdf": "https://arxiv.org/pdf/2505.04656v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 用同一电视机模型串联几何与材质生成",
+      "content": {
+        "zh-CN": {
+          "heading": "用同一电视机模型串联几何与材质生成",
+          "analysis": "上排黑色竖线隔开自编码器和形状扩散网络，下排黄色模块贯穿整幅。电视机造型从点云、几何视图过渡到材质分量和重照明结果，便于在不同阶段辨认同一个对象。",
+          "draw": "上左绘制点云编码、三平面解码和输出与真值间的两项损失，上右将增强视图的条件连线分送至扩散网络各层。下方排开参考注意力、多视图扩散、材质分解、加权反投影及纹理补全，用同一造型展示各阶段输出。",
+          "revise": "拉开下排材质分量与纹理贴图的距离，给上排多条条件注入线留出等宽间隔。保留冻结标记、潜变量加噪位置、两条损失连接，以及参考注意力沿底部接入多视图扩散的箭头。"
+        }
+      }
+    },
+    {
+      "id": "7622feeb2268",
+      "title": "One Model, Many Budgets: Elastic Latent Interfaces for Diffusion Transformers",
+      "authors": "Moayed Haji-Ali, Willi Menapace, Ivan Skorokhodov, Dogyun Park, Anil Kag, Michael Vasilkovsky, Sergey Tulyakov, Vicente Ordonez, Aliaksandr Siarohin",
+      "rank": "Paper",
+      "sha256": "2b6276161ae6d7415aee8c7e029d5352b95fe36ec4e7fd41bb951ba3cd4fe4ee",
+      "sourcePdfSha256": "299b8dd01669902efe380bb685194eb5726023c256fbee6633643dd75c1c3230",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.12245v1",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/7622feeb2268.png",
+      "paper": "https://arxiv.org/abs/2603.12245v1",
+      "conference": "https://openaccess.thecvf.com/content/CVPR2026/html/Haji-Ali_One_Model_Many_Budgets_Elastic_Latent_Interfaces_for_Diffusion_Transformers_CVPR_2026_paper.html",
+      "pdf": "https://arxiv.org/pdf/2603.12245v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 空间域与潜在域的跨层读写",
+      "content": {
+        "zh-CN": {
+          "heading": "空间域与潜在域的跨层读写",
+          "analysis": "淡紫与浅橙底色沿横向虚线分隔空间域和潜在域。两座跨域的读写模块夹住下方核心块，上方直连箭头清楚呈现空间标记绕过核心块的路径。",
+          "draw": "把带噪输入、前端块、分块网格和输出端排在上层，下层从编号标记展开成多色分组并接入潜在核心。用跨越分界的竖框分别画出读写注意力，在两侧输入端逐一注明查询和键值的来源。",
+          "revise": "将分组复制与尾部丢弃的文字移出分叉线，给浅灰箭头增加对比度。保留示例中四个编号到四组双标记的映射、读写时查询与键值角色互换以及上方空间域直连。"
+        }
+      }
+    }
+  ]
+}

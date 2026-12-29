@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 65,
+  "pages": 66,
+  "next": "data/agent/architecture/66.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "7dfcb5149b95",
+      "title": "Continuous Memory Machines",
+      "authors": "Ciaran Regan, Kai Arulkumaran, Luke Darlow, Stefania Druga, Sebastian Risi, Llion Jones",
+      "rank": "Paper",
+      "sha256": "8ee41b93d432a0d0dd8db674946c53b668751b70ad30efadb631bcfdb25bd0ee",
+      "sourcePdfSha256": "f9a3c24cdf6bdacbb508729667d49a7d0e03a6f55a7f37f911737da68c4609d7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.07907v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/7dfcb5149b95.png",
+      "paper": "https://arxiv.org/abs/2610.07907v1",
+      "conference": "https://openreview.net/forum?id=cKscm6ONRj",
+      "pdf": "https://arxiv.org/pdf/2610.07907v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 连续记忆机的长短期状态并行更新",
+      "content": {
+        "zh-CN": {
+          "heading": "连续记忆机的长短期状态并行更新",
+          "analysis": "白底黑线以浅绿短期矩阵和粉色长期矩阵构成上下两轨，蓝块专指学习模块，灰格标出激活。贯穿画幅的状态线把本步计算与下一时刻的传递区分开。",
+          "draw": "把输入编码和突触模型放在左侧，上排画带滑动窗口标记的绿色矩阵，下排画粉色矩阵。中央用更新模块连接上下并列的前后状态，右侧接神经元模块、同步及线性输出。",
+          "revise": "将短期矩阵顶部宽度标记与跨步长线分开，增大更新模块附近的波浪号和上标。短期旁路与更新后送入神经元的路径各自保留，勿将长期输出误连到同步块。"
+        }
+      }
+    },
+    {
+      "id": "3a03058f0190",
+      "title": "Look Where You Can: Active View Selection for CAD Reconstruction under Occlusion",
+      "authors": "Kartik Bali, Mahish Guru, Yiderigun Borjigin, Alexandra Starostina, Christian J. Cyron, Roland Aydin",
+      "rank": "Paper",
+      "sha256": "b5ff463aaff62d66266e1a1161f8ba95ae86d43ed54ee97f470a7e2e0d52fbea",
+      "sourcePdfSha256": "7dbeeac538ee69e454a053e9c5a078f4e406dace874149cc71982b617cfc6bf5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.11954v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/3a03058f0190.png",
+      "paper": "https://arxiv.org/abs/2610.11954v1",
+      "conference": "https://openreview.net/forum?id=LTyaQWoodH",
+      "pdf": "https://arxiv.org/pdf/2610.11954v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 多视角重建的推理与双目标训练",
+      "content": {
+        "zh-CN": {
+          "heading": "多视角重建的推理与双目标训练",
+          "analysis": "粗虚线将顶部单路推理与下方分组采样分开，左侧视图矩阵同时供给两条路径。训练区以绿橙红外框配合重叠度数值对齐网格结果，底部反向箭头明确选择器的更新来源。",
+          "draw": "左置候选渲染矩阵，在上排画择优视图、视觉语言模型、预测代码与渲染网格。下排将抽样的多组视图接入同一模型，逐组对齐代码、网格和指标，另画监督微调与选择器奖励两条回路。",
+          "revise": "拉开分割线与监督损失公式的间隔，给三组重叠度数值统一小数点位置。维持三组网格与原分数的一一对应、最高奖励组用于监督训练的规则以及优势项回到选择器的方向。"
+        }
+      }
+    },
+    {
+      "id": "7ec7c7c487ba",
+      "title": "Edit Who Speaks, Control How They Speak: Global Timbre Editing and Local Instruction Control for TTS",
+      "authors": "Junchuan Zhao, Chenglin Xu, Wei Zeng, Haoyang Li, Yiwen Guo, Ye Wang",
+      "rank": "Paper",
+      "sha256": "2ae90a0139186428978d5ad55994761b977b528a53a84b642cd62c4a6151873b",
+      "sourcePdfSha256": "e4222fb3bfe21272ba528ff6eb9906aaa32987a7562395b8043423bf07577cfd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=KRjNhysqyz",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/7ec7c7c487ba.png",
+      "paper": "https://openreview.net/forum?id=KRjNhysqyz",
+      "conference": "https://openreview.net/forum?id=KRjNhysqyz",
+      "pdf": "https://openreview.net/pdf?id=KRjNhysqyz#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 全局音色参照与分段表达时间轴",
+      "content": {
+        "zh-CN": {
+          "heading": "全局音色参照与分段表达时间轴",
+          "analysis": "紫色全局编辑区将参考语音与指令合并成橙色参照，右栏按紫、橙、绿三段对齐文本、局部指令和生成过程。底部连续波形沿用同样的分段色，显示音色共享和表达变化的共存。",
+          "draw": "把一次性音色编辑放在窄左栏，将编辑后参照引到右栏的共享输入。按时间在右侧划分三段文字与表达要求，在切换处插入缓存重建示意，底栏以连续波形逐段对齐上述色带。",
+          "revise": "将缓存刷新小图放大，并把两个指令边界与下方波形换色位置对齐。保留全局编辑器可训练、生成主干冻结、各段共用同一参照及切换时引入声学上下文的关系。"
+        }
+      }
+    },
+    {
+      "id": "a1288e27277b",
+      "title": "Planetary Feature Fields are Scalable Earth Representations",
+      "authors": "Arjun Rao, Sebastian Loeschcke, Anthony Fuller, Isaac Corley, Nico Lang, Evan Shelhamer",
+      "rank": "Paper",
+      "sha256": "dec72970a788e334536100f150cee74eea856095855351dcd7723d3c40ae547c",
+      "sourcePdfSha256": "d62bc59703c854cb7bcf2aa7665de5325398c76bb8e67cce65adec6426031834",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.37784v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/a1288e27277b.png",
+      "paper": "https://arxiv.org/abs/2609.37784v1",
+      "conference": "https://openreview.net/forum?id=tOOsjxJtjh",
+      "pdf": "https://arxiv.org/pdf/2609.37784v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 共享时空特征场与分产品解码",
+      "content": {
+        "zh-CN": {
+          "heading": "共享时空特征场与分产品解码",
+          "analysis": "左端地球网格放大到单个时空坐标，橙框内两种线面分解择一汇入彩色特征列。右侧蓝色小网络分支接向三组地图纹理，直观区分共享部分与单项重建。",
+          "draw": "从地球上的区域标记引出时空坐标，在上下两个橙框中分别画线面组合和多平面分解，以选择关系连接同一特征列。再展开各产品解码器和三组带名称的示意图块。",
+          "revise": "给中央特征列下方的说明腾出独立留白，避免文字压住分叉连线。保留两种分解方法的原文引用、坐标轴配色和备选关系，各重建损失仍指向对应产品组。"
+        }
+      }
+    },
+    {
+      "id": "90b2bfce19c6",
+      "title": "TV-AudioRemover: Joint Text‑Visual Guided Sound Removal with Multi‑Task Hard‑Mixture Curriculum",
+      "authors": "Xinyue Guo, Jianxuan Yang, Daiguo Zhou, Jiagao Hu, Yuxuan Chen, Fei Wang, Jian Luan",
+      "rank": "Paper",
+      "sha256": "681ff063c47a02cc6264faa17a06bc4a0d703ecb6f0177cf9f8c103397cabd35",
+      "sourcePdfSha256": "033167d513494674d2e8722aa4f1292afbc8a0b9a937cf8628dc74280ea327bc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=g66HeCIqjH",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/90b2bfce19c6.png",
+      "paper": "https://openreview.net/forum?id=g66HeCIqjH",
+      "conference": "https://openreview.net/forum?id=g66HeCIqjH",
+      "pdf": "https://openreview.net/pdf?id=g66HeCIqjH#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 4",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 视听同步与指令条件的多分支音频模型",
+      "content": {
+        "zh-CN": {
+          "heading": "视听同步与指令条件的多分支音频模型",
+          "analysis": "桃色同步支路与粉色视频支路共用一个输入，黄色文本特征接入绿色任务嵌入，蓝色音频支路在下方与前两种模态并排进入注意力模块。",
+          "draw": "从顶部排开视频、指令、任务编号和混合音频，用同色投影块跟踪每路特征，单列时间步与同步条件，再从预测流分别接到训练损失和测试解码。",
+          "revise": "拉开左上图例与视频入口的距离，给右侧训练和推断变量留出独立标注区，维持各模块冻结状态、时间步加法节点和三路条件接入位置。"
+        }
+      }
+    },
+    {
+      "id": "7889c6572dc8",
+      "title": "SupraTITO: Transferable Generative Molecular Dynamics for Supramolecular Systems",
+      "authors": "Weilong Chen, Nuno Costa, Julija Zavadlav",
+      "rank": "Paper",
+      "sha256": "ba0ddafce64bcefd4303b2c8e703c77a18fcb03ee4755ace8090d364682bc794",
+      "sourcePdfSha256": "1bc3fccc0eacb7bb671f85fde7d982bcbc1aa5d148de08c5e3b5e734b22ab54a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.01381v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/7889c6572dc8.png",
+      "paper": "https://arxiv.org/abs/2610.01381v1",
+      "conference": "https://openreview.net/forum?id=k8ijbuQ0VT",
+      "pdf": "https://arxiv.org/pdf/2610.01381v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 双网络与分子构型演化侧栏",
+      "content": {
+        "zh-CN": {
+          "heading": "双网络与分子构型演化侧栏",
+          "analysis": "蓝色细线把上方输入、中央两个浅蓝网络和下方成对编码框串联，左侧及右侧的立方体标出前后构型。独立窄栏纵向复用立方体视角，将单步结构和较长轨迹区分开。",
+          "draw": "将单步模型置于左侧大框，两个网络横向对齐，各自正下方放置对应的成对特征示意。把几何约定单列为上方小窗，在右侧用同一视角的三幅立方体快照和时间标记表达阶段变化。",
+          "revise": "提高底部浅蓝小字和连接线的对比度，将中间上下文方格与左右模块留出间距。保留观测与候选两套编码的对应关系、左右构型的时间标记及右栏短程到长程的显示顺序。"
+        }
+      }
+    },
+    {
+      "id": "cfa4c0248be7",
+      "title": "TurboServe: Serving Streaming Video Generation Efficiently and Economically",
+      "authors": "Youhe Jiang, Haoxu Wang, Haotong Bao, Kai Jiang, Jianfei Chen, Jun Zhu, Fangcheng Fu, Jintao Zhang",
+      "rank": "Paper",
+      "sha256": "62397dc074e6b5daae2a4aadfcc0fb8a5f55a5c884bd3d8ff79eb7c0edbca93a",
+      "sourcePdfSha256": "e00e32aad43ab8e030386a466d46c26016c1636169b38cada11cfc4c24b60079",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Re9Lamu9w3",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/cfa4c0248be7.png",
+      "paper": "https://openreview.net/forum?id=Re9Lamu9w3",
+      "conference": "https://openreview.net/forum?id=Re9Lamu9w3",
+      "pdf": "https://openreview.net/pdf?id=Re9Lamu9w3#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 4",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 视频会话的扩缩容与重平衡顺序",
+      "content": {
+        "zh-CN": {
+          "heading": "视频会话的扩缩容与重平衡顺序",
+          "analysis": "左侧三列由请求、彩色控制模块和青色设备框组成闭环，右侧两行对照变化前后。橙色高亮新增会话，灰色标出已结束会话，设备负载可逐格核对。",
+          "draw": "先用水平箭头区分请求、放置、扩缩容和负载回报，底边单列视频片段返回路径。右侧上排画扩容再均衡，下排画均衡再缩容，在每台设备下标注会话总数。",
+          "revise": "拓宽控制器与设备之间的通道，避免延迟和恢复状态标签在词中换行。保留四个新增与三个结束会话的编号、各设备前后负载及两种操作的先后次序。"
+        }
+      }
+    },
+    {
+      "id": "ebbb70269bb7",
+      "title": "OmniXRef: A Unified Framework for Multimodal Multi-Reference Video Editing",
+      "authors": "Xiaoyan Cong, Tianyu Wang, Hyeonho Jeong, Zhifei Zhang, Yuqian Zhou, Yijun Li, Shaoteng Liu, Zhe Lin, Srinath Sridhar, Soo Ye Kim",
+      "rank": "Paper",
+      "sha256": "e598531505201d478cedce3648a3a8d3a1e3ca982acca735e8624af93f1bc91a",
+      "sourcePdfSha256": "e07bc089d9a12fc9097a6cc683eeb7d9d49080db7dbcbab71e1efdd5636a33a7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=1dSWdulatT",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/ebbb70269bb7.png",
+      "paper": "https://openreview.net/forum?id=1dSWdulatT",
+      "conference": "https://openreview.net/forum?id=1dSWdulatT",
+      "pdf": "https://openreview.net/pdf?id=1dSWdulatT#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 多参考视频编辑与潜块展平示意",
+      "content": {
+        "zh-CN": {
+          "heading": "多参考视频编辑与潜块展平示意",
+          "analysis": "上栏并排展示系统提示、源视频及可重复的参考组，绿色视觉标记和灰色文本格沿列对齐。紫色局部框在底栏展开分块过程，说明体素如何变为单个向量。",
+          "draw": "将文本和视觉输入按模态排成四列，在参考组角落标可重复次数。用横条贯穿语义模型和单流扩散模块，保留视觉旁路，底部另示潜块提取、展平及线性映射。",
+          "revise": "提高右上参考任务列表的对比度，拉开紫色分块框与扩散横条之间的空隙。保留两路视觉潜变量、噪声入口、冻结与训练标记及展平前后的维度公式。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 59,
+  "pages": 66,
+  "next": "data/agent/architecture/60.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "7c54f2e7aac7",
+      "title": "PT$^3$: Prototype-Guided Self-Supervised Pretraining for Generalizable mmWave Human Point Cloud Representation",
+      "authors": "Ziyang Liu, Kieren Yu, Xiao Yang, Xin Yang, Kaishun Wu",
+      "rank": "Paper",
+      "sha256": "4a543736897a4b4aba2a18f3111edcd97544990f3152be8dba8c14ef76a51404",
+      "sourcePdfSha256": "5e6c6b8f870509d0ed1636780159b27f34de426516bff3caef1d9e954871c3ab",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.38551v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/7c54f2e7aac7.png",
+      "paper": "https://arxiv.org/abs/2610.38551v1",
+      "conference": "https://openreview.net/forum?id=jMZu3JiChz",
+      "pdf": "https://arxiv.org/pdf/2610.38551v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 双编码器共享原型库与时序预测",
+      "content": {
+        "zh-CN": {
+          "heading": "双编码器共享原型库与时序预测",
+          "analysis": "主图以蓝黄两排空间槽区分在线与滑动平均编码器，绿色原型库向两路供给，橙色预测直方图与黄色目标相对。下方细图补充时间队列和原型筛选。",
+          "draw": "上下对齐当前帧与后续帧的编码路径，居中放置共享原型库，右端用括线连接预测分布与目标分布。底部独立展示缓存滚动及单槽筛选，侧栏展开点编码器。",
+          "revise": "为单槽示意里的三个原型标签留出间距，将侧栏传感器文字与残差线错开。保持滑动平均方向、各项损失连接、时间偏移和自回归层重复次数。"
+        }
+      }
+    },
+    {
+      "id": "36c1de7682bb",
+      "title": "CORTEX: Learning to Share and Specialize in Dense Language Models",
+      "authors": "Chuiyang Meng, Ming Tang, Vincent W. S. Wong",
+      "rank": "Paper",
+      "sha256": "5f7a8eb1ba4ceddbfa35f6209b51ff68e7f37bb979fe577b8dec099c01a1eefb",
+      "sourcePdfSha256": "33f55c9b46472f7c9720b7f25cf231c455b8133a543972c85b4687839dd214df",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=eNPLqnZHfT",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/36c1de7682bb.png",
+      "paper": "https://openreview.net/forum?id=eNPLqnZHfT",
+      "conference": "https://openreview.net/forum?id=eNPLqnZHfT",
+      "pdf": "https://openreview.net/pdf?id=eNPLqnZHfT#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 参数组着色与领域模块分配回路",
+      "content": {
+        "zh-CN": {
+          "heading": "参数组着色与领域模块分配回路",
+          "analysis": "左栏灰色完整矩阵拆成多色参数组，跨行同色位置对应右邻的专用模块。右栏延续配色到效用条和分配权重，把参数归属与领域梯度联系起来。",
+          "draw": "先把密集矩阵按组着色，再逐色分离为共享及领域专用模块并连接到领域图标。右半从领域输入画到梯度方向、效用分数和分配权重，按步骤回接模型。",
+          "revise": "加深浅灰领域连线和编号圆点，分开右下两条分配权重细带。保持每个参数组的矩阵位置、模块颜色、两例效用条长度关系与五步回路方向。"
+        }
+      }
+    },
+    {
+      "id": "2a60286c7199",
+      "title": "VR-JEPA: Learning Contrastive-State Latent Guidance for Generation-based Video Reasoning",
+      "authors": "Zehua Ma, Kun Xiang, Yunshuang Nie, Quanlin Chen, Haoyuan Li, Xiuwei Chen, Jiang Ji, Haijun Wu, Zhenyu Xie, Michael Kampffmeyer, Hanhui Li, Xiaodan Liang",
+      "rank": "Paper",
+      "sha256": "25a91b132b7ef292abd322ea3e3f83abdf05592979cf5d48371482f46320bfb7",
+      "sourcePdfSha256": "c2a42691cf2ff8a65262f3143c1eef7487a5035e31c06a5816ef4373901d8689",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.40129v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/2a60286c7199.png",
+      "paper": "https://arxiv.org/abs/2609.40129v1",
+      "conference": "https://openreview.net/forum?id=z0CuDjRD49",
+      "pdf": "https://arxiv.org/pdf/2609.40129v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 推理轨迹、局部对比与视频生成",
+      "content": {
+        "zh-CN": {
+          "heading": "推理轨迹、局部对比与视频生成",
+          "analysis": "浅蓝左区用虚线放大技能路由器，右上橙框从两组彩点序列定位差异，右下紫框把潜在轨迹接到两条适配路径，三个区域分别交代推理、学习和生成。",
+          "draw": "用初始彩点场景与指令引出自回归状态预测，在下方拆解共享前馈层和七个技能专家；右上并列成功与候选序列并标出局部差异，右下画双适配器接入生成器。",
+          "revise": "增加蓝区专家代号的字号，对比状态的拉近与推远箭头分别留白，维持技能加权求和、状态回送路径、两条适配器入口及冻结和训练标记。"
+        }
+      }
+    },
+    {
+      "id": "c3a7076a9ef5",
+      "title": "Learning New Tasks via Reusable Skills: Skill-Compositional Experts for Embodied Continual Learning",
+      "authors": "Shuaike Zhang, Shaokun Wang, Haoyu Tang, Jianlong Wu, Liqiang Nie",
+      "rank": "Paper",
+      "sha256": "62fb4283f41c141ab374f97d4aabe870bc804f390db6c0a0dad18f361ad1b790",
+      "sourcePdfSha256": "455fb88c6f7dfc8ed1b67759316a91e66acb2d6419e5bfeec9aaf75757ae75c0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.15685v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/c3a7076a9ef5.png",
+      "paper": "https://arxiv.org/abs/2606.15685v2",
+      "conference": "https://openreview.net/forum?id=dWP5fKrb4O",
+      "pdf": "https://arxiv.org/pdf/2606.15685v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 技能复用与执行转移双专家分支",
+      "content": {
+        "zh-CN": {
+          "heading": "技能复用与执行转移双专家分支",
+          "analysis": "左下用三色任务卡和横向复用箭头标出共享技能，中栏堆叠解码层，右上连续柱图表现技能分布随时间变化。蓝橙两支分别处理执行与转移，再汇入自适应融合。",
+          "draw": "沿底部排列任务序列，向上展开技能并在相邻任务间标出复用方向。把动作解码器局部放大到中栏，右侧先画随时间变化的分布，再分成执行专家和转移专家两路并汇合。",
+          "revise": "提升分布图中早期柱形和概率下标的对比度，将右下两路汇合线错开。保留冻结与训练标识、执行分支选择单个专家及转移分支使用混合权重的区别。"
+        }
+      }
+    },
+    {
+      "id": "3490156974c9",
+      "title": "Into the LidarVerse: A Real-Time Unified LiDAR World Model Across Tasks and Sensors",
+      "authors": "Henry Che, Xuanchi Ren, Sanja Fidler, Shenlong Wang, Laura Leal-Taixé, Shengyu Huang",
+      "rank": "Paper",
+      "sha256": "c142b08782dbdc94248467c0c4b2e7f29eef4ca8ccaf0f0c8036085782acbd00",
+      "sourcePdfSha256": "7ed3c1d83b12e49896a11c5bfa37c137923b1caa1e029fda6bd41d703af7655a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=qTScIebcYw",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/3490156974c9.png",
+      "paper": "https://openreview.net/forum?id=qTScIebcYw",
+      "conference": "https://openreview.net/forum?id=qTScIebcYw",
+      "pdf": "https://openreview.net/pdf?id=qTScIebcYw#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 激光雷达分词与双缓存生成回路",
+      "content": {
+        "zh-CN": {
+          "heading": "激光雷达分词与双缓存生成回路",
+          "analysis": "左侧绿色收缩展开的模块串配输入和重建点云，右侧上下两层采用相似的编码器轮廓。全格和三角格注意力标记区分双向教师与因果生成，底部回线区分两类缓存。",
+          "draw": "以左窄右宽分割画面，左列用点云序列包住分词器。右上把雷达、地图和空间缓存渲染结果分别编码后汇入教师，右下用两条回线从潜变量和生成结果更新键值缓存与空间缓存。",
+          "revise": "增强浅青点云和灰色箭头在白底上的对比度，拉开下半区两处更新文字与框线。保留教师的三个生成时刻、两种注意力网格以及空间缓存经渲染后重新编码的方向。"
+        }
+      }
+    },
+    {
+      "id": "a400972763a5",
+      "title": "Pretrain Once, Route Anywhere: Towards a Foundation Model for LLM Routing",
+      "authors": "Guannan Lai, Han-Jia Ye",
+      "rank": "Paper",
+      "sha256": "cdda98022c4d76d0a09f1925f3af3682a646394d82ef717530528ae18893540f",
+      "sourcePdfSha256": "96e18556a8e898499ed8eee6a1390f36090df10dd1997aef48a71ed5acc9a7d0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.37362v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/a400972763a5.png",
+      "paper": "https://arxiv.org/abs/2609.37362v1",
+      "conference": "https://openreview.net/forum?id=830ludqBPR",
+      "pdf": "https://arxiv.org/pdf/2609.37362v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 候选模型画像与原始上下文双路查询",
+      "content": {
+        "zh-CN": {
+          "heading": "候选模型画像与原始上下文双路查询",
+          "analysis": "左栏以青绿和橙色区分压缩画像与完整上下文，紫色目标查询同时连接两支。右栏沿用相同色系分解四个模块，最后并排展示得分与成本输出，便于追踪信息来源。",
+          "draw": "将每个候选模型的嵌入、得分、成本送进观察编码器，左右展开能力画像与原始上下文。用居中的查询连接两路注意力，在底部融合后比较候选池，右侧逐段画出内部层次。",
+          "revise": "把左侧查询连线挪到两支框之间的空白处，给右侧各层重复次数单独留位。保留全局画像与局部上下文的键值来源、残差融合符号和独立的得分与成本输出头。"
+        }
+      }
+    },
+    {
+      "id": "7166e2f6e40e",
+      "title": "Does Every User Need a Private LoRA? Decoupling Personalization from Per-User Adaptation",
+      "authors": "Songyuan Sui, Srikanth Malla, Chiho Choi, Joon Hee Choi",
+      "rank": "Paper",
+      "sha256": "02297b3a6a3dcbb74df777c2609a406a5c3f2a1d84504d56fce7f087ff559593",
+      "sourcePdfSha256": "fe831187a2b025f27da6f7bdcb060b20ab052c9645f30affb3164f237cd24a93",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.02353v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/7166e2f6e40e.png",
+      "paper": "https://arxiv.org/abs/2610.02353v1",
+      "conference": "https://openreview.net/forum?id=wHjDDPR7Fb",
+      "pdf": "https://arxiv.org/pdf/2610.02353v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 共享因子组合与八维用户代码适配",
+      "content": {
+        "zh-CN": {
+          "heading": "共享因子组合与八维用户代码适配",
+          "analysis": "左侧三种输入汇入上下两条色带，蓝带呈现共享因子召回和权重校准，橙带用八格小条展示个体代码变化，两条路径在右侧冻结模型旁汇合。",
+          "draw": "左列分开历史、支持样本和当前查询，上栏用深浅蓝条展示候选因子及校准结果，下栏从历史初始化八格代码并标出支持样本上的细化，再连接冻结模型和个性化预测。",
+          "revise": "给靠近右栏的合成更新与拟合代码标签各留一条通道，放大八格代码的下标，维持共享组件固定、仅个体代码细化和两阶段同时参与预测的关系。"
+        }
+      }
+    },
+    {
+      "id": "54d29d35da39",
+      "title": "JtT: Rethinking Point Trajectory Diffusion for Diverse and Rigid Motion from an Image",
+      "authors": "Gabrijel Boduljak, Yushi Lan, Christian Rupprecht, Andrea Vedaldi",
+      "rank": "Paper",
+      "sha256": "aa5c47f01b9f39ffc65639de978b7c86d1ef8a186f37faa7fd2253e96742cdeb",
+      "sourcePdfSha256": "095d50ac57458d6caf3c1fdd58dea71a2cf003b3b78f750fb8099e263d859467",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.16591v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/54d29d35da39.png",
+      "paper": "https://arxiv.org/abs/2610.16591v1",
+      "conference": "https://openreview.net/forum?id=29IKC8vAri",
+      "pdf": "https://arxiv.org/pdf/2610.16591v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 图像块与两类查询轨迹的注意力路由",
+      "content": {
+        "zh-CN": {
+          "heading": "图像块与两类查询轨迹的注意力路由",
+          "analysis": "上排把多层特征叠成网格并放大单块组成，下排用薄荷绿与浅粉区分支持和非支持查询。横跨编码器的细线显示后者如何直接抵达解码器，末端曲线延续相同配色。",
+          "draw": "上方从图像和多层特征中放大一个网格，按位置、颜色和各层特征排列向量。下方选取两类查询点展开位置与速度，用两种颜色追踪其作为查询或键值的走向，黑底绘出最终速度曲线。",
+          "revise": "将下方扩散时间步的虚线与三个模块标题拉开，给跨越编码器的长线增加转折留白。维持各层索引、两类轨迹的查询和键值角色，以及支持轨迹绕过非支持解码器的路径。"
+        }
+      }
+    }
+  ]
+}

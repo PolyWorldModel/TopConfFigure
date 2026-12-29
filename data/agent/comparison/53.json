@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 53,
+  "pages": 57,
+  "next": "data/agent/comparison/54.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "1cee7b2a93df",
+      "title": "Introspective Coupling: Self-Explanation Training Tracks Behavioral Change Despite Fixed Supervision",
+      "authors": "Zifan Carl Guo, Laura Ruis, Jacob Andreas, Belinda Z. Li",
+      "rank": "Paper",
+      "sha256": "ab8011a3e13e44547149729d1c145ea23cc66cdd850cc3384a618b56ecc91723",
+      "sourcePdfSha256": "11d71d8b62c7834352502db0bfa6f552ca8700e236e04cc775fa28c4ea1c70b4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.32038v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/1cee7b2a93df.png",
+      "paper": "https://arxiv.org/abs/2606.32038v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/154036",
+      "pdf": "https://arxiv.org/pdf/2606.32038v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 行为变化与解释匹配的双弧对照",
+      "content": {
+        "zh-CN": {
+          "heading": "行为变化与解释匹配的双弧对照",
+          "analysis": "浅黄、绿、蓝、紫四栏将基础模型、训练、行为变化和评估依次分开。底部两条长短不同的彩色虚弧把同一预测送回两套参照，清楚展示匹配结论为何不同。",
+          "draw": "在左侧上下排列有提示和无提示的输入，按行对齐训练前后的回答。用删除线标识变动，在答案下各放一个解释框，由最右预测框分别画回指虚线，标注匹配与否。",
+          "revise": "加宽绿色训练栏，减少高亮文字的单词断行，把蓝色短弧上方的勾号与文本分开。保留提示消融、回答变更、两种解释标签和评估箭头的指向。"
+        }
+      }
+    },
+    {
+      "id": "2aa2743040f8",
+      "title": "LensDesigner: A Self-Improving Agent for Optical Lens Design",
+      "authors": "Lei Sun, Haoran Liang, Dannong Xu, Yao Gao, Yuyu Geng, Jinjin Gu, Kaiwei Wang, Danda Pani Paudel, Luc Van Gool",
+      "rank": "Paper",
+      "sha256": "7e6054b3d00147f46281dcdd70593f38ff3b6c177013f7cbc3b7aeda401d348a",
+      "sourcePdfSha256": "38fdfde1a827bb79058e0f13f72a583491ab67d3d0639e2d35bd023a0f9c00c8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.30450v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/2aa2743040f8.png",
+      "paper": "https://arxiv.org/abs/2609.30450v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/152681",
+      "pdf": "https://arxiv.org/pdf/2609.30450v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 镜头设计经验与智能体迭代并置",
+      "content": {
+        "zh-CN": {
+          "heading": "镜头设计经验与智能体迭代并置",
+          "analysis": "左边浅杏底用两名绘制者和技能清单表现经验积累，中间橙蓝小曲线分别对应年数与循环数。右边浅蓝底沿规格、检索、设计到技能循环铺开，突出两种积累方式各自的路径。",
+          "draw": "把前后两个技能清单放在暖色半区，以横箭头标明经验积累。在分界附近上下排放示意曲线，各自写清横轴。冷色半区从规格卡进入种子检索、设计操作，再接四节点循环。",
+          "revise": "拉开第二张技能卡底部省略号与边框的距离，增强初始镜头光路图和工具图标的对比度。保留两曲线各自的横轴含义、规格数值和课程、技能库、工具、反思的循环顺序。"
+        }
+      }
+    },
+    {
+      "id": "140228eb2bb1",
+      "title": "Rethinking Dataset Distillation for Classification: Do Distilled Sets Outperform Coresets?",
+      "authors": "Trisha Mittal, Akshay Mehra, Joshua Kimball",
+      "rank": "Paper",
+      "sha256": "5f1648526840ee14b1617bbe3e73f85c93607a6f2ab7208e9be5bf838d8e97ae",
+      "sourcePdfSha256": "afd75e201a5bc8de3a78100ecaa0d0e2e2f525aa4d6868d20d34fcd262d2afa5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.18209v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/140228eb2bb1.png",
+      "paper": "https://arxiv.org/abs/2606.18209v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/139495",
+      "pdf": "https://arxiv.org/pdf/2606.18209v2#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 核心子集与蒸馏数据的共用训练方案",
+      "content": {
+        "zh-CN": {
+          "heading": "核心子集与蒸馏数据的共用训练方案",
+          "analysis": "紫色全量数据向上下两路分流，绿色筛选和橙色蒸馏各自输出数据集，再进入同一蓝框中的三种训练配置，便于识别两路共有的实验条件。",
+          "draw": "从完整数据集向上引出重要性评分与分层抽样，向下铺开蒸馏方法分类，将两份结果送入统一协议框，最右侧另画学生模型集和训练步骤。",
+          "revise": "扩大橙色框内两类生成方法的标签，拉开红叉和文字间距，保留无教师、单教师与多教师三种协议及各自的硬软标签关系。"
+        }
+      }
+    },
+    {
+      "id": "52becea7fe78",
+      "title": "What Sketches Tell Us about LVLMs: Conventions, Grounding, and Localisation",
+      "authors": "Chaitat Utintu, Ahmed Bourouis, Arkaprabha Basu, Yi-Zhe Song",
+      "rank": "Paper",
+      "sha256": "4ded551ca8c97b39a0941b1bb97562d115b41e2915bd6c3cd2c18b969fffdb21",
+      "sourcePdfSha256": "9722b706fe0198bc8c0ed8f178dd5e9342a48af6d4a396db4d7f6d80be7a3915",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.34037v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/52becea7fe78.png",
+      "paper": "https://arxiv.org/abs/2610.34037v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/152640",
+      "pdf": "https://arxiv.org/pdf/2610.34037v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 草图绘制顺序与部件定位双探针",
+      "content": {
+        "zh-CN": {
+          "heading": "草图绘制顺序与部件定位双探针",
+          "analysis": "虚线两侧都以草图和文本框起始，左侧彩色线段与输出次序相互对应，右侧紫绿热图阵列逐步缩减到二值掩码，使两种观察尺度分明。",
+          "draw": "将绘制先后和部件位置问题并列安排，左边用颜色对齐部件名与笔画，右边从层和注意力头矩阵引出选中热图、最大池化和定位掩码。",
+          "revise": "增大右栏注意力头编号和热图色标的字号，把二值化箭头与池化说明分开，保留冻结标志、左侧顺序标签及两种定位输出的区别。"
+        }
+      }
+    },
+    {
+      "id": "4881632457f6",
+      "title": "Plausibility Is Not Prediction: Contrastive Evidence for LLM-Based Cellular Perturbation Reasoning",
+      "authors": "Xinyu Yuan, Xixian Liu, Jianan Zhao, Yashi Zhang, Hongyu Guo, Jian Tang",
+      "rank": "Paper",
+      "sha256": "8a186b1898ff6a77a7f02fe11b5535b83385174d7c7436ad4bad8ed6e6243536",
+      "sourcePdfSha256": "1554ac4923cfc7f4ef02264c17121b84e51ff9346f72791f1e39017bc74a2ad1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.01042v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/4881632457f6.png",
+      "paper": "https://arxiv.org/abs/2606.01042v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/152410",
+      "pdf": "https://arxiv.org/pdf/2606.01042v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 同源证据的投票与推理双栏对照",
+      "content": {
+        "zh-CN": {
+          "heading": "同源证据的投票与推理双栏对照",
+          "analysis": "左侧浅蓝框将评分过程分为五行，右侧淡紫框依次展示外部信息和四类判断。实心紫点与空心橙点在两栏重现，便于辨别同一组证据如何进入两条分析路径。",
+          "draw": "将数值投票与文字推理放进等宽双栏，左侧按输入、加权、对照、平滑和得分逐行排布，右侧把证据来源放在顶部，再以分层虚框展示比较、相关性、路径质量与调整。",
+          "revise": "增大两栏之间的间距，让灰色引导虚线与外边框分离。保持紫橙两组样本的定义、右栏证据包入口、左栏最终得分的两个分量和权重符号。"
+        }
+      }
+    },
+    {
+      "id": "7843992a3f64",
+      "title": "Heterogeneous Judge-Aware Ranking with Sensitivity, Disagreement, and Confidence",
+      "authors": "Shibo Yu, Yingzhou Wang, Yan Chen, Guodong Li, Jin-Hong Du",
+      "rank": "Paper",
+      "sha256": "18585d867fbe11484323ab5fdeaa9a490226a74e88d1083e6e039d600b215387",
+      "sourcePdfSha256": "d519cd36a123fed31f9c5d6dc378d0b4d56646fbf8ae7889bd0743a397fa4425",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.05073v3",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/7843992a3f64.png",
+      "paper": "https://arxiv.org/abs/2605.05073v3",
+      "conference": "https://neurips.cc/virtual/2026/poster/152031",
+      "pdf": "https://arxiv.org/pdf/2605.05073v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 评判者异质性建模与四象限解读",
+      "content": {
+        "zh-CN": {
+          "heading": "评判者异质性建模与四象限解读",
+          "analysis": "灰色传统排序和绿色分层模型共用相同的评判者图标，中栏拆开可靠性与偏好并展示三类结果，右侧四色象限分辨共识敏感度和残余分歧。",
+          "draw": "以同组评判者作为两种方法的左侧输入，中栏把可靠性估计和偏好模型汇入共同隐变量，右栏按敏感度和分歧的高低绘制带标签的散点。",
+          "revise": "放大中栏可靠性小图的百分比并拉开右上红点及说明文字，保持各评判者的坐标与点径、四象限含义以及置信排序的误差棒。"
+        }
+      }
+    },
+    {
+      "id": "89a7da16c5b3",
+      "title": "Fast and Accurate Probing of In-Training LLMs' Downstream Performances",
+      "authors": "Zhichen Liu, Tianle Lun, Yang Xu, Zhibin Wen, Hao An, Yulin Ou, Jianhui Xu, Hao Zhang, Wenyi Fang, Yang Zheng",
+      "rank": "Paper",
+      "sha256": "fa65ca3008316559a11cbe2fca4261cb199bf8c6166ed16698ce0698b238da71",
+      "sourcePdfSha256": "ada13a3836a6c793b60ec49e698c213ab9d3f90c2848a7bb9e503c78fb7eb1e5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.01025v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/89a7da16c5b3.png",
+      "paper": "https://arxiv.org/abs/2604.01025v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/151812",
+      "pdf": "https://arxiv.org/pdf/2604.01025v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 训练时间轴上的两条评估反馈路径",
+      "content": {
+        "zh-CN": {
+          "heading": "训练时间轴上的两条评估反馈路径",
+          "analysis": "蓝色横轴串起三个训练时刻，橙色上弧线跨越整段训练并落在延迟反馈框，绿色下路分出探针训练与后续前向计算，对齐时刻后便于比较反馈成本。",
+          "draw": "把训练进度画成贯穿全页的粗箭头并标三个空心节点。上方从起点绕经完整生成评估到反馈端，下方用绿色支路表示一次完整评估和轻量训练，再从后续检查点接入探针。",
+          "revise": "将橙色耗时说明与上方折线拉开，把绿色即时反馈框向右微移以露出延迟文字。保留上路小时量级和下路分钟量级的原始表述，不能省去探针初训时的完整评估。"
+        }
+      }
+    },
+    {
+      "id": "44115582da0d",
+      "title": "VSPO: Vector-Steered Policy Optimization for Behavioral Control",
+      "authors": "Xuechen Zhang, Zijian Huang, Kai Yang, Weijia Zhang, Jiasi Chen, Samet Oymak",
+      "rank": "Paper",
+      "sha256": "f5e21d9d6ee96694f122a87cb1109da7019e46cae5263e7978c81e554d0514b7",
+      "sourcePdfSha256": "d5bfba4fecf30c7d95c10856efd2382c2789a6631b050a8aec9710ba6c4a515b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.15604v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/44115582da0d.png",
+      "paper": "https://arxiv.org/abs/2605.15604v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/154454",
+      "pdf": "https://arxiv.org/pdf/2605.15604v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 四种行为引导策略的轨迹分叉对照",
+      "content": {
+        "zh-CN": {
+          "heading": "四种行为引导策略的轨迹分叉对照",
+          "analysis": "顶栏并列准确性与目标行为，四个白底分栏重复蓝色向上标尺。曲线终点的绿勾和红叉表示正误，高度另示行为方向，读者能分别观察两个目标。",
+          "draw": "用竖向虚线隔开四种引导策略，每列右边固定一根同高渐变箭头。左侧用简笔符号表示轨迹来源，将各条曲线延伸到判定标记，末栏再用深浅蓝区分正负引导方向。",
+          "revise": "缩小第二栏文本提示框的内边距，让各栏终点符号与竖轴保持一致距离。保留教师轨迹与自身轨迹的来源差别，切勿按纵向高度重新分配对错标记。"
+        }
+      }
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "purpose": "distribution",
   "page": 13,
-  "pages": 13,
-  "next": null,
+  "pages": 14,
+  "next": "data/agent/distribution/14.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
     "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
@@ -102,6 +102,161 @@
           "analysis": "三幅图沿用相同二维特征坐标，首图以红蓝示类别、点径示出价。中图叠加得分底色与虚线边界，以绿橙区分预测结果，右图保留边界并仅用洋红点突出支付者。",
           "draw": "按输入、学习分配、支付结果排三幅同范围散点图。第一幅编码标签和估值，第二幅用浅色等值区域及虚线表现分类器，末幅沿用相同背景，仅标支付样本与汇总数。",
           "revise": "把中图底部的准确率和福利数值移到框外，与右图支付统计对齐。给红蓝点径补一行出价说明，减淡等值区填充，核对支付点与原始样本位置逐一对应。"
+        }
+      }
+    },
+    {
+      "id": "0716ea1c40e7",
+      "title": "Seek-and-Solve: Benchmarking MLLMs for Visual Clue-Driven Reasoning in Daily Scenarios",
+      "authors": "Xiaomin Li, Tala Wang, Zichen Zhong, Ying Zhang, Zirui Zheng, Takashi Isobe, Dezhuang Li, Huchuan Lu, You He, Xu Jia",
+      "rank": "Findings",
+      "sha256": "ebd61ea01ad052306eb330a9b7bf21eed5c9e4173fe1246855207d86a1b18f5c",
+      "sourcePdfSha256": "8829d4e3e64000c4804afb30f2496b07010077ed57eb9420b9cf6adebcb006a3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2026,
+      "image": "gallery/2026/ACL/0716ea1c40e7.png",
+      "paper": "https://aclanthology.org/2026.findings-acl.760/",
+      "conference": "https://aclanthology.org/2026.findings-acl.760/",
+      "pdf": "https://aclanthology.org/2026.findings-acl.760.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "分布与散点 双层占比环与同色分类卡",
+      "content": {
+        "zh-CN": {
+          "heading": "双层占比环与同色分类卡",
+          "analysis": "左侧内环按紫、红、蓝、黄划分四个任务大类，浅色外环用引线标示细分项。右侧卡片沿用各类颜色，把缩写、完整名称和数据来源联系起来，方便从占比回查题型。",
+          "draw": "把总体类别比例放在内环，沿相同扇区边界向外展开各类别内部构成，用空心圆和短引线将子类名称排到环外。右半幅用两列同色卡列出细类全称，虚线下分列来源与题型。",
+          "revise": "将左缘交通类和右缘天文学标签向画布内收，错开相邻引线。增设内外环分母说明，保留大类总体占比、类内百分比的原始取整值及各来源与题型的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "132739f050ce",
+      "title": "A Periodic Bayesian Flow for Material Generation",
+      "authors": "Hanlin Wu, Yuxuan Song, Jingjing Gong, Ziyao Cao, Yawen Ouyang, Jianbing Zhang, Hao Zhou, Wei-Ying Ma, Jingjing Liu",
+      "rank": "Paper",
+      "sha256": "60a80db137d27807c025add3d0cae2a7f4d036d70829305a09cc56de2920eae7",
+      "sourcePdfSha256": "8e08cbf1372a8fc12faef963b73ae6c16756c5629ea1a5e4ebac3a0ffd15a0d6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Lz0XW99tE0",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/132739f050ce.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/1f09e1ee5035a4c3fe38a5681cae5815-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29962",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/1f09e1ee5035a4c3fe38a5681cae5815-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "分布与散点 晶体信念更新与三类分布的时间切片",
+      "content": {
+        "zh-CN": {
+          "heading": "晶体信念更新与三类分布的时间切片",
+          "analysis": "左侧以浅绿圆点串联信念状态，橙色虚框放大中间一次更新。右侧分类柱、圆周密度和高斯曲线共享四个时刻，让不同变量的分布演化可以纵横对读。",
+          "draw": "左半用点线表示训练、实线表示采样，在中间状态上方放置周期等变网络，旁接贝叶斯更新。右半按三类变量分行，以相同四列时刻绘制各自的分布变化。",
+          "revise": "加深圆周分布的蓝色点纹，将两条并行的训练和采样箭头拉开。保留四个时间值、类别与圆周及高斯分布的行序、散度两端的分布以及信念更新的输入关系。"
+        }
+      }
+    },
+    {
+      "id": "d04bcd31edb3",
+      "title": "Quotient-Space Diffusion Models",
+      "authors": "Yixian Xu, Yusong Wang, Shengjie Luo, Kaiyuan Gao, Tianyu He, Di He, Chang Liu",
+      "rank": "Paper",
+      "sha256": "a6ca1c10cdb896e99a5f40e2bfc042672b8ddd3575897a80292702d0d560b270",
+      "sourcePdfSha256": "a9c2a9bbf455b0ea40de6082cbeff0a7b0ba2e193a4301f766ae330d805f3c99",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=3JPAkwSVc4",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/d04bcd31edb3.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ddbc4b54d1167f3c64ec639e388bf555-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10011652",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ddbc4b54d1167f3c64ec639e388bf555-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "分布与散点 灰度环面上的配对轨迹与采样散点",
+      "content": {
+        "zh-CN": {
+          "heading": "灰度环面上的配对轨迹与采样散点",
+          "analysis": "三幅图共用灰阶环带作为目标分布，左图以颜色配对相同起点、用虚实线区分轨迹，中右两图分别覆盖橙色和绿色散点，方便按相同尺度观察采样位置。",
+          "draw": "绘制三块等比例方形坐标区，叠加相同的灰度环形密度底图及色标。在左图用同色圆点标出一对轨迹的共同起点，以方块标终点，另外两图各自只叠加一种方法的样本。",
+          "revise": "把左图遮住环带的六行图例移到坐标区外，分开表示起点颜色和方法线型。保持商空间轨迹沿径向延伸、所有原始散点坐标及三幅图的灰度范围一致。"
+        }
+      }
+    },
+    {
+      "id": "f4c3479572bb",
+      "title": "Organize the Web: Constructing Domains Enhances Pre-Training Data Curation",
+      "authors": "Alexander Wettig, Kyle Lo, Sewon Min, Hannaneh Hajishirzi, Danqi Chen, Luca Soldaini",
+      "rank": "Paper",
+      "sha256": "2205becd9e87dd6586ce674e87fe18001c6b1c3803823ca21f60ab689542dedb",
+      "sourcePdfSha256": "c7594c5ff2667593eb4a611d5bd4393fc87959afc42c7ea3f890c8fe3698d9dc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/f4c3479572bb.png",
+      "paper": "https://proceedings.mlr.press/v267/wettig25a.html",
+      "conference": "https://proceedings.mlr.press/v267/wettig25a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "分布与散点 网页主题与文体的并排矩形树图",
+      "content": {
+        "zh-CN": {
+          "heading": "网页主题与文体的并排矩形树图",
+          "analysis": "两块等高方形区域用较宽白隙分隔，左侧橙粉色块表示主题，右侧蓝青色块表示网页形式。白色细线分割矩形，块面积直接表现各类别在语料中的词元规模。",
+          "draw": "对同一语料按主题和文体分别统计词元数，绘成两个独立的矩形树图。左图用暖色、右图用冷色，按各类别词元数量分配面积，以黑字居中标注类别并为长名称换行。",
+          "revise": "将右图法律、支持、问答等窄块的标签引到留白区，处理右下个人简介文字越界。保持两套分类各自的面积比例和完整类别名称，避免通过放大窄块迁就标签。"
+        }
+      }
+    },
+    {
+      "id": "f0c332d03013",
+      "title": "Score-Repellent Monte Carlo: Toward Efficient Non-Markovian Sampler with Constant Memory in General State Spaces",
+      "authors": "Jie Hu, Lingyun Chen, Geeho Kim, Jinyoung Choi, Bohyung Han, Do Young Eun",
+      "rank": "Paper",
+      "sha256": "d7f5b0da4270db1d1de59eb457502e42b158358ddc650ddab1557cf061c467e3",
+      "sourcePdfSha256": "a27212695aa35373c1cf0d3e12d3fc18f3b81d73da10d77ad473c85feabff8dd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/f0c332d03013.png",
+      "paper": "https://proceedings.mlr.press/v306/hu26g.html",
+      "conference": "https://proceedings.mlr.press/v306/hu26g.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "分布与散点 双峰得分场中的两行采样轨迹",
+      "content": {
+        "zh-CN": {
+          "heading": "双峰得分场中的两行采样轨迹",
+          "analysis": "四列按迭代次数展开，上下两行分别用灰色和橙红箭头表现原始及自适应得分场。白色折线累积出采样范围，青色圆点区分当前位置与历史访问区域。",
+          "draw": "在相同二维范围排出两行四列，用黄绿至深紫的连续色阶绘制背景场。按方法叠加不同颜色的向量箭头，再叠白色轨迹和醒目的当前样本点，列头标明迭代数。",
+          "revise": "降低末列密集白线的不透明度以显露箭头，给青色标记加细描边。保留四个实际迭代数、上下两种得分场方向和每幅轨迹及当前样本的原始位置。"
         }
       }
     }

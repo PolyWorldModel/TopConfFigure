@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 42,
+  "pages": 57,
+  "next": "data/agent/comparison/43.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "1d6dd129672f",
+      "title": "mCLM: A Modular Chemical Language Model that Generates Functional and Makeable Molecules",
+      "authors": "Carl Edwards, Chi Han, Gawon Lee, Thao Nguyen, Sara Szymkuć, Chetan Kumar Prasad, Bowen Jin, Jiawei Han, Ying Diao, Ge Liu, Hao Peng, Bartosz A. Grzybowski, Martin D. Burke, Heng Ji",
+      "rank": "Paper",
+      "sha256": "647edcd7504becf0664c4cbddab1c3817bbc5b8abed336064c2f2b248b50edeb",
+      "sourcePdfSha256": "fb0ac4f1e9f45698450786493d69dc3bfa4915e6cf8f0187335beb7a48695070",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=r2HG3xOMJI",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/1d6dd129672f.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/76f2614f3cabc22b8a1e0d9a6aa35b61-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007184",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/76f2614f3cabc22b8a1e0d9a6aa35b61-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 文本与分子结构的三级切分对照",
+      "content": {
+        "zh-CN": {
+          "heading": "文本与分子结构的三级切分对照",
+          "analysis": "三行分别放置自然语言、肽和小分子，左栏黑色原貌与右栏离散字符衬出中央蓝框内的彩色模块。圆形和斜四边形沿用片段颜色，串起局部结构与词元。",
+          "draw": "以输入类型分行，以表示粒度分列。在中央加一圈细蓝框，用对应的浅色标记文本片段与分子子结构，并将简化图元排在其下，右侧显示细分字符和原子符号。",
+          "revise": "放宽最右列的字符间隔并加深浅黄色原子标记，中央结构式与下方图元留出空隙。保留原文切分边界、键线和立体标记，以及各模块与图元的颜色对应。"
+        }
+      }
+    },
+    {
+      "id": "e6136ae0d191",
+      "title": "MetaEmbed: Scaling Multimodal Retrieval at Test-Time with Flexible Late Interaction",
+      "authors": "Zilin Xiao, Qi Ma, Mengting Gu, Jason Chen, Xintao Chen, Vicente Ordonez, Vijai Mohan",
+      "rank": "Paper",
+      "sha256": "614498089eacdd75bc15f0fa620af076610ba15132ce5b011e3cc7dbb10f1ffb",
+      "sourcePdfSha256": "c39353e97342786365908da74a271d2b2ae146ee42ec841a75d78f8dceb2b613",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=yKDqg9HwZX",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/e6136ae0d191.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/288720e07ddd4c9e2bfdab2d3cdbfd02-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006562",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/288720e07ddd4c9e2bfdab2d3cdbfd02-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 用套娃与嵌套色框展示多向量检索",
+      "content": {
+        "zh-CN": {
+          "heading": "用套娃与嵌套色框展示多向量检索",
+          "analysis": "上排单向量得分与多向量最大相似度计算并置，右端集中解释图标。下排橙黄蓝逐层包围查询和候选前缀，同色套娃对应三个计算尺度，便于追踪分数汇合。",
+          "draw": "先分栏画单向量配对矩阵和多向量聚合路径，再于下方展开两侧编码器，在输入端加入粉色五边形。对查询和候选向量画相同层次的嵌套边界，将各层得分支路接入总和与对比损失。",
+          "revise": "把上方交错的黑色匹配线整理到等距端口，绿色虚线仍指向各自的最大相似度操作。保留被叉去的图像输入位置、查询与候选的不同终止下标及每层先求和再合并的次序。"
+        }
+      }
+    },
+    {
+      "id": "33e621b86f0e",
+      "title": "RealPDEBench: A Benchmark for Complex Physical Systems with Real-World Data",
+      "authors": "Peiyan Hu, Haodong Feng, Hongyuan Liu, Tongtong Yan, Wenhao Deng, Tianrun Gao, Rong Zheng, Haoren Zheng, Chenglei Yu, Chuanrui Wang, Kaiwen Li, Zhi-Ming Ma, Dezhi Zhou, Xingcai Lu, Dixia Fan, Tailin Wu",
+      "rank": "Paper",
+      "sha256": "427880c887bfdc5bb015f799e692346ca776b158d1d5222f52cf7ace2dcebdbe",
+      "sourcePdfSha256": "042ce7adc8444587957b1253ccea6d625497af2af0068052b34b3ac94992853b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.01829v2",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/33e621b86f0e.png",
+      "paper": "https://arxiv.org/abs/2601.01829v2",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006599",
+      "pdf": "https://arxiv.org/pdf/2601.01829v2#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 五类物理场景的实测与仿真叠图",
+      "content": {
+        "zh-CN": {
+          "heading": "五类物理场景的实测与仿真叠图",
+          "analysis": "淡绿和浅紫底带分别承托实测与仿真两行，同一场景上下对齐。错位叠放的场图露出各自变量名，前四列的黄绿流场和末列的紫橙燃烧场也便于分辨。",
+          "draw": "铺设两条低饱和度背景带，每列固定一种物理场景。让每个观测变量占一张白边小图，按相同方向错开并露出右上角符号，底部居中标注配对场景名称。",
+          "revise": "增加相邻变量图之间的纵向错位量，给浅色背景上的白字变量加深色衬底。保留上下两行实际不同的变量数目、各场图长宽比及实测纹理差异。"
+        }
+      }
+    },
+    {
+      "id": "e0715c30ef60",
+      "title": "Structured Flow Autoencoders: Learning Structured Probabilistic Representations with Flow Matching",
+      "authors": "Yidan Xu, Yixin Wang, XuanLong Nguyen",
+      "rank": "Paper",
+      "sha256": "e3d227ae420c1a45d6d89e3f19c4b4c52a8d04cedf9961c003053a9dc441c3ce",
+      "sourcePdfSha256": "3bb5fc5844f619e888e50cfc978a30ec4f1f98f2203726653abdaf7cf67877f1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=KYdfvF2SZN",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/e0715c30ef60.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/f6fbaf131fa71b036d7b8c49379f3af4-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010116",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/f6fbaf131fa71b036d7b8c49379f3af4-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 浅灰观测节点的三种概率图模型",
+      "content": {
+        "zh-CN": {
+          "heading": "浅灰观测节点的三种概率图模型",
+          "analysis": "三个黑白分图由左至右展开，白圆和灰圆分别编码潜变量与观测。相同的重复框分别包住单条链、带全局入口的混合结构与时间序列，方便比较依赖关系。",
+          "draw": "依次画竖向双节点、横向三节点和双排时序链，统一节点直径。用白底表示隐含节点，浅灰填充观测节点，每幅加圆角重复框与重复次数，第二幅把全局节点置于框外。",
+          "revise": "减少三幅图之间过宽的空白，放大时间下标与重复次数。保持第二图外部节点的入边、末图横向时间边和各时刻垂直观测边，省略号位置不变。"
+        }
+      }
+    },
+    {
+      "id": "4a8448c94174",
+      "title": "To Infinity and Beyond: Tool-Use Unlocks Length Generalization in State Space Models",
+      "authors": "Eran Malach, Omid Saremi, Sinead Williamson, Arwen Bradley, Aryo Lotfi, Emmanuel Abbe, Josh Susskind, Etai Littwin",
+      "rank": "Paper",
+      "sha256": "c29950875f087f310938eb2c53d12a3c90903a68f6303f8690cf864f1b7fa2cb",
+      "sourcePdfSha256": "1e794752e371a4b6852fcf1f9b6b4a7ace8541c66bf4282a97a0e962237bcf43",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=sSfep4udCb",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/4a8448c94174.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4a6884ee51a981046ecf5b449f776dff-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007056",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/4a6884ee51a981046ecf5b449f776dff-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 三种工具交互示例与长度泛化曲线",
+      "content": {
+        "zh-CN": {
+          "heading": "三种工具交互示例与长度泛化曲线",
+          "analysis": "左列叠放单轮和交互示例，中列展示蒸馏轨迹，橙绿框区分命令与回显。右图用蓝橙两色代表模型，用三种线型回指编号策略，训练范围由竖虚线定位。",
+          "draw": "把前两种短交互上下排放，将含模型和推理文字的长交互独占中列，各示例标题加编号。右侧以函数数量为横轴、通过率为纵轴画六条折线，分两列列出含相同编号的图例。",
+          "revise": "将训练上限的竖排说明移至虚线附近空白处，增大点线和短虚线的视觉差别。保留十六个函数处的分界、各折线实际结束位置与三种策略编号的对应。"
+        }
+      }
+    },
+    {
+      "id": "8bd7d8dde6ae",
+      "title": "Visual Planning: Let's Think Only with Images",
+      "authors": "Yi Xu, Chengzu Li, Han Zhou, Xingchen Wan, Caiqi Zhang, Anna Korhonen, Ivan Vulić",
+      "rank": "Paper",
+      "sha256": "f378e31005507f23fb4741c4e552126ead558abf426613569d4795ca9230ab8d",
+      "sourcePdfSha256": "07fabcffc8a710f6a8fa19cc56e35db4d98734532dd604158ea34899771c8293",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=wsnse46kRO",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/8bd7d8dde6ae.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/3de60dc2ff7ac8866e805bbf457e2291-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006695",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/3de60dc2ff7ac8866e805bbf457e2291-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 导航任务的直接回答、文字推理与视觉规划",
+      "content": {
+        "zh-CN": {
+          "heading": "导航任务的直接回答、文字推理与视觉规划",
+          "analysis": "三条横向路径共用相同起点和列宽，蓝色边框表示文本，紫色边框表示图像。中行以斜体句子解释中间步骤，底行用相同地图上的方向变化与之对照。",
+          "draw": "画三条平行路径，第一行以长箭头直达文字输出，第二行用蓝框串起文字中间步骤，第三行以紫框串起视觉状态。在对应步骤下方对齐文字和简化地图，让固定地标衬托方向变化。",
+          "revise": "缩短中排斜体说明的行宽并为下方标题留空，避免与地图贴合。保留混合输入框的双色边、各步箭头朝向、目的地标记和底行末端仍属视觉状态的区别。"
+        }
+      }
+    },
+    {
+      "id": "bc7339969a00",
+      "title": "Aurora: Towards Universal Generative Multimodal Time Series Forecasting",
+      "authors": "Xingjian Wu, Jianxin Jin, Wanghui Qiu, Peng Chen, Yang Shu, Bin Yang, Chenjuan Guo",
+      "rank": "Paper",
+      "sha256": "59d94d39dbe68ae33041f679e3e8a684f69288c0c3c82d55ddff4255f6d195a5",
+      "sourcePdfSha256": "74927c80d1a5737c7e38e1a799a1c918c1281c8cc70f20d37224b9f7bb3cede7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=VVJ6Ck9JBl",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/bc7339969a00.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/a8e18adf6489fd3a27417d128660eaa9-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009133",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a8e18adf6489fd3a27417d128660eaa9-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "结构对照 时序模式四色圆盘与预测器四象限",
+      "content": {
+        "zh-CN": {
+          "heading": "时序模式四色圆盘与预测器四象限",
+          "analysis": "蓝橙黄绿圆盘以不同曲线呈现周期、趋势、平稳和变化，右边两段同色文字提供情境。下方按模态和训练方式交叉分区，灰箭头将视线引向右下角的组合。",
+          "draw": "在上半幅等分圆盘，给每个扇区嵌一条小折线并沿外圈写模式名，旁边放与扇区同色的文本例子。下半幅用虚线十字划开四类预测器，让输入图标、骨干和模型名横向对齐。",
+          "revise": "减少圆心领域图标的拥挤，给右下模型名与图标增加间距。保持四种曲线的形态和位置、左右两列的模态区别、上下两行的训练属性及指向右下的斜箭头。"
+        }
+      }
+    },
+    {
+      "id": "61bc92aed114",
+      "title": "From Vicious to Virtuous Cycles: Synergistic Representation Learning for Unsupervised Video Object-Centric Learning",
+      "authors": "Hyun Seok Seong, WonJun Moon, Jae-Pil Heo",
+      "rank": "Paper",
+      "sha256": "9940248e216863f959f7c399541a3bac0934784b65addca0e4281ee7e7ebb515",
+      "sourcePdfSha256": "f16695cd53e1860cb37b5abae3beeaa48e6e8cefdaad2799f13bed9aec63eed3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=bWoT6Z21rH",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/61bc92aed114.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c9694bf4f9bf3626f7d21158bab74f8e-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008603",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c9694bf4f9bf3626f7d21158bab74f8e-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 编码解码循环与双向空间引导",
+      "content": {
+        "zh-CN": {
+          "heading": "编码解码循环与双向空间引导",
+          "analysis": "左侧深绿方块和浅绿回转箭头展示两种信号的循环；右侧将同一对帧的注意力与掩码并排放大，橙蓝交叉弧线连接互补信息，下方主干标明各自出处。",
+          "draw": "用对角放置的两个模块围出反馈环，右侧沿底边画视频编码、槽注意力和解码链。将两个中间输出各自放大为同序双帧对照，标出噪声与模糊状态，再画反向引导弧线。",
+          "revise": "抬高顶部两条弧线并错开交叉点附近的文字，将噪声与模糊标记在两栏对齐。保留蓝线和橙线的引导方向、两帧次序及各组勾叉的原始含义。"
+        }
+      }
+    }
+  ]
+}

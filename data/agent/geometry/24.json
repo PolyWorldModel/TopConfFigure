@@ -1,8 +1,8 @@
 {
   "purpose": "geometry",
   "page": 24,
-  "pages": 24,
-  "next": null,
+  "pages": 30,
+  "next": "data/agent/geometry/25.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
     "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
@@ -12,6 +12,37 @@
     "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
   },
   "items": [
+    {
+      "id": "f65ca360f9cd",
+      "title": "Position: Preregister Experiments with AI Agents",
+      "authors": "Michelle Vaccaro",
+      "rank": "Spotlight",
+      "sha256": "4ad9be869ab585c44fc04d034f0d58930499c0c28f3a260d6455b6f7a7c89583",
+      "sourcePdfSha256": "2552c1c3e8b09624ac024558c6ce655350e72427c2f081a17344a8fce287fec3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/f65ca360f9cd.png",
+      "paper": "https://proceedings.mlr.press/v306/vaccaro26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/67108",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "实验选择的分叉网与单条路径",
+          "analysis": "从左端一个研究问题出发，灰色曲线随模型、提示、采样、解析与统计选择层层增密。粗蓝线逐列连接选定节点，末端注框指出报道路径只占众多组合之一。",
+          "draw": "绘制由单一起点延展至五列选择的分叉图，各列上标决策名称、下标选项数及累计路径数。背景用极细灰弧呈现组合扩张，前景用蓝点和连续粗曲线串出一个实例。",
+          "revise": "进一步淡化后两列高密度交叠的灰线，保持蓝色路径每列只落一个点。末端注框采用不透底填色，虚线指准终点，逐列核对下方累计数按十倍递增。"
+        }
+      }
+    },
     {
       "id": "c3d331e44fcc",
       "title": "TTVD: Towards a Geometric Framework for Test-Time Adaptation Based on Voronoi Diagram",
@@ -195,6 +226,37 @@
           "analysis": "准确率和效率坐标上，蓝色前沿与橙色虚线围出非凸区域。绿色折线路径停在边界接触点，紫色箭头沿前沿向下到达黄星，呈现两阶段优化的衔接。",
           "draw": "在双目标平面画带内凹段的蓝色前沿，用橙色虚线连接两处凸包接触点。先以绿色多步箭头标出不同权重的移动，再沿真实前沿叠画紫色轨迹至星形驻点。",
           "revise": "收窄右上图例，将非凸区文字的黑引线落在橙虚线与蓝曲线之间。用更细的紫色轨迹露出其下的蓝边，保留绿色终点、紫色起点和橙色接触点重合。"
+        }
+      }
+    },
+    {
+      "id": "2a385b8c1f11",
+      "title": "Modeling All Response Surfaces in One for Conditional Search Spaces",
+      "authors": "Jiaxing Li, Wei Liu, Chao Xue, Yibing Zhan, Xiaoxing Wang, Weifeng Liu, Dacheng Tao",
+      "rank": "Paper",
+      "sha256": "6707bf4705c338d3a4fa581e8b84eae14e15879b53d6127beeec4896747aa451",
+      "sourcePdfSha256": "f1997e4cabb8e158804c2d69caa1091319e53cbc06c6091681c23b5a2198bb3d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2501.04260v2",
+      "venue": "AAAI",
+      "year": 2025,
+      "image": "gallery/2025/AAAI/2a385b8c1f11.png",
+      "paper": "https://arxiv.org/abs/2501.04260v2",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/34016",
+      "pdf": "https://arxiv.org/pdf/2501.04260v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "图与几何 条件搜索树与六条路径索引",
+      "content": {
+        "zh-CN": {
+          "heading": "条件搜索树与六条路径索引",
+          "analysis": "薄荷绿根节点、杏色选择项和天蓝参数块形成三级树。右上六组圈号把每条根到叶路径压成一行，蓝色斜纹空框则显示某个分支没有列出附加参数。",
+          "draw": "从算法选择根节点向下分两支，在边旁写条件取值，将同层共现参数装进虚线框。为所有框标圈号，右上以两列列举完整路径，右下另列三种模型到搜索单元的对应关系。",
+          "revise": "拉开核函数下方各分支的文字与箭线，将六条路径的圈号按层级对齐。保留斜纹空叶、两种算法的参数归属及各路径从根到叶的编号顺序。"
         }
       }
     }

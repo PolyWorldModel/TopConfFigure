@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 26,
+  "pages": 29,
+  "next": "data/agent/method/27.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "6a947ae4f4d7",
+      "title": "ScientistOne: Towards Human-Level Autonomous Research via Chain-of-Evidence",
+      "authors": "Rui Meng, Bhavana Dalvi Mishra, Jiefeng Chen, Chun-Liang Li, Palash Goyal, Mihir Parmar, Yiwen Song, Yale Song, Rajarishi Sinha, Parthasarathy Ranganathan, Burak Gokturk, Jinsung Yoon, Tomas Pfister",
+      "rank": "Paper",
+      "sha256": "0d989730821c488e5f8d2a2de760d10cc0a2ab77cec4cfb645d83469e8a94ba6",
+      "sourcePdfSha256": "9d4fa9d1e9e6b1cdccfeff02fecbd28b5b961594952a1ac96e00ad135bed0a51",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.26340v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/6a947ae4f4d7.png",
+      "paper": "https://arxiv.org/abs/2605.26340v1",
+      "conference": "https://openreview.net/forum?id=omWeCwnPAk",
+      "pdf": "https://arxiv.org/pdf/2605.26340v1#page=12",
+      "pdfPage": 12,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 双色网络选路与四阶段设备分配",
+      "content": {
+        "zh-CN": {
+          "heading": "双色网络选路与四阶段设备分配",
+          "analysis": "左组用绿紫路径贯穿松弛、加权和多次候选搜索，节点布局固定便于核对路径变化。右组四种浅色底板依次容纳集群树、复制分支、拓扑定位和红色蛇形分配线。",
+          "draw": "横向并置两套独立算法，前者从固定端点图开始，以宽色带画分数流，经对数权重变换接多张候选路径图再选解。后者用四个等高框画分区、复制、拓扑匹配和折返式设备编号。",
+          "revise": "把左侧对数变换框加宽以容纳公式，放大右侧机架层标签和编号。保持绿色与紫色端点配对、候选经最小值筛选的方向以及从零到七的折返分配次序。"
+        }
+      }
+    },
+    {
+      "id": "762b06fb54d3",
+      "title": "Backdoor Mitigation in Decentralized LLM Fine-Tuning",
+      "authors": "Sayan Biswas, Jade Garcia Bourrée, Rachid Guerraoui, Maxime Jacovella, Anne-Marie Kermarrec, Sathwika Peechara, Martijn de Vos, Milos Vujasinovic",
+      "rank": "Paper",
+      "sha256": "df34a0ff8eded64477a63524408d200c6629cce44e30c20a6c1a7a3cefb87289",
+      "sourcePdfSha256": "6df2d1189690c45ffb862690153c2d4fbb42cb328ee7f2e76f65ba3178fdb42b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.37367v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/762b06fb54d3.png",
+      "paper": "https://arxiv.org/abs/2609.37367v1",
+      "conference": "https://openreview.net/forum?id=R4w7JyOVrz",
+      "pdf": "https://arxiv.org/pdf/2609.37367v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 分散微调中的双路评估与信任回路",
+      "content": {
+        "zh-CN": {
+          "heading": "分散微调中的双路评估与信任回路",
+          "analysis": "左侧浅蓝框概括本地训练及相邻节点交换，右侧橙紫两行把分数投票和字符串测试分开。编号和下方返回线说明两个评估结果怎样汇入信任更新。",
+          "draw": "在左区把训练、收发和聚合模块围成回路，右区从收发端并列引出两行三步测试。各行使用独立浅底色，末端分别折返同一个信任更新框再接聚合端。",
+          "revise": "将上排投票返回线移到两排测试框外侧，避免穿过下排仪表图标附近。维持两个第三步分支并行、第四步合流和第五步只聚合已接受适配器的关系。"
+        }
+      }
+    },
+    {
+      "id": "8bd99f064043",
+      "title": "MergeHEIR: Mitigating Multimodal Hallucinations as the Tax of Model Merging",
+      "authors": "Jinyu Li, Hao Fang, Zhiming Zhang, Jiawei Kong, Bin Chen, Shu-Tao Xia",
+      "rank": "Paper",
+      "sha256": "a1625631bf4959a671e628297dd38d86530c9e7576325bc53a6cd08981a3fdf1",
+      "sourcePdfSha256": "6fd3894818d58910e7516f30349621b2ed74aab1938926b5a151c4abe935e480",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.32422v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/8bd99f064043.png",
+      "paper": "https://arxiv.org/abs/2609.32422v2",
+      "conference": "https://openreview.net/forum?id=nToSp3fyTi",
+      "pdf": "https://arxiv.org/pdf/2609.32422v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 专家能力约束与偏好更新的投影汇合",
+      "content": {
+        "zh-CN": {
+          "heading": "专家能力约束与偏好更新的投影汇合",
+          "analysis": "蓝色左栏列四个专家及合并模型，绿红双路分别提供投影约束与原始更新。两根粗箭头汇入同一圆点，右侧灰平面以红绿向量展示投影前后的关系。",
+          "draw": "左侧纵排专家卡片并汇向合并模型，中间上排用绿色画校准与投影计算，下排用红色分列偏好样本。将两路接到更新圆框，右侧配向量投影图和更新周期公式。",
+          "revise": "调深白底上的浅绿公式，移开压近灰色平面的向量说明。保留零空间筛选条件、偏好样本的正负标记、投影前后向量对应关系和更新间隔。"
+        }
+      }
+    },
+    {
+      "id": "0f277e8276ee",
+      "title": "MOVE: Multimodal Open-world Verification and Expansion for Graph Learning",
+      "authors": "Zekai Chen, Jiayang Xing, Xun Wu, Miao Zhang, Xunkai Li, Kairui Yang, Zhengyu Wu, Xu Wang, Rong-Hua Li, Guoren Wang",
+      "rank": "Paper",
+      "sha256": "7251e07b575aebabcb832884000b0d95ca95bfe57349cfa11ea79d1002db3a3b",
+      "sourcePdfSha256": "ed792bd43c4a6b4dd7fc7d0d22b2314d2d249f3be0662a08ac9417339593e9dc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=xqwa1hjxba",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/0f277e8276ee.png",
+      "paper": "https://openreview.net/forum?id=xqwa1hjxba",
+      "conference": "https://openreview.net/forum?id=xqwa1hjxba",
+      "pdf": "https://openreview.net/pdf?id=xqwa1hjxba#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 多模态图中新类别的提议与验证",
+      "content": {
+        "zh-CN": {
+          "heading": "多模态图中新类别的提议与验证",
+          "analysis": "顶部粉色横带按时间提出新类别验证问题，底部以蓝绿橙紫四栏逐步展开。分组圆点在各阶段复现，末栏以勾叉明确接纳或保留原类别空间两种结果。",
+          "draw": "先用五个小场景展示类别随时间演化及候选验证需求。下方将多模态编码、类别匹配、提议与证据核验、选择性扩展分栏，末栏汇合三个评分后再分支。",
+          "revise": "将绿栏的三组判定式分行居中，给橙栏提议集和验证集之间的连线增加间距。逐字保留原判定符号、三项评分和接纳门槛，不自行改写不等式。"
+        }
+      }
+    },
+    {
+      "id": "22b9c8ab3dd0",
+      "title": "Learning to Revise Reasoning with Segment-wise On-Policy Distillation",
+      "authors": "Yuxiang Zhang, Ding Cao, Shuting Cui, Lei Wang, Weijieying Ren, Tianxiang Zhao",
+      "rank": "Paper",
+      "sha256": "549cedb0c049390ff2b10bb6b18aae12d0e977b83c6068324959d2e7fa9e6c96",
+      "sourcePdfSha256": "b274171139b6669abfadd2c7fccd8d010132132cc1f00e3efebd31c90e5a9f51",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.02703v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/22b9c8ab3dd0.png",
+      "paper": "https://arxiv.org/abs/2610.02703v1",
+      "conference": "https://openreview.net/forum?id=I8dR1Vqxf9",
+      "pdf": "https://arxiv.org/pdf/2610.02703v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 学生片段重写与双层修订损失",
+      "content": {
+        "zh-CN": {
+          "heading": "学生片段重写与双层修订损失",
+          "analysis": "左上蓝色熵曲线和橙色框定位待改写段，左下绿色教师给出新稿。右侧淡紫区域上下分列词元蒸馏与片段偏好，末端两条线汇到同一损失式。",
+          "draw": "让熵曲线与下方序列共用位置轴，以虚框标出枢轴和目标片段。将前缀与片段交给教师，连出修订单元，右侧分别画遮蔽后的词元评分和两版本偏好比较。",
+          "revise": "把右缘两条损失回线与底部更新框错开，加大教师、学生和参考模型下标。保留遮蔽开关顺序、教师新稿优于原段的偏好方向以及总损失中的权重。"
+        }
+      }
+    },
+    {
+      "id": "08bd0b14c4d9",
+      "title": "SkillScriptBench: Benchmarking Self-Evolution of Executable Agent Skill Packages Beyond Markdown",
+      "authors": "Yuxuan Liu, Haoran Li, Yuhao Zhang, Jiahe Guo, Hongyu Luo, Wenbin Hu, Huihao Jing, Kawai Chung, Junle Chen, Changxuan Fan, Qing Zong, Lingyun Xie, Yangqiu Song",
+      "rank": "Paper",
+      "sha256": "b668c35cb060771e1004f5d1c7a6f0c35685698c798fe8d78a9d9fea1bcb5a81",
+      "sourcePdfSha256": "0c8767ec4c7b5e21a45767235119ecbe63248c77318e24933624a5e8adc13566",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.04008v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/08bd0b14c4d9.png",
+      "paper": "https://arxiv.org/abs/2610.04008v2",
+      "conference": "https://openreview.net/forum?id=QsRBZC16Cv",
+      "pdf": "https://arxiv.org/pdf/2610.04008v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 脚本技能的评测缺口与语法树修订",
+      "content": {
+        "zh-CN": {
+          "heading": "脚本技能的评测缺口与语法树修订",
+          "analysis": "三块竖栏以灰蓝线描图标串起诊断、基准构造和修订，中央把同一包与请求下的四种状态并置，右侧树图将修改目标与需保留的行为分别引出。",
+          "draw": "在左栏用虚线问号指出文档和脚本的关联，中央按筛选、准备、分组和验证组织样本，右栏从需求和版本信息引出语法树分析，再连接节点编辑与文档对齐。",
+          "revise": "提高脚本错误标识的红色对比度，将中栏真实修复与受控修复分支隔开，保留四种匹配状态、验证图例以及修订目标和保留约束各自的连线。"
+        }
+      }
+    },
+    {
+      "id": "f37ee3e39731",
+      "title": "GrowPage: On-Demand KV Budgeting for Efficient LLM Reasoning Serving",
+      "authors": "Qiankun Ma, Yanjiang Zhou, Zinan Xiong, Haofei Wang, Zhen Song, Yang Xiang, Ziyao Zhang, Hairong Zheng",
+      "rank": "Paper",
+      "sha256": "e94e5c8ca227eeee3192201e8dfe3d39da83c72804b1f7ce17ebc88d94c28ac4",
+      "sourcePdfSha256": "8ebb09c1f50ffbe5ca156dcf7cb127cd7a854a42113c509fbe094255ff621b5a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=yitLfD5yIm",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/f37ee3e39731.png",
+      "paper": "https://openreview.net/forum?id=yitLfD5yIm",
+      "conference": "https://openreview.net/forum?id=yitLfD5yIm",
+      "pdf": "https://openreview.net/pdf?id=yitLfD5yIm#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 4",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 缓存满页时的压缩与扩页分流",
+      "content": {
+        "zh-CN": {
+          "heading": "缓存满页时的压缩与扩页分流",
+          "analysis": "上半蓝色槽位与红色满载标志解释触发时机，下方两张淡紫柱图将长短时查询转为比例差。绿橙两栏使用同一初始页表，浅棕新槽直观标出两种处置的落点。",
+          "draw": "先画四组已占用槽与下方物理页号，把新词元分成键值状态和查询两支。下方左区上下排列注意力排序图，用两项比例之差连接右区，在同一基线上比较压缩保页和新增一页。",
+          "revise": "给顶部两个红色触发箭头分别留出间隔，放大底部更新前后的页号。保留比例差的相减次序、两种严格不等式、槽位原始编号及新状态最终所在页。"
+        }
+      }
+    },
+    {
+      "id": "b6d26d17a8e9",
+      "title": "WaterMoE: Expert-Routing-based Watermarking for High Fidelity and Efficiency",
+      "authors": "Z Sun, Q Jiang, S Sheng, L Xiang",
+      "rank": "Paper",
+      "sha256": "b621a6ebf8eeaab0e0d285fdfa027d63132ed667f1a2fbdb334fc1e8ab9ffc08",
+      "sourcePdfSha256": "fac819d6ff54a0bf31cf39eeef4ad81376af74b6e0340723402e70c82bc27d73",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=WzAAxUKLPF",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/b6d26d17a8e9.png",
+      "paper": "https://openreview.net/forum?id=WzAAxUKLPF",
+      "conference": "https://openreview.net/forum?id=WzAAxUKLPF",
+      "pdf": "https://openreview.net/pdf?id=WzAAxUKLPF#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 专家路由水印的分层嵌入与检测示意",
+      "content": {
+        "zh-CN": {
+          "heading": "专家路由水印的分层嵌入与检测示意",
+          "analysis": "宽幅左栏以绿色索引表、三级柱形和专家列表对齐路由选择，蓝色竖条另示嵌入向量。右栏上下排列三组词元，中间插入层表，便于区分专家索引与文本位置。",
+          "draw": "将框架分成左右两区，左侧按路由、分值变化、专家选择、加权输出铺开，单列传往下一层的索引。右侧沿层号排选中标记，下方并列对照两条等长文本序列。",
+          "revise": "拉开三组小柱图的上下间距，让增量标签与专家编号分处两行。保留各级柱高、绿色格所在位置、向量与索引两条不同输出，以及右侧似然比较的对象。"
+        }
+      }
+    }
+  ]
+}

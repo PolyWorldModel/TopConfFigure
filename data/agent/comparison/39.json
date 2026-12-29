@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 39,
+  "pages": 57,
+  "next": "data/agent/comparison/40.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "881318fb99bb",
+      "title": "CHiP: Cross-modal Hierarchical Direct Preference Optimization for Multimodal LLMs",
+      "authors": "Jinlan Fu, Shenzhen Huangfu, Hao Fei, Xiaoyu Shen, Bryan Hooi, Xipeng Qiu, See-Kiong Ng",
+      "rank": "Paper",
+      "sha256": "503132c55bfe5c63bd144efcb9928843672d4f8787da108970dd25b93e52c914",
+      "sourcePdfSha256": "741db4e15fa292bb2bcb5c00b8068c7f3433610d6050e6a486df48881e613cde",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=7lpDn2MhM2",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/881318fb99bb.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/e1c73e9595126794186536cfbbed012f-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30804",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/e1c73e9595126794186536cfbbed012f-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 2",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 固定指令下的文本与视觉偏好配对",
+      "content": {
+        "zh-CN": {
+          "heading": "固定指令下的文本与视觉偏好配对",
+          "analysis": "三组圆角框从左至右引入更多比较对象，淡绿和浅粉标明偏好两端，浅蓝大于号与加号区分排序和目标组合。末组气泡中的星形和三角形定位文本片段。",
+          "draw": "用圆形、缺角卡片和气泡分别代表指令、图像和回复。先比较纯文本回复，再加入固定图像，末栏并排放置分层文本比较与固定回复的图像比较，底边逐组写出奖励不等式。",
+          "revise": "为末栏两组虚框标题增加顶边距，并加深浅蓝比较符。勿改动不同面板中保持相同的变量，尤其视觉偏好两边的回复应一致，图像下标和文字片段符号须逐一对应。"
+        }
+      }
+    },
+    {
+      "id": "829ba39a8ea4",
+      "title": "DeFT: Decoding with Flash Tree-attention for Efficient Tree-structured LLM Inference",
+      "authors": "Jinwei Yao, Kaiqi Chen, Kexun Zhang, Jiaxuan You, Binhang Yuan, Zeke Wang, Tao Lin",
+      "rank": "Paper",
+      "sha256": "b32df22fa9cf3882709dbfb7f098ed72fb31a2972a40828cd7bb0e1df96f4cfc",
+      "sourcePdfSha256": "3d4b09c4e0fe48d7f4f2bae6fffd925d864dfaf87ef7cf3501b3db82d791790a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=2c7pfOqu9k",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/829ba39a8ea4.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/a6df53f082619d02b9fad64a022e5de3-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/31131",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/a6df53f082619d02b9fad64a022e5de3-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "结构对照 以共享缓存串联四种树式解码",
+      "content": {
+        "zh-CN": {
+          "heading": "以共享缓存串联四种树式解码",
+          "analysis": "浅蓝块标记可复用缓存，绿黄块分开独有提示和生成段。先以两条独立序列作参照，再沿纵向展开分叉、搜索历史与粉色草稿树，能逐层定位重复利用的部分。",
+          "draw": "在竖版上方放两行顺序解码和三色图例，下方并排绘制共享提示与共享样例两种分叉。继续展开两层搜索树，末段画草稿词元树、验证序列以及指回当前步骤的缓存箭头。",
+          "revise": "放宽底部粉色词元树与验证箭头之间的空白，缩短多步推理小标题的下划线。保留每个分支的父子索引、共享历史边界、验证通过的词元次序和当前步红框。"
+        }
+      }
+    },
+    {
+      "id": "f61265c0c742",
+      "title": "DEPT: Decoupled Embeddings for Pre-training Language Models",
+      "authors": "Alex Iacob, Lorenzo Sani, Meghdad Kurmanji, William F. Shen, Xinchi Qiu, Dongqi Cai, Yan Gao, Nicholas D. Lane",
+      "rank": "Paper",
+      "sha256": "d7487bd0883863d5b20d8edbb486eb59fdb2f0e1d11e1dd5c055f3b383d4c0dc",
+      "sourcePdfSha256": "35be711120caf007e78a88b0c68905aff646e081eccc73bbb6ba24c8cdb03bae",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=vf5aUZT0Fz",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/f61265c0c742.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/20ceffa1fcec0f882868e5b891e3e7fa-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/27901",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/20ceffa1fcec0f882868e5b891e3e7fa-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 四象限对照词嵌入训练与聚合",
+      "content": {
+        "zh-CN": {
+          "heading": "四象限对照词嵌入训练与聚合",
+          "analysis": "十字细线分开四种方案，每格左端都从蓝绿语料出发，条纹矩形代表嵌入层，红色圆角块代表主干。右侧聚合算式与中间被划去的条纹直接展示组件差异。",
+          "draw": "把基准和三种变体排成二乘二矩阵。沿各格横向依次放语料、分词器、数据圆柱、训练节点及服务器，给传输箭头加步骤编号，以分色条纹和删线说明各节点处理的嵌入范围。",
+          "revise": "将挤在十字交点的方案名分别移至对应象限的上沿，放大节点和服务器间的微型编号。保持分词器共享方式、嵌入删线位置、回传方向和各组合并算式不变。"
+        }
+      }
+    },
+    {
+      "id": "69e757da265c",
+      "title": "Dynamic Low-Rank Sparse Adaptation for Large Language Models",
+      "authors": "Weizhong Huang, Yuxin Zhang, Xiawu Zheng, Yang Liu, Jing Lin, Yiwu Yao, Rongrong Ji",
+      "rank": "Paper",
+      "sha256": "77bcbde25fe3755d9c8db2ba55b96ce3ddaef2e3d48c552405539d13906e2e01",
+      "sourcePdfSha256": "ea46ec387eb222d31534767f77d356ccb88418aa47e5503735ea7a7d4aa6a4a7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=oXh0939Zzq",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/69e757da265c.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/675dc71676eb3bec5326824365a9bac2-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28352",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/675dc71676eb3bec5326824365a9bac2-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 用稀疏点阵与梯形宽度对照逐层秩分配",
+      "content": {
+        "zh-CN": {
+          "heading": "用稀疏点阵与梯形宽度对照逐层秩分配",
+          "analysis": "蓝色和浅橙点阵分别表示底座与适配权重，空心叉圈标出稀疏位置，粉色梯形的窄边对应秩。红虚箭头把动态微调前后分开，末端两列的空位可以直接对照。",
+          "draw": "将统一配置放左侧，动态配置的初始与微调结果放中右两侧。每组画上下两层权重点阵，右接成对梯形并在腰部标秩，用底部弧线与叉勾符号标明能否合并。",
+          "revise": "将中间红色微调文字与虚线箭头居中对齐，为下沿弧线和合并说明留白。不要移动任何叉圈，保持两层秩箭头各自的跨度以及冻结和训练图标的归属。"
+        }
+      }
+    },
+    {
+      "id": "6094a0ff4efe",
+      "title": "Everything is Editable: Extend Knowledge Editing to Unstructured Data in Large Language Models",
+      "authors": "Jingcheng Deng, Zihao Wei, Liang Pang, Hanxing Ding, Huawei Shen, Xueqi Cheng",
+      "rank": "Paper",
+      "sha256": "e227d84220498da3f191872ae1a7937818a2ba98fa6f5606d66eb45040e0f250",
+      "sourcePdfSha256": "61142c22affcb3ee4799cb4ed944400f3277c3e8314794c69f46f27782d97960",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=X5rO5VyTgB",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/6094a0ff4efe.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/02763667a5761ff92bb15d8751bcd223-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29325",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/02763667a5761ff92bb15d8751bcd223-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 从局部键值到跨层跨词元编辑",
+      "content": {
+        "zh-CN": {
+          "heading": "从局部键值到跨层跨词元编辑",
+          "analysis": "两侧网络沿共同基线展开，黄色方块指示所考虑的词元，绿色图元显示知识参数。橙蓝箭头分别定位键和值，左右跨度的差异把局部和非局部编辑区分开来。",
+          "draw": "沿横向绘制两个层叠网络，以竖虚线分开。左边高亮局部模块，右边同时展示横向扩层与斜向词元扩展。将键值标签落在同一水平线上，底部用共用图例解释颜色和描边。",
+          "revise": "为左侧词元标注留出独立空间，避免文字压在黄色方块和输入箭头上。保留右侧扩展方向、固定与编辑参数的边框区别以及两栏键和值的具体取点。"
+        }
+      }
+    },
+    {
+      "id": "6f44800f6bb3",
+      "title": "GenARM: Reward Guided Generation with Autoregressive Reward Model for Test-Time Alignment",
+      "authors": "Yuancheng Xu, Udari Madhushani Sehwag, Alec Koppel, Sicheng Zhu, Bang An, Furong Huang, Sumitra Ganesh",
+      "rank": "Paper",
+      "sha256": "b726363e45c63b52d41d0d4c2d841acbe8c9fa6c95c2838bf1117d984c3f205f",
+      "sourcePdfSha256": "85fdc538c423cb14b7b07ef4d9324bc66906b185dea7990bba35c27e145d2b1a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=J0qTpmbSbh",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/6f44800f6bb3.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/b7a55b1fa8f2500299e1af3562a1191d-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30136",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/b7a55b1fa8f2500299e1af3562a1191d-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 上下对齐的下一词元奖励路径",
+      "content": {
+        "zh-CN": {
+          "heading": "上下对齐的下一词元奖励路径",
+          "analysis": "浅灰和浅蓝两行共享输入、候选词与右侧三列珊瑚色分数条。绿色宽箭头占据上行完整续写句的位置，清楚标出两种奖励模型在打分前的计算差别。",
+          "draw": "把同一前缀与候选词竖列复制到上下两行，上行逐词展开完整句子，下行用绿色箭头直达逐词奖励。让奖励分数、基础模型分数与总分按候选词对齐，用加号、等号及取样箭头连接。",
+          "revise": "为上行较长的续写句和第一列分数条留出间距，缩小表情符号，避免挤压列名。保留下行词表省略号、每根条的相对长度、两种得分的相加关系与最终样本。"
+        }
+      }
+    },
+    {
+      "id": "3f6f4a01e302",
+      "title": "IgGM: A Generative Model for Functional Antibody and Nanobody Design",
+      "authors": "Rubo Wang, Fandi Wu, Xingyu Gao, Jiaxiang Wu, Peilin Zhao, Jianhua Yao",
+      "rank": "Paper",
+      "sha256": "3c5b5e7bc9dfd64ccb82d04dbff3ee298a2ad7fda6242679593640c21663ba9c",
+      "sourcePdfSha256": "6413c2606c21751170cbcfd75b4be2e07ba693588bea286f6dc2bb0e98493d75",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=zmmfsJpYcq",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/3f6f4a01e302.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/fa5b423e24b442180bcd4e13ae75a27f-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/27650",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/fa5b423e24b442180bcd4e13ae75a27f-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 抗体局部放大与双路径结构对照",
+      "content": {
+        "zh-CN": {
+          "heading": "抗体局部放大与双路径结构对照",
+          "analysis": "左上以粉紫两色区分链条，通过虚框将整体轮廓对应到局部带状图。下方两支箭头指向同一结果框，黄色片段和绿色轮廓让图例可跨面板复用。",
+          "draw": "先以简化轮廓表示整体和选中区域，再用引线过渡到局部结构视图。下方分两层摆放待比较的图示，在右侧统一安排结果和四色图例，让同类部件在各视图中保持同色。",
+          "revise": "拉开左上放大框与分区虚线的距离，增强黄色段在白底上的轮廓。沿用原图的链条配色、局部编号、两种箭头样式和结构相对位置，避免改变图示所比较的对象。"
+        }
+      }
+    },
+    {
+      "id": "8272df775484",
+      "title": "MIRAGE: Evaluating and Explaining Inductive Reasoning Process in Language Models",
+      "authors": "Jiachun Li, Pengfei Cao, Zhuoran Jin, Yubo Chen, Kang Liu, Jun Zhao",
+      "rank": "Paper",
+      "sha256": "4e8adc6e417cb72068c49d2e02f562df30f9f4a1ec2ee44ebde0c8af02ea7c9f",
+      "sourcePdfSha256": "bd25703a9e3e846f3b549fb5a390f42aed120fb5f2f11980f47a8ad37c9acea5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=tZCqSVncRf",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/8272df775484.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/b782a3462ee9d566291cff148333ea9b-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28046",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/b782a3462ee9d566291cff148333ea9b-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 同一答案背后的规则与近邻推理",
+      "content": {
+        "zh-CN": {
+          "heading": "同一答案背后的规则与近邻推理",
+          "analysis": "浅蓝通栏标题先给出共享事实，再把规则归纳和实例推断分成两行。左右两列的红叉绿勾在上行不同、下行相同，突出推理依据和答案正确性之间的区别。",
+          "draw": "先列一排输入输出样例，随后将两种推理方法置于平行列中。第一行分别填入推测的规则与判断标记，第二行从同一新问题出发，用虚线气泡写明依据再落到答案。",
+          "revise": "增大虚线依据框与最终答案之间的垂直间隔，列名可在上方重复以便查读。保持观察向量、两种规则表达式、近邻案例及上行一对一错和下行均正确的标记。"
+        }
+      }
+    }
+  ]
+}

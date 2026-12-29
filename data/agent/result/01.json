@@ -1,8 +1,8 @@
 {
   "purpose": "result",
   "page": 1,
-  "pages": 1,
-  "next": null,
+  "pages": 2,
+  "next": "data/agent/result/02.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
     "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
@@ -133,6 +133,130 @@
           "analysis": "三幅图按模型分列，横轴都是输入长度，纵轴都是 log PPL。红色基线和不同颜色的压缩策略贯穿三图，前段重叠与后段分离形成视觉重点。\n\n横轴终点和纵轴范围都不完全一致。读分叉位置时要看实际刻度。左图图例附近有曲线穿过，复用时宜把图例移出数据区。",
           "draw": "请用我的原始数据按模型横排曲线图，固定基线样式和各策略映射，保留真实横坐标与指标变换。仅在实验设置给出明确阈值时标参考线。若需要报告首次分离点，先说明判定标准，不能目测后当作测量结果。交付绘图脚本和矢量图。",
           "revise": "把我图中每个面板的图例移到公共区域，保留每条曲线的采样点、范围、线性或对数变换。重叠曲线用线型区分，不人为平移。检查图例文字、模型名和横轴终点，核对差异发生在相同的真实坐标还是相同的相对位置。"
+        }
+      }
+    },
+    {
+      "id": "69fcebcbb33d",
+      "title": "LLMs Get Lost In Multi-Turn Conversation",
+      "authors": "Philippe Laban, Hiroaki Hayashi, Yingbo Zhou, Jennifer Neville",
+      "rank": "Paper",
+      "sha256": "775c0a1c8442473721004c4fbca5b0b193251e7cfeb7ad72af4b952e578947d1",
+      "sourcePdfSha256": "d2b5f711528c08ecf44e4112b2b490de3c2ad84148a904ecb6377e913a2cee42",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=VKGTGGcwl6",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/69fcebcbb33d.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/59f6421e64707225fdf5b28840679a07-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009146",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/59f6421e64707225fdf5b28840679a07-Paper-Conference.pdf#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "result",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验结果 单轮与多轮对话的配对散点迁移",
+      "content": {
+        "zh-CN": {
+          "heading": "单轮与多轮对话的配对散点迁移",
+          "analysis": "左右对话分别落在淡蓝和米黄背景中，中央用同色圆点复现两种设置。每条细箭头连接同一模型的两次测量，能力与不可靠性两轴使变化方向直观可读。",
+          "draw": "两翼各排一个对话实例，分别显示一次给齐条件和分轮补充条件。中间以不可靠性为横轴、能力为纵轴，把同一模型的两点用箭头相连，在右上角另列原图的两项相对变化。",
+          "revise": "将左侧密集模型名用短引线移到点群外，让浅灰斜注释与连线保持距离。不得移动数据点、反转箭头或交换坐标轴，保留两项百分比的符号和对话正误标志。"
+        }
+      }
+    },
+    {
+      "id": "ae5123c5cec1",
+      "title": "Neon: Negative Extrapolation From Self-Training Improves Image Generation",
+      "authors": "Sina Alemohammad, Zhangyang Wang, Richard Baraniuk",
+      "rank": "Paper",
+      "sha256": "75c7431195fc3c0d332d71c2f2bc82101770826ed472a08326036ad791404567",
+      "sourcePdfSha256": "5c1f03d4c5ccdd0b85fbbba3fafc43810fba4483ddbec5aa29f155a9a6096292",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=kpLRYtPGt3",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/ae5123c5cec1.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/a9456f2962b306f99be4a0f99448df4b-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007746",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a9456f2962b306f99be4a0f99448df4b-Paper-Conference.pdf#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "result",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验结果 两行五列并看生成图像的局部质感",
+      "content": {
+        "zh-CN": {
+          "heading": "两行五列并看生成图像的局部质感",
+          "analysis": "白色细缝把汽车、金鱼、城堡和两种鸟类分成五列，上下行保持同类主体。红车对绿背景、蓝黄羽毛对暗背景，能分别观察运动轮廓与细节纹理。",
+          "draw": "将基线放上排，改进模型放下排，按主体类别纵向配对五组生成样例。用统一方格和细白间隔，保留每张图的原始构图差异，让车辆边缘、鱼鳍、建筑和羽毛都有清楚的观察位置。",
+          "revise": "在左侧留出窄栏写明两行对应的模型，给每列加简短主体标签。鱼的数量、建筑视角和鸟的取景范围都应照原样保留，避免将同类生成样例误作逐像素对齐结果。"
+        }
+      }
+    },
+    {
+      "id": "2b989e7e0e56",
+      "title": "Text-to-3D by Stitching a Multi-view Reconstruction Network to a Video Generator",
+      "authors": "Hyojun Go, Dominik Narnhofer, Goutam Bhat, Prune Truong, Federico Tombari, Konrad Schindler",
+      "rank": "Paper",
+      "sha256": "6ff9b5443008abec9863e285599a28025260a9b7607ec58401b8d1c8aba3d7c3",
+      "sourcePdfSha256": "149ec80439c92a7fc787ac7fdf9ec6350d1bea292fe16756200ed2598eb179f3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.13454v2",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/2b989e7e0e56.png",
+      "paper": "https://arxiv.org/abs/2510.13454v2",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007802",
+      "pdf": "https://arxiv.org/pdf/2510.13454v2#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "result",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验结果 文本生成三维场景的双区样例集",
+      "content": {
+        "zh-CN": {
+          "heading": "文本生成三维场景的双区样例集",
+          "analysis": "白底版面以竖虚线分成宽窄两区，左边四幅高斯场景各配一枚彩色深度插图，右边上下放置两幅点图，斜体提示词就近说明各自输入。",
+          "draw": "按输出表示形式分组，左侧两行两列排布三维渲染结果并把对应深度图放在右下角，右侧单列展示点图，场景下方逐一标记生成提示。",
+          "revise": "将左侧四枚深度图调整到统一显示宽度并避开场景主体，保留不同表示的原始缺失区域、提示词省略位置以及生成图和深度图的逐一配对。"
+        }
+      }
+    },
+    {
+      "id": "34fb0986695a",
+      "title": "Photon: Speedup Volume Understanding with Efficient Multimodal Large Language Models",
+      "authors": "Chengyu Fang, Heng Guo, Zheng Jiang, Chunming He, Xiu Li, Minfeng Xu",
+      "rank": "Paper",
+      "sha256": "db336e5c5f67c38a6cb55331386744471e4ef2dff59426fccce6e464191342c4",
+      "sourcePdfSha256": "b120423c5b6f8f0916e03f797b5f94fa3614af26df0cf55f3eec54c31dc90550",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=xsSJw6jJBL",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/34fb0986695a.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/633780c1344d0c95e4d2dd3431fe08d9-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006614",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/633780c1344d0c95e4d2dd3431fe08d9-Paper-Conference.pdf#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "result",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验结果 以模型名为中心的紫色性能图组",
+      "content": {
+        "zh-CN": {
+          "heading": "以模型名为中心的紫色性能图组",
+          "analysis": "灰白分块围绕居中的模型名展开，左侧紫色实柱与虚框呈现显存和时间差异，右上用同色词元串演示筛选过程，底部柱图与雷达图承接两套评测。",
+          "draw": "按三栏组织画布，中央放模型名称，上方对照切片与体积表示，下方并排比较两种问答形式。左栏纵排显存和耗时，右栏将词元调度置于多指标雷达图上方。",
+          "revise": "加深浅紫虚框中的耗时读数，扩大底部模型名称及柱顶小数的字号。保留显存溢出标记、训练和推断各自的加速倍数、筛选后的词元序列及雷达图轴序。"
         }
       }
     }

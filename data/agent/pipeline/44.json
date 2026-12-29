@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 44,
+  "pages": 56,
+  "next": "data/agent/pipeline/45.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "2207eab37482",
+      "title": "STRIDE: Learnable Stepwise Language Feedback for LLM Reasoning",
+      "authors": "Junjie Zhang, Guozheng Ma, Shunyu Liu, Zetian Hu, Yongcheng Jing, Ting-En Lin, Yongbin Li, Dacheng Tao",
+      "rank": "Paper",
+      "sha256": "f001e21a28bd4060c323c3495ca35435b405be3425ba9c484dc9cf251b3e615c",
+      "sourcePdfSha256": "439598ca236796b3d7fd69049ecd0702af310dd4a1a42956a470ad414833ca06",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.18851v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/2207eab37482.png",
+      "paper": "https://arxiv.org/abs/2605.18851v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/148237",
+      "pdf": "https://arxiv.org/pdf/2605.18851v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 三阶段训练与首错定位示意",
+      "content": {
+        "zh-CN": {
+          "heading": "三阶段训练与首错定位示意",
+          "analysis": "浅蓝和浅绿上下两框交代生成器与验证器各自的更新，米色大框放大轨迹重定向。右上逐步核验表以红框钉住首次失败，正好解释下方前缀为何截在不同位置。",
+          "draw": "将两套优化环放在左侧，用不同底色区分奖励和验证信号。右栏上部并排画失败轨迹与逐步核验表，下部从已验证前缀分出多条续写路线，逐行标出成功或失败。",
+          "revise": "拉开首次错误红框与右侧折线标注的距离，把续写结果的勾叉对齐成列。保持三阶段更新方向、首次失败的位置、此前可选前缀和各条续写的实际结果。"
+        }
+      }
+    },
+    {
+      "id": "e0455122adf9",
+      "title": "Statistical Matching via Schr\\\"odinger Bridge beyond Conditional Independence",
+      "authors": "Eunho Koo, Tongseok Lim, Jinwon Sohn",
+      "rank": "Paper",
+      "sha256": "5c649190a2aee0b01bf8c7c73971e68a7f18d89ed9e63072b77a58dc309ca19c",
+      "sourcePdfSha256": "8d4bb195051d7ec85f4ef48ac2823ca212609dd2937067922a6ed888842be75b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.22770v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/e0455122adf9.png",
+      "paper": "https://arxiv.org/abs/2606.22770v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/155896",
+      "pdf": "https://arxiv.org/pdf/2606.22770v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 双向插补前后的边缘分布与矩阵",
+      "content": {
+        "zh-CN": {
+          "heading": "双向插补前后的边缘分布与矩阵",
+          "analysis": "黑、橙、绿三色矩阵将变量身份固定下来，空列变成浅色填充列后，读者能看出两组数据各自补了什么。贯穿中轴的分布图则把边缘观测和联合估计联系起来。",
+          "draw": "以留空的联合平面和两侧边缘直方图开场，把两组观测矩阵分置桥模型的上下方。补全后仍沿用原列序，以浅色标记插补值，在右栏合并矩阵并向下连接预测与留出评估。",
+          "revise": "给中部散点图上、下两条条件分布公式增加独立留白，把合并括号移出公式区。保留观测与插补的色深差别、两个方向的条件变量和最终训练与留出集的分隔。"
+        }
+      }
+    },
+    {
+      "id": "62995bf121d4",
+      "title": "Soft Contamination Means Benchmarks Test Shallow Generalization",
+      "authors": "Ari Spiesberger, Juan J. Vazquez, Nicky Pochinkov, Tomáš Gavenčiak, Peli Grietzer, Gavin Leech, Nandi Schoots",
+      "rank": "Paper",
+      "sha256": "b521f9b2fd68d845fe4e6532ab7148d5e272e66f0fa9b488020c67f854303cef",
+      "sourcePdfSha256": "eb6812620f12542a0b28d8a2d467d61a8543f3900b32c82479bacb47ef0a870b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.12413v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/62995bf121d4.png",
+      "paper": "https://arxiv.org/abs/2602.12413v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/152288",
+      "pdf": "https://arxiv.org/pdf/2602.12413v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 基准污染检测与微调实验共用输入",
+      "content": {
+        "zh-CN": {
+          "heading": "基准污染检测与微调实验共用输入",
+          "analysis": "淡紫框横向串起嵌入、相似度匹配与两轮判定，橙框在下层分为两项微调实验，灰白端点突出共用数据与不同输出。",
+          "draw": "从左侧上下两种数据源汇入嵌入步骤，沿紫色主线画到污染比例统计，在下半区从基准集引出合成重复样本和两条评估路径。",
+          "revise": "把终审框下的紫色虚线与上方灰色折线错开，突出它们各自的落点，保留匹配数量、微调样本类型和跨模型评估分支。"
+        }
+      }
+    },
+    {
+      "id": "eb43a510f954",
+      "title": "SMILE: Bridging Continuous Optimization and Discrete Symbolic Recovery",
+      "authors": "Mansooreh Montazerin, Antonio Ortega, Ajitesh Srivastava",
+      "rank": "Paper",
+      "sha256": "83970ba7e6c587829155b6b5101e82a3540423b803030fe1ae94f46c556915bd",
+      "sourcePdfSha256": "01f0183aedb37c4cbaa0c304ef5cfb013f7333d51d66bbe381109ec640e4f737",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.04639v3",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/eb43a510f954.png",
+      "paper": "https://arxiv.org/abs/2609.04639v3",
+      "conference": "https://neurips.cc/virtual/2026/poster/152682",
+      "pdf": "https://arxiv.org/pdf/2609.04639v3#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 符号表达式搜索的分支与回路",
+      "content": {
+        "zh-CN": {
+          "heading": "符号表达式搜索的分支与回路",
+          "analysis": "左端深蓝圆柱存放候选表达式，绿色柱图和红圈指出变量选择。橙色箭头将两条训练支路与右侧连续优化连接，绿色菱形把返回训练和结束两种情况分清。",
+          "draw": "从表达式库画箭头到变量扫描柱图，按判断分成直接训练与固定变量后的分步训练。用红叉标注被剪连接，右边依次放表达式生成、参数拟合与舍入表，再以菱形分出结束和重训路线。",
+          "revise": "将穿过上下网络之间的判断文字移到转折外侧，给底部合并长箭头预留独立通道。保留固定变量的下标、两个训练深度、剪枝位置和舍入表数值。"
+        }
+      }
+    },
+    {
+      "id": "e35ad92d7a9c",
+      "title": "CoupledFlow: One-Step Neural Operators for Coupled Multi-Physics PDEs",
+      "authors": "Trong Khiem Tran, Minh Long Bui, Phi Le Nguyen, Mrinal Sen, Sanjay Srinivasan, Trong Nghia Hoang, Jana Doppa",
+      "rank": "Paper",
+      "sha256": "116d720b1cb58503f0348ec15e7b932682df5b8def525cfae75fa6b862eb6752",
+      "sourcePdfSha256": "c6b5eb286bfe4d5b653cdac3f67b1517a84ba4e513caa9dcf2e03b9a90604bde",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.10945v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/e35ad92d7a9c.png",
+      "paper": "https://arxiv.org/abs/2611.10945v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/155294",
+      "pdf": "https://arxiv.org/pdf/2611.10945v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 多物理场耦合与单步预测",
+      "content": {
+        "zh-CN": {
+          "heading": "多物理场耦合与单步预测",
+          "analysis": "三栏深蓝标题下用橙绿紫区分三个过程，左栏成对场图与右栏预测图上下对齐，中部突出关联速度和一致性约束，便于逐行追溯。",
+          "draw": "在左栏把成对场图按过程排列并连接至耦合插值，中央用输入、网络和分量输出展开结构筛选，右栏以同样行序对照初态与单步预测。",
+          "revise": "拉开左侧三组弯箭头与场图边界，放大中间过程上标和时间标记，保留跨过程一致性公式编号、色序及右侧单次推理关系。"
+        }
+      }
+    },
+    {
+      "id": "f3032613084d",
+      "title": "Seeing Isn't Enough: Unlocking Visual Reasoning by Bridging the Reasoning-Access Gap with TIGER",
+      "authors": "Gregory Kang Ruey Lau, Minh Huynh Nguyen, Bryan Kian Hsiang Low",
+      "rank": "Paper",
+      "sha256": "ea59730a606057aff0b5d13e34174c1e07f82744887e2c9b073c84b4b41da548",
+      "sourcePdfSha256": "68eb265802e53673a12c0356ec7712cc721678e1b91ce911ab933d782aabd0fc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.10552v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/f3032613084d.png",
+      "paper": "https://arxiv.org/abs/2611.10552v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/152182",
+      "pdf": "https://arxiv.org/pdf/2611.10552v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 图文同题筛选与三类训练方案",
+      "content": {
+        "zh-CN": {
+          "heading": "图文同题筛选与三类训练方案",
+          "analysis": "上层将同一道代数题按文字和图片并行送入模型，用绿勾红叉展示筛选条件，下层绿色奖励回路与黄蓝基线并列，突出了训练信号差别。",
+          "draw": "先配对展示同题两种输入和各自作答，用分叉验证符号标出同时满足的筛选条件，再把训练集分送至奖励学习、监督学习和偏好学习。",
+          "revise": "扩大上层答案上下标与验证图标的间距，给偏好排序两条虚线留出分叉空间，保留文本正确且图像错误的联合条件及各训练目标。"
+        }
+      }
+    },
+    {
+      "id": "3c75c1c5443d",
+      "title": "UtoMe: Observation-Uncertainty-Guided Token Merging for Weather Foundation Models",
+      "authors": "Yunbei Zhang, Janet Wang, Xi Xiao, Jihun Hamm, Xiao Wang",
+      "rank": "Paper",
+      "sha256": "80a4dd190ddcf6919303ce49f08018820dfc7f53a1117f00aead9d1d706e9fcc",
+      "sourcePdfSha256": "aa708aecd7317e4e45f934974fbab7ade0c614ec29d966516507d4bd7a27ef37",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.25001v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/3c75c1c5443d.png",
+      "paper": "https://arxiv.org/abs/2610.25001v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/153247",
+      "pdf": "https://arxiv.org/pdf/2610.25001v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 气象场评分与保留锚点的合并流程",
+      "content": {
+        "zh-CN": {
+          "heading": "气象场评分与保留锚点的合并流程",
+          "analysis": "三个蓝框依次容纳气象场、令牌筛选和预报，红蓝网格配合下方的锚点与合并图解说明评分怎样影响处理。最下横带另列三类不确定性来源，避免打断主流程。",
+          "draw": "将天气状态图和观测不确定性图上下对齐，各保留独立色标。中栏上部画评分网格，下部并排表示保留锚点和候选合并。右侧展示预测网络、三个预报变量与资源变化，底部并列来源方案。",
+          "revise": "放大七十二小时预报小图的变量单位与色标，增加底部三种方案的分隔留白。保留重要性与分差惩罚项的符号、训练时合并的位置，以及令牌量和计算量两种降幅。"
+        }
+      }
+    },
+    {
+      "id": "cf94c348f3f0",
+      "title": "NADS: Navigator-Guided Data Selection for Mitigating Catastrophic Forgetting in Fine-Tuning",
+      "authors": "Jianhao Zhang, Ou Wu, Yi Du",
+      "rank": "Paper",
+      "sha256": "14844ba0b9b3b6fc02a2a690e97d6fa5c3962a4f190f425fc96b2b00e92a4348",
+      "sourcePdfSha256": "346aa8de55b5184ce2768d95b367a78bdc86eea02879df6d24bf690888d488ac",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.25751v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/cf94c348f3f0.png",
+      "paper": "https://arxiv.org/abs/2610.25751v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/148869",
+      "pdf": "https://arxiv.org/pdf/2610.25751v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 导航模型筛选约束样本的折返流程",
+      "content": {
+        "zh-CN": {
+          "heading": "导航模型筛选约束样本的折返流程",
+          "analysis": "左侧窄栏以向下箭头说明导航模型如何形成，右上蓝金分布和点阵展示样本选择，右下两种色线区分学习与约束。首尾呼应的红叉、绿勾使新旧知识的状态便于比较。",
+          "draw": "先画纵向导航模型训练栏，将新旧知识状态贴近各自模型。把右侧分成选择和蒸馏两层，先用两组分布、候选池和筛选后点集表现选择过程，再画两份数据和模型间的学习与约束连接。",
+          "revise": "加深候选点阵中浅金点和末端新旧知识文字，避免候选文件图标贴近分布曲线。保留效用与多样性公式、预训练和导航模型的不同作用以及最终目标的权重系数。"
+        }
+      }
+    }
+  ]
+}

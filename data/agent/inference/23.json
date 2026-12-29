@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 23,
+  "pages": 27,
+  "next": "data/agent/inference/24.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "4a7bb99ca5d1",
+      "title": "Graph World Model",
+      "authors": "Tao Feng, Yexin Wu, Guanyu Lin, Jiaxuan You",
+      "rank": "Paper",
+      "sha256": "755547d0153b6e1d0ac8baff70b1c103a773dc569d7362ae1968e3a9dbbc243e",
+      "sourcePdfSha256": "11ab9a14396a5dbe2a8b51d0cb7f99a3bc3cf96c473d63be8a21e86557a1bb7a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/4a7bb99ca5d1.png",
+      "paper": "https://proceedings.mlr.press/v267/feng25p.html",
+      "conference": "https://proceedings.mlr.press/v267/feng25p.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 多模态状态图的动作与局部更新",
+      "content": {
+        "zh-CN": {
+          "heading": "多模态状态图的动作与局部更新",
+          "analysis": "淡蓝节点在两端保持相近的空间布局，中间以粉色节点演示目标选择，右侧红虚线圈和引线区分整图、边及节点的更新范围。",
+          "draw": "左右各画一个相邻时刻的状态图，中间上排分列节点级、边级和图级动作，下排演示两种目标获取方式，用独立图例解释连线。",
+          "revise": "拉大动作区上下两排的垂直间距，分清灰色相似性虚线与红色更新虚线，保留目标节点着色和三个层级的更新指向。"
+        }
+      }
+    },
+    {
+      "id": "7b5e3208ac47",
+      "title": "Locate-then-edit for Multi-hop Factual Recall under Knowledge Editing",
+      "authors": "Zhuoran Zhang, Yongxiang Li, Zijian Kan, Keyuan Cheng, Lijie Hu, Di Wang",
+      "rank": "Paper",
+      "sha256": "d9e69cd6cf4c2130a2a4dc19692a78aba28325dff9a302fb45f15b29ae885ee9",
+      "sourcePdfSha256": "76084dec76427d224e9fabf7622e6377978cdb5d23a7bb941f5bb4edcc1b450c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/7b5e3208ac47.png",
+      "paper": "https://proceedings.mlr.press/v267/zhang25aq.html",
+      "conference": "https://proceedings.mlr.press/v267/zhang25aq.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 跨层事实编辑与多跳查询路径",
+      "content": {
+        "zh-CN": {
+          "heading": "跨层事实编辑与多跳查询路径",
+          "analysis": "横贯中央的深蓝至青色渐变带表示由浅到深的模型层次，上方并列两种编辑提示，下方借放大镜和红叉定位多跳查询的失败位置。",
+          "draw": "用横向渐变带承载模型深度，左右两端上方分别放单跳编辑与加入关联事实的编辑示例，下方以节点链呈现查询并向上对齐检索位置。",
+          "revise": "为上方两处工具符号和边框留出间隙，分开下方放大镜与实体文字，保留示例中的原值、编辑值、问号位置和失败标志。"
+        }
+      }
+    },
+    {
+      "id": "117ac6e2e6ca",
+      "title": "Information Flow Reveals When to Trust Language Models",
+      "authors": "Rui Xu, Yi Chen, Jiujiu Chen, Sihong Xie",
+      "rank": "Paper",
+      "sha256": "d14fac34f8984f144594e0cd0a6aa782e553c4c04dc8455be3fa82d40f294480",
+      "sourcePdfSha256": "1f59ac9ff2ecaebec01324e2ca23f713374be94d98d9e08930c5a319e0281913",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/117ac6e2e6ca.png",
+      "paper": "https://proceedings.mlr.press/v306/xu26c.html",
+      "conference": "https://proceedings.mlr.press/v306/xu26c.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 从分层回溯路径到词元贡献条",
+      "content": {
+        "zh-CN": {
+          "heading": "从分层回溯路径到词元贡献条",
+          "analysis": "细竖线将画面分成问答、出现顺序和路径聚合三部分。浅绿层带衬出红蓝路径，右侧六幅小图各用一种线色，与下方彩色分段条一一呼应。",
+          "draw": "左栏用蓝橙气泡分清问题和回答，中栏在逐层对齐的节点阵列上从输出端向下追溯并编号，右栏将各条允许路径排成两行，用大括号和箭头汇入目标词元的贡献条。",
+          "revise": "放大中栏靠近白色的折线节点与层号，给右下彩条的各段补上对应路径编号。应维持回溯起点、输入顺序和分段长度，区分中栏的顺序色标与右栏的路径配色。"
+        }
+      }
+    },
+    {
+      "id": "ef7d1049f92d",
+      "title": "Judging What We Cannot Solve: A Consequence-Based Approach for Oracle-Free Evaluation of Research-Level Math",
+      "authors": "Guijin Son, Donghun Yang, Hitesh Laxmichand Patel, Hyunwoo Ko, Amit Agarwal, Sunghee Ahn, Kyong-Ha Lee, Youngjae Yu",
+      "rank": "Paper",
+      "sha256": "07c2de515dcfb2e03812fa78db098dec205fa17b6223476c5f397316d7c5c8a0",
+      "sourcePdfSha256": "2eb341d8457f416cef261bab46905034619f018623d73e5d5e695d5a88d694e5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/ef7d1049f92d.png",
+      "paper": "https://proceedings.mlr.press/v306/son26a.html",
+      "conference": "https://proceedings.mlr.press/v306/son26a.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 用邻近问题的答对比例比较候选解",
+      "content": {
+        "zh-CN": {
+          "heading": "用邻近问题的答对比例比较候选解",
+          "analysis": "左边圆角框集中交代题目和候选解，右侧从同一模型分出两列蓝勾红叉文件。下方横线把答对比例与判断分开，读者能沿两列计数核对结论。",
+          "draw": "将共享题干、两种候选条件和邻近问题写进左侧输入卡，向右连接同一求解器。用两条点线分出等宽结果列，以重叠纸张表示多次判断，列底写效用分数，最下方横排比较式。",
+          "revise": "把两叠纸张错开更多，使被前页遮挡的边线也能计数。保持两组答对比例分别为三分之二和三分之一，并保留比较结论中表示可能性的限定词。"
+        }
+      }
+    },
+    {
+      "id": "2f2335569b03",
+      "title": "DSB: Dynamic Sliding Block Scheduling for Diffusion LLMs",
+      "authors": "Lizhuo Luo, Shenggui Li, Yonggang Wen, Tianwei Zhang",
+      "rank": "Paper",
+      "sha256": "bb09761353d0f528e8e74943de93bec6f2e82956b21f80d6a4ddc2461404f7b0",
+      "sourcePdfSha256": "b899d2480c77df9c9ba42839c88f4671a76d90880b580e87733ff1814648c826",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/2f2335569b03.png",
+      "paper": "https://proceedings.mlr.press/v306/luo26o.html",
+      "conference": "https://proceedings.mlr.press/v306/luo26o.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 固定解码块的两时刻置信度对照",
+      "content": {
+        "zh-CN": {
+          "heading": "固定解码块的两时刻置信度对照",
+          "analysis": "同一词位在上下五行严格对齐。深浅黄表示候选置信度，蓝色表示已解码，灰块表示等待。两条红色注释把早期块外高置信与后期低置信误选连到对应位置。",
+          "draw": "在页首横框内放完整题目，按两次去噪时刻各排候选行和回答行，底部加黑边真值行。每四个词位分组，右侧列黄白置信色阶，用弯箭头分别说明延迟和错误提交。",
+          "revise": "将右下红字向左收窄，避免紧贴色标虚线框，为蓝色已解码格和灰色待处理块补充状态图例。保留两时刻分块边界、置信度深浅和错误词与真值的列对齐。"
+        }
+      }
+    },
+    {
+      "id": "d0f4d812bec3",
+      "title": "Induction Meets Biology: Mechanisms of Repeat Detection in Protein Language Models",
+      "authors": "Gal Pomerants, Yaniv Nikankin, Anja Reusch, Tomer Tsaban, Ora Schueler-Furman, Yonatan Belinkov",
+      "rank": "Paper",
+      "sha256": "7b06fffade30975dc6f963ac95a7286743b87bd9e4a06df67f73e21f8200d894",
+      "sourcePdfSha256": "d99f06542c62b87032d84f8c77a8d0fa8d85bb00dd0830182132daaa49df3d9e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/d0f4d812bec3.png",
+      "paper": "https://proceedings.mlr.press/v306/pomerants26a.html",
+      "conference": "https://proceedings.mlr.press/v306/pomerants26a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 遮蔽位点贯穿双侧机制图",
+      "content": {
+        "zh-CN": {
+          "heading": "遮蔽位点贯穿双侧机制图",
+          "analysis": "上下两行字母以亮绿色方格锁定待预测位置，中间黑箭头连接输入输出。左侧赭色重复模式与右侧蓝色氨基酸特征并列，底层青绿带标出两侧共有的阶段。",
+          "draw": "上下对齐输入序列和输出序列，让遮蔽格与预测格共用一条竖直轴。两翼分层摆放微型序列，用弧箭头标注意力落点、着色格标记神经元激活，再以罗马数字分组。",
+          "revise": "提高浅灰斜体说明与底部重复区间括线的对比度，在中央箭头两侧留出更宽空隙。保留两段近似重复的起止位置、各层编号及彩色双向箭头。"
+        }
+      }
+    },
+    {
+      "id": "78eabf873078",
+      "title": "UnMaskFork: Test-Time Scaling for Masked Diffusion via Deterministic Action Branching",
+      "authors": "Kou Misaki, Takuya Akiba",
+      "rank": "Paper",
+      "sha256": "67463e451237c6e22fdfc4e38d5724d186080a7b1688b469599b5c2c33d200b3",
+      "sourcePdfSha256": "97741579281a9feea708b202b596ff742fccbde163902140f5c94ecc870ed802",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/78eabf873078.png",
+      "paper": "https://proceedings.mlr.press/v306/misaki26a.html",
+      "conference": "https://proceedings.mlr.press/v306/misaki26a.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 双色解掩码搜索树与缓存路径",
+      "content": {
+        "zh-CN": {
+          "heading": "双色解掩码搜索树与缓存路径",
+          "analysis": "根节点是一整条灰色掩码，沿树枝逐层填入橙绿两种模型的结果。节点框的虚实区分搜索与缓存，波形虚线把模拟路径引向下层，叶底评分可与祖先标记对照。",
+          "draw": "从居中的灰色长条向下分叉，用橙绿箭头分别指向两种模型生成的子节点。让各节点内的色格沿用父级位置，以虚框圈出缓存节点、弯虚线指示模拟路径，在末层下方标注各自得分。",
+          "revise": "将右上图例略向上收紧，避免与绿色模拟路径相贴，给第二层左右两处分数标签留出一致空隙。逐格保持掩码状态和颜色来源，核对四个叶节点分数与内部奖励下标的对应。"
+        }
+      }
+    },
+    {
+      "id": "f1c899c0a9fd",
+      "title": "Deductive Verification of Chain-of-Thought Reasoning",
+      "authors": "Zhan Ling, Yunhao Fang, Xuanlin Li, Zhiao Huang, Mingu Lee, Roland Memisevic, Hao Su",
+      "rank": "Paper",
+      "sha256": "370f04a9d8c01d866b8061c9163ed1a9727f7d6c7b85c50a0c014fee951804d2",
+      "sourcePdfSha256": "0b324b2155faad4b56c79e57afa388687ac9092569563c2814367e2ba1c1bb66",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.03872v3",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/f1c899c0a9fd.png",
+      "paper": "https://arxiv.org/abs/2306.03872v3",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/72393bd47a35f5b3bee4c609e7bba733-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2306.03872v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 双色引线回指算术推理的验证依据",
+      "content": {
+        "zh-CN": {
+          "heading": "双色引线回指算术推理的验证依据",
+          "analysis": "上排以黑框呈现问题、蓝框呈现验证文本，下排灰色虚框包围三张绿色标题卡。橙色前提与紫色推理经同色虚线回指验证区，能查清每段引用的来源。",
+          "draw": "先在左上放完整题目，沿外侧引线进入下方编号前提表，再顺排中间推理与最终步骤。给被引用的条件和计算过程分别着色，用两根不同高度的折虚线连到右上验证框的对应句子。",
+          "revise": "将橙色与紫色等宽文字调深，扩大两根折线穿过上下框之间的间隔。保持前提序号、每步引用列表、减法数字与结果以及验证区两段同色映射不变。"
+        }
+      }
+    }
+  ]
+}

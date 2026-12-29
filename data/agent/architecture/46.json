@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 46,
+  "pages": 66,
+  "next": "data/agent/architecture/47.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "97aeb0c645cc",
+      "title": "Virtual Task Prompting for Multi-Task Scene Understanding",
+      "authors": "Zedong Wang, Yucheng Wang, Dan Xu",
+      "rank": "Paper",
+      "sha256": "209723a3cd6fcad032fc82adebf5093ba8f6c22fb671fffe45d3ce270a401c8d",
+      "sourcePdfSha256": "4b6c0a2ddba5c8616aa3b4d31cfa8f3103349c3f79165a51d4041831e946cdee",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.11041v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/97aeb0c645cc.png",
+      "paper": "https://arxiv.org/abs/2611.11041v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/154323",
+      "pdf": "https://arxiv.org/pdf/2611.11041v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 虚拟任务提示的读写与解码",
+      "content": {
+        "zh-CN": {
+          "heading": "虚拟任务提示的读写与解码",
+          "analysis": "左侧基线和中间编码器采用同向堆叠，蓝色引线拉出读写细节，绿紫小方块区分虚拟状态与任务表示，右边三条解码支路对照各自损失。",
+          "draw": "并排放置原编码器与改进编码器，将重复层中的两个接口拉到独立放大框，用彩色词元条展示读写前后状态，右侧展开多任务重加权。",
+          "revise": "加宽解码栏以容纳末端损失下标，将矩阵内的省略与复制说明移至边缘并用引线定位，保持读取写入次序和三组任务连接。"
+        }
+      }
+    },
+    {
+      "id": "9c8a7cd442a4",
+      "title": "Likelihood-free inference of phylogenetic tree posterior distributions",
+      "authors": "Luc Blassel, Noémie Sauvage, Pierre Barrat-Charlaix, Bastien Boussau, Nicolas Lartillot, Laurent Jacob",
+      "rank": "Paper",
+      "sha256": "0458cff9b14a57df5b8d5b4929686b63b0bbddd8b1ff77911bc13b9fa7eb58ec",
+      "sourcePdfSha256": "2b500b6491a57841f08b996c26c9b4c1727eca0b4beddd787b97016e6c1eecfe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.12976v4",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/9c8a7cd442a4.png",
+      "paper": "https://arxiv.org/abs/2510.12976v4",
+      "conference": "https://neurips.cc/virtual/2026/poster/153620",
+      "pdf": "https://arxiv.org/pdf/2510.12976v4#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 序列与成对表征的联动编码图",
+      "content": {
+        "zh-CN": {
+          "heading": "序列与成对表征的联动编码图",
+          "analysis": "上半幅用粉色矩阵和蓝色三角矩阵区分两类表征，紫色外积模块连接双轨。下方两侧共享中央节点表示，向左采样、向右求值的布局让两种用途容易辨认。",
+          "draw": "将两条表征通道画成上下平行的深蓝连线，在每个残差汇合点放加号。用细虚线把按位点平均后的结果引至下方中央，再朝两侧展开拓扑采样和已知树求值的不同路径。",
+          "revise": "提高跨面板平均操作虚线的对比度，让下部的双线性标签避开分叉口。保留上层十二次重复、下层重复次数表达式、矩阵维度以及左右两路相反的读取方向。"
+        }
+      }
+    },
+    {
+      "id": "ec0c5dbe8442",
+      "title": "Learning to Discover Iterative Spectral Algorithms",
+      "authors": "Zihang Liu, Oleg Balabanov, Yaoqing Yang, Michael W. Mahoney",
+      "rank": "Paper",
+      "sha256": "32316e7fe4aa195e1f72ab9600100d0265a6df60828149bf01a04250c8189096",
+      "sourcePdfSha256": "e6ffae69d3447edeccec38267b8cfa0cf13e1e74992a789a237477892772a72d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.09530v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/ec0c5dbe8442.png",
+      "paper": "https://arxiv.org/abs/2602.09530v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/148403",
+      "pdf": "https://arxiv.org/pdf/2602.09530v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 谱探测驱动的递推结构展开",
+      "content": {
+        "zh-CN": {
+          "heading": "谱探测驱动的递推结构展开",
+          "analysis": "左幅以红、绿虚框抽象网络引擎和递推，蓝色外框限定学习算法范围。右幅复用三层边界展开嵌入层、主干和矩阵序列，黑实线与蓝虚线把正向计算和反向传播拆开。",
+          "draw": "制作左右两幅并列框图，先从算子分支到谱探测和递推，再让结果经外层迭代回到输入。右图按时间步横向铺开矩阵与向量，向下画参数输入，反向依赖用蓝色虚箭头表示。",
+          "revise": "把右图最末向量与图例之间的空白加宽，将反向传播的虚线端点错开正向箭头。保留谱探测量、外层反馈、递推索引和两幅图中学习算法虚框的嵌套关系。"
+        }
+      }
+    },
+    {
+      "id": "1f4c06ebd205",
+      "title": "TRiST: Topology-Reinforced Swin Transformer for Medical Image Analysis",
+      "authors": "Pengfei Gu, Huimin Li, Guangyu Meng, Hao Zheng, Haoteng Tang, Bin Fu, Danny Z. Chen",
+      "rank": "Paper",
+      "sha256": "9743859f71cba956a9e0b3880ec79b2fbe8e9df4ac83c41c4a165b8c3e3f189e",
+      "sourcePdfSha256": "b6bfe57af22a5942a53ae3dfe7ff5104c848b5bb4533b9003a800067d49eb7e7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.07431v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/1f4c06ebd205.png",
+      "paper": "https://arxiv.org/abs/2611.07431v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/154830",
+      "pdf": "https://arxiv.org/pdf/2611.07431v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 四尺度拓扑支路与窗口注意力",
+      "content": {
+        "zh-CN": {
+          "heading": "四尺度拓扑支路与窗口注意力",
+          "analysis": "主干四个淡黄阶段与下方红色区域框纵向对齐，紫色虚线把离线拓扑表示和右侧偏置计算关联起来，层级注入位置一目了然。",
+          "draw": "将图像输入分给主干与离线拓扑计算，在四个阶段正下方画递增的区域框和对应分辨率，右侧放大窗口注意力与拓扑偏置生成过程。",
+          "revise": "扩宽最右侧门控与残差模块以避开紫色虚线边界，调整阶段标题和维度间距，保留四种区域尺寸、模块重复次数及偏置相加位置。"
+        }
+      }
+    },
+    {
+      "id": "62b226e036a1",
+      "title": "COMET: Codebook-based Online-adaptive Multi-scale Embedding for Time-series Anomaly Detection",
+      "authors": "Jinwoo Park, Hyeongwon Kang, Seung Hun Han, Pilsung Kang",
+      "rank": "Paper",
+      "sha256": "b44d9b8bd892eb8ca3cd4b9ad3962ace40761c5fd6eb0ecf922b264135c794b0",
+      "sourcePdfSha256": "a5fe84d10436675fa9c2984c241470f8b99a4a81bdd6e153087e1ca166fc7184",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.01635v3",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/62b226e036a1.png",
+      "paper": "https://arxiv.org/abs/2602.01635v3",
+      "conference": "https://neurips.cc/virtual/2026/poster/150690",
+      "pdf": "https://arxiv.org/pdf/2602.01635v3#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 训练推理双区与在线码本细节",
+      "content": {
+        "zh-CN": {
+          "heading": "训练推理双区与在线码本细节",
+          "analysis": "上方深蓝与珊瑚红虚框区分训练和推理，中央记忆库横跨分界，交代两阶段的衔接。底部复用蓝绿黄条带，拆解量化与在线更新，使尺度对应关系一目了然。",
+          "draw": "让训练序列从左端进入多尺度切块模块，测试序列从右端进入对应模块，把共享记忆库放在两者之间。下排放大量化映射、正常样本筛选和按索引更新，用相同色条表示相同尺度。",
+          "revise": "为推理侧两条红色梯度连线单留通道，扩大记忆分数与量化分数之间的加号。保留训练重建损失、核心集到记忆库的通路及在线更新前后的索引对应。"
+        }
+      }
+    },
+    {
+      "id": "739bbaa86dfe",
+      "title": "RL-Guided Temporal Localization for Dual-Channel Retrieval in Long-Horizon Agent Memory",
+      "authors": "Dabin Sheng, Zhe Wu, Jinming Zhao, Junliang Xing, Yuanchun Shi",
+      "rank": "Paper",
+      "sha256": "331322133a6921565d604e05b702414d131e99a1087bed0ccc93b498db9b1919",
+      "sourcePdfSha256": "f7e8fe681d2fbafe741e4c4e7a408d3e830b2e182fac4e885ac0dc9358d3aeb8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.23598v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/739bbaa86dfe.png",
+      "paper": "https://arxiv.org/abs/2610.23598v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/152090",
+      "pdf": "https://arxiv.org/pdf/2610.23598v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 时间开关分流与双通道记忆检索",
+      "content": {
+        "zh-CN": {
+          "heading": "时间开关分流与双通道记忆检索",
+          "analysis": "左侧用日期卡片给出一条记忆时间线，中间橙色菱形把查询分向绿色时间筛选与灰色纯语义通路。最右浅绿窄栏将训练难度和四项奖励与检索过程分开。",
+          "draw": "左列按日期堆叠记忆，中间让查询经过区间定位器和开关。开启时以叉勾标明窗口去留，再将时间与语义候选汇合重排，关闭时直通语义检索。右侧独立画分层采样和奖励更新回路。",
+          "revise": "将时间窗口边界和下方候选格对齐，扩大右侧区间命中与漏检示例的文字间隙。保留开关的两种去向、纯语义分支省去的时序步骤及训练虚线回接定位器的位置。"
+        }
+      }
+    },
+    {
+      "id": "37bb197934c8",
+      "title": "TabCausal: Pretraining Across Causal Environments for Tabular Causal Discovery",
+      "authors": "Zi-Rong Li, Si-Yang Liu, Tian-Zuo Wang, Han-Jia Ye",
+      "rank": "Paper",
+      "sha256": "74e86918cdba08a61e17cc7319c326fc7ded88a1a05280d6967c9575d15fa3ff",
+      "sourcePdfSha256": "ace0f3219936fb742ab7a44fa008592dbd105556975906ff1f5095ccd414e75f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.31156v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/37bb197934c8.png",
+      "paper": "https://arxiv.org/abs/2605.31156v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/150884",
+      "pdf": "https://arxiv.org/pdf/2605.31156v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 轴向注意力与有向邻接矩阵",
+      "content": {
+        "zh-CN": {
+          "heading": "轴向注意力与有向邻接矩阵",
+          "analysis": "左侧两块蓝色输入矩阵经投影变为特征立方体，绿色双层框突出交替注意力。右侧两列嵌入分别接入灰色双线性菱形，直观区分父、子角色与最终矩阵。",
+          "draw": "上下排列观测量与干预掩码，用括号连接共享投影。在重复框中沿两个轴依次画注意力，池化后分叉为父、子嵌入，再将二者接入双线性交互并输出方阵。",
+          "revise": "加宽注意力重复框两侧，把横纵轴方向标注移出回路线。保留两个输入的维度、沿样本轴取最大值的步骤、父子权重的对应位置和有向边概率表达式。"
+        }
+      }
+    },
+    {
+      "id": "98162df79cd3",
+      "title": "Geometry-Aware Post-Hoc Uncertainty Quantification in Operator Learning",
+      "authors": "Oriol Vendrell-Gallart, Nima Negarandeh, Ramin Bostanabad",
+      "rank": "Paper",
+      "sha256": "50bb1b4b386abfa7e5c7c9a00739a67bf55dfc93e3bf7c31b8db152f6e5caff1",
+      "sourcePdfSha256": "3a877c4b00fb6b87178dab1089962f4ba0dafa4d983cecce167819ea2d835757",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.17513v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/98162df79cd3.png",
+      "paper": "https://arxiv.org/abs/2606.17513v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/153317",
+      "pdf": "https://arxiv.org/pdf/2606.17513v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 翼型流场预测与残差校正双路图",
+      "content": {
+        "zh-CN": {
+          "heading": "翼型流场预测与残差校正双路图",
+          "analysis": "黑色网格和蓝绿流场在同一翼型轮廓上切换，上层画基础算子，下层用深紫场显示残差。底部放大多层隐藏表示，右端把两张输出场并列在同一分布标记下。",
+          "draw": "让输入网格和目标场共用左端框，将基础预测沿上路接到减法与加法节点。抽取多层特征，在下方与输入拼接后送入残差模型，另开局部放大框展示特征变换的前后形态。",
+          "revise": "在目标场横线与特征下引线的交叉处画跨线桥，拉开减号和加号旁重复出现的算子标注。保留残差计算次序、三处函数映射、校正方向和输出分布中的均值协方差符号。"
+        }
+      }
+    }
+  ]
+}

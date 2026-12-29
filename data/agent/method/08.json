@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 8,
+  "pages": 29,
+  "next": "data/agent/method/09.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "4f828ffd034a",
+      "title": "Recite, Reconstruct, Recollect: Memorization in LMs as a Multifaceted Phenomenon",
+      "authors": "USVSN Sai Prashanth, Alvin Deng, Kyle O'Brien, Jyothir S V, Mohammad Aflah Khan, Jaydeep Borkar, Christopher A. Choquette-Choo, Jacob Ray Fuehne, Stella Biderman, Tracy Ke, Katherine Lee, Naomi Saphra",
+      "rank": "Paper",
+      "sha256": "fe990dfdff374f50a632d8007bbdd133d8685bba01dcfcb56e6719a4898824b5",
+      "sourcePdfSha256": "cfb647b17d84683c2bb911e040d5d2c9468c5a7eec6196a81d032c1d3ed61175",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=3E8YNv1HjU",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/4f828ffd034a.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/bbd87a328be4c7e43aa0b900a0ebf79a-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/31090",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/bbd87a328be4c7e43aa0b900a0ebf79a-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 三道判定分出四类记忆结果",
+      "content": {
+        "zh-CN": {
+          "heading": "三道判定分出四类记忆结果",
+          "analysis": "顶排三个浅蓝问题沿黑箭头展开，绿勾和红叉标明进入下一步的不同条件。下排用单独的蓝框隔开未记忆情形，三只橙框借不同线描头部图标区分记忆类型。",
+          "draw": "横排三个依次判定的问题，按文字长度分配宽度。将直接终止的分支向下引出，其余箭头沿顶排前进，最后一个问题对应两个并列出口。为每个出口配轮廓图标和短标签。",
+          "revise": "在勾叉旁加上简短的是非标记，拉开最后两条下行箭头的间距。严格保留可提取长度、重复次数的严格大于条件、模板判据与四个结论的分支对应。"
+        }
+      }
+    },
+    {
+      "id": "293759ccf76b",
+      "title": "Refine Knowledge of Large Language Models via Adaptive Contrastive Learning",
+      "authors": "Yinghui Li, Haojing Huang, Jiayi Kuang, Yangning Li, Shu-Yu Guo, Chao Qu, Xiaoyu Tan, Hai-Tao Zheng, Ying Shen, Philip S. Yu",
+      "rank": "Paper",
+      "sha256": "7986d0e68dfaf5927d0441b418a597a49b5d7c64cf1cbd75c3929524065aeda8",
+      "sourcePdfSha256": "dd194ca2fc97c7e28c01abfd1f59c501e4699ee11d89baf83978efbe0871ff9f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=HqjRlT65WX",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/293759ccf76b.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/bbd010aed9a0d7f56144bd5dcaa95b9e-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30207",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/bbd010aed9a0d7f56144bd5dcaa95b9e-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "square",
+      "featured": false,
+      "keywords": "方法与过程 模型掌握程度与正负样本分派",
+      "content": {
+        "zh-CN": {
+          "heading": "模型掌握程度与正负样本分派",
+          "analysis": "上下面板用蓝色四象限界定不同知识状态，红框圈定下方待细分区域。右侧浅绿与米色回答卡配合加减号，说明同类回答在不同掌握条件下可获不同标记。",
+          "draw": "在每组左侧排出原问题与参考回答，向蓝色四象限引入多次采样判据。由中央模型向右画放射状箭头，把每种判断得到的正负样本配成组，并给未知组再标一层阈值分支。",
+          "revise": "放大下半部两处微型象限图，将阈值标注与斜线分离。保留已知和未知两行各自的判定不等式、下半部红框范围和不确定回答在不同例子中的正负归属。"
+        }
+      }
+    },
+    {
+      "id": "19e7fa666f97",
+      "title": "ShEPhERD: Diffusing shape, electrostatics, and pharmacophores for bioisosteric drug design",
+      "authors": "Keir Adams, Kento Abeywardane, Jenna Fromer, Connor W. Coley",
+      "rank": "Paper",
+      "sha256": "03df948757515ff922933933325cf9f1af642410e3ea05517f3347081692a907",
+      "sourcePdfSha256": "c355d52b2b54ad0769763ade164ed68b0428ecbcde8c065e022a65be915b0902",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=KSLkFYHlYg",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/19e7fa666f97.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/5000f096bed9360a060d835c2a1703bb-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30057",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/5000f096bed9360a060d835c2a1703bb-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 三维点云演化与四种分子表征图例",
+      "content": {
+        "zh-CN": {
+          "heading": "三维点云演化与四种分子表征图例",
+          "analysis": "左上双向箭头串起三幅红蓝点云，下方把骨架、轮廓、静电和特征符号拆开说明。右半三列交替使用二维线图和立体视图，便于辨认各图层对应的表示方式。",
+          "draw": "将三幅同视角点云放在左上，左右端标明时间符号，逐项拆出复合图的四类视觉编码。右半等宽安排三个已有示例，使线式图、叠合图与灰色表面图分别对齐各列标题。",
+          "revise": "加宽左下图例以隔开各色方向符号与文字，将右边两张表面图的视窗对齐。保留静电色标两端正负号、时间上标、双向箭头和既有结构的原始连接与叠合位置。"
+        }
+      }
+    },
+    {
+      "id": "8c447acdc3de",
+      "title": "ThinK: Thinner Key Cache by Query-Driven Pruning",
+      "authors": "Yuhui Xu, Zhanming Jie, Hanze Dong, Lei Wang, Xudong Lu, Aojun Zhou, Amrita Saha, Caiming Xiong, Doyen Sahoo",
+      "rank": "Paper",
+      "sha256": "a72d3c59548385ca9d4dd03d93d3430bddaf333fed133eb2c9d4a66615e31010",
+      "sourcePdfSha256": "915e2efa11e4f32ca9daa775b8c16f39bbfc36794b7e2b4760ee4088e07813cd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=n0OtGl6VGb",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/8c447acdc3de.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/8edb116d5b288b6a9bba4c16ab647702-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28435",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/8edb116d5b288b6a9bba4c16ab647702-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 按注意力头叠放的键通道筛选图",
+      "content": {
+        "zh-CN": {
+          "heading": "按注意力头叠放的键通道筛选图",
+          "analysis": "错位纸页代表不同注意力头，浅绿查询矩阵末段以黄色强调。粉色键矩阵与查询逐行指向中间评分列，实虚箭头把通道筛选与下方掩码联系起来。",
+          "draw": "用错位轮廓表现多头结构，在前景页将查询、通道评分与键矩阵横向对齐，区分末端观察区。把筛选操作置于键矩阵下方，画出二值掩码、压缩矩阵和缓存。",
+          "revise": "放大评分列的小数与掩码数字，拉开底部公式和矩阵的间隔。逐行核对实虚箭头、保留通道及掩码位的对应，保持观察窗口和两个矩阵维度标记。"
+        }
+      }
+    },
+    {
+      "id": "0e2c8f3be728",
+      "title": "Towards Robust and Parameter-Efficient Knowledge Unlearning for LLMs",
+      "authors": "Sungmin Cha, Sungjun Cho, Dasol Hwang, Moontae Lee",
+      "rank": "Paper",
+      "sha256": "ec95a143c3f1c49960e6599dfab45732166d42e415817dd5006157710fa9fc6b",
+      "sourcePdfSha256": "d5d0417595f351b46d83b4bc57c95cbb0f77dd87417e6c098768ee8135edf48c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=1ExfUpmIW4",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/0e2c8f3be728.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/3076133f08b40607d00a8f48f6acd71c-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/31216",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/3076133f08b40607d00a8f48f6acd71c-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 蓝橙分区串联遗忘任务与低秩初始化",
+      "content": {
+        "zh-CN": {
+          "heading": "蓝橙分区串联遗忘任务与低秩初始化",
+          "analysis": "左上蓝橙数据桶区分保留集和遗忘集，左下双框以方向箭头对照损失作用。右栏上下排列两种初始化，雪花和火焰对应冻结权重与可训练因子。",
+          "draw": "左宽右窄划分画布，左上用双色数据集和两个机器人描绘模型变化，左下在同一提问下对照两种损失的词元变化。右侧以矩形和成对梯形分别表示主权重和低秩因子。",
+          "revise": "提升左下浅灰候选词与右上灰色梯形内公式的对比度，给中间优化式单独留白。保持各词元箭头和横线、矩阵维度、冻结与训练标记及两种损失公式不变。"
+        }
+      }
+    },
+    {
+      "id": "da9cd7695395",
+      "title": "TPO: Aligning Large Language Models with Multi-branch & Multi-step Preference Trees",
+      "authors": "Weibin Liao, Xu Chu, Yasha Wang",
+      "rank": "Paper",
+      "sha256": "59b4ed12c77286f4e7ca86507cf527dfaec5fde1f802bed58296b418b2376c09",
+      "sourcePdfSha256": "57c81c6986a788136fbc032c8eee4fd57346f77e6150d8f859a7a8443776444e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=O0sQ9CPzai",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/da9cd7695395.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/42ac0f53b7ffede90aea8275b11b3bb8-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29846",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/42ac0f53b7ffede90aea8275b11b3bb8-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 从偏好树到逐步奖励与排序",
+      "content": {
+        "zh-CN": {
+          "heading": "从偏好树到逐步奖励与排序",
+          "analysis": "浅蓝与青色上栏并置偏好树生成和成对优化，浅绿通栏展开树优化。红蓝节点贯穿路径和潜空间，奖牌将样本排序与对齐目标联系起来。",
+          "draw": "上排分两格，分别绘出问答扩展成树和成对偏好训练。下排将分支摊平成多行路径，用虚线圈定对应步骤，连接潜空间、加权奖励、目标名次及网络。",
+          "revise": "拉开隐式奖励与目标名次两列间距，让交叉箭头的终点贴近奖牌。保留各条路径原有节点配色、相似度方向及下方两段括号的范围。"
+        }
+      }
+    },
+    {
+      "id": "da7a7ffe59c3",
+      "title": "Varying Shades of Wrong: Aligning LLMs with Wrong Answers Only",
+      "authors": "Jihan Yao, Wenxuan Ding, Shangbin Feng, Lucy Lu Wang, Yulia Tsvetkov",
+      "rank": "Paper",
+      "sha256": "0c3d9731c7da4c91d2f1daa5e17902dd66386bf07de2fb921295c8ee963edfe8",
+      "sourcePdfSha256": "eb00463306146a052bb87033aefef662a5dab8a959ee2c21ff497d4a815f1ae3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=p74CpDzw1Y",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/da7a7ffe59c3.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/1aa1fde3661b23ba9b043082069fd144-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28317",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/1aa1fde3661b23ba9b043082069fd144-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 错误答案偏好提取的四种依据",
+      "content": {
+        "zh-CN": {
+          "heading": "错误答案偏好提取的四种依据",
+          "analysis": "上层薄荷绿区域从带权图问题延伸到两个错误候选，再转入偏好训练。下层蓝底四列对准同一组答案，黄色小标题让读者迅速比较不同判据。",
+          "draw": "用左右两阶段组织提取与对齐，先画带权图和候选回答，再标训练与效果示例。把四种偏好依据排成底栏，分别给出频次、置信度、成对评判和分数。",
+          "revise": "放大右上角校准示例和下排置信度算式，收窄装饰齿轮给数字留位。保留图中边权、候选答案的错误标记、四种判据的原始数值和最终偏好次序。"
+        }
+      }
+    },
+    {
+      "id": "3b5483e1b470",
+      "title": "ECD: A Machine Learning Benchmark for Predicting Enhanced-Precision Electronic Charge Density in Crystalline Inorganic Materials",
+      "authors": "Pin Chen, Zexin Xu, Qing Mo, Hongjin Zhong, Fengyang Xu, Yutong Lu",
+      "rank": "Paper",
+      "sha256": "6f91df88ef12e8ee655eed22b8da72c40995b08c8f345846c7bedd979c35cf94",
+      "sourcePdfSha256": "abad58c4048f6f61a4b462a80f15d617e95467fc8e22d7dd4c9830251c2cb6e5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=SBCMNc3Mq3",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/3b5483e1b470.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/0f4bbaaaf1e167f79134dd4cf11e3ed4-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29623",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/0f4bbaaaf1e167f79134dd4cf11e3ed4-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 电荷密度预测与自洽计算的共同参照",
+      "content": {
+        "zh-CN": {
+          "heading": "电荷密度预测与自洽计算的共同参照",
+          "analysis": "左边绿色与橙色训练框以内含圆柱的大小表现数据量差异，右侧灰蓝环形箭头展示自洽过程。两方同时朝向中央晶胞，底部横条汇集数据集、基线和评价指标。",
+          "draw": "从左至右画预训练与微调，使用一大一小两枚数据圆柱。把预测密度和右侧迭代收敛密度分别引向中央晶体示意，下接密度分布与属性清单，底边单列基准信息。",
+          "revise": "加宽右边环形示意与中央属性框的距离，避免方程名覆盖箭头。保持两类数据与训练阶段的配对、自洽环的更新方向、两种密度标注以及下方两项评价指标。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 25,
+  "pages": 66,
+  "next": "data/agent/architecture/26.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "2cb8af7a560e",
+      "title": "THOR-MoE: Hierarchical Task-Guided and Context-Responsive Routing for Neural Machine Translation",
+      "authors": "Yunlong Liang, Fandong Meng, Jie Zhou",
+      "rank": "Paper",
+      "sha256": "c1cfa9c01fe3e22ab89f9089a80590e93af902225f1988e1c1680f73c0e1f4d4",
+      "sourcePdfSha256": "3f5ff2610ca9632cdc731179e8ed365be95f7544a85ee2a8469c8fb0174b9a3e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/2cb8af7a560e.png",
+      "paper": "https://aclanthology.org/2025.acl-long.1040/",
+      "conference": "https://aclanthology.org/2025.acl-long.1040/",
+      "pdf": "https://aclanthology.org/2025.acl-long.1040.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 任务选组与组内专家路由",
+      "content": {
+        "zh-CN": {
+          "heading": "任务选组与组内专家路由",
+          "analysis": "灰底左上角压缩展示普通路由，下方彩色连线将不同查询送往专家集合，右上绿色框展开集合内的选择，红色上箭头把两个决策层次连起来。",
+          "draw": "先画一个从词元到专家列表的基准分支，再沿底边铺开查询上下文、任务预测、嵌入混合及任务路由。将选中的专家组用同色边框圈出，向上连接结合上下文的词元路由器。",
+          "revise": "放大下方任务概率小图中的倾斜标签，并增强共享专家浅灰底上的文字对比。维持三段编号、任务混合算子、分组到组内路由的红箭头及专家数量标记。"
+        }
+      }
+    },
+    {
+      "id": "7e9c4689aef7",
+      "title": "OZSpeech: One-step Zero-shot Speech Synthesis with Learned-Prior-Conditioned Flow Matching",
+      "authors": "Nghia Huynh Nguyen Hieu, Ngoc Son Nguyen, Huynh Nguyen Dang, Thieu Vo, Truong-Son Hy, Van Nguyen",
+      "rank": "Paper",
+      "sha256": "7db44b914f4afced794f1609b182edfb383b333e553e38c6dd60bf82f0a7e523",
+      "sourcePdfSha256": "c463d0cfe5b89fd9f4e025626128d8049ed1d522048e0a5c618770c25322815d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/7e9c4689aef7.png",
+      "paper": "https://aclanthology.org/2025.acl-long.1043/",
+      "conference": "https://aclanthology.org/2025.acl-long.1043/",
+      "pdf": "https://aclanthology.org/2025.acl-long.1043.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 语音合成总览与双模块展开",
+      "content": {
+        "zh-CN": {
+          "heading": "语音合成总览与双模块展开",
+          "analysis": "左栏用火焰和雪花区分训练状态，中间蓝底展开先验码生成，右侧米色底用三色网格区分语音信息，虚实边框又将数据和模块分开。",
+          "draw": "在左栏从音素和声学提示两路向上画到拼接节点，再绕回解码器输出。中栏以时长展开和多级解码连接顶部投影，右栏在变换器上下分别排列带掩码的提示和待合成网格。",
+          "revise": "把中栏回折线与时长展开的虚线拉开，为右栏的丢弃区和语音区留出清晰分界。保留六组先验序列、三类嵌入入口、音色旁路及训练状态图例。"
+        }
+      }
+    },
+    {
+      "id": "1f22552cbb66",
+      "title": "Look Both Ways and No Sink: Converting LLMs into Text Encoders without Training",
+      "authors": "Ziyong Lin, Haoyi Wu, Shu Wang, Kewei Tu, Zilong Zheng, Zixia Jia",
+      "rank": "Paper",
+      "sha256": "834a9f3ade7be2439b6dae0263772fdc2cc24c68521731a89ba9d1392dfe2838",
+      "sourcePdfSha256": "c733b95227be00cee65cbfda7c8927aafb16bd632e29ccdd22611cf1d7710f46",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/1f22552cbb66.png",
+      "paper": "https://aclanthology.org/2025.acl-long.1113/",
+      "conference": "https://aclanthology.org/2025.acl-long.1113/",
+      "pdf": "https://aclanthology.org/2025.acl-long.1113.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 注意力连边转换与四种接层方式",
+      "content": {
+        "zh-CN": {
+          "heading": "注意力连边转换与四种接层方式",
+          "analysis": "上排蓝、绿、橙底的两排节点展示三种注意力连边，下排将标准结构与四种变体按相同层号排齐。转换层沿用双色底，读者能区分层的类型和接入位置。",
+          "draw": "上半部固定节点数量与顺序，只改变连线表达不同掩码。下半部以标准层栈为第一列，横向展开替换或增设分支的方案，按层对齐并标出各处求和节点。",
+          "revise": "把中间两列贴近模块的跨层折线外移，扩大求和符号周围的间隙。保留三组掩码的每条边、转换层数为二的示例设定及各分支的接入层。"
+        }
+      }
+    },
+    {
+      "id": "80d93e265909",
+      "title": "Towards Economical Inference: Enabling DeepSeek's Multi-Head Latent Attention in Any Transformer-based LLMs",
+      "authors": "Tao Ji, Bin Guo, Yuanbin Wu, Qipeng Guo, Lixing Shen, Zhan Chen, Xipeng Qiu, Qi Zhang, Tao Gui",
+      "rank": "Paper",
+      "sha256": "6ab17ef547702624d72bee5206a7d41f728a5840e7383fc37b6c222feed53495",
+      "sourcePdfSha256": "74a76a0dfb54abfeeaae948c297cfa72b251bf6d73e1baf8a94178b9ca1a1730",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/80d93e265909.png",
+      "paper": "https://aclanthology.org/2025.acl-long.1597/",
+      "conference": "https://aclanthology.org/2025.acl-long.1597/",
+      "pdf": "https://aclanthology.org/2025.acl-long.1597.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 多头注意力向潜在注意力的结构对齐",
+      "content": {
+        "zh-CN": {
+          "heading": "多头注意力向潜在注意力的结构对齐",
+          "analysis": "三列用深紫梯形表示线性投影，粉色斜纹区分缓存，灰色横带先连接左中两列再连接中右两列，指出转换前后对齐的位置。",
+          "draw": "居中放转换结构，左右放原始与目标结构，三个输入同高，依次绘制投影、旋转位置编码和输出分量，用灰带分层标出共享区域。",
+          "revise": "加深浅紫连线，将中列剪刀和分解初始化标注分开，保留部分旋转编码的切分位置、斜纹缓存范围以及上下灰带的起止列。"
+        }
+      }
+    },
+    {
+      "id": "f8b21a45c081",
+      "title": "A Silver Bullet or a Compromise for Full Attention? A Comprehensive Study of Gist Token-based Context Compression",
+      "authors": "Chenlong Deng, Zhisong Zhang, Kelong Mao, Shuaiyi Li, Xinting Huang, Dong Yu, Zhicheng Dou",
+      "rank": "Paper",
+      "sha256": "3fff3b17e01db472b5dd5bfa36ad1a3fae8b55e6c5633299e457d26e72a9c928",
+      "sourcePdfSha256": "855fd13b8158e96ae0daddc1222e5b989d7d6477df5f6ee4ae943666babadbad",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/f8b21a45c081.png",
+      "paper": "https://aclanthology.org/2025.acl-long.241/",
+      "conference": "https://aclanthology.org/2025.acl-long.241/",
+      "pdf": "https://aclanthology.org/2025.acl-long.241.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 分段压缩的记忆位置与摘要粒度",
+      "content": {
+        "zh-CN": {
+          "heading": "分段压缩的记忆位置与摘要粒度",
+          "analysis": "左上蓝框从完整注意力过渡到分段结构，紫框展开循环记忆，右侧橙框上下比较两种缓存粒度。圆与方的区别使自然词元和摘要词元一眼可分。",
+          "draw": "以完整序列切分为两段的示意图开头，按记忆位置分出紫色循环分支和橙色缓存分支，再将缓存分为细粒度与粗粒度两行。用虚框圈选保留项，弧箭头标出跨段传递。",
+          "revise": "把右侧两行顶部弧线说明移到各自行间留白，提升淡橙箭头与底色的对比。保持摘要词元的分布、最大注意范围，以及上一段缓存和当前缓存的累积顺序。"
+        }
+      }
+    },
+    {
+      "id": "4fecbb2aaaca",
+      "title": "Efficient and Accurate Prompt Optimization: the Benefit of Memory in Exemplar-Guided Reflection",
+      "authors": "Cilin Yan, Jingyun Wang, Lin Zhang, Ruihui Zhao, Xiaopu Wu, Kai Xiong, Qingsong Liu, Guoliang Kang, Yangyang Kang",
+      "rank": "Paper",
+      "sha256": "03f565b8e6e6048db95c8db139fed5ddb4adee8d2534c0f0e5659c8a4372d9db",
+      "sourcePdfSha256": "0b150f18fe43f953ab4ec92bc7b619c08c6405c24421f7c685b20f6cfaa2f95a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/4fecbb2aaaca.png",
+      "paper": "https://aclanthology.org/2025.acl-long.37/",
+      "conference": "https://aclanthology.org/2025.acl-long.37/",
+      "pdf": "https://aclanthology.org/2025.acl-long.37.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 示例反思驱动的两套记忆读写",
+      "content": {
+        "zh-CN": {
+          "heading": "示例反思驱动的两套记忆读写",
+          "analysis": "左侧高栏从提示和解题示例提炼反馈，橙线与蓝线通往右上反馈库和右下示例库。两库都将带分记录与当前对话并排，用相反箭头表现检索和更新。",
+          "draw": "以左一右二的分区组织反思过程，左边按提示、作答、反馈顺序堆叠文本框。右上放反馈记录，右下放示例记录，每区都从存储列向对话列画检索箭头，再反向画更新箭头。",
+          "revise": "扩展两个存储列的宽度，统一记录分数的基线并将检索与更新文字移到箭头外。保留橙线从反馈出发、蓝线从解题示例出发的分流及两种记忆各自的内容。"
+        }
+      }
+    },
+    {
+      "id": "34be886cec83",
+      "title": "Distilling an End-to-End Voice Assistant Without Instruction Training Data",
+      "authors": "William Held, Yanzhe Zhang, Minzhi Li, Weiyan Shi, Michael J Ryan, Diyi Yang",
+      "rank": "Paper",
+      "sha256": "51f53c8710c58ab03701ff91df0a26e037ac9d32e7781211e2c1844beea4c442",
+      "sourcePdfSha256": "0ec0dfdaa3c208b7db1ebcdb82f8c6ef3c22b737cf2e945f1dc7949c1cdb0a26",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/34be886cec83.png",
+      "paper": "https://aclanthology.org/2025.acl-long.388/",
+      "conference": "https://aclanthology.org/2025.acl-long.388/",
+      "pdf": "https://aclanthology.org/2025.acl-long.388.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 语音与转写双路对齐的蒸馏架构",
+      "content": {
+        "zh-CN": {
+          "heading": "语音与转写双路对齐的蒸馏架构",
+          "analysis": "左侧频谱向上接语音编码器，红色路径经桥接模块进入共享解码器，右下蓝色转写路径与之并行。上下两组双向箭头分别对齐响应和词元，能分清两个训练目标的作用层次。",
+          "draw": "左下放输入音频及频谱，向上串接卷积层和编码器，再把隐藏状态送入桥接模块。右下从转写生成文本嵌入，让两路词元汇入共享解码器，在词元层和响应层各标出对应的距离目标。",
+          "revise": "拉开中央桥接模块和解码器的间距，将两处目标函数标注与双向箭头居中对齐。保留红蓝边框的可训练与冻结含义、桥接初始化来源、词元层距离和响应层散度的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "c43d81bbf7d7",
+      "title": "Masks Can be Learned as an Alternative to Experts",
+      "authors": "Peiyu Liu, Tianwen Wei, Bo Zhu, Wayne Xin Zhao, Shuicheng Yan",
+      "rank": "Paper",
+      "sha256": "e64d7ed0d85f751972191756606e0dd33167256c0fc9b57dd6e62df21fe90a28",
+      "sourcePdfSha256": "ae8617ee9b49a05a4e9717339de698ddb3cec69604f166422a93147f81179fbf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/c43d81bbf7d7.png",
+      "paper": "https://aclanthology.org/2025.acl-long.768/",
+      "conference": "https://aclanthology.org/2025.acl-long.768/",
+      "pdf": "https://aclanthology.org/2025.acl-long.768.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 从专家副本到可学习掩码的局部放大图",
+      "content": {
+        "zh-CN": {
+          "heading": "从专家副本到可学习掩码的局部放大图",
+          "analysis": "左边橙蓝两组叠卡比较独立前馈层与掩码，中央拆开三个掩码的作用位置，右边以放大框上下对照训练和推理，彩色方格贯穿两阶段。",
+          "draw": "从两组路由器和专家堆栈开始，在中间画出前馈层门控及上下投影路径，沿其中一个掩码拉出放大框。上层画共享权重与二进制掩码，下层按方格颜色重组推理专家。",
+          "revise": "将中央放大引线与前馈层内部信号线改用不同线型，放大右侧方格中的叉号。保持三个掩码的接入点、两组二值示例、共享列与剪除列的对应关系。"
+        }
+      }
+    }
+  ]
+}

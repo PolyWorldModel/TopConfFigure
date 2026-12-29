@@ -1,7 +1,7 @@
 {
   "purpose": "geometry",
   "page": 11,
-  "pages": 24,
+  "pages": 30,
   "next": "data/agent/geometry/12.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -12,6 +12,37 @@
     "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
   },
   "items": [
+    {
+      "id": "183403fca67e",
+      "title": "How to Find the Exact Pareto Front for Multi-Objective MDPs?",
+      "authors": "Yining Li, Peizhong Ju, Ness B. Shroff",
+      "rank": "Spotlight",
+      "sha256": "e65d065436e0ed61e3803cf92f29826b118181772b781f70e7a1ded88c27848d",
+      "sourcePdfSha256": "f924d5549b0a35ae9e23814dc273c2f375ea00c645527d10b51a4af6bbf2e56c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.15557",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/183403fca67e.png",
+      "paper": "https://arxiv.org/abs/2410.15557",
+      "conference": "https://iclr.cc/virtual/2025/poster/29630",
+      "pdf": "https://arxiv.org/pdf/2410.15557#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "三目标前沿的彩色网面与顶点",
+          "analysis": "左右两幅三维坐标使用相同视角。左边半透明三角面拼出帕累托前沿，右边去掉面片只保留彩色顶点，借相同空间位置和色相辨识顶点与前沿的关系。",
+          "draw": "用同一组三目标坐标生成并排透视图，左侧按给定连接关系铺设半透明三角网，右侧仅绘圆形顶点。锁定相机、轴序和颜色映射，在图下分别注明前沿与前沿顶点。",
+          "revise": "淡化两幅图的背景网格，稍加深左图三角面边线，避免透明叠色吞掉折角。按相同投影核对右图边缘点与左图对应角点，保留原有凹折和点间距离。"
+        }
+      }
+    },
     {
       "id": "cb01d22624c6",
       "title": "Latent Policy Barrier: Learning Robust Visuomotor Policies by Staying In-Distribution",
@@ -226,37 +257,6 @@
           "analysis": "上方两个相交圆交代四位作者的论文归属，向下分出两种组织方式。左侧箭头标记拉近和推远，右侧三角底纹逐层加深，节点纹理区分不同层级的原型。",
           "draw": "先用蓝红相交圆画出两篇论文共享的作者，再将原人物图标复制到左下关系图和右下三层树。用实色根节点、深色中节点及斜纹叶节点表明语义深度。",
           "revise": "把作者名从双圈边线上移开，保留共同作者在交集内。右树的层名与节点中心对齐，给依赖箭头和左侧双向排斥箭头设置不同箭头形状。"
-        }
-      }
-    },
-    {
-      "id": "6ac08ae5570f",
-      "title": "A Geometric Decomposition of Finite Games: Convergence vs. Recurrence under Exponential Weights",
-      "authors": "Davide Legacci, Panayotis Mertikopoulos, Bary Pradelski",
-      "rank": "Spotlight",
-      "sha256": "243a4854681d963f3c08ad4e3dde929ae9bcbb8c449a9f37bebce001beda2cd2",
-      "sourcePdfSha256": "acd7c579e0361069d8f842462562ced50bb2dfa75130053ea71c0f43fb819a24",
-      "license": "CC-BY-4.0",
-      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
-      "venue": "ICML",
-      "year": 2024,
-      "image": "gallery/2024/ICML/6ac08ae5570f.png",
-      "paper": "https://proceedings.mlr.press/v235/legacci24a.html",
-      "conference": "https://icml.cc/virtual/2024/poster/34881",
-      "pdf": "",
-      "pdfPage": 6,
-      "reference": "Figure 1",
-      "version": "PMLR",
-      "category": "geometry",
-      "layout": "landscape",
-      "featured": false,
-      "keywords": "",
-      "content": {
-        "zh-CN": {
-          "heading": "正象限与单纯形中的度量球",
-          "analysis": "左侧正交虚线网格交点上布满紫色椭圆，右侧三角单纯形中椭圆沿斜边转向。中心十字定位每个度量球，形状随靠近不同边界而发生变化。",
-          "draw": "并置正象限四乘四格点与三角单纯形的分层格点，按 Shahshahani 度量绘出各点单位球的真实轴长和朝向，用浅紫填充并叠加中心十字。",
-          "revise": "保持两幅图各自的等比例坐标，减淡穿过椭圆的辅助虚线。逐一比对三角形两侧镜像位置的倾角，防止缩放时把边缘椭圆拉成圆形。"
         }
       }
     }

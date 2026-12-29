@@ -1,0 +1,233 @@
+{
+  "purpose": "analysis",
+  "page": 26,
+  "pages": 26,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "e6c6e88434c3",
+      "title": "FoGConcept: Identifying Interpretable Movement Concepts for Freezing-of-Gait Detection from Multi-Scale IMU Signals",
+      "authors": "Chuntian Chi, John Clapham, GinaMari Blackwell, Leslie Cloud, Ingrid Pretzer-Aboff, Yanfu Zhang, Huajie Shao, Gang Zhou",
+      "rank": "Paper",
+      "sha256": "62c19ca1aff1b319251463657f1ecebd57b04bdb6b67082e4b5208f07fbdab60",
+      "sourcePdfSha256": "9909ecfa75b0316afab0580d1a0a3ca84c947f15a813cb77f879b709c5c5a05f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=zIwd356WGa",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/e6c6e88434c3.png",
+      "paper": "https://openreview.net/forum?id=zIwd356WGa",
+      "conference": "https://openreview.net/forum?id=zIwd356WGa",
+      "pdf": "https://openreview.net/pdf?id=zIwd356WGa#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验与分析 三种时间窗的步态概念提取与验证",
+      "content": {
+        "zh-CN": {
+          "heading": "三种时间窗的步态概念提取与验证",
+          "analysis": "蓝色左栏叠放三种时间窗的双脚信号，紫色中栏用稀疏圆点表示激活。右侧将特征调节曲线与跨受试者验证分开，底部橙蓝动作小图把特征编号对应到运动现象。",
+          "draw": "先按时间窗长短纵排三路传感信号和编码器，将表示接到共享稀疏自编码器。以橙蓝两色标出作用方向，右栏分别画激活曲线、运动片段与验证项，底栏列出概念。",
+          "revise": "把底部动作名称与特征编号分两行对齐，增强激活曲线坐标和信号刻度的对比度。保持各时间窗、编码维度、稀疏度和正负作用方向与原编号一致。"
+        }
+      }
+    },
+    {
+      "id": "d4888054d965",
+      "title": "SHarP: Saliency-based Pruning of Agent Harnesses",
+      "authors": "Xinyi Gao, Qiucheng Wu, Kaizhi Qian, Handong Zhao, Shiyu Chang, Yang Zhang",
+      "rank": "Paper",
+      "sha256": "19389637f46e7c60149df0928f38aa480a3e2c92284fd87def5ef563b66c21cd",
+      "sourcePdfSha256": "3b2c100f2458ddeb8e8a7f36b62eeab8adc2c7d7b7d72cbd0f62c44e92c635d5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.04178v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/d4888054d965.png",
+      "paper": "https://arxiv.org/abs/2610.04178v1",
+      "conference": "https://openreview.net/forum?id=TLPjIPcUUc",
+      "pdf": "https://arxiv.org/pdf/2610.04178v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 单模块消融与受保护模块裁剪序列",
+      "content": {
+        "zh-CN": {
+          "heading": "单模块消融与受保护模块裁剪序列",
+          "analysis": "蓝灰实框与浅色虚框交替表现模块保留与移除，左侧连续单项消融后分出绿勾和时钟两类统计。右侧绿色固定模块贯穿多列，便于区分保护集合与全裁剪基线。",
+          "draw": "先画完整模块栈，再复制为每次仅移除一个模块的多列示意。用任务分数和词元成本的配对检验分别导出保护集合与裁剪顺序，右侧按序列展开配置，并单列全裁剪基线。",
+          "revise": "提高虚线空位与灰色保留模块的明度差，给右侧仅保留受保护模块和全部裁剪两列增宽标题。维持开发任务用于单项消融、验证任务用于比较配置的分工及两项指标。"
+        }
+      }
+    },
+    {
+      "id": "b13c68b0cc58",
+      "title": "How Does \"English (US)\" Become the Default? Triangulating Structural Bias Across the LLM Pipeline",
+      "authors": "Mir Tafseer Nayeem, Davood Rafiei",
+      "rank": "Paper",
+      "sha256": "8189fc9fed0c6c3372f24c525de6148962321463b3d7cc27a21b569bff38f0d8",
+      "sourcePdfSha256": "59ba69d163b872830da7c6e8a8b599bbcb328c455f13c592628fefe0d29680e8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.04204v3",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/b13c68b0cc58.png",
+      "paper": "https://arxiv.org/abs/2604.04204v3",
+      "conference": "https://openreview.net/forum?id=sA8QZlj3mj",
+      "pdf": "https://arxiv.org/pdf/2604.04204v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验与分析 英语变体差异在三个阶段的追踪",
+      "content": {
+        "zh-CN": {
+          "heading": "英语变体差异在三个阶段的追踪",
+          "analysis": "浅蓝通栏先交代研究维度，下面蓝、紫、橙三列从数据接触过渡到表征与生成。拼写示例与切词结果前后呼应，列底问题帮助读者区分每阶段要核对的证据。",
+          "draw": "顶部横排开发地区、提示、来源、语体、语言类别及置信程度。下方建立三栏流程，让同一对拼写示例从语料进入切词比较，再用两类提示和回答示意展示生成阶段。",
+          "revise": "将语料栏底部域名和中栏分词小块的字号调大，统一两处置信仪表的端点标签。保留美式与英式拼写、两种提示条件、词元切分边界及各阶段原问题。"
+        }
+      }
+    },
+    {
+      "id": "189a9c16b85d",
+      "title": "DeFA: Dependency-Guided Failure Attribution for LLM Agents",
+      "authors": "Bo Deng, Xinlei Zheng, Yi Wei, Kang Zhou, Chongyang Tao, Renzhao Liang, Xuanren Chen, Lifan Guo, Chi Zhang",
+      "rank": "Paper",
+      "sha256": "81efc2589020443dacfd7abb69f23d36952051853e62b420edf1cc9e4e7f4712",
+      "sourcePdfSha256": "b69f5205bf6b4f9ccb6b1e023061f00ecfdf35ed57f271e7d6d11b9692ca1c73",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=cPr98BKtKq",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/189a9c16b85d.png",
+      "paper": "https://openreview.net/forum?id=cPr98BKtKq",
+      "conference": "https://openreview.net/forum?id=cPr98BKtKq",
+      "pdf": "https://openreview.net/pdf?id=cPr98BKtKq#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验与分析 从分段轨迹到错误归因的双层依赖图",
+      "content": {
+        "zh-CN": {
+          "heading": "从分段轨迹到错误归因的双层依赖图",
+          "analysis": "米色左栏交代协议和分段，浅绿中栏上下复用三个片段的编号布局，金圈突出候选事件，紫红虚线标明新关系。右栏将上下文、步骤与传播拓扑汇集到归因判定。",
+          "draw": "按轨迹整理、依赖分析和根因判定分三列。中间先画带跨段虚线的事件图，再以候选检索条衔接传播图，沿用同一事件编号并圈出候选。末列把三类证据与错误分类表接入判定模块。",
+          "revise": "拉开中栏第二片段内相邻节点与金色候选圈的距离，分别加粗上下图例中的虚线样本。保留协议边、语义边和新关系的区分、候选编号以及最终判定的第二步。"
+        }
+      }
+    },
+    {
+      "id": "918bd3621cbd",
+      "title": "Weights Read and Write Features: Scalable Parameter Decomposition Grounded in Activation Space",
+      "authors": "Tue M. Cao, Lisiane Pruinelli, My T. Thai",
+      "rank": "Paper",
+      "sha256": "c4e482df94a149b120bca1fc50f3e6294022ffa5574e7dbc75a7b47d33de6c9c",
+      "sourcePdfSha256": "ae0bdc4c084fdd809b9545855174d83958c91db982f5276e4d6dc6fc1aa4774e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.37731v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/918bd3621cbd.png",
+      "paper": "https://arxiv.org/abs/2609.37731v2",
+      "conference": "https://openreview.net/forum?id=bkBmN70hcN",
+      "pdf": "https://arxiv.org/pdf/2609.37731v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 注意力回路与外围参数读写卡片",
+      "content": {
+        "zh-CN": {
+          "heading": "注意力回路与外围参数读写卡片",
+          "analysis": "中心用浅色节点描绘不同注意力头的关系，外围六张灰卡以深蓝和橙色区分键查询与值输出。虚线将具体分量映射到回路，红字突出所对应的作用。",
+          "draw": "将示例句沿核心回路左边逐词纵排，按词位连到各类注意力头。把各头的参数明细分散在上方与两翼，每张卡统一排布键、查询、值和输出，再用虚线指回中心。",
+          "revise": "增加中央回路上方和下方的标注空间，避免虚线穿过红色分量说明。保留所有头编号、分量编号、彩色词位和图例中不同方向的输入输出含义。"
+        }
+      }
+    },
+    {
+      "id": "fbc12330749b",
+      "title": "Subliminal Learning Through Mechanism Reuse: How Models Can Transmit Hidden Traits In Unrelated Data",
+      "authors": "Todd Nief, Harvey Yiyun Fu, Mark Muchane, Michael Zhang, Ari Holtzman",
+      "rank": "Paper",
+      "sha256": "6df8dfd9ca91998d254136be69f94ff0ae157d526ab221f6f752cd482e7fea04",
+      "sourcePdfSha256": "7220f63539ea416a1671b32d1214c3aaa06e051527a1b67946abfc1c1549cafc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.00831v3",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/fbc12330749b.png",
+      "paper": "https://arxiv.org/abs/2606.00831v3",
+      "conference": "https://openreview.net/forum?id=9ZuIeQQvE1",
+      "pdf": "https://arxiv.org/pdf/2606.00831v3#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验与分析 师生网络共享暂存区的并列追踪",
+      "content": {
+        "zh-CN": {
+          "heading": "师生网络共享暂存区的并列追踪",
+          "analysis": "上方细横条以数字样本串联教师和学生，下方两幅浅蓝网格分别表示词元位置与层。洋红色节点和跨列弧线只标出关注路径，针筒与拼图图例区分两种干预证据。",
+          "draw": "把学习设置压缩成顶端的一行示例。下方并列两套按词元分列的层级网络，教师侧突出读写及数字输出，学生侧画暂存区复用与回答位置。用不同符号标出激活替换和权重移接。",
+          "revise": "为中间的洋红弧线说明增加白色衬底，避免盖住浅蓝节点，并让底部两套干预图例分栏对齐。保留数字变化、各干预所处层位，以及读写和复用箭头的起点与终点。"
+        }
+      }
+    },
+    {
+      "id": "25a89d00d7df",
+      "title": "When Do Biological Reasoning Models Use Their Biological Inputs?",
+      "authors": "Ada Fang, Nikitha Thoduguli, Lukas Fesser, Hanlin Zhang, Sham M. Kakade, Marinka Zitnik",
+      "rank": "Paper",
+      "sha256": "8bb9cda9fcff6d6dd71551f5bf0a06fba02a2234cea8bacbe2aa4e6e2dc6cd86",
+      "sourcePdfSha256": "65f4fdb97023d53fe47cf746f9de6849f37fac4f901d3b235f57e8377ba9fc9c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.00898v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/25a89d00d7df.png",
+      "paper": "https://arxiv.org/abs/2610.00898v1",
+      "conference": "https://openreview.net/forum?id=41sUHtGTDc",
+      "pdf": "https://arxiv.org/pdf/2610.00898v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 输入使用证据的四栏诊断图",
+      "content": {
+        "zh-CN": {
+          "heading": "输入使用证据的四栏诊断图",
+          "analysis": "四列浅灰面板各配一条绿上红下的结果区，前三列用柱高表达两种诊断模式，末列改用几何符号比对推理引用，区分答对和引用一致两件事。",
+          "draw": "把扰动、证据冲突、线性探测和推理轨迹分为四栏。左侧步骤用箭头与色块展开，每栏右缘并排设置上下两种判读情形，底部横条汇列任务类别和模型。",
+          "revise": "放大各结果区的纵轴名称，拉开第四栏引用符号与答案勾号的距离。保留前三列各自比较的指标及最后一列两种情形都答对的设定，避免用红色暗示答案出错。"
+        }
+      }
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "purpose": "geometry",
   "page": 10,
-  "pages": 24,
+  "pages": 30,
   "next": "data/agent/geometry/11.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -12,6 +12,37 @@
     "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
   },
   "items": [
+    {
+      "id": "c6cff194fa02",
+      "title": "A Closer Look at Multimodal Representation Collapse",
+      "authors": "Abhra Chaudhuri, Anjan Dutta, Tu Bui, Serban Georgescu",
+      "rank": "Spotlight",
+      "sha256": "74544fb6071a52c22de1ebd245a567358334764e5f672309ad9a647e89faeedb",
+      "sourcePdfSha256": "837da8c2467e4f7d964dda17bdb98d44505e560368fca4991281213641596a3b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/c6cff194fa02.png",
+      "paper": "https://proceedings.mlr.press/v267/chaudhuri25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45060",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "entanglement bottlenecks Loss",
+      "content": {
+        "zh-CN": {
+          "heading": "鞍形损失面上的编码与去噪",
+          "analysis": "暖色网格曲面上，紫色联合编码路径靠近蓝色节点，绿色箭头沿不同方向展开。右侧虚引线把受限维度下的解和释放维度后的去噪路径标回曲面。",
+          "draw": "绘制带两条斜向维度轴的三维损失鞍面，蓝点表示受秩限制时的次优位置。分别用紫绿箭头描出联合编码和去噪，另用线型编码损失上升与下降。",
+          "revise": "淡化曲面网格并给绿箭头加细白边，防止路径淹没在橙色网格中。右侧说明引线改用较细灰线，与损失上升的断续路径分开，保持蓝点处各箭头方向。"
+        }
+      }
+    },
     {
       "id": "63ee8ac08abc",
       "title": "Non-convolutional graph neural networks.",
@@ -226,37 +257,6 @@
           "analysis": "三栏固定黄色和紫色加权梯度，以深蓝箭头标原方向。中栏新增圆和亮蓝校正方向，右栏再叠两条棕色虚线，显出偏好权重对校正的限制。",
           "draw": "用共享向量底图演示多目标更新。第一栏画普通加权和，第二栏在原向量附近加圆并标出校正方向，第三栏沿偏好约束画虚线边界，让读者看到裁剪后方向。",
           "revise": "把右栏两条棕色虚线放在向量下层，挪开靠近圆周的大小写梯度符号，确保能分辨两根蓝箭头。固定三栏向量原点的相对位置与灰色参考线倾角。"
-        }
-      }
-    },
-    {
-      "id": "183403fca67e",
-      "title": "How to Find the Exact Pareto Front for Multi-Objective MDPs?",
-      "authors": "Yining Li, Peizhong Ju, Ness B. Shroff",
-      "rank": "Spotlight",
-      "sha256": "e65d065436e0ed61e3803cf92f29826b118181772b781f70e7a1ded88c27848d",
-      "sourcePdfSha256": "f924d5549b0a35ae9e23814dc273c2f375ea00c645527d10b51a4af6bbf2e56c",
-      "license": "CC-BY-4.0",
-      "rightsEvidence": "https://arxiv.org/abs/2410.15557",
-      "venue": "ICLR",
-      "year": 2025,
-      "image": "gallery/2025/ICLR/183403fca67e.png",
-      "paper": "https://arxiv.org/abs/2410.15557",
-      "conference": "https://iclr.cc/virtual/2025/poster/29630",
-      "pdf": "https://arxiv.org/pdf/2410.15557#page=3",
-      "pdfPage": 3,
-      "reference": "Figure 1",
-      "version": "arXiv",
-      "category": "geometry",
-      "layout": "wide",
-      "featured": false,
-      "keywords": "",
-      "content": {
-        "zh-CN": {
-          "heading": "三目标前沿的彩色网面与顶点",
-          "analysis": "左右两幅三维坐标使用相同视角。左边半透明三角面拼出帕累托前沿，右边去掉面片只保留彩色顶点，借相同空间位置和色相辨识顶点与前沿的关系。",
-          "draw": "用同一组三目标坐标生成并排透视图，左侧按给定连接关系铺设半透明三角网，右侧仅绘圆形顶点。锁定相机、轴序和颜色映射，在图下分别注明前沿与前沿顶点。",
-          "revise": "淡化两幅图的背景网格，稍加深左图三角面边线，避免透明叠色吞掉折角。按相同投影核对右图边缘点与左图对应角点，保留原有凹折和点间距离。"
         }
       }
     }

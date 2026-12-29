@@ -1,8 +1,8 @@
 {
   "purpose": "metrics",
   "page": 15,
-  "pages": 15,
-  "next": null,
+  "pages": 18,
+  "next": "data/agent/metrics/16.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
     "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",

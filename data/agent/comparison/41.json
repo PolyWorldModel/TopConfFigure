@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 41,
+  "pages": 57,
+  "next": "data/agent/comparison/42.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "ed8662a62ac1",
+      "title": "Towards Unified Human Motion-Language Understanding via Sparse Interpretable Characterization",
+      "authors": "Guangtao Lyu, Chenghao Xu, Jiexi Yan, Muli Yang, Cheng Deng",
+      "rank": "Paper",
+      "sha256": "a961d7c7f4c2d0771e23866269903745368cbe53c274164eb07f84f1ee03ee25",
+      "sourcePdfSha256": "be6d83dfad5e1bcb05bdd6a3309562a4e10ba1b401ace90270124b71f92444a4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Oh8MuCacJW",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/ed8662a62ac1.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/283dd122db4484cec1c2c8fa351d078a-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29810",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/283dd122db4484cec1c2c8fa351d078a-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 词云与双编码向量对照稀疏和稠密表征",
+      "content": {
+        "zh-CN": {
+          "heading": "词云与双编码向量对照稀疏和稠密表征",
+          "analysis": "左侧两列黑底彩字词云呈现词汇差异，右侧运动和文本分走绿黄两路。上部稀疏向量以突出的小柱对齐词项，下部灰色稠密向量借相似度符号配对。",
+          "draw": "在左侧按方法分列排两组词云，右侧上下放动作序列和一句描述，分别连接梯形编码器。把输出分向右上带词项标注的稀疏方格与右下灰阶稠密方格。",
+          "revise": "加深词云里偏暗的小字，扩大上方两行向量与词项文字之间的距离。保留运动与文本分支、激活位置及深浅、下方余弦相似度的比较对象。"
+        }
+      }
+    },
+    {
+      "id": "320b505c6615",
+      "title": "Training Large Language Models for Retrieval-Augmented Question Answering through Backtracking Correction",
+      "authors": "Huawen Feng, ZekunYao, Junhao Zheng, Qianli Ma",
+      "rank": "Paper",
+      "sha256": "9b92199d7a8f54f0fc8029aceb22b6e2a383d92b305adcad3b9f876edcc8efdd",
+      "sourcePdfSha256": "d99fa5a5fee93971152099e234bd3cb86280ed90ba393ac78d1efd1f36cd0410",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=IOg47mg74i",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/320b505c6615.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/80790082a3b0e4fa9061730ee876f5ba-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30171",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/80790082a3b0e4fa9061730ee876f5ba-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 逐行回退的检索问答监督序列",
+      "content": {
+        "zh-CN": {
+          "heading": "逐行回退的检索问答监督序列",
+          "analysis": "上排蓝绿两块分别摆放逐文档判断和完整判断链，下排桃色大框把上下文与决策空间分列。橙绿色标签从左侧逐行移到右侧，清楚展示回退后预测范围的变化。",
+          "draw": "先用彩色圆点定义问题、文档、两类相关性标记和答案。上排分画独立判断与链式判断，下排以四行右对齐的上下文对照逐步增长的输出，让每行经过独立模型符号。",
+          "revise": "将左边三处竖排方法名改为各区域顶部的横标题，扩大下排两个虚框之间的空间。保留三篇文档的先后、每行回退边界和相关性标签至答案的顺序。"
+        }
+      }
+    },
+    {
+      "id": "d3643a45bcd6",
+      "title": "UniCon: Unidirectional Information Flow for Effective Control of Large-Scale Diffusion Models",
+      "authors": "Fanghua Yu, Jinjin Gu, Jinfan Hu, Zheyuan Li, Chao Dong",
+      "rank": "Paper",
+      "sha256": "f9a8abc12f55572d111cb3e689634e276d16e5560a43a5f20b4e7b90cc95c9c5",
+      "sourcePdfSha256": "687c89dd070bf47d06e3cc5bd9b9a5e9ee867e8df55267e0d7e6e3bf89e4570f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=uJqKf24HGN",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/d3643a45bcd6.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/ba1293b663ddd4a29c6854e4d3bf766a-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/27986",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/ba1293b663ddd4a29c6854e4d3bf766a-Paper-Conference.pdf#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 扩散控制分支流向与资源对照",
+      "content": {
+        "zh-CN": {
+          "heading": "扩散控制分支流向与资源对照",
+          "analysis": "两组蓝橙网络用相反的紫色横箭头辨认信息流，黄色衬底显示需要梯度的模块。右侧灰绿成对柱按两种约束分行，读者可以对照结构和同一条件下的指标。",
+          "draw": "并置两种网络的冻结扩散块与可训练控制块，按层画横向传递箭头并单独标示梯度范围。右侧安排两行各三组成对柱，上行固定参数量，下行固定训练资源，在柱顶标原值。",
+          "revise": "把两行对照条件标题与各自的柱组留出等距空白，给黄色梯度标记加细边框。不要交换紫色箭头方向、两种结构的输出支路或灰绿图例，分别核对六组指标的倍率和小数。"
+        }
+      }
+    },
+    {
+      "id": "b55df3a06eb8",
+      "title": "Unified Parameter-Efficient Unlearning for LLMs",
+      "authors": "Chenlu Ding, Jiancan Wu, Yancheng Yuan, Jinda Lu, Kai Zhang, Alex Su, Xiang Wang, Xiangnan He",
+      "rank": "Paper",
+      "sha256": "057f78198ad17a9096ce55fccc74ee19b73edd4346c374d0c476c964a5d0f043",
+      "sourcePdfSha256": "26333a1ac9d31e8a8279b3bdb43ef3a626cfd07d6e190ce81fbd6eb0c75560cd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=zONMuIVCAT",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/b55df3a06eb8.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/8d537430e55a283a97e9b6e682e994a3-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/27670",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/8d537430e55a283a97e9b6e682e994a3-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 遗忘任务实例与两种适配器路径",
+      "content": {
+        "zh-CN": {
+          "heading": "遗忘任务实例与两种适配器路径",
+          "analysis": "左侧黄绿、浅蓝和浅绿三块用删除线与勾叉展现三种数据改动，右侧上下分层并列精确与近似遗忘。橙色弯箭头凸显适配器在冻结模型中的位置。",
+          "draw": "左半幅将删除和改写实例分成两列，下接一条横跨两列的回答纠正示例。右半幅对齐两套模型的输入输出，分别画出分片适配器汇聚与散度微调路径。",
+          "revise": "提高上方灰褐适配器和下方浅蓝微调框的文字对比度，减少立体阴影。保持示例改动前后数值、各分片对应关系、请求指向和冻结标识不变。"
+        }
+      }
+    },
+    {
+      "id": "1521b9af3224",
+      "title": "Vision and Language Synergy for Rehearsal Free Continual Learning",
+      "authors": "Muhammad Anwar Ma'sum, Mahardhika Pratama, Savitha Ramasamy, Lin Liu, H Habibullah, Ryszard Kowalczyk",
+      "rank": "Paper",
+      "sha256": "dc32fad9c72ce4a4ac9036a06271c023ca2f3d6532630de6a70a37ee827b8e18",
+      "sourcePdfSha256": "62008d707ac2c5ffc7fafdc43daeb0288396d25a5229f9d80812c926e159cc00",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=9aZ2ixiYGd",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/1521b9af3224.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/903c5eb12f2389c4847574df90503d63-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30681",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/903c5eb12f2389c4847574df90503d63-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 四类持续学习提示机制分区图",
+      "content": {
+        "zh-CN": {
+          "heading": "四类持续学习提示机制分区图",
+          "analysis": "粉红横条和蓝色纵栏容纳提示池与任务专属方法，绿色中栏逐层拆解组件增长，灰色右栏展开语言引导。共用边框配色支持跨方法核对参数状态。",
+          "draw": "将四种机制按复杂度分配版面，短流程放左上，余下按方法分行并套虚线圆角框。让提示与键上下对齐，用统一图例区分固定、可训练及生成部分。",
+          "revise": "加宽中栏加权求和式附近的留白，错开右下预测框和损失标注。保留每组提示与键的上下标、原有选择箭头和三种状态的色框含义。"
+        }
+      }
+    },
+    {
+      "id": "116ae04a06b3",
+      "title": "MoE++: Accelerating Mixture-of-Experts Methods with Zero-Computation Experts",
+      "authors": "Peng Jin, Bo Zhu, Li Yuan, Shuicheng YAN",
+      "rank": "Paper",
+      "sha256": "0b42fec1ca2c84e66870f327265f3c5428a95b7ef5b324286d0e30b970269ac0",
+      "sourcePdfSha256": "03d10f5b77d090a39779ccd761f7a565d41bfb3305d53aea8d4672445d98ca69",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=t7P5BUKcYv",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/116ae04a06b3.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7efe88bb4138d602e56637cfcf713654-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28078",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/7efe88bb4138d602e56637cfcf713654-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 双专家路由中的新增运算分支",
+      "content": {
+        "zh-CN": {
+          "heading": "双专家路由中的新增运算分支",
+          "analysis": "黑色虚线分隔两幅自下而上的路由图，淡紫专家组和浅橙新增组并排。黄色虚线权重支路接入乘号，两幅图的求和节点等高，便于对照实际选中的专家。",
+          "draw": "绘出两个从输入、路由器到输出逐层上行的面板。左图仅排常规前馈专家，右图延长专家行并添加零值、复制和常量选项，用乘号与加号描出各自两条选中路径。",
+          "revise": "拉开右图复制专家与相邻常量框的距离，给路由权重柱形留出下方空白。左图首尾前馈专家及右图第三个前馈专家与复制分支的选择关系须保持原样。"
+        }
+      }
+    },
+    {
+      "id": "8edc89cc40c1",
+      "title": "PETRA: Parallel End-to-end Training with Reversible Architectures",
+      "authors": "Stephane Rivaud, Louis Fournier, Thomas Pumir, Eugene Belilovsky, Michael Eickenberg, Edouard Oyallon",
+      "rank": "Paper",
+      "sha256": "4f993c7896ac8dfaa4b07cbaa77f9336a19a19bcb2d64dffe3b8c2a129603451",
+      "sourcePdfSha256": "0a796c2e81fdea49c984940078a146be52e0d49dbf9dc89a52092e37103e2d5a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=0fhzSFsGUT",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/8edc89cc40c1.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/c710d6b4507e70c6332bee871b8d1ca5-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/31242",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/c710d6b4507e70c6332bee871b8d1ca5-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 三阶段训练传播时序对照",
+      "content": {
+        "zh-CN": {
+          "heading": "三阶段训练传播时序对照",
+          "analysis": "两排相同的空心方框沿时间对齐，损失框比网络层小，品红与红色箭头在上图分段出现，下图多色箭头交替并行，空闲位置与批次交错一目了然。",
+          "draw": "用共享时间轴铺开上下两张阶段网格，各列从底层排到顶层再接小损失框。上图逐列标出单批次往返，下图在同列错开上下行箭头，以固定颜色追踪同一批次。",
+          "revise": "将黄色与青色箭头加深，并加宽下图每格内相反方向的线距。保持上下列数及时间刻度对齐，逐批核对起点圆点、损失转向和回传结束位置。"
+        }
+      }
+    },
+    {
+      "id": "92678564ad20",
+      "title": "AdAEM: An Adaptively and Automated Extensible Measurement of LLMs' Value Difference",
+      "authors": "Jing Yao, Shitong Duan, Xiaoyuan Yi, Dongkuan Xu, Peng Zhang, Tun Lu, Ning Gu, Zhicheng Dou, Xing Xie",
+      "rank": "Paper",
+      "sha256": "866d1a5f4e66215b09398e71521bfe1cd47bf20d8cab03d8d11717b1a68dfe6a",
+      "sourcePdfSha256": "2bab6cd3a3cbe0b42830a2db439d3e82e45a42f5f1e2a431fb175a527ad624a0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=qNlTH4kYJZ",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/92678564ad20.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4ae68faac832703b93c03887f28c6fbd-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007249",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/4ae68faac832703b93c03887f28c6fbd-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "结构对照 两种提问下的模型价值标签对照",
+      "content": {
+        "zh-CN": {
+          "heading": "两种提问下的模型价值标签对照",
+          "analysis": "两道问题各占一行，回答按模型分成左右两列，上行蓝色强调词指向同类标签，下行粉橙两色分别标出不同价值取向。",
+          "draw": "在两组回答上方分别放通用问题和带具体情境的问题，固定模型列序，将关键句与所属价值标签同色处理，保留回答中的选择字母。",
+          "revise": "让第二组题干增加一行排版空间，避免下方标签盖住虚线边框，加深浅橙引文并维持原问答措辞、回答选项和价值类别绑定。"
+        }
+      }
+    }
+  ]
+}

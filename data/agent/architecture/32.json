@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 32,
+  "pages": 66,
+  "next": "data/agent/architecture/33.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "035c0ee88255",
+      "title": "CryoLVM: Self-supervised Learning from Cryo-EM Density Maps with Large Vision Models",
+      "authors": "Weining Fu, Kai Shu, Kui Xu, Qiangfeng Cliff Zhang",
+      "rank": "Paper",
+      "sha256": "9d211bcc67bb475f84d1998053b48ee1460df05bc32f6685a733c2de90de0e0b",
+      "sourcePdfSha256": "e07da286e01e6ad00e7a7969696bca79b1bf4569b5292d2a6c5fb0342117c922",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=9xcvEF2BRi",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/035c0ee88255.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/690e82a09bcb3f101831962bf3cb54ec-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10011072",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/690e82a09bcb3f101831962bf3cb54ec-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 体素双编码与冷暖嵌入矩阵",
+      "content": {
+        "zh-CN": {
+          "heading": "体素双编码与冷暖嵌入矩阵",
+          "analysis": "左端浅蓝立方体经随机采样分出上下两路体素。黄色上下文编码器与粉色目标编码器对应不同输入，底部蓝绿和橙红矩阵夹住损失标记，蓝色微调路线通向应用栏。",
+          "draw": "让密度图在左端分成互补体素网格，分别送往上下两路编码器。在预测器下对齐预测与目标矩阵，用双向虚线标明损失，画布上方另设微调连线通往任务模型。",
+          "revise": "加深两编码器之间的浅橙更新虚线，拓宽底部矩阵间距以容纳损失文字。维持采样网格的互补位置、更新箭向与预训练黑线和微调蓝线各自的端点。"
+        }
+      }
+    },
+    {
+      "id": "9a675c7cb934",
+      "title": "Escaping the Homophily Trap: A Threshold-free Graph Outlier Detection Framework via Clustering-guided Edge Reweighting",
+      "authors": "Yunhe Zhang, Jinyu Cai, Qi Hao, Pengyang Wang, See-Kiong Ng",
+      "rank": "Paper",
+      "sha256": "6851a67c867a3fc49f25369f39f4d3fe17cebcba0fed5f4f6a7b3098306bacce",
+      "sourcePdfSha256": "07cdf6c3f2f53606ab2e7c437cae0b2db733109bdfd52aa7f3e877275a226440",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Z8f0whjttd",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/9a675c7cb934.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/a831bd2b1bf8935641a5c890a158c519-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008839",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a831bd2b1bf8935641a5c890a158c519-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 图重构与聚类分布的折返布局",
+      "content": {
+        "zh-CN": {
+          "heading": "图重构与聚类分布的折返布局",
+          "analysis": "上方蓝色箭头串联节点图、掩码、嵌入和重构图，灰色长线从两端汇入重构损失。下方浅绿底直方图与米色聚类区用蓝紫两色追踪节点类别，展示两种分布目标。",
+          "draw": "将原图与重构图分别放在横轴两端，中间经红框标位的掩码和编码器生成嵌入。右下展示两簇候选与损失曲线，向左回接预测和并排的分布直方图。",
+          "revise": "放大掩码的色标刻度和两张直方图的图例，错开聚类区的曲线标签与双头箭头。保持红框与原图边的对应、类别配色及两处距离优化的相反方向。"
+        }
+      }
+    },
+    {
+      "id": "63dba01f4f62",
+      "title": "Fed-Duet: Dual Expert-Orchestrated Framework for Continual Federated Vision-Language Learning",
+      "authors": "Tao GUO, Junwei Chen, Laizhong Cui",
+      "rank": "Paper",
+      "sha256": "47eef38975fe783445b084b3f5c6274fe51e426c5598e36c616aad6228de5a9a",
+      "sourcePdfSha256": "7cc98d033b29a3162f83d239cf55749fcb5723082182bdbb08e51cc20deccca2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Jk8g1OxyZY",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/63dba01f4f62.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/17e342b35a001993b539a678020e2a3f-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010177",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/17e342b35a001993b539a678020e2a3f-Paper-Conference.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 联邦知识库与双专家局部展开",
+      "content": {
+        "zh-CN": {
+          "heading": "联邦知识库与双专家局部展开",
+          "analysis": "左栏从底部任务序列上行至客户端和浅蓝服务器，右栏把单端训练放大。黄蓝编码器与下方橙绿双专家区各有分工，红蓝虚线框进一步区分可训练与冻结参数。",
+          "draw": "先用上下分区摆放云端知识库、并列客户端及横向任务轴，再在右半页绘制单客户端的文本与图像路径。由两路编码器牵出细引线，展开语义门控和参数路由细节。",
+          "revise": "拉开底部橙绿交界处的双向说明文字和黄箭头，减淡上传下载箭头的投影。保留共享与本地专家的配置、编码器锁标记、可训练边框和交叉注意力的两项损失。"
+        }
+      }
+    },
+    {
+      "id": "814331da66be",
+      "title": "Weight Space Representation Learning on Diverse NeRF Architectures",
+      "authors": "Francesco Ballerini, Pierluigi Zama Ramirez, Luigi Di Stefano, Samuele Salti",
+      "rank": "Paper",
+      "sha256": "548aef2f7810c1786d063254ea842a6fd5ec40e4d05af7e1028abeb2af3da57f",
+      "sourcePdfSha256": "4bdbaffcbab3420cd68cb1b9a85e339ddd47117b5d87f6de54ab624d387fe28b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=u90rHXaBve",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/814331da66be.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c673f8b816f065cb6c26bb11dc2116c0-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006916",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c673f8b816f065cb6c26bb11dc2116c0-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 异构辐射场权重汇入共享潜空间",
+      "content": {
+        "zh-CN": {
+          "heading": "异构辐射场权重汇入共享潜空间",
+          "analysis": "左侧虚框用三行紫色结构示意不同坐标编码，中段蓝红绿分组把对象与三种架构交叉排列。紫色梯形连接圆形潜空间，车与飞机的嵌入分簇后向右展开三类任务。",
+          "draw": "在虚框内对齐坐标输入和颜色密度输出，分别画网络、三平面与哈希表结构。为每种对象重复三行架构标签，用共用编码器引入潜空间，再用大括号分出分类、检索与问答。",
+          "revise": "拉开潜空间上方斜排标题与汽车簇标签，扩大三种架构名称的行距。维持两组车辆向量同簇、飞机向量另簇的示意及各对象颜色与下游输入的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "36b7e6017cf8",
+      "title": "AudioLDM: Text-to-Audio Generation with Latent Diffusion Models",
+      "authors": "Haohe Liu, Zehua Chen, Yi Yuan, Xinhao Mei, Xubo Liu, Danilo Mandic, Wenwu Wang, Mark D Plumbley",
+      "rank": "Paper",
+      "sha256": "46e577904b4cbf614f87f14c2c3553f67bb19071995c84c0465b0862d6bfb356",
+      "sourcePdfSha256": "c2afdd668528dc063d8d4599c10558b3e1179e6f2ee12a0302747fee7267b247",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/36b7e6017cf8.png",
+      "paper": "https://proceedings.mlr.press/v202/liu23f.html",
+      "conference": "https://proceedings.mlr.press/v202/liu23f.html",
+      "pdf": "https://proceedings.mlr.press/v202/liu23f/liu23f.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 音频扩散主干与双应用分图",
+      "content": {
+        "zh-CN": {
+          "heading": "音频扩散主干与双应用分图",
+          "analysis": "左侧用蓝色双编码器、绿色扩散核心和黄色编解码器串起波形与频谱。右侧上下复用同一配色，便于辨认音频修补和风格迁移各自从何处接入。",
+          "draw": "将训练与采样合画在左半幅，以实线和虚线区分路径，音频与文本嵌入上下对齐。右半幅并列展示两种应用的输入频谱、潜变量与重建频谱，在下行画出前向扩散。",
+          "revise": "加宽右下前向扩散框与潜变量标注的间距，统一上下两行频谱的边长。保留训练时的音频条件、采样时的文本条件及两条应用路径原有的噪声入口。"
+        }
+      }
+    },
+    {
+      "id": "deac735ff2ea",
+      "title": "Discovering Object-Centric Generalized Value Functions From Pixels",
+      "authors": "Somjit Nath, Gopeshh Subbaraj, Khimya Khetarpal, Samira Ebrahimi Kahou",
+      "rank": "Paper",
+      "sha256": "28a3d8054e5384e484d534430d3cb011f33842e92f6b606dc0ce6ae149a5742d",
+      "sourcePdfSha256": "52905163867bf74ceb54e5859c1e10453a698c9965f960cedfdc828841db01f7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/deac735ff2ea.png",
+      "paper": "https://proceedings.mlr.press/v202/nath23a.html",
+      "conference": "https://proceedings.mlr.press/v202/nath23a.html",
+      "pdf": "https://proceedings.mlr.press/v202/nath23a/nath23a.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 双网络的三色梯度回路",
+      "content": {
+        "zh-CN": {
+          "heading": "双网络的三色梯度回路",
+          "analysis": "左框把多帧输入拆成竖列对象槽，右框从单帧共享表征分出多个预测头。蓝、红、绿三组回传线各有文字标识，能顺着颜色追踪网络内和跨网络的更新关系。",
+          "draw": "左右划分问题网络与主网络。左侧将对象槽逐行接入累积量网络，右侧把共享表征接至多头预测及投影归一化分支。以黑线示前向流，用三色虚线标出各类梯度回路。",
+          "revise": "将各槽旁的竖排标签改为紧邻缩略图的横排标签，给右侧红色回传线和底部拼接线留足空间。保持五路累积量与预测头的编号、误差项及元梯度方向不变。"
+        }
+      }
+    },
+    {
+      "id": "d6775253fd44",
+      "title": "Mu$^2$SLAM: Multitask, Multilingual Speech and Language Models",
+      "authors": "Yong Cheng, Yu Zhang, Melvin Johnson, Wolfgang Macherey, Ankur Bapna",
+      "rank": "Paper",
+      "sha256": "259927662d76c816ab143c8b5a24bc60c72187ec5114eb18409aeea6f89b71e3",
+      "sourcePdfSha256": "991fdf635be385674f22df32234e67f41b4fb61c91923b765bf429f897b5d7bd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/d6775253fd44.png",
+      "paper": "https://proceedings.mlr.press/v202/cheng23e.html",
+      "conference": "https://proceedings.mlr.press/v202/cheng23e.html",
+      "pdf": "https://proceedings.mlr.press/v202/cheng23e/cheng23e.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 四类语音文本任务围绕共享编解码器",
+      "content": {
+        "zh-CN": {
+          "heading": "四类语音文本任务围绕共享编解码器",
+          "analysis": "淡紫、浅蓝、浅黄和浅绿四块数据卡围住白色编解码器。上排单模态与下排配对任务分别朝中央损失符号收束，空心箭头和细实线把网络共享与目标汇总分开表达。",
+          "draw": "以共享编解码器为中心画四角布局，上排放纯语音与纯文本，下排放语音文本对与双文本对。各卡内部用右花括号归纳损失项，以空心箭头连模型、细箭头连对应总目标。",
+          "revise": "将中央多重手绘边框收窄，给下排两组花括号和对齐损失留出齐整的右边距。保留上下排目标的区别、两种配对数据各自的双向任务和编码器掩码损失归属。"
+        }
+      }
+    },
+    {
+      "id": "beef6e83414f",
+      "title": "Neural Latent Aligner: Cross-trial Alignment for Learning Representations of Complex, Naturalistic Neural Data",
+      "authors": "Cheol Jun Cho, Edward Chang, Gopala Anumanchipalli",
+      "rank": "Paper",
+      "sha256": "9c5c397ddb9b6694ee3c931f03a46b0d8911567ba742c9756d7a7b504fd679d6",
+      "sourcePdfSha256": "95deba8ec00799bf37ff079dd53875909a05d4da111f54a5db00ac4b1f13b2d5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/beef6e83414f.png",
+      "paper": "https://proceedings.mlr.press/v202/cho23a.html",
+      "conference": "https://proceedings.mlr.press/v202/cho23a.html",
+      "pdf": "https://proceedings.mlr.press/v202/cho23a/cho23a.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 蓝橙表征串联跨试次对齐",
+      "content": {
+        "zh-CN": {
+          "heading": "蓝橙表征串联跨试次对齐",
+          "analysis": "三栏从单次重建转到双试次对齐，最后放大绿色时间扭曲模型。蓝色序列与橙色内容因子在中栏叠色区域相对排列，便于定位对比损失的两个输入。",
+          "draw": "将单试次编码与解码放在左栏，在中央上下放置两路试次信号和共享编码器。用绿色模块连接两路序列，在右栏单独展开目标序列、源序列、对齐矩阵与乘法输出。",
+          "revise": "加宽中栏两组蓝色序列之间的空白，避免对比损失标记贴近橙色内容因子。保持试次撇号、源到目标的变换方向、对齐矩阵乘法次序及实线虚线区别。"
+        }
+      }
+    }
+  ]
+}

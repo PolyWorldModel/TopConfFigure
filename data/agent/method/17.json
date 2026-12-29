@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 17,
+  "pages": 29,
+  "next": "data/agent/method/18.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "c6c7f973b95d",
+      "title": "Mitra: Mixed Synthetic Priors for Enhancing Tabular Foundation Models",
+      "authors": "Xiyuan Zhang, Danielle C. Maddix, Junming Yin, Nick Erickson, Abdul Fatir Ansari, Boran Han, Shuai Zhang, Leman Akoglu, Christos Faloutsos, Michael W. Mahoney, Cuixiong Hu, Huzefa Rangwala, George Karypis, Bernie Wang",
+      "rank": "Paper",
+      "sha256": "c5b53a84757149b7845fabc69608aec4e5b758191cf401c252ee5b4a6203bd02",
+      "sourcePdfSha256": "c66975821751c08310792e21a9d0169242d4f8291d80bb630eab2e2e068fbd59",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.21204v1",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/c6c7f973b95d.png",
+      "paper": "https://arxiv.org/abs/2510.21204v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/177d68f4adef163b7b123b5c5adb3c60-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2510.21204v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 三项先验筛选准则与泛化矩阵",
+      "content": {
+        "zh-CN": {
+          "heading": "三项先验筛选准则与泛化矩阵",
+          "analysis": "左栏用红橙紫编号列出三项判断，中央在粉色训练测试矩阵上沿用编号和方向箭头，右栏三组虚框分别展示结构图。编号让抽象准则能对应到矩阵中的位置。",
+          "draw": "将筛选标准压成三张编号卡片，在中间画按训练集分行、测试集分列的矩阵，单独框出真实性能列。右侧用总括线连接三种生成机制，统一其节点样式。",
+          "revise": "加宽矩阵中两个合成数据列，错开对角和非对角说明的换行位置。保持彩色编号与准则的对应、训练测试轴顺序以及右侧三组结构中的有向边。"
+        }
+      }
+    },
+    {
+      "id": "07545d631ccc",
+      "title": "Ultrametric Cluster Hierarchies: I Want 'em All!",
+      "authors": "Andrew Draganov, Pascal Weber, Rasmus Skibdahl Melanchton Jørgensen, Anna Beer, Claudia Plant, Ira Assent",
+      "rank": "Paper",
+      "sha256": "c51fb793d94d279ad29205c1de88649f1b4ad6c0cc10025e9ac9e3d89900038a",
+      "sourcePdfSha256": "18e49c43bf966af476043cf755aedea8b59f1655778f58da18eca06c87f89341",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.14018v2",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/07545d631ccc.png",
+      "paper": "https://arxiv.org/abs/2502.14018v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ba1293b663ddd4a29c6854e4d3bf766a-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2502.14018v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 超度量树到候选聚类的章节导览",
+      "content": {
+        "zh-CN": {
+          "heading": "超度量树到候选聚类的章节导览",
+          "analysis": "蓝绿橙三个章节框依次容纳带权图、层次树与最终分组。中间用同色虚框把树节点映射至候选划分，右端再用半透明色块包围原始点，便于逐点追踪结果。",
+          "draw": "先将带权网络与对应树并排，再以第二个圆角框展示层次树和不同簇数的集合式。让候选集合的色标回指树上节点，末栏重复原网络并着色圈出选中的划分。",
+          "revise": "把底部定理圆标稍向下移，拉开三条跨栏虚线在出口处的间隔。保持原节点编号、各边权值、候选簇集合及右端分组成员关系。"
+        }
+      }
+    },
+    {
+      "id": "6e1c060276a9",
+      "title": "Steering Vectors as a Training Signal in LLM Post-Training",
+      "authors": "Tiejin Chen, Maunil Vyas, Huaiyuan Yao, Hua Wei",
+      "rank": "Paper",
+      "sha256": "dbfa53dd0bb830fcbc239763712896d2d38bda29f958f06aead8ce6270f2cd4d",
+      "sourcePdfSha256": "ef1ace2301426ed07a8563a115a97930b83e8e9862fdf62ae69e081a7880ad9a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.40998v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/6e1c060276a9.png",
+      "paper": "https://arxiv.org/abs/2610.40998v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/150277",
+      "pdf": "https://arxiv.org/pdf/2610.40998v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 引导向量预计算与两种训练分支",
+      "content": {
+        "zh-CN": {
+          "heading": "引导向量预计算与两种训练分支",
+          "analysis": "蓝栏以参考和预测两路求取向量，绿栏框选答案词元，橙栏展开采样奖励和对齐得分，两处红虚线分别回到各自的可训练模型。",
+          "draw": "把向量计算、监督训练与强化训练分成三栏，首栏上下对照冻结模型两路状态，另两栏分别展开注入位置和组内评分，用独立虚线表示梯度。",
+          "revise": "为中栏两种注入公式增加宽度，分开右栏温度控制图形和梯度回路，保留均值向量相减次序、仅答案位注入及全组奖励为零的条件。"
+        }
+      }
+    },
+    {
+      "id": "1b0d9584c0da",
+      "title": "LEAD: Length-Efficient Adaptive and Dynamic Reasoning for Large Language Models",
+      "authors": "Songtao Wei, Yi Li, Zhikai Li, Xu Hu, Yuede Ji, Guanpeng Li, Feng Chen, Carl Yang, Zhichun Guo, Bingzhe Li",
+      "rank": "Paper",
+      "sha256": "a28c69850490e89193544f4f4aa0a30d78a09776b1654ffcf9a1a4c03e596098",
+      "sourcePdfSha256": "3d0c8dc520e7bc629686506d1afcaa52bd1606407ee2b01de9acd87ef0cdd2e1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.09806v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/1b0d9584c0da.png",
+      "paper": "https://arxiv.org/abs/2605.09806v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/149222",
+      "pdf": "https://arxiv.org/pdf/2605.09806v2#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 逐题长度校准与动态奖励合成",
+      "content": {
+        "zh-CN": {
+          "heading": "逐题长度校准与动态奖励合成",
+          "analysis": "蓝色编号串起四栏，灰块长度示例配红叉绿勾，进入校准后转为彩色刻度。第三栏逐列对齐两种奖励与优势值，下方权重曲线解释最终公式的系数来源。",
+          "draw": "沿横向排出采样、校准、加权和组合四步。用勾叉标出可参与均值计算的样本，在长度轴上标明目标点及示例奖励，再将每条样本的两项信号按列排齐，末栏上下放组合与白化公式。",
+          "revise": "将刻度上相近的目标值与样本值错层标注，放大控制器曲线图例。维持正确样本的筛选范围、均值和奖励数值，保持先合并优势再批内白化的顺序。"
+        }
+      }
+    },
+    {
+      "id": "f77dd3fd3d91",
+      "title": "Amortized Vine Copulas for High-Dimensional Density and Information Estimation",
+      "authors": "Houman Safaai",
+      "rank": "Paper",
+      "sha256": "bc9d658f09718d66ed96f37e8abec705b848da328fe89d14430d3a065150104e",
+      "sourcePdfSha256": "fc01a7c27c25470838ae752e6460f23879b6027bb313c36deca7bda36cf5ac5a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.20568v3",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/f77dd3fd3d91.png",
+      "paper": "https://arxiv.org/abs/2604.20568v3",
+      "conference": "https://neurips.cc/virtual/2026/poster/150646",
+      "pdf": "https://arxiv.org/pdf/2604.20568v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 四格展示密度估计训练与交叉分布",
+      "content": {
+        "zh-CN": {
+          "heading": "四格展示密度估计训练与交叉分布",
+          "analysis": "上排将橙色训练网络与灰色冻结网络并置，底部回箭头区分参数更新和逐树拟合。下排先展示树边与用途，再以同一蓝色色阶并排比较交叉形密度。",
+          "draw": "左上用含噪直方图、网络和真实密度构成训练回路，右上复用布局画逐树计算。下方左格列出各层树及三种用途，右格按样本、真值和两种估计排列方形小图，共享色标。",
+          "revise": "增大两条回路线下方的标注，给右下各估计误差预留等宽行。保持网络冻结标记、各层边编号、样本量和色标对数刻度，勿单独调整任一密度图色域。"
+        }
+      }
+    },
+    {
+      "id": "1c20ee5fb94e",
+      "title": "Supervision Recovery for Time Series Anomaly Detection via Context-Anchored Pairing",
+      "authors": "Yifei Gao, Tian Lan, Yimeng Lu, Xuming An, Meng Wang, Wenjun He, Yijie Li, Chen Zhang",
+      "rank": "Paper",
+      "sha256": "c0c25ba25a57db9c3d863c96d73b526d6ea04a74d0f1cb90e896ffdb561b579c",
+      "sourcePdfSha256": "275fcf056743e77f71187a25a0b979cd36dcc3d160390d8308803bb4fc86ca7d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.33610v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/1c20ee5fb94e.png",
+      "paper": "https://arxiv.org/abs/2609.33610v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/151678",
+      "pdf": "https://arxiv.org/pdf/2609.33610v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 配对时间序列与双路径监督示意",
+      "content": {
+        "zh-CN": {
+          "heading": "配对时间序列与双路径监督示意",
+          "analysis": "左上红蓝曲线按相同时段对齐，半透明色带区分周期、点和趋势变化，下方用同色方块明确差值方向。右侧黑线与紫线分开模拟监督和目标域生成。",
+          "draw": "把一对正常和异常序列放在左上同一时间轴上，下方从共享上下文分出两个结果并写出差值。右边以模拟配对为底座向上展开编码、先验和生成器，用紫色另标目标域路径。",
+          "revise": "加深浅紫色虚线与公式，为专家框上方的两路监督标注留白。保留左侧时间带宽度、异常减正常的顺序、语义先验分量与专家索引以及两色箭头的含义。"
+        }
+      }
+    },
+    {
+      "id": "fa5087daafe4",
+      "title": "FaithSieve: Fine-Grained Evaluation of Math Proofs with Faithful Formal Evidence",
+      "authors": "Ziyu Wang, Qiming Dai, Yishan Wu, Zaiwen Wen",
+      "rank": "Paper",
+      "sha256": "c293f9dfd85290e51045f5a2d3514b111b8980eeadbae95d8b575a67efb53380",
+      "sourcePdfSha256": "ae2a3463b69a65ed989f3e5ac6c29b004dd98a50eec59d1730d118fb0e06c25d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2608.26310v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/fa5087daafe4.png",
+      "paper": "https://arxiv.org/abs/2608.26310v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/149124",
+      "pdf": "https://arxiv.org/pdf/2608.26310v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 证明树搜索与双路形式验证",
+      "content": {
+        "zh-CN": {
+          "heading": "证明树搜索与双路形式验证",
+          "analysis": "灰底上排用白色宽箭头串起原始证明、状态树和待证命题，局部彩边定位搜索范围。淡黄下排以绿色循环和两行青色检查框区分修正与验证，末端天平表现证据汇合。",
+          "draw": "将证明分解画成一棵稀疏树，在相同节点位置叠加虚线分区和高亮边，再以问号文档表示待证命题。下排并列数学等式和形式语句两种检查路径，让边单元信息自上方进入汇合点。",
+          "revise": "增大搜索树的彩色边与虚框之间的间距，给下方循环图标留出旋转方向的辨识空间。勿合并两种检查工具，保留命题修复、忠实度评分和边信息的独立位置。"
+        }
+      }
+    },
+    {
+      "id": "914115907cf2",
+      "title": "Learning Implicit Bias in Generative Spaces for Accelerating Protein Dynamics Emulation",
+      "authors": "Kaihui Cheng, Zhiqiang Cai, Wenkai Xiang, Zhihang Hu, Siyu Zhu, Tzuhsiung Yang, Yuan Qi",
+      "rank": "Paper",
+      "sha256": "bb17e27d57e7751ea5840b9aafbcded4cec08880b9dd80ebebdb28ef91ece604",
+      "sourcePdfSha256": "d2a06ecc031888fce78d9edcdef9dde5b296841ef8f9e21b68aaa6a05c2508dc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.01833v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/914115907cf2.png",
+      "paper": "https://arxiv.org/abs/2606.01833v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/150675",
+      "pdf": "https://arxiv.org/pdf/2606.01833v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 从轨迹偏移到状态等高线",
+      "content": {
+        "zh-CN": {
+          "heading": "从轨迹偏移到状态等高线",
+          "analysis": "左侧红蓝曲面上的黄色轨迹点引出虚线放大窗，中段蓝绿模块分隔模拟器与评分器。右端把三种状态置于彩色等高线图上方，便于把局部偏移与总体轨迹对应起来。",
+          "draw": "先在起伏色面画出带方向的轨迹，用局部框解释历史点与偏移点的几何关系。中部按两行排布估计模块和响应图，末端并列状态示意，在等高线上沿用相同编号。",
+          "revise": "提高右侧轨迹线与暖色等高线的明度差，放大图例和色标刻度。保留偏移方向、历史与当前状态的符号区别、两个损失框及其各自虚线连接。"
+        }
+      }
+    }
+  ]
+}

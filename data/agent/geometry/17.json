@@ -1,7 +1,7 @@
 {
   "purpose": "geometry",
   "page": 17,
-  "pages": 24,
+  "pages": 30,
   "next": "data/agent/geometry/18.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -12,6 +12,37 @@
     "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
   },
   "items": [
+    {
+      "id": "d490d9a1ec8c",
+      "title": "Learning Causal Relations from Subsampled Time Series with Two Time-Slices",
+      "authors": "Anpeng Wu, Haoxuan Li, Kun Kuang, Zhang Keli, Fei Wu",
+      "rank": "Spotlight",
+      "sha256": "4a8abbee95dabb6bd7c6adfce1399c1126ebdc4b0fc821e6f2262f8d4e9eb9b7",
+      "sourcePdfSha256": "408eff95cd408827d2bc675e87b62164eb5208b5c90306838e6c77782c6d41cb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/d490d9a1ec8c.png",
+      "paper": "https://proceedings.mlr.press/v235/wu24p.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34953",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Time-Slices Spurious Edge to Descendant",
+      "content": {
+        "zh-CN": {
+          "heading": "双次观测下的因果图展开与排序",
+          "analysis": "上排从五节点摘要图展开四个时间片，实框保留两次观测，虚框夹住未测时刻。下排对照逐次移叶与后代分层，红色虚边揭示排序中的伪边。",
+          "draw": "画出带自环的因果图及其四时刻展开，分色表示片内和跨片箭头，将首末访视与中间缺测列区隔。下排左侧展示移叶列表和完整排序，右侧分层列出后代判定关系。",
+          "revise": "给跨时间片的蓝色箭头错开入点，保留首个时间片红色干预的作用位置。下排为红色虚边注释留独立空隙，避免与分层虚线或右侧条件独立符号重叠。"
+        }
+      }
+    },
     {
       "id": "52c87cd08000",
       "title": "Conservation Laws for Modern Neural Architectures",
@@ -226,37 +257,6 @@
           "analysis": "上下两路以圆点和三角区分样本，紫边构成近邻图。红蓝纹理展示两组谱基，中间小矩阵表示函数映射，右侧三行分别画空间比较、样本对应和跨空间传递。",
           "draw": "从两组弯曲流形上的散点起笔，按行连接近邻并铺开若干特征函数。中央插入带方向公式的系数矩阵，最右用近似符号、点间虚线和渐变箭头概括三种用途。",
           "revise": "放大中央矩阵和轴标，让对角附近的红蓝细节可读。两排谱基的编号按列对齐，右侧橙色对应虚线止于点心，避免误接至流形轮廓。"
-        }
-      }
-    },
-    {
-      "id": "9f34b0edb88d",
-      "title": "Decoupling The \"What\" and \"Where\" With Polar Coordinate Positional Embedding",
-      "authors": "Anand Gopalakrishnan, Róbert Csordás, Jürgen Schmidhuber, Michael Curtis Mozer",
-      "rank": "Spotlight",
-      "sha256": "f543065fb4f1e441647bcd76e695881d12c6e88fff235cf428f121b009766846",
-      "sourcePdfSha256": "3e6cd8b7733389a522e67689bb26ca4a3fcfa22ce0d25ddadb8208db9f05f019",
-      "license": "CC-BY-4.0",
-      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
-      "venue": "ICML",
-      "year": 2026,
-      "image": "gallery/2026/ICML/9f34b0edb88d.png",
-      "paper": "https://proceedings.mlr.press/v306/gopalakrishnan26a.html",
-      "conference": "https://icml.cc/virtual/2026/poster/64989",
-      "pdf": "",
-      "pdfPage": 3,
-      "reference": "Figure 1",
-      "version": "PMLR",
-      "category": "geometry",
-      "layout": "landscape",
-      "featured": false,
-      "keywords": "PoPE RoPE Apply softplus activation",
-      "content": {
-        "zh-CN": {
-          "heading": "成对旋转与极坐标起始相位",
-          "analysis": "同一查询向量分成两路，左侧成对色块给出橙色分量并合成黑向量，绿色弧表示初相。右侧各幅从正水平轴起转，蓝色扇形便于逐通道比较位置旋转。",
-          "draw": "上方画一列查询特征并分叉到 RoPE 和 PoPE。左路两两成组，右路逐项取正幅度。各画三幅同尺度坐标系，以黑箭头定初始方向、蓝弧指示旋转角。",
-          "revise": "给左侧第二个坐标图多留顶部空间，错开幅度下标与旋转标题。让绿色初相弧终点贴合黑箭头，逐列检查两种编码的蓝色转角以各自初始方向为起点。"
         }
       }
     }

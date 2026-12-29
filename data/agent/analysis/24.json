@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 24,
+  "pages": 26,
+  "next": "data/agent/analysis/25.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "221de0b4b66d",
+      "title": "Language Model Circuits Are Sparse in the Neuron Basis",
+      "authors": "Aryaman Arora, Zhengxuan Wu, Jacob Steinhardt, Sarah Schwettmann",
+      "rank": "Paper",
+      "sha256": "52e8a16da1807ea28361a854ece61f606ddd8a4c6533fca7d74cf71eb326ffbe",
+      "sourcePdfSha256": "ff67e999e80bddf4b830153091e6909a5528af03d1a25a154b5ce43959fddaed",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/221de0b4b66d.png",
+      "paper": "https://proceedings.mlr.press/v306/arora26c.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64312",
+      "pdf": "",
+      "pdfPage": 7,
+      "reference": "Figure 6",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 神经元簇的推理连线与干预读数",
+      "content": {
+        "zh-CN": {
+          "heading": "神经元簇的推理连线与干预读数",
+          "analysis": "橙色簇框沿问题词序向上汇入答案，邻近灰卡记录干预后输出，右侧表格以蓝色编号列出成员，结构图与精确索引可以交叉核对。",
+          "draw": "把问题放在底边，在关键词上方安排神经元簇并用折线连向输出簇，每簇旁放干预倍率与候选概率，右侧逐组列出神经元标识。",
+          "revise": "增大灰卡内的百分比文字，错开底层两条长横线并给右表留出完整编号宽度，保留六簇成员、干预符号、原始输出和有向连接。"
+        }
+      }
+    },
+    {
+      "id": "bb3ba456a1fe",
+      "title": "Symmetry Reveals Layerwise Dynamics: How Transformers Perform In-Context Classification",
+      "authors": "Patrick Lutz, Themistoklis Haris, Arjun Chandra, Aditya Gangrade, Venkatesh Saligrama",
+      "rank": "Paper",
+      "sha256": "3e53761b0574fad578340cb8cf8166da8c8d943beabe8a405b0cb2e054a7b838",
+      "sourcePdfSha256": "90a4ccd215f008a2207f28ea4450d0e33d459a5fef2e06903834173f28ad36bb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/bb3ba456a1fe.png",
+      "paper": "https://proceedings.mlr.press/v306/lutz26a.html",
+      "conference": "https://proceedings.mlr.press/v306/lutz26a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 从置换对称到耦合更新的三栏推导",
+      "content": {
+        "zh-CN": {
+          "heading": "从置换对称到耦合更新的三栏推导",
+          "analysis": "紫、橙、绿标题分别统领约束、权重和算法。左栏用三个小图分解推理一致性，中栏将红蓝矩阵与分块公式配对，右栏再以双色点群解释更新式涉及的几何变化。",
+          "draw": "先将注意力层夹在置换和转置置换之间，下排画预测、查询扰动响应和样本影响三个检验。中间用箭头连接两张等大权重图并配近似矩阵，末栏上下放置耦合方程与位移图。",
+          "revise": "加深中栏右图的浅色对角线并拉开小图说明与边框距离，保持分块虚线位置、权重近似号、置换次序和右栏各更新系数的撇号。"
+        }
+      }
+    },
+    {
+      "id": "faf6bfd42ef9",
+      "title": "MuSe-GNN: Learning Unified Gene Representation From Multimodal Biological Graph Data",
+      "authors": "Tianyu Liu, Yuge Wang, Rex Ying, Hongyu Zhao",
+      "rank": "Paper",
+      "sha256": "0cb3767ee10d76a0e6311249f447b9d2c0f1efe4348db40d6bd958d81d1d9b38",
+      "sourcePdfSha256": "dbb7d83e68bb96b75ca11a7844599cad372a284459f12a1447c452a4166942d8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.02275v1",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/faf6bfd42ef9.png",
+      "paper": "https://arxiv.org/abs/2310.02275v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/4db8a681ae1e58376dc6227978829063-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2310.02275v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验与分析 多模态表示流程与三组嵌入散点",
+      "content": {
+        "zh-CN": {
+          "heading": "多模态表示流程与三组嵌入散点",
+          "analysis": "上半部用蓝箭头把三张点阵汇成彩色表示条，再向四种应用分流。下半部横排三张散点图，共用右侧数据集图例，便于观察颜色混合与分群。",
+          "draw": "在上栏按输入点阵、图结构、统一表示和应用分支布置流程，放大点阵中的抽样单元。下栏用等大坐标框绘出三种嵌入结果，并共享类别配色。",
+          "revise": "将上栏斜排的分支说明移至对应箭头旁，增大右下图例的行距。保持三种方法原始点位、数据集颜色映射与三个输入放大框的单元差异。"
+        }
+      }
+    },
+    {
+      "id": "450abcc3b10a",
+      "title": "ConStat: Performance-Based Contamination Detection in Large Language Models",
+      "authors": "Jasper Dekoninck, Mark Niklas Müller, Martin Vechev",
+      "rank": "Paper",
+      "sha256": "9b90a6a5de8c80c976c8cc265a62c3c84dc2d2169aea64b6d109ca0967f0f34a",
+      "sourcePdfSha256": "63337e9b81359a5b93f423c93601ae4da573793536a7a90d85937afb2443da50",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.16281v2",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/450abcc3b10a.png",
+      "paper": "https://arxiv.org/abs/2405.16281v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a7f89793b9e6f8c6568dbbb6ff727b9b-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2405.16281v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 相同基准分数下的偏差检验",
+      "content": {
+        "zh-CN": {
+          "heading": "相同基准分数下的偏差检验",
+          "analysis": "四个窄栏用虚线分隔，红绿两色从待测模型贯穿到曲线上的测试点和最右结果。浅蓝区间衬出金色参考点，垂直差距解释了相同基准表现为何对应不同检验量。",
+          "draw": "先并列两个基准表现相同的待测模型，再列出参考模型和参考任务。第三栏用散点、拟合曲线及阴影带标示参照关系，从待测点引出竖向偏差，末栏逐项列出检验结果。",
+          "revise": "加宽第三栏以分开模型标签和竖虚线，调深浅绿结果文字，缩小装饰符号。保持模型配色、参考点位置、坐标刻度、偏差的误差范围及显著性数值。"
+        }
+      }
+    },
+    {
+      "id": "6b6b324dfd7b",
+      "title": "Graph-based Uncertainty Metrics for Long-form Language Model Outputs",
+      "authors": "Mingjian Jiang, Yangjun Ruan, Prasanna Sattigeri, Salim Roukos, Tatsunori Hashimoto",
+      "rank": "Paper",
+      "sha256": "4ea972dead6d2ac4dbf866cf42b41f4cc1d4f12808ddb8cf67af95d3ea1db020",
+      "sourcePdfSha256": "70fc8bc4b520f13d94448d74f227757b22805a57fe62b47d2f63e8e4853e1f7b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.20783v1",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/6b6b324dfd7b.png",
+      "paper": "https://arxiv.org/abs/2410.20783v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/39c5871aa13be86ab978cba7069cbcec-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2410.20783v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 把长回答与原子陈述连成二部图",
+      "content": {
+        "zh-CN": {
+          "heading": "把长回答与原子陈述连成二部图",
+          "analysis": "左侧粉色提问指向蓝色回答集，中央将绿色陈述逐条对齐到支持它的回答。右边沿用两色将文本压缩为节点，深浅不同的勾叉与中心性指标并列，使读者能对应文字关系和图结构。",
+          "draw": "从一条提问展开多份回答，用上方弧箭头表示拆分陈述，下方另设判断支持关系的入口。按原始关系连接蓝色回答与绿色陈述，隔一条竖线用两列同色节点复现二部图，在末端列出中心性度量。",
+          "revise": "增加中央回答框右侧的出线间距，把支持判定提示移到连线下方。保持陈述的原有顺序、每条二部边的端点、右侧各勾叉的深浅和四项中心性名称。"
+        }
+      }
+    },
+    {
+      "id": "0a54811f1cd8",
+      "title": "Poisson Variational Autoencoder",
+      "authors": "Hadi Vafaii, Dekel Galor, Jacob L. Yates",
+      "rank": "Paper",
+      "sha256": "924b30d12df0ee02ea6d834807b4ea5ef3a2b54451d77290fb4f96a021a56f66",
+      "sourcePdfSha256": "55d801dfe439eb7ddbcc4e82be07ba12875d56b96e24303de76edb2d760f1360",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.14473v2",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/0a54811f1cd8.png",
+      "paper": "https://arxiv.org/abs/2405.14473v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/4f3cb9576dc99d62b80726690453716f-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2405.14473v2#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验与分析 三条理论脉络汇聚与灰度滤波器对照",
+      "content": {
+        "zh-CN": {
+          "heading": "三条理论脉络汇聚与灰度滤波器对照",
+          "analysis": "左半红绿蓝三条文献脉络合流到渐变边框中的模型名，下方要点突出关键术语。右半上下紧排两组灰度滤波器，方向性与纹理差异可逐格比较。",
+          "draw": "将三类理论及各自引文列成等高窄框，通过彩色折线汇入共同模型。下方安排简短要点，右边以竖虚线隔开两组灰度特征阵列，各配一行关系式。",
+          "revise": "加宽左侧引文栏并提高小字号年份的清晰度，在两组阵列之间留出独立标题带。保留文献归属、模型关系式、灰度块排布及两组滤波器的原始纹理。"
+        }
+      }
+    },
+    {
+      "id": "85aa1bf9b030",
+      "title": "A survey and benchmark of high-dimensional Bayesian optimization of discrete sequences",
+      "authors": "Miguel González-Duque, Richard Michael, Simon Bartels, Yevgen Zainchkovskyy, Søren Hauberg, Wouter Boomsma",
+      "rank": "Paper",
+      "sha256": "fb5faa67536f24bde4dd1cc4e6abca23ddafc8145cd53767ccb30f0d3d4f5080",
+      "sourcePdfSha256": "f6c08ffaf39a555508a1a0a4f330cf44602282ad8a4dd0f34e42532335b06eca",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.04739v2",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/85aa1bf9b030.png",
+      "paper": "https://arxiv.org/abs/2406.04739v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/fe0007fcfd707673660ec0f9014bc48e-Abstract-Datasets_and_Benchmarks_Track.html",
+      "pdf": "https://arxiv.org/pdf/2406.04739v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "实验与分析 同心年轮呈现优化方法谱系",
+      "content": {
+        "zh-CN": {
+          "heading": "同心年轮呈现优化方法谱系",
+          "analysis": "蓝色同心环由浅入深向外推移年份，扇区和彩色胶囊共同标识技术类别。白色曲线跨越年份连接相关方法，灰色小角标另示开源实现。",
+          "draw": "用半径编码年份并在正上方逐环标年，沿圆周将方法分为若干扇区。各类用独立色系标注方法名，画有向曲线连接使用或扩展关系，在圆外解释开源角标。",
+          "revise": "增大内圈年份和灰色开源角标，错开左上绿色标签之间汇聚的白色曲线。不可为避让而跨越对应年份或类别边界，保留原图所有继承箭头的起点与终点。"
+        }
+      }
+    },
+    {
+      "id": "7c67550a3263",
+      "title": "Beyond Accuracy: Dissecting Mathematical Reasoning for LLMs Under Reinforcement Learning",
+      "authors": "Jiayu Wang, Yifei Ming, Zixuan Ke, Caiming Xiong, Shafiq Joty, Aws Albarghouthi, Frederic Sala",
+      "rank": "Paper",
+      "sha256": "126c4502b34a6e6017521e18308f013c0f3daf772a42db21439fec5e8c604925",
+      "sourcePdfSha256": "3524c27fe1299117fc8a1cf10051f79cba393df8fc1601c65ea4f37278f5dbbe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.04723v2",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/7c67550a3263.png",
+      "paper": "https://arxiv.org/abs/2506.04723v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6058d0c628a03fd95dfe5c72cbdf9e64-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2506.04723v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 两阶段训练与四类数学提示的分区对照",
+      "content": {
+        "zh-CN": {
+          "heading": "两阶段训练与四类数学提示的分区对照",
+          "analysis": "左侧两行机器人串起训练阶段，中间四色卡片分别展示步骤、计划、知识和子问题。粉色箭头回指训练区，另三色引向右边跨越零线的柱图，说明两类用途。",
+          "draw": "将两轮训练沿左侧上下排列，中央用四宫格表现辅助信息，第一格单独连向训练过程，其余三格套共用虚线框。右端以零为基准画三根带不同纹理的增益柱。",
+          "revise": "给纵排增益标题与彩色箭头增加横向间距，放大步骤卡中的序号。保持第一类提示与第二阶段训练的关联、其余三类的比较范围及三根柱子的正负方向与相对高度。"
+        }
+      }
+    }
+  ]
+}

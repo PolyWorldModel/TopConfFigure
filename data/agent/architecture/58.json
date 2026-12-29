@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 58,
+  "pages": 66,
+  "next": "data/agent/architecture/59.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "600ade246057",
+      "title": "Bridging Body and Brain: Gene-Driven Morphology--Control Co-Design",
+      "authors": "Fu Feng, Ruixiao Shi, Yucheng Xie, Jing Wang, Xin Geng",
+      "rank": "Paper",
+      "sha256": "fb4c1e8e7df18f29f6bae642a206de1831c21ed4173f479905192152090dc9d2",
+      "sourcePdfSha256": "321e0923ffeb0829a9c5822f5e14a6d7f846f20c7db6bb6f6dfc9c208109384b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=fWcZKXCvlX",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/600ade246057.png",
+      "paper": "https://openreview.net/forum?id=fWcZKXCvlX",
+      "conference": "https://openreview.net/forum?id=fWcZKXCvlX",
+      "pdf": "https://openreview.net/pdf?id=fWcZKXCvlX#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 形态编码空间与肢段条件调制",
+      "content": {
+        "zh-CN": {
+          "heading": "形态编码空间与肢段条件调制",
+          "analysis": "左半从橙色肢段向上编码为蓝色方块，用点云和虚线说明形态空间。右半沿竖轴展示控制模型，绿色放大框解释全局信息如何进入各个肢段。",
+          "draw": "以两条自下而上的通路并排展示形态学习与条件控制，左图将潜码接到散点空间，右图从投影层画到解码层，侧边展开位置嵌入、调制和拼接。",
+          "revise": "加深散点簇内的采样连线，错开右侧调制参数与虚线的交点。保留属性和掩码两项输出、形态空间的损失标记以及全局与局部条件的拼接顺序。"
+        }
+      }
+    },
+    {
+      "id": "712fa178d8a6",
+      "title": "Exploring Diffusion Transformers for Cross-Modal Augmentation in Multimodal Brain State Decoding",
+      "authors": "Ziwei Wang, Xingyi He, Hongbin Wang, Tianwang Jia, Bohan Fang, Dongrui Wu",
+      "rank": "Paper",
+      "sha256": "0ec4cfa741b9c428cad383daad334bb206a5b6a502dec83d4f34b979c55ff86d",
+      "sourcePdfSha256": "21bb135ff228971484d82b19708727552fa92e54960c579221adda86dea065d8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=3dOXrNy9Hh",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/712fa178d8a6.png",
+      "paper": "https://openreview.net/forum?id=3dOXrNy9Hh",
+      "conference": "https://openreview.net/forum?id=3dOXrNy9Hh",
+      "pdf": "https://openreview.net/pdf?id=3dOXrNy9Hh#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 双向信号增强与分类器适配对照",
+      "content": {
+        "zh-CN": {
+          "heading": "双向信号增强与分类器适配对照",
+          "analysis": "上排绿色和蓝色波形沿两条平行路径进入中央紫色增强器，混色词元显示跨模态补充。下排复用同一组编码、增强和分类模块，火焰和雪花说明两阶段更新范围。",
+          "draw": "将两种信号上下排列，分别接入同色编码器，并用反向折线表示双向残差。右边并列原始与增强后的拼接结果，再指向分类器。下排对齐两个训练阶段的模块和损失框。",
+          "revise": "增大中央残差上标与转向箭头的距离，把下排冻结符号移近各自模块名。保持两类信号色彩、双向补充关系、首阶段四项优化目标和次阶段分类器更新范围。"
+        }
+      }
+    },
+    {
+      "id": "de2ae94bba84",
+      "title": "FlashRender: Few-Step Generative Rendering via Camera-Controlled Video MeanFlow",
+      "authors": "Byeongjun Park, Byung-Hoon Kim, Hyungjin Chung",
+      "rank": "Paper",
+      "sha256": "c5ebc0f4d38d77444c72b5523053d6624285aea9baea076c20a07bdc8575c343",
+      "sourcePdfSha256": "75a48f07c56e5009f3293ecbcc1967049a0119684317f67f3a2979eadf85bb61",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.03563v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/de2ae94bba84.png",
+      "paper": "https://arxiv.org/abs/2609.03563v2",
+      "conference": "https://openreview.net/forum?id=mYfMacZ4WG",
+      "pdf": "https://arxiv.org/pdf/2609.03563v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 相机控制模块的两级局部展开",
+      "content": {
+        "zh-CN": {
+          "heading": "相机控制模块的两级局部展开",
+          "analysis": "紫色源视频与绿色目标视频并行贯穿主干，左边虚框标示冻结特征对齐，右边连续两处放大把相对位姿注入和相机条件注意力拆开说明。",
+          "draw": "用蓝红渐变叠放扩散块，左侧接目标特征对齐支路。将其中一块展开，标出相对位姿经过线性层后相加的位置，再放大自注意力中的两路投影、编码和拼接。",
+          "revise": "为左侧竖排卷积框与主干间的符号增加间距，加深右端黄色相机编码连线。保留源与目标的色序、带噪纹理、冻结与训练标记及相对位姿乘法顺序。"
+        }
+      }
+    },
+    {
+      "id": "4935ed767bb5",
+      "title": "PULSE: Unlocking Practical Image Compression on Single-Thread CPU",
+      "authors": "Zhaoyang Jia, Tianyu Zhang, Zihan Zheng, Wenxuan Xie, Jiahao Li, Bin Li, Houqiang Li, Yan Lu",
+      "rank": "Paper",
+      "sha256": "16bf200bc9bb8a915a1afd7b50d9b8cfbf8e03e053beb0525eaaa521573f4338",
+      "sourcePdfSha256": "11c89ae65af2b0ee4a25e1961a8e243a151a875f87bf7ce106688a8569c71e93",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=aKNMb8ruxZ",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/4935ed767bb5.png",
+      "paper": "https://openreview.net/forum?id=aKNMb8ruxZ",
+      "conference": "https://openreview.net/forum?id=aKNMb8ruxZ",
+      "pdf": "https://openreview.net/pdf?id=aKNMb8ruxZ#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 熵编解码双路径与两侧模块剖面",
+      "content": {
+        "zh-CN": {
+          "heading": "熵编解码双路径与两侧模块剖面",
+          "analysis": "中间红色虚线标出先验和累积分布索引，蓝色两步熵模型与之并置，暖黄与橙色列分居分析和合成端。最外侧虚线框单独拆解卷积块与渲染器，主码流得以连续阅读。",
+          "draw": "沿中轴排布分析变换、熵编码和合成变换，把高层先验支路抬到量化主路之上。用红虚线连接索引与算术编解码器，在两端独立展开卷积残差单元和带调制参数的上采样结构。",
+          "revise": "拉开线性累积分布解码器下方两根红虚线与黑色回弯线，给码字黑白条留出空白。保留编码与解码块数、十六倍尺度变化、两步熵模型连接和渲染器调制参数的去向。"
+        }
+      }
+    },
+    {
+      "id": "60b1b29b719c",
+      "title": "AESOP: Asymmetric Human-Camera Generation with Translation-Intensity Control",
+      "authors": "Jingzhong Lin, Zhanke Wang, Heng Li, Wenxiang Liu, Zhao Zhang, Kecheng Tang, Dongdong Xiang, Changbo Wang, Di Kang, Chunchao Guo, Linchao Bao, Gaoqi He",
+      "rank": "Paper",
+      "sha256": "68cc27357a9f05a0dec22f53c7f2ae6d2229c595e9d582dceb297f3ffc43c4d6",
+      "sourcePdfSha256": "a4795cde69fa84cdc7f5e7fc1d2ec09dc448c45c5999212eacfb32ddcce97056",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.37229v3",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/60b1b29b719c.png",
+      "paper": "https://arxiv.org/abs/2609.37229v3",
+      "conference": "https://openreview.net/forum?id=Mzkyz1Xth3",
+      "pdf": "https://arxiv.org/pdf/2609.37229v3#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 人体运动与相机轨迹的非对称条件流",
+      "content": {
+        "zh-CN": {
+          "heading": "人体运动与相机轨迹的非对称条件流",
+          "analysis": "蓝色人体流与棕色相机流贯穿上下两排，左上用单向拼接说明两路表征关系。上方并排展开注意力层，下方把文本、时间和强度输入落在对应支路。",
+          "draw": "用蓝棕两组编码器分别压缩人体和相机序列，只将人体表示额外送入相机解码端。上方画出两种变换器的层序，下方并排展开生成过程并在右端配轨迹和强度示意。",
+          "revise": "为人体表征下行拼接线增加说明，把强度与时间嵌入的加号同相机主干拉开。保留两种交叉注意力来源、相机训练期间人体流冻结标志及强度控制所处位置。"
+        }
+      }
+    },
+    {
+      "id": "2d35b1bc4604",
+      "title": "CTIA-ODE: Continuous-Time Inter-Variable Attention for Long-Term Time Series Forecasting",
+      "authors": "Chengyi Pan, Huangqimei Zheng, Hao Xue",
+      "rank": "Paper",
+      "sha256": "33b2c78e60f2327f396f8ee4b19856b44945bfa91011dad20d7f030269b712d8",
+      "sourcePdfSha256": "771d004e5dc96b9981f7dd8ed68c0ed1965627c13a68e87054b4f285da72689f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.19831v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/2d35b1bc4604.png",
+      "paper": "https://arxiv.org/abs/2610.19831v2",
+      "conference": "https://openreview.net/forum?id=qhxK4rCa5z",
+      "pdf": "https://arxiv.org/pdf/2610.19831v2#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 连续时间预测主干与三处模块展开",
+      "content": {
+        "zh-CN": {
+          "heading": "连续时间预测主干与三处模块展开",
+          "analysis": "青色粗箭头贯穿变量编码、连续演化和稳定细化，橙色轨迹图、紫色残差框与浅绿双支路分别解释三处运算，主干末端加法节点表明预测如何合成。",
+          "draw": "横向安排输入序列和内外生变量分支，在虚线注意力框内标出查询与键值来源；右上展开连续轨迹，右下展开稳定细化，下方另绘线性残差的两条贡献路径。",
+          "revise": "拉开右侧真实值曲线与轨迹插图的边界，提升绿色旁路文字对比度，保留积分节点、外生输入方向、细化跳接、逐元素加法与双线性交互的符号差别。"
+        }
+      }
+    },
+    {
+      "id": "2cc606ec8b5a",
+      "title": "One for All: Generalist Foundation Model for Cross-Sensor Skeleton Representation Learning",
+      "authors": "Jeonghyeok Do, Yun Chen, Munchurl Kim",
+      "rank": "Paper",
+      "sha256": "54d4a027c473538549af6d86f324701980a256823340f7ae7ec5444f862071a1",
+      "sourcePdfSha256": "0fd4d18848a516b87db81f6d077b7de1d85f6053acf9a09a04d4d194f21ebdfe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.07078v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/2cc606ec8b5a.png",
+      "paper": "https://arxiv.org/abs/2609.07078v2",
+      "conference": "https://openreview.net/forum?id=ZWMESywrna",
+      "pdf": "https://arxiv.org/pdf/2609.07078v2#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 跨传感器骨架与规范关节槽的双路学习",
+      "content": {
+        "zh-CN": {
+          "heading": "跨传感器骨架与规范关节槽的双路学习",
+          "analysis": "左侧两组不同关节数的骨架序列汇为蓝色块阵，粉色规范槽在拼接点加入，绿色教师与橙色学生沿上下支路展开，红蓝两路损失指向各自的对齐对象。",
+          "draw": "把多传感器骨架放在左边，分别画出时间采样和语义关节嵌入，再将重复的可学习槽接入条件序列；上支保持完整，下支经掩码送入编码器及两类预测头。",
+          "revise": "把顶端损失线与停止梯度标注拉开，给右下锁形符号单独留位，保留各传感器维度、掩码位置、教师滑动更新方向和两种损失的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "2c48c9cc938c",
+      "title": "Symmetric Composition of Anisotropic Operators for Global Subseasonal-to-Seasonal Climate Forecasting",
+      "authors": "Ziyu Zhou, Yuchen Fang, Weilin Ruan, Tian Zhou, Shiyu Wang, James Kwok, Yuxuan Liang",
+      "rank": "Paper",
+      "sha256": "f18bf0f2f7c2f2dfa7d1f621aa1a54e4e341139c197374400e98df6439cc106b",
+      "sourcePdfSha256": "aee5fa30d05940d0b8d9f4f4ad24d8081c49ecdd098d4ffd50f212324317792c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.15040v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/2c48c9cc938c.png",
+      "paper": "https://arxiv.org/abs/2602.15040v2",
+      "conference": "https://openreview.net/forum?id=tU0NdZmxRD",
+      "pdf": "https://arxiv.org/pdf/2602.15040v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 纬度环编码与各向异性预测模块放大图",
+      "content": {
+        "zh-CN": {
+          "heading": "纬度环编码与各向异性预测模块放大图",
+          "analysis": "左端竖排地球图展示多变量初态，蓝橙纬度环经卷积和展平变为竖列色块。中央堆叠预测层向上解码，黑色虚线将其中一层放大，揭示两次纬向运算的共享关系。",
+          "draw": "先从球面抽取一条纬度环，用虚线连到展开示意，依次接卷积、展平、归一化和环编码。将预测骨干从下向上堆叠，右侧放大单层，用橙色纬向算子上下夹住蓝色经向算子。",
+          "revise": "增大底边两个算子详图的高度，给卷积下标及乘法符号留白。保留两处纬向算子的共享标识、红色残差方向和两个预报时间窗，勿将经向算子并入共享范围。"
+        }
+      }
+    }
+  ]
+}

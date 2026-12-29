@@ -1,7 +1,7 @@
 {
   "purpose": "task",
   "page": 11,
-  "pages": 15,
+  "pages": 19,
   "next": "data/agent/task/12.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -12,37 +12,6 @@
     "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
   },
   "items": [
-    {
-      "id": "70519163ae4c",
-      "title": "Sample Efficient Myopic Exploration Through Multitask Reinforcement Learning with Diverse Tasks",
-      "authors": "Ziping Xu, Zifan Xu, Runxuan Jiang, Peter Stone, Ambuj Tewari",
-      "rank": "Poster",
-      "sha256": "db0a66cff5b2da1b9561cc90e96eacfce5480399deafc898dfb878afdd5d2aa7",
-      "sourcePdfSha256": "1dde2c58d2c3676131a7917e51cb88ccfc4945ae9cdd48916a6c40fb92f6b986",
-      "license": "CC-BY-4.0",
-      "rightsEvidence": "https://arxiv.org/abs/2403.01636",
-      "venue": "ICLR",
-      "year": 2024,
-      "image": "gallery/2024/ICLR/70519163ae4c.png",
-      "paper": "https://arxiv.org/abs/2403.01636",
-      "conference": "https://iclr.cc/virtual/2024/poster/18421",
-      "pdf": "https://arxiv.org/pdf/2403.01636#page=6",
-      "pdfPage": 6,
-      "reference": "Figure 1",
-      "version": "arXiv",
-      "category": "task",
-      "layout": "wide",
-      "featured": false,
-      "keywords": "",
-      "content": {
-        "zh-CN": {
-          "heading": "长廊网格中的单目标与多任务",
-          "analysis": "左图仅一条长廊，绿色三角起点与金星目标分处两端。右图将同长度长廊叠成多行，起点固定而目标依任务变化，横纵括号区分状态数和任务数。",
-          "draw": "用首三格、省略号和末两格简写长廊。左边给单任务终点加星并在下方标到达概率，右边展示首个、第二个及末个任务，逐行改变星号位置而保留共同起点。",
-          "revise": "将右侧各行横向断开的网格校到同一基线，统一金星尺寸与单元格内边距。横括号只量状态跨度，竖括号只标任务总数，保留概率指数。"
-        }
-      }
-    },
     {
       "id": "ea8df73efb76",
       "title": "PYRREGULAR: A Unified Framework for Irregular Time Series, with Classification Benchmarks",
@@ -257,6 +226,37 @@
           "analysis": "中间蓝绿虚线框代表两类偏见，灰色多线表现构念联系。上方彩色编号方块表示组成观念，同号可跨组出现，下方字母圆点表示研究各构念的探测工具。",
           "draw": "将两种潜在构念并排置中，以灰色平行线相连。顶部从编号观念方块向下引箭，底部由两组字母圆点向上指向构念，左侧逐层解释形状含义。",
           "revise": "把共享的三号和六号方块配色固定，给重复出现的观念保留各自箭头。将灰线压淡并缩短中央说明引线，避免与两侧进入构念的彩色箭头混读。"
+        }
+      }
+    },
+    {
+      "id": "1ce48692e211",
+      "title": "Position: We Can’t Understand AI Using our Existing Vocabulary",
+      "authors": "John Hewitt, Robert Geirhos, Been Kim",
+      "rank": "Spotlight",
+      "sha256": "b4420ab2707a085031d157405ce3557918440e214d8ba9f4267dfc5e7abf3250",
+      "sourcePdfSha256": "e6873baee038e095475e51e4ea98f904e99f51547e6dc6abb333b4df1e50e195",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/1ce48692e211.png",
+      "paper": "https://proceedings.mlr.press/v267/hewitt25a.html",
+      "conference": "https://icml.cc/virtual/2025/poster/40128",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "几何图形演示人机概念错位",
+          "analysis": "左右两列用相交的矩形和三角形代表机器与人的概念，红框中并置紫色矩形和橙色三角形。向下的箭头展示双方引入对方词汇后，底部出现共同图形。",
+          "draw": "用两列半透明色块表现不同概念系统，中央红框放一对难以对应的形状和问号。沿左右下箭头各引入来自对方的形状，再用双向箭头连接更新后的组合。",
+          "revise": "将两列词汇旁的小图标与文字垂直居中，保证橙色三角形和紫色矩形在上下两排方向一致。给底部双向箭头留出净空，保留叠色形成的交集。"
         }
       }
     }

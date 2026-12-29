@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 41,
+  "pages": 56,
+  "next": "data/agent/pipeline/42.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "86c24e7cb9e6",
+      "title": "Language Semantic Graph Guided Data-Efficient Learning",
+      "authors": "Wenxuan Ma, Shuang Li, Lincan Cai, Jingxuan Kang",
+      "rank": "Paper",
+      "sha256": "5e33fd3fe57ba445b3c306f938e1325915e298412b338b22786cee28e1410738",
+      "sourcePdfSha256": "52d6598672a9a074947e2c06aa54978acb0ae0b25d004ba30c7a790cc940b721",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2311.08782v1",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/86c24e7cb9e6.png",
+      "paper": "https://arxiv.org/abs/2311.08782v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/4bbd69ce4cea6aa3a08bde08a40fd65a-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2311.08782v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 标签语义图与数据节点的两阶段训练",
+      "content": {
+        "zh-CN": {
+          "heading": "标签语义图与数据节点的两阶段训练",
+          "analysis": "点划线左侧分三步构图并训练紫色图网络，右侧橙色模块连出多项损失。彩色节点贯穿增广前后两幅图，黑实线与红虚线分别呈现前向与回传。",
+          "draw": "将标签编码、连图和节点训练纵向排列，右侧上排画分类路径、下排画图增广和传播。用分块矩阵标出新增边的来源，并给两阶段图网络标注训练状态。",
+          "revise": "将邻接矩阵的引线与嵌入回传线错开，放大正则项附近的阻断标记。保留矩阵各分块、图网络由可学习到冻结的切换及主损失和辅助损失的连接。"
+        }
+      }
+    },
+    {
+      "id": "7550636de1e0",
+      "title": "Propagating Knowledge Updates to LMs Through Distillation",
+      "authors": "Shankar Padmanabhan, Yasumasa Onoe, Michael J. Q. Zhang, Greg Durrett, Eunsol Choi",
+      "rank": "Paper",
+      "sha256": "a1e2b9a25b16e65977d05f1eb0ad2a03dfdd34dcdc195b5219e8eab23d5400fe",
+      "sourcePdfSha256": "8e02a964127116ff390fca13ea6b6ab25e3fbcb7b5246b2a95ccc78e8af88801",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.09306v2",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/7550636de1e0.png",
+      "paper": "https://arxiv.org/abs/2306.09306v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/932147114c48f8b04d41aebc0c631158-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2306.09306v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 定义注入与续写区间蒸馏",
+      "content": {
+        "zh-CN": {
+          "heading": "定义注入与续写区间蒸馏",
+          "analysis": "左上小框用红色定义和灰色续写引出迁移集，主区上下两排蓝条对齐学生与教师。灰色柱组弱化未计入部分，蓝紫柱组在右端共同指向绿色损失框。",
+          "draw": "先在左上角画出由定义生成多条续写的过程，再选同一续写分配给上下两行模型。只在教师端前置定义，用对应的柱组标出参与蒸馏的区间并连接损失。",
+          "revise": "把教师端长句的起点和上方灰色续写边界对齐，增加右端梯度公式与外框的距离。保留定义只进入教师、对应片段参与损失及梯度返回学生的方向。"
+        }
+      }
+    },
+    {
+      "id": "76e1f818900d",
+      "title": "A Prompt-Based Knowledge Graph Foundation Model for Universal In-Context Reasoning",
+      "authors": "Yuanning Cui, Zequn Sun, Wei Hu",
+      "rank": "Paper",
+      "sha256": "e387b12daf379b3615c594aa3d5b8a9ce6c7e6d5facbb70cc044300695d50c00",
+      "sourcePdfSha256": "7e9b5e5f066813bc5719e2c50fb0669e2e87da737c94951d0d198ddbf445d70f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.12288v1",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/76e1f818900d.png",
+      "paper": "https://arxiv.org/abs/2410.12288v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/0d70af566e69f1dfb687791ecf955e28-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2410.12288v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 提示子图编码与知识图消息传递",
+      "content": {
+        "zh-CN": {
+          "heading": "提示子图编码与知识图消息传递",
+          "analysis": "浅绿子图标出查询边和离散编码，中间与右侧两组圆角虚框并列呈现消息传递。相同的蓝色聚合与黄色注意力模块便于追踪关系表征怎样进入实体推理。",
+          "draw": "左栏从知识图和查询提取局部子图，以红虚线突出目标关系。中栏由图与词元嵌入向上编码，右栏并排放关系及实体模块，顶端分别引出关系表征与最终分数。",
+          "revise": "扩展左下子图中斜边文字的空白，将两组虚框之间的重复次数分开标注。保持查询关系方向、词元编号、残差连接以及关系编码到实体消息的输入位置。"
+        }
+      }
+    },
+    {
+      "id": "576cefccc425",
+      "title": "DiffPhyCon: A Generative Approach to Control Complex Physical Systems",
+      "authors": "Long Wei, Peiyan Hu, Ruiqi Feng, Haodong Feng, Yixuan Du, Tao Zhang, Rui Wang, Yue Wang, Zhi-Ming Ma, Tailin Wu",
+      "rank": "Paper",
+      "sha256": "31bb4ae043391b19c69562265edbdb6c070848572076dd97df108d97c449dcf0",
+      "sourcePdfSha256": "305404b84991fe1a78e3397aa92658f3116006ce521bdd556d2e9c2e936c5087",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.06494v4",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/576cefccc425.png",
+      "paper": "https://arxiv.org/abs/2407.06494v4",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/07a363fd2263091c2063998e0034999c-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2407.06494v4#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 联合轨迹扩散与控制序列评估",
+      "content": {
+        "zh-CN": {
+          "heading": "联合轨迹扩散与控制序列评估",
+          "analysis": "上栏橙框容纳状态场与蓝底控制曲线，两种颜色延伸到下栏推断公式。右下把生成控制送入模拟后展示红蓝场图，说明推断与评估的衔接。",
+          "draw": "在训练栏横向对照原始轨迹与加噪轨迹，每组上排放状态快照、下排放控制曲线。用两色箭头把对应模型接入推断公式，再转向右下模拟结果序列。",
+          "revise": "增大状态图上方的时间索引，拉开重加权项与引导项。保持扩散和去噪的相反方向、联合与先验项的颜色对应，以及模拟前后的快照次序。"
+        }
+      }
+    },
+    {
+      "id": "1556e3a2ed6a",
+      "title": "Unlocking the Potential of Global Human Expertise",
+      "authors": "Elliot Meyerson, Olivier Francon, Darren Sargent, Babak Hodjat, Risto Miikkulainen",
+      "rank": "Paper",
+      "sha256": "2668dd48a2e0faeedf59e163fce87329d40b30e4b5112546c1804c38df6b16a2",
+      "sourcePdfSha256": "5e1e7306f26f62f111e750440e63cb913644bf98c55607e92c66529837fda27a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.00156v1",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/1556e3a2ed6a.png",
+      "paper": "https://arxiv.org/abs/2411.00156v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/d7ae378b9dfa7ff7bed35105fab03838-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2411.00156v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 从专家方案汇集到群体演化",
+      "content": {
+        "zh-CN": {
+          "heading": "从专家方案汇集到群体演化",
+          "analysis": "上层薄荷绿横带并排定义预测与决策，深绿方框凸显两类映射。下层蓝黄灰绿底色互相叠合，展示不同形式的人类方案如何转为统一网络并逐轮演化。",
+          "draw": "先在顶部画出共用背景信息的两种映射，区别行动在其中充当的输入或输出。下方从人物图标引出多种方案符号，接入同构网络群，再用交叉连线和循环图标表示迭代。",
+          "revise": "将下部交叉箭头调深，拉开演化环和相邻省略号的距离，给各阶段编号留出独立行。保持上方预测器与决策器的输入差别，以及方案汇集后逐代传递的连接关系。"
+        }
+      }
+    },
+    {
+      "id": "9ace3c15110a",
+      "title": "DEXTER: Diffusion-Guided EXplanations with TExtual Reasoning for Vision Models",
+      "authors": "Simone Carnemolla, Matteo Pennisi, Sarinda Samarasinghe, Giovanni Bellitto, Simone Palazzo, Daniela Giordano, Mubarak Shah, Concetto Spampinato",
+      "rank": "Paper",
+      "sha256": "44ca6585642b7f84f847ac13c78865a09767ad1e2e0a33780437f70943c8f03a",
+      "sourcePdfSha256": "d5ade1aa87955ec667ebb6160d8bd4b8d86065a0159e1cfab22d1f74b9837134",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.14741v2",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/9ace3c15110a.png",
+      "paper": "https://arxiv.org/abs/2510.14741v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/af66ac99716a64476c07ae8b089d59f8-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2510.14741v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 从软提示到视觉偏差报告的三区流程",
+      "content": {
+        "zh-CN": {
+          "heading": "从软提示到视觉偏差报告的三区流程",
+          "analysis": "蓝色文本区用黑白矩阵交代词元映射，绿色视觉区将生成样本分送到分类器与样本库。下方淡紫横带复用数据库符号，说明自然语言报告所依据的样本来源。",
+          "draw": "顶端明确待查类别，左上画可学习提示、掩码预测和词表转换，折线连接右上生成模块。将同一生成样本送往分类与存储，在下方横排图像描述、推理模型及报告。",
+          "revise": "提高下方两只白色文本框的字号，缩短从编码器向上转折的长线。保留软提示与固定词段之分、转换矩阵的方向、分类器损失位置及报告中原有的不确定语气。"
+        }
+      }
+    },
+    {
+      "id": "ec9d26c21741",
+      "title": "ResponseRank: Data-Efficient Reward Modeling through Preference Strength Learning",
+      "authors": "Timo Kaufmann, Yannick Metz, Daniel Keim, Eyke Hüllermeier",
+      "rank": "Paper",
+      "sha256": "88aa96abaadd92dc4fac9a3d1d4c98f482e26136344d0529ab499f5e08c2399f",
+      "sourcePdfSha256": "d20ea119c1bfadcd5fc9d880f01f3ed3a847c4fcb70b193a86d6177a8203b21c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.25023v1",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/ec9d26c21741.png",
+      "paper": "https://arxiv.org/abs/2512.25023v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/17e51d497e8bacaa79582e98cd043f1a-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2512.25023v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 分层比较数据的强度预测与目标排序",
+      "content": {
+        "zh-CN": {
+          "heading": "分层比较数据的强度预测与目标排序",
+          "analysis": "深蓝数据列经分层后向浅蓝双通道分流，上层以两个效用值之差表征强度，下层展示排序和增补。两列结果从上下接入同一红色损失框，学习目标一目了然。",
+          "draw": "从完整比较集抽出一个层作放大示例，上路按胜负归一化并并排计算效用差，下路依据信号排序并补入目标项。两路各输出一列结果，折线汇入右端损失。",
+          "revise": "扩大中间归一化与排序分叉处的标注空间，把两个效用模型的输出标记移离箭头。留住原比较索引、差值正负方向、增补项位置和损失函数名称。"
+        }
+      }
+    },
+    {
+      "id": "71077e241903",
+      "title": "MARS: A Malignity-Aware Backdoor Defense in Federated Learning",
+      "authors": "Wei Wan, Yuxuan Ning, Zhicong Huang, Cheng Hong, Shengshan Hu, Ziqi Zhou, Yechao Zhang, Tianqing Zhu, Wanlei Zhou, Leo Yu Zhang",
+      "rank": "Paper",
+      "sha256": "abc316f9d59bb339ceda0027ce5beb0b62e74f655a71af8720b6326c6b39d18d",
+      "sourcePdfSha256": "550cebeb38169e7dfdbf5aa01375b8a2973713177306d343cf3f78b43e4c574e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.20383v1",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/71077e241903.png",
+      "paper": "https://arxiv.org/abs/2509.20383v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e3d801d6b59ef6810183766194f8681b-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2509.20383v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 四个客户端的分组与聚合决策",
+      "content": {
+        "zh-CN": {
+          "heading": "四个客户端的分组与聚合决策",
+          "analysis": "四行蓝色网络逐一转为红绿标值节点和蓝色数列，沿列可追踪同一客户端。右端红绿虚框将两组网络与拒绝、聚合操作对应，说明哪些输入进入最终模型。",
+          "draw": "按每个客户端一行排列原网络、带颜色的节点值和压缩数列。将各行在数列右侧汇总后分向两类网络，用红叉标注拒绝，绿色勾和连线表示参与聚合的组。",
+          "revise": "在每条数列旁补充客户端行号，防止合并后难以追溯来源，适度放大各节点的白色数字。保留第一与第三行、第二与第四行的原有归组及仅下组进入聚合的路径。"
+        }
+      }
+    }
+  ]
+}

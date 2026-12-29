@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 11,
+  "pages": 29,
+  "next": "data/agent/method/12.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "eb491bab39a0",
+      "title": "Keypoint-based Progressive Chain-of-Thought Distillation for LLMs",
+      "authors": "Kaituo Feng, Changsheng Li, Xiaolu Zhang, Jun Zhou, Ye Yuan, Guoren Wang",
+      "rank": "Paper",
+      "sha256": "e55d50ebf03d7e39a088ee9576719fa63b7603150dd96464f9b304588ea11516",
+      "sourcePdfSha256": "6d994aed42abed22aace53c009f6f4b6cfbcb2febfbcca2c7a418c47aa3e7086",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/eb491bab39a0.png",
+      "paper": "https://proceedings.mlr.press/v235/feng24e.html",
+      "conference": "https://proceedings.mlr.press/v235/feng24e.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 推理词元加权与分阶段蒸馏",
+      "content": {
+        "zh-CN": {
+          "heading": "推理词元加权与分阶段蒸馏",
+          "analysis": "上排以浅蓝题卡和推理卡串起绿色师生模型，橙色虚箭头下指蒸馏细节。下排左右分别刻画词元权重与阶段划分，连续两行的输入输出分界直观表现学习任务的变化。",
+          "draw": "把问题、教师、推理文本、蒸馏模块和学生依次排成总览。在虚线框左半自下而上画掩码和权重生成，右半对齐前后两轮步骤椭圆，让难度与问题多样性共同连入价值函数。",
+          "revise": "缩小上排文本框阴影，给右下两轮的虚线分界增加留白。保留示例推理文本、被掩码位置及第四步从输入侧移到输出侧的变化，避免调整步骤先后。"
+        }
+      }
+    },
+    {
+      "id": "76b0fa06e76c",
+      "title": "MILP-FBGen: LP/MILP Instance Generation with Feasibility/Boundedness",
+      "authors": "Yahong Zhang, Chenchen Fan, Donghui Chen, Congrui Li, Wenli Ouyang, Mingda Zhu, Junchi Yan",
+      "rank": "Paper",
+      "sha256": "7adf0843db5f2cdbd01eba25128121408a92d7686e9a06cde3a3037c1aab3ff0",
+      "sourcePdfSha256": "12a4afd881a0b8f96a606c6251e6c2f4f40e318087554e97eed07217f902f98f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/76b0fa06e76c.png",
+      "paper": "https://proceedings.mlr.press/v235/zhang24p.html",
+      "conference": "https://proceedings.mlr.press/v235/zhang24p.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 矩阵行替换的双向扩散示意",
+      "content": {
+        "zh-CN": {
+          "heading": "矩阵行替换的双向扩散示意",
+          "analysis": "上行由左向右加噪，下行由右向左去噪，两条浅绿时间带隔着中央图网络彼此对齐。黄色与绿色节点沿用到隐表示，实虚线又让读者区分训练与实例生成。",
+          "draw": "在左上矩阵高亮一行，展开为连接指示与权重两行格子。用上下反向的时间轴表现加噪和去噪。把双色二部图与图网络放在两轴之间，由隐表示向上下引箭头，左下画回填矩阵。",
+          "revise": "将底部两条平行的训练与生成路径适当拉开，为带帽变量和时间下标留出位置。保留各格示例值、索引行、正反向时间次序、损失支路和虚线替换位置。"
+        }
+      }
+    },
+    {
+      "id": "1d11800aeada",
+      "title": "ACE: Off-Policy Actor-Critic with Causality-Aware Entropy Regularization",
+      "authors": "Tianying Ji, Yongyuan Liang, Yan Zeng, Yu Luo, Guowei Xu, Jiawei Guo, Ruijie Zheng, Furong Huang, Fuchun Sun, Huazhe Xu",
+      "rank": "Paper",
+      "sha256": "0e2a15b2c5fe01b25f45e5685f7693d53b8ec81d120ec90c83bc1c8265ad76d1",
+      "sourcePdfSha256": "4c436d81510a8e1fbf2caab948edcb2d19fe9bff4f14df5e82b1a4aa29f9c3c9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/1d11800aeada.png",
+      "paper": "https://proceedings.mlr.press/v235/ji24b.html",
+      "conference": "https://proceedings.mlr.press/v235/ji24b.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "square",
+      "featured": false,
+      "keywords": "方法与过程 机械臂基础动作与跨环境得分",
+      "content": {
+        "zh-CN": {
+          "heading": "机械臂基础动作与跨环境得分",
+          "analysis": "左侧米色框给出机械臂坐标系，右侧以蓝色实虚轮廓和彩色方向箭头拆解四个动作。横虚线下的四组柱图复用方法颜色，便于按环境比较分数。",
+          "draw": "先画出机械臂和末端坐标轴，再将三个轴向移动及抓取排成两行两列。以弧箭标关节转动，直箭标位移，底部为各组任务分列绘制三方法柱状图。",
+          "revise": "将柱内竖排方法名移入共用图例，避免矮柱遮字。维持不同面板的纵轴起点、任务数量和得分高度，逐一核对末端坐标轴及扭矩箭头。"
+        }
+      }
+    },
+    {
+      "id": "dca4891697d7",
+      "title": "Neuro-Symbolic Temporal Point Processes",
+      "authors": "Yang Yang, Chao Yang, Boyang Li, Yinghao Fu, Shuang Li",
+      "rank": "Paper",
+      "sha256": "144b6af53c5a3d745f2ee1fe9959098615007945ccde99539ca8b0623024fbbf",
+      "sourcePdfSha256": "06abf86894cb407bcd93d1055e01157a1787ec4cfa133eaa72633c597e57cc04",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/dca4891697d7.png",
+      "paper": "https://proceedings.mlr.press/v235/yang24ag.html",
+      "conference": "https://proceedings.mlr.press/v235/yang24ag.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 事件时间轴下的静态与时序规则构造",
+      "content": {
+        "zh-CN": {
+          "heading": "事件时间轴下的静态与时序规则构造",
+          "analysis": "顶端时间轴用蓝点和红点区分观测与目标，浅绿和粉色框区分可学习与固定嵌入。两处相似度计算经圆形乘号连接，可沿线追到最右侧的规则及权重。",
+          "draw": "先排出事件发生顺序，从时间轴向下引线。让谓词匹配与关系匹配分别生成静态和时序特征，使用圆形算子标明结合位置，右端并列展示连续参数与学得的规则。",
+          "revise": "把右端纵排的训练说明与规则示例改成横向可读的字块，避免长公式挤靠边框。核对事件下标、关系颜色、乘法连接和示例权重零点三一均与原图一致。"
+        }
+      }
+    },
+    {
+      "id": "5aacd384e011",
+      "title": "PDHG-Unrolled Learning-to-Optimize Method for Large-Scale Linear Programming",
+      "authors": "Bingheng Li, Linxin Yang, Yupeng Chen, Senmiao Wang, Haitao Mao, Qian Chen, Yao Ma, Akang Wang, Tian Ding, Jiliang Tang, Ruoyu Sun",
+      "rank": "Paper",
+      "sha256": "cbaed06284daea5374dad0c6f8287e14383324e9d2a28a915b930984196d16dd",
+      "sourcePdfSha256": "a4e935b0b064d7d79b58e8c1088a6f51b107d0956c1bffdf57f5d5aec77bfab6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/5aacd384e011.png",
+      "paper": "https://proceedings.mlr.press/v235/li24ce.html",
+      "conference": "https://proceedings.mlr.press/v235/li24ce.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 原始对偶迭代展开为网络层",
+      "content": {
+        "zh-CN": {
+          "heading": "原始对偶迭代展开为网络层",
+          "analysis": "蓝橙虚线框并排放置一次迭代和一层网络，浅蓝状态框与绿色加法节点位置相互对应。下方绿色长框把局部替换接到整网的双行状态传递上。",
+          "draw": "先用上下两条状态轨道画一次优化迭代，右侧复用轨道和交叉连线展示展开层，以红字标出可学习参数。再向下接出多层堆叠的全宽缩略图。",
+          "revise": "将右上密集的红色权重符号错开到各自连线旁，增大底排层号字号。保留投影与激活的对应、交叉项的符号和层间两路状态的传递方向。"
+        }
+      }
+    },
+    {
+      "id": "7fcd3d6b4189",
+      "title": "Relational Learning in Pre-Trained Models: A Theory from Hypergraph Recovery Perspective",
+      "authors": "Yang Chen, Cong Fang, Zhouchen Lin, Bing Liu",
+      "rank": "Paper",
+      "sha256": "6b6058ad833b27336b0d8d4fb2488913bcb5e91dab2f46c299606aba566d3445",
+      "sourcePdfSha256": "e4a62de04610482bb1998d9079a29799941e6aac273ac849422418ac0746938b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/7fcd3d6b4189.png",
+      "paper": "https://proceedings.mlr.press/v235/chen24l.html",
+      "conference": "https://proceedings.mlr.press/v235/chen24l.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 从实物图标到实体词的超图恢复环",
+      "content": {
+        "zh-CN": {
+          "heading": "从实物图标到实体词的超图恢复环",
+          "analysis": "顶排左右各有一组同位置的图标或文字，四色包围线表示相互重叠的关系。下排同色句带配黄色关键词，将采样、预训练和评估连成可以回溯的环。",
+          "draw": "先将六个实体排成两行三列，以几何轮廓圈出可重叠的关系，再复制布局并将图标换成名称。把采样句子按关系着色，经模型连到评估端，上方回箭头指向原图。",
+          "revise": "增大交叠区域内实体与彩线的距离，使黄色斜线避开文字边缘。维持左右坐标一一对应、四组关系的成员和各句高亮词，保留顶部实线与虚线相反的方向。"
+        }
+      }
+    },
+    {
+      "id": "37c5394e2b17",
+      "title": "Structured Inverse-Free Natural Gradient Descent: Memory-Efficient & Numerically-Stable KFAC",
+      "authors": "Wu Lin, Felix Dangel, Runa Eschenhagen, Kirill Neklyudov, Agustinus Kristiadi, Richard E. Turner, Alireza Makhzani",
+      "rank": "Paper",
+      "sha256": "54e82418e5a20550dd862501f29ed2f7abbda0c86263c4abb1697c743e70a5b5",
+      "sourcePdfSha256": "68efca00635d902dce5b978e18437ad18b4123c30c99631311095ac23e8c1bc8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/37c5394e2b17.png",
+      "paper": "https://proceedings.mlr.press/v235/lin24f.html",
+      "conference": "https://proceedings.mlr.press/v235/lin24f.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 无逆自然梯度方法的推导关系",
+      "content": {
+        "zh-CN": {
+          "heading": "无逆自然梯度方法的推导关系",
+          "analysis": "白底节点列出已有方法及出处，桃色节点集中呈现新变体。两条水平线并列说明结构化途径，来自下方的曲线与删线注释交代中间节点的另一条推导路径。",
+          "draw": "在左栏上下放置两种出发方法，沿上路插入无逆变体，右栏对齐两个结构化版本。给水平箭头注明算子变换或结构化因子，用弧箭表达通向中间节点的另一种变换。",
+          "revise": "增加左下与右下节点宽度，消除英文词中间的换行。减细删线但保留去除项的含义，维持算子替换公式、文献归属和全部推导方向。"
+        }
+      }
+    },
+    {
+      "id": "89e361cb2ba2",
+      "title": "Arbitrarily-Conditioned Multi-Functional Diffusion for Multi-Physics Emulation",
+      "authors": "Da Long, Zhitong Xu, Guang Yang, Akil Narayan, Shandian Zhe",
+      "rank": "Paper",
+      "sha256": "6f26c429149e315d341d286576abb51a462c59633d097d668e5bd3ad33c9c044",
+      "sourcePdfSha256": "fff21dfac5348d0446cb4757a47255f0c7d6689d3afebc5322cc208e78254aca",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/89e361cb2ba2.png",
+      "paper": "https://proceedings.mlr.press/v267/long25b.html",
+      "conference": "https://proceedings.mlr.press/v267/long25b.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 互补掩码拼合的条件扩散分流图",
+      "content": {
+        "zh-CN": {
+          "heading": "互补掩码拼合的条件扩散分流图",
+          "analysis": "左侧两组彩色场分别保持平滑或加入噪声，黑白掩码把互补区域置灰。两路通过加号汇成一个输入，右侧上下拆开输出，便于辨认生成区与条件区。",
+          "draw": "用同一色标绘制原始场和扰动场的叠片，在两条水平箭头上分别放置随机掩码及其补集。把逐点乘积相加后送入带时间步输入的去噪网络，再分两路展示输出。",
+          "revise": "将上缘的随机过程公式与第一组叠片拉开，放大右下网格的零值标记。确保两掩码在相同坐标互补，灰区指代置零位置，保留扰动方向和两个输出区域的区别。"
+        }
+      }
+    }
+  ]
+}

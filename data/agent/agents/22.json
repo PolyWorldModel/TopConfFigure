@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 22,
+  "pages": 27,
+  "next": "data/agent/agents/23.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "81966c153f2e",
+      "title": "M1: Towards a Generalist Agentic Model for Autonomous Machine Learning Engineering",
+      "authors": "Shangheng Du, Jinxin Shi, Shuaiyu Zhang, Yiming Wu, Junpeng Zhao, Shiyang Feng, Xin Li, Liang He, Xiangchao Yan, Bo Zhang",
+      "rank": "Paper",
+      "sha256": "f62705406478eb4981af7f12ca0cfd6c4e79eb729dda2623241e605e2a542abc",
+      "sourcePdfSha256": "6a80d0472ced2f8fa225fea878ba37217d90c1d2af7682e32ad7d29f743bc989",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=ndGNuDCCas",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/81966c153f2e.png",
+      "paper": "https://openreview.net/forum?id=ndGNuDCCas",
+      "conference": "https://openreview.net/forum?id=ndGNuDCCas",
+      "pdf": "https://openreview.net/pdf?id=ndGNuDCCas#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 实验树与执行反馈驱动的三段式训练",
+      "content": {
+        "zh-CN": {
+          "heading": "实验树与执行反馈驱动的三段式训练",
+          "analysis": "蓝、青、紫编号框依次包住任务构造、实验交互和后训练。中间的分支树展示修订与筛选，右下用并排执行窗口展现多轮反馈，末端金色机器人突出最终策略。",
+          "draw": "用窄左栏交代任务模态和执行环境，中栏并列绘制模型操作回路与实验树，下方串起教师轨迹。右栏将分层示范训练放在执行反馈优化上方，输出策略从右端接回交互区。",
+          "revise": "放大中栏树叶的有效与无效标记，分开底边教师轨迹与返回实验区的虚线。保留隐藏评估位置、树枝方向、两段执行窗口和质量分档与更新模块的对应。"
+        }
+      }
+    },
+    {
+      "id": "c3a5ce324984",
+      "title": "SoftwareGym: Scaling Computer-Use Agent Training with Diverse Synthesized Software Environments",
+      "authors": "Tian Jin, Wenhao Wang, Jing Kang, Haoting Shi, Rui Ye, Yijun Lu, Siheng Chen",
+      "rank": "Paper",
+      "sha256": "3df633f2d9418a2fa7798b317c5f598178605544d7266d88638594cc153d2365",
+      "sourcePdfSha256": "6f64253f653f71c74b41984b30b5096cbe8009cd0897796bbbe740c76161df9c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.12611v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/c3a5ce324984.png",
+      "paper": "https://arxiv.org/abs/2610.12611v2",
+      "conference": "https://openreview.net/forum?id=qF2gbvBQOf",
+      "pdf": "https://arxiv.org/pdf/2610.12611v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 软件设计到界面验收的三栏修复循环",
+      "content": {
+        "zh-CN": {
+          "heading": "软件设计到界面验收的三栏修复循环",
+          "analysis": "浅蓝设计栏将图标与样式拆成两路，薄荷绿实现栏围绕应用原型布置编码角色。右侧淡黄栏从手册生成评测任务，底部通过与失败分流，使返修位置清晰可循。",
+          "draw": "用三列竖向流程呈现规格设计、编码和评测。把设计包列为规格、界面蓝图和矢量资源，中央围绕原型连接编码与修复角色，右下用菱形判定通过与否，让失败反馈跨栏返回。",
+          "revise": "把底部失败反馈线下移以避开实现栏的交付框，给重新评测路径和原地修复路径分别标注方向。保持手册与可执行程序的分工、四项界面评测内容及通过后才输出成品的逻辑。"
+        }
+      }
+    },
+    {
+      "id": "b4a0a35cb4fa",
+      "title": "RISE: Reliable Improvement in Self-Evolving Vision-Language Models",
+      "authors": "Chaoran Xu, Yingmao Miao, Pengfei Zhang, Hao Dou, Lei Sun, Xiangxiang Chu",
+      "rank": "Paper",
+      "sha256": "9da11bfb1e3f2b85fc8469af70c397f4eca1f22c118cae27763d7aa97bad082e",
+      "sourcePdfSha256": "6011d2ac9c06764919702c1a47994621aa3fa3035305613a3a87f6ba5549b7c3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=x8Lg6heIlT",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/b4a0a35cb4fa.png",
+      "paper": "https://openreview.net/forum?id=x8Lg6heIlT",
+      "conference": "https://openreview.net/forum?id=x8Lg6heIlT",
+      "pdf": "https://openreview.net/pdf?id=x8Lg6heIlT#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 提问者与求解者交替训练双环节",
+      "content": {
+        "zh-CN": {
+          "heading": "提问者与求解者交替训练双环节",
+          "analysis": "浅蓝上带从图像集和提问者走向三类奖励，粉红下带展示求解、多次采样和筛选。两侧弯箭头围成角色交替循环，天平与评审图形使两阶段的评价环节可相互参照。",
+          "draw": "上下各绘一条从左向右的训练带，用不同字母标记提问和求解角色。上带将三项奖励竖排，下带将伪标注集经过技能平衡与质量检查送入筛后数据框，再连接两侧回环。",
+          "revise": "腾出下排采样箭头上方的阈值区间位置，让两端弧线避开角色下标。保留提问者更新后参与第二阶段的记号、三项奖励及筛选到求解器更新的次序。"
+        }
+      }
+    },
+    {
+      "id": "97707579dafa",
+      "title": "SRE-Marathon: A Continuous, Change-Driven Benchmark for Autonomous Site Reliability Agents",
+      "authors": "Yifang Tian, Yingjian Bai, Yifeng He, Zichun Chong, Yuanchen Gao, Yiran Li, Hans-Arno Jacobsen",
+      "rank": "Paper",
+      "sha256": "88dabed91286bd9626330260ef9ed94a221272b97029fd02fc1549edba99450b",
+      "sourcePdfSha256": "64458236623439fdcfeff3e9d26803deea66e3f7097862857b764ce74c3d5601",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.33023v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/97707579dafa.png",
+      "paper": "https://arxiv.org/abs/2609.33023v1",
+      "conference": "https://openreview.net/forum?id=yhIWxelnhu",
+      "pdf": "https://arxiv.org/pdf/2609.33023v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 持续故障注入与运维智能体观测回路",
+      "content": {
+        "zh-CN": {
+          "heading": "持续故障注入与运维智能体观测回路",
+          "analysis": "底部橙红渐变箭头表示持续注入，右侧虚框将双可用区与负载均衡、故障转移组合成运行系统。上部蓝色遥测图标与双向接口独立成层，便于区分故障来源和智能体操作路径。",
+          "draw": "在右侧框内并列两个可用区，上下分别标示负载分配与复制切换。左下将三类故障经编排器送往系统，顶部让系统回传观测数据，中央用双向箭头把智能体接到工具接口。",
+          "revise": "放大工具接口内的等宽文字，给底部编排器名称和渐变箭头各留一行。保留系统向观测层发出数据的方向、两个区的工作节点分配和智能体仅经工具交互的边界。"
+        }
+      }
+    },
+    {
+      "id": "cbf4b55d7d76",
+      "title": "Verifier-Harness Co-Evolution for Training-Free Self-Improvement on Open-Ended Tasks",
+      "authors": "Tianyi Xu, Yaolun Zhang, Yiran Wu, Joe Nguyen, Shengyu Dai, Saba Moeinizade, Zhenwen Shao, Qingyun Wu, Huazheng Wang",
+      "rank": "Paper",
+      "sha256": "64e0e760534d9be4265ba3d1dce684e08cf178a42dfbc052d0db3db9d36e4058",
+      "sourcePdfSha256": "8eb68923067a0f7532f197cd8d7a1f810f86ff000397cfc96385942565e95a99",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.17609v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/cbf4b55d7d76.png",
+      "paper": "https://arxiv.org/abs/2610.17609v1",
+      "conference": "https://openreview.net/forum?id=HuOAuecWpX",
+      "pdf": "https://arxiv.org/pdf/2610.17609v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 验证器筛选与智能体经验回流双循环",
+      "content": {
+        "zh-CN": {
+          "heading": "验证器筛选与智能体经验回流双循环",
+          "analysis": "浅蓝、青绿、淡黄三栏依次生成、选择和改进验证器。橙色细框标出候选条形中的最弱项，底部青色长回线追踪经验复用，区别于上方黄色虚线所示的重新测试。",
+          "draw": "让任务要求和盲评答案线索共同生成候选验证器，在中栏放置只改变一项属性的对照样本。用成组条形比较各候选的最弱项，再把入选者的反馈接到下排草拟、修订和经验更新。",
+          "revise": "将右侧重新测试的黄色虚线和向上提交诊断的虚线分别标注，压低底部经验回线以避开文字。保留按最弱项比较的规则，以及仅将采纳的修复写入经验的支路。"
+        }
+      }
+    },
+    {
+      "id": "2f4640fa576f",
+      "title": "Divide, Diagnose, and Compose: Optimizing Agentic Pipelines and Harnesses",
+      "authors": "Divij Handa, Christopher Tensmeyer, Jihyung Kil, Vlad I. Morariu",
+      "rank": "Paper",
+      "sha256": "ee983c9061820759cf97f277285dc5e9e4d33c0ea116e2a2abec6fa7816adcc6",
+      "sourcePdfSha256": "94f158189e4825bf84d35e9bdc828105511b8e4889b2c260bd7991f2bcb76c67",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Yv5Vz3dzGg",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/2f4640fa576f.png",
+      "paper": "https://openreview.net/forum?id=Yv5Vz3dzGg",
+      "conference": "https://openreview.net/forum?id=Yv5Vz3dzGg",
+      "pdf": "https://openreview.net/pdf?id=Yv5Vz3dzGg#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 四维并行诊断与综合修复",
+      "content": {
+        "zh-CN": {
+          "heading": "四维并行诊断与综合修复",
+          "analysis": "三列蓝色序号标出分解、诊断、综合，紫蓝绿红四个通道分别对应提示、拓扑、模型和上下文。中栏各自输出的文档在右栏聚集，让并行分析如何汇总一目了然。",
+          "draw": "在左上并列任务、开发集、初始流程与目标，下面按四种颜色排列优化维度和假设。中栏为每个维度画一条经编程智能体到报告的路径，右侧让四份报告与节点轨迹诊断共同汇入综合智能体。",
+          "revise": "让左栏四行假设与中栏同色诊断框的中心线对齐，增大综合智能体与迭代符号的距离。保留节点诊断的独立输入，以及性能向上、成本和延迟向下三个目标方向。"
+        }
+      }
+    },
+    {
+      "id": "13adea931c58",
+      "title": "ARISE: Adapting to Evolving Capability Gaps in Agentic Reinforcement Learning",
+      "authors": "Kun Feng, Yuchen Fang, Yiyang Tan, Shuqi Gu, Yongxiang Zhao, Yu Liu, Xingyu Lu, Lintao Ma, Kan Ren",
+      "rank": "Paper",
+      "sha256": "8d75c0909d6b2ec05662c5c34ab38842fe962be05aaeb125d7a82045cf7d622f",
+      "sourcePdfSha256": "e6435645495244dd35200e4b5e1d44ed3bd0dd23572e7cb6a526724bca8c414c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=ALHjqZW9ak",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/13adea931c58.png",
+      "paper": "https://openreview.net/forum?id=ALHjqZW9ak",
+      "conference": "https://openreview.net/forum?id=ALHjqZW9ak",
+      "pdf": "https://openreview.net/pdf?id=ALHjqZW9ak#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 能力缺口热图与评分技能双回路",
+      "content": {
+        "zh-CN": {
+          "heading": "能力缺口热图与评分技能双回路",
+          "analysis": "左上蓝色深浅矩阵标示不同任务的能力通过估计，红框圈出选择目标。右上配对池和下方评分表都突出第三项，便于从连续失败追踪到被启用的技能及后续更新。",
+          "draw": "在上排并放任务能力矩阵与评分标准技能配对表，用虚框表示尚未观测的单元。下排用蓝紫绿三框衔接交互轨迹、逐项评价及策略更新，分别把评估证据和新策略以虚线送回对应模块。",
+          "revise": "将矩阵的发现标记与相邻列标题错开，给反思模型图标下方增留文字空间。保留未观测与低通过率的区别、第三项技能的激活状态以及评估证据分向上排两处的箭头。"
+        }
+      }
+    },
+    {
+      "id": "bea109468a78",
+      "title": "Learning to Accumulate Knowledge with Mutual Information",
+      "authors": "Yuyang Zhao, Lizi Liao, Leyang Shen, Xiaoyan Zhao, Yang Zhang, Fuli Feng, Xiangnan He",
+      "rank": "Paper",
+      "sha256": "63f700eedeefe686070e6fec63ec8f0a9c1813626c92179034668ddae5492612",
+      "sourcePdfSha256": "3c152c112cd0b327fd78012535df0cbf3c34eec93b58b691f6d544c1346661f7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=qdUVSy55Cz",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/bea109468a78.png",
+      "paper": "https://openreview.net/forum?id=qdUVSy55Cz",
+      "conference": "https://openreview.net/forum?id=qdUVSy55Cz",
+      "pdf": "https://openreview.net/pdf?id=qdUVSy55Cz#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 逐词互信息和任务奖励的双路反馈",
+      "content": {
+        "zh-CN": {
+          "heading": "逐词互信息和任务奖励的双路反馈",
+          "analysis": "蓝色交互区提供两组轨迹，紫色整理区上下对齐不同语境中的相同词，以色深表示概率并用金框定位差异。绿色评估区将单独效用与边际增益合为任务奖励，向左回传。",
+          "draw": "用三栏虚线框串联冻结执行器、可训练的知识整理器和知识评估。将两种语境中的词块垂直对齐，下方对应摆放逐词分值，右侧分画单项成功率与检索前后对照，再把两路信号引至更新公式。",
+          "revise": "把概率色阶图例移到词块矩阵外，避免柱图挤压最后一个词。保留逐词位置与互信息分值的对应、单项和边际评估的分支，以及执行器冻结和仅整理器更新的标记。"
+        }
+      }
+    }
+  ]
+}

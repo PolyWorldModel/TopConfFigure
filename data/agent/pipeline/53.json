@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 53,
+  "pages": 56,
+  "next": "data/agent/pipeline/54.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "688ef186c16e",
+      "title": "MELINOE: Fine-Tuning Enables Memory-Efficient Inference for Mixture-of-Experts Models",
+      "authors": "Arian Raje, Anupam Nayak, Gauri Joshi",
+      "rank": "Paper",
+      "sha256": "0ab9020344629b5c4b4fd7a07fc65811bef41baef67d791889ba8ce64d73fea3",
+      "sourcePdfSha256": "a56dbd8b917b75c950602122511f38c6fb69edde97185a7a5680d2a1ee4574ae",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.11192v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/688ef186c16e.png",
+      "paper": "https://arxiv.org/abs/2602.11192v1",
+      "conference": "https://openreview.net/forum?id=j2MT0hGQPt",
+      "pdf": "https://arxiv.org/pdf/2602.11192v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 专家换入换出与部署前后五步图",
+      "content": {
+        "zh-CN": {
+          "heading": "专家换入换出与部署前后五步图",
+          "analysis": "左列用绿色实心与红色斜纹方块表示两种存储位置，双向箭头显示专家交换。右侧蓝底两步训练与橙底三步运行分别成行，专家编号贯穿路由、预测和缓存。",
+          "draw": "左侧纵向画路由选择、显存和内存交换及交换后的专家位置。右侧先排路由微调和激活预测器训练，再排激活估计、缓存装载和卸载推理，给每位专家固定编号。",
+          "revise": "减细红色斜纹使编号更易辨认，拉开第五步中两个存储桶之间的距离。不要对调两组示例的换入对象，保留训练目标和部署预测各自的概率数值与箭头方向。"
+        }
+      }
+    },
+    {
+      "id": "8539494682c3",
+      "title": "MolWorld: Molecule World Models for Actionable Molecular Optimization",
+      "authors": "Yang Qiao, Bo Pan, Hao-Wei Pang, Peter Zhiping Zhang, Liying Zhang, Liang Zhao",
+      "rank": "Paper",
+      "sha256": "103078bf33aaaf1e5e0dd65a64c59635543e1b8db75e5b86d3cb488034195284",
+      "sourcePdfSha256": "2ffe465f66b91a0ed752a822e41ba6d2c8ffd5ec6f8515e669dc99aa6274c86a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=yg8yfCELAe",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/8539494682c3.png",
+      "paper": "https://openreview.net/forum?id=yg8yfCELAe",
+      "conference": "https://openreview.net/forum?id=yg8yfCELAe",
+      "pdf": "https://openreview.net/pdf?id=yg8yfCELAe#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 分子上下文筛选与图更新闭环",
+      "content": {
+        "zh-CN": {
+          "heading": "分子上下文筛选与图更新闭环",
+          "analysis": "蓝色细框把初始分子图、上下文筛选和条件生成分为三列，深浅横条表示性质评分排序。下方箭头反向串起验证和评估，绿色新增节点与左侧蓝色上下文节点区别鲜明。",
+          "draw": "从分子集合向下构建迁移图，向右分别编码整图和候选锚点，在中栏预测图扩展并按目标性质排序。让选中上下文进入右栏的图融合与解码模块，再由底部逆向串起候选检查和图更新。",
+          "revise": "增大图表示矩阵与锚点矩阵之间的行距，加深底部反馈箭头并为绿色新增节点留出图例空间。保留与性质无关的扩展预测、目标专属评分及匹配分子对验证后再入图的次序。"
+        }
+      }
+    },
+    {
+      "id": "4b1511699efa",
+      "title": "QiMeng-CodeV-T1: Training EDA-Interactive Models for Multi-Task RTL Design",
+      "authors": "Wenxuan Shi, Yaoyu Zhu, Di Huang, Chongxiao Li, Xiaoyun Zhang, Muxin Song, Yutong Wu, Ziyuan Nan, Pengwei Jin, Tian Zhi, Xishan Zhang, Rui Zhang, Zidong Du, Qi Guo, Xing Hu, Yunji Chen",
+      "rank": "Paper",
+      "sha256": "7478a1d05de15665f9a69b8a360e1dfad558f4aec08f961593f08d0c9ad0078e",
+      "sourcePdfSha256": "13cd88cfcd07b246c9c01dbb6f35f78387fb751ceb6c3e32a87fff60bbaea668",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.41225v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/4b1511699efa.png",
+      "paper": "https://arxiv.org/abs/2610.41225v2",
+      "conference": "https://openreview.net/forum?id=7zXjPo0YZ4",
+      "pdf": "https://arxiv.org/pdf/2610.41225v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 多任务电路训练与轨迹奖励分解",
+      "content": {
+        "zh-CN": {
+          "heading": "多任务电路训练与轨迹奖励分解",
+          "analysis": "上排用灰蓝和米色分别承载数据筛选与分阶段监督，下排浅绿区让模型和工具形成问答回路。底表横向对齐检查历史、最终结果与分段色条，便于区分不同轨迹如何获得奖励。",
+          "draw": "将数据构造与分步监督放在左右两栏，下方通栏绘制任务分组、工具交互和样本回流。按四种检查模式逐行摆放检查符号、最终判定与奖励条，用灰色、深绿和斜线分开基础、奖励和惩罚。",
+          "revise": "放大检查历史中的省略号和红叉，给基础分与惩罚纹理增加区分度。保留固定任务分组、工具反馈方向及最终错误时奖励为零的规则，避免给示意条添加精确刻度。"
+        }
+      }
+    },
+    {
+      "id": "b7217197746a",
+      "title": "MosaiChunk: Compositing Spatio-Temporal Memory for Autoregressive Video Generation",
+      "authors": "Yiwen Zhang, Haocheng Xi, Michael Tian-Yue Liu, Alexei A. Efros, Hadar Averbuch-Elor, Qianqian Wang, Haiwen Feng",
+      "rank": "Paper",
+      "sha256": "d9d6d420767fc6087423f4306595bd1bd3c7e36a783e499983906f2441f3677c",
+      "sourcePdfSha256": "9774477c1ff5e659e145a7421901e41c64b41e9e8886068cff4a4a06d5bf97ef",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=BQHMd3cyw8",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/b7217197746a.png",
+      "paper": "https://openreview.net/forum?id=BQHMd3cyw8",
+      "conference": "https://openreview.net/forum?id=BQHMd3cyw8",
+      "pdf": "https://openreview.net/pdf?id=BQHMd3cyw8#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 历史分区筛选与彩色记忆拼接",
+      "content": {
+        "zh-CN": {
+          "heading": "历史分区筛选与彩色记忆拼接",
+          "analysis": "左栏以不同深浅的绿色显示分块所属区域，中栏用同色多边形衔接历史描述符和分数。右端保留灰底网格中的入选位置，再压成多色紧凑矩阵。",
+          "draw": "沿三栏依次画出均衡分区、历史评分和拼接。每个分区经独立图形编码成查询，历史与滑动窗口用两种底色区分，再将高分区移入右栏按行拼合。",
+          "revise": "加大得分格中的小数和历史时刻下标，给截取箭头留出空隙。保留查询来自最近块、检索范围位于滑动窗口之外，以及四个入选区域的颜色与拼接位置。"
+        }
+      }
+    },
+    {
+      "id": "9fa025fe474e",
+      "title": "Learning Reusable Agent Subroutines from Experience",
+      "authors": "Zhihan Lei, Jiarui Yan, Joshua Momo, William W. Cohen",
+      "rank": "Paper",
+      "sha256": "f7ad11eac78284f122bfc70b05088742db4a9a251fe6c95ab7143f8d7574b727",
+      "sourcePdfSha256": "77c48823069cd5b9ddafecc3f68e3f0c0d4a7d27d9a0b78358f79d3052ffe7b6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=zfBxw1Z3iu",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/9fa025fe474e.png",
+      "paper": "https://openreview.net/forum?id=zfBxw1Z3iu",
+      "conference": "https://openreview.net/forum?id=zfBxw1Z3iu",
+      "pdf": "https://openreview.net/pdf?id=zfBxw1Z3iu#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 从交互轨迹到可复用子程序库",
+      "content": {
+        "zh-CN": {
+          "heading": "从交互轨迹到可复用子程序库",
+          "analysis": "左侧灰色叠页用两块橙底标记轨迹首尾，中部蓝色宽框把漏斗、分类和合成串成一线。右侧绿底卡片配放大镜，能同时看到子程序集合及单个条目的形式。",
+          "draw": "把输入记录画成错位叠页，首末步骤间留省略号。中央从漏斗分出筛除箭头和通往规范类别的分支，经过模型汇成子程序库，在输出卡片下方用放大镜展开一个条目的参数与功能。",
+          "revise": "减细放大镜边框并向下调整示例文字，使其与主流程的入库箭头分开。保留错误轨迹被剔除、正确轨迹进入归类的方向和选取前若干项进行合成的说明。"
+        }
+      }
+    },
+    {
+      "id": "a4413e86c739",
+      "title": "Large Knowledge Model: A Knowledge Foundation for Agentic Science at Scale",
+      "authors": "Yuan Huang, Sihan Hu, Hongyu Gu, Chao Ma, Jiaxing Zhang, Zhiyong Zou, Caiyu Fan, Yan Xiao, Mingjun Xu, Chenyu Xie, Mingzhen Ju, Zhehao Ma, Qi Zhang, Baozong Wang, Yu Li, Zhiyuan Yao, Ruoxue Liao, Xinyu Li, Linfeng Zhang, Kun Chen, Weinan E",
+      "rank": "Paper",
+      "sha256": "e429dffa3560d7ec3e454db45822c6a053e4e87652ef9f4c9751148c750dece2",
+      "sourcePdfSha256": "f8541381179534622805b34a77ce179530d58c37282f8dcc7ba7d4b89ad2fce4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=agILwX3q6v",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/a4413e86c739.png",
+      "paper": "https://openreview.net/forum?id=agILwX3q6v",
+      "conference": "https://openreview.net/forum?id=agILwX3q6v",
+      "pdf": "https://openreview.net/pdf?id=agILwX3q6v#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 论文推理图的分层组织与双向检索",
+      "content": {
+        "zh-CN": {
+          "heading": "论文推理图的分层组织与双向检索",
+          "analysis": "左侧将论文拆成问题和主张，中间紫、青、绿三行区分问题族、推理步骤与证据关系。右侧查询与返回分用两支反向箭头，底部虚线另示计划中的写回。",
+          "draw": "用四个编号依次标记抽取、组织、检索和更新。在中部画三种小型关系图，右侧将查询与携带来源的返回内容分行，底部把增量入库和拟议写回分开。",
+          "revise": "拉开右侧返回文字与延迟数字之间的空隙，增强底部虚线的可见度。保留主张规模、问题族数量、检索时延中位数及写回仍在计划中的状态。"
+        }
+      }
+    },
+    {
+      "id": "3b266db81f26",
+      "title": "RewardVerse: Rubric-Guided Policy Optimization for Video Reward Modeling",
+      "authors": "Zhenchen Tang, Yang Li, Songlin Yang, Bo Peng, Xiaotong Zhao, Shuai Li, Haotian Fan, Alan Zhao, Jing Dong",
+      "rank": "Paper",
+      "sha256": "4c0165a1326a0e4c933ba8a420c05943e8c2d6128fd612eb7d7b57828df8d418",
+      "sourcePdfSha256": "897903dea1afa3bd451023ff9f9800e109aa40a76c65a4cc9a180ec99cf0841d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=L4LO2bXgyT",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/3b266db81f26.png",
+      "paper": "https://openreview.net/forum?id=L4LO2bXgyT",
+      "conference": "https://openreview.net/forum?id=L4LO2bXgyT",
+      "pdf": "https://openreview.net/pdf?id=L4LO2bXgyT#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 评分器预热与动态评分准则的联合训练",
+      "content": {
+        "zh-CN": {
+          "heading": "评分器预热与动态评分准则的联合训练",
+          "analysis": "橙色上排将初始准则、成对评分和预热目标依次展开，蓝色下排把多张星标准则接到同一评分器。右下并排色卡区分生成器和评分器承担的目标。",
+          "draw": "上半区用三个编号框画准则修订环、两组评分和目标公式，下半区左侧横排多张带不同星色的动态准则，每张向下连接共享评分器。右侧上下安排奖励分解和联合目标。",
+          "revise": "拉开下排评分圆点的上下标间距，使各对结果与上方准则卡垂直对齐。保持两阶段可训练对象、样本配对数量、各奖励项系数和联合损失的对应。"
+        }
+      }
+    },
+    {
+      "id": "54dffdd7487f",
+      "title": "Dream2Discern: Learning from Hard Latent Variants for Runtime Failure Prediction in Multi-Agent Systems",
+      "authors": "Boxuan Zhang, Jianing Zhu, Xiaotian Han, Ruixiang Tang",
+      "rank": "Paper",
+      "sha256": "79ec632cd9a1af1966bb718876dcda14115f39b35e312459acc83a29c7b551b0",
+      "sourcePdfSha256": "f8d8e4094a562c130eba7c1116eea6a2d63378643e1bc701228c9faff48f9749",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.16071v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/54dffdd7487f.png",
+      "paper": "https://arxiv.org/abs/2610.16071v1",
+      "conference": "https://openreview.net/forum?id=z17hPeUzks",
+      "pdf": "https://arxiv.org/pdf/2610.16071v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 困难变体训练与运行时失败预警",
+      "content": {
+        "zh-CN": {
+          "heading": "困难变体训练与运行时失败预警",
+          "analysis": "前三栏用米黄、紫、绿标题区分带标签前缀、固定审计器搜索与模型更新，虚线右侧蓝栏以阈值折线结束，机器人胸前矩阵的变化使训练与运行状态可区分。",
+          "draw": "左起并列成功和失败前缀，以圆点和三角标识类别；中央依次放低秩扰动示意、固定与更新两种审计器和参数更新路径，右侧画无扰动运行及超过阈值的预警点。",
+          "revise": "提高底部迭代回线与图中椭圆坐标轴的可见度，给阈值线留标签空间，保持基础模型冻结、投影适配器与预测头更新、运行时扰动为零的标记。"
+        }
+      }
+    }
+  ]
+}

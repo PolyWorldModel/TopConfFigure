@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 21,
+  "pages": 27,
+  "next": "data/agent/inference/22.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "d03b2342b141",
+      "title": "Decoding on Graphs: Faithful and Sound Reasoning on Knowledge Graphs through Generation of Well-Formed Chains",
+      "authors": "Kun Li, Tianhua Zhang, Xixin Wu, Hongyin Luo, James R. Glass, Helen M. Meng",
+      "rank": "Paper",
+      "sha256": "95d5d892ebbd1587a558188d7a7e7ad6e5a019f867ed98e9609fdd706e79d6e4",
+      "sourcePdfSha256": "0e2c4770aeca1f1cd915749bb96e9d211b12456a19ffcca1928d57808f9e9cf3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/d03b2342b141.png",
+      "paper": "https://aclanthology.org/2025.acl-long.1186/",
+      "conference": "https://aclanthology.org/2025.acl-long.1186/",
+      "pdf": "https://aclanthology.org/2025.acl-long.1186.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 子图扩展与约束解码的两跳推理",
+      "content": {
+        "zh-CN": {
+          "heading": "子图扩展与约束解码的两跳推理",
+          "analysis": "左列提示按蓝紫绿分区，中列由初始子图向上构建词元树，右列自上而下展示答案与扩图，黑色粗箭头串起跨栏阅读顺序。",
+          "draw": "将问题和上下文示例放在最左，居中上下排布前缀树及局部图，再沿箭头接入首步输出、下一轮扩展图与最终答案，保持路径颜色一致。",
+          "revise": "增大前缀树虚线分支的灰字对比度，把扩图步骤号挪至箭头侧旁，保留两跳中各实体关系、已选路径和起止词元的顺序。"
+        }
+      }
+    },
+    {
+      "id": "37014e1bca00",
+      "title": "M^2-TabFact: Multi-Document Multi-Modal Fact Verification with Visual and Textual Representations of Tabular Data",
+      "authors": "Mingyang Zhou, Lingyu Zhang, Sophia Horng, Maximillian Chen, Kung-Hsiang Huang, Shih-Fu Chang",
+      "rank": "Findings",
+      "sha256": "126e40f97f14a1ae10aad231f8c1eb2bad1e83ecd6c2541707c1595e952cdf9c",
+      "sourcePdfSha256": "7093bd242a2c9662e9a0224ff6dc106fb7d4a887d52009ced91ad99942e1e02e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/37014e1bca00.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.1345/",
+      "conference": "https://aclanthology.org/2025.findings-acl.1345/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.1345.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 由条形图和文本联合核验月份产量",
+      "content": {
+        "zh-CN": {
+          "heading": "由条形图和文本联合核验月份产量",
+          "analysis": "左侧源表以橙绿底分流，蓝箭头指向黑底条形图与灰底说明。右栏以红字串起两个待比较月份，分项回答后再以红叉标明核验结论。",
+          "draw": "将源表、两种证据和判断分成三列。上排框选条形图中目标月份，下排强调文本中的峰值和差额，在右栏分别摘出两项数值，末尾标记命题真假。",
+          "revise": "调整上方条形图的月份标签角度，去掉表内拼写检查波浪线。准确保留一月与九月的产量、从六月峰值推算的差额以及原命题的比较方向与否定结果。"
+        }
+      }
+    },
+    {
+      "id": "aeeae35f9098",
+      "title": "MiniKV: Pushing the Limits of 2-Bit KV Cache via Compression and System Co-Design for Efficient Long Context Inference",
+      "authors": "Akshat Sharma, Hangliang Ding, Jianping Li, Neel Dani, Minjia Zhang",
+      "rank": "Findings",
+      "sha256": "31abc7e4a0198b6480b19b2ec81bd8b2521bf280e03752adb842ebfadd7e52ed",
+      "sourcePdfSha256": "2a32a0628336d7cbc1497f2dbe6fa79ddd2fdd92b044c8c2669b19c2426d6321",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/aeeae35f9098.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.952/",
+      "conference": "https://aclanthology.org/2025.findings-acl.952/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.952.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 预填充与解码的位宽流向",
+      "content": {
+        "zh-CN": {
+          "heading": "预填充与解码的位宽流向",
+          "analysis": "竖线分开预填充和解码，粉蓝底色编码两种位宽，斜线另标淘汰项。左侧阶梯网格交代分层预算，右侧的叠块与双路连线展示不同计算如何汇入输出。",
+          "draw": "并排画出缓存准备和逐步解码。在准备区上方放分层预算网格，下方分两路展示键按通道、值按词元量化。解码区沿用位宽颜色和淘汰纹理，分别画出计算核与矩阵乘法通向输出的路径。",
+          "revise": "将图例移到两栏共用的顶边，并加粗预填充张量上标示通道和词元方向的细虚框。保持十六位与两位的颜色映射、淘汰斜纹以及解码端各分支的运算符和连接顺序。"
+        }
+      }
+    },
+    {
+      "id": "a93366d1405c",
+      "title": "Arg-LLaDA: Argument Summarization via Large Language Diffusion Models and Sufficiency-Aware Refinement",
+      "authors": "Hao Li, Yizheng Sun, Viktor Schlegel, Kailai Yang, Riza Batista-Navarro, Goran Nenadic",
+      "rank": "Paper",
+      "sha256": "3bc5e7342830038584fdd99178b2151b20d9dc58633eeb5716c6d5f6157b5244",
+      "sourcePdfSha256": "9ecf40ce3b5f9d1dace9d57dbf8a3a03da68dec07286d6b04f5d96581f45a91d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2026,
+      "image": "gallery/2026/ACL/a93366d1405c.png",
+      "paper": "https://aclanthology.org/2026.acl-long.336/",
+      "conference": "https://aclanthology.org/2026.acl-long.336/",
+      "pdf": "https://aclanthology.org/2026.acl-long.336.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 掩码训练与选择性再生成对照",
+      "content": {
+        "zh-CN": {
+          "heading": "掩码训练与选择性再生成对照",
+          "analysis": "两栏用等宽色格对齐相同的词元位置，交叉白格表示遮蔽，灰条表示预测器。右侧虚框单独放大一轮推理，用绿色诊断条和红色回箭头说明预测后仍可重新遮蔽。",
+          "draw": "将训练和推理分别画在竖虚线两侧，顶部用三段括号标出词元分组。左栏演示局部遮蔽后复原，右栏从输出全遮蔽开始，展开一次预测、充分性诊断和重新遮蔽，再接完整序列。",
+          "revise": "将红色竖排中间步骤标签改放到虚框顶边，给诊断条与黄色候选格之间的两条弧线留白。保留每行掩码位置、蓝色上下文、虚实箭头的定义和最终色格顺序。"
+        }
+      }
+    },
+    {
+      "id": "254e92bc5bf6",
+      "title": "Amulet: ReAlignment During Test Time for Personalized Preference Adaptation of LLMs",
+      "authors": "Zhaowei Zhang, Fengshuo Bai, Qizhi Chen, Chengdong Ma, Mingzhi Wang, Haoran Sun, Zilong Zheng, Yaodong Yang",
+      "rank": "Paper",
+      "sha256": "61b0960fe107b6101ecfe39cfebfa5d75eae995b07870fa2aa4097524b4358c1",
+      "sourcePdfSha256": "e82db6b29a70698ae78c8bb54d28ff1add4d581ef9b1b04aac3d5f1cbb7453be",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=f9w89OY2cp",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/254e92bc5bf6.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/b7c43d4a79dede363a2d061c6158e5a5-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28890",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/b7c43d4a79dede363a2d061c6158e5a5-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 时变偏好与逐词调整双回路",
+      "content": {
+        "zh-CN": {
+          "heading": "时变偏好与逐词调整双回路",
+          "analysis": "橙色分布沿时间轴变化，下方灰色静态分布与红叉突出偏好错位。中央虚线框用红黑两色并列个性化与基础答案，再把残差和词元序列相连，展示调整发生的位置。",
+          "draw": "让时间轴横穿画面，在左上用连续的峰形图表示各次交互偏好，左下以灰色路径表示静态数据对齐。中央画出带偏好与无偏好两路输出，用红色虚线回接当前词元优化，用黑色虚线回接后续生成，右端分列偏好变化因素。",
+          "revise": "加深左侧灰色连接线与分布底部的对比度，把中央两条竖排说明移到各自回路外沿。保持时间锚点、错位标识、两类输出的残差关系以及当前词元优化和下一词元生成的先后次序。"
+        }
+      }
+    },
+    {
+      "id": "a43ab0cf9732",
+      "title": "Discrete Copula Diffusion",
+      "authors": "Anji Liu, Oliver Broadrick, Mathias Niepert, Guy Van den Broeck",
+      "rank": "Paper",
+      "sha256": "9373d8c3358a89914db34d2d9f2e52d269065e4a508108ca6f1a94bce628e204",
+      "sourcePdfSha256": "a6a22c0ed7c1a77d1d599385b1167e555510e3d3bb53e985fd87e74838157165",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=FXw0okNcOb",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/a43ab0cf9732.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/dd1fef536655685898a6602bfbf16857-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30336",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/dd1fef536655685898a6602bfbf16857-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 双掩码句子的独立与联合采样",
+      "content": {
+        "zh-CN": {
+          "heading": "双掩码句子的独立与联合采样",
+          "analysis": "淡紫模型下方两组绿色候选词分别对应两个空位，右侧浅蓝依赖矩阵和橙色联合表把分支接合。底部两列例句按排名对照，能看到同一输入产生的不同组合。",
+          "draw": "把两个掩码位点对准下方边缘概率表，左下列出独立采样的前两个组合。右侧将两组概率按行列摆放，叠加依赖模型信息，并用橙色突出联合采样的两个结果。",
+          "revise": "加大矩阵单元内数字的留白，避免乘号与小数串连。保留边缘概率的行列对应、比例符号、实际采用隐式计算的注释和两组候选句的原始排名。"
+        }
+      }
+    },
+    {
+      "id": "304e30e2bcbb",
+      "title": "GenVP: Generating Visual Puzzles with Contrastive Hierarchical VAEs",
+      "authors": "Kalliopi Basioti, Pritish Sahu, Qingze Tony Liu, Zihao Xu, Hao Wang, Vladimir Pavlovic",
+      "rank": "Paper",
+      "sha256": "334899a4e606eef07c7ab9fdb25c18d764e02d7f4de8df0e10734019c91dfd69",
+      "sourcePdfSha256": "3891905357818537b8c39608db3858d0eb3e0731b040f118708f01bd135a0297",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Pd7IOswRUZ",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/304e30e2bcbb.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/1a49f6959d8d9b8535769ba94bbdc9b1-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29743",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/1a49f6959d8d9b8535769ba94bbdc9b1-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 从九宫格观测到多专家规则预测",
+      "content": {
+        "zh-CN": {
+          "heading": "从九宫格观测到多专家规则预测",
+          "analysis": "左侧灰阶九宫格的蓝色选框在中部嵌套图模型内重现，黑红反向箭头区分推断与生成。右栏通过淡蓝展开线引出多组绿色张量，汇向同一灰色专家混合模块。",
+          "draw": "以一格蓝框把左侧观测矩阵与中间对应变量联系起来，在双层圆角框内排布随机变量并为两类方向分别绘箭头。将右侧各级表示分行展开，用独立曲线汇入规则预测模块。",
+          "revise": "加深右栏浅色展开线，给绿色堆叠矩阵的上标留足空间。保留九宫格下方的属性规则表、两层重复结构、每条红黑有向边及四路专家输入。"
+        }
+      }
+    },
+    {
+      "id": "361a1040b133",
+      "title": "MetaOOD: Automatic Selection of OOD Detection Models",
+      "authors": "Yuehan Qin, Yichi Zhang, Yi Nian, Xueying Ding, Yue Zhao",
+      "rank": "Paper",
+      "sha256": "994b315eeca0f0ee3d452b88d87d486fa3070f164a6504ea30312984b0866130",
+      "sourcePdfSha256": "1622b67c8e96ec81347259706b47b5815814c490ef606521f5e7f770abc9e19e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=9qpdDiDQ2H",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/361a1040b133.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/3a2e5889b4bbef997ddb13b55d5acf77-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30662",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/3a2e5889b4bbef997ddb13b55d5acf77-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 离线性能矩阵与在线模型选择",
+      "content": {
+        "zh-CN": {
+          "heading": "离线性能矩阵与在线模型选择",
+          "analysis": "上下两层共用绿色预测器，橙色圆形数据集与紫色方形检测器分别接到同色嵌入块，矩阵中的绿色单元格让训练目标和预测位置相互对应。",
+          "draw": "用横线隔开离线训练和在线选择，将实测矩阵放在训练层上方，嵌入合并后接预测器；向下引出模型嵌入与预测器，在测试行末画出性能列向量和取最大值步骤。",
+          "revise": "区分穿过分隔线的黑色嵌入连线和绿色预测器传递虚线，扩大两处矩阵索引文字，保留行列含义、实测与预测记号以及最终选择公式。"
+        }
+      }
+    }
+  ]
+}

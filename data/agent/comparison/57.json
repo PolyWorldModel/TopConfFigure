@@ -1,0 +1,78 @@
+{
+  "purpose": "comparison",
+  "page": 57,
+  "pages": 57,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "02cf0656ec9b",
+      "title": "Inter-Trajectory Dependence Limits Answer Coverage in Local dLLM Repair",
+      "authors": "Lingshuai Lin, Xinye Li, Yuhui Yao, Hongcheng Guo, Na Zou",
+      "rank": "Paper",
+      "sha256": "26798de4d619ab6fba6b5d45e08730197252cfa7997633f54d7d7bfe0e3478de",
+      "sourcePdfSha256": "cc4d4cc52c577a5ab83c2929d2f4f91e82942a9bb488e8f467d482ce450d9683",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2612.28808v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/02cf0656ec9b.png",
+      "paper": "https://arxiv.org/abs/2612.28808v2",
+      "conference": "https://openreview.net/forum?id=9GDStxR3kP",
+      "pdf": "https://arxiv.org/pdf/2612.28808v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 并行采样与串行修补的答案覆盖对照",
+      "content": {
+        "zh-CN": {
+          "heading": "并行采样与串行修补的答案覆盖对照",
+          "analysis": "浅绿上栏把多条独立去噪序列上下摊开，淡橙下栏用一条横链表现连续修补。交叉阴影标示遮蔽位置，底部四张诊断小卡沿用词元配色，便于辨别词元变化和答案相关性的区别。",
+          "draw": "在上半区由多行掩码序列出发，画出独立候选及选择验证步骤。下半区从错误初答引出置信度重遮蔽、双向注意力与连续修补链，在底部并列不同重遮蔽方案及共同观察结果。",
+          "revise": "提高低置信度交叉纹理和保留词元底色的反差，给修补链的双向弧线增加上边距。保留上下两组相关性高低标记、各候选对错符号和四种诊断方法的独立标签。"
+        }
+      }
+    },
+    {
+      "id": "c4d5e8d0fd29",
+      "title": "Uni-LaDiR: Latent Diffusion Unifies Multimodal Reasoning",
+      "authors": "Haoqiang Kang, Yizhe Zhang, Nikki Lijing Kuang, Jiatao Gu, Yian Ma, Lianhui Qin",
+      "rank": "Paper",
+      "sha256": "7606e0e7accf8cecb17bae47f091d034dbd68b89463d6f117657e00ba07bba1e",
+      "sourcePdfSha256": "ba23c3f2949adba468c9c60b907599cc8f4345ceced65573c1ed0659cadfa2dd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.19878v3",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/c4d5e8d0fd29.png",
+      "paper": "https://arxiv.org/abs/2609.19878v3",
+      "conference": "https://openreview.net/forum?id=MWwGSaKNXE",
+      "pdf": "https://arxiv.org/pdf/2609.19878v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 同场景多模态推理的分离与统一",
+      "content": {
+        "zh-CN": {
+          "heading": "同场景多模态推理的分离与统一",
+          "analysis": "上方文字、图像、点云与状态四个彩色框指向同一桌面示意。中部左右复用输入配色，左边在分步表征间放红色闪电，右边用紫色连续轨迹连接混色块，底部汇总回答与动作。",
+          "draw": "用同一组桌面物件画出多种观测形式，分别给出问答和操作指令。在左右两栏对齐各模态编码器，左侧接拼接模块及分色推理步，右侧接统一编码和扩散推理链，末行分列两种输出。",
+          "revise": "放大状态框的适用范围说明，在下方动作序列中拉开机械臂与物品的间隔。保持机器人状态仅用于动作任务、两边编码后的路径差异，以及文本答案与操作序列各自的任务对应。"
+        }
+      }
+    }
+  ]
+}

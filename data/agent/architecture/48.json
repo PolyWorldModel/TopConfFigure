@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 48,
+  "pages": 66,
+  "next": "data/agent/architecture/49.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "02a0baad3a51",
+      "title": "SIMBAD: Spatio-Temporal Traffic Forecasting Robust to Aperiodicity",
+      "authors": "Daniel Y. Lee, Seungwon Shin, Seunghoon Han, Sungsu Lim, Susik Yoon",
+      "rank": "Paper",
+      "sha256": "8c1f73683bd62565657c060f23a19768e52246991b4874321ae2981ecdf9fb40",
+      "sourcePdfSha256": "9e72f6377e63fa363eb0f42396525a3318881ff4a118efca28969bee92376c0a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.09015v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/02a0baad3a51.png",
+      "paper": "https://arxiv.org/abs/2611.09015v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/150645",
+      "pdf": "https://arxiv.org/pdf/2611.09015v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 交通滑窗与非周期调制支路",
+      "content": {
+        "zh-CN": {
+          "heading": "交通滑窗与非周期调制支路",
+          "analysis": "上排沿时间轴用橙蓝小曲线分出历史和近期输入，红色窗口突出目标，下排浅橙区容纳两种邻接矩阵与不确定性聚合，蓝色叠层接手时空建模。",
+          "draw": "先从路网节点引出放大的时间窗，用括号区分历史片段和最近片段，再将两种邻接构造并排放在聚合模块上方，向右接入分层时空模型。",
+          "revise": "给近期窗口的橙蓝分界增加轮廓，错开右侧叠层中的回路和标题，维持历史与近期输入的各自矩阵、时间顺序及目标区间。"
+        }
+      }
+    },
+    {
+      "id": "c76bf3504aa5",
+      "title": "SIEVE: Overcoming Topological Obstruction in Equivariant Self-Supervised Learning",
+      "authors": "Jongann Lee, Sun Woo Park, Yun Young Choi",
+      "rank": "Paper",
+      "sha256": "acc2263042a3ef558c47169437df05763a3b01533151ffcac234ceae7da4b26d",
+      "sourcePdfSha256": "612d4e54d455c8acad218ea5126cc7dbc8c2c00835e9698f600cb2255e34bf24",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.21087v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/c76bf3504aa5.png",
+      "paper": "https://arxiv.org/abs/2610.21087v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/150328",
+      "pdf": "https://arxiv.org/pdf/2610.21087v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 红蓝双通路的点云等变自编码器",
+      "content": {
+        "zh-CN": {
+          "heading": "红蓝双通路的点云等变自编码器",
+          "analysis": "粉红与浅蓝背景上下分隔等变向量和不变标量，红色禁用符号截住编码后的向量通路，顶部球面投影支线显示解码端向量的实际来源。",
+          "draw": "令编码器和解码器同时跨越上下两条色带，画出输入点云的投影加噪支路，向量编码输出以停止符结束，下方以标量嵌入贯通两端。",
+          "revise": "加深下方嵌入维度的灰色文字并拉开四幅伪彩点云的间隔，保留两处噪声输入、向量丢弃标记与掩码点云送入解码器的方向。"
+        }
+      }
+    },
+    {
+      "id": "d5be5dd2ff9a",
+      "title": "GOLD: Geometric Optimized Latent Diffusion for Structure-Aware RNA Inverse Folding",
+      "authors": "Qi Si, Xuyang Liu, Penglei Wang, Shuo Su, Limei Han, Mengzhu Li, Xin Guo, Yuan Qi, Yuan Cheng",
+      "rank": "Paper",
+      "sha256": "5d2b5e3c58f13c63f9307db53f2ae0002ae32ed15a2e7f8c4e98409ee3987569",
+      "sourcePdfSha256": "8490af316514c78d3ddc9e4690ec15d5fb9f0692223c2c9053032b15c4c6bcc6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.22992v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/d5be5dd2ff9a.png",
+      "paper": "https://arxiv.org/abs/2610.22992v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/153434",
+      "pdf": "https://arxiv.org/pdf/2610.22992v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 潜空间上下双向展开图",
+      "content": {
+        "zh-CN": {
+          "heading": "潜空间上下双向展开图",
+          "analysis": "中间一条灰色收缩与扩张通道在蓝色潜变量处相接，上下虚线将同一位置分别引向蓝框和橙框。框内方向相反的时间序列能帮助读者区分正向与反向过程。",
+          "draw": "把潜变量放在横向主轴正中，左右放对称的编码器与解码器。在上下两侧用不同色细框展开两条时间轴，沿原有连线将左侧局部示意与右侧三张曲面图接回对应位置。",
+          "revise": "放大下方橙框内的竖排模块名并给右侧曲面标题留白，减少灰色虚线与正文重叠。保留两条时间轴的端点、方向、原有数学标记及三张曲面的上下顺序。"
+        }
+      }
+    },
+    {
+      "id": "be7841fbc026",
+      "title": "Oracle Supervision Transfers for Hyperparameter Prediction in Model-Based Image Denoising",
+      "authors": "Jianmin Liao, Lixin Shen, Yuesheng Xu",
+      "rank": "Paper",
+      "sha256": "66591f1b53ce6a67cefa2dfd9cef02b8a94a0fb597c039c668499868f02c76dc",
+      "sourcePdfSha256": "be884cc711cee6743d82b488cea41c56833b0ae3a6a31b1f6325c0bd5bafa679",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.20479v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/be7841fbc026.png",
+      "paper": "https://arxiv.org/abs/2605.20479v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/148723",
+      "pdf": "https://arxiv.org/pdf/2605.20479v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 条件槽位与图像特征的超参数预测",
+      "content": {
+        "zh-CN": {
+          "heading": "条件槽位与图像特征的超参数预测",
+          "analysis": "浅黄条件编码与浅蓝图像编码分居左右，紫色槽位沿独立竖线接入绿色读出层，橙色拼接点则突出尺寸、图像和条件特征的汇聚。",
+          "draw": "左列将先验和数据项标识接到槽位查询，把可选元信息另接汇合点，右列从两个图像阶段各自下引池化结果，再向下画预测与槽位读出。",
+          "revise": "使槽位直达读出层的竖线与元信息横线在交叉处清晰分离，保留可选输入的虚框、长宽对数、双阶段池化和最终超参数输出。"
+        }
+      }
+    },
+    {
+      "id": "7f9db45fcc31",
+      "title": "TaxaAdapter: Scaling Fine-grained Species Image Generation to the Tree of Life",
+      "authors": "Mridul Khurana, Amin Karimi Monsefi, Justin Lee, Medha Sawhney, David Carlyn, Julia Chae, Jianyang Gu, Rajiv Ramnath, Sara Beery, Wei-Lun Chao, Anuj Karpatne, Cheng Zhang",
+      "rank": "Paper",
+      "sha256": "27ee1c802cb34170408e6b3301f98fdc2a063a50ed9e5642d5ce5b8579a29338",
+      "sourcePdfSha256": "b58ab50a10b43d7ba04a187bcb01281354dde611ca17f648ef3fb3bb7eea0864",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.26128v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/7f9db45fcc31.png",
+      "paper": "https://arxiv.org/abs/2603.26128v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/151638",
+      "pdf": "https://arxiv.org/pdf/2603.26128v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 文本和分类谱系双路引导物种生成",
+      "content": {
+        "zh-CN": {
+          "heading": "文本和分类谱系双路引导物种生成",
+          "analysis": "上方浅蓝编码器处理文字，下方粉色编码器接收彩色层级图。两路在虚框中汇合，再向蓝色生成主干的六处连线，清楚区分条件注入与噪声输入。",
+          "draw": "从文字提示和彩色倒阶梯形的分类谱系出发，分别画冻结的梯形编码器与立体特征块。只给分类支路加投影层，再把交叉注意力分接至各层，用独立横箭头表示从噪声到生成样本。",
+          "revise": "把下方投影层改成易读的横排细框，分开上方条件总线和注意力框的边界。维持投影仅作用于分类特征、六处注入点以及冻结和训练标记的原归属。"
+        }
+      }
+    },
+    {
+      "id": "054082724f31",
+      "title": "Diffusion Masked Pretraining for Dynamic Point Cloud",
+      "authors": "Zhuoyue Zhang, Yiding Sun, Chaowei Fang, Haozhe Cheng, Jian Liu, Ajmal Saeed Mian, Jihua Zhu",
+      "rank": "Paper",
+      "sha256": "e1ab27fafc679693e955b003457b1225d1e0b02d4c4616ee55f2c0c91e2db64d",
+      "sourcePdfSha256": "2b8da098a8257897d0cde318c20b9612486f44991177511859a1b2da2a17158d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.03639v5",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/054082724f31.png",
+      "paper": "https://arxiv.org/abs/2605.03639v5",
+      "conference": "https://neurips.cc/virtual/2026/poster/148526",
+      "pdf": "https://arxiv.org/pdf/2605.03639v5#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 动态点云的双阶段去噪分支",
+      "content": {
+        "zh-CN": {
+          "heading": "动态点云的双阶段去噪分支",
+          "analysis": "上排蓝色与橙色通道区分可见和掩蔽点云管，浅橙梯形标出编码器与解码器。下排紫粉分区并置重建与运动预测，便于找出每个监督信号的作用位置。",
+          "draw": "从左上把时空管拆成可见和掩蔽两路，穿过共享编码器后画中心预测。左下展开编码块和位置编码，中间接带时间步输入的解码器，右下分别放重建头与噪声预测头。",
+          "revise": "将底部图例下移，使时间步嵌入和两路位置编码不与图例挤在一起。保持掩蔽与可见标记的色键、停止梯度位置、第一阶段中心误差以及后两支损失的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "572ff1d05fa4",
+      "title": "Controllable Dynamic 3D Shape Generation via 3D Trajectories and Text",
+      "authors": "Jaeyeong Kim, Ines Kim, Jahyeok Koo, Seungryong Kim",
+      "rank": "Paper",
+      "sha256": "eebf986f7a32a8df3dba6a8bdc44fa2d437344385dc6e10396952e324c5ddc35",
+      "sourcePdfSha256": "40f6343b4c31deca63b48bcf45a2fa0005e212514ee084bd42d9b2550303b308",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.05162v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/572ff1d05fa4.png",
+      "paper": "https://arxiv.org/abs/2606.05162v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/154139",
+      "pdf": "https://arxiv.org/pdf/2606.05162v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 形状锚点与轨迹条件放大图",
+      "content": {
+        "zh-CN": {
+          "heading": "形状锚点与轨迹条件放大图",
+          "analysis": "金色边框将左侧锚点采样与向量拼接单独展开，右侧青色注意力层承接轨迹、文本和形状三路条件。顶部横跨整图的细黑线清楚标出初始网格到逐顶点求和的捷径。",
+          "draw": "把带轨迹的网格与两类锚点放进左侧放大框，用实心和空心圆区别锚点来源。右上按轨迹、文本、网格排列输入，向下接独立条件支路，最右把位移与原网格汇合后纵排输出帧。",
+          "revise": "加宽三个交叉注意力单元之间的空位，调整文本和网格下方交叉线的跨线弧度。保留无轨迹标记、锚点图例、逐顶点相加的旁路与输出序列的时间方向。"
+        }
+      }
+    },
+    {
+      "id": "65884d5f18e2",
+      "title": "Minimizing Modality Gap from the Input Side: Your Speech LLM Can Be a Prosody-Aware Text LLM",
+      "authors": "Wenqian Cui, Xiao-Hui Li, Daxin Tan, Qiyong Zheng, Irwin King",
+      "rank": "Paper",
+      "sha256": "8e132e0a3a875ffcd04630c52c7265418d7943c7c04b103ba08bdb5223f39986",
+      "sourcePdfSha256": "0f6e4ae2554349bc16b26da48b23744d52e403468930868739b74bd8344774af",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.05927v4",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/65884d5f18e2.png",
+      "paper": "https://arxiv.org/abs/2605.05927v4",
+      "conference": "https://neurips.cc/virtual/2026/poster/153637",
+      "pdf": "https://arxiv.org/pdf/2605.05927v4#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 语音重建与音文词元排列的双栏架构",
+      "content": {
+        "zh-CN": {
+          "heading": "语音重建与音文词元排列的双栏架构",
+          "analysis": "左侧以蓝绿色频谱夹住编码与重建流程，右侧把蓝紫词元序列放大到顶部，能对照全局拼接和交错排列两种语音文本组合方式。",
+          "draw": "在左栏画音频编码层和文本解码层的并行堆叠，连接融合、识别及频谱重建支路，右栏自下而上组织池化投影与混合序列并放大两种排列。",
+          "revise": "加深右栏连接序列放大框的灰色虚线，避免其穿过投影标签，保留蓝紫词元次序、左栏抽取层编号和识别与重建两条损失路径。"
+        }
+      }
+    }
+  ]
+}

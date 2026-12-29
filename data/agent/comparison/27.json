@@ -1,7 +1,7 @@
 {
   "purpose": "comparison",
   "page": 27,
-  "pages": 32,
+  "pages": 57,
   "next": "data/agent/comparison/28.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -110,13 +110,13 @@
       "title": "Taming Knowledge Conflicts in Language Models",
       "authors": "Gaotang Li, Yuzhong Chen, Hanghang Tong",
       "rank": "Spotlight",
-      "sha256": "0f21a790296af1e3dd8af41adf4679659118573fe8a725b96afd56c9b4b68241",
+      "sha256": "2e4f41d6b0e02d733fdeed16c26f04e84dedb16f36cf8187ebcda6aaf6a3d8e5",
       "sourcePdfSha256": "35cc3a7095c81e0c32f1be73e10053a97b7db2a426c7fea257a30e4206e5ffe3",
       "license": "CC-BY-4.0",
       "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
       "venue": "ICML",
       "year": 2025,
-      "image": "gallery/2025/ICML/e80bd6b7c184.png",
+      "image": "gallery/2025/ICML/full/e80bd6b7c184.png",
       "paper": "https://proceedings.mlr.press/v267/li25c.html",
       "conference": "https://icml.cc/virtual/2025/poster/46677",
       "pdf": "",
@@ -126,13 +126,44 @@
       "category": "comparison",
       "layout": "landscape",
       "featured": false,
-      "keywords": "Memory Head Context",
+      "keywords": "结构对照 两类注意力头的信息叠加对照",
       "content": {
         "zh-CN": {
-          "heading": "记忆与上下文双流叠加对照",
-          "analysis": "两个浅灰面板都包含上下两个注意力头。左栏各头只输出一种颜色，右栏在每个头内并置浅绿与浅蓝，出口也保留两色，直观区分专属与叠加编码。",
-          "draw": "画两个并排的变换器层，统一四个注意力头的尺寸和双色输入。左边用单色填充和单箭头输出，右边分色填充并保留双输出，底部标明两种信息来源。",
-          "revise": "将右栏双色分界线固定在头框的中线，压低填色饱和度以突出文字。核对每个输入端绿上蓝下，左侧单输出颜色与底部记忆或上下文图例相符。"
+          "heading": "两类注意力头的信息叠加对照",
+          "analysis": "相同的灰色层框内上下排列两类注意力头。左列单色填充配一条输出，右列双色填充配两条输出，橄榄绿与蓝绿图例让两类信息在两幅图中可直接追踪。",
+          "draw": "在两栏复制布局相同的上下两个注意力头，每个头都从左接入两条不同颜色的箭头。传统假设栏仅画对应的单色出口，观察结果栏使用双色框体与成对出口，底部共用信息来源图例。",
+          "revise": "统一两列顶部标题与层名的字体层级，将右栏双色交界线从文字后方淡化。保留两类信息各自的颜色、每个头的两路输入及左单右双的输出差别。"
+        }
+      },
+      "detailCrop": {
+        "id": "e80bd6b7c184",
+        "title": "Taming Knowledge Conflicts in Language Models",
+        "authors": "Gaotang Li, Yuzhong Chen, Hanghang Tong",
+        "rank": "Spotlight",
+        "sha256": "0f21a790296af1e3dd8af41adf4679659118573fe8a725b96afd56c9b4b68241",
+        "sourcePdfSha256": "35cc3a7095c81e0c32f1be73e10053a97b7db2a426c7fea257a30e4206e5ffe3",
+        "license": "CC-BY-4.0",
+        "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+        "venue": "ICML",
+        "year": 2025,
+        "image": "gallery/2025/ICML/e80bd6b7c184.png",
+        "paper": "https://proceedings.mlr.press/v267/li25c.html",
+        "conference": "https://icml.cc/virtual/2025/poster/46677",
+        "pdf": "",
+        "pdfPage": 1,
+        "reference": "Figure 1",
+        "version": "PMLR",
+        "category": "comparison",
+        "layout": "landscape",
+        "featured": false,
+        "keywords": "Memory Head Context",
+        "content": {
+          "zh-CN": {
+            "heading": "记忆与上下文双流叠加对照",
+            "analysis": "两个浅灰面板都包含上下两个注意力头。左栏各头只输出一种颜色，右栏在每个头内并置浅绿与浅蓝，出口也保留两色，直观区分专属与叠加编码。",
+            "draw": "画两个并排的变换器层，统一四个注意力头的尺寸和双色输入。左边用单色填充和单箭头输出，右边分色填充并保留双输出，底部标明两种信息来源。",
+            "revise": "将右栏双色分界线固定在头框的中线，压低填色饱和度以突出文字。核对每个输入端绿上蓝下，左侧单输出颜色与底部记忆或上下文图例相符。"
+          }
         }
       }
     },

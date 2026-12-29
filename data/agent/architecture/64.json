@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 64,
+  "pages": 66,
+  "next": "data/agent/architecture/65.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "81629d687164",
+      "title": "KiT: A Foundation Model for Financial Time-Series Forecasting using DiffusionTransformers",
+      "authors": "Boyu Zhang, Haorui Li",
+      "rank": "Paper",
+      "sha256": "8b8a2f6db77edb63bd7bf5eb5ced7d929a31a4d256f654655de1bc8a4dd98543",
+      "sourcePdfSha256": "e66a7723ded8df43ebd9c9a7f3397701b2a3c567c0b630687ed6734f8dcdea1b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.34507v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/81629d687164.png",
+      "paper": "https://arxiv.org/abs/2609.34507v1",
+      "conference": "https://openreview.net/forum?id=C4R7Rl6m2n",
+      "pdf": "https://arxiv.org/pdf/2609.34507v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 从蜡烛图编码到扩散模块的三栏剖面",
+      "content": {
+        "zh-CN": {
+          "heading": "从蜡烛图编码到扩散模块的三栏剖面",
+          "analysis": "左栏以蓝橙尺寸线拆解相邻蜡烛和成交量，中栏用淡蓝历史段衔接淡红预测段，右栏虚线框放大单块内部结构，使输入、序列和运算层次连贯。",
+          "draw": "先在相邻蜡烛与量柱旁标出五个编码量，中央自下向上排输入、词元序列、网络块和输出，并列放置条件分支。右端展开注意力、前馈及残差走线。",
+          "revise": "把左侧比值公式放大并对齐尺寸线，给右端残差回路预留独立边距。保持五维定义、历史段原样传递、噪声段与生成段的对应以及模块运算顺序。"
+        }
+      }
+    },
+    {
+      "id": "471e65aa56d1",
+      "title": "Relational Abstractions for Spatial Reasoning with Diffusion Models",
+      "authors": "Ana Ezquerro, Ozan Özdenizci",
+      "rank": "Paper",
+      "sha256": "3ef89c626ca129e80e285b236debc55ff55c38df140b0c0c4a8bee3f46864fda",
+      "sourcePdfSha256": "ed12f8e39911554f5c721e88bb78e33fe4cdfd4307dae2406805c29f8b5b6dd3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=eHpgsTtmzX",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/471e65aa56d1.png",
+      "paper": "https://openreview.net/forum?id=eHpgsTtmzX",
+      "conference": "https://openreview.net/forum?id=eHpgsTtmzX",
+      "pdf": "https://openreview.net/pdf?id=eHpgsTtmzX#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 物体槽位与扩散推理的双路交汇",
+      "content": {
+        "zh-CN": {
+          "heading": "物体槽位与扩散推理的双路交汇",
+          "analysis": "黑底拼块为两路网络提供共同参照，浅蓝上支抽取物体特征与位置，浅红下支通过交叉注意力接收关系表示。右上放大框分列彩色和空心立方体。",
+          "draw": "在左端对齐线索、解答和加噪序列。上支用带雪花的编码与槽位模块完成物体发现，下支用相向梯形包住交叉注意力，在右上展开特征和位置的投影关系。",
+          "revise": "把放大框下沿的关系向量与灰色弧线错开，增强随机丢弃说明的可读性。保留特征送入查询和键、位置送入值的分配，以及上支三个槽位模块的冻结标记。"
+        }
+      }
+    },
+    {
+      "id": "5ae174440189",
+      "title": "MIDUS: Memory-Infused Depth Up-Scaling",
+      "authors": "Taero Kim, Hoyoon Byun, Youngjun Choi, Sungrae Park, Kyungwoo Song",
+      "rank": "Paper",
+      "sha256": "a1c048bc9ccc8b429db54538927e74d68752d468e7dfbbb9aef0c8fa231dc2d0",
+      "sourcePdfSha256": "090c13caa78b9d0b0fa450e04bafc72989e39121ddbd09fcf4294c10ecce8727",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=LxcRUHhSTl",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/5ae174440189.png",
+      "paper": "https://openreview.net/forum?id=LxcRUHhSTl",
+      "conference": "https://openreview.net/forum?id=LxcRUHhSTl",
+      "pdf": "https://openreview.net/pdf?id=LxcRUHhSTl#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 三头乘积键检索与记忆残差合并",
+      "content": {
+        "zh-CN": {
+          "heading": "三头乘积键检索与记忆残差合并",
+          "analysis": "灰色竖框标出前后两个变换块，内部以红绿蓝三条水平路径区分注意力头。三个键网格汇向共享值立方体，之后分色展开又拼接，底边虚线保留绕行的原输入。",
+          "draw": "以横向六步标尺铺开记忆模块，在去掉输出投影的注意力框后分出三个头。为各头画同色的独立键网格，连接共享值表和三组映射，再将所得分量纵向拼接并与原输入残差相连。",
+          "revise": "加深浅红与浅蓝的检索连线，给共享值表及下方步骤标题更多间距。保持三个头、每头选取两项的例设、注意力输出直接作为查询的关系，以及拼接后才合入残差的次序。"
+        }
+      }
+    },
+    {
+      "id": "58985ade56f1",
+      "title": "Modeling Fly Social Behavior with Agent-Centric Pose Forecasting",
+      "authors": "Eyrun Eyjolfsdottir , Kristin Branson",
+      "rank": "Paper",
+      "sha256": "7e8a19a672925acec4991b833fcd842030c29e64b102e0bd6581db47c86f996c",
+      "sourcePdfSha256": "9c347ae8a601a5cfa4fd682303fab66f5410364c689d3207ca6e89eca42216a7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=qoFdybfMUk",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/58985ade56f1.png",
+      "paper": "https://openreview.net/forum?id=qoFdybfMUk",
+      "conference": "https://openreview.net/forum?id=qoFdybfMUk",
+      "pdf": "https://openreview.net/pdf?id=qoFdybfMUk#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 果蝇个体坐标与感觉运动预测并排图",
+      "content": {
+        "zh-CN": {
+          "heading": "果蝇个体坐标与感觉运动预测并排图",
+          "analysis": "左上五种颜色的关键点骨架在两套坐标系中一一对应，左下展示触碰与视觉范围。中央黑框把预测模型与动物感觉运动过程上下对齐，右侧紫色节点将各项变换拆成独立路径。",
+          "draw": "在左端并列世界坐标和个体坐标，固定各个体编号与颜色，并在下方绘制接触示意和视野射线。中间以红橙感觉输入、青色运动输出对齐模型与动物两行，右侧再从世界关键点分出感知和姿态两支。",
+          "revise": "将右侧彼此靠近的红蓝箭头横向错开，增大输入时序矩阵各列的时间下标。保留五个体颜色对应、坐标轴方向、实心与空心变换的含义以及动物内部机制的问号。"
+        }
+      }
+    },
+    {
+      "id": "2c7e4ae8fbff",
+      "title": "Zatom-2: Multitask Pretraining on Atomistic Data for Generative Modeling across Domains",
+      "authors": "Miruna Cretu, Alex Abrudan, Antonia Panescu, Tynan Perez, Rishabh Anand, N. Benjamin Erichson, Michael W. Mahoney, Samuel Blau, Joseph Jacobson, Rafael Gómez-Bombarelli, Rex Ying, Tuomas Knowles, Pietro Liò, Alex Morehead",
+      "rank": "Paper",
+      "sha256": "5f46ad8810659e22560ccc29054ffffcaf06d54d4abfde18e721bf76c75545f7",
+      "sourcePdfSha256": "76a3de711ec5c889fc943e0640bffdcd8c70f2d568ac46c8396c6a99a90455f8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=1YLDlrCVvr",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/2c7e4ae8fbff.png",
+      "paper": "https://openreview.net/forum?id=1YLDlrCVvr",
+      "conference": "https://openreview.net/forum?id=1YLDlrCVvr",
+      "pdf": "https://openreview.net/pdf?id=1YLDlrCVvr#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 原子与词元双层主干及任务读出表",
+      "content": {
+        "zh-CN": {
+          "heading": "原子与词元双层主干及任务读出表",
+          "analysis": "最左用小型结构图列出两类数据来源，中央浅青区把局部原子编解码器和深青全局词元模块排成倒三角。右边三条窄色列逐项对齐读出结果，便于查找任务适用范围。",
+          "draw": "按数据、条件、共享网络和输出四栏横向构图。每项条件下方用三色勾线标记开关，主干顶部安放初始化器，底部放全局注意力模块。把两级输出各自分叉到读出行，末端附任务列。",
+          "revise": "将浅色回收虚线和初始化器内的特征下标加深，给右侧六个读出行配轻微的横向辅助线。保持分子与材料限定、各任务勾选状态以及原子级和词元级输出的不同来源。"
+        }
+      }
+    },
+    {
+      "id": "3cbbbdd720d4",
+      "title": "Beyond a Better Score: Long-Horizon Agentic ML Development and Evaluation Protocol for Physics Time Series",
+      "authors": "Yue Ma, Lucas Venetoulias, Akbota Assan, Aobo Li",
+      "rank": "Paper",
+      "sha256": "90d73b36bc72519792342214d3ba03e82e528ddedef9be6669336813f289697a",
+      "sourcePdfSha256": "58b2c9984c8677a2186fbff8000ed19f05d2356f757e270fce9dc904560d7b96",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.14024v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/3cbbbdd720d4.png",
+      "paper": "https://arxiv.org/abs/2610.14024v1",
+      "conference": "https://openreview.net/forum?id=hJEANWvAwR",
+      "pdf": "https://arxiv.org/pdf/2610.14024v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 三类调用者共享七项能力的分层架构",
+      "content": {
+        "zh-CN": {
+          "heading": "三类调用者共享七项能力的分层架构",
+          "analysis": "顶层三张不同色卡汇聚到深色控制块，侧边橙色资源框作为独立输入。中下层通过蓝色接口横线分发到七种能力，呈现调用关系与职责边界。",
+          "draw": "将人工专家、固定工作流和模型编排并列在上层，以汇合线指向调用方控制区，右侧单列资源。下接类型化接口，再沿水平总线展开带有小图标的七张能力卡。",
+          "revise": "加深接口下方三枚白底小标签的字体颜色，扩大底部卡片之间的空白。保持资源箭头朝向、输入输出与产物标签以及调用方和能力模块的职责说明。"
+        }
+      }
+    },
+    {
+      "id": "1cb536ff93dd",
+      "title": "MotherTree: Meta-learning on synthetic data improves decision tree training",
+      "authors": "Ziyuan Wang, Fredrik D. Johansson",
+      "rank": "Paper",
+      "sha256": "41369236d667d633c717ac03cf00d40537031053869539805216f23a691b5121",
+      "sourcePdfSha256": "40cc012e7c2fb64b07cb63696d5f3acab158f75557944d6c295a2f9094bd4e24",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=PqNmICxBkC",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/1cb536ff93dd.png",
+      "paper": "https://openreview.net/forum?id=PqNmICxBkC",
+      "conference": "https://openreview.net/forum?id=PqNmICxBkC",
+      "pdf": "https://openreview.net/pdf?id=PqNmICxBkC#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 从带标签样本到二叉树决策路径",
+      "content": {
+        "zh-CN": {
+          "heading": "从带标签样本到二叉树决策路径",
+          "analysis": "底部四段标签贯穿整图，蓝黄粉样本行经编码后变为按类拼接的短条，浅蓝树节点进一步拆出划分参数与叶值，末端粉色路径标示单次推断。",
+          "draw": "按训练数据、数据集编码、树解码和推断顺序从左向右绘制。将同类样本着同色，垂直堆叠编码层并在顶部拼接类别均值，再将节点参数树与实例判定树分别展示。",
+          "revise": "拉开树解码器顶部各节点及其索引，给右侧真假分叉补足留白。保留标签颜色、聚合次序、内部节点与叶值的区别以及高亮分支对应的输出向量。"
+        }
+      }
+    },
+    {
+      "id": "aad210d6b99b",
+      "title": "Beyond Patch-Level EEG Reconstruction: Contrastive Pretraining and Multiscale Convolutional Transformer for EEG Decoding",
+      "authors": "Gabriel Mahuas, Victoria Shevchenko, Ugo Tanielian, Yassir Bendou, Richard Gao",
+      "rank": "Paper",
+      "sha256": "701b68047d30f2bf621ab656b91f49deb7d5f246d1e89cc1d517da3655d14a4b",
+      "sourcePdfSha256": "57ea9a47618307bcbb4c2332ac834917e849eacfdfaacae7583c64afd053d432",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=S1JZfLsLID",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/aad210d6b99b.png",
+      "paper": "https://openreview.net/forum?id=S1JZfLsLID",
+      "conference": "https://openreview.net/forum?id=S1JZfLsLID",
+      "pdf": "https://openreview.net/pdf?id=S1JZfLsLID#page=14",
+      "pdfPage": 14,
+      "reference": "Figure 4",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 脑电多尺度分词与对比预训练",
+      "content": {
+        "zh-CN": {
+          "heading": "脑电多尺度分词与对比预训练",
+          "analysis": "左上从灰色多通道波形突出一条输入，蓝色卷积核生成米色特征叠片。左下粉色编码器和绿色分类头衔接预测，右侧虚线隔开的双编码器图解释对比预训练的独立目标。",
+          "draw": "上排从多通道波形引出不同长度的一维卷积核，接堆叠特征图、池化和时间词元。下排将相同词元接到带残差的编码器和分类头。右侧以竖虚线分区，另画查询、动量编码和队列。",
+          "revise": "放大编码器内竖排的归一化及注意力标签，加深池化旁路与分类头下方的跳连。保留卷积核尺寸范围、位置编码接入点、两个编码器各自的输入及对比损失中的正键和队列符号。"
+        }
+      }
+    }
+  ]
+}

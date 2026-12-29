@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 33,
+  "pages": 66,
+  "next": "data/agent/architecture/34.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8fbd3e3219c8",
+      "title": "ProtST: Multi-Modality Learning of Protein Sequences and Biomedical Texts",
+      "authors": "Minghao Xu, Xinyu Yuan, Santiago Miret, Jian Tang",
+      "rank": "Paper",
+      "sha256": "8531f6bffad906823ab87d03dcb929d06ca0ad0e0a31a1f8022e81f2e05724d7",
+      "sourcePdfSha256": "0254f9715d93787cd2be4a3c33d04100618f6121501376e71f271733f3c1fa70",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/8fbd3e3219c8.png",
+      "paper": "https://proceedings.mlr.press/v202/xu23t.html",
+      "conference": "https://proceedings.mlr.press/v202/xu23t.html",
+      "pdf": "https://proceedings.mlr.press/v202/xu23t/xu23t.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 双色双模态模型的四区任务对照",
+      "content": {
+        "zh-CN": {
+          "heading": "双色双模态模型的四区任务对照",
+          "analysis": "十字虚线将预训练和三类应用分开，桃色与淡蓝色贯穿输入、梯形模型和向量格。左下单路与右侧双路形成对照，便于识别各任务所使用的模态。",
+          "draw": "左上以两条颜色固定的输入通路连接灰色融合框，左下仅展示单路预测。右上和右下复用双色模块，分别以类别比较格和检索排序格呈现不同输出形式。",
+          "revise": "提高右上灰色类别框和右下排序格的文字对比度，增大左上损失下标与弧线的距离。保留四个任务分区、输入颜色对应以及两种输出的原始排列方向。"
+        }
+      }
+    },
+    {
+      "id": "cd64bbe46576",
+      "title": "Provably Learning Object-Centric Representations",
+      "authors": "Jack Brady, Roland S. Zimmermann, Yash Sharma, Bernhard Schölkopf, Julius Von Kügelgen, Wieland Brendel",
+      "rank": "Paper",
+      "sha256": "16abd71ac5833e8e12606082a3f47148f2798a91c0b4a2c45f7538c254e29e70",
+      "sourcePdfSha256": "0a6ad772335369971e63569d97f41e4e7759f263c11a849b555f3f047f94f382",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/cd64bbe46576.png",
+      "paper": "https://proceedings.mlr.press/v202/brady23a.html",
+      "conference": "https://proceedings.mlr.press/v202/brady23a.html",
+      "pdf": "https://proceedings.mlr.press/v202/brady23a/brady23a.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 彩色潜变量与多物体场景重构",
+      "content": {
+        "zh-CN": {
+          "heading": "彩色潜变量与多物体场景重构",
+          "analysis": "橙蓝绿三组潜变量跨越灰色生成器后对应到方格中的三个物体，右侧重新排列色条，底部折返箭头回到观察场景，清楚区分对象身份与槽位顺序。",
+          "draw": "左端竖排三组有色格条，经过灰色生成模块接到中部场景网格。右端用梯形编码器连接重排的潜变量，并把解码器置于下方，以折线返回原场景。",
+          "revise": "放宽推断潜变量旁的公式区，给浅橙和浅蓝文字加深色值，移开靠近生成器的性质说明。保留三组槽位的置换关系、场景形状与重构回路方向。"
+        }
+      }
+    },
+    {
+      "id": "f7057edd4dbf",
+      "title": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "authors": "Alec Radford, Jong Wook Kim, Tao Xu, Greg Brockman, Christine Mcleavey, Ilya Sutskever",
+      "rank": "Paper",
+      "sha256": "61381f66b101442c7a1f0ba41b9e81b85070a873c21a212422a9f8c756f9fcae",
+      "sourcePdfSha256": "84496ed07ac01bf3d00866a1934f81173ddbba99f7488de59bb8ae3b28f0f85e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/f7057edd4dbf.png",
+      "paper": "https://proceedings.mlr.press/v202/radford23a.html",
+      "conference": "https://proceedings.mlr.press/v202/radford23a.html",
+      "pdf": "https://proceedings.mlr.press/v202/radford23a/radford23a.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 语音多任务模型与标记序列展开",
+      "content": {
+        "zh-CN": {
+          "heading": "语音多任务模型与标记序列展开",
+          "analysis": "左上灰框按任务列出成对样例，青色编码器与珊瑚色解码器以跨注意力相连。下方将输入序列放大成分支图，橙蓝绿三色使特殊标记、文本和时间戳容易区分。",
+          "draw": "在左栏放转写、翻译和无语音等样本，右栏从频谱与输入标记分别向上搭建编码器和解码器。在底部通栏展开标记生成顺序，区分带时间戳、纯文本及无语音路径。",
+          "revise": "扩大上方标记单元宽度，让转写标记无需断词，把下方交叉分支拉开并突出无语音直达结束标记的虚线。保留样本时长、两类位置编码、跨注意力连接和所有可选分支。"
+        }
+      }
+    },
+    {
+      "id": "c4e3a873fff8",
+      "title": "Future-conditioned Unsupervised Pretraining for Decision Transformer",
+      "authors": "Zhihui Xie, Zichuan Lin, Deheng Ye, Qiang Fu, Yang Wei, Shuai Li",
+      "rank": "Paper",
+      "sha256": "402dfdc75efededc8f1f79bca44a737814e85de648684c046b0d647a80b98e68",
+      "sourcePdfSha256": "a280f0d8da10baf408a9bed9a3f5b82bd5542d62fa909721616c3363861efbff",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/c4e3a873fff8.png",
+      "paper": "https://proceedings.mlr.press/v202/xie23b.html",
+      "conference": "https://proceedings.mlr.press/v202/xie23b.html",
+      "pdf": "https://proceedings.mlr.press/v202/xie23b/xie23b.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 未来条件序列与两种推理模式",
+      "content": {
+        "zh-CN": {
+          "heading": "未来条件序列与两种推理模式",
+          "analysis": "左侧把蓝色状态、绿色未来表征和橙色动作按时间交错排列，灰色因果模型上方只列动作，右侧两组同色公式让读者追踪推理条件的变化。",
+          "draw": "将每个时刻的三类输入排为重复色块，在因果模型上沿对齐各次动作输出。把训练期未来轨迹编码式放在下方，右栏分列普通生成与可控生成。",
+          "revise": "拉开右下角三行采样式的行距，突出奖励估计量与动作块的色差。逐式保留条件变量、时间下标和训练时使用的未来轨迹区间。"
+        }
+      }
+    },
+    {
+      "id": "7c3c8a61e77d",
+      "title": "SEGA: Structural Entropy Guided Anchor View for Graph Contrastive Learning",
+      "authors": "Junran Wu, Xueyuan Chen, Bowen Shi, Shangzhe Li, Ke Xu",
+      "rank": "Paper",
+      "sha256": "6fde57bb4cf53bfa36e313eb61ccae8d1d61f8493a74ab032a5d7369ce9e5b4b",
+      "sourcePdfSha256": "76235501c48115162d2cebeb3c0c5fb02ee347a88823d0bbd725e07e6cb422f5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/7c3c8a61e77d.png",
+      "paper": "https://proceedings.mlr.press/v202/wu23a.html",
+      "conference": "https://proceedings.mlr.press/v202/wu23a.html",
+      "pdf": "https://proceedings.mlr.press/v202/wu23a/wu23a.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 编码树与增广图的双路对比",
+      "content": {
+        "zh-CN": {
+          "heading": "编码树与增广图的双路对比",
+          "analysis": "浅绿底框把上方的树构造过程连成一组，灰底下路展示原图删边与图编码。两路保留相同的节点颜色，最右侧紫色向量和竖向虚线解释比较对象。",
+          "draw": "从同一输入图引出上下两路，上路依次绘制全节点树、合并后的树、定高锚视图及编码树表示，下路展示删边增广和图网络，将两路投影向量上下对齐。",
+          "revise": "给上方目标函数和树顶留出更多纵向间隔，增大树叶颜色的辨识度。保留合并与降高顺序、两路投影之间的虚线及向量间的信息最大化标注。"
+        }
+      }
+    },
+    {
+      "id": "2a15c15d75e4",
+      "title": "Spatial-Temporal Graph Learning with Adversarial Contrastive Adaptation",
+      "authors": "Qianru Zhang, Chao Huang, Lianghao Xia, Zheng Wang, Siu Ming Yiu, Ruihua Han",
+      "rank": "Paper",
+      "sha256": "2b183cbee944593965c4ff0317d63e7926e7ac5752589718189568c14441eb68",
+      "sourcePdfSha256": "43632b26c4d050cf4e7b5e63085741e83c30e1d0a29a67c6c0348da832ca7360",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/2a15c15d75e4.png",
+      "paper": "https://proceedings.mlr.press/v202/zhang23p.html",
+      "conference": "https://proceedings.mlr.press/v202/zhang23p.html",
+      "pdf": "https://proceedings.mlr.press/v202/zhang23p/zhang23p.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 从三层区域图到跨视图对比",
+      "content": {
+        "zh-CN": {
+          "heading": "从三层区域图到跨视图对比",
+          "analysis": "蓝色点划框把区域图、嵌入、增广和对比分成四栏，首栏倾斜叠放三张区域图，末栏复用绿橙特征矩阵，使读者能从空间对应追到表示比较。",
+          "draw": "在入口用竖向投影线关联兴趣点、移动和空间三个视图。向右接查询键值矩阵与注意力模块，将变分增广拆为图传播和噪声两层，末栏分层画出比较对象。",
+          "revise": "加深浅绿色值矩阵标签，把末栏正负样本对箭头与相似性框错开。保留三视图的两两损失、可学习噪声与原有约束式及奖励连接方向。"
+        }
+      }
+    },
+    {
+      "id": "64a1f1766a02",
+      "title": "Towards Omni-generalizable Neural Methods for Vehicle Routing Problems",
+      "authors": "Jianan Zhou, Yaoxin Wu, Wen Song, Zhiguang Cao, Jie Zhang",
+      "rank": "Paper",
+      "sha256": "a360d5cf96a973145d02eb9a9eed9e0f40a7f71ba26e1a56cc349a253933f8d0",
+      "sourcePdfSha256": "1e19e3767966f440ed193ab47be938f76ee6326c1c175bff110525e816c571fb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/64a1f1766a02.png",
+      "paper": "https://proceedings.mlr.press/v202/zhou23o.html",
+      "conference": "https://proceedings.mlr.press/v202/zhou23o.html",
+      "pdf": "https://proceedings.mlr.press/v202/zhou23o/zhou23o.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 分层任务调度与内外循环优化图",
+      "content": {
+        "zh-CN": {
+          "heading": "分层任务调度与内外循环优化图",
+          "analysis": "灰底任务池以横纵双箭头表示分布和规模，绿底训练区用蓝紫竖框连接上下两层青色优化框。最右淡黄色窄栏独立展示新任务，训练与微调的界限清楚。",
+          "draw": "用点集缩图沿两个维度排出任务池，中央左半放自下向上的分层调度器，右半上下放内循环和外循环。将初始化与跨循环连接画成虚线，最右窄栏单独排出新任务的微调序列。",
+          "revise": "提高任务池中灰色散点与白背景的对比，避免调度器内的两级采样缩图看似空白。保持规模与分布轴向、初始化虚线和外循环加权汇合点，给右侧纵排微调标记留白。"
+        }
+      }
+    },
+    {
+      "id": "821765287b83",
+      "title": "CogDPM: Diffusion Probabilistic Models via Cognitive Predictive Coding",
+      "authors": "Kaiyuan Chen, Xingzhuo Guo, Yu Zhang, Jianmin Wang, Mingsheng Long",
+      "rank": "Paper",
+      "sha256": "cc94c2c1dc208259cf943f8bb6fa19d862aeddc8015b7b7119813c6a6aa26534",
+      "sourcePdfSha256": "46eedee98e9a907cf4debb3ffb50d6b4676d76f093ac8c96a06627803b4dec2c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/821765287b83.png",
+      "paper": "https://proceedings.mlr.press/v235/chen24o.html",
+      "conference": "https://proceedings.mlr.press/v235/chen24o.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 预测编码与反向去噪的逐层映射",
+      "content": {
+        "zh-CN": {
+          "heading": "预测编码与反向去噪的逐层映射",
+          "analysis": "黄色层级和蓝色时间步采用相同的双框结构，弧线方向一致，右侧从中间一步引出放大框，用红色突出加权后的引导信号。",
+          "draw": "将分层误差估计与逐步去噪并排展开，按行对齐两套状态框，放大中间时间步，在框内画出观测和状态分支的求差与更新路径。",
+          "revise": "加深右栏浅蓝箭头，错开顶部跨支路线和标签，继续区分误差层索引与去噪时间索引，保留逆精度图和加权后更新的顺序。"
+        }
+      }
+    }
+  ]
+}

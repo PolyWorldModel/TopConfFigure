@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 34,
+  "pages": 57,
+  "next": "data/agent/comparison/35.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "c711aa7c9cc3",
+      "title": "Democratizing LLMs for Low-Resource Languages by Leveraging their English Dominant Abilities with Linguistically-Diverse Prompts",
+      "authors": "Xuan-Phi Nguyen, Mahani Aljunied, Shafiq Joty, Lidong Bing",
+      "rank": "Paper",
+      "sha256": "0af1d9f57e27cbdf4f968f28404bdde000c67f3f739d57976736fb3e141edf7c",
+      "sourcePdfSha256": "825af1a87a177e0b80166188beeade0cdd050bbbbb717a5c5b1a13fb28ba288e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/c711aa7c9cc3.png",
+      "paper": "https://aclanthology.org/2024.acl-long.192/",
+      "conference": "https://aclanthology.org/2024.acl-long.192/",
+      "pdf": "https://aclanthology.org/2024.acl-long.192.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 三组多语提示与翻译判定",
+      "content": {
+        "zh-CN": {
+          "heading": "三组多语提示与翻译判定",
+          "analysis": "三张等高白卡用浅蓝底分出示例、荧光黄绿标出本轮输入，右卡弧箭头揭示示例生成方向，底部对勾与红叉分别判定语种和翻译。",
+          "draw": "按翻译方向排列三张窄卡，让提示示例逐行成对出现，在相同高度放置待译文本与输出，用两项独立标记展示语言及译文判定。",
+          "revise": "降低黄绿色荧光底的亮度，增加右卡弧箭头与译文的距离，并选用能完整显示变音符号的字体，保持原文、语种方向和每项判定。"
+        }
+      }
+    },
+    {
+      "id": "d3c7f436948d",
+      "title": "LLMEmbed: Rethinking Lightweight LLM's Genuine Function in Text Classification",
+      "authors": "Chun Liu, Hongguang Zhang, Kainan Zhao, Xinghai Ju, Lin Yang",
+      "rank": "Paper",
+      "sha256": "7a11fab07aa4e23188f1782cbf840946fc21f8b784a33b886ef899c0bd689eab",
+      "sourcePdfSha256": "59bc41ad50532365d26d7977ab6990cf761eaaa2e44b4be0631be2bd8af2c596",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/d3c7f436948d.png",
+      "paper": "https://aclanthology.org/2024.acl-long.433/",
+      "conference": "https://aclanthology.org/2024.acl-long.433/",
+      "pdf": "https://aclanthology.org/2024.acl-long.433.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 以语言模型为轴的问答与嵌入对照",
+      "content": {
+        "zh-CN": {
+          "heading": "以语言模型为轴的问答与嵌入对照",
+          "analysis": "中央蓝色模型图标横跨灰色分隔线，左侧橙蓝箭头串起三轮问答，右侧红绿数据流指向模型。右下角的立方体和黑箭头把嵌入的下游用途单独呈现。",
+          "draw": "在中线放置两种方案共用的模型符号。左半按轮次纵排虚线文本框，以两色反向细箭头配对请求和应答。右半从训练与测试两路向内汇合，再向下画嵌入及应用。",
+          "revise": "给左侧长段落分配更宽的版面，将轮次数字移到每对箭头中段，避免斜排小字难辨。保留三轮文本原文、问答方向以及右侧训练和测试数据的颜色对应。"
+        }
+      }
+    },
+    {
+      "id": "a84ce234e2f3",
+      "title": "Learning Relational Decomposition of Queries for Question Answering from Tables",
+      "authors": "Raphaël Mouravieff, Benjamin Piwowarski, Sylvain Lamprier",
+      "rank": "Paper",
+      "sha256": "2eba543f8eaa3346f95f25cb300a0b3a6260dc5116fe25979d0b0b44a22c0c11",
+      "sourcePdfSha256": "0c83ef14bac1a99cf7a0427b98c3dd8c3eea26b20d419f56b2892baacfc630c1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/a84ce234e2f3.png",
+      "paper": "https://aclanthology.org/2024.acl-long.564/",
+      "conference": "https://aclanthology.org/2024.acl-long.564/",
+      "pdf": "https://aclanthology.org/2024.acl-long.564.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 表格问答错误分解与部分执行",
+      "content": {
+        "zh-CN": {
+          "heading": "表格问答错误分解与部分执行",
+          "analysis": "上排左端给出原始表格，三块灰底方案用红叉与解释框对齐错误，下排横向展开编码、逻辑形式和节点图，蓝粉节点对应不同执行状态。",
+          "draw": "将问题和数据表置于左上角，用等宽卡片对照三种方法的答案与错因，底部贯通一条推理链，在逻辑式旁并列同一表达的运算图。",
+          "revise": "增大底部逻辑式内的数字与括号，把运算图图例移离节点边缘，保留表格的汇总行、三类错误结果以及已执行和未执行部分的对应。"
+        }
+      }
+    },
+    {
+      "id": "145b4edde491",
+      "title": "JumpCoder: Go Beyond Autoregressive Coder via Online Modification",
+      "authors": "Mouxiang Chen, Hao Tian, Zhongxin Liu, Xiaoxue Ren, Jianling Sun",
+      "rank": "Paper",
+      "sha256": "fd5e4385ff527f18e9366333fb01a60309cb97eeb51d49a3ebc3803d35705c65",
+      "sourcePdfSha256": "75b06be1ad0c3adebaa13abd1f3433960245d5e80ac8a1257a8bd6b694be18bb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/145b4edde491.png",
+      "paper": "https://aclanthology.org/2024.acl-long.619/",
+      "conference": "https://aclanthology.org/2024.acl-long.619/",
+      "pdf": "https://aclanthology.org/2024.acl-long.619.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 回跳改码与顺序续写的分岔示例",
+      "content": {
+        "zh-CN": {
+          "heading": "回跳改码与顺序续写的分岔示例",
+          "analysis": "左上虚线框固定同一段起始代码，浅蓝箭头分别向右和向下引导阅读。黄色高亮指明新增语句，右栏编号折线配合绿勾，让回到前文声明变量的步骤可追踪。",
+          "draw": "从同一段未完成代码引出向右和向下的两条路径。下方只排续写片段，右方重现完整代码，在行首对齐缩进，用底色标出插入语句并在右缘编号标示跳转。",
+          "revise": "把右侧三枚序号分别贴近对应折线，避开虚线框下沿与高亮语句交界处。保持代码字符与缩进、变量初始化的插入位置、三步先后及两条路径的勾叉对应。"
+        }
+      }
+    },
+    {
+      "id": "265a2404c008",
+      "title": "WARDEN: Multi-Directional Backdoor Watermarks for Embedding-as-a-Service Copyright Protection",
+      "authors": "Anudeex Shetty, Yue Teng, Ke He, Qiongkai Xu",
+      "rank": "Paper",
+      "sha256": "1f6b9d87ea3d73b4162d1eeb4416001c4a9748aad7496e64a8be2feae2a05a0a",
+      "sourcePdfSha256": "7727457eba3a936dc9345e9204da6cf0ad80fc89da0e6818306bd373fbec6720",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/265a2404c008.png",
+      "paper": "https://aclanthology.org/2024.acl-long.725/",
+      "conference": "https://aclanthology.org/2024.acl-long.725/",
+      "pdf": "https://aclanthology.org/2024.acl-long.725.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 四列嵌入标记与版权验证结果",
+      "content": {
+        "zh-CN": {
+          "heading": "四列嵌入标记与版权验证结果",
+          "analysis": "灰虚线将四种情境和三类参与角色分成行列，红蓝紫小格在向量和网络节点中重复出现，底部统一排列的判定图标便于横向核对每种情境的验证结果。",
+          "draw": "用四列表示比较情境，三行分别放服务侧、模型侧和验证侧信息。重复使用等宽色块与同构网络图，在底行对齐判定文字和图标，跨列关系走预留的水平通道。",
+          "revise": "把中间两列交界处的长说明移到色块下方，拉开虚线分隔与实线箭头。保留各列引文、色块位置与判定结果，给红绿图标附加形状差异以便灰度阅读。"
+        }
+      }
+    },
+    {
+      "id": "939d39c53d1f",
+      "title": "Skin-in-the-Game: Decision Making via Multi-Stakeholder Alignment in LLMs",
+      "authors": "Bilgehan Sel, Priya Shanmugasundaram, Mohammad Kachuee, Kun Zhou, Ruoxi Jia, Ming Jin",
+      "rank": "Paper",
+      "sha256": "b3306cec4f6f51354e3a334dd4f8a0cc2e5ee3894bd78ed6b47a34f5d8b9775b",
+      "sourcePdfSha256": "74eea7ea2521111f4b14a766189c90f0b7be0eb40f2a118706fc5a3e1dc2e674",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/939d39c53d1f.png",
+      "paper": "https://aclanthology.org/2024.acl-long.751/",
+      "conference": "https://aclanthology.org/2024.acl-long.751/",
+      "pdf": "https://aclanthology.org/2024.acl-long.751.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 从单次决策到多视角推理回环",
+      "content": {
+        "zh-CN": {
+          "heading": "从单次决策到多视角推理回环",
+          "analysis": "粉底两行直线流程对照蓝底单视角回环，下方浅绿宽框让三条探索路径并行后汇合，统一的黑线头像与灯泡便于比较推理结构。",
+          "draw": "在上排并列短链条与单视角循环，下排把同一模型输出分成三条等距支路，每条画独立的往返箭头，再将结果汇入聚合节点和决策端。",
+          "revise": "给浅绿框内的三组回环增加垂直净距，让底部说明与外圈连线分开，保留各策略原有标题、问题入口、推理方向和聚合位置。"
+        }
+      }
+    },
+    {
+      "id": "162b696468f7",
+      "title": "What is the Best Way for ChatGPT to Translate Poetry?",
+      "authors": "Shanshan Wang, Derek Wong, Jingming Yao, Lidia Chao",
+      "rank": "Paper",
+      "sha256": "0614532b9f18973a07392c5e78c0985aaf3123de2ef9a9952318942aec5d97a7",
+      "sourcePdfSha256": "667918e7dd06ecad89fc3230dd746b0353cd4c1fa6c286a4bf426b1013d2e45a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/162b696468f7.png",
+      "paper": "https://aclanthology.org/2024.acl-long.756/",
+      "conference": "https://aclanthology.org/2024.acl-long.756/",
+      "pdf": "https://aclanthology.org/2024.acl-long.756.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 直译与解释辅助诗歌翻译",
+      "content": {
+        "zh-CN": {
+          "heading": "直译与解释辅助诗歌翻译",
+          "analysis": "红色竖点线分开两种译法，左侧一支绿色箭头直达译诗，右侧蓝色横箭头先连到解释，再由绿色双支汇合，橙色弧线点明各自作用。",
+          "draw": "先将源诗和译诗用蓝绿圆角框上下对齐，右栏复制这一布局并为源诗增加并排的解释节点，合并两条输入后向下指向同高的译诗。",
+          "revise": "去掉蓝绿节点下方影响文字辨识的镜面倒影，给橙色说明框增加留白，保留解释生成方向、两路输入的汇合关系及左右方法名称。"
+        }
+      }
+    },
+    {
+      "id": "9151069db36c",
+      "title": "MolTC: Towards Molecular Relational Modeling In Language Models",
+      "authors": "Junfeng Fang, Shuai Zhang, Chang Wu, Zhengyi Yang, Zhiyuan Liu, Sihang Li, Kun Wang, Wenjie Du, Xiang Wang",
+      "rank": "Findings",
+      "sha256": "7b45976fdf1a5b4cd42281f38f756d9f529f010a00f23e4f243ce86941369980",
+      "sourcePdfSha256": "eadc77426ff40a57a7879af8817baccec41b1720fdae17fc8f695966f4c07710",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/9151069db36c.png",
+      "paper": "https://aclanthology.org/2024.findings-acl.116/",
+      "conference": "https://aclanthology.org/2024.findings-acl.116/",
+      "pdf": "https://aclanthology.org/2024.findings-acl.116.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 分子对建模的三栏对照与两级推理",
+      "content": {
+        "zh-CN": {
+          "heading": "分子对建模的三栏对照与两级推理",
+          "analysis": "左栏呈现文本问答，中栏以金蓝双色并排标注两种数据规模。右栏重复绿色分词和橙色投影通路，底部横向串联两项属性和相互作用，右缘向上展开数值推理。",
+          "draw": "按原方法、任务差异、联合框架划分三栏，给最后一栏留一半宽度。将两组文本和分子图交替排列后接入共享模型，横向展示属性关系，竖向绘出由粗到细的区间。",
+          "revise": "加宽最右数值栏，让区间上下界各自成行，给折线尖角留出空隙。保留数据集规模、两处分子结构、原始答案的符号与精度以及右侧区间收窄顺序。"
+        }
+      }
+    }
+  ]
+}

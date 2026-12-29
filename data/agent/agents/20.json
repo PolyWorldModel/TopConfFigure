@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 20,
+  "pages": 27,
+  "next": "data/agent/agents/21.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "bc4d0af2e15f",
+      "title": "MemQ: Integrating Q-Learning into Self-Evolving Memory Agents over Provenance DAGs",
+      "authors": "Junwei Liao, Haoting Shi, Ruiwen Zhou, Jiaqian Wang, Shengtao Zhang, Wei Zhang, Ying Wen, Zhiyu Li, Feiyu Xiong, Bo Tang, Weinan Zhang, Muning Wen",
+      "rank": "Paper",
+      "sha256": "e7b59e8bba0cb0dcedfa60c96f6ed8aa5c0b119f79b4b36bb236080ca3af3b60",
+      "sourcePdfSha256": "44b9e5681d5879e09aa03a2f58948fc0a295ce3b72ac6bb47c7a935b02770d80",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=J5LbOg4v7d",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/bc4d0af2e15f.png",
+      "paper": "https://openreview.net/forum?id=J5LbOg4v7d",
+      "conference": "https://openreview.net/forum?id=J5LbOg4v7d",
+      "pdf": "https://openreview.net/pdf?id=J5LbOg4v7d#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 记忆来源图中的检索与反向反馈",
+      "content": {
+        "zh-CN": {
+          "heading": "记忆来源图中的检索与反向反馈",
+          "analysis": "脑形轮廓里灰色圆点衬出蓝色活动记忆链，节点条带显示各自价值。蓝箭头从链端指向检索区，橙箭头从新记忆向祖先回传，外圈编号串起整轮交互。",
+          "draw": "在左侧有向图中用方卡高亮本轮使用的节点，沿上沿布置检索列表、冻结智能体与交互环境。将新记忆置于下方，分别引入价值继承线和奖励误差线。",
+          "revise": "错开两条经过脑形边缘的橙色弧线，给下方编号和说明预留行距。保留各节点的原始价值、检索出的两个来源以及误差沿来源链反向传播的方向。"
+        }
+      }
+    },
+    {
+      "id": "e5346429b09e",
+      "title": "Evolving Idea Graphs with Learnable Edits-and-Commits for Multi-Agent Scientific Ideation",
+      "authors": "Jiangwen Dong, Bo Li, Wanyu Lin",
+      "rank": "Paper",
+      "sha256": "4d4f05ccb22bbae49deaa50bb27dc7b31796d2ae8a5aaffed80f64b981bf47d2",
+      "sourcePdfSha256": "a4008aa979af129c22ca9693ae25de868282588bcaefc3b50f0a1ed98bcecbd6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=46DrrdpCC5",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/e5346429b09e.png",
+      "paper": "https://openreview.net/forum?id=46DrrdpCC5",
+      "conference": "https://openreview.net/forum?id=46DrrdpCC5",
+      "pdf": "https://openreview.net/pdf?id=46DrrdpCC5#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 科研构思图的编辑与提交双头决策",
+      "content": {
+        "zh-CN": {
+          "heading": "科研构思图的编辑与提交双头决策",
+          "analysis": "左栏任务和文献下方按色列出三类角色，中部紫色双头评估器与蓝色构思图上下对照。右侧绿框由四个节点过渡到提案条目，突出提交后的组织方式。",
+          "draw": "左侧并排放置任务与背景文献，下接按职责区分的智能体。中央将图编码器分接编辑头和提交头，另配带实虚边的构思图，右栏抽出提案节点与对应目录。",
+          "revise": "把构思图中的主张和关系标注移到节点右侧空白处，避免引线与矛盾边混淆。保留支持与矛盾两种线型、编辑和提交的分工及提案编号顺序。"
+        }
+      }
+    },
+    {
+      "id": "57c8765e1354",
+      "title": "Progressive Agent Skill Generation via Reinforcement Learning",
+      "authors": "Junhao Shen, Chengzhi Piao, Zhanqiu Zhang, Yiwen Guo, Hong Cheng",
+      "rank": "Paper",
+      "sha256": "4f131d6db0b7f9ad6cc8e5bda8b9985edec232597cdca90e4c4435ab1e77c041",
+      "sourcePdfSha256": "c9482a470dfcfc09cbcdd68afb0428c3b70af4acc2afe3140b9089d256bdd3da",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=V1zG5WErz2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/57c8765e1354.png",
+      "paper": "https://openreview.net/forum?id=V1zG5WErz2",
+      "conference": "https://openreview.net/forum?id=V1zG5WErz2",
+      "pdf": "https://openreview.net/pdf?id=V1zG5WErz2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 技能渐进编辑与回滚奖励训练环",
+      "content": {
+        "zh-CN": {
+          "heading": "技能渐进编辑与回滚奖励训练环",
+          "analysis": "左侧以浅黄技能卡和粉色动作框交替上升下降，表现证据逐步进入的过程。右侧多条编辑分支共享蓝色执行器，绿色奖励分组沿底边回接生成器。",
+          "draw": "把推理画成由证据支撑的技能序列，在相邻状态上方插入编辑动作。训练区保留一条未改动的控制路线，平行展开多个编辑候选并接到同一执行器比较。",
+          "revise": "增大控制结果和编辑结果之间的垂直间距，将底边更新线的标签移至线外。保留每个候选的索引、基准结果的流向以及奖励回传的目标。"
+        }
+      }
+    },
+    {
+      "id": "5f8511130c44",
+      "title": "Learning to Design SR Solvers: Harness Optimization for Symbolic Regression",
+      "authors": "Qian Li, Yuxiao Hu, Qihao Duan, Jinyue Yan, Yuntian Chen",
+      "rank": "Paper",
+      "sha256": "b005a211d5145c530ad6988ad19975c33ed1e6ddb3efa3da13fc498ac9fcbe35",
+      "sourcePdfSha256": "c49c931993762395896863b9a4db1e7c72e31e1917fa72d031096f001bd65448",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.16966v3",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/5f8511130c44.png",
+      "paper": "https://arxiv.org/abs/2610.16966v3",
+      "conference": "https://openreview.net/forum?id=GNaSBCauko",
+      "pdf": "https://arxiv.org/pdf/2610.16966v3#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 符号回归智能体的搜索、修订与复用",
+      "content": {
+        "zh-CN": {
+          "heading": "符号回归智能体的搜索、修订与复用",
+          "analysis": "上行以紫、青、橙三块编号面板呈现提示初始化、联合搜索与反馈修订，锁形标记在右上和左下重复出现，把优化结果与新任务中的固定智能体联系起来。",
+          "draw": "上层按角色提示库、工作流采样、诊断修订排列三个阶段，在末段画回候选池的评价环；下层从新数据表与散点起步，放大所选智能体的示例工作流并接出最终方程。",
+          "revise": "为下方示例声明和算法二选一标记增加留白，放大诊断区三项标签，保留角色颜色、候选回流方向与锁形标记，明确下方示例并非实际最终工作流。"
+        }
+      }
+    },
+    {
+      "id": "66640b57c4cd",
+      "title": "Beyond Equation Search: Conjecture-Guided Discovery with SCOPE and ClosureBench",
+      "authors": "Yuxiao Hu, Qian Li, Ding Wang, Siheng Chen, Linfeng Zhang, Jinyue Yan, Yuntian Chen",
+      "rank": "Paper",
+      "sha256": "4198d995945c1b3572ae47a9f06a52708ef82890fa26a603603eaf75634ff4cd",
+      "sourcePdfSha256": "36a25fabf3b90edc6d72fe3cb9d585cb79c37c44a20e3da0310c46a86c5317cf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.18938v3",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/66640b57c4cd.png",
+      "paper": "https://arxiv.org/abs/2610.18938v3",
+      "conference": "https://openreview.net/forum?id=ngchKkBUlc",
+      "pdf": "https://arxiv.org/pdf/2610.18938v3#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 三路科研探索与圆桌讨论",
+      "content": {
+        "zh-CN": {
+          "heading": "三路科研探索与圆桌讨论",
+          "analysis": "蓝橙绿三个平行面板围绕各自的研究状态画出五步循环，顶部共享初始资料，下方紫色圆桌接收各路结果并回传问题，颜色和箭头将独立探索与协作分清。",
+          "draw": "将共同观察与文献放在顶栏，向三组独立研究者分发输入，按猜想、建模、设计、实验和修订围成环，再以双向连接汇入圆桌并在右端输出报告。",
+          "revise": "提高三组之间共享观测小字的对比度，给圆桌上沿的往返箭头分别留位，完整保留每两轮讨论的频率、环中步骤次序以及共识或预算触发的报告出口。"
+        }
+      }
+    },
+    {
+      "id": "7f9e74cb292d",
+      "title": "Decentralized Master-Mind: Joint Action Refinement through Iterative Intent Denoising in Multi-Agent Pathfinding",
+      "authors": "Valeriy Vyaltsev, Anton Andreychuk, Taisia Zlotnikova, Konstantin Yakovlev, Aleksandr Panov, Alexey Skrynnik",
+      "rank": "Paper",
+      "sha256": "073806d6ebb6a69b3ef27979548c6e1511ce75494e04a94d7793830a0960bb31",
+      "sourcePdfSha256": "3399dc31b3c08f8971d44451d439ac401c887718b3ff65acb6ae0607f504ec88",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.32019v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/7f9e74cb292d.png",
+      "paper": "https://arxiv.org/abs/2609.32019v1",
+      "conference": "https://openreview.net/forum?id=EaRCZifIvT",
+      "pdf": "https://arxiv.org/pdf/2609.32019v1#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 双智能体意图交换与动作投票",
+      "content": {
+        "zh-CN": {
+          "heading": "双智能体意图交换与动作投票",
+          "analysis": "左上青色轨道上的红蓝球对应右边两条同色通路，交叉虚线描述信息交换，左下放大单轮解码与投票，使多轮通信和最终动作的联系可见。",
+          "draw": "先用两枚彩球标识共享通道中的冲突，将各自观察接入并排编码器，绘制初始意图、通信循环和取最大值三层，在左下展开旧意图与新投票的加权合成。",
+          "revise": "错开两条交叉虚线的拐点，增大上下标与动作小格的间隔，保持通信轮数、互补权重及动作顺序，红方等待与蓝方左移的示例输出不可互换。"
+        }
+      }
+    },
+    {
+      "id": "b7dfbbe0dfc3",
+      "title": "ActiveSaddler: Automated Curriculum Learning for Agent Harness Optimization",
+      "authors": "Sungho Park, Wonjoong Kim, Jue Zhang, Wook-Shin Han, Pengfei Gao, Chanyoung Park, Yongqiang Yao, Rao Fu, Elsie Nallipogu, Qingwei Lin, Victor Rühle",
+      "rank": "Paper",
+      "sha256": "172f8d4d89f3d2a4c93d027a60c0320367e562ebeb73216d4cd333070af52f63",
+      "sourcePdfSha256": "84990dd9269675d12214f4eb4b0ab3e4fa9bbab189e28aa46aa8240af4ea27c2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.00906v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/b7dfbbe0dfc3.png",
+      "paper": "https://arxiv.org/abs/2610.00906v1",
+      "conference": "https://openreview.net/forum?id=xmpyzuagpu",
+      "pdf": "https://arxiv.org/pdf/2610.00906v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 探索新场景与重访旧任务的课程回路",
+      "content": {
+        "zh-CN": {
+          "heading": "探索新场景与重访旧任务的课程回路",
+          "analysis": "顶部图例以黑红圆柱区分未见场景池和候选臂集合，浅蓝虚框中两条采样路径汇入同一批次。底部从右向左回传执行结果，新增候选用绿色加号标出。",
+          "draw": "从左上控制器画出探索和重访两路，将抽样结果与按概率选中的候选并入场景批次。右侧下接执行记录，沿底边逆向排列优化器、失败归纳和候选更新。",
+          "revise": "增大各步骤黑色编号与公式的空隙，给左侧更新框中的上下标留足高度。保留三种候选概率、抽中项的勾选标志及失败记录产生新候选的路径。"
+        }
+      }
+    },
+    {
+      "id": "a720a92618c5",
+      "title": "Waggle: Learning One Anonymous Local Law for Self-Organizing LLM Swarms",
+      "authors": "Mingxi Zou, Wei Zhu, Zhuo Wang, Langzhang Liang, Zhiwen Tang, Yinghui Xu, Zenglin Xu",
+      "rank": "Paper",
+      "sha256": "5fcc14650cf7e9bd02171d2efe5585d7f6b06560a6eede92f452c97b96667860",
+      "sourcePdfSha256": "7030310cca048ea651ad2b15980fe3b0037304a335f07bd3d0916da8b57cec43",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.34136v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/a720a92618c5.png",
+      "paper": "https://arxiv.org/abs/2609.34136v1",
+      "conference": "https://openreview.net/forum?id=nj3z5EKYpn",
+      "pdf": "https://arxiv.org/pdf/2609.34136v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 共享局部策略与群体重组拓扑",
+      "content": {
+        "zh-CN": {
+          "heading": "共享局部策略与群体重组拓扑",
+          "analysis": "左侧五个智能体各持局部色块序列，中间重复相同策略和运行规则，右边绿、橙、红虚线圈标记招募、承诺和重启。底栏单列三种联合优化目标。",
+          "draw": "在左端逐行配对智能体与局部观测，向中部共同策略传递。把验证、期限和本地执行排成竖列，右侧在灰色通信图上叠加三组有色子图，底部横排训练项。",
+          "revise": "调高右侧灰色消息边的可见度，移开冲突标签旁的红虚线。保持节点间传播方向、承诺过期顺序和下方蒸馏、一致性、局部预测三项目标的区别。"
+        }
+      }
+    }
+  ]
+}

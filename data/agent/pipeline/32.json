@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 32,
+  "pages": 56,
+  "next": "data/agent/pipeline/33.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "6c0ed4c7fa7f",
+      "title": "AutoSchemaKG: Autonomous Knowledge Graph Construction through Dynamic Schema Induction from Web-Scale Corpora",
+      "authors": "Jiaxin Bai, Wei Fan, Qi Hu, Qing Zong, Chunyang Li, Hong Ting Tsang, Hongyu Luo, Yauwai Yim, Haoyu Huang, Xiao Zhou, Feng Qin, Tianshi Zheng, Xi Peng, Xin Yao, Huiwen Yang, Leijie Wu, JI Yi, Gong Zhang, Renhai Chen, Yangqiu Song",
+      "rank": "Paper",
+      "sha256": "742b3285588ac6e52fb8bf302db6ce1187dfffb308d387b615af18d301235e28",
+      "sourcePdfSha256": "a244a0ed38fd4dbe29f7e7ec6a8951a1310df2d1b9bf93cda10614581ca11597",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2026,
+      "image": "gallery/2026/ACL/6c0ed4c7fa7f.png",
+      "paper": "https://aclanthology.org/2026.acl-long.942/",
+      "conference": "https://aclanthology.org/2026.acl-long.942/",
+      "pdf": "https://aclanthology.org/2026.acl-long.942.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 四栏知识图谱构建与跨栏连接",
+      "content": {
+        "zh-CN": {
+          "heading": "四栏知识图谱构建与跨栏连接",
+          "analysis": "淡紫、杏色、浅黄和浅蓝四栏依次组织文档、三元组、概念归纳和图谱。底部横跨第三栏的蓝箭头揭示三元组也直接参与建图，补足顶部顺序阅读遗漏的信息。",
+          "draw": "把每个阶段排成独立竖栏，上方写阶段名称和关键操作，下方用文档批次、彩色三元组和节点网络呈现中间产物。在概念归纳栏用两个例子展开一对多映射，复用图例颜色。",
+          "revise": "为三元组直达建图阶段的粗箭头留出底部通道，使终点与实体图例分开。保留两类概念化示例、三种三元组结构，以及成图中的实线和虚线连接差别。"
+        }
+      }
+    },
+    {
+      "id": "afac8d5e4874",
+      "title": "Assessing Y-Axis Influence: Bias in Multimodal Language Models on Chart-to-Table Translation",
+      "authors": "Seok Hwan Song, Azher Ahmed Efat, Wallapak Tavanapong",
+      "rank": "Findings",
+      "sha256": "78726758b103eb41b5e7e7cfb8106c6351512b6da208bf1aa883e6439ca2627e",
+      "sourcePdfSha256": "15dfb6d0c4709900c596515190fbe697de459ccc2268d2d16168b9dd656b46cf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2026,
+      "image": "gallery/2026/ACL/afac8d5e4874.png",
+      "paper": "https://aclanthology.org/2026.findings-acl.1765/",
+      "conference": "https://aclanthology.org/2026.findings-acl.1765/",
+      "pdf": "https://aclanthology.org/2026.findings-acl.1765.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 从数值缩放到图表还原评测",
+      "content": {
+        "zh-CN": {
+          "heading": "从数值缩放到图表还原评测",
+          "analysis": "蓝色四步卡片按表格、缩放表、单线图、多线图横向推进，黄色评测栏单独列出模型和指标。跨表箭头标出百倍变化，方便读者追踪同一组年份与数值的转换。",
+          "draw": "从左侧并排的两张年份表开始，在行间对齐处标出缩放倍数，随后放置生成图表示例与改变纵轴条件的示例。用虚线框区分实验分组，向右引出黄色图表转表格模块和指标清单。",
+          "revise": "给右端评测栏补足右侧留白和边框，放大两张折线图的纵轴刻度及指标上下标。维持原表数值、缩放关系、各步实体设置和第四步主刻度示例不变。"
+        }
+      }
+    },
+    {
+      "id": "fea40cde3679",
+      "title": "Beyond Length Scaling: Synergizing Breadth and Depth for Generative Reward Models",
+      "authors": "Qiyuan Zhang, Yufei Wang, Tianhe Wu, Can Xu, Qingfeng Sun, Kai Zheng, Xue Liu, Chen Ma",
+      "rank": "Findings",
+      "sha256": "375be3e7f9b494da2e0685935777fb6a9e50798200a54dc0cf9d2eb5484d6922",
+      "sourcePdfSha256": "ee5861abe4e1fb0e194c3a935873e23aa8273504dff0768b0ac8054b7604ed99",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2026,
+      "image": "gallery/2026/ACL/fea40cde3679.png",
+      "paper": "https://aclanthology.org/2026.findings-acl.709/",
+      "conference": "https://aclanthology.org/2026.findings-acl.709/",
+      "pdf": "https://aclanthology.org/2026.findings-acl.709.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 奖励模型的广度与深度推理分流",
+      "content": {
+        "zh-CN": {
+          "heading": "奖励模型的广度与深度推理分流",
+          "analysis": "灰色叠纸呈现评审文字到结构化单元的转换，中段橙蓝两层按偏好与正确性拆开，右侧彩色训练节点把两条路线重新接回共同流程。",
+          "draw": "将画面横分为规范化、机制合成和训练推理三栏。先用叠卡展示抽取过程，再用橙蓝两路分别呈现并列判断与推理引导判断，以同色箭头接入训练阶段。",
+          "revise": "缩窄左栏叠页的阴影并放大中栏判断样例文字，给右上分支标签留出独立空间。保持原则、判断、裁决的层级以及监督微调到强化学习的先后关系。"
+        }
+      }
+    },
+    {
+      "id": "2162cd051809",
+      "title": "Search-Map-Search: A Frame Selection Paradigm for Action Recognition",
+      "authors": "Mingjun Zhao, Yakun Yu, Xiaoli Wang, Lei Yang, Di Niu",
+      "rank": "Paper",
+      "sha256": "dbee9cb49c43f9eca59405d689bd71f3a9511ce8543a799e9be3dbbdb982f7aa",
+      "sourcePdfSha256": "36af000e735026f5f0ad50363e91726e9b2e0b76533fb3a01ffcaba745f49ada",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2304.10316v1",
+      "venue": "CVPR",
+      "year": 2023,
+      "image": "gallery/2023/CVPR/2162cd051809.png",
+      "paper": "https://arxiv.org/abs/2304.10316v1",
+      "conference": "https://openaccess.thecvf.com/content/CVPR2023/html/Zhao_Search-Map-Search_A_Frame_Selection_Paradigm_for_Action_Recognition_CVPR_2023_paper.html",
+      "pdf": "https://arxiv.org/pdf/2304.10316v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 红绿虚线交叠的三阶段选帧流程",
+      "content": {
+        "zh-CN": {
+          "heading": "红绿虚线交叠的三阶段选帧流程",
+          "analysis": "三行浅蓝输入与浅黄输出上下对齐，紫色箭头标记两次搜索，中行的两股信息相向流动。红绿虚线在映射学习处交叠，清楚标出训练与推理共用的部分。",
+          "draw": "分三层绘制视频帧选择。首层将带标签的帧和识别模型送入分层搜索，第二层从两侧提取输入与最佳组合的特征，用目标箭头指向绿色映射函数，再用向下的虚线把预测送入末层搜索。",
+          "revise": "把中间两条虚线边界与阶段标题错开，适当放大目标特征和预测特征的上标。保留右侧最佳帧组合向中层的传递、红色目标箭头的朝向及推理阶段的搜索输入。"
+        }
+      }
+    },
+    {
+      "id": "f275aa97158f",
+      "title": "Distilled Datamodel with Reverse Gradient Matching",
+      "authors": "Jingwen Ye, Ruonan Yu, Songhua Liu, Xinchao Wang",
+      "rank": "Paper",
+      "sha256": "00df1aa1603415d02818622d4b42d01d24eb032bf0a6b7339e61a3f4026a2db7",
+      "sourcePdfSha256": "d47c6947f5ba7ab8aebee108321b870689892a992f0e6be6157638d8b1ee51fa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.14006v1",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/f275aa97158f.png",
+      "paper": "https://arxiv.org/abs/2404.14006v1",
+      "conference": "https://openaccess.thecvf.com/content/CVPR2024/html/Ye_Distilled_Datamodel_with_Reverse_Gradient_Matching_CVPR_2024_paper.html",
+      "pdf": "https://arxiv.org/pdf/2404.14006v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 从离线蒸馏到在线留一评估",
+      "content": {
+        "zh-CN": {
+          "heading": "从离线蒸馏到在线留一评估",
+          "analysis": "中部虚线把离线训练与在线评估分成左右两区。左侧蓝色虚线回指合成集条目，右侧灰条上逐格移动的红色斜线与下方网络一一对应，便于读出每次留出的对象。",
+          "draw": "左上用灰底承载常规训练路径，左下并排画出数据簇和蒸馏后的合成集，以蓝色虚线从反向梯度匹配处指回对应条目。右侧从同一组合成集向下展开扰动、留一重训和归因矩阵计算。",
+          "revise": "让左区的合成集边框与匹配反馈线使用不同深浅，挪开靠近数据簇的两支上行箭头。保留各簇编号、存储方向、右侧每个扰动位置及评估目标接入计算的关系。"
+        }
+      }
+    },
+    {
+      "id": "3fa9c771794a",
+      "title": "EIDT-V: Exploiting Intersections in Diffusion Trajectories for Model-Agnostic, Zero-Shot, Training-Free Text-to-Video Generation",
+      "authors": "Diljeet Jagpal, Xi Chen, Vinay P. Namboodiri",
+      "rank": "Paper",
+      "sha256": "fb8eabf2fc3e968c9cfe5f6f50d6deb1e931448ea2fff1671a904c447071b5f3",
+      "sourcePdfSha256": "0f9d47fcf0e7b3c67942452c1c0803eb47a8482762107cb902dace0d23869f9a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.06861v1",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/3fa9c771794a.png",
+      "paper": "https://arxiv.org/abs/2504.06861v1",
+      "conference": "https://openaccess.thecvf.com/content/CVPR2025/html/Jagpal_EIDT-V_Exploiting_Intersections_in_Diffusion_Trajectories_for_Model-Agnostic_Zero-Shot_Training-Free_CVPR_2025_paper.html",
+      "pdf": "https://arxiv.org/pdf/2504.06861v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 逐帧提示与潜变量切换双模块图",
+      "content": {
+        "zh-CN": {
+          "heading": "逐帧提示与潜变量切换双模块图",
+          "analysis": "淡黄竖框收纳两次语言模型处理，橙色横框展开逐帧扩散。绿色文本和粉色生成器按列配对，底部虚线把预期变化直接引到帧间切换位置。",
+          "draw": "把用户输入放在左上，将恒定场景与动态动作分栏，再向下列出差异检测结果。右侧展开首帧、次帧与末帧的生成列，在相邻图帧间画出潜变量方块和下方的提示切换模块，用叠帧表示视频输出。",
+          "revise": "加宽左侧两列以减少短词断行，拉开帧间潜变量的往返箭头。保留原有各帧编号、两条差异控制虚线的落点及省略号，确保读者能分辨逐帧提示和预期变化的不同去向。"
+        }
+      }
+    },
+    {
+      "id": "33fd136fde18",
+      "title": "A System for Morphology-Task Generalization via Unified Representation and Behavior Distillation",
+      "authors": "Hiroki Furuta, Yusuke Iwasawa, Yutaka Matsuo, Shixiang Shane Gu",
+      "rank": "Paper",
+      "sha256": "409b733c9b4acf8ac653428796a62ce020b9a9288a28fd67d9fad4bf40cd4b79",
+      "sourcePdfSha256": "06f6c85ae1d9faf17aa2ff0c7ea2fc258aedf8a41f06acc1473ba7dfdc641e0a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2211.14296v2",
+      "venue": "ICLR",
+      "year": 2023,
+      "image": "gallery/2023/ICLR/33fd136fde18.png",
+      "paper": "https://arxiv.org/abs/2211.14296v2",
+      "conference": "https://iclr.cc/virtual/2023/poster/11363",
+      "pdf": "https://arxiv.org/pdf/2211.14296v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 形态任务图连接行为数据与蒸馏应用",
+      "content": {
+        "zh-CN": {
+          "heading": "形态任务图连接行为数据与蒸馏应用",
+          "analysis": "左边六个浅色仿真形态汇入灰色数据圆柱，中央蓝色叠卡以灰、粉节点表示形态与任务。绿色蒸馏模块占据全高，右端四个粉框把不同应用的连接方式并排呈现。",
+          "draw": "按三行两列排列仿真形态，从左向右用虚线表示单任务训练的数据来源。让行为数据经过统一输入输出的图表示进入蒸馏模块，用三条单向箭头和底部一条双向箭头接四个应用框。",
+          "revise": "拓宽末端四个应用框前的留白，使底部双向箭头的两枚箭尖清晰分离。保留前段虚线与主路径实线之分，以及图卡中任务节点用粉色虚线连至形态中心的关系。"
+        }
+      }
+    },
+    {
+      "id": "d7f22948f691",
+      "title": "Spatio-Temporal Few-Shot Learning via Diffusive Neural Network Generation",
+      "authors": "Yuan Yuan, Chenyang Shao, Jingtao Ding, Depeng Jin, Yong Li",
+      "rank": "Paper",
+      "sha256": "48b9abbf4c64ab52b326ff002af920991f7cb15dece8cc2ea4066fc3a3555d0d",
+      "sourcePdfSha256": "6b9cf43247eb68afc08b1ce03f96c3731f19af01679ac5b0ac432cbd135c7a59",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.11922v3",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/d7f22948f691.png",
+      "paper": "https://arxiv.org/abs/2402.11922v3",
+      "conference": "https://iclr.cc/virtual/2024/poster/18659",
+      "pdf": "https://arxiv.org/pdf/2402.11922v3#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 城市预测网络的参数向量生成三联图",
+      "content": {
+        "zh-CN": {
+          "heading": "城市预测网络的参数向量生成三联图",
+          "analysis": "三个黑框依次展开网络准备、扩散预训练和目标参数生成。彩色节点与同色参数条成对出现，橙色提示框与蓝色生成器反复使用，提示条件变化时共享哪些模块。",
+          "draw": "从源城市集合引出一组预测网络并展开为分段参数向量。中栏分开画加噪和按源提示重构的过程，右栏用目标提示接入相同生成器，把得到的向量还原为预测网络。",
+          "revise": "在左边的竖向参数条之间留出偏移量以露出层编号，增大目标向量与网络间的空隙。保持源提示和目标提示分别所属的阶段以及权重、偏置的排列次序。"
+        }
+      }
+    }
+  ]
+}

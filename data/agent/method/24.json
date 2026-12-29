@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 24,
+  "pages": 29,
+  "next": "data/agent/method/25.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "88f6a7d33257",
+      "title": "LongTake: Learning to Sustain Dynamics in Long-Horizon Video Generation",
+      "authors": "Byoungwoo Park, Jaemoo Choi, Juho Lee, Yongxin Chen",
+      "rank": "Paper",
+      "sha256": "96711996b09cb7b729f2ed748ede7b2c3b5d04dd690cfe6bd4df1f4bcdf4c4d0",
+      "sourcePdfSha256": "0ac58d24adaa8f10fc3e1ab25dd79677e38e9fd8d523d1e263a9ec4b9e512daf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.38562v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/88f6a7d33257.png",
+      "paper": "https://arxiv.org/abs/2609.38562v1",
+      "conference": "https://openreview.net/forum?id=B2TpQPA070",
+      "pdf": "https://arxiv.org/pdf/2609.38562v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 长视频教师初始化与学生自展开",
+      "content": {
+        "zh-CN": {
+          "heading": "长视频教师初始化与学生自展开",
+          "analysis": "左侧起伏胶片串起远近帧，绿紫渐变呼应短程和长程教师强制。右侧沿时间轴重复噪声与缓存更新，上方两组教师把联合监督和可选条件监督区分开。",
+          "draw": "左半用带状帧序列标注锚帧、较早帧与最近帧，向下接两种教师强制。由长程教师分别拉出初始化线和引导线，右半沿生成轴排列后续帧与缓存。",
+          "revise": "将右侧浅灰缓存更新箭头加深，错开噪声文字和时间上标。保持短程到长程的次序、五秒联合监督范围、后续条件监督的可选标记和两条教师路径。"
+        }
+      }
+    },
+    {
+      "id": "a373f5731303",
+      "title": "Process Reward Informed Tree Rollout for Effective Multi-Turn RL",
+      "authors": "Xintong Li, Sha Li, Yuwei Zhang, Changlong Yu, Rongmei Lin, Hongye Jin, Shuyi Guan, Xin Liu, Linwei Li, Qingyu Yin, Jingbo Shang",
+      "rank": "Paper",
+      "sha256": "fd5384f9f9867f4e66f78b7a2b108e3a8e0748c725aebe8cfb8a211cf8bf268c",
+      "sourcePdfSha256": "9e57448ddd367fb42f04860c0f297c8d84e3394628a29e75bb07637d4ae82430",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.15610v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/a373f5731303.png",
+      "paper": "https://arxiv.org/abs/2607.15610v1",
+      "conference": "https://openreview.net/forum?id=CpPTXbK9Xv",
+      "pdf": "https://arxiv.org/pdf/2607.15610v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 过程评分驱动的多轮树搜索",
+      "content": {
+        "zh-CN": {
+          "heading": "过程评分驱动的多轮树搜索",
+          "analysis": "左栏蓝框列出三套评分来源，中间按浅蓝横带切分轮次，用绿、蓝与锈红节点表达扩展、存活和剪枝。右侧更新框和底部回线交代策略怎样复用。",
+          "draw": "把评分器画成三层选项框，将分数送入按轮次分层的搜索树。空心圆表示分支状态，实心绿圆表示完成，右侧依次列出轨迹组、奖励更新和新策略。",
+          "revise": "放大右上重复停止与下方剪枝阈值的红色小字，给各层节点留出标注区。保持评分只引导展开、策略更新仅用任务奖励的分工和重新采样回线。"
+        }
+      }
+    },
+    {
+      "id": "edd0278297cd",
+      "title": "AnchorFlow: Learning Anchor Placement for Faithful and Editable SVG Reconstruction",
+      "authors": "Mengnan Jiang, Christian Franke, Michele Franco Adesso, Antonio Haas, Grace Li Zhang",
+      "rank": "Paper",
+      "sha256": "ffa91390f96eeddf47df3a351c9b79b3558df4eabc9714f439ec2277d266caaf",
+      "sourcePdfSha256": "384046101d610efa5a4fafe52b8c4367e5df545759985910502404b2068d6060",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=ZqUD1PVF8Q",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/edd0278297cd.png",
+      "paper": "https://openreview.net/forum?id=ZqUD1PVF8Q",
+      "conference": "https://openreview.net/forum?id=ZqUD1PVF8Q",
+      "pdf": "https://openreview.net/pdf?id=ZqUD1PVF8Q#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 锚点场监督与矢量轮廓重建",
+      "content": {
+        "zh-CN": {
+          "heading": "锚点场监督与矢量轮廓重建",
+          "analysis": "左侧两条横带分别用紫底场图和坐标表展示两种监督，火焰与雪花标明训练对象的切换。右侧蓝栏追踪单条轮廓，底部橙色整图展示分解与重组的对应。",
+          "draw": "用同一弯曲轮廓贯穿两阶段训练，上排对照预测场和目标场，下排对照坐标及得分。右栏竖排锚点选择和曲线拟合，底栏将多条分解路径逐一重建后还原整图。",
+          "revise": "放大右侧路径上的空心控制点及图例，在第二阶段给预测得分列增加留白。保留两阶段的训练与冻结状态、坐标原值及原始轮廓绕过网络直达重建模块的连线。"
+        }
+      }
+    },
+    {
+      "id": "bf275754155c",
+      "title": "Structural Process Supervision for Latent Chain-of-Thought Reasoning",
+      "authors": "Yiqi Li, Xu Chen, Chen Ju, Jiangchao Yao, Zhaoyang Li, Jinsong Lan, Xiaoyong Zhu, Yu Wang",
+      "rank": "Paper",
+      "sha256": "84dec7eb56701f8e6c0a81733d33e6e090c319002d8f9d1b8deba4723e78c42f",
+      "sourcePdfSha256": "dc3fcf4242fd4b78893000779283643012ff4f24a4e2bbd0278e2aefb3240d80",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.09928v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/bf275754155c.png",
+      "paper": "https://arxiv.org/abs/2609.09928v2",
+      "conference": "https://openreview.net/forum?id=Te1pllQA5r",
+      "pdf": "https://arxiv.org/pdf/2609.09928v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 原型空间连接显式与隐式推理",
+      "content": {
+        "zh-CN": {
+          "heading": "原型空间连接显式与隐式推理",
+          "analysis": "淡黄教师栏和浅粉学生栏左右呼应，中间蓝底衬出橙色原型点集，红蓝虚线交错对应两种预测方向，底部红色长弧另示蒸馏损失。",
+          "draw": "将两个任务的语言模型和输出头放在同一高度，用不同色块区分推理词元、答案和潜在嵌入。中间画竖向原型集合，左右成对接入表示并写出双向损失。",
+          "revise": "把中间公式与底端蒸馏弧线的间距拉大，让红蓝虚线端点避开编号。保留教师和学生各自的监督范围、两项原型损失取平均及单独的蒸馏连线。"
+        }
+      }
+    },
+    {
+      "id": "fbecc3a52db7",
+      "title": "WorldGraph: Graph-Native World Modeling",
+      "authors": "Zezhong Ding, Yipeng Li, Xike Xie",
+      "rank": "Paper",
+      "sha256": "cff0212cfbeea6301b258ab3e27482acddc11cc2310f74070b0bc43a7f9a7458",
+      "sourcePdfSha256": "f7e89e84f329b4709a0dadb2d282a3b08540e2d7974e0fe2b6f63fb9654c6dac",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.34159v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/fbecc3a52db7.png",
+      "paper": "https://arxiv.org/abs/2609.34159v1",
+      "conference": "https://openreview.net/forum?id=bEverDN9Zm",
+      "pdf": "https://arxiv.org/pdf/2609.34159v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 图状态编码与转移学习的双栏分解",
+      "content": {
+        "zh-CN": {
+          "heading": "图状态编码与转移学习的双栏分解",
+          "analysis": "左侧两张时间快照用浅蓝和赭色节点展示状态变化，中栏蓝色标题统领两次注意力融合，右栏橙色标题分开动态分组与结构奖励两项设计。",
+          "draw": "先纵列同一图在相邻时刻的状态，给待预测转移留问号。中栏分别并排画多跳传递与随机游走、时间编码与节点强化，右栏串联采样预算、分组和奖励。",
+          "revise": "在两列标题下补足垂直空隙，把奖励权重说明与底部任务箭头分开。保留两次融合的顺序、按转移稀有度分配预算及节点与边的权重区别。"
+        }
+      }
+    },
+    {
+      "id": "8dc4c850ba6b",
+      "title": "ReAl: Refine neural operators via aligning dynamical flow",
+      "authors": "Jing Xu, Zenglin Xu, Li Yi, Ruoxi Jiang, Yuan Qi",
+      "rank": "Paper",
+      "sha256": "a371a59498c2e569dff6c1b04c75939595aa28d0b8e161793d7634cfd3733017",
+      "sourcePdfSha256": "457104326844973bfec29343ba173b2ca0a3e379301c9f5dcac2079b5430bf3a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=tzEomMtqDX",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/8dc4c850ba6b.png",
+      "paper": "https://openreview.net/forum?id=tzEomMtqDX",
+      "conference": "https://openreview.net/forum?id=tzEomMtqDX",
+      "pdf": "https://openreview.net/pdf?id=tzEomMtqDX#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 残差精修与多轨迹奖励对齐",
+      "content": {
+        "zh-CN": {
+          "heading": "残差精修与多轨迹奖励对齐",
+          "analysis": "上排蓝色冻结模型与青色生成器由一条残差旁路相连，下排用紫色旧策略分出多条红蓝场轨迹。奖惩符号和加噪图栈逐行配对，使轨迹选择与训练步骤容易核对。",
+          "draw": "上方依次画初场、粗预测、残差与精修场，把粗预测绕过生成器接入加号。下方从旧策略分出多行轨迹，标记各自奖励后加噪，再接可训练策略和参考策略的两路组合。",
+          "revise": "把右下正负组合框之间的系数标签错开，并给红勾绿叉补足文字间距。保持原有入选与拒绝配色、冻结状态、两条策略的权重符号和最终损失汇合方式。"
+        }
+      }
+    },
+    {
+      "id": "afd217c14cc2",
+      "title": "DIMOS: Doob-Guided Inference-Time Multi-Objective Search for Scientific Design",
+      "authors": "Ziqing Wang, Qijie Zhu, Weimin Wu, Zeqi Ye, Minshuo Chen, Han Liu, Kaize Ding",
+      "rank": "Paper",
+      "sha256": "ec94a3484934cf9d4da87c8c962850a2be064b88792aa1627cb13c27e55d873e",
+      "sourcePdfSha256": "9c95b6645400081a6f54912dcb53c3545eb52f9d768ff096b54d33185f1f7b76",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=3xQJ7wMSKp",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/afd217c14cc2.png",
+      "paper": "https://openreview.net/forum?id=3xQJ7wMSKp",
+      "conference": "https://openreview.net/forum?id=3xQJ7wMSKp",
+      "pdf": "https://openreview.net/pdf?id=3xQJ7wMSKp#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 多目标设计总览与候选分支局部放大",
+      "content": {
+        "zh-CN": {
+          "heading": "多目标设计总览与候选分支局部放大",
+          "analysis": "三道横带依次交代双目标示意、分支循环与局部放大。柔和的彩色方格贯穿各层，两条斜虚线把放大镜和下方细节区连起来，使读者能回到原图定位。",
+          "draw": "上栏用三组符号序列、并列评价框和右端散点图说明任务。中栏用网格表示并行分支，把回路安排在下沿。选取一个节点画放大镜，向下引出整行候选示意和原有公式框。",
+          "revise": "给顶栏散点图的灰绿图例增加间距，放大底栏公式中较小的上下标，降低放大区背景灰度。保留掩码位置、分支数与候选数的不同符号，以及反馈箭头和星号指代。"
+        }
+      }
+    },
+    {
+      "id": "c313918522c8",
+      "title": "Learning Spatiotemporal Sensitivity in Video LLMs via Counterfactual Reinforcement Learning",
+      "authors": "Dazhao Du, Jian Liu, Jialong Qin, Tao Han, Bohai Gu, Fangqi Zhu, Yujia Zhang, Eric Liu, Xi Chen, Song Guo",
+      "rank": "Paper",
+      "sha256": "47d32b415e7b8860be068eb2d6d3130e6f6078a2c55abc512960aec5e77aa9fd",
+      "sourcePdfSha256": "4673306a28885106989ea9c27e1992522a07d6bc59f5991e31fe24c5e0b644a4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.21988v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/c313918522c8.png",
+      "paper": "https://arxiv.org/abs/2605.21988v2",
+      "conference": "https://openreview.net/forum?id=7topH4JTgp",
+      "pdf": "https://arxiv.org/pdf/2605.21988v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 双胶片反事实变换与奖励回路",
+      "content": {
+        "zh-CN": {
+          "heading": "双胶片反事实变换与奖励回路",
+          "analysis": "黑色胶片边框使原始序列与变换序列一眼可辨，粉色任务路由在中间选择时间或空间操作。橙色模型框下方并列三种奖励来源，底部横条把优化结果送回两侧。",
+          "draw": "把简单几何物体的帧序列排为胶片，左放原始片段，右上下放倒放与水平翻转版本。对齐两侧策略模型和采样结果，在中栏写出等变与不变的比较，另设窄栏解释路由问题。",
+          "revise": "加深时间和空间开关旁的粉色小字，扩大中间奖励公式的上下间距。保留水平翻转与倒放的对应标识、等变和不变两条判据，以及底部返回两侧模型的更新箭头。"
+        }
+      }
+    }
+  ]
+}

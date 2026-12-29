@@ -1,8 +1,8 @@
 {
   "purpose": "architecture",
   "page": 20,
-  "pages": 20,
-  "next": null,
+  "pages": 66,
+  "next": "data/agent/architecture/21.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
     "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
@@ -71,6 +71,192 @@
           "analysis": "上方目标函数统领左侧聚类伪代码和右侧双流网络。中间蓝绿两排用相反方向的箭头联系算法变体与架构变化，最右的跨行曲线展示两组表示之间的信息传递。",
           "draw": "从聚类目标出发，左列排带行号的分配与更新伪代码，右列画含残差加法的双流注意力电路。中间把已有映射与新变体分成两排，用方向相反的箭头连接算法和组件名称。",
           "revise": "放大右列细小的加法节点及端口，拉开两条跨流弧线和竖向表示条。缩小中间圆角框的内边距，为左边求和式留足下标空间，保留蓝排向右、绿排向左。"
+        }
+      }
+    },
+    {
+      "id": "433a2de45cb8",
+      "title": "MDM: Molecular Diffusion Model for 3D Molecule Generation",
+      "authors": "Lei Huang, Hengtong Zhang, Tingyang Xu, Ka-Chun Wong",
+      "rank": "Paper",
+      "sha256": "922457acfb92397876c5eca1a38b655cc30e0bb3d35b8c7ca3042bd1d7f224ae",
+      "sourcePdfSha256": "e02bfd5594c5be762fad7fc2cc87209121728be4efc4ec344e9fd10fc2dd7b3c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2209.05710v1",
+      "venue": "AAAI",
+      "year": 2023,
+      "image": "gallery/2023/AAAI/433a2de45cb8.png",
+      "paper": "https://arxiv.org/abs/2209.05710v1",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/25639",
+      "pdf": "https://arxiv.org/pdf/2209.05710v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 双尺度分子扩散网络与反向时间轴",
+      "content": {
+        "zh-CN": {
+          "heading": "双尺度分子扩散网络与反向时间轴",
+          "analysis": "上框按蓝色噪声编码区和橙色双支路网络展开，青红两路对应全局与局部信息，下方分子构型序列把反向过程中的状态变化具体化。",
+          "draw": "将训练流程收在上方横框，沿特征与坐标输入画出加噪、时间嵌入和两组边编码，下排用相同原子配色排列从噪声到分子构型的时间快照。",
+          "revise": "增大蓝色区域内的变量下标，拉开下方相邻状态间两条相反方向的箭头，保留双支输出、两种损失位置和从终止时刻到零的顺序。"
+        }
+      }
+    },
+    {
+      "id": "8c4b87a1ed31",
+      "title": "Eliciting Structural and Semantic Global Knowledge in Unsupervised Graph Contrastive Learning",
+      "authors": "Kaize Ding, Yancheng Wang, Yingzhen Yang, Huan Liu",
+      "rank": "Paper",
+      "sha256": "6b22de7538173c224ab243b17a0f0589ab278fcf6d8aede5a7fa29a1ccd87fb8",
+      "sourcePdfSha256": "d2c77b0997499d96f7804ce23606dabf36204d5e3528efefa0c841669662d972",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2202.08480v3",
+      "venue": "AAAI",
+      "year": 2023,
+      "image": "gallery/2023/AAAI/8c4b87a1ed31.png",
+      "paper": "https://arxiv.org/abs/2202.08480v3",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/25898",
+      "pdf": "https://arxiv.org/pdf/2202.08480v3#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 多尺度图表示的结构与语义双支路",
+      "content": {
+        "zh-CN": {
+          "heading": "多尺度图表示的结构与语义双支路",
+          "analysis": "左侧重复的灰色节点图展示多尺度输入，上路以红弧连接表示矩阵，下路用蓝绿橙节点和星形原型对应潜空间分组，两种对比目标在右端各有落点。",
+          "draw": "将逐层传播的图按尺度竖排，分送给编码器和动量编码器。上方用矩阵与跨尺度弧线标出节点对比，下方把伪标签、星形原型和簇图接入语义损失。",
+          "revise": "为穿越中轴的节点表示划出独立横向通道，拉开原型说明与图节点的距离。保持动量更新虚线方向、跨尺度配对关系及两个损失端口。"
+        }
+      }
+    },
+    {
+      "id": "28d8931bb3c3",
+      "title": "Improving Interpretability via Explicit Word Interaction Graph Layer",
+      "authors": "Arshdeep Sekhon, Hanjie Chen, Aman Shrivastava, Zhe Wang, Yangfeng Ji, Yanjun Qi",
+      "rank": "Paper",
+      "sha256": "1eac51dc6224e18054ebd66c190fc768d49141e43bdbbf7bd00d3af80ba68c2d",
+      "sourcePdfSha256": "6621edb3a5e4e5308b80f28f2e08e581a9583da40a1e2226c1116272890bf2f7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2302.02016v1",
+      "venue": "AAAI",
+      "year": 2023,
+      "image": "gallery/2023/AAAI/28d8931bb3c3.png",
+      "paper": "https://arxiv.org/abs/2302.02016v1",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/26586",
+      "pdf": "https://arxiv.org/pdf/2302.02016v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 词交互矩阵嵌入分类网络",
+      "content": {
+        "zh-CN": {
+          "heading": "词交互矩阵嵌入分类网络",
+          "analysis": "桃色词列在灰框内外保持相同顺序，矩阵色块将具体词对与图卷积联系起来。最右侧蓝框单列预测模型，明确交互层在分类器中的插入位置。",
+          "draw": "把输入词按行放到左端，在中央浅灰圆角框内画带词标签的交互矩阵、图卷积网络和更新词列，用箭头将输出表示送往右侧独立蓝色预测框。",
+          "revise": "扩大矩阵上缘以免列名挤压变量符号，补足灰框和蓝框之间的间距。保留示例词顺序、原矩阵高亮单元格及各中间变量与箭头的对应。"
+        }
+      }
+    },
+    {
+      "id": "f53d5b27364f",
+      "title": "Harnessing Manycore Processors with Distributed Memory for Accelerated Training of Sparse and Recurrent Models",
+      "authors": "Jan Finkbeiner, Thomas Gmeinder, Mark Pupilli, Alexander Titterton, Emre Neftci",
+      "rank": "Paper",
+      "sha256": "df502a9b59aaa9613c82d6c5acacdc30f48a67b1e7eb4291a66ed03bb01c005a",
+      "sourcePdfSha256": "406f195076c346e31b70ed3911ddf61c39bd2e61e06472826a59d7683b0f73bb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2311.04386v1",
+      "venue": "AAAI",
+      "year": 2024,
+      "image": "gallery/2024/AAAI/f53d5b27364f.png",
+      "paper": "https://arxiv.org/abs/2311.04386v1",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/29087",
+      "pdf": "https://arxiv.org/pdf/2311.04386v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 从片上神经元布局到稀疏脉冲计算",
+      "content": {
+        "zh-CN": {
+          "heading": "从片上神经元布局到稀疏脉冲计算",
+          "analysis": "三块虚线框从硬件放置过渡到向量编码和计算单元。左边粉橙蓝区分算核与存储，中央柱图的红绿标记在下方索引和梯度里复现，便于逐项核对。",
+          "draw": "横排硬件分配、脉冲表示和神经元计算三栏。将各神经元局部参数分行列入存储区，在中栏对齐双阈值柱图和向量示例，右栏自下向上画稀疏计算。",
+          "revise": "加深左栏参数文字和内存传输箭头，给中栏向量的上下标增加行距。保持两道阈值、神经元编号、稀疏索引与梯度的原顺序及填充位置。"
+        }
+      }
+    },
+    {
+      "id": "63cb0b76a69e",
+      "title": "FedLPS: Heterogeneous Federated Learning for Multiple Tasks with Local Parameter Sharing",
+      "authors": "Yongzhe Jia, Xuyun Zhang, Amin Beheshti, Wanchun Dou",
+      "rank": "Paper",
+      "sha256": "dd952d0f7f0219207a0a4b30d190bb278d5007509786be41173b7379ca8d1691",
+      "sourcePdfSha256": "bd7ff2cd3bbc6cba1d30c0e982fff01482646ad1ff4569921340626e96b0943b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.08578v1",
+      "venue": "AAAI",
+      "year": 2024,
+      "image": "gallery/2024/AAAI/63cb0b76a69e.png",
+      "paper": "https://arxiv.org/abs/2402.08578v1",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/29181",
+      "pdf": "https://arxiv.org/pdf/2402.08578v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 共享编码器与分任务联邦聚合",
+      "content": {
+        "zh-CN": {
+          "heading": "共享编码器与分任务联邦聚合",
+          "analysis": "客户端骨干以青色和淡紫色拆成上下两部分，服务器将绿色和橙色预测器按任务列对齐，下方红色网络接收聚合箭头，局部共享与跨端通信一目了然。",
+          "draw": "划分客户端和服务器两个并排框，用双色宽箭头把骨干分别引向共享编码器与剪枝预测器。在服务器按客户端排成两行，每个任务纵向对齐其聚合结果。",
+          "revise": "把编码结果向下传递的编号移至连线中部，拉开服务端各列的省略号。保持五步编号、传出与回传方向以及每列剪枝前后对应的任务。"
+        }
+      }
+    },
+    {
+      "id": "cf11d03c8b20",
+      "title": "CUDC: A Curiosity-Driven Unsupervised Data Collection Method with Adaptive Temporal Distances for Offline Reinforcement Learning",
+      "authors": "Chenyu Sun, Hangwei Qian, Chunyan Miao",
+      "rank": "Paper",
+      "sha256": "42227a96bd211495d238d0bb54373aa4d977ed573b7f47697885d469df20b233",
+      "sourcePdfSha256": "e901333613a82f653c3cead780d0df3e5376eabb59efdc8beabef0606fcd479a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2312.12191v1",
+      "venue": "AAAI",
+      "year": 2024,
+      "image": "gallery/2024/AAAI/cf11d03c8b20.png",
+      "paper": "https://arxiv.org/abs/2312.12191v1",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/29437",
+      "pdf": "https://arxiv.org/pdf/2312.12191v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 从时间距离椭圆到可达性网络展开图",
+      "content": {
+        "zh-CN": {
+          "heading": "从时间距离椭圆到可达性网络展开图",
+          "analysis": "左端黄橙嵌套椭圆说明时间距离变化，中间小回路显示数据怎样回到学习过程。右侧橙色虚线放大内部信念模块，绿编码器与蓝动力学模块可按横行追踪。",
+          "draw": "以特征空间的嵌套范围图开篇，从共同起点画出距离增长箭头。居中闭合采集、信念和学习回路，用两条引线展开信念计算，分列排状态动作输入、编码、预测和可达性输出。",
+          "revise": "拓宽预测值到可达性网络的连线通道，区分目标编码器的浅绿填充与普通编码器。保留时间跨度符号、熵和预测误差汇入内在奖励的两条支路以及好奇心权重回路。"
         }
       }
     }

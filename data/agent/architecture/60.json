@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 60,
+  "pages": 66,
+  "next": "data/agent/architecture/61.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "be723b2dcb9c",
+      "title": "Can Learning to Answer Spatial Questions Improve Novel-View Generation?",
+      "authors": "Jahyeok Koo, Hyeonseo Yu, Seungho Jang, Jaewoo Jung, Jiwon Kang, Seokju Cho, Seungryong Kim",
+      "rank": "Paper",
+      "sha256": "52ba9124ae2bc80de5ac7cb024f34eb6ba6602c273277993ec720207d8d0f561",
+      "sourcePdfSha256": "341c517afe569dc06c8b27115d42425533e616b74cd191ee8f965af0a23fd51f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.20610v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/be723b2dcb9c.png",
+      "paper": "https://arxiv.org/abs/2610.20610v2",
+      "conference": "https://openreview.net/forum?id=n5xqtaBt3j",
+      "pdf": "https://arxiv.org/pdf/2610.20610v2#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 双路视图建模与分块注意力遮罩",
+      "content": {
+        "zh-CN": {
+          "heading": "双路视图建模与分块注意力遮罩",
+          "analysis": "左侧用斜纹、粉色和浅紫方块区分视觉输入和词元，中间两列网络共用粉色注意力带。右侧放大为红灰方阵，能从模块位置追溯到各组可见关系。",
+          "draw": "从目标视图和源视图的编码连接画起，将生成与理解两支纵向并排，在相同高度横贯联合自注意力层。拉出方阵，按查询和键分组标注可见与屏蔽的单元。",
+          "revise": "增大左图相交线的跨线弧度，突出右侧矩阵不同词元组之间的分隔。保留行查询与列键的顺序、左上角因果遮罩和下方各组开放范围。"
+        }
+      }
+    },
+    {
+      "id": "f23e14b5de45",
+      "title": "UniCache: Task- and Type-Aware KV Cache Compression for Unified Multimodal Models",
+      "authors": "Wanqi Yang, Yuexiao Ma, Mei Xie, Xiawu Zheng, Shiwei Liu",
+      "rank": "Paper",
+      "sha256": "5a865635c9e381232eff9eb1f272097ee2103ffb317690a281d9eabb0a9efc4d",
+      "sourcePdfSha256": "2354addb94b95f02f783105b194a6b4475a066e3c8da754ad8d3a55ad6cac799",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.32831v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/f23e14b5de45.png",
+      "paper": "https://arxiv.org/abs/2609.32831v1",
+      "conference": "https://openreview.net/forum?id=aIcF3ZTtBi",
+      "pdf": "https://arxiv.org/pdf/2609.32831v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 注意力预算与离线策略共同控制缓存压缩",
+      "content": {
+        "zh-CN": {
+          "heading": "注意力预算与离线策略共同控制缓存压缩",
+          "analysis": "左栏将灰蓝注意力矩阵接到三色饼图和预算框，中栏由任务序列下行至分类型压缩及重组，右栏固定策略以虚线汇入。紫色保留段在重组后仍能辨认。",
+          "draw": "把预算分配和离线校准放在压缩主流程两侧，中央按三类任务排列异色缓存片段，向下连接候选筛选、驱逐与量化以及重组。用相同颜色贯穿输入段与输出段。",
+          "revise": "拉开左下三项预算标签并加强灰色虚线的对比度，给右下图例中的保护类型留出空间。保持各任务片段顺序、共享预算到各类型的分配和策略映射的指向。"
+        }
+      }
+    },
+    {
+      "id": "1b251be0bfa9",
+      "title": "Pelican-Sim 1.0: A General World Model Simulator for Embodied Intelligence",
+      "authors": "Shilong Zou, Shilin Zhang, Yingji Zhang, Yuhang Huang, Yi Zhang, Zeyuan Ding, Han Dong, Junwei Liao, Yong Dai, Jian Tang, Xiaozhu Ju",
+      "rank": "Paper",
+      "sha256": "3b5bd6b9dd79d5c4c56268e42e6183100391dc4cf56523fdc21e02a6630f8dce",
+      "sourcePdfSha256": "9dceff9f4d16b696a68e6893045e40206084a76d6a70c1c37738b720e88f9594",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=6RmIDl7zEl",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/1b251be0bfa9.png",
+      "paper": "https://openreview.net/forum?id=6RmIDl7zEl",
+      "conference": "https://openreview.net/forum?id=6RmIDl7zEl",
+      "pdf": "https://openreview.net/pdf?id=6RmIDl7zEl#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 动作条件交替注入与专家路由",
+      "content": {
+        "zh-CN": {
+          "heading": "动作条件交替注入与专家路由",
+          "analysis": "主图将偶数层和奇数层放在同一外框，绿色视觉残差和橙色数值调制从两侧进入。右图从下向上展开专家连线，区分共享专家与按需路由的专家。",
+          "draw": "在居中的视频骨干内对齐奇偶两类模块，左侧接视觉上下文残差，右侧并排编码关节状态与增量。另设窄栏展示输入、选择器、两类专家及聚合端。",
+          "revise": "加深上下文残差和调制连线，明确两者分别落在偶数层之后与奇数层之内。保持从零计数、两组各十四层的标注，右图专家节点仅作示意。"
+        }
+      }
+    },
+    {
+      "id": "3e1a68442c17",
+      "title": "Structure as State, Not Skip: Bridging Semantic Representation and Structural Detail for 3D Medical Image Segmentation",
+      "authors": "Peibo Song, Xiaotian Xue, Jinshuo Zhang, Xin Kang, Hongfan Zhao, Zihao Wang, Geng Fu, Jinhua Liu, Xinyue Zhang, Baosheng Yu, Fangxun Bao, Si Yong Yeo",
+      "rank": "Paper",
+      "sha256": "01d73da620b350deb00303ef75c63ed0b5aa85495af9698e443fa81ced322c39",
+      "sourcePdfSha256": "4ff03bd678e01eeaa7c8e1b62c8d8987fe66d095f5ab55aa556b00866ab5491d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=U1IsCTzxjN",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/3e1a68442c17.png",
+      "paper": "https://openreview.net/forum?id=U1IsCTzxjN",
+      "conference": "https://openreview.net/forum?id=U1IsCTzxjN",
+      "pdf": "https://openreview.net/pdf?id=U1IsCTzxjN#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 4",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 动态读写门与注意力层四联图",
+      "content": {
+        "zh-CN": {
+          "heading": "动态读写门与注意力层四联图",
+          "analysis": "前两栏用橙黄绿蓝四组状态条追踪读写路径，后两栏用浅绿梯形和粉色位置编码标识运算。四路自下而上对齐，能看清读门平均、写门分配与注意力的分支差异。",
+          "draw": "把动态读取、动态写入、注意力和前馈层排成四个独立竖向子图。沿用彩色状态支路，区分拼接、归一化和逐元素乘法，在注意力中分别绘制查询、键和值的投影。",
+          "revise": "移开灰色解释虚线与拼接框附近的文字，加深右侧维度标注。保留读门的低秩维度、写门按词元分配的连线，以及仅查询和键经过三维旋转位置编码的结构。"
+        }
+      }
+    },
+    {
+      "id": "6d1df9ec710a",
+      "title": "PointWAM: 3D World Action Modeling for Dexterous Robotic Manipulation",
+      "authors": "Chunghyun Park, Beomjun Kim, Seungcheol Park, Heeseung Kwon, Yashu Shukla, Seunghoon Sim, Jinwoo Shin, Minsu Cho",
+      "rank": "Paper",
+      "sha256": "3c4796ae6249ae239675750c3449537d71d67c17741e3fecaa9b6ca6c81b12db",
+      "sourcePdfSha256": "2a3a6e33829a974a9994ff45f40b5331c89b2a4c85b836a876f955bdb164e465",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=jJNpDOM1zO",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/6d1df9ec710a.png",
+      "paper": "https://openreview.net/forum?id=jJNpDOM1zO",
+      "conference": "https://openreview.net/forum?id=jJNpDOM1zO",
+      "pdf": "https://openreview.net/pdf?id=jJNpDOM1zO#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 场景与手部点云轨迹的动作重定向",
+      "content": {
+        "zh-CN": {
+          "heading": "场景与手部点云轨迹的动作重定向",
+          "analysis": "深蓝底点云放大图和轨迹图占据左侧主体，青色视觉词元与黄色文本词元分路进入编码器。竖虚线右侧的绿色上下文和粉色查询明确区分轨迹预测与动作解码。",
+          "draw": "从左侧分别输入场景点、手部关键点和语言指令，将前两路汇入三维分词并配网格放大图。让文本与视觉词元共同进入编码器，用两个预测头绘制轨迹，右接上下文和动作解码器。",
+          "revise": "缩短竖排编码器文字并扩大轨迹图与虚线分隔处的留白。维持两个冻结标记、场景与手部的两条预测支路，以及手部轨迹与当前状态共同组成解码上下文的关系。"
+        }
+      }
+    },
+    {
+      "id": "7f6a82d2a09b",
+      "title": "P-BFM: Perceptive Behavioral Foundation Models for Humanoid Control via Unsupervised Reinforcement Learning",
+      "authors": "Xue Wang, Yitang Li, Yiming Zhang, Siqin Wang, Junhan Sun, Zhihao Liu, Yaojie Shen, Jingbo Yuan, Hao Zhao, Qingdu Li",
+      "rank": "Paper",
+      "sha256": "8d0f8dd41c133e47064fe721d8158b8435bb6d7eccc505c598cb6031c96e6046",
+      "sourcePdfSha256": "564acb708f47717c0ed3577bad10a3ed94040e4e2e48b9da3e3079dc67b5c2c3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=mWownvQcph",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/7f6a82d2a09b.png",
+      "paper": "https://openreview.net/forum?id=mWownvQcph",
+      "conference": "https://openreview.net/forum?id=mWownvQcph",
+      "pdf": "https://openreview.net/pdf?id=mWownvQcph#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 共享意图空间连接预训练和零样本控制",
+      "content": {
+        "zh-CN": {
+          "heading": "共享意图空间连接预训练和零样本控制",
+          "analysis": "金色上栏汇合视觉特征、速度估计与四组目标，橙线集中指出策略网络接收的条件。蓝色下栏用三条彩色向量区分跟踪、到达目标与奖励意图。",
+          "draw": "用上下虚框分开预训练和推断。上框把环境反馈接回策略与速度估计器，在旁边排出目标矩阵。下框让多种任务输入汇入反向模型，以三色向量连接共享策略。",
+          "revise": "错开上栏状态回传线和动作下行线，降低下方球形网格的饱和度以免遮住意图下标。保持显式根部指令的直达路径及推断时两处冻结标记。"
+        }
+      }
+    },
+    {
+      "id": "7f53fa71c6b6",
+      "title": "SCENT: Aligning Mass Spectra with Molecular Structure for Olfactory Perception",
+      "authors": "Ziqi Zhang, Eunyeong Jin, Miguel Vasco, Farzaneh Taleb, Nona Rajabi, Alexandra Gutmann, Jonathan Williams, Antônio H. Ribeiro, Danica Kragic",
+      "rank": "Paper",
+      "sha256": "c9ae22b3d949d28673690d8df2b47b24630615e9a2062e1af171bae246b555c6",
+      "sourcePdfSha256": "e58607217f8a2396b29e770ded19d884aa2f726abbc5fd401ca8a7fb64f45cc6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.27009v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/7f53fa71c6b6.png",
+      "paper": "https://arxiv.org/abs/2605.27009v1",
+      "conference": "https://openreview.net/forum?id=ADFQP64zux",
+      "pdf": "https://arxiv.org/pdf/2605.27009v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 质谱与结构对齐后的双路嗅觉预测",
+      "content": {
+        "zh-CN": {
+          "heading": "质谱与结构对齐后的双路嗅觉预测",
+          "analysis": "上栏用橙黄可训练模块和浅绿冻结模块将质谱与结构分别引到相似度矩阵的行列。下栏复用冻结质谱编码器，分出标签分类与人工评分回归，清楚显示两阶段的参数状态变化。",
+          "draw": "用水平虚线分开模态对齐和下游预测。将质荷比与强度两行接入质谱编码器，把结构编码接至矩阵下沿。下栏从对齐后的编码器分接分类头与岭回归，底部注明冻结和训练符号。",
+          "revise": "拓宽上方强度缩放与编码器之间的间隙，将两个下游预测头改为横排文字。保留相似度矩阵对角分布、两项任务对应的数据集、示例评分及关联人工评分的双向箭头。"
+        }
+      }
+    },
+    {
+      "id": "40f035c936a4",
+      "title": "MeshRepair: Autoregressive Topology Repair for Generated Artisan Meshes",
+      "authors": "Xiyu Wang, Yufei Wang, Ruocheng Wu, Zhihao Li, Lanqing Guo, Bihan Wen",
+      "rank": "Paper",
+      "sha256": "5eb6902b6181471849ab82d17080fde20669ef713b93cf02ba2fcd2645b16385",
+      "sourcePdfSha256": "ae9f7f376a37825070a72d8de1263ed6687a99dfe561f4cfbec275bbbbcd1dee",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=HIfy7iJvJX",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/40f035c936a4.png",
+      "paper": "https://openreview.net/forum?id=HIfy7iJvJX",
+      "conference": "https://openreview.net/forum?id=HIfy7iJvJX",
+      "pdf": "https://openreview.net/pdf?id=HIfy7iJvJX#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 网格修复的训练推理与双编辑头",
+      "content": {
+        "zh-CN": {
+          "heading": "网格修复的训练推理与双编辑头",
+          "analysis": "浅蓝训练带并列展开不同长度的真实前缀，浅绿推理带把橙色删除与绿色新增串为一条序列。底栏五个小图依次说明面编码、注意力和编辑头，方便对应上方符号。",
+          "draw": "在顶部将多条逐步增长的编辑前缀接入同一紫色模型框，右端对齐预测和真值。中部从草稿网格画到修正网格，底部以虚线隔开三角面编码、前缀注意力、掩码和两种编辑头。",
+          "revise": "扩大训练目标列与预测列的间隙，把开始、删除结束和新增结束标记的图例加粗。保留并行训练与自回归推理的区别、掩码可见区域及新增面由三个顶点组成的关系。"
+        }
+      }
+    }
+  ]
+}

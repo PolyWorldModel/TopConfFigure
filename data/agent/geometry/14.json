@@ -1,7 +1,7 @@
 {
   "purpose": "geometry",
   "page": 14,
-  "pages": 24,
+  "pages": 30,
   "next": "data/agent/geometry/15.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -12,6 +12,37 @@
     "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
   },
   "items": [
+    {
+      "id": "1b7044dc3f9c",
+      "title": "An Efficient Algorithm for Thresholding Monte Carlo Tree Search",
+      "authors": "Shoma Nameki (1), Atsuyoshi Nakamura (2), Junpei Komiyama (3 and 4), Koji Tabata (5) ((1) Graduate School of Information Science and Technology, Hokkaido University, (2) Faculty of Information Science and Technology, Hokkaido University, (3) Mohamed bin Zayed University of Artificial Intelligence (MBZUAI), (4) RIKEN AIP, (5) Research Institute for Electronic Science, Hokkaido University)",
+      "rank": "Poster",
+      "sha256": "f14775806a6eab5d5bc6db3b91a7adbd508cbaa2cac1e08fd72543d7d82a4503",
+      "sourcePdfSha256": "5d92c3797bba4a6bef80e76327bb91262c8a8e56d466bbbc87a0746621886367",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.22600",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/1b7044dc3f9c.png",
+      "paper": "https://arxiv.org/abs/2601.22600",
+      "conference": "https://neurips.cc/virtual/2026/poster/153387",
+      "pdf": "https://arxiv.org/pdf/2601.22600#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "六叶极值树与采样权重对位",
+          "analysis": "黑白树图以一个取大根节点连接两个取小节点，每支各有三个叶子。下方两行数字直接按叶列对齐，左上角另列阈值、置信参数与总量公式。",
+          "draw": "画一棵三层极值树，在圆内填节点值、圆外注取大取小规则。每个叶下垂直排放归一化权重及其乘以总量的结果，左侧统一写行名和参数定义。",
+          "revise": "给左上计算式和根节点之间留白，两个取小标签向右平移避开斜边。用等宽数字对齐六列权重及对应数量，保留右侧三个叶下方的全部零值。"
+        }
+      }
+    },
     {
       "id": "b6c8fc7873fe",
       "title": "Conformal prediction for multi-dimensional time series by ellipsoidal sets",
@@ -226,37 +257,6 @@
           "analysis": "四幅黑白图沿用菱形变量布局，前两幅为有向无环图，后两幅保留部分无向边。第二和第四幅在右下增设预测节点，用直线和外侧弧线收纳多条入边。",
           "draw": "将原始因果图、带预测节点的扩展图、部分定向图及其扩展版排成一行。固定顶端属性和三个特征的相对位置，逐边区分带箭头与无箭头连接，长入边沿外侧绕至预测节点。",
           "revise": "放宽预测节点周围的弧线间隔，让每个箭头落在独立的轮廓位置。检查后两图特征之间的无向边未被误加箭头，中心交叉处也不要画成新节点。"
-        }
-      }
-    },
-    {
-      "id": "6a4a68585270",
-      "title": "Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching",
-      "authors": "Aleksandar Makelov, Georg Lange, Neel Nanda",
-      "rank": "Poster",
-      "sha256": "c01e60a2a640973670dc170e42b54ff857cd70fe6705e66d3855f91a3f337a4c",
-      "sourcePdfSha256": "0a7180b9e05c4224e23b414502f821cb1c098404517a0ec3fe9633c48560d09d",
-      "license": "CC-BY-4.0",
-      "rightsEvidence": "https://arxiv.org/abs/2311.17030",
-      "venue": "ICLR",
-      "year": 2024,
-      "image": "gallery/2024/ICLR/6a4a68585270.png",
-      "paper": "https://arxiv.org/abs/2311.17030",
-      "conference": "https://iclr.cc/virtual/2024/poster/19100",
-      "pdf": "https://arxiv.org/pdf/2311.17030#page=3",
-      "pdfPage": 3,
-      "reference": "Figure 1",
-      "version": "arXiv",
-      "category": "geometry",
-      "layout": "square",
-      "featured": false,
-      "keywords": "causally disconnected feature activation to patch into activation to patch from",
-      "content": {
-        "zh-CN": {
-          "heading": "正交分量合成激活修补向量",
-          "analysis": "绿箭头在水平轴上指向相反两端，红色斜轴给出修补方向和正交补。蓝色编号箭头分别取两侧的投影分量，虚线闭合到竖直向下的合成结果。",
-          "draw": "先画水平与竖直特征轴，叠加一对垂直的红色斜轴。从左右绿色激活分别取修补方向分量和正交补分量，以蓝色编号标出两投影，用虚线平行四边形作出向下的合向量。",
-          "revise": "把横轴右侧的特征名与蓝色投影虚线错开，给下端竖排结果文字增加底边距。校验两个蓝色分量分别沿红色斜轴，合向量端点仍落在两条虚线交点。"
         }
       }
     }

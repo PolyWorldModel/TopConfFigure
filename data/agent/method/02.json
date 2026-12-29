@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 2,
+  "pages": 29,
+  "next": "data/agent/method/03.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "18f84a93f818",
+      "title": "CLCL: Non-compositional Expression Detection with Contrastive Learning and Curriculum Learning",
+      "authors": "Jianing Zhou, Ziheng Zeng, Suma Bhat",
+      "rank": "Paper",
+      "sha256": "11b266c8e5151b55dc22270d925777bf0cb92b6b66aaa75a8209b2aaf99d5cf4",
+      "sourcePdfSha256": "783dbf881d38e75462a41cf9377422f8809b777fc0136176acfe0008fca52567",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/18f84a93f818.png",
+      "paper": "https://aclanthology.org/2023.acl-long.43/",
+      "conference": "https://aclanthology.org/2023.acl-long.43/",
+      "pdf": "https://aclanthology.org/2023.acl-long.43.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 难度排序与双损失训练回路",
+      "content": {
+        "zh-CN": {
+          "heading": "难度排序与双损失训练回路",
+          "analysis": "青色难度排序框和灰色编码器铺在底部，浅黄区用红蓝点群演示样本间的推拉，橙色分类头另列右侧。两条损失路径在右边汇合，外围回线交代更新方向。",
+          "draw": "沿底边串联难度排序与编码器，上方分别放大对比目标和分类分支。用同色标出例句中的表达与对应点群，在锚点、正例和负例之间分别画出吸引与排斥方向。",
+          "revise": "拉开右侧两处加号节点与分类损失文字的距离，调整虚线引导使其避开点群标签。保留难度更新和总损失回传各自的终点，以及例句与红蓝样本的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "91533693d029",
+      "title": "CLAPSpeech: Learning Prosody from Text Context with Contrastive Language-Audio Pre-Training",
+      "authors": "Zhenhui Ye, Rongjie Huang, Yi Ren, Ziyue Jiang, Jinglin Liu, Jinzheng He, Xiang Yin, Zhou Zhao",
+      "rank": "Paper",
+      "sha256": "33d7e680102a6fc3e29ada73ce017069dd34ad27620ab7da227928b80f519e7d",
+      "sourcePdfSha256": "36f49b305df9a72a2cb128986518b940d063af0e9b7f22f14022513a64bb7b00",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/91533693d029.png",
+      "paper": "https://aclanthology.org/2023.acl-long.518/",
+      "conference": "https://aclanthology.org/2023.acl-long.518/",
+      "pdf": "https://aclanthology.org/2023.acl-long.518.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 同词语境与韵律的配对矩阵",
+      "content": {
+        "zh-CN": {
+          "heading": "同词语境与韵律的配对矩阵",
+          "analysis": "上路以红字圈定上下文中的同一词，下路从蓝绿声谱中框出对应片段，桃色列头和紫色行头在右端交汇，浅蓝对角线标出成对位置。",
+          "draw": "上下对齐文本片段与语音片段，用红色定位同一词的两种表示，将两路编码输出分别排成列头和行头，在交叉矩阵中突出对应项。",
+          "revise": "加粗声谱上的红色选段框，把片段说明稍往下移并放大矩阵下标，保留词元索引、语境编码与局部韵律编码的行列对应。"
+        }
+      }
+    },
+    {
+      "id": "46cd89e1e710",
+      "title": "Consistency Regularization Training for Compositional Generalization",
+      "authors": "Yongjing Yin, Jiali Zeng, Yafu Li, Fandong Meng, Jie Zhou, Yue Zhang",
+      "rank": "Paper",
+      "sha256": "55767c583200bc75dd4bdd793c1674bc519323e14531f4f31d6007062c8b5aa7",
+      "sourcePdfSha256": "d75dc38659d813cecb48709cd57b1f4bee3f9baa0aa478c8ef0927b52f7b1c05",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/46cd89e1e710.png",
+      "paper": "https://aclanthology.org/2023.acl-long.72/",
+      "conference": "https://aclanthology.org/2023.acl-long.72/",
+      "pdf": "https://aclanthology.org/2023.acl-long.72.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 同词跨语境与同例双输出的一致性",
+      "content": {
+        "zh-CN": {
+          "heading": "同词跨语境与同例双输出的一致性",
+          "analysis": "左侧共享模型连接粉绿两组词序列，蓝格锁定同词在不同位置的表示。红色双箭头分别跨词和跨输出，右侧虚线圆再用蓝点展示语境差异，区别两种约束的作用范围。",
+          "draw": "按词型把文本分组送入同一模型，让第二组输入产生两份输出。用同色方格标出跨句的对应词，红色双箭头标出一致性约束，另画虚线圆和带短语的表示点。",
+          "revise": "调整三排词格的垂直间距，避免灰色排斥曲线遮住红色双箭头。保留同词在两句中的不同位置、重复前向所得的两份输出以及右侧圆内外的点位差异。"
+        }
+      }
+    },
+    {
+      "id": "0fb17c4c0099",
+      "title": "PAD-Net: An Efficient Framework for Dynamic Networks",
+      "authors": "Shwai He, Liang Ding, Daize Dong, Boan Liu, Fuqiang Yu, Dacheng Tao",
+      "rank": "Paper",
+      "sha256": "1ffc99016cdab4c50e5dd5190ce2351f9ba52ea61d87f09b29d47789780da1c2",
+      "sourcePdfSha256": "b7a30075225f34d084ea6baf57cc78156d2719bf81c43f47d49f3d0d6dddd710",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/0fb17c4c0099.png",
+      "paper": "https://aclanthology.org/2023.acl-long.803/",
+      "conference": "https://aclanthology.org/2023.acl-long.803/",
+      "pdf": "https://aclanthology.org/2023.acl-long.803.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 动态与静态参数的方格合成",
+      "content": {
+        "zh-CN": {
+          "heading": "动态与静态参数的方格合成",
+          "analysis": "黄格堆叠表示动态因子，红格标出动态函数的输出，青色静态参数沿下方长线直达合并处。右侧两组叠色方阵并列，便于辨认不同实例中参数如何组合。",
+          "draw": "从左侧成组参数画出上下两条路径，上路用堆叠网格演示因子经函数生成动态参数，下路单放静态矩阵。用竖虚线区分两种实例，并在终点叠合对应色格。",
+          "revise": "放大两种实例上方的灰色标题，减淡网格投影以突出红青位置差异。保留每处格子的占位、堆叠与单层区别、参数符号及静态分支直接汇入终点的走向。"
+        }
+      }
+    },
+    {
+      "id": "8501529c35fe",
+      "title": "Faking Fake News for Real Fake News Detection: Propaganda-Loaded Training Data Generation",
+      "authors": "Kung-Hsiang Huang, Kathleen McKeown, Preslav Nakov, Yejin Choi, Heng Ji",
+      "rank": "Paper",
+      "sha256": "657c310b4f15fc96f6d61515f0d0e78d53c27d5d995dd0ad827d423eb712b54c",
+      "sourcePdfSha256": "995022e113389abca7401eeea6059ae3c53ba07b6c3d1cc2fa072ee47656dbf9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/8501529c35fe.png",
+      "paper": "https://aclanthology.org/2023.acl-long.815/",
+      "conference": "https://aclanthology.org/2023.acl-long.815/",
+      "pdf": "https://aclanthology.org/2023.acl-long.815.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 双解码奖励差的自批评训练",
+      "content": {
+        "zh-CN": {
+          "heading": "双解码奖励差的自批评训练",
+          "analysis": "蓝色模型居中偏左，上下对称的绿色推理框分别接收两种解码结果，奖励从两边汇入橙色损失公式。逆向黑虚线与前向实线分开，训练反馈容易追踪。",
+          "draw": "用折角文档表示掩码输入，接到共享生成模型后向上、下分出核采样和贪心解码。将两路推理所得奖励垂直引入差值公式，再用虚线向左返回生成模型。",
+          "revise": "给贴近右边缘的橙色公式条补足留白，增大两个序列上撇标识的间距。核对负号、奖励相减次序与求和范围，保持两路解码和损失反馈的方向。"
+        }
+      }
+    },
+    {
+      "id": "4fefe299c22c",
+      "title": "An Extensible Plug-and-Play Method for Multi-Aspect Controllable Text Generation",
+      "authors": "Xuancheng Huang, Zijun Liu, Peng Li, Tao Li, Maosong Sun, Yang Liu",
+      "rank": "Paper",
+      "sha256": "25cb43ce923d1da2a502b6dcf23dbdf163e7532959cb5059b8ad40fa7c34c997",
+      "sourcePdfSha256": "5f28fc7aa108361087a71742965363f9d6dc543cec7f07e6fc56f86c806ed178",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/4fefe299c22c.png",
+      "paper": "https://aclanthology.org/2023.acl-long.849/",
+      "conference": "https://aclanthology.org/2023.acl-long.849/",
+      "pdf": "https://aclanthology.org/2023.acl-long.849.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 单属性插件训练与多属性拼装",
+      "content": {
+        "zh-CN": {
+          "heading": "单属性插件训练与多属性拼装",
+          "analysis": "左栏以独立样本卡和固定模型呈现分项训练，右栏把蓝紫绿黄四组插件悬在两条推理路径上，虚线展示属性如何跨示例复用。",
+          "draw": "按训练和推理划成两扇横向面板，左边逐行配对属性文本与独立插件，右边把插件排成一列横架，向下分配到不同约束组合。",
+          "revise": "加深浅色插件的轮廓，给两组输出短句增加左右内边距，保留左侧固定模型、优化箭头方向及右侧两例中各属性的组合关系。"
+        }
+      }
+    },
+    {
+      "id": "fe8418bd6814",
+      "title": "Modular and On-demand Bias Mitigation with Attribute-Removal Subnetworks",
+      "authors": "Lukas Hauzenberger, Shahed Masoudian, Deepak Kumar, Markus Schedl, Navid Rekabsaz",
+      "rank": "Findings",
+      "sha256": "2e7013eabf5c7bde248b144358b221804143b1547bf612526832ab0c9d45596d",
+      "sourcePdfSha256": "2b96ec1b6893e1487ce07cd1051af4d58941c9dfce294b91c5f4a6f1b5c72877",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/fe8418bd6814.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.386/",
+      "conference": "https://aclanthology.org/2023.findings-acl.386/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.386.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 属性子网逐步训练与梯度回流",
+      "content": {
+        "zh-CN": {
+          "heading": "属性子网逐步训练与梯度回流",
+          "analysis": "三栏固定核心模型、掩码和分类头的位置，橙色表示可训练参数，蓝色表示冻结部分，红线将损失项引回对应的梯度公式。",
+          "draw": "依次画任务阶段、第一属性阶段和末个属性阶段，用省略号表示中间步骤，切换当前掩码及对抗头的颜色，以黑线走前向、红线画梯度。",
+          "revise": "在栏间补充橙蓝参数状态图例，拉开红色回路和公式分母的距离，保留负权重符号、稀疏项以及每一步实际启用的属性编号。"
+        }
+      }
+    },
+    {
+      "id": "7da8ee87e960",
+      "title": "Prompt-Based Metric Learning for Few-Shot NER",
+      "authors": "Yanru Chen, Yanan Zheng, Zhilin Yang",
+      "rank": "Findings",
+      "sha256": "909c854aa5930ae85ac88452d337e9500fd3daf6774e61135b09e2bfa78e4d64",
+      "sourcePdfSha256": "ebb46cede91b6d665f2279de1e5212fa679cda2959dc4e0ff7375ff6ebb7c50b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/7da8ee87e960.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.451/",
+      "conference": "https://aclanthology.org/2023.findings-acl.451/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.451.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 双提示编码与词元相似度表",
+      "content": {
+        "zh-CN": {
+          "heading": "双提示编码与词元相似度表",
+          "analysis": "底部绿蓝两列提示与掩码向上进入共享骨干，实虚线区分汇聚条件，右上角用黄列头和蓝行头连接支持样本与查询样本的逐词得分。",
+          "draw": "从两排带二值掩码的提示序列向上画共享参数编码器，经掩码加权与线性投影生成高斯表示，在侧边放置按词对齐的相似度矩阵。",
+          "revise": "为隐藏状态行两端补齐留白，扩大右侧行标签与表格之间的间距，保留支持样本专用虚线、掩码位序以及矩阵内数值和加粗位置。"
+        }
+      }
+    }
+  ]
+}

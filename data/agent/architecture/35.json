@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 35,
+  "pages": 66,
+  "next": "data/agent/architecture/36.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "bf955259b893",
+      "title": "A Dual-module Framework for Counterfactual Estimation over Time",
+      "authors": "Xin Wang, Shengfei Lyu, Lishan Yang, Yibing Zhan, Huanhuan Chen",
+      "rank": "Paper",
+      "sha256": "885dfb0bfabbf18eefe959de126e9aa8c57a8cf924fc7792333689741d2ef0d9",
+      "sourcePdfSha256": "c635b619a3250f71ebaedcdafcb5826a8bc142362250e7af7ed0403b1fddb18f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/bf955259b893.png",
+      "paper": "https://proceedings.mlr.press/v235/wang24au.html",
+      "conference": "https://proceedings.mlr.press/v235/wang24au.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 横跨时间步的双层反事实预测",
+      "content": {
+        "zh-CN": {
+          "heading": "横跨时间步的双层反事实预测",
+          "analysis": "青蓝与绿色长条分别横贯时间整合和表征平衡模块，同一时刻的输入与预测竖直对齐。左边蓝橙散点区分两类分布，右边图例解释网络和弃用路径，主图区便于沿时间阅读。",
+          "draw": "沿水平时间轴区分历史与预测区间，向上依次排列输入、线性层、平衡模块和整合模块。在历史列旁接判别器，左端对照联合分布与边缘分布乘积，右端单列符号图例。",
+          "revise": "放大浅蓝和橙色的变量下标，给最下方时间分界留出空隙。逐列保留观测与预测符号、处理变量的时间偏移、直接预测的虚线框及判别器所接的历史位置。"
+        }
+      }
+    },
+    {
+      "id": "e066fe8b47b0",
+      "title": "A Space Group Symmetry Informed Network for O(3) Equivariant Crystal Tensor Prediction",
+      "authors": "Keqiang Yan, Alexandra Saxton, Xiaofeng Qian, Xiaoning Qian, Shuiwang Ji",
+      "rank": "Paper",
+      "sha256": "f138e1e9d7264392a4db2a71a7202699057c3a01be0175da39f95995d6b45be0",
+      "sourcePdfSha256": "8e56729b0c6a67d1a5a9ce89519e927943246b661ab5f48aaa8fca3c613343de",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/e066fe8b47b0.png",
+      "paper": "https://proceedings.mlr.press/v235/yan24d.html",
+      "conference": "https://proceedings.mlr.press/v235/yan24d.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 晶体对称性约束与张量曲面图谱",
+      "content": {
+        "zh-CN": {
+          "heading": "晶体对称性约束与张量曲面图谱",
+          "analysis": "浅绿模块包住黄色运算框，底部的对称性约束线绕开主链。下方按同一晶系顺序排布结构和三组彩色曲面，便于逐项核对输入与输出。",
+          "draw": "在上半幅从左向右画出晶体建图、特征提取和张量预测，另从输入引出对称性约束线。下半幅用四组同构小图阵列并列展示晶体和各阶性质。",
+          "revise": "加宽下排三组曲面的分隔空隙，放大各晶系名称。保持六种晶系的行列次序及二至四阶性质对应关系，约束线仍接入预测前的表示。"
+        }
+      }
+    },
+    {
+      "id": "a7651ec02822",
+      "title": "Caduceus: Bi-Directional Equivariant Long-Range DNA Sequence Modeling",
+      "authors": "Yair Schiff, Chia Hsiang Kao, Aaron Gokaslan, Tri Dao, Albert Gu, Volodymyr Kuleshov",
+      "rank": "Paper",
+      "sha256": "19025d14b7ef1c2a3fea16a83c10435eb29c332228abe6bf26bb96e163a4337c",
+      "sourcePdfSha256": "c7db2624294f877f7addb18b45563a535879b0c9185a266f27bfffc755b56501",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/a7651ec02822.png",
+      "paper": "https://proceedings.mlr.press/v235/schiff24a.html",
+      "conference": "https://proceedings.mlr.press/v235/schiff24a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 从单向序列模块到双支路等变结构",
+      "content": {
+        "zh-CN": {
+          "heading": "从单向序列模块到双支路等变结构",
+          "analysis": "三个圆角框依次增宽，浅绿梯形代表投影，浅蓝矩形标出卷积和状态空间模块。对齐的双支路让顶部加法与通道拼接的差异一目了然。",
+          "draw": "按由下至上的信号方向并排画三种模块。先确立单向门控支路，再铺开镜像路径，用翻转或反向互补标记处理节点，分别画出相加和拼接符号。",
+          "revise": "把上方图例独立成行，避免中间输出箭头贴近图例。增强共享参数虚线边界的辨识度，逐一保留翻转位置、通道拆分、反向互补及两种融合运算。"
+        }
+      }
+    },
+    {
+      "id": "201c89a2e785",
+      "title": "HAMLET: Graph Transformer Neural Operator for Partial Differential Equations",
+      "authors": "Andrey Bryutkin, Jiahao Huang, Zhongying Deng, Guang Yang, Carola-Bibiane Schönlieb, Angelica I Aviles-Rivero",
+      "rank": "Paper",
+      "sha256": "455cda80c46b80355863433fdab7d8f0ae8628b4f1ee6fd1082aaa8ba86de625",
+      "sourcePdfSha256": "aac43ee6640118d7abbeff6be874e26351103176ed49491d9cd5fc645aebfbb8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/201c89a2e785.png",
+      "paper": "https://proceedings.mlr.press/v235/bryutkin24a.html",
+      "conference": "https://proceedings.mlr.press/v235/bryutkin24a.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 观测图与查询坐标汇合的双层网络",
+      "content": {
+        "zh-CN": {
+          "heading": "观测图与查询坐标汇合的双层网络",
+          "analysis": "绿点和红叉分别占据左上与左下，蓝色节点随图变换逐层加深，底部红色网格按时间推进。两条路径在交叉注意力处汇合，明确各自提供的信息。",
+          "draw": "上排把散点连接成图，放大其中一层的注意力运算。下排将查询点阵编码后作为查询向量，与上排送来的键和值汇合，沿横轴画传播器和各时刻输出网格。",
+          "revise": "拉开上排返回下排的长线与节点嵌入文字的间隔，放大传播器之间的共享权重标记。维持键值与查询来源、稳态和时变系统的分界及各输出时刻顺序。"
+        }
+      }
+    },
+    {
+      "id": "ec9f6da1c2f7",
+      "title": "KernelWarehouse: Rethinking the Design of Dynamic Convolution",
+      "authors": "Chao Li, Anbang Yao",
+      "rank": "Paper",
+      "sha256": "65a7e2f7d2162d07ac3278afa7bb2ffda8bef140cd47f26c91ba991fc06b1753",
+      "sourcePdfSha256": "99e001c5b1880cc747f162c151aac70dc490e1b3b0f175a3d4d06b35fee436dd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/ec9f6da1c2f7.png",
+      "paper": "https://proceedings.mlr.press/v235/li24cg.html",
+      "conference": "https://proceedings.mlr.press/v235/li24cg.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 卷积核仓库与分块组装放大图",
+      "content": {
+        "zh-CN": {
+          "heading": "卷积核仓库与分块组装放大图",
+          "analysis": "右边三层仓库用浅黄和橙色区分阶段，虚线把中间层接到左侧大框，蓝色核单元和暖色拼块展示了从取用到组装的变化。",
+          "draw": "先在右侧纵排网络阶段及同层仓库，选中间一层向左引出放大框，在框内将注意力权重、核单元求和与立体拼块串联起来。",
+          "revise": "给两行加权求和式留出更宽的下标间距，减轻底部旁路与卷积符号的拥挤感，维持仓库共享层次及拼块对应关系。"
+        }
+      }
+    },
+    {
+      "id": "25c105049518",
+      "title": "Learning to Play Atari in a World of Tokens",
+      "authors": "Pranav Agarwal, Sheldon Andrews, Samira Ebrahimi Kahou",
+      "rank": "Paper",
+      "sha256": "2992fb16478954b48bc9ec4f83f38d3a5ecdbb8ac741db5417e888249bba0df8",
+      "sourcePdfSha256": "31992842558bb81d12bde1f8eb4174911b3c960ad61c927b715a2de55c863cc0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/25c105049518.png",
+      "paper": "https://proceedings.mlr.press/v235/agarwal24b.html",
+      "conference": "https://proceedings.mlr.press/v235/agarwal24b.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 跨时间步共享解码器与策略双头",
+      "content": {
+        "zh-CN": {
+          "heading": "跨时间步共享解码器与策略双头",
+          "analysis": "宽灰条贯穿三个时间步，青绿色令牌框上下呼应，橙红圆点把辅助预测从策略路径中分出，便于跟踪每一步的多个输出。",
+          "draw": "按时间从左向右排三列令牌，把公共解码器横贯中层，每列向上连接独立的编码器、记忆格和双输出头，并在旁边引出圆形预测节点。",
+          "revise": "放大记忆格旁的时间下标，错开相邻奖励和终止标记，原始令牌与后续预测令牌的标识、各时间步的输入输出次序均应保留。"
+        }
+      }
+    },
+    {
+      "id": "5303a4768d1d",
+      "title": "MF-CLR: Multi-Frequency Contrastive Learning Representation for Time Series",
+      "authors": "Jufang Duan, Wei Zheng, Yangzhou Du, Wenfa Wu, Haipeng Jiang, Hongsheng Qi",
+      "rank": "Paper",
+      "sha256": "1fc8eecbe8674143e21021294a6c31e67c4095516681d63114918d7b7a3a37e8",
+      "sourcePdfSha256": "463515f41569df7ddcc8c8bae2cd318c54d7016dc4e95faf8f426374254b1a3a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/5303a4768d1d.png",
+      "paper": "https://proceedings.mlr.press/v235/duan24b.html",
+      "conference": "https://proceedings.mlr.press/v235/duan24b.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 跨频对比模块放大图与时序增强",
+      "content": {
+        "zh-CN": {
+          "heading": "跨频对比模块放大图与时序增强",
+          "analysis": "左边深青色模块竖排呈现频率层次，中间用虚线放大一层，以淡紫和浅绿区分两种损失。右边橙色波形叠片把两种扰动与编码主线分开。",
+          "draw": "将多频时间序列拆成逐层接入的分支，选中一层放大显示编码、投影和拼接。以三色虚箭头区分配对与相似度关系，右侧单列时间轴和数值扰动示例。",
+          "revise": "提高增强栏灰色弯箭头和波形文字的对比度，给两组向量间的配对弧线增加间距。不得调换相邻频率的输入、两项损失对应区域和拼接后的输出索引。"
+        }
+      }
+    },
+    {
+      "id": "355e07135e4e",
+      "title": "Multi-Track Message Passing: Tackling Oversmoothing and Oversquashing in Graph Learning via Preventing Heterophily Mixing",
+      "authors": "Hongbin Pei, Yu Li, Huiqi Deng, Jingxin Hai, Pinghui Wang, Jie Ma, Jing Tao, Yuheng Xiong, Xiaohong Guan",
+      "rank": "Paper",
+      "sha256": "0a48ef49fa865768f7d1c4b06f0f6481fd0dcc009bdc573990b75a8457d9d14e",
+      "sourcePdfSha256": "3416fddcf186dc1ffe2ed8fe4f9cb8758e2306f499142658746aca8b829b835c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/355e07135e4e.png",
+      "paper": "https://proceedings.mlr.press/v235/pei24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/35130",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "square",
+      "featured": false,
+      "keywords": "网络结构 多轨图网络的逐层输入展开",
+      "content": {
+        "zh-CN": {
+          "heading": "多轨图网络的逐层输入展开",
+          "analysis": "蓝绿粉三个横带自下向上递交信息，最下方嵌入黄色前序阶段。各层内部用六角框表示数据、矩形表示计算，细黑横箭头与粗彩色上箭头区分层内和层间依赖。",
+          "draw": "从顶层图分类主干开始向下展开所属关系和轨道原型的计算。各横带左侧对齐两项输入，中间写出核心运算，右侧安置输出。把上阶段模型嵌入左下角，分别接到伪标签和代表节点。",
+          "revise": "将穿过绿色输入框后方的粉色长箭头移到独立通道，避免读者误判为两个输入之间的变换。保持原型、辅助表示与所属矩阵的对应，保留注意力公式及前序阶段两个出口。"
+        }
+      }
+    }
+  ]
+}

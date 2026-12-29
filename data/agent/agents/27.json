@@ -1,0 +1,202 @@
+{
+  "purpose": "agents",
+  "page": 27,
+  "pages": 27,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "6aea044ee620",
+      "title": "HERA: Harness–Environment Co-Evolution for Reliable Agentic Abstention",
+      "authors": "Han Luo, Bingbing Wen, Guang Yang, Zora Zhiruo Wang, Pan Lu, Lucy Lu Wang",
+      "rank": "Paper",
+      "sha256": "495ee7dd5c860542da00a85bb04f366fbdb88cdfe9ca29f952e1c0892694dac9",
+      "sourcePdfSha256": "d88fe24ceb61481fb1e4e05120950523fd175cb98df0c97bf03ed0d2dcbb7b6d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=aqyvExE4ST",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/6aea044ee620.png",
+      "paper": "https://openreview.net/forum?id=aqyvExE4ST",
+      "conference": "https://openreview.net/forum?id=aqyvExE4ST",
+      "pdf": "https://openreview.net/pdf?id=aqyvExE4ST#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 环境与智能体执行框架的双层演化",
+      "content": {
+        "zh-CN": {
+          "heading": "环境与智能体执行框架的双层演化",
+          "analysis": "紫色上层展示成对任务的生成、认证与选择，土黄下层围绕候选执行框架展开训练循环。左侧共用训练和失败诊断入口，双色反馈线把同一轮诊断送至不同更新位置。",
+          "draw": "在画面左缘放环境池和当前执行框架，汇入成对训练轨迹与失败诊断。上方横带分别标出可行任务和不可行变体，再接配对认证和评测筛选。下方围绕优化器画出候选、训练与诊断循环，最右单列验证集选择。",
+          "revise": "给共用诊断引出的紫线和褐线独立走线空间，避免与上层当前框架的输入混淆。保留有解和无解的认证条件、拒答失败筛选、候选父代回路以及两类更新各自的轮次下标。"
+        }
+      }
+    },
+    {
+      "id": "8f4fede561a9",
+      "title": "EvoBelief: Falsifiable World Models for Self-Improving LLM Agents",
+      "authors": "Janet Wang, Jiang Guo, Yi Xiang, Jiaqing Yuan, Mingwen Dong, Hideo Kobayashi, Shuaichen Chang, Chandan K. Reddy, Jiarong Jiang",
+      "rank": "Paper",
+      "sha256": "07447c7fd68e25c4b3e4190a679c6e168749cb42b00ed74181ec7e8e757875ae",
+      "sourcePdfSha256": "4231d7d783259d01d4c799c27692f365c9d2b7c122fa0589fcc270caa9a61de6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.12789v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/8f4fede561a9.png",
+      "paper": "https://arxiv.org/abs/2610.12789v1",
+      "conference": "https://openreview.net/forum?id=V6sCud3xDW",
+      "pdf": "https://arxiv.org/pdf/2610.12789v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 从错误预期到跨任务更新的三栏证据图",
+      "content": {
+        "zh-CN": {
+          "heading": "从错误预期到跨任务更新的三栏证据图",
+          "analysis": "灰色宽箭头将原有判断、实验核对、后续决策串联，红色错配与绿色核验形成对照。中央表格逐行排列观察结果，右边三张任务卡说明更新的影响范围。",
+          "draw": "按时间顺序画三栏，左边用对话框和结果图标表现预期冲突，中间将预测与观察并排后引出验证表，右边在共享知识条下分列原任务与两项新任务。",
+          "revise": "放大中栏表格的观测列与勾叉符号，给右侧三张结果卡留出相同内边距。保留原有假设、各行条件和结果、更新判断的适用范围及新旧任务之分。"
+        }
+      }
+    },
+    {
+      "id": "b1a3a1d8982c",
+      "title": "UOPD: Uncertainty-Aware Intervention for On-Policy Distillation of Multi-Turn Agents",
+      "authors": "Wenbo Zhang, Pengcheng Xu, Weizhi Du, Jing Zhang, Hengrui Cai",
+      "rank": "Paper",
+      "sha256": "4ee46fc72ebbbf6059b854b43e58f9e6cf8bc6cc3047bd774d588ad6c4bb795b",
+      "sourcePdfSha256": "47086b89e79f1fc4b40bffcfea2bb588378d014a3e729f3398c8995661d7fe3c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.34036v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/b1a3a1d8982c.png",
+      "paper": "https://arxiv.org/abs/2609.34036v1",
+      "conference": "https://openreview.net/forum?id=BrrTNh0wou",
+      "pdf": "https://arxiv.org/pdf/2609.34036v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 学生独立行动与教师按需介入的双行对照",
+      "content": {
+        "zh-CN": {
+          "heading": "学生独立行动与教师按需介入的双行对照",
+          "analysis": "灰框上行只画蓝色学生动作，蓝框下行在菱形阈值节点分出绿色教师支路。橙色观测圈沿两条轨迹复用，右侧同色公式把实际执行者与蒸馏方向配对。",
+          "draw": "按交互、轨迹、蒸馏三列画上下对照。下行在学生动作之后加入不确定性判断，从缓冲区以虚线接入阈值，教师动作和学生动作汇回环境，右端依执行来源分别列式。",
+          "revise": "为下行阈值菱形与教师图标之间增加留白，增强浅色轨迹框内说明文字对比。保持观测回到学生的路径、介入不等式和两种散度公式中教师学生的参数顺序。"
+        }
+      }
+    },
+    {
+      "id": "6cbbbbb32a42",
+      "title": "RIGen: Beyond Action Following with Reciprocal Interaction in Generative Gameplay",
+      "authors": "Mengfei Li, Yi Zhang, Xingtong Ge, Lunjie Zhu, Fangyu Lin, Peng Li, Guanglu Song, Yu Liu, Wei Xue, Wenhan Luo, Yike Guo",
+      "rank": "Paper",
+      "sha256": "cdd48c47357c4e065551a38421f86c9d78100c793b96f55a0a814b49ae9fe41f",
+      "sourcePdfSha256": "e0b10d4904c7f79b63e1b021908944d9f8f7372c1cca827806fba2a7a47ecd23",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.20811v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/6cbbbbb32a42.png",
+      "paper": "https://arxiv.org/abs/2610.20811v2",
+      "conference": "https://openreview.net/forum?id=zyVVqalY7p",
+      "pdf": "https://arxiv.org/pdf/2610.20811v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 游戏状态、交互决策与视听生成的回馈关系",
+      "content": {
+        "zh-CN": {
+          "heading": "游戏状态、交互决策与视听生成的回馈关系",
+          "analysis": "金色、青绿和蓝色标题带分别标出规则、推理与生成三栏。中央以小场景分叉表示结果预测和应对计划，右侧帧序列对齐波形，底部逆向虚线闭合观察反馈。",
+          "draw": "并列三块等高面板，左边画状态仪表，中间把当前情境展开为预测和计划两组小图，右边把连续画面排在音频波形上方。由上方接入玩家动作，下方以虚线返回观察和事件。",
+          "revise": "放大中栏四个微型场景的动作标签，给底部两条反馈线的箭头留出落点。玩家控制输入仍同时通向推理与生成，事件更新和生成观察要分别返回原来的接收模块。"
+        }
+      }
+    },
+    {
+      "id": "f473acedebc6",
+      "title": "Coding Agent Memory Post-training: Unlocking the Memory Potential of Pre-trained File Operations for Long-Horizon Tasks via Reinforcement Learning",
+      "authors": "Lirui Luo, Kelong Mao, Heming Xia, Rongqing Li, Xinwei Yang, Luyu Chen, Kieran Wong, Yudong Guo, Xinrui Wang, Jiayin Zhu, Simiu Gu, Sulong Xu, Cong Fang",
+      "rank": "Paper",
+      "sha256": "8bbc1ccc8d4f3f64260ac38559c484381f1a5e1af17e06ef7d6d598f3eba9b32",
+      "sourcePdfSha256": "8db3eba248c106ca0cb31c23260b9c46cd7a788fe86032f76b824bc89591c7fb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=wc1mFO47j4",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/f473acedebc6.png",
+      "paper": "https://openreview.net/forum?id=wc1mFO47j4",
+      "conference": "https://openreview.net/forum?id=wc1mFO47j4",
+      "pdf": "https://openreview.net/pdf?id=wc1mFO47j4#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 跨上下文文件记忆与异步策略训练",
+      "content": {
+        "zh-CN": {
+          "heading": "跨上下文文件记忆与异步策略训练",
+          "analysis": "顶部蓝橙相间的观察与动作序列在红色虚线处跨越上下文边界，读写标注连接到中央策略。右侧环形任务分区与底部队列分离，便于追踪经验和权重回流。",
+          "draw": "先沿上边画观察与动作交替序列，用竖虚线隔开写入和稍后的读取。中间横贯策略，向右连接任务环、向下连接持久文件，再沿底边排队列和学习器。",
+          "revise": "加深文件区两条虚线并给边界两侧的时间下标留白。保持写入早于读取、任务步与观察方向相反，以及带奖励的回合进入队列后由学习器回传权重的关系。"
+        }
+      }
+    },
+    {
+      "id": "e0ca1995934d",
+      "title": "EvoHarness-RL: Learning Runtime Harness Coordination for Self-Evolving Agents",
+      "authors": "Xuying Ning, Dongqi Fu, Tianxin Wei, Yuanchen Bei, Xiyuan Yang, Wujiang Xu, Yueqi Song, Bingxuan Li, Zihao Li, Hanqing Zeng, Xiang Shen, Yajuan Wang, Yifan Wu, Qifan Wang, Jiayi Liu, Hong Li, Yinglong Xia, Xiangjun Fan, Hanghang Tong, Jingrui He",
+      "rank": "Paper",
+      "sha256": "fc45725b119f9d2f28814ca6960993ffa8f0957baed22c027a3ddb2ff0da0fc5",
+      "sourcePdfSha256": "4e85272fd83c8c89074082bb9143e8397aaa9223a92be8a1d0234b882efff7c1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=i7p6mKUQFJ",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/e0ca1995934d.png",
+      "paper": "https://openreview.net/forum?id=i7p6mKUQFJ",
+      "conference": "https://openreview.net/forum?id=i7p6mKUQFJ",
+      "pdf": "https://openreview.net/pdf?id=i7p6mKUQFJ#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 动作时间线与三类智能体状态交互",
+      "content": {
+        "zh-CN": {
+          "heading": "动作时间线与三类智能体状态交互",
+          "analysis": "上排五个叠卡沿时间排列，用紫绿字标出穿插的内部动作。下方浅黄状态框与独立环境框通过竖向箭头连接相应时刻，右侧三项奖励汇入顶部回线，使执行与学习方向分明。",
+          "draw": "左下放任务卡并向上连接策略，从策略向右展开带时刻标记的多条轨迹。沿下排并列信念、进度、经验和环境，在对应时刻画读写箭头；右边竖排三项奖励，从轨迹得分回接策略更新。",
+          "revise": "将上方更新回线与轨迹标题分开，放大第三步环境观测及下排状态文字。保留五个动作的原始时间顺序、各自与状态或环境交互的箭头方向，以及奖励端的三项组成。"
+        }
+      }
+    }
+  ]
+}

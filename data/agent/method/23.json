@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 23,
+  "pages": 29,
+  "next": "data/agent/method/24.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "2f5424736f04",
+      "title": "Robust Ensemble Guidance for Scientific Inverse Problems",
+      "authors": "Zixiang Li, Wei Wang, Yunchao Wei, Yao Zhao, Yue Song",
+      "rank": "Paper",
+      "sha256": "430d3bba1fda127dca0f03c84d61ebeec9ad3706ba505f5f983e4e1946ae4a0d",
+      "sourcePdfSha256": "69d48bd759d37ef944aaa946cc0b42cd749f78716b6d6628b1b91950b5d2869c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.05371v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/2f5424736f04.png",
+      "paper": "https://arxiv.org/abs/2610.05371v1",
+      "conference": "https://openreview.net/forum?id=ryqdH3sHmj",
+      "pdf": "https://arxiv.org/pdf/2610.05371v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 粒子校正主线与加权裁剪放大图",
+      "content": {
+        "zh-CN": {
+          "heading": "粒子校正主线与加权裁剪放大图",
+          "analysis": "上排四色圆点贯穿粒子图、预测曲线与校正结果，深蓝回线标明下一轮迭代。下排蓝底对照不同离散度，桃色区以并列针状图显示越界残差受限的位置。",
+          "draw": "横向放置粒子状态、观测预测、残差与校正结果，在两步校正框下引出同编号放大区。先以散点与柱形对应预测离散程度和权重，再用共享坐标比较裁剪前后残差，末栏以空实点示意更新。",
+          "revise": "给两条底部长回线留出垂直间隔，将共享阈值小图与两幅残差图的横轴标注分开。保持粒子颜色、权重分支去向、上下阈值和更新前后空实点的对应。"
+        }
+      }
+    },
+    {
+      "id": "304892d6f55d",
+      "title": "MaDeL: Manifold-Decomposed Feature Losses for Generative Modeling",
+      "authors": "Beomsu Kim, Jong Chul Ye, Kwanyoung Kim",
+      "rank": "Paper",
+      "sha256": "d4d72e1cef53e5223ca1374364092fb86b335408727c6e93f794cb1ce4b4a8bb",
+      "sourcePdfSha256": "5837dd77ade5690e02887bd6a02a252b7eb9465516352d8cb82817dd8c1561de",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.04419v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/304892d6f55d.png",
+      "paper": "https://arxiv.org/abs/2610.04419v1",
+      "conference": "https://openreview.net/forum?id=fdk9rMjAJM",
+      "pdf": "https://arxiv.org/pdf/2610.04419v1#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 流形内外分量的双色梯度示意",
+      "content": {
+        "zh-CN": {
+          "heading": "流形内外分量的双色梯度示意",
+          "analysis": "竖向虚线分开表征学习和生成器训练，青色与珊瑚色从解码头延续到损失项，底部曲面把切向与法向两种更新画到同一局部。",
+          "draw": "先从受扰样本引出共享编码器，用两色分别连接原样本预测和扰动预测。右侧上下排布目标与生成样本，按颜色比较特征，将两项损失引至曲面小图。",
+          "revise": "加深浅橙色的正交分量公式，分开底部梯度标注与曲面经纬线。保留左右两处颜色对应、两项损失求和方式及局部向量的原始方向。"
+        }
+      }
+    },
+    {
+      "id": "87e5aa69146a",
+      "title": "When Can Attention Heads Be Statically Defined?",
+      "authors": "Weixian Waylon Li, Yintao Tai, Marcio Fonseca, Shay B. Cohen",
+      "rank": "Paper",
+      "sha256": "0d9e554a878e81bc6a33353ea6a53d907f9499be626a1739341b350c6873edc3",
+      "sourcePdfSha256": "c3f5a0a2710107fa0582205809e4790032c92923e7c7628fcf72db41ebfa8c0e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=LRFbpNsCXd",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/87e5aa69146a.png",
+      "paper": "https://openreview.net/forum?id=LRFbpNsCXd",
+      "conference": "https://openreview.net/forum?id=LRFbpNsCXd",
+      "pdf": "https://openreview.net/pdf?id=LRFbpNsCXd#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 从跨输入注意力模式到混合头选择",
+      "content": {
+        "zh-CN": {
+          "heading": "从跨输入注意力模式到混合头选择",
+          "analysis": "三栏用粗箭头串起观察、筛选和替换。蓝灰三角热图对照两组输入，横条从短到长排列候选分数，最右侧以绿橙色块区分普通头和固定模式头的计算。",
+          "draw": "左栏为两个注意力头各画两幅输入热图，中栏按得分升序排列横条并括出候选范围。右栏对齐完整查询键值路径和仅值输入路径，在底部拼成混合层。",
+          "revise": "给筛选括号与跨栏箭头留出间距，放大示意热图中的阶梯边缘。保留按分数升序选头、固定因果模式仅使用值输入及普通头路径保持不变的关系。"
+        }
+      }
+    },
+    {
+      "id": "6bd68f850295",
+      "title": "Alleviating Semantic Narrowing in LLM Watermarking with Hamming-Neighborhood Acceptance",
+      "authors": "Zewen Sun, Tongyang Zhao, Liyao Xiang, Mingxuan Ma, Lingzhe Wang, Zhiyuan Li",
+      "rank": "Paper",
+      "sha256": "4c5f19ee60d4324f00749312e80948c2a1c1ba8a48e51016150c63630d799b75",
+      "sourcePdfSha256": "16c67990ab3fb0607dcc9dadba5d5edfa4b5d9b380835497e18e7c8e85fdd951",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=fNfzxuMns4",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/6bd68f850295.png",
+      "paper": "https://openreview.net/forum?id=fNfzxuMns4",
+      "conference": "https://openreview.net/forum?id=fNfzxuMns4",
+      "pdf": "https://openreview.net/pdf?id=fNfzxuMns4#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 语义区域与匹配位分布的四步对照",
+      "content": {
+        "zh-CN": {
+          "heading": "语义区域与匹配位分布的四步对照",
+          "analysis": "左侧粉色狭长区域与灰色候选点展示语义覆盖差异，右侧浅蓝大框从编码向量过渡到绿色阈值区。底部蓝色节点链把单次选择和整体统计连在一起。",
+          "draw": "用窄栏画候选点和预设有效区，在右侧分三格依次展示句子表示、投影示意与匹配频数。将频数图高亮部分对应到语义覆盖图，下方横贯一条已接受的转移链。",
+          "revise": "把匹配频数图的阈值说明移到曲线上方，给选择区域与覆盖图间的蓝字留白。保留原示例位串、两种判定、虚线阈值及下方两个统计式的区别。"
+        }
+      }
+    },
+    {
+      "id": "ecaf80391f4d",
+      "title": "AlignDiag: Stage-Aware Multi-Source Diagnosis for Cross-Hardware Training Migration",
+      "authors": "Tianyi Zhou, Zhixin Wang, Junwei Chen, Siyuan Feng",
+      "rank": "Paper",
+      "sha256": "1004cd3011b5f34b39450a58908c7c375cd87ad12ad56cf2712f78aa0982361a",
+      "sourcePdfSha256": "acd78e839f50bd39d6df5a63b14d2e97ff3253dde390fb8427c308e2ecd649a3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=zRJCi0y6Em",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/ecaf80391f4d.png",
+      "paper": "https://openreview.net/forum?id=zRJCi0y6Em",
+      "conference": "https://openreview.net/forum?id=zRJCi0y6Em",
+      "pdf": "https://openreview.net/pdf?id=zRJCi0y6Em#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 跨硬件迁移的双向检查与故障定位",
+      "content": {
+        "zh-CN": {
+          "heading": "跨硬件迁移的双向检查与故障定位",
+          "analysis": "左边窄列标出取证层次，中间红蓝两区分开前向与反向检查，青红色块和曲线对照两端数据。右侧橙框串联定位与重扫，绿色菱形标明对齐结果。",
+          "draw": "沿模型计算顺序列出证据位置，向右展开矩阵差异和梯度比较两块。把检查结果汇入纵向判定条，为未对齐项画局部验证、替换、重启和重扫回路。",
+          "revise": "将联合判定条旁的对错符号与细连线分开，放大反向阶段公式中的上下标。维持检查阈值、优化器状态对照和候选验证至重扫的先后关系。"
+        }
+      }
+    },
+    {
+      "id": "a84b1d904e8e",
+      "title": "Same Beliefs, Different Policies: Learning Reusable Representations for Early Stopping in LLM Reasoning",
+      "authors": "Jingwei Ni, Dmitry Abulkhanov, Vladislav Smirnov, Markus Leippold, Elliott Ash, Timothy Baldwin, Artem Shelmanov, Mrinmaya Sachan",
+      "rank": "Paper",
+      "sha256": "c29a733aeb7f1eac704ec415038eac265c13c76fd5458117b4644f8794b6e6f0",
+      "sourcePdfSha256": "3b033d9dfb3d9d2517197cd721ac1c4aa558b34edfd0ee7c61bb0c7ab3b9ad15",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.30450v3",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/a84b1d904e8e.png",
+      "paper": "https://arxiv.org/abs/2610.30450v3",
+      "conference": "https://openreview.net/forum?id=ccyaUp74tp",
+      "pdf": "https://arxiv.org/pdf/2610.30450v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 一次信念训练与多种停止策略",
+      "content": {
+        "zh-CN": {
+          "heading": "一次信念训练与多种停止策略",
+          "analysis": "三栏依次使用灰蓝、米色和淡绿色背景。左侧轨迹与表格上下对照，中栏四个损失共享同一表示，右侧雪花和火焰区分冻结探针与可训练策略。",
+          "draw": "在左上标出推理序列和正确位置，正下方配四列标签表。中栏从推理器与探针向上分四路监督，右栏画两套特征接口及两个带词元价格的停止策略。",
+          "revise": "拉开中栏四支监督线的间距，给右栏价格刻度和训练标记留白。保持四类离线标签的顺序、两种接口之间的择一关系和策略重拟合范围。"
+        }
+      }
+    },
+    {
+      "id": "ae5de10dc27d",
+      "title": "AURAL: Adaptive Latent Reasoning with Joint Chunk for Speech Language Models",
+      "authors": "Yuxiang Wang, Kunyu Feng, Yuancheng Wang, Zihang Liu, Shengbo Cai, Qinke Ni, Wan Lin, Tao Feng, Yingda shen, Ming-Hao Hsu, Zhixian Zhao, Liqiang Zhang, Teddy Sun, Steve Yves, Zhizheng Wu",
+      "rank": "Paper",
+      "sha256": "a23ab9bbd504147af8b75e1d01f0a780690b930b41a57c2076449cdf078ab4b0",
+      "sourcePdfSha256": "bb9409ec5aa619be48786c382b403a47d557a113771d518546b4b05aad994cc8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=3uuuDJFo5I",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/ae5de10dc27d.png",
+      "paper": "https://openreview.net/forum?id=3uuuDJFo5I",
+      "conference": "https://openreview.net/forum?id=3uuuDJFo5I",
+      "pdf": "https://openreview.net/pdf?id=3uuuDJFo5I#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 联合潜块训练与质量效率对照",
+      "content": {
+        "zh-CN": {
+          "heading": "联合潜块训练与质量效率对照",
+          "analysis": "左上蓝色主干横贯潜变量头与语言头，蓝圆和橙方区分推理与回答。下方强化学习保留同一符号体系，右侧雷达图与短条图分别呈现质量、加速和首词耗时。",
+          "draw": "左上沿共享主干布置压缩目标、联合块预测和语言输出，插入一个混合分布采样示意。左下把多条推理长度与奖励更新相连，右栏将多任务雷达图置于两种效率条形图之上。",
+          "revise": "减淡雷达图各层填充并移开压住外圈的数值，将首词耗时与相对加速的标注分列。保留各任务轴顺序、方法线型、延迟单位、联合块索引和奖励公式。"
+        }
+      }
+    },
+    {
+      "id": "a13307173650",
+      "title": "H-GLow: Accelerating Graph Generation via Hazard-Guided Discrete Flow Matching",
+      "authors": "Sirine Ayadi, Stephan Günnemann",
+      "rank": "Paper",
+      "sha256": "7a4b281e718972c500dc955c8dea4ccab290d179d1600916dc957fa146741f2a",
+      "sourcePdfSha256": "3812f78b897f9ef19f0df6bbc451b7d9ba8bb20e337940e9bf61164f11b09838",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.33599v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/a13307173650.png",
+      "paper": "https://arxiv.org/abs/2610.33599v1",
+      "conference": "https://openreview.net/forum?id=ziWJ6tZUwg",
+      "pdf": "https://arxiv.org/pdf/2610.33599v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 动态图训练插值与采样步骤分层示意",
+      "content": {
+        "zh-CN": {
+          "heading": "动态图训练插值与采样步骤分层示意",
+          "analysis": "淡蓝训练区用相向箭头汇聚两端的图，米色采样区沿时间轴推进。节点色彩跨时刻延续，紫圈与中央数字将整体活跃度联系到单个候选分量。",
+          "draw": "先在训练行摆出起点图、中间图和终点图，将两个权重分别标在指向中间图的箭头下。采样行放大一个时间间隔，依序列出选择分量、编辑和调整时间。",
+          "revise": "加宽中央活跃度示例与三步公式间的空隙，区分节点概率和紫色圈选值。维持分解散度两项、插值权重方向以及采样前后的时刻位置。"
+        }
+      }
+    }
+  ]
+}

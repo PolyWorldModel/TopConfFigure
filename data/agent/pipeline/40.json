@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 40,
+  "pages": 56,
+  "next": "data/agent/pipeline/41.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "3a1b95ab24ee",
+      "title": "Robust Causal Discovery in Real-World Time Series with Power-Laws",
+      "authors": "Matteo Tusoni, Giuseppe Masi, Andrea Coletta, Aldo Glielmo, Viviana Arrigoni, Novella Bartolini",
+      "rank": "Paper",
+      "sha256": "670099336b756882130fd19c0ce8a8519675ba6366d0ae87361c866ca5298d2c",
+      "sourcePdfSha256": "45881dea1c333e0e7f6272d4366e6916d7e4a5a539319bb5c2afbf7980033b7b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/3a1b95ab24ee.png",
+      "paper": "https://proceedings.mlr.press/v306/tusoni26a.html",
+      "conference": "https://proceedings.mlr.press/v306/tusoni26a.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "算法流程 由时间窗口展开频谱与因果估计",
+      "content": {
+        "zh-CN": {
+          "heading": "由时间窗口展开频谱与因果估计",
+          "analysis": "蓝橙两条序列从原始信号延续到频谱拟合及两组参数曲线，绿色虚框和斜引线把一个窗口放大。黑色圆形步骤号配合两侧折箭头，将多幅统计图串成读图顺序。",
+          "draw": "纵向放置原始双序列，在时间轴上用绿色虚框圈出示例窗口。从选中窗口引出同色边框的频谱散点及拟合线，下接振幅和指数两条共用时间轴的子图，末端绘制估计因果图。",
+          "revise": "将频谱拟合图例移出点群所在区域，增大窗口编号与上方时间刻度的间隔。蓝橙系列的拟合参数、振幅和指数的分层以及节点一指向节点二的方向均须保留。"
+        }
+      }
+    },
+    {
+      "id": "622ef20194b3",
+      "title": "Shared Semantics, Divergent Mechanisms: Unsupervised Feature Discovery by Aligning Semantics and Mechanisms",
+      "authors": "Hyunjin Cho, Youngji Roh, Jaehyung Kim",
+      "rank": "Paper",
+      "sha256": "d10b2e74774abc10c33d269fe122a8544277f44ec6b6ca18aa0b9fcfec590b20",
+      "sourcePdfSha256": "51e817983f79710f1f94e7fe38ad117a9b8e536e44e85c2f50864508bb364d9d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/622ef20194b3.png",
+      "paper": "https://proceedings.mlr.press/v306/cho26g.html",
+      "conference": "https://proceedings.mlr.press/v306/cho26g.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 续写样本的双色双空间聚类",
+      "content": {
+        "zh-CN": {
+          "heading": "续写样本的双色双空间聚类",
+          "analysis": "淡紫底板把采样、双表示和聚类分成三栏。橙色语义路径从上方横穿，蓝色机制路径从模型内部引出，末端色条和星标让同一样本在两空间中的位置可比。",
+          "draw": "将前缀和目标模型排在左栏下方，向上展开多条续写。中栏上置句向量模块，下绘内部特征归因，分别用橙蓝箭头接至向量条。右栏并列两个簇图并在下方汇入联合目标。",
+          "revise": "提高中栏浅灰模型连线与归因公式的对比度，给右侧两颗星标留出空隙。维持同一续写对应两种嵌入的关系，保留两个失真项、各自权重和熵项。"
+        }
+      }
+    },
+    {
+      "id": "c6ba2b3afdcc",
+      "title": "Towards High-Fidelity CAD Generation via LLM-Driven Program Generation and Text-Based B-Rep Primitive Grounding",
+      "authors": "Jiahao Li, Qingwang Zhang, Qiuyu Chen, Guozhan Qiu, Yunzhong Lou, Xiangdong Zhou",
+      "rank": "Paper",
+      "sha256": "dc9dc55d6015aef459942e0aebd22272dcf9793e60a7187b7ce6647fb7ed10a7",
+      "sourcePdfSha256": "bbe53d4c4c98a5fc1475de933e0761951f7e13283454e6e2ff1c59c4720b9b42",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/c6ba2b3afdcc.png",
+      "paper": "https://proceedings.mlr.press/v306/li26jd.html",
+      "conference": "https://proceedings.mlr.press/v306/li26jd.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "square",
+      "featured": false,
+      "keywords": "算法流程 从文本查询到零件边界定位",
+      "content": {
+        "zh-CN": {
+          "heading": "从文本查询到零件边界定位",
+          "analysis": "浅灰需求框横跨页首，右侧淡紫代码区用橙色标记查询，左侧同色轮廓勾出零件凸台。中下方虚线小框把临时几何体与查询并置，便于追踪文字如何落到几何边界。",
+          "draw": "把自然语言规格置顶，右侧向下接程序生成框，向左经建模内核指向大幅成品。另在下方放置临时边界表示与文字查询，用橙色虚线连到局部高亮的中间模型，再向上对齐成品。",
+          "revise": "扩宽代码框右缘，避免橙色查询末字贴住虚线，拉开上方需求框与零件顶面的距离。保持圆角参数、凸台选边、临时模型与程序间双向交互和内核输出方向。"
+        }
+      }
+    },
+    {
+      "id": "1082243e03d7",
+      "title": "Contrastive Diffusion Alignment: Learning Structured Latents for Controllable Generation",
+      "authors": "Ruchi Sandilya, Sumaira Perez, Charles Lynch, Lindsay Victoria, Benjamin Zebley, Derrick Matthew Buchanan, Mahendra T. Bhati, Nolan Williams, Timothy Spellman, Faith M. Gunning, Conor Liston, Logan Grosenick",
+      "rank": "Paper",
+      "sha256": "20781bee26e4e851e4184a7937f0944b118d425f34ece650fac87e66e63f778f",
+      "sourcePdfSha256": "e87d91b7c4cdb4d5a3ad56bf0612f8be3d8c07c5269e016377c587306af44065",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/1082243e03d7.png",
+      "paper": "https://proceedings.mlr.press/v306/sandilya26a.html",
+      "conference": "https://proceedings.mlr.press/v306/sandilya26a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 扩散反演与低维轨迹编辑回路",
+      "content": {
+        "zh-CN": {
+          "heading": "扩散反演与低维轨迹编辑回路",
+          "analysis": "粉色渲染区与紫色编辑区由上下反向的数据流组成回路。红线送入低维轨迹，绿线将编辑结果送回，中央虚线单独标出重建路径，便于区分两种返回方式。",
+          "draw": "按原始输入、变分自编码器、扩散潜空间和对比嵌入空间划分四列。上行从左到右接入轨迹框，下行逆向经过提升、采样与解码，在反演和采样间另画竖直虚线。",
+          "revise": "给轨迹框内的起终点增加轮廓，并将下方标签控制线与绿色提升线分开。保持两组标签各自的作用对象、反演到采样的虚线方向以及高维到低维再返回的顺序。"
+        }
+      }
+    },
+    {
+      "id": "de5f291a6188",
+      "title": "Latent Diffusion Pretraining for Crystal Property Prediction",
+      "authors": "Shrimon Mukherjee, Kishalay Das, Partha Basuchowdhuri, Pawan Goyal, Niloy Ganguly",
+      "rank": "Paper",
+      "sha256": "1aa32690b6c390d865cff1371a82aba073a6226043bcfd63b6a2885a0234dea4",
+      "sourcePdfSha256": "fa9e43749f4378612903997542ef1a3f45c3ccf661af2ee624e49ee8d623bbdb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/de5f291a6188.png",
+      "paper": "https://proceedings.mlr.press/v306/mukherjee26b.html",
+      "conference": "https://proceedings.mlr.press/v306/mukherjee26b.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "square",
+      "featured": false,
+      "keywords": "算法流程 晶体潜空间扩散与微调双层图",
+      "content": {
+        "zh-CN": {
+          "heading": "晶体潜空间扩散与微调双层图",
+          "analysis": "黑色横线隔开预训练和微调，金黄梯形编码器及彩色方块列在两行重复出现。上排反向延伸的两支长箭头把扩散和去噪的方向区分开来。",
+          "draw": "把晶胞线框、彩球和坐标结构纵向排列在左框内，右接编码器与解码器。沿潜表示序列从彩色过渡到灰色，上下画相反方向的过程箭头，下排复用编码器并接读出层与预测头。",
+          "revise": "将左上角可选骨干清单与编码器之间的关系标得更清楚，增大方块列与时间标记间距。保留扩散两端的时间值、去噪箭头方向和下排读出后的预测路径。"
+        }
+      }
+    },
+    {
+      "id": "88562e9e0f14",
+      "title": "ALGO: Synthesizing Algorithmic Programs with LLM-Generated Oracle Verifiers",
+      "authors": "Kexun Zhang, Danqing Wang, Jingtao Xia, William Yang Wang, Lei Li",
+      "rank": "Paper",
+      "sha256": "9653ebcae42f99f4e0f3e837f1ed53e7f61ab99b019db565a9bb426978f16860",
+      "sourcePdfSha256": "7c2766917085a47903e93287445fc5a75a48543d41e43e567c821422ad8431a7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.14591v3",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/88562e9e0f14.png",
+      "paper": "https://arxiv.org/abs/2305.14591v3",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/abe1eb21ceb046209c96a0f5e7544ccc-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2305.14591v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 共享测试输入的双程序验证回路",
+      "content": {
+        "zh-CN": {
+          "heading": "共享测试输入的双程序验证回路",
+          "analysis": "问题框在上下两行重复，淡蓝验证器与编码器分别接到黄色自行车和汽车示意。中央共享输入分送两行，右端用绿勾红叉表示比对，底部回箭头明确失败信息的接收者。",
+          "draw": "用平行双轨表示参考程序与候选程序，在上下两行之间放输入生成器，从同一输入节点向上和向下分叉。把两个输出引到共同判定区，沿画布底部把验证结果和失败用例送回编码器。",
+          "revise": "拉开右侧判定符号和回路折线的间距，为左列问题框补足外边距。保持两种程序的速度与正确性限定、同一输入的两个去向以及回路只指向编码器。"
+        }
+      }
+    },
+    {
+      "id": "52a6c12f094f",
+      "title": "Aligning Synthetic Medical Images with Clinical Knowledge using Human Feedback",
+      "authors": "Shenghuan Sun, Gregory M. Goldgof, Atul Butte, Ahmed M. Alaa",
+      "rank": "Paper",
+      "sha256": "338eb2ff985113b73a8fc42c7d16240b2c949ae1ba8d7a12556652b36f0a19cf",
+      "sourcePdfSha256": "8ca900999d21a3d85f2459d1829b6bed574f2f1c5fd92ae0a53952482dafb721",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.12438v1",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/52a6c12f094f.png",
+      "paper": "https://arxiv.org/abs/2306.12438v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/2b1d1e5affe5fdb70372cd90dd8afd49-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2306.12438v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 合成医学图像的专家反馈与评分闭环",
+      "content": {
+        "zh-CN": {
+          "heading": "合成医学图像的专家反馈与评分闭环",
+          "analysis": "三列用淡灰虚线划分，紫色括号把合成样本归组，绿色与橙色标签贯穿清单、人工标注和概率。右列虚线从底部目标回到模型，交代反馈如何进入微调。",
+          "draw": "按检查、奖励建模、微调三阶段排竖栏。第一栏在样本组下放带勾叉的检查单，第二栏逐行对齐样本与人工标记并单列新样本评分，第三栏将多组评分接到共同目标再沿外缘回连。",
+          "revise": "将右侧灰色虚线稍加深，给中列标注省略号和新样本评估留出分栏间隔。保留合成样本标识、每对概率、清单勾叉与各个评分对应的样本顺序。"
+        }
+      }
+    },
+    {
+      "id": "86c030331717",
+      "title": "Molecule Joint Auto-Encoding: Trajectory Pretraining with 2D and 3D Diffusion",
+      "authors": "Weitao Du, Jiujiu Chen, Xuecang Zhang, Zhiming Ma, Shengchao Liu",
+      "rank": "Paper",
+      "sha256": "56e99c587b07389a411d9d9eda0e7ca39c8070fb6904cbcc231fe84cb3d4f33b",
+      "sourcePdfSha256": "7021442f763f5da5c3a6605da4b605861fee4ec1adf5aa5dc8a683d090625882",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2312.03475v1",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/86c030331717.png",
+      "paper": "https://arxiv.org/abs/2312.03475v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/acddda9cd6f310689f7657f947705a99-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2312.03475v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 双轨分子轨迹与交叉配对",
+      "content": {
+        "zh-CN": {
+          "heading": "双轨分子轨迹与交叉配对",
+          "analysis": "两行分子构型向右汇入粉色高斯分布框，中间浅绿向量通过水平和交叉连线区别样本配对，底部蓝色虚线单独提示反向细化。",
+          "draw": "按相同时间位置并排画出两条分子变化轨迹，在中间抽出相邻状态的向量格。以不同箭头端点连接正负配对，右端汇合并在下缘标出逆向过程。",
+          "revise": "拉开中央两组交叉箭头，放大空心与实心箭头图例。维持原有分子构型、得分匹配所指的步骤以及细化方向与前向轨迹的相反关系。"
+        }
+      }
+    }
+  ]
+}

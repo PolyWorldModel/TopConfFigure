@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 26,
+  "pages": 27,
+  "next": "data/agent/inference/27.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8a630e441c86",
+      "title": "Selective Latent Thinking: Adaptive Compression of LLM Reasoning Chains",
+      "authors": "Hui Xie, Jie Liu, Ziyue Qiao, Joaquin Vanschore",
+      "rank": "Paper",
+      "sha256": "9908fbbb2c129fc0b76f1c6c6e1d9d90690f9128405d4a31da6089ac22bf9c6b",
+      "sourcePdfSha256": "52805e777814ff941dd6e1bcba90c4b4d40a8f10756017b026ce72814b6b4ba7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=IZ7SgoAgyI",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/8a630e441c86.png",
+      "paper": "https://openreview.net/forum?id=IZ7SgoAgyI",
+      "conference": "https://openreview.net/forum?id=IZ7SgoAgyI",
+      "pdf": "https://openreview.net/pdf?id=IZ7SgoAgyI#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 推理前缀的门控接受与潜在压缩",
+      "content": {
+        "zh-CN": {
+          "heading": "推理前缀的门控接受与潜在压缩",
+          "analysis": "上方紫色草稿序列配合绿勾、红叉与灰色弃用标记，明确接受在何处停止。绿色漏斗把连续词元收为单个表示，下方三栏再拆开压缩、可靠性学习与轨迹训练。",
+          "draw": "将单步推理画成上方横带，逐个标记草稿词元是否获准，将最长通过前缀引向压缩器再接回主模型。下方三等栏分别展示序列替换、教师分布对照和多轨迹奖励。",
+          "revise": "扩大草稿序列与判定符号的间距，给底部损失公式单独留行。保留前三项通过、第四项拒绝及末项弃用的先后顺序，并维持各阶段可训练与冻结范围。"
+        }
+      }
+    },
+    {
+      "id": "ae2b30af0a64",
+      "title": "LongLive-RAG: A General Retrieval-Augmented Framework for Long Video Generation",
+      "authors": "Qixin Hu, Shuai Yang, Wei Huang, Song Han, Yukang Chen",
+      "rank": "Paper",
+      "sha256": "8ce02e468c99b12d8c05889f1aef050b198554634c1b5e1858c36b3a865a6489",
+      "sourcePdfSha256": "c425407a85278dbddc16f28e179f191c11dffc847cb018d75581a542dbb8140e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.02553v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/ae2b30af0a64.png",
+      "paper": "https://arxiv.org/abs/2606.02553v1",
+      "conference": "https://openreview.net/forum?id=7DrkJNzqyF",
+      "pdf": "https://arxiv.org/pdf/2606.02553v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 潜变量检索与视频生成误差轨迹对照",
+      "content": {
+        "zh-CN": {
+          "heading": "潜变量检索与视频生成误差轨迹对照",
+          "analysis": "上排左侧以黄绿蓝区分上下文来源，右侧展示检索池与三幅选择模式小图。下排浅蓝带表示视频流形，蓝灰节点和橙色回弧将偏离与逐步纠正画在相同时间刻度上。",
+          "draw": "把生成器和检索过程并排置顶，用分色方块区别固定上下文、检索结果、近期片段和噪声。底部对齐两条时间线，在同类浅蓝带上绘制持续偏离与逐步回到带内的示意路径。",
+          "revise": "放大相似度计算下方三幅矩阵的名称，统一上下两排检索结果的绿色。保持查询与历史潜变量的编码路径、检索数量标注及蓝灰点含义，将轨迹明确保留为示意图。"
+        }
+      }
+    },
+    {
+      "id": "e5551d496f30",
+      "title": "SteerQuant: Steering Quantization Error with Action-Guided Scaling in World-Action Models",
+      "authors": "Yunhan Wang, Haodong Wang, Zhiming Liu, Zicong Hong, Qianli Liu, Xiaoyi Pang, Yangjia Hu, Quanxin Shou, Yikun Miao, Song Guo",
+      "rank": "Paper",
+      "sha256": "9f77dd62a5037df3ae58a6e0ff20ecbf62c8e10a1a505ff893b34f94ccf2c824",
+      "sourcePdfSha256": "86d2b15aafe4ecaec609350d90a5fe1b1270b1a2ed4490c7b4dbde3d957e723b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.39056v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/e5551d496f30.png",
+      "paper": "https://arxiv.org/abs/2609.39056v2",
+      "conference": "https://openreview.net/forum?id=6DDK7uyqqZ",
+      "pdf": "https://arxiv.org/pdf/2609.39056v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 动作影响矩阵引导的两阶段量化校准",
+      "content": {
+        "zh-CN": {
+          "heading": "动作影响矩阵引导的两阶段量化校准",
+          "analysis": "顶部长括线划开离线校准与在线推理，左栏以轨迹偏差连到分流热图。中栏蓝框处理共享权重，红框调整各流激活，同色折线延伸到右边的低位矩阵乘法路径。",
+          "draw": "在左栏依次画掩码量化、误差传播和动作偏差，旁列各输入流的影响矩阵。把共享缩放和逐流增益分成上下两块，右栏并排画权重准备与激活量化，汇入矩阵乘法后逆变换。",
+          "revise": "加大两组选框内对角矩阵的上下标，将红色增益折线与蓝色共享缩放线错层布置。保留先固定量化权重再调整激活的顺序、乘法前后的逆因子位置和离线准备范围。"
+        }
+      }
+    },
+    {
+      "id": "0dc1f895293c",
+      "title": "VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding",
+      "authors": "Yu-Cheng Chou, Shihao Wang, Jin Huang, Chi-Pin Huang, Chiao-An Yang, Xianzhe Fan, Jing Wang, Zhiqi Li, Yuanguo Kuang, Ruijie Zheng, Johan Bjorck, Sifei Liu, Hang Su, Abhishek Badki, Lei Zhang, Alan Yuille, Linxi \"Jim'' Fan, Jan Kautz, Zhiding Yu",
+      "rank": "Paper",
+      "sha256": "b235d5580e6739ca435659f81fd4bb17300310225b5b56c049ed473443e64be5",
+      "sourcePdfSha256": "44dbaa2eac997811ed39265ea9bd73ae15ae58c435f67d58a243bc65318667f4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=f8IUGy0sTC",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/0dc1f895293c.png",
+      "paper": "https://openreview.net/forum?id=f8IUGy0sTC",
+      "conference": "https://openreview.net/forum?id=f8IUGy0sTC",
+      "pdf": "https://openreview.net/pdf?id=f8IUGy0sTC#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 四种输出格式与并行解码块的上下对照",
+      "content": {
+        "zh-CN": {
+          "heading": "四种输出格式与并行解码块的上下对照",
+          "analysis": "上方绿蓝紫灰四种配置与下方四类输出对齐，中轴把灰色自回归模型和浅绿并行模块横向连接。斜线占位格与实色词元行分别表示待填和已填位置。",
+          "draw": "将工具调用入口放在左上，右侧并排四种互斥的结构配置，选择一种配置用弧线标明整段占位格。中间连接上下文缓存与并行模块，下方用双色坐标序列和同色示例框展示解码结果。",
+          "revise": "把触发词与灰底词元带之间的距离拉大，增强右下文本示例的字间可读性，给绿色回弯箭头单独留通道。保持各格式的长度数值、互斥关系、缓存流向和冻结标记。"
+        }
+      }
+    },
+    {
+      "id": "eb16a77195ca",
+      "title": "DySCO: Dynamic Attention-Scaling Decoding for Long-Context Language Models",
+      "authors": "Xi Ye, Wuwei Zhang, Fangcong Yin, Howard Yen, Danqi Chen",
+      "rank": "Paper",
+      "sha256": "f3664c367f4e86196371f0c24ee20d173b569e9e1e9c8c7a987d44725e601286",
+      "sourcePdfSha256": "bd81d9667311edc1599f495c63976d896b701db64f2683f8605b4ea9850d0b5a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Gyc12sLrVZ",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/eb16a77195ca.png",
+      "paper": "https://openreview.net/forum?id=Gyc12sLrVZ",
+      "conference": "https://openreview.net/forum?id=Gyc12sLrVZ",
+      "pdf": "https://openreview.net/pdf?id=Gyc12sLrVZ#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 用路径补全追踪检索头注意力重标定",
+      "content": {
+        "zh-CN": {
+          "heading": "用路径补全追踪检索头注意力重标定",
+          "analysis": "页首路径题把缺失节点标成红问号，左栏热图用绿虚线选出两行检索头，中栏把两种选词结果上下并置，右栏再以小柱图表现干预前后权重，绿色答案呼应所选词元。",
+          "draw": "让同一道路径题贯穿聚合、选择与重标定三栏。先画三行四列的注意力图并圈出检索头，再对比指定头与随机头聚合，最后画同一注意力头的前后分布和所有头继续前向计算的路径。",
+          "revise": "把热图旁的检索头标号与绿色虚框拉开，在干预前后柱图统一词元标签基线。保留两组所选头的组合、不同聚合选出的字母以及选中词元向全部注意力头加权的范围。"
+        }
+      }
+    },
+    {
+      "id": "f89ad3eb24d1",
+      "title": "Branch-Centric Tokenization and Test-Time Augmentation for Skeleton Generation",
+      "authors": "Zhengyuan Li, Chuanyu Pan, Yuanming Hu, Raymond A. Yeh",
+      "rank": "Paper",
+      "sha256": "9a1e038c5d586d5bac3c88bf72a709cfbd7b6a719e98341f1a25dcf60a9ef0e4",
+      "sourcePdfSha256": "497ccff8a920dd25991703047f74bea4b6d9916d48850d96079ef1e8823ed39a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=69nOcEaHQA",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/f89ad3eb24d1.png",
+      "paper": "https://openreview.net/forum?id=69nOcEaHQA",
+      "conference": "https://openreview.net/forum?id=69nOcEaHQA",
+      "pdf": "https://openreview.net/pdf?id=69nOcEaHQA#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 分支骨架生成与旋转视角聚合",
+      "content": {
+        "zh-CN": {
+          "heading": "分支骨架生成与旋转视角聚合",
+          "analysis": "上下两个虚线区共用灰色人体网格。上排以绿色条件和蓝色序列区分输入输出，下排紫色箭头将多视角送入推理再反向旋转，红框局部示例解释分支聚合。",
+          "draw": "上方绘制网格编码、形状条件、自回归序列和骨架解码，将分支词元示意放在解码箭头上方。下方依次放旋转网格、还原后的候选骨架和覆盖与共识聚合框，在右端对齐两种结果。",
+          "revise": "加深浅紫跨栏箭头和候选骨架上的细线，将逆旋转符号与虚线边界分开。保留开始与结束词元、各视角骨架差异、手臂分支取舍标记和两个输出的不同上标。"
+        }
+      }
+    },
+    {
+      "id": "fde234c5462c",
+      "title": "ReWorld-Track: A Recursive Event World Model for Language-Guided Multi-Camera Tracking",
+      "authors": "Haoyang Wu, Shoudong Han, Chaoyue Li, Sijia Chen, Zhenyang Xie, Sihan Wang",
+      "rank": "Paper",
+      "sha256": "238dcac8cdbe89a153b19ec46f1b522792cbd01c43635e1525b1bc2e7bf5f6f7",
+      "sourcePdfSha256": "19402aa885d7d91f94f5d8c620b514cbe65f7a898e58e0b4816325c1dc21f5a7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.36677v3",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/fde234c5462c.png",
+      "paper": "https://arxiv.org/abs/2609.36677v3",
+      "conference": "https://openreview.net/forum?id=3AMsGEGlvz",
+      "pdf": "https://arxiv.org/pdf/2609.36677v3#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 跨摄像头预测与候选关联回路",
+      "content": {
+        "zh-CN": {
+          "heading": "跨摄像头预测与候选关联回路",
+          "analysis": "上方道路把蓝红虚线路径、候选车辆和绿色下一视角串在一起。下方三个编号与场景对应，联合预测、候选或空匹配、状态更新依次展开，绿色回线显出递推过程。",
+          "draw": "先画道路、四台摄像头及半透明视野，用实线示意观测、虚线区分两种行驶假设。下方将相机、抵达时间和入口区域组成联合预测，接到两个候选和空项的加权更新，画回下一轮。",
+          "revise": "把道路中部的候选编号与局部放大框错开，加深入口区域等高线。在保留两个候选和空项的同时，维持未观测区的虚线、各摄像头颜色及更新后返回预测的方向。"
+        }
+      }
+    },
+    {
+      "id": "db11fdd924de",
+      "title": "TokenCast: Forecasting Token Consumption During LLM Agent Execution",
+      "authors": "Chaoqian Ouyang, Ling Yue, Libin Zheng, Hanghui Guo, Shengxiang Xu, YiShu Wang, Ran Li, Jian Yin, Shaowu Pan, Shimin Di",
+      "rank": "Paper",
+      "sha256": "f8d8730fe72e1774f630630626542928a5520ace1dc2bfd7557832f22f2451ca",
+      "sourcePdfSha256": "700e4fdfe846acc9db69b37f2dc1ff5b8ba6dd3f2cf3442e22788c9972d9ec7d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=4ZVWEhcgT4",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/db11fdd924de.png",
+      "paper": "https://openreview.net/forum?id=4ZVWEhcgT4",
+      "conference": "https://openreview.net/forum?id=4ZVWEhcgT4",
+      "pdf": "https://openreview.net/pdf?id=4ZVWEhcgT4#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 当前调用与后续调用的词元开销合成",
+      "content": {
+        "zh-CN": {
+          "heading": "当前调用与后续调用的词元开销合成",
+          "analysis": "上方蓝橙底色分隔已观察执行与未来分支，蓝色长箭头把当前调用展开到左下。青色路径将本次剩余量和后续开销送入加号，揭示总预测由哪两部分组成。",
+          "draw": "先画任务、工具反馈和当前调用，沿可见前缀末端岔出两种未来路径。下方并置单次生成过程与任务状态预测仪表，将两种词元估计合并后引向资源分配和预算控制。",
+          "revise": "在任务级横括号与两条斜向引线之间留白，把调用起点和任务起点的图例对齐。保留已见与未知词元的实虚边框、两条未来分支和相加节点的输入来源。"
+        }
+      }
+    }
+  ]
+}

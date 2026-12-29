@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 41,
+  "pages": 66,
+  "next": "data/agent/architecture/42.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "396f2382d92a",
+      "title": "Language-based Action Concept Spaces Improve Video Self-Supervised Learning",
+      "authors": "Kanchana Ranasinghe, Michael Ryoo",
+      "rank": "Paper",
+      "sha256": "82e2542c6be625c6ae463ed9f1e9f58eef2b81d6221f796d2a801aa171433275",
+      "sourcePdfSha256": "b9dfa4e98b24e7ccca3abe4f12cebf64b174be0b0ab23679413462a34184344b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2307.10922v3",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/396f2382d92a.png",
+      "paper": "https://arxiv.org/abs/2307.10922v3",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/ed67dff7cb96e7e86c4d91c0d5db49bb-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2307.10922v3#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 动作标签与描述的交叉蒸馏",
+      "content": {
+        "zh-CN": {
+          "heading": "动作标签与描述的交叉蒸馏",
+          "analysis": "绿红虚线分出上下对齐的教师和学生网络，底部蓝框收纳两类文本来源。四组小柱图借助垂直与交叉连线区分同类蒸馏和跨类对齐。",
+          "draw": "把两份增强视频放在左端，向右对齐两行视觉编码器、文本分类器和两类分数分布。在底部从两侧引入标签与描述，通过各自文本编码器向中心汇聚概念向量。",
+          "revise": "将交叉箭头两侧的文字向外错开，调深浅灰连接线以便缩印。保留教师与学生之间向上的滑动平均更新箭头、四条分布配对路径和各模块冻结状态。"
+        }
+      }
+    },
+    {
+      "id": "24ffe72604da",
+      "title": "SE(3) Equivariant Augmented Coupling Flows",
+      "authors": "Laurence I. Midgley, Vincent Stimper, Javier Antorán, Emile Mathieu, Bernhard Schölkopf, José Miguel Hernández-Lobato",
+      "rank": "Paper",
+      "sha256": "97317913f859bfb5def69e019c2094c120581d22acaee2b7888731a41b944494",
+      "sourcePdfSha256": "91d805057c027702b180dc1d5c618ff832ca3f56e4b4d0f5afca3ba7806d14c6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2308.10364v6",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/24ffe72604da.png",
+      "paper": "https://arxiv.org/abs/2308.10364v6",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/fa55eb802a531c8087e225ecf2dcfbca-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2308.10364v6#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 质心平移与等变耦合的双路变换",
+      "content": {
+        "zh-CN": {
+          "heading": "质心平移与等变耦合的双路变换",
+          "analysis": "两端青灰色竖条标明变量进出，粉色区域先分离质心，橙色叠框组织重复变换。上路长线提供条件，下路沿投影、流变换及逆投影连续前进。",
+          "draw": "在左侧纵排两个输入，将上方变量拆成中心化分量与均值，向下接入减法节点。用层叠框包围三个连续变换，在其上方放置等变网络并分叉连接对应模块。",
+          "revise": "加宽逆投影框以避免英文拆词，错开上方条件分支与橙色框边界。保留减法节点的两路输入、参考量和不变量的去向、逆运算上标及重复次数。"
+        }
+      }
+    },
+    {
+      "id": "f23c9ac27f23",
+      "title": "A versatile informative diffusion model for single-cell ATAC-seq data generation and analysis",
+      "authors": "Lei Huang, Lei Xiong, Na Sun, Zunpeng Liu, Ka-Chun Wong, Manolis Kellis",
+      "rank": "Paper",
+      "sha256": "b8f34d33fd78c9cbef8926ccd3498cbe3c8453af02a4ac49c068b7876c0e9488",
+      "sourcePdfSha256": "808fff38c0e3bf192c0df30e161d82230f585aaf3723ccebb73aac21503dda93",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.14801v1",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/f23c9ac27f23.png",
+      "paper": "https://arxiv.org/abs/2408.14801v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/50d277e84b2bcbaadcd84548a87e8cc4-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2408.14801v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 潜变量聚类与条件扩散的上下双层图",
+      "content": {
+        "zh-CN": {
+          "heading": "潜变量聚类与条件扩散的上下双层图",
+          "analysis": "浅蓝区由粉色编码器和淡紫解码器夹住红色潜变量，向右伸出黄色聚类路径。浅橙区用实虚两组反向箭头连接各时刻矩阵，清楚区分扩散方向。",
+          "draw": "上栏从输入热图经辅助编码器引出潜变量，分别连接解码、互信息和混合分布聚类。下栏横排三个时间状态，用蓝线引入条件，并把双向概率式置于主框内。",
+          "revise": "提高蓝色条件线与浅蓝背景的对比，放大混合分布后面的聚类点图。维持上栏各分支起点、下栏时间下标、条件变量以及实虚箭头各自的流向。"
+        }
+      }
+    },
+    {
+      "id": "d5cec489bf3a",
+      "title": "Classifier-guided Gradient Modulation for Enhanced Multimodal Learning",
+      "authors": "Zirun Guo, Tao Jin, Jingyuan Chen, Zhou Zhao",
+      "rank": "Paper",
+      "sha256": "e1ec69f80373fcc29a569e0dfccadacc6496a9d7d91c357638de72b3649f0c93",
+      "sourcePdfSha256": "ced929ed5f27474e9fc94efdbad2d90b056cae8c787b371e7f9ed5f8cce9fdd1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.01409v1",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/d5cec489bf3a.png",
+      "paper": "https://arxiv.org/abs/2411.01409v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/f0c68d99827dc09ed28aa073455efcbe-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2411.01409v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 多模态梯度方向与幅度的双支调制",
+      "content": {
+        "zh-CN": {
+          "heading": "多模态梯度方向与幅度的双支调制",
+          "analysis": "绿蓝黄三组编码器与同色分类器隔空对应，桃色融合模块位于中央。右下用重叠椭圆和向量表示方向，用独立灰框表示幅度，实虚线区分传播方向。",
+          "draw": "将各模态编码器纵排，分别接入共享融合层和上方同色分类器。把分类器输出拆为方向与幅度两路，向量示意置于两路汇合处，沿底边绕回梯度通道。",
+          "revise": "错开顶部跨越融合层的平行连线，放大各分类器下的指标和梯度下标。保留模态与分类器配对、方向和幅度的来源以及前向实线和回传虚线图例。"
+        }
+      }
+    },
+    {
+      "id": "df448fd62200",
+      "title": "DiP-GO: A Diffusion Pruner via Few-step Gradient Optimization",
+      "authors": "Haowei Zhu, Dehua Tang, Ji Liu, Mingjie Lu, Jintu Zheng, Jinzhang Peng, Dong Li, Yu Wang, Fan Jiang, Lu Tian, Spandan Tiwari, Ashish Sirasao, Jun-Hai Yong, Bin Wang, Emad Barsoum",
+      "rank": "Paper",
+      "sha256": "0e082ed22d13d3024ba821652e5f7de830cd90b4e074b6cf0226e0afd85b202a",
+      "sourcePdfSha256": "7231e812d6cc63a551c9e8b634222b75908529ca7b5f5074b6d3c11994534edf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.16942v1",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/df448fd62200.png",
+      "paper": "https://arxiv.org/abs/2410.16942v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/a845fdc3f87751710218718adb634fe7-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2410.16942v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 扩散网络的备选跨步连接与剪枝",
+      "content": {
+        "zh-CN": {
+          "heading": "扩散网络的备选跨步连接与剪枝",
+          "analysis": "三栏复用淡绿和浅蓝节点组成的双段网络，中栏以虚线铺开候选连接，右栏以深色实线和两色叉号标示筛选结果，便于对照哪些依赖发生变化。",
+          "draw": "按原始网络、候选超网、筛选子网横排三幅，固定每个时间步和节点坐标。先绘原始浅灰边，再叠加候选虚线，末栏单列选中路径及两种移除标志。",
+          "revise": "把中栏跨层折线的拐角略微错开，将图例分行放大。保持各时间步索引、候选边与选中边的起讫位置，以及剪除模块和移除依赖的不同叉号。"
+        }
+      }
+    },
+    {
+      "id": "5686958d1034",
+      "title": "From Text to Trajectory: Exploring Complex Constraint Representation and Decomposition in Safe Reinforcement Learning",
+      "authors": "Pusen Dong, Tianchen Zhu, Yue Qiu, Haoyi Zhou, Jianxin Li",
+      "rank": "Paper",
+      "sha256": "fb9e45d45c850c1ca81ccb9089ef2f2b129d67aa1800a91c8838a9530f029a0e",
+      "sourcePdfSha256": "8386cbdae32e4eedbaea7225a1c6c5953f31d2b6a644be1e94bc13061e8e8611",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.08920v3",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/5686958d1034.png",
+      "paper": "https://arxiv.org/abs/2412.08920v3",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e356ed5f27885c79c7cb597bb1107c94-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2412.08920v3#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 文本轨迹对齐与分步代价预测",
+      "content": {
+        "zh-CN": {
+          "heading": "文本轨迹对齐与分步代价预测",
+          "analysis": "左侧橙色文本块与蓝色轨迹块相交形成红色匹配阵列，两种灰色真值阵列分列其旁。右上拆出逐步代价训练，右下沿相似度阈值分出预测路径。",
+          "draw": "将文本与轨迹编码器分置左侧上下两行，居中绘制二者匹配所得的张量网格。右栏上半按时间铺开代价分配和汇总，下半画双编码输入及阈值分支。",
+          "revise": "降低重叠立方体背面标签的视觉干扰，扩大阈值两侧分支的间距。保持两类对齐损失各自参照的真值、逐步代价求和关系和阈值等号的归属。"
+        }
+      }
+    },
+    {
+      "id": "52fb89859852",
+      "title": "Protein-Nucleic Acid Complex Modeling with Frame Averaging Transformer",
+      "authors": "Tinglin Huang, Zhenqiao Song, Rex Ying, Wengong Jin",
+      "rank": "Paper",
+      "sha256": "2e1a9cb60fb81b56aece6cc7e04c658f62da54d46e952e18d0d38c1819628853",
+      "sourcePdfSha256": "47100e471e969f0dc1e4929eeab26674cb5b823e581baa37eaa6a543802c9da3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.09586v3",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/52fb89859852.png",
+      "paper": "https://arxiv.org/abs/2406.09586v3",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e6114e62fdb36d6d91ff43334e763a0e-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2406.09586v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 双路表征示意与网络结构并排对比",
+      "content": {
+        "zh-CN": {
+          "heading": "双路表征示意与网络结构并排对比",
+          "analysis": "左栏采用橙蓝两组小色块区分平行输入，中部红圈与虚线标识对应位置。右栏隔着竖虚线，用浅蓝和淡黄模块并列展示两种结构，便于比较层次差异。",
+          "draw": "将主图的两条平行通道按上下对齐，使用两套色块标明对应关系，在会合区域给局部标注单独留白。右端另划窄栏，并列绘制两个同高的结构示意。",
+          "revise": "提高中心小字与浅色背景的反差，将右侧两组网络的标题和输出标签放到统一基线。保留原有颜色对应、圈选位置、标注数值、排列顺序与两栏分隔。"
+        }
+      }
+    },
+    {
+      "id": "34d992d47c97",
+      "title": "SeTAR: Out-of-Distribution Detection with Selective Low-Rank Approximation",
+      "authors": "Yixia Li, Boya Xiong, Guanhua Chen, Yun Chen",
+      "rank": "Paper",
+      "sha256": "12f82427e99a1dfdf0e8707a08e496702d3859995339a1df0a50f23df9736d01",
+      "sourcePdfSha256": "304032369cd58e3c06f284fbee73b254081b5983724998ab2a0a407e3931adb6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.12629v4",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/34d992d47c97.png",
+      "paper": "https://arxiv.org/abs/2406.12629v4",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/8555cf308efef02adacb0f9e09bd5f10-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2406.12629v4#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 从前馈子层放大到低秩矩阵截断",
+      "content": {
+        "zh-CN": {
+          "heading": "从前馈子层放大到低秩矩阵截断",
+          "analysis": "灰底残差网络经蓝虚线展开到浅绿投影层，再引出右上分解等式。蓝红紫矩阵与斜线遮区区分保留和截去部分，右下橙色对角格展示尺寸变化。",
+          "draw": "将编码器堆栈放在左边，从前馈模块引出上下投影和中间激活。用第二条虚线定位上投影矩阵，在右上排对齐分解前后的因子，右下并置截断前后的对角阵。",
+          "revise": "调整右上斜线填充的间距，避免覆盖带撇号的矩阵标签，并为近似符号留出高度。保持展开对象为上投影、三个因子的次序、转置符号与对角块截断方向。"
+        }
+      }
+    }
+  ]
+}

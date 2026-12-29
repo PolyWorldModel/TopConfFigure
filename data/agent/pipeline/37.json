@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 37,
+  "pages": 56,
+  "next": "data/agent/pipeline/38.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "ea0e38c009e3",
+      "title": "Promptbreeder: Self-Referential Self-Improvement via Prompt Evolution",
+      "authors": "Chrisantha Fernando, Dylan Sunil Banarse, Henryk Michalewski, Simon Osindero, Tim Rocktäschel",
+      "rank": "Paper",
+      "sha256": "f953194f427c9b4a234a51a23c3565edb6366d56f4f856d1b7faf89572329e1f",
+      "sourcePdfSha256": "48e3401eb16d5ade80a6e5b8f482308746a51225a6c1417b38f59573eb90b9e1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/ea0e38c009e3.png",
+      "paper": "https://proceedings.mlr.press/v235/fernando24a.html",
+      "conference": "https://proceedings.mlr.press/v235/fernando24a.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 提示词种群的初始化与变异回路",
+      "content": {
+        "zh-CN": {
+          "heading": "提示词种群的初始化与变异回路",
+          "analysis": "上部紫蓝圆柱和绿色说明框汇入金色模型箭头，下部由左侧算子表与右侧种群表形成回路。红蓝成对文字和窄评分列解释每条记录包含的内容。",
+          "draw": "在顶部展示三类输入如何拼成一次变异请求。下方用双行记录表达任务提示与变异提示，末列单独列出适应度，将操作选项放在左边，用相反方向的箭头表达取出和替换。",
+          "revise": "减淡包围表格的粗点线，提升浅蓝文字在高亮行上的对比度。保持初始样例与种群首行的对应、每行分数、替换箭头方向及底部评分来源说明。"
+        }
+      }
+    },
+    {
+      "id": "9d6436a2ee6e",
+      "title": "Self-Rewarding Language Models",
+      "authors": "Weizhe Yuan, Richard Yuanzhe Pang, Kyunghyun Cho, Xian Li, Sainbayar Sukhbaatar, Jing Xu, Jason E Weston",
+      "rank": "Paper",
+      "sha256": "d9bcd065f7fa8436a06c3c7d11056c7797373694c37c5d680dcf11798e98d436",
+      "sourcePdfSha256": "e6b39ea13e3482ea54852d32751281e3af1c9a108f42540753f7b2b5362e06dc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/9d6436a2ee6e.png",
+      "paper": "https://proceedings.mlr.press/v235/yuan24d.html",
+      "conference": "https://proceedings.mlr.press/v235/yuan24d.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 偏好对筛选与模型迭代回路",
+      "content": {
+        "zh-CN": {
+          "heading": "偏好对筛选与模型迭代回路",
+          "analysis": "横向浅橙区展示候选回答和奖励的生成，浅紫区接收绿色圆柱内的偏好对。底部红线从新模型折回首个模型框，解释下一轮从何处开始。",
+          "draw": "用两块相邻底色划分数据构造和指令训练。将同一轮模型画在回答生成与奖励评估两处，分别接一列带索引的结果，筛选后经偏好训练得到下一轮模型并画回路。",
+          "revise": "拉宽两块底色之间的筛选通道，让箭头文字不压到偏好对圆柱。维持两处模型的相同轮次、候选与奖励编号的对应、首轮种子提示及返回箭头落点。"
+        }
+      }
+    },
+    {
+      "id": "8bad7e8b3a82",
+      "title": "All-atom Diffusion Transformers: Unified generative modelling of molecules and materials",
+      "authors": "Chaitanya K. Joshi, Xiang Fu, Yi-Lun Liao, Vahe Gharakhanyan, Benjamin Kurt Miller, Anuroop Sriram, Zachary Ward Ulissi",
+      "rank": "Paper",
+      "sha256": "91f23cb8acfeef5e7142b2f8a2358d4c6ec8b7dd953b1fb92f20cc449a0445c0",
+      "sourcePdfSha256": "2925893f5d3378cac20e1d6e9575ffcf4a87bbc66fb073e7566a020354022c1c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/8bad7e8b3a82.png",
+      "paper": "https://proceedings.mlr.press/v267/joshi25a.html",
+      "conference": "https://proceedings.mlr.press/v267/joshi25a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 分子与晶体共享的双阶段潜空间",
+      "content": {
+        "zh-CN": {
+          "heading": "分子与晶体共享的双阶段潜空间",
+          "analysis": "上下两行以蓝色编解码器和绿色潜表示建立对应。首行两侧并列分子球棍与晶胞，次行深色轨迹从噪声过渡到采样表示，方便区分重构和生成。",
+          "draw": "将重构流程排在上方，以对称梯形夹住共享表示，两端对照列出结构字段与张量形状。下方使噪声和类别标签共同接入去噪轨迹，再经解码接到两类结构示例。",
+          "revise": "为深色轨迹图两侧的分布曲线和下方去噪箭头留出空隙，统一两行解码器的视觉标识。保留周期与非周期标签、各字段维度和上下两行不同的结构样例。"
+        }
+      }
+    },
+    {
+      "id": "a403e57a3878",
+      "title": "Beyond Atoms: Enhancing Molecular Pretrained Representations with 3D Space Modeling",
+      "authors": "Shuqi Lu, Xiaohong Ji, Bohang Zhang, Lin Yao, Siyuan Liu, Zhifeng Gao, Linfeng Zhang, Guolin Ke",
+      "rank": "Paper",
+      "sha256": "8bd7c03ad52920773b7578716b1766c302b832bb020a0e13ca41c79291ea0523",
+      "sourcePdfSha256": "bf7df0d5aebde2c655cf4b0dab8fdd5873d3ad185f768fc8097c517b8beb75ff",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/a403e57a3878.png",
+      "paper": "https://proceedings.mlr.press/v267/lu25e.html",
+      "conference": "https://proceedings.mlr.press/v267/lu25e.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 从原子坐标到空间网格的分层编码",
+      "content": {
+        "zh-CN": {
+          "heading": "从原子坐标到空间网格的分层编码",
+          "analysis": "米黄横带展示原子提取，虚线下以同一分子演示网格化和自适应合并。下方括线放大模型内部，橙黄相邻模块把方向与距离编码区分开来。",
+          "draw": "用同一分子起始的两行流程对照原子列表与网格表示。将选中的网格用点线接到坐标表，再从模型框引出整行细节，依序排开两类位置编码和注意力计算。",
+          "revise": "加强浅灰网格和点状引导线的对比，给单元坐标与格内坐标表留足列宽。保持二维示意中的合并边界、空单元记录及底部各查询键值路径不变。"
+        }
+      }
+    },
+    {
+      "id": "fcec9d35b57e",
+      "title": "Bifurcate then Alienate: Incomplete Multi-view Clustering via Coupled Distribution Learning with Linear Overhead",
+      "authors": "Shengju Yu, Yiu-Ming Cheung, Siwei Wang, Xinwang Liu, En Zhu",
+      "rank": "Paper",
+      "sha256": "a3b7046f815b48199f8485faca70c898feda87c2fd18a8b3d23c9b397992e1c7",
+      "sourcePdfSha256": "9d1bad1963cf7d92e48646368838ce4b302512522b8dc21308b43f0590df4561",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/fcec9d35b57e.png",
+      "paper": "https://proceedings.mlr.press/v267/yu25b.html",
+      "conference": "https://proceedings.mlr.press/v267/yu25b.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 多视图聚类的分支与汇合",
+      "content": {
+        "zh-CN": {
+          "heading": "多视图聚类的分支与汇合",
+          "analysis": "绿粉紫三行从缺列矩阵一路延续到各自的嵌入空间，黑色虚框按阶段分区。中间窄栏单独呈现关联矩阵，读者能看出特征簇与样本簇如何衔接。",
+          "draw": "沿纵轴安排各视图并固定配色，用空心虚线列示意缺失。横向依次画出各视图的特征簇、共享关联、样本簇和结果，在右侧用小矩阵和坐标系展示合并前后表示。",
+          "revise": "把浅粉色和浅绿色路径加深，分开穿过共享节点附近的几条折线。保留两端视图与中间代表视图的省略关系、互斥箭头方向和最终混色分组。"
+        }
+      }
+    },
+    {
+      "id": "45f478d889d9",
+      "title": "BOPO: Neural Combinatorial Optimization via Best-anchored and Objective-guided Preference Optimization",
+      "authors": "Zijun Liao, Jinbiao Chen, Debing Wang, Zizhen Zhang, Jiahai Wang",
+      "rank": "Paper",
+      "sha256": "ae8a1eb17eaee5dc20e506e00981f7debabe9a18e4af35fa847d212d6f8c763f",
+      "sourcePdfSha256": "3e729984f097e34af3a1c77e42dba904673cfa4483d5a5cb7353f9e55af387d3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/45f478d889d9.png",
+      "paper": "https://proceedings.mlr.press/v267/liao25a.html",
+      "conference": "https://proceedings.mlr.press/v267/liao25a.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 最优解锚定的偏好配对回路",
+      "content": {
+        "zh-CN": {
+          "heading": "最优解锚定的偏好配对回路",
+          "analysis": "淡蓝底板包住候选生成、筛选和配对，深粉色最优解在两组偏好对中重复出现，底部虚线把损失反馈与前向计算区分开。",
+          "draw": "从左侧实例和模型起画，在中间并列候选列表、筛选列表和两行配对，用颜色追踪每个解的去留，右侧汇合求均值后引出损失反馈。",
+          "revise": "增大配对行中的比较符号与均值节点，给底部虚线留出净空，保留最优解编号、各对的优先次序以及反向传播回到模型的方向。"
+        }
+      }
+    },
+    {
+      "id": "e44632960666",
+      "title": "BRIDGE: Bootstrapping Text to Control Time-Series Generation via Multi-Agent Iterative Optimization and Diffusion Modeling",
+      "authors": "Hao Li, Yu-Hao Huang, Chang Xu, Viktor Schlegel, Renhe Jiang, Riza Batista-Navarro, Goran Nenadic, Jiang Bian",
+      "rank": "Paper",
+      "sha256": "85e7a19e014eb4311618933c9111279951f193577a15df60f83b4700fe8c0882",
+      "sourcePdfSha256": "5ff163c756cced5683daab0dc8d9d860eb128e87734d40b30e68fdf963bbdeed",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/e44632960666.png",
+      "paper": "https://proceedings.mlr.press/v267/li25ah.html",
+      "conference": "https://proceedings.mlr.press/v267/li25ah.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 文本模板反馈与条件时序生成",
+      "content": {
+        "zh-CN": {
+          "heading": "文本模板反馈与条件时序生成",
+          "analysis": "浅紫色大框将数据准备和生成分为上下两层。上层的蓝紫虚线连接局部放大图，回环箭头突出评估与修订的关系，下层橙色曲线标出最终输出。",
+          "draw": "将模板收集、自动评估、反馈修订及数据合成依次排开，在上方给前三个环节各配一个细节框。用下行箭头连接生成阶段，分两路布置领域序列和文本输入。",
+          "revise": "缩小上方细节框内的装饰图标，给自动评估与多智能体修订之间的环形箭头留白。保持原型分配、文本条件融合和噪声输入扩散模型的各条路径。"
+        }
+      }
+    },
+    {
+      "id": "34565eac80de",
+      "title": "Efficient and Privacy-Preserving Soft Prompt Transfer for LLMs",
+      "authors": "Xun Wang, Jing Xu, Franziska Boenisch, Michael Backes, Christopher A. Choquette-Choo, Adam Dziedzic",
+      "rank": "Paper",
+      "sha256": "259dff94053b1656083dec846b7b8675c8d4d880df360e97fc68a2e6a4718094",
+      "sourcePdfSha256": "13ff286102f7b225c46a6c32abd388efed157c66c5ed3651cd60c64079e92f77",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/34565eac80de.png",
+      "paper": "https://proceedings.mlr.press/v267/wang25ds.html",
+      "conference": "https://proceedings.mlr.press/v267/wang25ds.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 软提示跨模型迁移的三步分工",
+      "content": {
+        "zh-CN": {
+          "heading": "软提示跨模型迁移的三步分工",
+          "analysis": "上半灰框并排放置蓝色小模型与橙色目标模型，下半用蓝灰两区区分私有调优与公开数据迁移。黑色序号和粉绿提示块让模型与提示的传递方向易于辨认。",
+          "draw": "把两个模型按嵌入层、变换层和输出头上下对齐，在中间画出蒸馏方向。下排给数据持有方和模型提供方各留一个操作区，以带下标的小格串表示两种软提示。",
+          "revise": "将底部跨区曲线与公开数据圆柱错开，拉开顶部蒸馏箭头和两侧模型标注的距离。保留由大模型到小模型的蒸馏方向、提示迁移次序及差分隐私的可选性质。"
+        }
+      }
+    }
+  ]
+}

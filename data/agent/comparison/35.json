@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 35,
+  "pages": 57,
+  "next": "data/agent/comparison/36.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "d00716f1bbf3",
+      "title": "Batch-ICL: Effective, Efficient, and Order-Agnostic In-Context Learning",
+      "authors": "Kaiyi Zhang, Ang Lv, Yuhan Chen, Hansen Ha, Tao Xu, Rui Yan",
+      "rank": "Findings",
+      "sha256": "f359151cebd8728d390e9c7f9b79e6606b0c2f278f8f472a275731726745544c",
+      "sourcePdfSha256": "5bc7d89786e5f6e8228fa54465064f66992e812d8fe98804b051c86a0481ce56",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/d00716f1bbf3.png",
+      "paper": "https://aclanthology.org/2024.findings-acl.638/",
+      "conference": "https://aclanthology.org/2024.findings-acl.638/",
+      "pdf": "https://aclanthology.org/2024.findings-acl.638.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 上下文学习的并行聚合与跨层回填",
+      "content": {
+        "zh-CN": {
+          "heading": "上下文学习的并行聚合与跨层回填",
+          "analysis": "上排用浅蓝、绿、黄三组色块对照串接示例与分批计算，下排展开两层，黑线的汇聚和红线的回填让读者分辨两轮计算的关系。",
+          "draw": "把常规输入序列与并行单示例分支并排画在上方，每条分支末尾重复橙色查询块。下方放大相邻两层，用黑箭头汇总各支输出，红箭头沿原路径指向待替换位置。",
+          "revise": "将下方靠得很近的红黑水平线稍微错开，把轮次标识移到各自的输出块旁。保留层编号、查询块位置、聚合端点和替换方向，避免误读为双向传播。"
+        }
+      }
+    },
+    {
+      "id": "121648704039",
+      "title": "Teacher-Student Training for Debiasing: General Permutation Debiasing for Large Language Models",
+      "authors": "Adian Liusie, Yassir Fathullah, Mark Gales",
+      "rank": "Findings",
+      "sha256": "cf4775f0469a327d9d8aab0ca069f13e1175dffe9264f1527df455c529700e92",
+      "sourcePdfSha256": "7fae543b22fa3735a7cc4be43dfdba19a14a21a222808a5e6496641d38bf4003",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/121648704039.png",
+      "paper": "https://aclanthology.org/2024.findings-acl.81/",
+      "conference": "https://aclanthology.org/2024.findings-acl.81/",
+      "pdf": "https://aclanthology.org/2024.findings-acl.81.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 选项置换与师生去偏四格对照",
+      "content": {
+        "zh-CN": {
+          "heading": "选项置换与师生去偏四格对照",
+          "analysis": "十字细线划出四格，左边复用同一题目揭示换序前后的选择差异，右边对齐两套训练和推理过程。蓝绿分段条与红绿答案让分布和判定可分开读。",
+          "draw": "在左上并排展示同题的两种选项排列，左下画聚合分布及计算代价。右侧两格都分成训练和推理两栏，以相同角色图标和双色横条比较学习方式。",
+          "revise": "将右侧两格推理框的左边线对齐，补足双色条与选项排列的图例空间，维持原有分段比例、正确选项位置及纠错流程独有的中间答案输入。"
+        }
+      }
+    },
+    {
+      "id": "37e7e7a98cad",
+      "title": "LESA: Learnable LLM Layer Scaling-Up",
+      "authors": "Yifei Yang, Zouying Cao, Xinbei Ma, Yao Yao, Zhi Chen, Libo Qin, Hai Zhao",
+      "rank": "Paper",
+      "sha256": "bcdac0b736d4381087e80a27cc16a6e350e8e8824a8def44ac1530b806541801",
+      "sourcePdfSha256": "c4306fe53c9425c36887d48c3871a1337a29c2bf38c8c2f81c255aa29af58d1f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/37e7e7a98cad.png",
+      "paper": "https://aclanthology.org/2025.acl-long.1095/",
+      "conference": "https://aclanthology.org/2025.acl-long.1095/",
+      "pdf": "https://aclanthology.org/2025.acl-long.1095.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 逐层插入与整组堆叠的层序对照",
+      "content": {
+        "zh-CN": {
+          "heading": "逐层插入与整组堆叠的层序对照",
+          "analysis": "左端彩色层栈提供参照，紫色和橙色标题分别统领插入与堆叠两组。相同参数沿用同色，虚边标出复制层，便于同时追踪层的来源和位置变化。",
+          "draw": "先绘制带层号的彩色基准栈，再将两类扩深方式分框并列。每框左边画一般操作，右边给具体实例，以同色匹配参数，用虚边框标明复制所得的层。",
+          "revise": "加宽插入案例旁的初始化注释列，缩短红色引线并让箭头正对目标层。保留层号、同色参数关系、虚框标识以及整组堆叠实例中省略层的位置。"
+        }
+      }
+    },
+    {
+      "id": "6c2773b722cf",
+      "title": "MAGNET: Augmenting Generative Decoders with Representation Learning and Infilling Capabilities",
+      "authors": "Savya Khosla, Aditi Tiwari, Kushal Kafle, Simon Jenni, Handong Zhao, John Collomosse, Jing Shi",
+      "rank": "Paper",
+      "sha256": "d6e70ba3cd920e6acbbe87b2cbdce3e8454e0184b88ac63101084c51b693502c",
+      "sourcePdfSha256": "b6044cfe2b4bc9b5528811db6a2a24833e5fd2d3850c23fa2f043d991ae2bdb0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/6c2773b722cf.png",
+      "paper": "https://aclanthology.org/2025.acl-long.1325/",
+      "conference": "https://aclanthology.org/2025.acl-long.1325/",
+      "pdf": "https://aclanthology.org/2025.acl-long.1325.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 四类语言模型的能力清单与注意力连线",
+      "content": {
+        "zh-CN": {
+          "heading": "四类语言模型的能力清单与注意力连线",
+          "analysis": "蓝黄绿红四栏上半部用对勾、叉号和删除线逐项对齐三种能力，下半部以深浅连线表示单向和双向注意力，直观对应结构差异。",
+          "draw": "横向排四个等宽模型栏，先按同一顺序放置任务清单，再画两排带序号的输入输出节点。用黑线和灰线分别连接两类注意力，在填空模型下用括号和弧线标出重排。",
+          "revise": "加深绿色栏内过淡的双向连线并给黑灰编码补一处图例。黄色栏下留足弧线空间，维持输入重排次序、逐项能力判断和混合注意力的实际连边。"
+        }
+      }
+    },
+    {
+      "id": "145cbf6d084f",
+      "title": "Refining Salience-Aware Sparse Fine-Tuning Strategies for Language Models",
+      "authors": "Xinxin Liu, Aaron Thomas, Cheng Zhang, Jianyi Cheng, Yiren Zhao, Xitong Gao",
+      "rank": "Paper",
+      "sha256": "55a225038adda232071a72b1e1562f9b8c2656c1697bb7667032038103349787",
+      "sourcePdfSha256": "2569b0783714006783b3c4bade5eebb880b2159d7c344cb111fb1b5b3403fdcf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/145cbf6d084f.png",
+      "paper": "https://aclanthology.org/2025.acl-long.1541/",
+      "conference": "https://aclanthology.org/2025.acl-long.1541/",
+      "pdf": "https://aclanthology.org/2025.acl-long.1541.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 低秩分支与稀疏权重并排对照",
+      "content": {
+        "zh-CN": {
+          "heading": "低秩分支与稀疏权重并排对照",
+          "analysis": "两幅图共享紫色输入条、蓝色冻结矩阵与顶部求和节点。左侧橙色细长矩阵突出低秩分解，右侧灰格内零散的橙框呈现稀疏更新，绿色箭头单独说明权重选择。",
+          "draw": "将两种微调方案放在等宽栏内，输入从底部分流，顶部逐项相加。左栏用横竖两条窄矩阵表现连续映射，右栏以灰色网格圈出可训练元素，从冻结权重指向网格画绿色选择箭头。",
+          "revise": "为左图秩的标注和右图稀疏度说明增加内边距，拉开绿色代理箭头与黑色前向路径。保持低秩分支先经过矩阵 A 再经过矩阵 B 的顺序及底部公共图例。"
+        }
+      }
+    },
+    {
+      "id": "a5f8a33426b5",
+      "title": "TheoremExplainAgent: Towards Video-based Multimodal Explanations for LLM Theorem Understanding",
+      "authors": "Max Ku, Cheuk Hei Chong, Jonathan Leung, Krish Shah, Alvin Yu, Wenhu Chen",
+      "rank": "Paper",
+      "sha256": "27acaab122067f6c32b67c7cd9ea9ad8808a8ae78f3cd9dbea4fa0e46ef3cab1",
+      "sourcePdfSha256": "ae4e755293fa8e9a8dd3811d57c8dee067dad684e589115445c289e6cbd9418c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/a5f8a33426b5.png",
+      "paper": "https://aclanthology.org/2025.acl-long.332/",
+      "conference": "https://aclanthology.org/2025.acl-long.332/",
+      "pdf": "https://aclanthology.org/2025.acl-long.332.pdf#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 冒泡排序的文字与数组演示对照",
+      "content": {
+        "zh-CN": {
+          "heading": "冒泡排序的文字与数组演示对照",
+          "analysis": "粉色提问横跨两块说明区，左侧桃色底承载文字，右侧蓝底用深色数字格和弧箭头呈现相邻交换。上下对齐的数位便于跟踪同一数字在一趟排序中的移动。",
+          "draw": "先用通栏题干固定算法主题，再并排放置段落解释与逐行数组。让每列代表固定位置，在发生交换的相邻数字上方画彩色弧箭头，右边列出比较次序与重复条件。",
+          "revise": "将右栏顶部机器人缩小并移离标题，重新安排四行数组与五行步骤的间距。保留每行原始数字、相邻交换对应位置及尚需继续迭代的说明，避免误示已经排完。"
+        }
+      }
+    },
+    {
+      "id": "ec4ae0f0db2c",
+      "title": "Investigating and Extending Homans' Social Exchange Theory with Large Language Model based Agents",
+      "authors": "Lei Wang, Zheqing Zhang, Xu Chen",
+      "rank": "Paper",
+      "sha256": "2ae17c391910eee57c64d8a1989955ddfd19d20ad0873182a135a01ed760461c",
+      "sourcePdfSha256": "713dd5b7d3f7f72d5872d592fed5956d05330ea5331f976a6b5d3fcc6e70a42f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/ec4ae0f0db2c.png",
+      "paper": "https://aclanthology.org/2025.acl-long.481/",
+      "conference": "https://aclanthology.org/2025.acl-long.481/",
+      "pdf": "https://aclanthology.org/2025.acl-long.481.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 六格漫画讲解社会交换命题",
+      "content": {
+        "zh-CN": {
+          "heading": "六格漫画讲解社会交换命题",
+          "analysis": "两行三列的面板各有浅色题头，重复出现的头像和橙蓝绿资源符号让读者认出同一情境。各格分别借柱形变化、回忆框、算式和选择表解释不同命题。",
+          "draw": "按六个命题布置等宽小格，固定交易双方的头像与资源颜色。上排用轮次变化、过去经历和资源组合讲解三种机制，下排用两种储量、两次对话与收益安全表展示不同反应。",
+          "revise": "将下排首格两组柱图的基线对齐，拉开末格表格与底部乘式的距离。保留各资源的字母与配色、组合数值、情绪差异和表内勾叉对应的人物。"
+        }
+      }
+    },
+    {
+      "id": "f569c20152c5",
+      "title": "UORA: Uniform Orthogonal Reinitialization Adaptation in Parameter Efficient Fine-Tuning of Large Models",
+      "authors": "Xueyan Zhang, Jinman Zhao, Zhifei Yang, Yibo Zhong, Shuhao Guan, Linbo Cao, Yining Wang",
+      "rank": "Paper",
+      "sha256": "5334afda64e5c35d84545043241a04f6259f4a6f438074af616f81d47846dc3a",
+      "sourcePdfSha256": "86410466df41e064ebd115646e20a8e794a170d40ed359c437dd9dcd0ac86790",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/f569c20152c5.png",
+      "paper": "https://aclanthology.org/2025.acl-long.575/",
+      "conference": "https://aclanthology.org/2025.acl-long.575/",
+      "pdf": "https://aclanthology.org/2025.acl-long.575.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 低秩投影与可训练缩放向量对照",
+      "content": {
+        "zh-CN": {
+          "heading": "低秩投影与可训练缩放向量对照",
+          "analysis": "中央竖线两侧共享黄色输入输出条和蓝色预训练矩阵，变化集中在旁路。左侧橙色梯形到右侧蓝色条纹梯形与橙色细条的转换凸显训练对象。",
+          "draw": "按同一尺度画两套从底向上的并联结构，把主权重放左、低秩投影放右，在输出前以加号汇合。用橙色标出可训练项，深蓝条纹单独表示插值重初始化。",
+          "revise": "为右侧两块条纹矩阵的公式增加纯色文字底衬，避免深色竖纹干扰下标。保留左右初始化表达式、秩与维度标注、两条缩放向量的位置及冻结状态。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 51,
+  "pages": 66,
+  "next": "data/agent/architecture/52.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "4af44428b5b8",
+      "title": "MUSS: A Multi-scale and Sequence-based Model for Single-cell Gene Regulation",
+      "authors": "Kangjie Zheng, Amirhossein Vahidi, Liying Jin, Joseph Clarke, Vijaya Baskar MS, Connor Rogerson, Mengji Zhang, Muzlifah Haniffa, Anshul Kundaje, Mo Lotfollahi",
+      "rank": "Paper",
+      "sha256": "91bdee5c98e6bb87643b6d79ea10590b16fcfe52b041332015b15a459355b5b8",
+      "sourcePdfSha256": "4968842cefefe70406d364e4294250c48863f9b76bc1e7b92d8f71dd5ae2340b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.08086v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/4af44428b5b8.png",
+      "paper": "https://arxiv.org/abs/2611.08086v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/150251",
+      "pdf": "https://arxiv.org/pdf/2611.08086v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 双色跨尺度注意力与双目标分栏",
+      "content": {
+        "zh-CN": {
+          "heading": "双色跨尺度注意力与双目标分栏",
+          "analysis": "蓝橙两路方格从左侧编码区进入中央矩阵，再分流到右栏上下两个训练目标，统一的颜色让跨尺度交换和各自输出容易追踪。",
+          "draw": "将两类输入排成上下两行，在中栏用并列小矩阵表示注意力组成，纵向布置双向交互模块，最后循各自的颜色连接到不同输出头。",
+          "revise": "增加中央矩阵与运算符间的间距，强化掩码方格的斜纹，保留两种交叉注意力的方向、冻结标记和各输出头对应的损失类型。"
+        }
+      }
+    },
+    {
+      "id": "e4677d782f6a",
+      "title": "ONE-SHOT: Compositional Human-Environment Video Synthesis via Spatial-Decoupled Motion Injection and Hybrid Context Integration",
+      "authors": "Fengyuan Yang, Luying Huang, Jiazhi Guan, Quanwei Yang, Dongwei Pan, Jianglin Fu, Haocheng Feng, Wei He, Kaisiyuan Wang, Hang Zhou, Angela Yao",
+      "rank": "Paper",
+      "sha256": "f806f605475839b046d6d080cfe27f0cc80ed7bb26fb31b2ffa979f0af2c6816",
+      "sourcePdfSha256": "72d2e51a52a0de1b52c2ac6711babbd9539d2c7d451c7a9987b480e1befd440b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.01043v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/e4677d782f6a.png",
+      "paper": "https://arxiv.org/abs/2604.01043v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/148989",
+      "pdf": "https://arxiv.org/pdf/2604.01043v1#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 三维条件体与视频主干的残差连接",
+      "content": {
+        "zh-CN": {
+          "heading": "三维条件体与视频主干的残差连接",
+          "analysis": "浅青区把环境、静态参考和动态记忆画为沿时间轴排列的异色立方体，灰区以噪声块和白色填充块对照，中央竖叠模块显示条件注入的位置。",
+          "draw": "在左侧透视坐标框中沿时间轴拼接三类彩色体块，底部两条薄片说明环境通道来源。中间将条件分支置于预训练网络上方，右侧并排画噪声和静态参考填充。",
+          "revise": "挪开体块上方拥挤的外观与面部标注，增强右侧时间轴和填充面边界的对比。区分通道拼接、残差注入和运动单独输入三个连接点，维持各维度的轴向。"
+        }
+      }
+    },
+    {
+      "id": "4b3bc35b51e3",
+      "title": "Efficient Generative Transformer Operators For Million-Point PDEs",
+      "authors": "Armand Kassaï Koupaï, Lise Le Boudec, Patrick Gallinari",
+      "rank": "Paper",
+      "sha256": "03f7977aea5388e4e9978cd4c9bd2be9a38358425dec171e361400de65d43775",
+      "sourcePdfSha256": "1b816895386f31f99e0608f3392972637ae5b45e46ea6830d991d94648b92bfc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.04974v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/4b3bc35b51e3.png",
+      "paper": "https://arxiv.org/abs/2512.04974v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/153950",
+      "pdf": "https://arxiv.org/pdf/2512.04974v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 四种任务掩码共用的场生成网络",
+      "content": {
+        "zh-CN": {
+          "heading": "四种任务掩码共用的场生成网络",
+          "analysis": "顶栏四组绿灰方块说明任务差异，浅杏底上对称的橙色梯形把编解码器分列两端。右侧蓝框序列与顶部同色，让读者能追踪选中任务和输出的关系。",
+          "draw": "沿页顶横排四套已知与加噪位置示意，选中项引向右侧生成块。左下从点阵和场切片接入连续卷积，将层级编码、展平、生成、重排和层级解码串成折返路径。",
+          "revise": "给查询坐标切片与解码器之间增加留白，把重排折线与右侧输出尺寸标记分开。保持四种任务的绿色位置、附加条件入口及输入输出时间维度的区别。"
+        }
+      }
+    },
+    {
+      "id": "cc61effbec60",
+      "title": "AdaST: Adaptive Coupling for Spatial-Temporal Forecasting",
+      "authors": "Zhenyu Lei, Chenghao Liu, Yushun Dong, Qi R. Wang, Jundong Li",
+      "rank": "Paper",
+      "sha256": "9215bbd0a58f8436699170976f13a01c0b951b6070dcfe6dc43a6540b476a250",
+      "sourcePdfSha256": "5fc1212cb80149522ee3fae5bb40a7ae51da6a4b66f26591e0ea93f96d78770e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.36119v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/cc61effbec60.png",
+      "paper": "https://arxiv.org/abs/2609.36119v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/155866",
+      "pdf": "https://arxiv.org/pdf/2609.36119v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 时空分量三路建模与门控重组",
+      "content": {
+        "zh-CN": {
+          "heading": "时空分量三路建模与门控重组",
+          "analysis": "横向虚线分区呈现分解、建模和重组三个阶段，橙蓝绿三行持续表示时间、混合与空间分量。右侧三组小图的横向与纵向箭头显示不同相关结构。",
+          "draw": "将四类嵌入排在左侧，用细折线分配至三条彩色通道。中部逐行画注意力或空间混合器，在右端用同色节点阵列示意对应关系，接各自门控后汇至预测头。",
+          "revise": "缩小左侧时钟与日历图标，避免遮住时间和星期示例，扩展中栏以减少竖排字。保持各路输入映射、重复层数、三类关联箭头及直达预测端的旁路。"
+        }
+      }
+    },
+    {
+      "id": "297715fb0217",
+      "title": "Panoptic Scene Program Diffusion Transformer",
+      "authors": "Chika Maduabuchi",
+      "rank": "Paper",
+      "sha256": "bb7d989dadf1df8070bd76a90cd67835ef02e9b140763a9c2b6b1e2b37f9d423",
+      "sourcePdfSha256": "1a0317790fafd8e376b712de6a2db95c269fe85c913eb1725a0d8aa4bed16317",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.31780v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/297715fb0217.png",
+      "paper": "https://arxiv.org/abs/2609.31780v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/150762",
+      "pdf": "https://arxiv.org/pdf/2609.31780v2#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 场景程序与图像的双向联合去噪",
+      "content": {
+        "zh-CN": {
+          "heading": "场景程序与图像的双向联合去噪",
+          "analysis": "左侧文本经冻结解析器落入对象清单，中间淡绿网格流和粉色节点流平行推进，反向竖箭头点出双向注意力，右侧分别陈列合成图与结构输出。",
+          "draw": "从左至右标出先验、耦合去噪和落地输出。上路用方格代表图像状态，下路以节点关系图代表程序状态，共享条件条跨在两路上方，居中绘制一上一下的交互箭头。",
+          "revise": "把中间双向注意力说明两边的箭头拉开，并放大右下归属与排序符号。确保左侧两个实例的颜色延续到输出，区分图像、场景程序和附加关系结果。"
+        }
+      }
+    },
+    {
+      "id": "ee599a9c9733",
+      "title": "Rigel3D: Rig-aware Latents for Animation-Ready 3D Asset Generation",
+      "authors": "Nikitas Chatzis, Marios Loizou, Evangelos Kalogerakis",
+      "rank": "Paper",
+      "sha256": "c86271a84b6c9d63c2a50616544e9ff4050aa9982ef0bb9c0ccf8f5b4e8bd411",
+      "sourcePdfSha256": "908c6ca77cb33769a3c1b340742c8daa35957f2985daa075c17643518472fdb3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.13129v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/ee599a9c9733.png",
+      "paper": "https://arxiv.org/abs/2605.13129v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/148245",
+      "pdf": "https://arxiv.org/pdf/2605.13129v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 表面与骨架双路编码及蒙皮解码",
+      "content": {
+        "zh-CN": {
+          "heading": "表面与骨架双路编码及蒙皮解码",
+          "analysis": "浅蓝上半幅用同一低多边形动物并列演示表面体素与骨架体素，下方粉绿注意力块分别解释骨架序列与逐点权重生成，页底四种表示便于核对输入。",
+          "draw": "固定三维对象的视角，在上半幅分行呈现多视图表面特征与骨架体素，并用蒙皮加权箭头连接两路。下半幅将自回归骨架解码和逐点权重解码并排，底边列出两者涉及的输入表示。",
+          "revise": "加深浅灰骨架体素与虚线引导，给右上键值箭头留出标注间隙。保留表面编码器冻结状态、两路潜表示的接入位置、骨架序列起止符与注意力重复次数。"
+        }
+      }
+    },
+    {
+      "id": "811ef81b7f4a",
+      "title": "Agree to Disagree: Multimodal Autonomous Negotiation and Calibration for Entity Representation Learning",
+      "authors": "Chenyi Xiong, Yan Zhang, Yueluan Huang, Lu Wang, Kui Xiao, Wenxin Huang, Zhifei Li",
+      "rank": "Paper",
+      "sha256": "39941f3225f2744c78722b21b9ff63d38741fed4dfa15d6e00bb7d20c73cbe68",
+      "sourcePdfSha256": "9efe0ef3792c2cbbd095ed758f59f64cee1149d4c6fa411a388212712c425870",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.36986v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/811ef81b7f4a.png",
+      "paper": "https://arxiv.org/abs/2611.36986v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/151043",
+      "pdf": "https://arxiv.org/pdf/2611.36986v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 多模态协商与不确定性融合的双窗展开",
+      "content": {
+        "zh-CN": {
+          "heading": "多模态协商与不确定性融合的双窗展开",
+          "analysis": "金黄虚框铺满顶行，把多模态彩色向量与三元组轨道并置。下方蓝框展开注意力矩阵和门控网络，紫框用权重柱和球面向量展现融合，色序连接两张详图。",
+          "draw": "先用横向主图串联模态编码、协商、校准及生成器，在下缘平行放置原始、联合和合成三元组。下半幅以两个并排放大窗分别呈现分层注意力和权重融合。",
+          "revise": "为顶部两个拼接节点分配不同高度的走线通道，放宽下方注意力矩阵与门控网络的间隔。五种模态的颜色和上下标须跨窗一致，三类三元组仍分别接入评分。"
+        }
+      }
+    },
+    {
+      "id": "f74c3f893a59",
+      "title": "SRA: Spatial Reasoning Adapter via Evolving Social Interaction Graphs for Trajectory Prediction",
+      "authors": "Jaewoo Jeong, Seonkyu Song, Hyeonwoo Park, Jegyeong Cho, Yujin Bae, Giwon Lee, Daehee Park, Kuk-Jin Yoon",
+      "rank": "Paper",
+      "sha256": "47aba3a024030f3fda90179c67012ce9ce0266640c053d41714f734a47ca7ee3",
+      "sourcePdfSha256": "54d26bc9fa313fa97b61ba676b9f355710e8ac57cbf7a67f2c54b7000bbca316",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.10506v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/f74c3f893a59.png",
+      "paper": "https://arxiv.org/abs/2611.10506v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/153943",
+      "pdf": "https://arxiv.org/pdf/2611.10506v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 邻居筛选与不确定性加权的轨迹修正",
+      "content": {
+        "zh-CN": {
+          "heading": "邻居筛选与不确定性加权的轨迹修正",
+          "analysis": "最左图例用红绿蓝虚实轨迹统一角色标识，绿色邻居筛选区向上接黄色关系编码区。蓝色消息传递区把误差带与边权相邻展示，粉色竖栏收束残差修正。",
+          "draw": "左端列出历史轨迹、预测轨迹和图节点符号，在绿色区域按语义和几何两路形成邻居集合。向上连到相对位置与航向图，再向右展开时序消息、逐边门控及轨迹修正。",
+          "revise": "为左下去噪器外侧的竖排符号增加宽度，蓝区的误差带与柱图使用对应节点色。保留先选邻居再编码的上行箭头，以及门控乘法和残差加法的先后关系。"
+        }
+      }
+    }
+  ]
+}

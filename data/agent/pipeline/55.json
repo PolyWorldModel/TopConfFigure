@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 55,
+  "pages": 56,
+  "next": "data/agent/pipeline/56.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "63cb187aaf64",
+      "title": "SkillCraft: Can LLM Agents Learn to Use Tools Skillfully?",
+      "authors": "Shiqi Chen, Jingze Gai, Ruochen Zhou, Jinghan Zhang, Tongyao Zhu, Junlong Li, Kangrui Wang, Zihan Wang, Zhengyu Chen, Klara Kaleb, Ning Miao, Siyang Gao, Cong Lu, Manling Li, Junxian He, Yee Whye Teh",
+      "rank": "Paper",
+      "sha256": "d8d883e5fde3759988012a2ba337bc570754b15aa94b6336f5f883a8e7ed3923",
+      "sourcePdfSha256": "f7eb001ddd829485fc8442f5c31a1c6eebf2b214485fab02e531dbd81726223b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Age62DyKKR",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/63cb187aaf64.png",
+      "paper": "https://openreview.net/forum?id=Age62DyKKR",
+      "conference": "https://openreview.net/forum?id=Age62DyKKR",
+      "pdf": "https://openreview.net/pdf?id=Age62DyKKR#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 三路种子任务汇聚与双向扩展",
+      "content": {
+        "zh-CN": {
+          "heading": "三路种子任务汇聚与双向扩展",
+          "analysis": "三根纵向流程以金色结果框收尾。中栏用红蓝绿虚框分出三种种子来源，右栏把相同起点拆成两条路径，便于比较扩大数量与提升复杂度的区别。",
+          "draw": "用竖线分隔基准分析、种子构建、难度扩展三栏。左端摆四个基准卡，中栏将三组各含三步的短流程汇入种子池，末栏并排画两种扩展示例后合并。",
+          "revise": "增加中栏三组虚线框之间的留白，把最右侧较长的复杂度示例对齐到同一基线。保留三种来源、两条扩展轴和各示例中的仓库数量及分析要求。"
+        }
+      }
+    },
+    {
+      "id": "1f34d2afcbeb",
+      "title": "IVT-Guard: All-in-One Reasoning Model for AI-Generated Content Detection",
+      "authors": "Hongwei Niu, Yunpeng Luo, Hanjun Li, Ziyin Zhou, Jianghang Lin, Ke Yan, Shouhong Ding, Shengchuan Zhang, Liujuan Cao",
+      "rank": "Paper",
+      "sha256": "5eac3591ccc55fcc79549bca51b1239888880a490d1eb84df792decf6bf11235",
+      "sourcePdfSha256": "193799c2d2abd5eeb2985dfe9c23237ae7647bb2203a02d552cb031847bf4744",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=RafiZ0ikvb",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/1f34d2afcbeb.png",
+      "paper": "https://openreview.net/forum?id=RafiZ0ikvb",
+      "conference": "https://openreview.net/forum?id=RafiZ0ikvb",
+      "pdf": "https://openreview.net/pdf?id=RafiZ0ikvb#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 4",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 多模态伪影检测的三阶段训练布局",
+      "content": {
+        "zh-CN": {
+          "heading": "多模态伪影检测的三阶段训练布局",
+          "analysis": "上方左窄右宽，两处复用浅绿图像和浅黄视频编码块，火焰与雪花显示阶段间参数状态变化。下方横带将策略学习、三项奖励及对应分段公式沿水平方向对齐。",
+          "draw": "左上并排安排图像和视频预训练支路，在右上把模态特征与文本序列送至语言模型。下排从策略与参考模型展开，右端用三行把奖励名称对应到各自的判定表达式。",
+          "revise": "扩大右下证据一致性奖励的分段公式，给等号和不等号预留间距。保持前后阶段各编码器的冻结与训练标记、策略连接上的注释以及三项奖励的条件和原始分值。"
+        }
+      }
+    },
+    {
+      "id": "50e811f21dc2",
+      "title": "Evidence Over Plans: Online Trajectory Verification for Skill Distillation",
+      "authors": "Yang Zhou, Zihan Dong, Zhenting Wang, Can Jin, Shiyu Zhao, Bangwei Guo, Difei Gu, Linjun Zhang, Mu Zhou, Dimitris N. Metaxas",
+      "rank": "Paper",
+      "sha256": "258486b8b4135a359ea6ef63390813c4cfe6ee1bc7305f0133477b1653af3747",
+      "sourcePdfSha256": "cca13cd5e818cc99dbf0d3c26f9119399d5fe5a5b922687c5975e2d4bc0f8dab",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.09192v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/50e811f21dc2.png",
+      "paper": "https://arxiv.org/abs/2605.09192v2",
+      "conference": "https://openreview.net/forum?id=7JkQOn29p5",
+      "pdf": "https://arxiv.org/pdf/2605.09192v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 技能提炼与任务构建双线汇合",
+      "content": {
+        "zh-CN": {
+          "heading": "技能提炼与任务构建双线汇合",
+          "analysis": "深色中线将蓝色教师探索与粉色学生构题分隔，左侧成功和失败分支分别落到技能清单及探索备忘。跨栏紫箭头与通过验证的任务汇合，清楚呈现跨实例评测所需的两个来源。",
+          "draw": "给两套流程分别编排六个步骤。左侧从任务与容器交互出发，经日志和评估分流，把失败尝试沿底部弧线回接后验指标与教师。右侧围绕学生排列蓝图、容器、修复和审查，再将合格任务与左栏技能送到共同评测节点。",
+          "revise": "把底部最大尝试次数标注紧贴回传弧线，右移跨实例评测说明，避免与学生图标挤在一起。保留通过与失败两条教师路径、容器修复回路以及评测的两路输入。"
+        }
+      }
+    },
+    {
+      "id": "2a42fea6746f",
+      "title": "LATEC: Learned Axial TEnsor Compression for High-Dimensional Scientific Data",
+      "authors": "Hippolyte Verninas, Hadrien Hendrikx, Thomas Moreau",
+      "rank": "Paper",
+      "sha256": "7025a654058dde0f6d1b66f2f6e1a064064163641e23e822ca5d162cec0252a9",
+      "sourcePdfSha256": "7ecec9bb5addd9c0629ac27446302eda6a5252ec0166730eb3c73eeb5db71fbb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=3PCKucJRZM",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/2a42fea6746f.png",
+      "paper": "https://openreview.net/forum?id=3PCKucJRZM",
+      "conference": "https://openreview.net/forum?id=3PCKucJRZM",
+      "pdf": "https://openreview.net/pdf?id=3PCKucJRZM#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 张量编解码的四步环形细化",
+      "content": {
+        "zh-CN": {
+          "heading": "张量编解码的四步环形细化",
+          "analysis": "紫橙色张量热图分列两端，浅青底内四支黑色弧箭头把网格、预测器与残差量化围成环，清楚区分局部重复细化与外部编码传输。",
+          "draw": "将输入张量置于左上，向下连接锚点网格并用青色虚框标出局部区域。中央用闭合弧线串联因果选点、图网络预测、残差量化和分辨率提高，右栏画编码及重建。",
+          "revise": "增大因果网格小箭头和空实节点的视觉差别，避免左侧选区虚线遮住锚点。保留四步环路的方向、细化层数符号、编码顺序及码流至重建的连接。"
+        }
+      }
+    },
+    {
+      "id": "2be4aaf6acd3",
+      "title": "TRACE: Trajectory Selection for Parallel Scaling of Search Agents",
+      "authors": "Qisheng Zhou, Zhen Xiong, Qiaoyu Tan",
+      "rank": "Paper",
+      "sha256": "a9a248587f6b1f51bc3ad42f343616d5b4ac0a52524e382d8ddc947fa999e834",
+      "sourcePdfSha256": "64de73bbed9dfab8d6f0880e72fb3baf62ec3448a21fb2941fdf6182a1b637a8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.39912v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/2be4aaf6acd3.png",
+      "paper": "https://arxiv.org/abs/2609.39912v1",
+      "conference": "https://openreview.net/forum?id=H7OXejmO6G",
+      "pdf": "https://arxiv.org/pdf/2609.39912v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 跨搜索轨迹的证据共享与答案评分",
+      "content": {
+        "zh-CN": {
+          "heading": "跨搜索轨迹的证据共享与答案评分",
+          "analysis": "蓝绿紫橙栏头顺序区分搜索、建图、传播和评分。重复使用的轨迹色把左端文档对应到右端候选答案，下方粉色损失条另行交代训练信号。",
+          "draw": "画四个竖栏，分别排列并行搜索、两种证据连图、关系图传播和逐答案打分。以不同形状标识子查询、证据和文档，沿底边铺设联合损失与反向传播连线。",
+          "revise": "给建图栏中共享文档的斜线留出空间，放大最右侧得分下标及返回框。保持两类共享条件、各轨迹证据的出现次数、最高分选择规则和底部三项损失。"
+        }
+      }
+    },
+    {
+      "id": "09f4c02333a6",
+      "title": "GyroSplat: Exact and Differentiable Linear Representations of Plasma Turbulence",
+      "authors": "Gerald Gutenbrunner, Andreas Radler, Gianluca Galletti, William Hornsby, Lorenzo Zanisi, Naomi Carey, Edoardo Critelli, Stanislas Pamela, Johannes Brandstetter, Fabian Paischer",
+      "rank": "Paper",
+      "sha256": "e59ab4bc90048a90b0380caee875c114e6a8b5d272be9b77fabfa5525ede5c9a",
+      "sourcePdfSha256": "c8f4504f07bdab1fb1c0065557e2beda3a94bc664a2133ae9b7b829dde31b19a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=y8ipSxUMvE",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/09f4c02333a6.png",
+      "paper": "https://openreview.net/forum?id=y8ipSxUMvE",
+      "conference": "https://openreview.net/forum?id=y8ipSxUMvE",
+      "pdf": "https://openreview.net/pdf?id=y8ipSxUMvE#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 等离子体快照的三步拟合与多路重建",
+      "content": {
+        "zh-CN": {
+          "heading": "等离子体快照的三步拟合与多路重建",
+          "analysis": "蓝橙热图引入原始分布，中央三幅等大图用橙色条纹标出新增基元及权重调整。紫橙存储条引向右端两幅场图和一条曲线，概括不同读出形式。",
+          "draw": "左端在快照下并列速度与位置基元，中段按序展示基础拟合、增加振荡基元和固定几何的振幅调整。右端分列存储几何与系数，连到三种重建结果。",
+          "revise": "增大底部算子缩略图与频率下标，给第三阶段条纹增强处留出空白。保持阶段次序、仅调整振幅的限制、参数颜色与三个输出公式的对应。"
+        }
+      }
+    },
+    {
+      "id": "c644ceb9dc9b",
+      "title": "Harness Learning Enables Generalizable Test-Time Adaptation",
+      "authors": "Alvin Zhang, Xuecheng Liu, Zixuan Wang, Fahim Tajwar, Daman Arora, Ruslan Salakhutdinov, Daniel Khashabi, Yuda Song, Andrea Zanette",
+      "rank": "Paper",
+      "sha256": "bd60e2989513813f990dcce0cf0ddb03c7ab4d4ff8df076173a278b01a655751",
+      "sourcePdfSha256": "469fdb0f1673ab1aacce96d24a8a1f6a0c35a479db799e4574e65a3beb38678f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.35738v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/c644ceb9dc9b.png",
+      "paper": "https://arxiv.org/abs/2609.35738v1",
+      "conference": "https://openreview.net/forum?id=VTB14dPmMA",
+      "pdf": "https://arxiv.org/pdf/2609.35738v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 候选修改并行评分与双反馈回路",
+      "content": {
+        "zh-CN": {
+          "heading": "候选修改并行评分与双反馈回路",
+          "analysis": "中部三条平行行列将修改文档、冻结求解器、奖励和优势值按编号对应。右端金色虚线返回提议器，底部青色实线经新问题与执行报告回到输入，分清两类反馈。",
+          "draw": "从左侧上下文文件夹连接提议器，把候选修改按行送入同组评分问题。将奖励列接到分组优势和更新块，用虚线折回参数端，另从有效候选引出使用新问题的多步反馈链。",
+          "revise": "让金色参数更新虚线与青色最佳候选下行线交叉时留出断点，增加报告框内符号间距。保留求解器冻结标志，明确各候选共享评分题且后续反馈另用新题。"
+        }
+      }
+    },
+    {
+      "id": "3bfbfc8b89ba",
+      "title": "H-MSAE: Hierarchical Sparse Concept Coverage for Efficient and Diverse Instruction Data Selection",
+      "authors": "Bohan Cui, Jingyi Cui, Hongwei Wen, Feng Wang, Simiu Gu",
+      "rank": "Paper",
+      "sha256": "4b65b6e59ed13b38b60e8fcd523ef6a6110540701f63616cae6dfc85f5197689",
+      "sourcePdfSha256": "001bc73ce2cbcec63714d7176f1a0873de561e65edae42dbb40ba2b03addb4c4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=j4CCWal5Zf",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/3bfbfc8b89ba.png",
+      "paper": "https://openreview.net/forum?id=j4CCWal5Zf",
+      "conference": "https://openreview.net/forum?id=j4CCWal5Zf",
+      "pdf": "https://openreview.net/pdf?id=j4CCWal5Zf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 稀疏概念缓存与预算内循环选样",
+      "content": {
+        "zh-CN": {
+          "heading": "稀疏概念缓存与预算内循环选样",
+          "analysis": "上层蓝色四格把样本池逐步转换为稀疏编码与概念树，下层青绿色区域接收缓存。赭色配额和红色质量权重分别指向候选池与覆盖评分，直观区分筛选条件和排序依据。",
+          "draw": "上排从文档叠片画到冻结编码器、分辨率递进的稀疏条带和三级概念树。下排左侧用长度直方图限定可选样本，中间用分段柱图表现覆盖增益，右侧输入质量权重，沿底边回接候选池。",
+          "revise": "加深长度直方图里的配额短线和已满区间，减弱顶部树形图的阴影。保留三级编码对应关系、只从未满区间取样的方向以及每轮增加一个样本并更新计数的五万目标。"
+        }
+      }
+    }
+  ]
+}

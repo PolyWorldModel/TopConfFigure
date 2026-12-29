@@ -28,6 +28,8 @@ Use the manuscript and venue first. A README showcase still depicts a paper figu
 
 ### Read-only access
 
+If a JSON record or `get` result includes `detailCrop`, its top-level image and prompt describe the full figure. The nested record preserves an earlier crop of the same figure, together with its original `image`, `sha256` and Chinese analysis and prompts in `content["zh-CN"]`. Use these only for that detail. Cite the figure once.
+
 Resolve paths against the repository root at the **same revision**. Select a purpose under `purposes` in [agent.json](agent.json). Read its `first` JSON page and, if needed, follow `next`. Choose `items[].content[language]`, falling back explicitly to `zh-CN`. Read `analysis` and either `draw` or `revise`. Open the repository-relative `image`, not a screenshot of the gallery. For an English query with a Chinese record, use the title and purpose to shortlist, then interpret the Chinese content if capable. State when you cannot. Each record includes the source paper and exact figure or table number. No execution is necessary.
 
 ### Local access

@@ -1,7 +1,7 @@
 {
   "purpose": "geometry",
   "page": 9,
-  "pages": 24,
+  "pages": 30,
   "next": "data/agent/geometry/10.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -230,33 +230,64 @@
       }
     },
     {
-      "id": "c6cff194fa02",
-      "title": "A Closer Look at Multimodal Representation Collapse",
-      "authors": "Abhra Chaudhuri, Anjan Dutta, Tu Bui, Serban Georgescu",
-      "rank": "Spotlight",
-      "sha256": "74544fb6071a52c22de1ebd245a567358334764e5f672309ad9a647e89faeedb",
-      "sourcePdfSha256": "837da8c2467e4f7d964dda17bdb98d44505e560368fca4991281213641596a3b",
+      "id": "ea3b5130be31",
+      "title": "Position: The Platonic Representation Hypothesis",
+      "authors": "Minyoung Huh, Brian Cheung, Tongzhou Wang, Phillip Isola",
+      "rank": "Oral",
+      "sha256": "27b755332545d486be6cb1692d647656fd3517ad91feb7686e1543f5ff6ae815",
+      "sourcePdfSha256": "51a87d2e762e1afe90a8ecfa12dec6b5c5a4a0ff877a520851d02fd9952c3db5",
       "license": "CC-BY-4.0",
       "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
       "venue": "ICML",
-      "year": 2025,
-      "image": "gallery/2025/ICML/c6cff194fa02.png",
-      "paper": "https://proceedings.mlr.press/v267/chaudhuri25a.html",
-      "conference": "https://icml.cc/virtual/2025/poster/45060",
+      "year": 2024,
+      "image": "gallery/2024/ICML/full/ea3b5130be31.png",
+      "paper": "https://proceedings.mlr.press/v235/huh24a.html",
+      "conference": "https://icml.cc/virtual/2024/oral/35559",
       "pdf": "",
       "pdfPage": 1,
       "reference": "Figure 1",
       "version": "PMLR",
       "category": "geometry",
-      "layout": "landscape",
+      "layout": "square",
       "featured": false,
-      "keywords": "entanglement bottlenecks Loss",
+      "keywords": "图与几何 红球蓝锥的图文投影三角图",
       "content": {
         "zh-CN": {
-          "heading": "鞍形损失面上的编码与去噪",
-          "analysis": "暖色网格曲面上，紫色联合编码路径靠近蓝色节点，绿色箭头沿不同方向展开。右侧虚引线把受限维度下的解和释放维度后的去噪路径标回曲面。",
-          "draw": "绘制带两条斜向维度轴的三维损失鞍面，蓝点表示受秩限制时的次优位置。分别用紫绿箭头描出联合编码和去噪，另用线型编码损失上升与下降。",
-          "revise": "淡化曲面网格并给绿箭头加细白边，防止路径淹没在橙色网格中。右侧说明引线改用较细灰线，与损失上升的断续路径分开，保持蓝点处各箭头方向。"
+          "heading": "红球蓝锥的图文投影三角图",
+          "analysis": "上方黑框单列假说，下面的红球和蓝锥构成三角形顶点。左下透视平面与右下文本气泡各接一行灰阶向量，使共同场景、两种观察方式和编码结果分层可读。",
+          "draw": "将假说标题与陈述收进横向细框，框下用球体和圆锥构造共同场景。分别向左下图像平面与右下描述气泡引线，在两个分支底部对齐编码函数与灰度条。",
+          "revise": "将投影虚线与球体轮廓稍作分色，增大文本气泡的字距及两条向量的外边距。保留场景到文字的虚线、图像到文字的实线和两个编码函数的下标，维持假说表述。"
+        }
+      },
+      "detailCrop": {
+        "id": "ea3b5130be31",
+        "title": "Position: The Platonic Representation Hypothesis",
+        "authors": "Minyoung Huh, Brian Cheung, Tongzhou Wang, Phillip Isola",
+        "rank": "Oral",
+        "sha256": "5861de84532971ed1a8a8a0e79d8ba04ec37654d5de16f83a888c8b35e49748a",
+        "sourcePdfSha256": "51a87d2e762e1afe90a8ecfa12dec6b5c5a4a0ff877a520851d02fd9952c3db5",
+        "license": "CC-BY-4.0",
+        "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+        "venue": "ICML",
+        "year": 2024,
+        "image": "gallery/2024/ICML/ea3b5130be31.png",
+        "paper": "https://proceedings.mlr.press/v235/huh24a.html",
+        "conference": "https://icml.cc/virtual/2024/oral/35559",
+        "pdf": "",
+        "pdfPage": 1,
+        "reference": "Figure 1",
+        "version": "PMLR",
+        "category": "task",
+        "layout": "square",
+        "featured": false,
+        "keywords": "",
+        "content": {
+          "zh-CN": {
+            "heading": "立体物体的图文投影与编码",
+            "analysis": "顶部圆锥和红球代表共同的现实对象，左下透视平面呈现图像，右下气泡给出文字。两路编码各自指向灰阶格条，把不同模态映射到表征层。",
+            "draw": "按三角形布局组织现实、图像与文本，顶部绘有明暗的球和锥体。以相机视锥构造左侧投影，右侧放描述气泡，底部为两种编码函数和等长灰阶向量。",
+            "revise": "将相机辅助虚线置于投影色块下层，避免贯穿红球时干扰轮廓。保留现实到文字的虚箭头与图像到文字的实箭头，底部两组灰阶值分别照原图排布。"
+          }
         }
       }
     }

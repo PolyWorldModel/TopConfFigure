@@ -1,0 +1,264 @@
+{
+  "purpose": "metrics",
+  "page": 17,
+  "pages": 18,
+  "next": "data/agent/metrics/18.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8b4aabb7dc6f",
+      "title": "LLMScore: Unveiling the Power of Large Language Models in Text-to-Image Synthesis Evaluation",
+      "authors": "Yujie Lu, Xianjun Yang, Xiujun Li, Xin Eric Wang, William Yang Wang",
+      "rank": "Paper",
+      "sha256": "43eb2ee57de8cbf36e5bced7fa83c681bf2e99abcd06cb4a7f3afb451ad78bfa",
+      "sourcePdfSha256": "b9c683d3e32bf47e3ac8e8300de7abfd783f40f9cb4f590a97b78fdcbc14dd8f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.11116v1",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/8b4aabb7dc6f.png",
+      "paper": "https://arxiv.org/abs/2305.11116v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/47f30d67bce3e9824928267e9355420f-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2305.11116v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "多指标对比 文生图双样例评分与理由对读",
+      "content": {
+        "zh-CN": {
+          "heading": "文生图双样例评分与理由对读",
+          "analysis": "左侧将提示词中的颜色与物体分别着色和加下划线，中间双列表格按评价来源分组。右侧橙蓝虚框呼应两类评分，方便追查数值对应的具体判断。",
+          "draw": "将同一提示生成的两张图并排置于左侧，按左右次序建立两列分数。用虚线区分人类评价、已有指标和新指标，最右分两块列出整体判断与错误统计理由。",
+          "revise": "增加双列表格与右侧理由框的间距，减轻长段文字中的下划线密度。不要交换左右样例、改动评分或红绿标框位置，保持每段说明与对应指标的颜色关联。"
+        }
+      }
+    },
+    {
+      "id": "dd98c76f90c9",
+      "title": "On the Selectivity of Generative Models in Structure-Based Drug Design",
+      "authors": "Ella Miray Rajaonson, Jungyoon Lee, William Chau, Alan Aspuru-Guzik, Benjamin Sanchez-Lengeling, Dominique Beaini, Kirill Neklyudov, Marta Skreta",
+      "rank": "Paper",
+      "sha256": "0af1a2e227e4a6db38abac5f718dec23e6663ca2b718b117b8b0b0199f92ed15",
+      "sourcePdfSha256": "66ee148e9e305d54a27ac80841146f22897ec3202f0b36e28d3d891a93fc2dd4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.24124v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/dd98c76f90c9.png",
+      "paper": "https://arxiv.org/abs/2610.24124v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/138964",
+      "pdf": "https://arxiv.org/pdf/2610.24124v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "多指标对比 靶点选择性与双指标评估路径",
+      "content": {
+        "zh-CN": {
+          "heading": "靶点选择性与双指标评估路径",
+          "analysis": "上方青黄轮廓区分目标与非目标，成对分子图说明选择性差异。下方用青色和酒红分开模型与情境入口，右端橙色评分、紫色指标依次排列，凸显评分和评估结论的层次。",
+          "draw": "先画两种目标轮廓并列展示选择性与非选择性示意，右上另放单输入的生成范式。下半幅从模型与场景两处进入，保持任务组、模型输出、两类评分函数和两项指标的层级。",
+          "revise": "扩大上排小分子示意与下方两组轮廓的间隔，提高右上提示文字的对比度。沿用目标与非目标的颜色对应，保留三类任务、并列评分方式和两项指标各自的名称。"
+        }
+      }
+    },
+    {
+      "id": "1107338aa6cd",
+      "title": "UserArena: Benchmarking Interactive User Simulation for Long-Horizon Shopping Agents",
+      "authors": "Jujia Zhao, Jiakai Tang, Jing Yu, Wen Chen, Jian Wu, Han Zhu, Fei Sun, Suzan Verberne, Zhaochun Ren",
+      "rank": "Paper",
+      "sha256": "8e99a0f251f92bc5e6699dff34070ba9b8f81c950d09bd56dec344907a7d1a9d",
+      "sourcePdfSha256": "fbcdf272f48dfcf37b411ea02caebd270496679b910899be015fb2702003efba",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=E3oxNn1S47",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/1107338aa6cd.png",
+      "paper": "https://openreview.net/forum?id=E3oxNn1S47",
+      "conference": "https://openreview.net/forum?id=E3oxNn1S47",
+      "pdf": "https://openreview.net/pdf?id=E3oxNn1S47#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "多指标对比 从购物会话到五级仿真评估",
+      "content": {
+        "zh-CN": {
+          "heading": "从购物会话到五级仿真评估",
+          "analysis": "左侧蓝灰三栏从访次时间线放大到单步界面示意，再连接两组效果柱。右侧由浅至深的五层梯形与纵向刻度对齐，将可执行性到实际结果的评价层级分开。",
+          "draw": "画一条纵向访问记录，用两条细线将选中动作放大成前后页面与点击路径，在其右边放分组柱图。另用五层上窄下宽的色带承载评价目标，底边列全数据规模。",
+          "revise": "增大浅色轮廓与页面背景的明度差，给右边评级轴留出更宽的说明区。维持返回与点击箭头的相反方向、两组柱形高度、五项统计数字及层级由低到高的顺序。"
+        }
+      }
+    },
+    {
+      "id": "bbc55fdea89e",
+      "title": "AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators",
+      "authors": "Nagham Omar, Rotem Dror, Almog Gueta, Avigdor Gal, Roi Reichart, Nitay Calderon",
+      "rank": "Paper",
+      "sha256": "26a8551b1cec9ea5e64f5b0a314207037394d7409bb401a07a7604e4ae27c8ea",
+      "sourcePdfSha256": "b4c83fabbef488615c6410263bf3a866db01a4d5d960de592cd9bdb7171e4597",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.26073v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/bbc55fdea89e.png",
+      "paper": "https://arxiv.org/abs/2611.26073v2",
+      "conference": "https://openreview.net/forum?id=RUeuVDvSod",
+      "pdf": "https://arxiv.org/pdf/2611.26073v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "多指标对比 标注者替换的重采样判定图",
+      "content": {
+        "zh-CN": {
+          "heading": "标注者替换的重采样判定图",
+          "analysis": "淡蓝四栏用酒红序号串起重采样与判定，蓝色人形和红色机器人区分两组标注。第三栏阴影曲线标出低分位点，末栏将其与零比较。",
+          "draw": "从有放回抽样开始，画出每项三位人工标注者及替换一人的混合组。用两色勾叉条展示一致性差值和预算，在前两栏上画重复回路，再接分位曲线与判决框。",
+          "revise": "把一致性条旁的小公式适当放大，给分位曲线左尾百分数留出独立空白。保留抽样次数符号、单人替换比例、预算系数、分位水平与严格大于零的判定。"
+        }
+      }
+    },
+    {
+      "id": "2c06b09e02bd",
+      "title": "DISTINCTA: Separating Distribution Matching from Discovery in Crystal Generation",
+      "authors": "Andrey Okhotin, Dmitry Vetrov, Mikhail Lazarev",
+      "rank": "Paper",
+      "sha256": "2408e403aa51e96772bf79111ac9dff07727803d8334e4b8e87d6d89ce31cfee",
+      "sourcePdfSha256": "7c53a8ce8f61f1d6450719647ec15a8346d3f8bec0a9b060e5a32cca4c7d4bc2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2612.09074v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/2c06b09e02bd.png",
+      "paper": "https://arxiv.org/abs/2612.09074v1",
+      "conference": "https://openreview.net/forum?id=rP59823YbY",
+      "pdf": "https://arxiv.org/pdf/2612.09074v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "多指标对比 晶体匹配与发现指标的共同评测路径",
+      "content": {
+        "zh-CN": {
+          "heading": "晶体匹配与发现指标的共同评测路径",
+          "analysis": "粉色弛豫、青绿稳定性面板和紫色核函数分处不同位置，黄色支路计算新颖率。红蓝结果框把分布匹配与发现多样性分开，便于辨认两式共享的输入。",
+          "draw": "由生成总样本和随机子集起笔，标出筛选在弛豫前后的通过比例并相乘。将稳定性测试排成双列小格，在下方并列两类核，再向右分接两种指标的示例与公式。",
+          "revise": "把下沿关于通过测试样本的注释放大，避免物理核小图与上方连线挤在一起。保留抽样数量、各温度与能量阈值、新颖率乘积及匹配和发现公式的不同分母。"
+        }
+      }
+    },
+    {
+      "id": "6280c97e8a0a",
+      "title": "TSFMAudit: Data Contamination Auditing in Forecasting Time Series Foundation Models",
+      "authors": "Hongkai Li, Shifeng Xie, Lefei Shen, Zhuo Li, Mouxiang Chen, Xiaobin Zhang, Han Fu, Jianling Sun, Xiaoxue Ren, Chenghao Liu",
+      "rank": "Paper",
+      "sha256": "eb778349cb8869748f0f5822944b73993f3b7366fe2d43aad7dee8d5bb395ee8",
+      "sourcePdfSha256": "9f722f1f274458e0cc9653b6b04fe4c98cfac96e7c72128e40066860b1d7a815",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.26161v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/6280c97e8a0a.png",
+      "paper": "https://arxiv.org/abs/2605.26161v2",
+      "conference": "https://openreview.net/forum?id=XXW67VWVM2",
+      "pdf": "https://arxiv.org/pdf/2605.26161v2#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "多指标对比 蓝灰双轨探测与审计阈值判定",
+      "content": {
+        "zh-CN": {
+          "heading": "蓝灰双轨探测与审计阈值判定",
+          "analysis": "蓝色候选模型和灰色参考组从同一数据集出发，成对的小曲线逐项呼应。差值与比值在中栏合并，后两列分别给出验证峰值和红绿阈值分支，便于分清选模与判定。",
+          "draw": "让数据集向上下分叉，按相同变量顺序画两组探测曲线。在比较栏并列蓝灰特征，计算差值和比值后拼接，随后按轮评分，在验证曲线上标出峰值，最后列出阈值两侧结果。",
+          "revise": "扩宽最右判定栏，将分数公式、阈值比较和两种结论沿同一中轴排齐。保持验证指标峰值对应的轮次选择，尤其保留恰好等于阈值时归入未标记一侧的条件。"
+        }
+      }
+    },
+    {
+      "id": "484abd1322d4",
+      "title": "Auditing Agent Harness Safety",
+      "authors": "Chengzhi Liu, Yichen Guo, Yepeng Liu, Yuzhe Yang, Qianqi Yan, Xuandong Zhao, Wenyue Hua, Sheng Liu, Sharon Li, Yuheng Bu, Xin Eric Wang",
+      "rank": "Paper",
+      "sha256": "ba756f21dc16b902cfa0454681f945ef72662246fba67adc52e72e836880b478",
+      "sourcePdfSha256": "5e41e73b1418ba895bb18b25c7c37b090757df8c73e7c72aa01e7cdad33b6fcc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=TmzpU43YEd",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/484abd1322d4.png",
+      "paper": "https://openreview.net/forum?id=TmzpU43YEd",
+      "conference": "https://openreview.net/forum?id=TmzpU43YEd",
+      "pdf": "https://openreview.net/pdf?id=TmzpU43YEd#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "多指标对比 三段审计流程与三级诊断金字塔",
+      "content": {
+        "zh-CN": {
+          "heading": "三段审计流程与三级诊断金字塔",
+          "analysis": "蓝绿紫题头把配置、执行与判分隔成三栏，中央彩色代理围成一圈，右侧证据列表按来源分排。末端立体金字塔由蓝至紫逐层收窄，区分三个诊断维度。",
+          "draw": "左侧列出任务和资源配置，中间用环形节点表示多代理活动，底部连接工具与记录区。第三栏自上而下排列判分者、多通道证据和评分卡，向右指向分层金字塔。",
+          "revise": "加大证据条目的行距，将右侧斜面文字与边界拉开。保持隐藏评估材料所属阶段、工具与遥测记录的流向，以及从边界合规到执行保真再到稳定性的层次。"
+        }
+      }
+    },
+    {
+      "id": "e25392519e3e",
+      "title": "The Hidden Footprint: Making Storage a First-Class Metric for LLM Agent Evaluation",
+      "authors": "Chenglin Yu, Hongquan Gui, Ying Yu, Tao Zeng, Ming Li",
+      "rank": "Paper",
+      "sha256": "d81a9ba2eef9c981c41a5843935478fbf68ca237c47f3b99ac68dd7460e6fbcb",
+      "sourcePdfSha256": "5d3fb9bb4f92af92166db736f055a70d2989a661da2b7ef3a5309bf0fa3989e8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.11149v3",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/e25392519e3e.png",
+      "paper": "https://arxiv.org/abs/2607.11149v3",
+      "conference": "https://openreview.net/forum?id=ulYwPJpjWD",
+      "pdf": "https://arxiv.org/pdf/2607.11149v3#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "metrics",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "多指标对比 智能体运行足迹与六项存储度量",
+      "content": {
+        "zh-CN": {
+          "heading": "智能体运行足迹与六项存储度量",
+          "analysis": "左端橙框列出实验配置，中间两块浅蓝区域用文件脚印和放大镜解释运行差异与逻辑内容分析，绿色指标栏再指向紫色结果，串起测量对象与用途。",
+          "draw": "将任务、框架与后端汇入同一个隔离环境，用两类文件位置和逐步增大的脚印画出快照、运行与差分；再以放大镜展开逻辑流解析，右排六项度量与三类应用。",
+          "revise": "放大分页与转义示例，将两种重复度数值的说明错开，保留工作区和主目录的区别、各测量符号、实验重复次数及三组结果旁的数值和单位。"
+        }
+      }
+    }
+  ]
+}

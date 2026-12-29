@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 17,
+  "pages": 27,
+  "next": "data/agent/agents/18.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "49d393a5c19b",
+      "title": "MemCode: Discrete Semantic Representations for Long-Term Agent Memory",
+      "authors": "Xin Li, Liang Hu, Duoqian Miao, Ming Peng, Qi Zhang",
+      "rank": "Paper",
+      "sha256": "4ea0f5ff33361a0d630a8b4cd72e0b5f097352a291e064ef230ae87bf23fbe0d",
+      "sourcePdfSha256": "9791c5a61780394cac172e436fdea9ed05c724f85dd50e8f25d990c2b0e4782e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.19472v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/49d393a5c19b.png",
+      "paper": "https://arxiv.org/abs/2610.19472v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/152904",
+      "pdf": "https://arxiv.org/pdf/2610.19472v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 对话记忆的双路索引与独立演化带",
+      "content": {
+        "zh-CN": {
+          "heading": "对话记忆的双路索引与独立演化带",
+          "analysis": "上方三个灰底区从对话气泡延伸到检索提示，淡紫双框配波形和色块区分连续与离散索引，下方独立横带展示记忆的聚类与归档。",
+          "draw": "从多轮对话分出保留原句的基础记忆和抽象事实，把事实分送到向量库与码本库，两路检索后汇入证据整理，底部另画记忆演化过程。",
+          "revise": "扩大右侧噪声过滤图标与码本检索边框的间距，提升下方门控说明的对比度，维持两种索引各自对应的数据库和证据时间排序。"
+        }
+      }
+    },
+    {
+      "id": "3a233e2d3ca7",
+      "title": "ScholarPeer: A Context-Aware Multi-Agent Framework for Automated Peer Review",
+      "authors": "Palash Goyal, Mihir Parmar, Yiwen Song, Hamid Palangi, Tomas Pfister, Jinsung Yoon",
+      "rank": "Paper",
+      "sha256": "a137ca40a23661d6f18b09630968a725713564ed31551773b258b744af07e902",
+      "sourcePdfSha256": "d87d1375b75a50617e05bd762ca285b0ddbafe1fa8c478ed86f25450f7783f06",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.22638v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/3a233e2d3ca7.png",
+      "paper": "https://arxiv.org/abs/2601.22638v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/152167",
+      "pdf": "https://arxiv.org/pdf/2601.22638v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 论文评审中的双路取证与分面问答",
+      "content": {
+        "zh-CN": {
+          "heading": "论文评审中的双路取证与分面问答",
+          "analysis": "蓝色内文摘要与米色外部检索在左框上下并列，右框绿色问答区按新颖性和技术可靠性分组，最右侧让评审准则单独进入评审者，明确各代理的职责。",
+          "draw": "让输入论文先进入双层知识框，上层将主张、方法和证据压缩为摘要，下层分出基线搜寻和领域历史梳理。再画两组问答代理，用对话框表示往返，末端接收评审指南并输出报告。",
+          "revise": "简化左下检索区域的图标阴影，为文献与时间线说明腾出空间。保留两条外部检索分支、问答角色分工、上组网络搜索接口及评审指南的独立入口。"
+        }
+      }
+    },
+    {
+      "id": "db2fda7b67c0",
+      "title": "MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents",
+      "authors": "Haozhen Zhang, Quanyu Long, Jianzhu Bao, Tao Feng, Weizhi Zhang, Haodong Yue, Wenya Wang",
+      "rank": "Paper",
+      "sha256": "11fc7d8066118d9384306bae6699baf5eb6ce952620090b0fb4a943efee3d0c9",
+      "sourcePdfSha256": "189b3bf6f3e8ed24d47d3cd804a4c5ceddf14a23e61e4e8e5ea04271a939f1bd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.02474v3",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/db2fda7b67c0.png",
+      "paper": "https://arxiv.org/abs/2602.02474v3",
+      "conference": "https://neurips.cc/virtual/2026/poster/155719",
+      "pdf": "https://arxiv.org/pdf/2602.02474v3#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 记忆技能的执行与演化闭环",
+      "content": {
+        "zh-CN": {
+          "heading": "记忆技能的执行与演化闭环",
+          "analysis": "左侧交互轨迹按行堆叠，中部蓝区串联控制器、执行器和记忆库，右侧绿区与橙区分别存放技能和困难案例。紫色设计器通过底部长回路把案例分析接回训练。",
+          "draw": "从逐行轨迹引出一条分段序列，在中央以控制器选择技能、执行器更新记忆构成小回路。右侧上下放共享技能库和困难案例缓冲区，最右按自下而上的顺序画筛选与技能改写。",
+          "revise": "拓宽技能库与设计器之间的过道，改用横排短标签标明读写对象。保持每条轨迹重置记忆的范围、控制器与执行器的训练状态、周期触发条件和反馈线方向。"
+        }
+      }
+    },
+    {
+      "id": "2150dc0ca847",
+      "title": "CollabVR: Collaborative Video Reasoning with Vision-Language and Video Generation Models",
+      "authors": "Joowon Kim, Seungho Shin, Eunho Yang, Joonhyung Park",
+      "rank": "Paper",
+      "sha256": "50203ea63f063b656a1bc1bb65c6847a1a2595464ef0d66ab337ea4cc14a5dd8",
+      "sourcePdfSha256": "6e953df08f774e2d9a735bf0c371e4879542dec14b81782e23c6f00e69e99c0b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.08735v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/2150dc0ca847.png",
+      "paper": "https://arxiv.org/abs/2605.08735v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/149957",
+      "pdf": "https://arxiv.org/pdf/2605.08735v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 迷宫片段验证与失败重试",
+      "content": {
+        "zh-CN": {
+          "heading": "迷宫片段验证与失败重试",
+          "analysis": "连续白卡片用相同黑白迷宫串起各步，红点和绿方块稳定标识起点与目标。第二步横向展开，紫色回折线把红色失败标记接到改写动作，能看清重试发生在哪一段。",
+          "draw": "从左侧迷宫与文字指令起步，将计划、生成片段和验证纵排为一步，再水平复制到终点。只在中间一步并排展示失败与修正的片段，以紫色箭头回到改写节点，右侧拼接输出。",
+          "revise": "扩大第二步的两条片段带之间的空白并放大底部失败诊断文字。保持穿墙位置的红色提示、前一步作为条件的连接、最大重试次数和最终片段拼接顺序。"
+        }
+      }
+    },
+    {
+      "id": "2f17fe2f84dd",
+      "title": "Multi-agent Collaboration with State Management",
+      "authors": "Mengyang Liu, Taozhi Chen, Zhenhua Xu, Xue Jiang, Yihong Dong",
+      "rank": "Paper",
+      "sha256": "34e3cc3cd9d516715ecbc1c4ff92298a3ea8821b616759ba8ced3e983e55b761",
+      "sourcePdfSha256": "a5bbd1b8eb5801644019edadc13f11396946b5e6842f641a374531d9203e7a80",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.20563v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/2f17fe2f84dd.png",
+      "paper": "https://arxiv.org/abs/2605.20563v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/151127",
+      "pdf": "https://arxiv.org/pdf/2605.20563v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 并行工程智能体与共享文件校验",
+      "content": {
+        "zh-CN": {
+          "heading": "并行工程智能体与共享文件校验",
+          "analysis": "上层蓝框中三个动物形象代表并发工程角色，两端机器人负责派发和验收。中层绿框把写入校验拆为三个检查点，蓝色请求与绿色响应上下对应，底部文件版本可与校验示例交叉核对。",
+          "draw": "将管理角色放在并行工程角色两端，每个工程角色下接一对方向相反的读写线。中排依次画版本管理、预留检查、直接版本检查、快照检查和成功失败出口，底部列出共享文件与色键。",
+          "revise": "增加中排三种校验说明的字号，减小顶部角色插画腾出空间。保留预留时长、直接冲突和依赖过期的区别、示例文件版本号、成功递增与失败重试两条路径。"
+        }
+      }
+    },
+    {
+      "id": "47ed05995aea",
+      "title": "Veri-Sure: Multi-Agent RTL Code Generation with Temporal Tracing, Slicing and Formal Verification",
+      "authors": "Jiale Liu, Taiyu Zhou, Tianqi Jiang",
+      "rank": "Paper",
+      "sha256": "e9cbca6dbce2acd7bb1591c35c3b06595c7f3d5a1ea8514f6435be77490f4af3",
+      "sourcePdfSha256": "cfc3e4294dfcfc67adcd6e3aa4419b34aa591c61d31de25cb4ef2865cf5e9e0b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.19747v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/47ed05995aea.png",
+      "paper": "https://arxiv.org/abs/2601.19747v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/151369",
+      "pdf": "https://arxiv.org/pdf/2601.19747v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 硬件设计智能体的生成与调试回路",
+      "content": {
+        "zh-CN": {
+          "heading": "硬件设计智能体的生成与调试回路",
+          "analysis": "上方黄色主箭头从规格经过设计契约分出测试与实现两路，仿真后绿色箭头引向结果，珊瑚色回线串起分析、调试和局部修补。",
+          "draw": "用六种配色区分智能体角色，沿上排布置规格、契约、验证和编码，在仿真处按通过与失败分流，下排汇合时序分析、依赖切片及形式化提示。",
+          "revise": "给调试回路的失败标签和补丁箭头增添留白，放大波形与静态依赖两个小框，保留六个角色分工、测试与实现文件对应及修补返回目标。"
+        }
+      }
+    },
+    {
+      "id": "3e4cc05a94d0",
+      "title": "MedZERO: Self-Evolving Agents for Open-Ended Medical Reasoning Through Controlled Knowledge Accumulation",
+      "authors": "Xilin Dang, Weilin Ruan, Xue Yang, Jinghao Wang, Xiaowei Hu, Jinpeng Li, Pheng-Ann Heng",
+      "rank": "Paper",
+      "sha256": "be2a58d06011a96f4e6a96d75bde974e880d48b67b27e9b37ca3b764eb6fa621",
+      "sourcePdfSha256": "0e5625d5e09d1e8b2c6dc8c2a42f580c73c8c70115ac3140ae12cb2417a809cd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.08327v4",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/3e4cc05a94d0.png",
+      "paper": "https://arxiv.org/abs/2610.08327v4",
+      "conference": "https://neurips.cc/virtual/2026/poster/155563",
+      "pdf": "https://arxiv.org/pdf/2610.08327v4#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 出题与推理智能体的交替更新和知识积累",
+      "content": {
+        "zh-CN": {
+          "heading": "出题与推理智能体的交替更新和知识积累",
+          "analysis": "浅灰蓝双栏用回环箭头连接，火焰和雪花随更新对象交换位置。右侧淡黄栏把临时记忆与持久图谱并排，便于对照训练阶段能读取哪份知识。",
+          "draw": "把出题者和推理者的更新各画一列，顶部放问题选项及候选三元组，中部连回答与证据，底部汇总奖励并用粉色虚线回指对应智能体。另辟右栏画知识库初始化与转入关系。",
+          "revise": "为中间迭代圆环留足栏间空隙，将第二栏策略更新说明移离虚线。维持仅左栏含多样性奖励、两个阶段冻结对象互换和训练后知识转入的方向。"
+        }
+      }
+    },
+    {
+      "id": "8b2b8ef5e066",
+      "title": "Auto-Dreamer: Learning Offline Memory Consolidation for Language Agents",
+      "authors": "Chongrui Ye, Yuxiang Liu, Yu Wang, Haofei Yu, Yining Zhao, Ge Liu, Julian McAuley, Jiaxuan You",
+      "rank": "Paper",
+      "sha256": "b6be40043b6cd4ee688f3feb673a85f6a4fb726cc042c9cec2d9a426e7aa71ba",
+      "sourcePdfSha256": "60f3374b610dd13c856e3595bdf8f30ffbd4ce55cc1cfc76296e3703920b9d9b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.20616v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/8b2b8ef5e066.png",
+      "paper": "https://arxiv.org/abs/2605.20616v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/152534",
+      "pdf": "https://arxiv.org/pdf/2605.20616v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 记忆区域改写与逐项遮蔽评分",
+      "content": {
+        "zh-CN": {
+          "heading": "记忆区域改写与逐项遮蔽评分",
+          "analysis": "上排以粉、黄、绿三色区分记忆采集、整合和离线训练，下排浅蓝区把四个候选项逐行遮去一项。空缺沿对角线移动，可直接对照每次评估分数。",
+          "draw": "先用交替色块画轨迹和记忆库，在中栏用虚线选出待改写区域，接工具调用与替换集合。右侧放分组评估，下部用四列串起条目类型、完整评估、遮蔽评估与贡献解释。",
+          "revise": "将下排反事实效用公式完整排在遮蔽矩阵下，避免等式被解释文字隔开。保留每行空位、对应分数、冻结标记和高低及负贡献的不同含义。"
+        }
+      }
+    }
+  ]
+}

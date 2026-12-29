@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 54,
+  "pages": 66,
+  "next": "data/agent/architecture/55.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "0173f8e2f374",
+      "title": "Denoising Blocks, Not Tokens: Efficient Compressed Continuous Diffusion with Branching Token Realization",
+      "authors": "Xinsong Feng, Peng Du, Zhizhuo Yang, Daniel M. Bikel, Jiayun Wang, Haipeng Chen",
+      "rank": "Paper",
+      "sha256": "93f83cbcf425753ca1d01398c32c11df6049d35b39cad06bae5379c654147a6a",
+      "sourcePdfSha256": "fbc5d0ede529cf58a759a79db7f37aef81bfa344fcefd6720cdc9f15210d7638",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=2iHOurDnM0",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/0173f8e2f374.png",
+      "paper": "https://openreview.net/forum?id=2iHOurDnM0",
+      "conference": "https://openreview.net/forum?id=2iHOurDnM0",
+      "pdf": "https://openreview.net/pdf?id=2iHOurDnM0#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 词元压缩、分组扩散与并行分支",
+      "content": {
+        "zh-CN": {
+          "heading": "词元压缩、分组扩散与并行分支",
+          "analysis": "蓝绿橙三栏对应压缩、组内去噪和分支生成，彩色潜变量块贯穿三段。底部两组序列对照将压缩带来的计算变化与并行解码深度分开说明。",
+          "draw": "把纵向词元序列压缩成少量色块，在中栏按组横排去噪器并标注前组条件。末栏将各色块分配给并发解码器，底部用长链与多行短链比较顺序深度。",
+          "revise": "加深中间分组箭头，把并行程度两端的说明与组数公式分开。确保每组潜变量数、前组条件、全局上下文覆盖范围及下方复杂度表达式保持不变。"
+        }
+      }
+    },
+    {
+      "id": "72accd2e0e68",
+      "title": "Fourier is Frontier: Frequency-Aware Autoencoding for High-Fidelity Music Reconstruction",
+      "authors": "Kangdi Wang, Yusheng Dai, Jin Xu",
+      "rank": "Paper",
+      "sha256": "7e25740a5aeb3a0dbebc64023a5ebb74f8e2bedf57400065ba0c8284da48fd7d",
+      "sourcePdfSha256": "a0ba3a73c914d30815d0a69bf021c7674432ccb977d392a83599c4fabe853bf3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=6WbaSK2rDP",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/72accd2e0e68.png",
+      "paper": "https://openreview.net/forum?id=6WbaSK2rDP",
+      "conference": "https://openreview.net/forum?id=6WbaSK2rDP",
+      "pdf": "https://openreview.net/pdf?id=6WbaSK2rDP#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 立体声频谱编解码与分频段修正",
+      "content": {
+        "zh-CN": {
+          "heading": "立体声频谱编解码与分频段修正",
+          "analysis": "底部以深紫色双层频谱和对称梯形展开编解码路径，上方两块虚线放大图通过引线定位到激活层和修正器。红黄青色阶贯穿两图，把频率高低与不同修正对象联系起来。",
+          "draw": "沿下排摆放双声道复频谱、收缩编码器、潜变量、展开解码器和补全频谱。上排左侧并列展示三个频段的响应曲线，右侧以三路修正分支、奈奎斯特频点预测和残差绕行线汇入求和节点。",
+          "revise": "提高黄色中频标签的对比度，将最高频点预测线与三条校正路径的箭头分散到求和圆周。保留两个频率分界、幅相各自适用的频段、潜变量采样率与左右声道标识。"
+        }
+      }
+    },
+    {
+      "id": "969f298a5953",
+      "title": "When Answers Stray from Questions: Hallucination Detection via Question-Answer Orthogonal Decomposition",
+      "authors": "Siyang Yao, Erhu Feng, Yubin Xia",
+      "rank": "Paper",
+      "sha256": "85653a59a852ee740e42a57f3b5bc5703fe26477675c894918d7150f69740a4a",
+      "sourcePdfSha256": "07213575d0ab4149030957b594da178dfc3d8241110844820a9ad01de7ad6908",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=2vvu4s8uw4",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/969f298a5953.png",
+      "paper": "https://openreview.net/forum?id=2vvu4s8uw4",
+      "conference": "https://openreview.net/forum?id=2vvu4s8uw4",
+      "pdf": "https://openreview.net/pdf?id=2vvu4s8uw4#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 离线层筛选与在线正交残差检测",
+      "content": {
+        "zh-CN": {
+          "heading": "离线层筛选与在线正交残差检测",
+          "analysis": "米色离线栏用柱图与累计曲线说明筛选依据，浅蓝在线栏用蓝绿虚线追踪问题和回答的隐藏态。两栏各自编号，读者可将筛选配置与运行时特征对应起来。",
+          "draw": "左栏依次排正交分解、带相似度惩罚的选层、神经元筛选与配置映射。右栏从并列的问答词元列向下引出隐藏态，经残差计算后分成两种聚合方式，末端画分类探针。",
+          "revise": "拉宽离线候选池下方的层号区域，给右下角两类输出各留一行完整宽度。勿改正交投影公式、累计阈值、末词元取值位置或两支拼接的特征种类。"
+        }
+      }
+    },
+    {
+      "id": "8f6d61355978",
+      "title": "Beyond the Transcriptome: Chromatin-Informed Prediction of Cell-State-Dependent Perturbation Responses",
+      "authors": "Jiafa Ruan, Chenyang He, Ruijie Quan, Fanglei Xue, Zongxin Yang, Yi Yang",
+      "rank": "Paper",
+      "sha256": "9781e00bad0b05510e463f987bcaaa6fe0bb4006d5f11fae3ba8743969100a62",
+      "sourcePdfSha256": "31fdb544f25c34037288cc47221f48ee98380314435ea2147ab6438e424ff949",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=lWTPmywv5U",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/8f6d61355978.png",
+      "paper": "https://openreview.net/forum?id=lWTPmywv5U",
+      "conference": "https://openreview.net/forum?id=lWTPmywv5U",
+      "pdf": "https://openreview.net/pdf?id=lWTPmywv5U#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 细胞状态双列对照与响应预测全景图",
+      "content": {
+        "zh-CN": {
+          "heading": "细胞状态双列对照与响应预测全景图",
+          "analysis": "左侧淡紫栏把同一扰动下的两种细胞状态并列，峰形、连线与色带逐层对应。右上用橙绿两个标题区拆开路由和先验，右下通栏容纳整体结构，局部与全局容易互查。",
+          "draw": "以贯穿全高的左栏容纳一对动机示例，逐行对齐两组图标、峰图、网络与响应条。右上并列两个有色细节框，右下留作全宽主图，用相同的矩阵色块和模块名关联上下层。",
+          "revise": "将右下叠在背景图上的金色模块名放到白色衬底上，增大矩阵下标与虚线边界的距离。左侧两组峰位、虚实连线和响应色块顺序均须保持，右侧各路箭头仍汇入原节点。"
+        }
+      }
+    },
+    {
+      "id": "da080bbbd1fc",
+      "title": "$\\texttt{EHR-RAGp}$: Prototype-Guided Retrieval of Longitudinal Electronic Health Records for Clinical Prediction Models",
+      "authors": "Saeed Shurrab, Mariam Al-Omari, Dana El Samad, Farah E. Shamout",
+      "rank": "Paper",
+      "sha256": "fbcf7dd2f7f320d8b89f5b9d29609b16bfe2de1e841881896e5d51ffb14ab34a",
+      "sourcePdfSha256": "dce004ed26e6e8a77bd171fc297a8da6200306616b71761d9d91cd6b374456f8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=3qQb5z1wRB",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/da080bbbd1fc.png",
+      "paper": "https://openreview.net/forum?id=3qQb5z1wRB",
+      "conference": "https://openreview.net/forum?id=3qQb5z1wRB",
+      "pdf": "https://openreview.net/pdf?id=3qQb5z1wRB#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 纵向病历的事件切分与检索融合",
+      "content": {
+        "zh-CN": {
+          "heading": "纵向病历的事件切分与检索融合",
+          "analysis": "上排以多色单元格把就诊时间线展开为事件编码表，紫框放大单列含义。下排左边用黑块显示遮盖任务，右边双路汇入紫色条阵，区分查询与检索记录。",
+          "draw": "在整行虚框里排列记录来源、示例时间线、逐字段编码及索引库。下方左栏用双向线标明重叠片段，右栏将查询片段与检索结果分别编码并连接到融合模块。",
+          "revise": "加大下排旋转表格的字段字号，分开编码器之间的虚线和检索路径。保留时间间隔、缺失值、掩码位置、两片段重叠区和检索器的冻结标记。"
+        }
+      }
+    },
+    {
+      "id": "a9a80ac2cf3f",
+      "title": "Cyclostationary Phase Conditioning for Medical Time Series Diffusion",
+      "authors": "Samuel Ruiperez-Campillo, Michele Copetti, Jorge da Silva Goncalves, Sonia Laguna, Thomas Hofmann, Julia E. Vogt",
+      "rank": "Paper",
+      "sha256": "be2bb0cc4fa30551b25fb3837e392af552c0200e4192e777456a458737f44dbc",
+      "sourcePdfSha256": "38f7f7f719de881a9cd8bdab0f4c763bd4be700ca1a1bd50f5dbffb4c4db60d0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.34965v3",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/a9a80ac2cf3f.png",
+      "paper": "https://arxiv.org/abs/2609.34965v3",
+      "conference": "https://openreview.net/forum?id=F2MNniBNZf",
+      "pdf": "https://arxiv.org/pdf/2609.34965v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 受扰信号的三路编码与波形恢复",
+      "content": {
+        "zh-CN": {
+          "heading": "受扰信号的三路编码与波形恢复",
+          "analysis": "左侧竖排黑色波形让出中段空间，粉色变换结果与橙色相位通道叠入紫色对称网络。底部上下文线束逐层调制，右边时间状态列和底部恢复波形连成清晰出口。",
+          "draw": "把输入波形置于左缘，中央纵排信号变换、相位编码和上下文编码。用不同颜色的立体薄片表示拼接输入，让底部条件线逐层接入对称网络，右侧竖列迭代状态并在底边画输出。",
+          "revise": "加宽相位向量中的函数与括号间距，让上下文连线避开网络层边界。保留各通道的先后关系、时间索引递减方向、恢复变换标记和波形峰值位置。"
+        }
+      }
+    },
+    {
+      "id": "ba7cf3f98e4f",
+      "title": "HO-FL: Hybrid-Order Federated Learning for Heterogeneous Edge Devices",
+      "authors": "Qiyuan Chen, Xian Wu, Yanan Ma, Xianhao Chen",
+      "rank": "Paper",
+      "sha256": "bec80aa4493b820ed9847535b6c53716acad195f4b12787acf31c3cd3b7e4e2a",
+      "sourcePdfSha256": "3291c429d69b5989436a886e7fdf8449feec99be1622b0c9fedac27e7bca34f5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=iVQu1sp529",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/ba7cf3f98e4f.png",
+      "paper": "https://openreview.net/forum?id=iVQu1sp529",
+      "conference": "https://openreview.net/forum?id=iVQu1sp529",
+      "pdf": "https://openreview.net/pdf?id=iVQu1sp529#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 混合阶更新的客户端剖面与联邦聚合",
+      "content": {
+        "zh-CN": {
+          "heading": "混合阶更新的客户端剖面与联邦聚合",
+          "analysis": "桃色上层和浅蓝下层分别表示一阶与零阶计算，红色反传线从损失延伸到边界反馈。右侧三根等高分段柱沿用这对颜色，让设备内存与分界位置的关系一目了然。",
+          "draw": "左半沿竖轴堆叠两组网络块，在分界处标出激活值，向旁边引出反馈、代理目标与扰动估计。右半把三种内存客户端接入中央服务器，分别在上方画广播线、下方画上传线。",
+          "revise": "将左侧跨越边界的红色反馈折线与黑色前向箭头拉开，给三根分段柱旁的边界下标留白。保留各客户端的分段比例、随机种子分发对象和零阶重构及一阶拼接公式。"
+        }
+      }
+    },
+    {
+      "id": "d940c37403a8",
+      "title": "Listen-to-Reason: Listen with Experts, Retrieve over a Graph, Reason with LLMs",
+      "authors": "Pooneh Mousavi, Mirco Ravanelli, Cem Subakan",
+      "rank": "Paper",
+      "sha256": "005eafe29668a2577ea847ef5794513533e0c43afadfd4220e6836b2c17f1313",
+      "sourcePdfSha256": "e1ba3e9ae5d110040f25e7783e9c371e3bd7e2ed461a8b3ada84a4e0a7a059e1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.10749v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/d940c37403a8.png",
+      "paper": "https://arxiv.org/abs/2610.10749v1",
+      "conference": "https://openreview.net/forum?id=GZV2k3I9mo",
+      "pdf": "https://arxiv.org/pdf/2610.10749v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 音频分块路由与文本推理树",
+      "content": {
+        "zh-CN": {
+          "heading": "音频分块路由与文本推理树",
+          "analysis": "顶部由波形、浅青路由框转入淡紫音频树，紫黄两路展开语音和声音节点，底部折返的文本路径展示节点与转录怎样一同进入冻结语言模型。",
+          "draw": "先画分块波形和按属性分列的编码器，在右侧树上用实色描出选中分支、灰色保留其他节点；将节点文本和带时间戳的转录汇入上下文框，配合问题送入语言模型。",
+          "revise": "拉开鸟类新域虚线与现有动物分支的距离，将底部图例与模块内的雪花、火焰逐一对齐，维持窗口与步长、转录旁路以及纯文本输入限制。"
+        }
+      }
+    }
+  ]
+}

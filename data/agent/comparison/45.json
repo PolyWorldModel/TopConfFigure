@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 45,
+  "pages": 57,
+  "next": "data/agent/comparison/46.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "65c5387ae337",
+      "title": "A Unified Approach to Routing and Cascading for LLMs",
+      "authors": "Jasper Dekoninck, Maximilian Baader, Martin Vechev",
+      "rank": "Paper",
+      "sha256": "ffd51d3c46393547f7569b8f059eac25d1ae71ac8ca66dacb85dd576b04325c3",
+      "sourcePdfSha256": "2e9f7e42fed197abbd23de7e0ed2071510d92383b64f5e1ffe3fcd447854b65d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/65c5387ae337.png",
+      "paper": "https://proceedings.mlr.press/v267/dekoninck25a.html",
+      "conference": "https://proceedings.mlr.press/v267/dekoninck25a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 三种模型选择策略的决策路径",
+      "content": {
+        "zh-CN": {
+          "heading": "三种模型选择策略的决策路径",
+          "analysis": "蓝色查询、橙色决策、绿色模型和红色停止框组成固定图例，黑色实线与灰色虚线让读者分清当前路径和其他可选路径。",
+          "draw": "横向排列一次路由、顺序级联和级联路由，将各列查询入口对齐，用相同的模型编号展示并列选择与纵向递进，在决策旁标出停止出口。",
+          "revise": "提高浅灰备选连线的可见度，为三列预留一致的边距，保留每次决策可选的模型、实际经过的黑线以及停止分支的位置。"
+        }
+      }
+    },
+    {
+      "id": "4ca696c929f8",
+      "title": "AdaDecode: Accelerating LLM Decoding with Adaptive Layer Parallelism",
+      "authors": "Zhepei Wei, Wei-Lin Chen, Xinyu Zhu, Yu Meng",
+      "rank": "Paper",
+      "sha256": "289bb6ea55c6862243c6b34a8927b2df1ede9e7552f41be6586a162ed47c581f",
+      "sourcePdfSha256": "3cbd4835a43d1ef4ab0f623b2af5be3641d644708c87771048daa807d7990540",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/4ca696c929f8.png",
+      "paper": "https://proceedings.mlr.press/v267/wei25a.html",
+      "conference": "https://proceedings.mlr.press/v267/wei25a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 三种解码策略的逐层依赖对照",
+      "content": {
+        "zh-CN": {
+          "heading": "三种解码策略的逐层依赖对照",
+          "analysis": "两根竖虚线分出三个解码示例，左边用粉蓝大块区分主模型与草稿模型，中间以虚框留出跳层位置，右边蓝橙横带标出不同并行组，方便逐列追踪依赖。",
+          "draw": "把各词元位置沿水平方向展开，计算层从下向上排。首栏分开生成和验证，中栏保留跳过位置的空框，末栏让同组并行计算共享颜色，普通计算用白色小框。",
+          "revise": "给右栏两条并行注释单留边距，移开与弯箭头靠得过近的验证字样。保留词元编号、跨层连线、跳层缓存说明和白色节点原有的顺序计算含义。"
+        }
+      }
+    },
+    {
+      "id": "bbc0fd08a995",
+      "title": "Forest-of-Thought: Scaling Test-Time Compute for Enhancing LLM Reasoning",
+      "authors": "Zhenni Bi, Kai Han, Chuanjian Liu, Yehui Tang, Yunhe Wang",
+      "rank": "Paper",
+      "sha256": "9904ea03465b71d08445df302598ae654ed643734444f0dc83a7f0a2fcfa0a95",
+      "sourcePdfSha256": "62a68886302581a7acc14a41cb10b45d2deb2f4eca594288ab881749a4a56ad6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/bbc0fd08a995.png",
+      "paper": "https://proceedings.mlr.press/v267/bi25a.html",
+      "conference": "https://proceedings.mlr.press/v267/bi25a.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 从单路径推理到多树汇总",
+      "content": {
+        "zh-CN": {
+          "heading": "从单路径推理到多树汇总",
+          "analysis": "四栏沿同一高度对齐输入和最终输出，依次增加中间节点与分支。竖向虚线突出最右侧的多树结构，红色回环和淡黄终点区分局部纠错与全局汇总。",
+          "draw": "依次绘制直接输入输出、线性思维链、单棵思维树和多树推理。给后两栏分配更多横向空间，在最后一栏先展开增强输入，再将各树解答汇入最终输出。",
+          "revise": "把最右图例移出输入增强框的邻近区域，放大红色自纠回环与浅橙节点的间隔。维持第二棵树的淡化效果、每棵树的独立解答和底部汇聚关系。"
+        }
+      }
+    },
+    {
+      "id": "ea8ef7c470bd",
+      "title": "Joint Localization and Activation Editing for Low-Resource Fine-Tuning",
+      "authors": "Wen Lai, Alexander Fraser, Ivan Titov",
+      "rank": "Paper",
+      "sha256": "28830cbcd7b895e0917a45c1ebb9e9476d2c6203fb09dcb95eeba6e6291b1196",
+      "sourcePdfSha256": "fb312de0ce000c8671cad730d6a23edb7ca9a90189428de0a3263624541e5d77",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/ea8ef7c470bd.png",
+      "paper": "https://proceedings.mlr.press/v267/lai25a.html",
+      "conference": "https://proceedings.mlr.press/v267/lai25a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 激活编辑位置与双门控矩阵",
+      "content": {
+        "zh-CN": {
+          "heading": "激活编辑位置与双门控矩阵",
+          "analysis": "中间自下而上的彩色模型主干用虚线牵出四种编辑方法，右侧将乘法和加法门控拆开，青蓝网格紧随其下展示各层各头的组合。",
+          "draw": "以注意力、归一化和感知机组成纵向主干，在两旁用局部计算图展示各方法的编辑位置，右栏并排画出两类门控并附层与头的状态矩阵。",
+          "revise": "加宽右下矩阵与公式图例之间的空隙，放大灰色和浅蓝色图例方块，保留四种门控组合的取值条件、层头坐标和各方法的接入位置。"
+        }
+      }
+    },
+    {
+      "id": "bad43590b012",
+      "title": "MATH-Perturb: Benchmarking LLMs’ Math Reasoning Abilities against Hard Perturbations",
+      "authors": "Kaixuan Huang, Jiacheng Guo, Zihao Li, Xiang Ji, Jiawei Ge, Wenzhe Li, Yingqing Guo, Tianle Cai, Hui Yuan, Runzhe Wang, Yue Wu, Ming Yin, Shange Tang, Yangsibo Huang, Chi Jin, Xinyun Chen, Chiyuan Zhang, Mengdi Wang",
+      "rank": "Paper",
+      "sha256": "776e6cfbd1966139ca2ac637dfb5e43f1f24e3377ff2cff2416244ce519d247f",
+      "sourcePdfSha256": "3c30b5330ad5548ae3ed86566160c1c8a8baf81b455097d0e36b84065dfc7b52",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/bad43590b012.png",
+      "paper": "https://proceedings.mlr.press/v267/huang25k.html",
+      "conference": "https://proceedings.mlr.press/v267/huang25k.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 数学题扰动的三列曲线与解答核对",
+      "content": {
+        "zh-CN": {
+          "heading": "数学题扰动的三列曲线与解答核对",
+          "analysis": "左侧彩色环图和两行小表概括题目组成，右侧三列以蓝色函数图、标准答案、模型解答逐行对齐。红色分母改动与底部勾叉把读者视线引向不同扰动的结果。",
+          "draw": "先用环图与简表表示基准规模，再为原题、简单扰动和困难扰动划出等宽列。把函数式嵌在各自坐标图内，下列标准值域及同样分步的模型回答，最后独立标明正确性。",
+          "revise": "放大前两张图上的空心间断点，并给最后一列的两个区间端点增加排版空间。保留各自坐标范围、红色改动项和模型的错误回答，避免与标准值域混排。"
+        }
+      }
+    },
+    {
+      "id": "d6376fa70611",
+      "title": "Safety Alignment Can Be Not Superficial With Explicit Safety Signals",
+      "authors": "Jianwei Li, Jung-Eun Kim",
+      "rank": "Paper",
+      "sha256": "8bcf94daa4cea356884f78870a0112ce31a6ee87a2f11bcb861c30feb73e66ac",
+      "sourcePdfSha256": "09f9d5ad8f39f8550052808d0b83dff15a71ca0da518a85f7bf04ca17bf3d246",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/d6376fa70611.png",
+      "paper": "https://proceedings.mlr.press/v267/li25av.html",
+      "conference": "https://proceedings.mlr.press/v267/li25av.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 训练目标与注意力掩码逐行对照",
+      "content": {
+        "zh-CN": {
+          "heading": "训练目标与注意力掩码逐行对照",
+          "analysis": "虚线分出两行两列，左侧绿色预测标签悬在红灰蓝输入块上，右侧同排矩阵复用输入颜色，便于追踪预训练与微调阶段可见位置的变化。",
+          "draw": "上排画预训练，下排画监督微调。将分类标记放在各序列零号位，逐列向上连到相应预测目标。右栏按相同顺序画二值矩阵，以底色区分不同注意区域。",
+          "revise": "放大右列矩阵的零一数字及图例，给下行问答边界加一条细分隔线。保持分类标记的可见范围、问句上方留空位置和回答标签的原有偏移。"
+        }
+      }
+    },
+    {
+      "id": "73668371c1a3",
+      "title": "Symmetric Reinforcement Learning Loss for Robust Learning on Diverse Tasks and Model Scales",
+      "authors": "Ju-Seung Byun, Andrew Perrault",
+      "rank": "Paper",
+      "sha256": "5f77bbb4b1a9efdb85eb9bb8c4b91f8bf75723e42ba72835edf99ec6e8e4aaf9",
+      "sourcePdfSha256": "331b850d6dcf3985e91810bbc6ff82714d8066504ce76df89cf6326f445dfb62",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/73668371c1a3.png",
+      "paper": "https://proceedings.mlr.press/v267/byun25a.html",
+      "conference": "https://proceedings.mlr.press/v267/byun25a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 三列摘要样例揭示奖励分差",
+      "content": {
+        "zh-CN": {
+          "heading": "三列摘要样例揭示奖励分差",
+          "analysis": "浅绿原文下用粉色标出两次空摘要，浅紫标出有摘要的样例。三个深蓝网络符号保持同形，底部并列分数与不等号让两组反常比较可直接阅读。",
+          "draw": "横排三个等宽样例，把原文与摘要叠成双色卡片。每列居中放置相同网络图标，用上下箭头串起输入和得分，在相邻分数中点插入对应比较符号。",
+          "revise": "缩小三枚网络图标并加大底部数字字号，给不等号和大于号留出等宽间隔。维持前两列空摘要与第三列非空摘要的顺序，每个奖励值仍对应原样例。"
+        }
+      }
+    },
+    {
+      "id": "fa48077fb903",
+      "title": "What Has a Foundation Model Found? Using Inductive Bias to Probe for World Models",
+      "authors": "Keyon Vafa, Peter G. Chang, Ashesh Rambachan, Sendhil Mullainathan",
+      "rank": "Paper",
+      "sha256": "68fac2f4becfdfc47f250bbf79b900b5662620306e3f3f4aa4e654d2ed416f5e",
+      "sourcePdfSha256": "259edd1f4a5d84dba99b74c213358d3f64f92c6977e5230d8fd7c363a60fbf63",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/fa48077fb903.png",
+      "paper": "https://proceedings.mlr.press/v267/vafa25a.html",
+      "conference": "https://proceedings.mlr.press/v267/vafa25a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 八大行星轨道上的真值与预测力矢量",
+      "content": {
+        "zh-CN": {
+          "heading": "八大行星轨道上的真值与预测力矢量",
+          "analysis": "黑色三维网格托起黄色太阳与轨道采样点，青色真值和洋红预测分置左右。放大的地球对照紧邻两条力学公式，下方七组缩图便于逐星检查矢量差异。",
+          "draw": "用同一视角并排绘制地球轨道真值和预测图，按数据在采样点绘出两色力矢量。右侧上下放置理论和模型恢复的公式，其余行星按四组三组分两行保留成对布局。",
+          "revise": "压淡黑底网格并把图例移到每对面板上方的留白处，避免白框遮住轨道边缘。各行星的矢量起点、方向和相对长度须按原值保留，两式的分母与嵌套括号逐项核对。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 21,
+  "pages": 29,
+  "next": "data/agent/method/22.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "bc5a52143c15",
+      "title": "Compact SO(3) Equivariant Atomistic Foundation Models via Structural Pruning",
+      "authors": "Chen Wang, Siyu Hu, Guangming Tan, Weile Jia",
+      "rank": "Paper",
+      "sha256": "73089a867d4c4dff835a9e6967fce076b2ab7af25143f0f4befbe793cbe63fa6",
+      "sourcePdfSha256": "d0f5c0b82a537cd46015e06998f201ac1018d5c007bd2002799f976425bbbfbb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.08885v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/bc5a52143c15.png",
+      "paper": "https://arxiv.org/abs/2605.08885v2",
+      "conference": "https://neurips.cc/virtual/2026/oral/154866",
+      "pdf": "https://arxiv.org/pdf/2605.08885v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 等变特征分块剪枝与结构对齐",
+      "content": {
+        "zh-CN": {
+          "heading": "等变特征分块剪枝与结构对齐",
+          "analysis": "米黄大框按层展示浅棕蓝绿三组权重网格，网纹标记被剪块。右上紫色框对比网络和矩阵尺寸，右下青绿四格逐项对应校准到微调的阶段。",
+          "draw": "把特征块与重要性公式放在左半幅，在每张网格中沿整列绘制一致的剔除纹理。右上用粗空心箭头连接裁切前后的矩阵及网络，右下按四个阶段横排操作图。",
+          "revise": "扩大左侧各层索引与网格之间的间隔，把右下剪刀图形移到网格左边留白处。切勿将整块纹理改成分散单元，保留等变性标注和能量、力之间的公式关系。"
+        }
+      }
+    },
+    {
+      "id": "dd7f1cdbddc4",
+      "title": "On the Recall Scaling Laws in Mamba: A Theoretical and Mechanistic Study via Hashing",
+      "authors": "Yuval Koren, Assaf Ben-Kish, Raja Giryes, Lior Wolf, Itamar Zimerman",
+      "rank": "Paper",
+      "sha256": "55de3cc9f0daa16d521152165e69b551b4d1c8e1077eb95b704bec3d33c62bce",
+      "sourcePdfSha256": "8c44d6f1ca522ce87b228ab804d8e4d604c8da5ac6c642fa96ef9efc251eeb57",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.07681v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/dd7f1cdbddc4.png",
+      "paper": "https://arxiv.org/abs/2609.07681v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/155580",
+      "pdf": "https://arxiv.org/pdf/2609.07681v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 键值配对与状态空间读写电路",
+      "content": {
+        "zh-CN": {
+          "heading": "键值配对与状态空间读写电路",
+          "analysis": "蓝色键、红色值与绿色查询在多列竖排向量中保持一致，米色检索框围住深色隐状态矩阵，上写下读两条路径说明压缩配对怎样回到输出。",
+          "draw": "按从左到右的顺序排列索引、独热编码、嵌入、复制与移位配对，给每列标明空间维度。将配对拆成上下投影，在热图上方接写入算子、下方接读取算子，最后展开解压和输出。",
+          "revise": "把检索框下方的近似等式与黄色阶段名分行，增强浅色阶段文字对比。维持键值查询的示例顺序、矩阵转置、读写算子和各次维度变换。"
+        }
+      }
+    },
+    {
+      "id": "c7f1039b412d",
+      "title": "AlphaPROBE: Alpha Mining via Principled Retrieval and On-graph biased evolution",
+      "authors": "Taian Guo, Haiyang Shen, Junyu Luo, Binqi Chen, Hongjun Ding, Jinsheng Huang, Luchen Liu, Yun Ma, Ming Zhang",
+      "rank": "Paper",
+      "sha256": "211d01f58e635fe1fe2cbbeaeeec1933c80c2f28da0d2f6bfd43ba36f0e88c98",
+      "sourcePdfSha256": "c28dae26c4e5963f86448f47829eba2a755fe3012b4e592a73843e1887fa1ea6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.11917v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/c7f1039b412d.png",
+      "paper": "https://arxiv.org/abs/2602.11917v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/150234",
+      "pdf": "https://arxiv.org/pdf/2602.11917v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 因子检索与有向图生成的节点追踪",
+      "content": {
+        "zh-CN": {
+          "heading": "因子检索与有向图生成的节点追踪",
+          "analysis": "左侧上下两幅有向图沿用同一布局，以绿色标出各自检索结果，右侧紫色新节点和灰色过滤节点使图结构变化一目了然。",
+          "draw": "用虚线把检索区分成先验和似然两层，固定初始图的节点坐标，右栏上下对照生成前后的图，中间横排角色分工并在顶端共用图例。",
+          "revise": "缩小绿色与紫色光晕，拉开下方新节点和灰色箭头的间距，保持检索集合、父子连边、蓝色轨迹和过滤状态不变。"
+        }
+      }
+    },
+    {
+      "id": "7fb23fcff343",
+      "title": "DASS: A Solver-Adaptable Dynamic Auxiliary Search Strategy for Symbolic Regression",
+      "authors": "Yuxiao Hu, Qian Li, Ding Wang, Yekun Zheng, Jinyue Yan, Yuntian Chen",
+      "rank": "Paper",
+      "sha256": "ff1b5cac2d07b0fd6f8c8097ba34a5c76bfcdf6910399437752283d83a66283b",
+      "sourcePdfSha256": "c654829662bf0aae7e4879c1633234f51bed2cda91fa84689f819187bfac7b97",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.16812v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/7fb23fcff343.png",
+      "paper": "https://arxiv.org/abs/2610.16812v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/149310",
+      "pdf": "https://arxiv.org/pdf/2610.16812v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 符号回归的辅助子空间校准与重塑",
+      "content": {
+        "zh-CN": {
+          "heading": "符号回归的辅助子空间校准与重塑",
+          "analysis": "左侧灰框将基函数与权重条放到同一列，橙色上行把采样结果校准为新权重，蓝绿下行沿反方向回送求解结果，闭环方向易于追踪。",
+          "draw": "由初始化框引出带权基项列表，顺时针排布多环境评价、稳定性筛选与后验更新。向下连接三类求解器，再从右向左画优质结果、子空间重塑和基项列表更新。",
+          "revise": "降低中央大标题的饱和度，放大前后权重直方图及新增、移出基项的标签。三类求解器须保持并列，权重更新和基项集合更新两条路径不能混合。"
+        }
+      }
+    },
+    {
+      "id": "da767c817cf8",
+      "title": "BiMoGen: Bidirectional Motion-Text Generation via Unified Masked Discrete Diffusion",
+      "authors": "Wanjiang Weng, Yongliang Wu, Xiaofeng Tan, Xingyu Zhu, Wenbo Zhu, Hongsong Wang",
+      "rank": "Paper",
+      "sha256": "8647bc15c7a9dc0976d09bfddde65babbebcb77bf895bd5724265b46183d4fa8",
+      "sourcePdfSha256": "c03537557ce28b2039d9d32e468c319e9845c5c62a700bb65207bac4bae42e5e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.35407v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/da767c817cf8.png",
+      "paper": "https://arxiv.org/abs/2609.35407v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/152019",
+      "pdf": "https://arxiv.org/pdf/2609.35407v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 双向动作文本生成的掩码与自校正",
+      "content": {
+        "zh-CN": {
+          "heading": "双向动作文本生成的掩码与自校正",
+          "analysis": "上排用粉蓝色带区分动作和文本，交换先后顺序后分别显示双向任务。下方黄底通过黑叉和描边标出校正、恢复和再遮盖过程，便于逐格比较。",
+          "draw": "把抽象运动人形和文字示例转成两串色块，并排绘制顺序互换的预训练输入与两种条件生成目标。底排从受扰序列画到迭代采样，在右端放大单步预测、校正和重新遮盖。",
+          "revise": "加宽右下角三条序列的垂直间距，让编号与更新箭头分开。保持两种输入顺序、各格的实际遮盖位置、校正词元颜色和采样回路的方向。"
+        }
+      }
+    },
+    {
+      "id": "86c9ad077025",
+      "title": "WorldPrism: 3D Consistency for Video World Models via Bidirectional Cross-Space Verification",
+      "authors": "Hengyu Liu, Jiahao Lu, Ruijie Zhu, Sixiao Zheng, Yuan Liu, Wenbo Hu, Ying Shan",
+      "rank": "Paper",
+      "sha256": "fa51da3b7d529f7e4cfc790e5c1086559cf9d5d06eda8a77e054399fc1598208",
+      "sourcePdfSha256": "63763951fcea718387e3fee51c5dc4d6fb70dfae9f2b4b9c32911f3c3ea0c1e2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2612.04777v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/86c9ad077025.png",
+      "paper": "https://arxiv.org/abs/2612.04777v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/153356",
+      "pdf": "https://arxiv.org/pdf/2612.04777v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 光流与三维几何的双向一致性核验",
+      "content": {
+        "zh-CN": {
+          "heading": "光流与三维几何的双向一致性核验",
+          "analysis": "浅蓝左栏从生成视频分出光流和场景重建，上排用三色对应点解释几何误差，下排从重投影得到光流误差。右侧竖列帧序与多色弧线把两路检查接到时间尺度。",
+          "draw": "将生成帧列置于左端，分成上下两条检验路径。上排画源点、映射及目标点和空间误差图，下排画重建、重投影、合成流及流误差图，最右侧用帧列连出多尺度评分。",
+          "revise": "拉宽右栏三个尺度公式的错位间隔，缩短帧序弧线与相邻误差图之间的连线。保持圆形源点与方形目标点图例、上下两种验证方向和各时间间隔对应的评分颜色。"
+        }
+      }
+    },
+    {
+      "id": "b35ac8a46a20",
+      "title": "Blending experimental electron density information to protein-ligand interaction",
+      "authors": "Seonghyun Park, Shuan Chen, Jun Jin Choong, Noboru Kuno, Gyubok Lee, Kaushalya Madhawa, Keisuke Ozawa, Hikaru Shindo, Sungsoo Ahn",
+      "rank": "Paper",
+      "sha256": "e28f98f60a391bb96ce775d232ff47da9b0a57ed5dc283aadb3d4e9101043ef0",
+      "sourcePdfSha256": "5c6579311a92c49736b39bd6d9ed323b67479e07f2adfa546de46879819a9edb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.14862v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/b35ac8a46a20.png",
+      "paper": "https://arxiv.org/abs/2610.14862v1",
+      "conference": "https://openreview.net/forum?id=jni9sLq2sd",
+      "pdf": "https://arxiv.org/pdf/2610.14862v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 体素遮挡重建与双任务迁移分层图",
+      "content": {
+        "zh-CN": {
+          "heading": "体素遮挡重建与双任务迁移分层图",
+          "analysis": "上排用橙色实体和蓝色网格叠出空间关系，四张分量小图过渡到块状遮挡，蓝色漏斗表示编解码。下排两个浅灰任务框由虚线接入，将预训练与应用结果分开。",
+          "draw": "把复合三维表示放在左端，紧接二乘二分量视图，再画带白色遮挡方块的立方体、相向蓝色梯形和重建视图。将比较节点放到对应图块下方，底部横排带散点图与结构示例的两组任务。",
+          "revise": "增强浅蓝网格与白底的反差，把底部迁移虚线绕开任务标题。保留四个分量的通道数、遮挡前后比较节点的连线，以及同一编码器通往下方两类应用的关系。"
+        }
+      }
+    },
+    {
+      "id": "76f3f4cc06c3",
+      "title": "BRIDGE: Bilevel Retrieval Credit-Aware Agentic Reinforcement Learning",
+      "authors": "Quan Xiao, Mingda Liu, Gaowen Liu, Katsuki Fujisawa, Tianyi Chen",
+      "rank": "Paper",
+      "sha256": "2fb4c9203f7d3d97119e7e4eb1ce2486be94fa96a074f0304e4cc3ac9303e53d",
+      "sourcePdfSha256": "dd7263b3bf4746bf6309b776f93b3137d21e612f5c5942435f9837e520c13a34",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=qUEHP1ucAK",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/76f3f4cc06c3.png",
+      "paper": "https://openreview.net/forum?id=qUEHP1ucAK",
+      "conference": "https://openreview.net/forum?id=qUEHP1ucAK",
+      "pdf": "https://openreview.net/pdf?id=qUEHP1ucAK#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 检索奖励回路与双层目标并排解释",
+      "content": {
+        "zh-CN": {
+          "heading": "检索奖励回路与双层目标并排解释",
+          "analysis": "左侧粉色弧线跨过橙色策略和浅蓝检索器，绿色动作条标出多轮执行次序。右侧分层文档卡与蓝色公式框并排，将候选文档概率和最终答案反馈联系起来。",
+          "draw": "左栏画出策略、检索器及适配器，底部用连续动作块串成问答回路，奖励从顶端返回相关模块。右栏沿一条示例问题列出候选文档及概率，用回箭头连接双层目标。",
+          "revise": "错开顶部两根粉色奖励弧线并加深箭头，给右侧文档概率单列对齐。保留策略和检索器各自的训练状态、样例概率、上下层优化变量及反馈方向。"
+        }
+      }
+    }
+  ]
+}

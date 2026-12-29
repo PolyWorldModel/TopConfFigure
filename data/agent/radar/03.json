@@ -73,6 +73,37 @@
           "revise": "降低重叠多边形的填充浓度，将相对刻度移到避开右上蓝字的空隙并加白色衬底。给右下回归轴的加号留出间距，保留各轴蓝字原值与归一化半径的区别。"
         }
       }
+    },
+    {
+      "id": "d5d4829597e4",
+      "title": "PrismWAM: Decoupling State Representations in World Action Models",
+      "authors": "Tianyu Xin, Wanqi Zhong, Bowen Hu, Zhangchi Guo, Lijie Wang, Yiming Wang, Haoran Liao, Heyang Yu, Xiaoyu Tian, Zhiding Yu, Yiming Li",
+      "rank": "Paper",
+      "sha256": "f36e805c5f16fc9e0becaceed15111734f29093020e433ecafb9fa437f214581",
+      "sourcePdfSha256": "d7c865ac0d187755eb8e063bd9e91ad2c06a42b45effd41bb6bd173a799fb1b5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.26564v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/d5d4829597e4.png",
+      "paper": "https://arxiv.org/abs/2610.26564v1",
+      "conference": "https://openreview.net/forum?id=ZTLTnpY9yU",
+      "pdf": "https://arxiv.org/pdf/2610.26564v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "radar",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "雷达图 棱镜分解示意与五轴性能对照",
+      "content": {
+        "zh-CN": {
+          "heading": "棱镜分解示意与五轴性能对照",
+          "analysis": "左上以棱镜分出的橙蓝光带分别连接语义和物理属性，左下两组浅色框比较动作生成步骤。右边通高五轴图用蓝紫绿线和不同点形标出三种模型，数值可逐轴核对。",
+          "draw": "把对象的纹理、几何和光照注释集中在左上示意图，分出语义和物理两条色带。下方并列两步与三步架构，右侧用等角五轴雷达图展示三组数据，分别配点形和外置图例。",
+          "revise": "将雷达图右下接近的三个数值分层外移并加短引线，提升架构框下时间下标的对比度。保留五项评测顺序、三组实际得分和语义与物理两路的颜色归属。"
+        }
+      }
     }
   ]
 }

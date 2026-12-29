@@ -1,7 +1,7 @@
 {
   "purpose": "geometry",
   "page": 18,
-  "pages": 24,
+  "pages": 30,
   "next": "data/agent/geometry/19.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -12,6 +12,37 @@
     "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
   },
   "items": [
+    {
+      "id": "9f34b0edb88d",
+      "title": "Decoupling The \"What\" and \"Where\" With Polar Coordinate Positional Embedding",
+      "authors": "Anand Gopalakrishnan, Róbert Csordás, Jürgen Schmidhuber, Michael Curtis Mozer",
+      "rank": "Spotlight",
+      "sha256": "f543065fb4f1e441647bcd76e695881d12c6e88fff235cf428f121b009766846",
+      "sourcePdfSha256": "3e6cd8b7733389a522e67689bb26ca4a3fcfa22ce0d25ddadb8208db9f05f019",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/9f34b0edb88d.png",
+      "paper": "https://proceedings.mlr.press/v306/gopalakrishnan26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/64989",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "PoPE RoPE Apply softplus activation",
+      "content": {
+        "zh-CN": {
+          "heading": "成对旋转与极坐标起始相位",
+          "analysis": "同一查询向量分成两路，左侧成对色块给出橙色分量并合成黑向量，绿色弧表示初相。右侧各幅从正水平轴起转，蓝色扇形便于逐通道比较位置旋转。",
+          "draw": "上方画一列查询特征并分叉到 RoPE 和 PoPE。左路两两成组，右路逐项取正幅度。各画三幅同尺度坐标系，以黑箭头定初始方向、蓝弧指示旋转角。",
+          "revise": "给左侧第二个坐标图多留顶部空间，错开幅度下标与旋转标题。让绿色初相弧终点贴合黑箭头，逐列检查两种编码的蓝色转角以各自初始方向为起点。"
+        }
+      }
+    },
     {
       "id": "6ecbe90bc365",
       "title": "Marginal Causal Flows for Validation and Inference",
@@ -226,37 +257,6 @@
           "analysis": "下层绿黄曲面表示初始映射，上层红蓝起伏面表示目标映射。底面图输入沿垂直虚线穿过两层标记点，两侧小图和函数符号标明同一输入的不同取值。",
           "draw": "斜视绘制上下两张半透明函数曲面，在底面标出图输入并竖直投影至两个函数值。用橙色点标目标、蓝色点标初值，外围放相同拓扑的彩色节点图并以箭头指向对应点。",
           "revise": "降低上层曲面的局部不透明度，露出穿过两层的虚线，给右侧蓝色函数记号留白。保持三份小图的红蓝绿节点和边一一对应，两个取值点共用投影。"
-        }
-      }
-    },
-    {
-      "id": "010b6da2f622",
-      "title": "Dynamic Programming for Epistemic Uncertainty in Markov Decision Processes",
-      "authors": "Axel Benyamine, Julien Grand-Clément, Marek Petrik, Michael I. Jordan, Alain Oliviero Durmus",
-      "rank": "Spotlight",
-      "sha256": "75fc6c27c473010e1fa2def431664e9ad92431311b029f45fdc5f2481c0eb342",
-      "sourcePdfSha256": "656501023ffd394a6fdd0cdd7fd5bba003b47ead0e1b0631b0732f50713d05dc",
-      "license": "CC-BY-4.0",
-      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
-      "venue": "ICML",
-      "year": 2026,
-      "image": "gallery/2026/ICML/010b6da2f622.png",
-      "paper": "https://proceedings.mlr.press/v306/benyamine26a.html",
-      "conference": "https://icml.cc/virtual/2026/poster/61611",
-      "pdf": "",
-      "pdfPage": 4,
-      "reference": "Figure 1",
-      "version": "PMLR",
-      "category": "geometry",
-      "layout": "landscape",
-      "featured": false,
-      "keywords": "Start",
-      "content": {
-        "zh-CN": {
-          "heading": "双状态转移与概率奖励标注",
-          "analysis": "起点和终点各由一个大圆表示，顶部各绕一条自环。唯一的横箭头从起点通向终点，边旁成对的符号分别给出转移概率与奖励。",
-          "draw": "用等大的空心圆横排起止状态，沿两圆中心连单向箭头，在圆顶画同方向自环。每条边按概率在前、奖励在后的次序标注，变量与其补量分别贴近起点的两条出边。",
-          "revise": "把自环标注与圆弧稍拉开，使两处变量上的波浪号清晰。将跨圆标签居中在横箭头上方，保留终点自环的概率和奖励次序，别误添返回边。"
         }
       }
     }

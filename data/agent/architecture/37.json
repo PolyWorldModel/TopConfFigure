@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 37,
+  "pages": 66,
+  "next": "data/agent/architecture/38.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "be1cfa96f2a1",
+      "title": "Pre-Training Graph Contrastive Masked Autoencoders are Strong Distillers for EEG",
+      "authors": "Xinxu Wei, Kanhao Zhao, Yong Jiao, Hua Xie, Lifang He, Yu Zhang",
+      "rank": "Paper",
+      "sha256": "72ffa8feea6996875a58710959cfb3822783e7c7ae115fb12a042a45f8bbb5a3",
+      "sourcePdfSha256": "5c806c27eadb1b0da5899774054b459b1b7876d8443fc4a272d6ffd7f09dd300",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/be1cfa96f2a1.png",
+      "paper": "https://proceedings.mlr.press/v267/wei25q.html",
+      "conference": "https://proceedings.mlr.press/v267/wei25q.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 高低密度脑电图的对称预训练与蒸馏",
+      "content": {
+        "zh-CN": {
+          "heading": "高低密度脑电图的对称预训练与蒸馏",
+          "analysis": "蓝灰与浅橙两路脑电图在左栏上下镜像排列，中央绿色队列接收两路信息，右栏改成并行向上的双塔，便于对照预训练和微调阶段。",
+          "draw": "用虚线圆角框划分两个阶段，在左侧按电极密度分上下两路绘制图增强、掩码重构及共享队列，右侧并排画教师和学生编码器与多层损失。",
+          "revise": "加大预训练区斜向增强标注与虚线查询通路的间隔，保留高低密度电极连接差异、权重共享范围、冻结和微调图例以及各损失的接入位置。"
+        }
+      }
+    },
+    {
+      "id": "35d51a4c2b72",
+      "title": "Probabilistic Interactive 3D Segmentation with Hierarchical Neural Processes",
+      "authors": "Jie Liu, Pan Zhou, Zehao Xiao, Jiayi Shen, Wenzhe Yin, Jan-Jakob Sonke, Efstratios Gavves",
+      "rank": "Paper",
+      "sha256": "2075989c6717c1920797911037b70587a87606db4d92c16c83f0f8935f8d4174",
+      "sourcePdfSha256": "fbcf46d3e6a181faf8b1baa1f7012e90b5cec6fe513f4aa83d5300c78385a3fd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/35d51a4c2b72.png",
+      "paper": "https://proceedings.mlr.press/v267/liu25cu.html",
+      "conference": "https://proceedings.mlr.press/v267/liu25cu.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 场景与物体两级潜变量的双轨分割网络",
+      "content": {
+        "zh-CN": {
+          "heading": "场景与物体两级潜变量的双轨分割网络",
+          "analysis": "左端用同一编码器对齐点击原型与场景特征，中间浅绿和浅橙竖块贯穿黑色先验与金色后验两轨，右端的彩色掩码呼应输入点色。",
+          "draw": "把点击集合与场景上下排列，共用窄长编码器。沿水平方向依次放置场景级和物体级聚合器，标出采样节点，再将调制后的原型和目标点送入掩码头。",
+          "revise": "加强底部金色训练路径与白底的对比，拉开两项散度公式之间的间距。保留训练专用图例、上下分布的采样位置及监督项的圈号对应。"
+        }
+      }
+    },
+    {
+      "id": "31403d825d4f",
+      "title": "SHARP-Distill: A 68$\\times$ Faster Recommender System with Hypergraph Neural Networks and Language Models",
+      "authors": "Saman Forouzandeh, Parham Moradi, Mahdi Jalili",
+      "rank": "Paper",
+      "sha256": "a484aa3fe2393c388036c982a56ccda181b21357fe08babed51e08df7ce0545e",
+      "sourcePdfSha256": "c0b0fc839d9e34e91c26f81c64ea5bd69ffe2e4b53ba59740ed2208cc723dbf7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/31403d825d4f.png",
+      "paper": "https://proceedings.mlr.press/v267/forouzandeh25a.html",
+      "conference": "https://proceedings.mlr.press/v267/forouzandeh25a.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 教师双路对齐与学生蒸馏分区",
+      "content": {
+        "zh-CN": {
+          "heading": "教师双路对齐与学生蒸馏分区",
+          "analysis": "上半部以蓝黄向量对应用户和物品，绿色对比损失分别连接评论分支与超图分支。下方粉色虚框圈定学生训练，右侧竖栏仅展开推断链，便于辨别训练依赖。",
+          "draw": "让评论编码器上下对称包围两路图网络，共用中间交互图输入。将软标签路径从教师预测端向下引入学生框，沿用蓝黄嵌入色，右侧另画轻量图网络和感知机推断流程。",
+          "revise": "加深教师与学生之间传递软标签的绿色虚线，横排右缘拥挤的教师损失式。保留用户和物品的上下顺序、各对比项连接位置及两个加速倍数各自对应的参照模型。"
+        }
+      }
+    },
+    {
+      "id": "b602a19573ed",
+      "title": "SlimLLM: Accurate Structured Pruning for Large Language Models",
+      "authors": "Jialong Guo, Xinghao Chen, Yehui Tang, Yunhe Wang",
+      "rank": "Paper",
+      "sha256": "b981f28c7d201ad7d74590176e6e9b5f632ce0943c4cdb148c273311ccd63618",
+      "sourcePdfSha256": "330fca1a2dcc0525a743eec8e75158c1280952d93cf84ccec1a9e66028bee30a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/b602a19573ed.png",
+      "paper": "https://proceedings.mlr.press/v267/guo25a.html",
+      "conference": "https://proceedings.mlr.press/v267/guo25a.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 注意力头与前馈通道的分路剪枝",
+      "content": {
+        "zh-CN": {
+          "heading": "注意力头与前馈通道的分路剪枝",
+          "analysis": "红色虚框把残差网络竖放在左，绿黄两层各引出一条横向支路。上路用向量条对比输出，下路借坐标轴和矩阵解释特征空间，右侧蓝弧线汇向回归框。",
+          "draw": "在左边按原顺序画归一化、注意力、前馈层及两条残差线。向右分出上下两个虚框，分别用多条向量连接参考输出和三组坐标轴对齐矩阵，末端放剪枝权重及回归示意。",
+          "revise": "增加下方权重矩阵内部字母的白色描边，避免斜体符号与格线混合。保留上路去除单头的下标、下路末行高亮和两组剪枝权重指向回归的方向。"
+        }
+      }
+    },
+    {
+      "id": "ea2b2f6bbd9d",
+      "title": "The Devil Is in the Details: Tackling Unimodal Spurious Correlations for Generalizable Multimodal Reward Models",
+      "authors": "Zichao Li, Xueru Wen, Jie Lou, Yuqiu Ji, Yaojie Lu, Xianpei Han, Debing Zhang, Le Sun",
+      "rank": "Paper",
+      "sha256": "c4fbbf0e5ff7b94a31bc2ca2ade0ccb6981e196c9451617e56d791b43103f06e",
+      "sourcePdfSha256": "306639d313f2ca647432191dcc9c10a7a3873071f3032ee9368f4b53c1a2a840",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/ea2b2f6bbd9d.png",
+      "paper": "https://proceedings.mlr.press/v267/li25cw.html",
+      "conference": "https://proceedings.mlr.press/v267/li25cw.html",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 6",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 图文与纯文本奖励的训练分流",
+      "content": {
+        "zh-CN": {
+          "heading": "图文与纯文本奖励的训练分流",
+          "analysis": "浅蓝训练框占据左侧主体，蓝橙文字区分视觉与语言通路。上下两种损失汇入同一系数后沿顶部反馈，右边淡黄框单独显示推理所用模型。",
+          "draw": "将输入拆为视觉和语言两部分，语言同时连接多模态和纯文本模型。将标签放在两路损失之间，以虚线指向各支，把系数公式放在右端并沿顶边回接训练路径。",
+          "revise": "弱化公式下方的阴影和重复下划线，放大损失下标，拉开回路线与框顶距离。保留系数分子分母的组成、语言输入分叉和推理阶段仅用多模态模型的布局。"
+        }
+      }
+    },
+    {
+      "id": "449bc70ef8f1",
+      "title": "Causal Invariance-aware Augmentation for Brain Graph Contrastive Learning",
+      "authors": "Minqi Yu, Jinduo Liu, Junzhong Ji",
+      "rank": "Paper",
+      "sha256": "29581d74a5a27d4a5d71d1d9936d4619a9a705fd8bdb397b57e7626217002ace",
+      "sourcePdfSha256": "92c5300bc05226bfe930918c809e1353d31d33163007f5e3cd278429e6c26a61",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/449bc70ef8f1.png",
+      "paper": "https://proceedings.mlr.press/v267/yu25o.html",
+      "conference": "https://proceedings.mlr.press/v267/yu25o.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 脑图增强三模块与独立测试路径",
+      "content": {
+        "zh-CN": {
+          "heading": "脑图增强三模块与独立测试路径",
+          "analysis": "上方三座黑色圆角框容纳子图提取、增强和学习步骤，青灰半圆与双色圆点贯穿各层。下沿蓝色预测线和紫色虚线损失反馈分开，使训练与测试路径可以独立阅读。",
+          "draw": "从左侧上下分列训练和测试脑图，训练分支横穿三个实线大框。用虚线框细分选边、混合与表征环节，沿用图例的子图颜色标记向量，并在底部单列预测通路。",
+          "revise": "拓宽左上图例两列的间距，给右端预测标签留出完整边距，避开底部蓝线和紫色反馈线的交点标注。保留选边阈值、共享权重及三项损失与各模块的回传关系。"
+        }
+      }
+    },
+    {
+      "id": "0aebe26f3f03",
+      "title": "Chaos Meets Attention: Transformers for Large-Scale Dynamical Prediction",
+      "authors": "Yi He, Yiming Yang, Xiaoyuan Cheng, Hai Wang, Xiao Xue, Boli Chen, Yukun Hu",
+      "rank": "Paper",
+      "sha256": "98841f7993b3893dbaeb337bb4ebbec4fc8c272ec83d7f7412b68b3b0b478d8f",
+      "sourcePdfSha256": "67c15e6fb8fad983d28370f3ba45751237284ad114fce6228f8c9d94c745d665",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/0aebe26f3f03.png",
+      "paper": "https://proceedings.mlr.press/v267/he25s.html",
+      "conference": "https://proceedings.mlr.press/v267/he25s.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 主干、轴向池化与酉约束谱图",
+      "content": {
+        "zh-CN": {
+          "heading": "主干、轴向池化与酉约束谱图",
+          "analysis": "左栏自下而上叠放黄、粉、紫三种并行注意力分支，中栏沿用色彩展开池化与轴向计算，右栏蓝色虚框把酉约束公式与橙蓝复平面分布放在一起，便于对照结构与约束。",
+          "draw": "让输入场和坐标网格从左下分别进入投影与位置编码，将三种注意力结果拼接后经可学习投影送入酉算子。中列分两行解释轴向运算与池化类型，右列在算子公式下叠画带单位圆的复平面分布。",
+          "revise": "加大右栏两类谱分布的图例字号并提高橙色密度区的可辨度，中栏把各轴的键、查询方块纵向对齐。保持三种池化的颜色对应、原运算箭向和实虚轴等比例。"
+        }
+      }
+    },
+    {
+      "id": "e5e917174d52",
+      "title": "Compositional Risk Minimization",
+      "authors": "Divyat Mahajan, Mohammad Pezeshki, Charles Arnal, Ioannis Mitliagkas, Kartik Ahuja, Pascal Vincent",
+      "rank": "Paper",
+      "sha256": "f3b7d728d655c00c4c7f4c2736b25c8476ac9959ae45cef16187f3cd23029af9",
+      "sourcePdfSha256": "e28353db4f821b70ef2918fa45a2b5a9784d55bd1738e388b4046c07ac1a8dca",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/e5e917174d52.png",
+      "paper": "https://proceedings.mlr.press/v267/mahajan25a.html",
+      "conference": "https://proceedings.mlr.press/v267/mahajan25a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 分量矩阵与训练测试双支校正",
+      "content": {
+        "zh-CN": {
+          "heading": "分量矩阵与训练测试双支校正",
+          "analysis": "橙色横向分量和蓝色纵向分量围出方格矩阵，分叉后红色先验与黄色偏置分别对齐，上下对照可直接找到训练和测试的差异。",
+          "draw": "画出从主干到线性层的水平主线，将向量按颜色拆为一行一列并贴近组合矩阵，把先验和偏置放在训练支路上方与测试支路下方。",
+          "revise": "将右上角组合图例与输出文字隔开，放大训练矩阵的特殊数值，保留按行列广播的方向、乘负一的位置及偏置正负号。"
+        }
+      }
+    }
+  ]
+}

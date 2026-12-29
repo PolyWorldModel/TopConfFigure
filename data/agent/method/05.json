@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 5,
+  "pages": 29,
+  "next": "data/agent/method/06.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8ebf7978edb5",
+      "title": "Position Paper: MeMo: Towards Language Models with Associative Memory Mechanisms",
+      "authors": "Fabio Massimo Zanzotto, Elena Sofia Ruzzetti, Giancarlo A. Xompero, Leonardo Ranaldi, Davide Venditti, Federico Ranaldi, Cristina Giannone, Andrea Favalli, Raniero Romagnoli",
+      "rank": "Findings",
+      "sha256": "7474946d0a7e551f8addbb4abd8474bc0b87e5b4c55a137198829e7db2891aa6",
+      "sourcePdfSha256": "44b615fd34c82af760e45346184a2f3c98e2e1e9aa441508b475c6ec033f9b02",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/8ebf7978edb5.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.785/",
+      "conference": "https://aclanthology.org/2025.findings-acl.785/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.785.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 关联记忆的矩阵写入与读取",
+      "content": {
+        "zh-CN": {
+          "heading": "关联记忆的矩阵写入与读取",
+          "analysis": "上半幅用绿蓝橙紫列块组织序列表示，深蓝行块列出后继词。下半幅沿用这些色块并排展开两组查询，使读者能追踪匹配系数如何对应最终词向量。",
+          "draw": "以虚线分隔记忆和检索两阶段，先把上下文列矩阵与后继词行矩阵并置，再将两行查询接到压缩的同色矩阵前。逐步画出近似系数和读取结果。",
+          "revise": "加宽左下两行查询向量并放大数值，使乘积与近似号之间留出空隙。保持矩阵维度、转置标记、两组检索系数与深浅蓝结果的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "a313ee50ab05",
+      "title": "SeqMMR: Sequential Model Merging and LLM Routing for Enhanced Batched Sequential Knowledge Editing",
+      "authors": "Shanbao Qiao, Xuebing Liu, Akshat Gupta, Seung-Hoon Na",
+      "rank": "Findings",
+      "sha256": "ff7c5cea9acdf78348319a7f0f30419fd5e89aaae6ef98a77598a2e3d72c5014",
+      "sourcePdfSha256": "96d97628e5f50fc731b71e285fca22c438307632ffd5d66af537f3de2ecaa53e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/a313ee50ab05.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.870/",
+      "conference": "https://aclanthology.org/2025.findings-acl.870/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.870.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 双轨编辑合并与查询路由",
+      "content": {
+        "zh-CN": {
+          "heading": "双轨编辑合并与查询路由",
+          "analysis": "上方黑蓝两排连线沿时间并行推进，各轮模型用逐渐加深的蓝色区分。下方把任务向量剪枝与查询路由左右分开，读者可将单步计算对应到整条合并轨迹。",
+          "draw": "用上下两条时间轨道表现逐批编辑和累积合并，同一时刻垂直对齐。下方左区借正负条形、阈值虚线和掩码展示剪枝，右区让查询与语料匹配后经路由分数落到两个模型。",
+          "revise": "把挤在下半区分割线两边的子图编号移到各自左上角，加深蓝色合并文字。保持当前模型与上一合并模型的减法次序、掩码位置和二值路由的两个终点。"
+        }
+      }
+    },
+    {
+      "id": "111fc9f4c328",
+      "title": "KCVR: Knowledge-Centric Video Reconstruction for Structured Pedagogical Summarization via Dynamic Graph Planning",
+      "authors": "Jingjiang Liu, Jia Zhu, Hanghui Guo, Weijie Shi, Yue Cui, Xiaokang Jin, Yilin Wang, Qingyu Niu, Jiawei Shen, Guoqing Ma, Yidan Liang, Shimin Di, Jiajie Xu",
+      "rank": "Paper",
+      "sha256": "14743297ec7d7fd840c7daa1185237790ee664afda781413eec1557a11396563",
+      "sourcePdfSha256": "64e61b3162811c2145e18b65850c74c2e651b84114d5e9e775147bf5a88eeb46",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2026,
+      "image": "gallery/2026/ACL/111fc9f4c328.png",
+      "paper": "https://aclanthology.org/2026.acl-long.414/",
+      "conference": "https://aclanthology.org/2026.acl-long.414/",
+      "pdf": "https://aclanthology.org/2026.acl-long.414.pdf#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "square",
+      "featured": false,
+      "keywords": "方法与过程 双路失误汇入图剪枝与顺序规划",
+      "content": {
+        "zh-CN": {
+          "heading": "双路失误汇入图剪枝与顺序规划",
+          "analysis": "蓝底知识关系图和橙底顺序示例左右对照，红叉各自定位证据缺口与逻辑颠倒。底部绿色通栏复用字母节点，让读者沿图剪枝、显式计划和约束生成追踪修正过程。",
+          "draw": "上方一分为二，用虚线圆点区分未被画面支持的节点，在相邻栏分别排列先决关系和出现倒置的序列。把两条提示线引向下方通栏，先展示图剪枝，再接有序节点链和受约束的生成结果。",
+          "revise": "将左上方缺失证据的说明移近虚线节点，分开中间交叠的两支下行箭头。保留原图所有节点及连接、先决次序箭头方向、错误序列和剪枝后的三节点计划。"
+        }
+      }
+    },
+    {
+      "id": "c3b95abe6462",
+      "title": "Generate rather than Retrieve: Large Language Models are Strong Context Generators",
+      "authors": "Wenhao Yu, Dan Iter, Shuohang Wang, Yichong Xu, Mingxuan Ju, Soumya Sanyal, Chenguang Zhu, Michael Zeng, Meng Jiang",
+      "rank": "Paper",
+      "sha256": "5471e78ba1866ddcdd6d25d1cf8def3a0430430d9b4a36ba415c137c214f534f",
+      "sourcePdfSha256": "543f2c16d2a1fab19b4e16fa53cbc08e52c742d549f288302fba0869e0998964",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2209.10063v3",
+      "venue": "ICLR",
+      "year": 2023,
+      "image": "gallery/2023/ICLR/c3b95abe6462.png",
+      "paper": "https://arxiv.org/abs/2209.10063v3",
+      "conference": "https://iclr.cc/virtual/2023/poster/12027",
+      "pdf": "https://arxiv.org/pdf/2209.10063v3#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 用簇颜色串起提示示例与生成文档",
+      "content": {
+        "zh-CN": {
+          "heading": "用簇颜色串起提示示例与生成文档",
+          "analysis": "左侧表格和小散点图共用绿蓝簇色，上方灰色初始文档与两份彩色生成文档并排。右下引线把文档索引对应到文本框，橙色答案框另成一层，便于追踪不同回答的依据。",
+          "draw": "在左侧虚线框内按问题、文档、簇号排表，表下用两组散点说明聚类。顶部横排初始文档与两份生成文本，用下划线标出对应关键词，下方依序列出按簇抽样、构造提示、生成及阅读步骤，再用同色细线连接文档索引。",
+          "revise": "将右下两条彩色引线移到正文之间的留白，避免穿过生成步骤。保留问题与原文档的表格对应、两段生成文本的词数、簇索引和答案框里另一正确答案的注记。"
+        }
+      }
+    },
+    {
+      "id": "5df895345c46",
+      "title": "Learning Controllable Adaptive Simulation for Multi-resolution Physics",
+      "authors": "Tailin Wu, Takashi Maruyama, Qingqing Zhao, Gordon Wetzstein, Jure Leskovec",
+      "rank": "Paper",
+      "sha256": "7b9bdf0bd7a419f92a19a5d2f9635420ab7bfbe3da9120e84fb11cbb864b5659",
+      "sourcePdfSha256": "9a095ba1aa70dda5ee6970aa49970932585a42fcf528819f9f4fc8f3b0d28b4f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.01122v1",
+      "venue": "ICLR",
+      "year": 2023,
+      "image": "gallery/2023/ICLR/5df895345c46.png",
+      "paper": "https://arxiv.org/abs/2305.01122v1",
+      "conference": "https://iclr.cc/virtual/2023/poster/11428",
+      "pdf": "https://arxiv.org/pdf/2305.01122v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 网格重划分的单步放大与双轨推演",
+      "content": {
+        "zh-CN": {
+          "heading": "网格重划分的单步放大与双轨推演",
+          "analysis": "顶部用绿色空心点强调网格局部变化，下方两行青色曲面从相同起点展开。灰虚框纵向配对各时刻结果，读者能分清横向演化和纵向奖励比较。",
+          "draw": "把一次前向迭代拆为选边、重划分和状态演化，置于横跨整图的放大框。在下方并排对照保留与省去重划分的两行推演，将相同时刻的结果向下接入奖励回线。",
+          "revise": "扩大首行网格与下方初始曲面的间距，避开放大框底线。维持细化与粗化各自的边数和边集标记、两行的时间上标、误差和计算量两项以及向左的回馈方向。"
+        }
+      }
+    },
+    {
+      "id": "c614db7281de",
+      "title": "Characterizing Intrinsic Compositionality in Transformers with Tree Projections",
+      "authors": "Shikhar Murty, Pratyusha Sharma, Jacob Andreas, Christopher D. Manning",
+      "rank": "Paper",
+      "sha256": "5c453033692e16a9715dd3cb2b15fa34a7bfdff50bc367c828288cbc9a963b1d",
+      "sourcePdfSha256": "0092ab9b24fef719cb9fb6960e478ff5a48dea3e003af52f97bc7652f7cfde95",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2211.01288v2",
+      "venue": "ICLR",
+      "year": 2023,
+      "image": "gallery/2023/ICLR/c614db7281de.png",
+      "paper": "https://arxiv.org/abs/2211.01288v2",
+      "conference": "https://iclr.cc/virtual/2023/poster/10816",
+      "pdf": "https://arxiv.org/pdf/2211.01288v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 从注意力遮罩到树投影的菱形评分表",
+      "content": {
+        "zh-CN": {
+          "heading": "从注意力遮罩到树投影的菱形评分表",
+          "analysis": "左区用蓝色模型空间包住粉色树结构空间，上方给出两种模型示意。右区绿色对齐保留片段，两路表示经距离公式汇入菱形评分表，表下的树与底行词序相同，方便对读。",
+          "draw": "先画嵌套区域与两个代表点，分别引到密连网络和二叉树。右侧上下放置原始与遮罩输入，用相同底色框出对比片段，让两条弧线在距离式交汇，再绘出按跨度堆高的菱形表和词序一致的树。",
+          "revise": "把遮罩字样放在被遮区域内的独立底色上，避免压住下方编码器标签，拉开距离式与指向评分格的箭头。保留两种表示的上标、波浪号、各跨度编号及树的分支结构。"
+        }
+      }
+    },
+    {
+      "id": "91320bd55a59",
+      "title": "ChordMixer: A Scalable Neural Attention Model for Sequences with Different Lengths",
+      "authors": "Ruslan Khalitov, Tong Yu, Lei Cheng, Zhirong Yang",
+      "rank": "Paper",
+      "sha256": "934546d8da7716b6dffaf678e6dfe661550e9451b3f7234efaa028572771682a",
+      "sourcePdfSha256": "26c8dbafbd6398af89e03e1d1acdd2d0de79b5e2d592f8c512803bfcff078053",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2206.05852v2",
+      "venue": "ICLR",
+      "year": 2023,
+      "image": "gallery/2023/ICLR/91320bd55a59.png",
+      "paper": "https://arxiv.org/abs/2206.05852v2",
+      "conference": "https://iclr.cc/virtual/2023/poster/11497",
+      "pdf": "https://arxiv.org/pdf/2206.05852v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 五色同心环与循环移位前后对照表",
+      "content": {
+        "zh-CN": {
+          "heading": "五色同心环与循环移位前后对照表",
+          "analysis": "左上灰色通信图用深蓝节点突出跳转位置，右上五色同心环以蓝色弧线标出零号位置的数据来源。下方两张同色表逐行展开旋转前后序列，环上的位移可直接用首列检验。",
+          "draw": "将十六个节点等距排成圆，旁边绘制十六等分的五层圆环。自内向外依次从零、一、二、四、八号位置画弧线指向零号位，在两图下方按环带颜色逐行排出原始及移位后的索引。",
+          "revise": "为右侧每圈的数字和弧线分配不同半径，避免深蓝箭头覆盖零号及外圈途经的编号。保留最内层自环、其余四层的旋转方向和两表逐格数值，补足表下分图标识的空间。"
+        }
+      }
+    },
+    {
+      "id": "0483cf47be60",
+      "title": "MEDFAIR: Benchmarking Fairness for Medical Imaging",
+      "authors": "Yongshuo Zong, Yongxin Yang, Timothy Hospedales",
+      "rank": "Paper",
+      "sha256": "7b7d6df43d16106663315955c9d0a8792cf4d1d8b1b8b88ebf93a9466330a588",
+      "sourcePdfSha256": "e6f90bfee4051f3488062f0206c72eae5472ac98b86bdd3c12b0955a087906c8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2210.01725v2",
+      "venue": "ICLR",
+      "year": 2023,
+      "image": "gallery/2023/ICLR/0483cf47be60.png",
+      "paper": "https://arxiv.org/abs/2210.01725v2",
+      "conference": "https://iclr.cc/virtual/2023/poster/11452",
+      "pdf": "https://arxiv.org/pdf/2210.01725v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 四角清单环绕评测核心",
+      "content": {
+        "zh-CN": {
+          "heading": "四角清单环绕评测核心",
+          "analysis": "深蓝六边形居中，浅黄、浅蓝、淡绿和浅灰四块分别容纳同类条目，橙色箭头利用留白串起算法、数据、选模和评估。",
+          "draw": "将基准名称置于中央六边形，把四组要点分配到画布四角，各组用独立底色和居中标题，以顺时针箭头连接相邻环节。",
+          "revise": "压低中央六边形的双线边框反差，加深四个浅橙箭头，保持各组条目、顺时针阅读顺序以及评估回到算法的连线。"
+        }
+      }
+    }
+  ]
+}

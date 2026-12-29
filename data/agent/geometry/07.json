@@ -1,7 +1,7 @@
 {
   "purpose": "geometry",
   "page": 7,
-  "pages": 24,
+  "pages": 30,
   "next": "data/agent/geometry/08.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",

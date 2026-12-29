@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 49,
+  "pages": 66,
+  "next": "data/agent/architecture/50.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "5d983c4d2e8b",
+      "title": "STAR: Boosting Time Series Foundation Models for Anomaly Detection through State-aware Adapter",
+      "authors": "Hanyin Cheng, Ruitong Zhang, Yuning Lu, Peng Chen, Meng Wang, Yang Shu, Bin Yang, Chenjuan Guo",
+      "rank": "Paper",
+      "sha256": "416968a3eabd241ea03d306a6996fd2821899090cb7e3e51ca93f913a63582a1",
+      "sourcePdfSha256": "227c55e0487f6d8a47e10542b27855a64f4fcc728b643deed6e0d07cc35c2ddb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.16014v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/5d983c4d2e8b.png",
+      "paper": "https://arxiv.org/abs/2510.16014v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/153598",
+      "pdf": "https://arxiv.org/pdf/2510.16014v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 数值与状态双序列的三处模块放大",
+      "content": {
+        "zh-CN": {
+          "heading": "数值与状态双序列的三处模块放大",
+          "analysis": "左下两组时间序列共用时间刻度，黄色和绿色标签把主干模块对应到三个放大框。红绿双向箭头直观区分拉远与拉近的关系，彩色记忆列则标出状态路由。",
+          "draw": "把数值折线和离散状态点图纵向对齐，在其右侧搭建向上的编码、适配与重建主干。以虚线引出状态记忆、条件瓶颈和分块匹配三幅细图，使放大框标题复用主干的色标和编号。",
+          "revise": "缩短跨越两栏的虚线并加粗状态点的空心描边，避免与背景混淆。保留记忆路由的选取数量、矩阵维度、动态掩码位置、冻结与训练标识以及两色距离箭头的含义。"
+        }
+      }
+    },
+    {
+      "id": "90c949489a96",
+      "title": "CoLaX: Context-Aware Local Explanations for Time Series Classification",
+      "authors": "Kexuan Zhang, Paolo Frazzetto, Xiaobei Zou, Gustau Camps-Valls, Yang Tang",
+      "rank": "Paper",
+      "sha256": "ea01f4475066816b3828871b0751682b088e3b65d1b47358c7d48f9fc2ff3871",
+      "sourcePdfSha256": "a2802acf9832fdcc4b3c8711e4975d69b548f6d4a1a753e94dc391fcc8cf1c39",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.15067v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/90c949489a96.png",
+      "paper": "https://arxiv.org/abs/2611.15067v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/155599",
+      "pdf": "https://arxiv.org/pdf/2611.15067v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 局部原型与全局上下文双支解释图",
+      "content": {
+        "zh-CN": {
+          "heading": "局部原型与全局上下文双支解释图",
+          "analysis": "蓝底局部分支把短波形对应到激活矩阵，橙底全局分支输出权重，二者在紫色调制框汇合。底端缩小复现两支网络并接扰动分析，区分了训练信号与推理解释。",
+          "draw": "左端放时间序列叠图，上支画模式字典、编码与相似图，下支画上下文库和权重向量。将两路接到紫色原型框后分列展示波形、置信度柱和热图，另起一行用冻结图标说明候选片段到归因聚合的流程。",
+          "revise": "将训练框外三条损失连线错层布置，放大原型权重和激活图的小下标。各损失回接位置、两条上下文支路的输入和推理时扰动样本与原样本的并行连接保持不变。"
+        }
+      }
+    },
+    {
+      "id": "2f7796db1fbd",
+      "title": "TransMem: Transition-Aware Retrieval for Evolving Personal Memory",
+      "authors": "Shigeng Chen, Linhao Luo, Changlong Shi, Zhangchi Qiu, Shirui Pan",
+      "rank": "Paper",
+      "sha256": "086324031caddb22d416865335579d713639800a8d39d1d3175adc4d07add818",
+      "sourcePdfSha256": "bff8cfa52ab300394471bc36392d1e77c4db31053e4c30c6ed7292f48eb5c522",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.10683v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/2f7796db1fbd.png",
+      "paper": "https://arxiv.org/abs/2611.10683v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/149447",
+      "pdf": "https://arxiv.org/pdf/2611.10683v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 跨主题记忆图与偏好迁移检索",
+      "content": {
+        "zh-CN": {
+          "heading": "跨主题记忆图与偏好迁移检索",
+          "analysis": "浅黄、浅绿、浅蓝三栏依次呈现记录构建、主题记忆和检索。中央用灰色事实边和橙色迁移记录对照，右栏将候选、接纳和停止状态接入轨迹更新。",
+          "draw": "以三段编号画出消息分流、历史比对和迁移记录落图，中央将不同主题分层放置，用虚实橙线区分跨主题与主题内迁移。右栏由事实锚点起步，沿候选扩展画到继续判断和上下文组装。",
+          "revise": "把中栏跨主题虚线从节点标签旁移开，放大右栏轨迹色块与接纳标记。保留事实边的方向、迁移记录中的时间项、候选状态及继续或停止的判定出口。"
+        }
+      }
+    },
+    {
+      "id": "c3ec2f2731fe",
+      "title": "Conflict-Aware Logit Adapters for Utility-Preserving Anti-Distillation",
+      "authors": "Quoc Phong Dao, Binh Anh Nguyen, Linh Ngo Van, Thanh-Toan Do, Mehrtash Harandi, Trung Le",
+      "rank": "Paper",
+      "sha256": "901508876e65edff10016eacf9a8e18d6875c21f1bb158255c455b7d97c86d6e",
+      "sourcePdfSha256": "eb947e37ff58ca118ddc767a8498e3d0f49ad1e484f296ef0534459392f264a5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.31046v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/c3ec2f2731fe.png",
+      "paper": "https://arxiv.org/abs/2610.31046v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/152508",
+      "pdf": "https://arxiv.org/pdf/2610.31046v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 教师与代理学生的分支梯度汇合",
+      "content": {
+        "zh-CN": {
+          "heading": "教师与代理学生的分支梯度汇合",
+          "analysis": "浅蓝教师、粉色适配器和浅绿代理学生分置底部及侧边，三幅同构柱图分别对应上方损失。紫蓝绿粗箭头把分布与目标连起来，右上汇合框点明更新关系。",
+          "draw": "从底部教师网络的中间层与末层分别接出预测头，左侧展开残差适配器，右侧单列代理学生。让三组柱图向上接入各自损失，用虚线将两类目标引到右上更新式。",
+          "revise": "移开贴近柱顶的前若干项标记并统一三组柱图的基线，增大左下推理开关的字号。保留冻结与可训练模块、残差加法位置、梯度上升箭头及冲突感知更新中的权重。"
+        }
+      }
+    },
+    {
+      "id": "95c2afc79c5e",
+      "title": "OpticalRAG: Pixel-Space Compression for Token-Efficient Retrieval-Augmented Generation",
+      "authors": "Senhao Liu, Yuheng Zhang, Chunyu Wei, Yueguo Chen, Xinran Zhang",
+      "rank": "Paper",
+      "sha256": "d6eb3b19a862b5b774140c2a05300e78e3754b88bdb5cddd35c4eb4c7de7f332",
+      "sourcePdfSha256": "8796f4d0507af45e3394889b3fd0a735ca1a628919480f0645b6e593993a45b5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.13675v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/95c2afc79c5e.png",
+      "paper": "https://arxiv.org/abs/2611.13675v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/152209",
+      "pdf": "https://arxiv.org/pdf/2611.13675v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 长文档图像化检索与查询引导压缩",
+      "content": {
+        "zh-CN": {
+          "heading": "长文档图像化检索与查询引导压缩",
+          "analysis": "三段浅色底由竖虚线隔开，青色视觉块和粉色查询块在中段相似度节点汇合，右侧按键值与查询分路接入注意力，使压缩词元的来源清晰可循。",
+          "draw": "从长页分块和多页渲染画向冻结编码器，分别引出逐词元索引和查询向量。把检索命中的视觉块装进黄色框，向上分接键值投影，查询投影沿底边绕行，最后将压缩序列送入语言模型。",
+          "revise": "把中段的查询投影文字与三角形分开，并拉开右侧三条输入线和分栏虚线。保持逐词元索引、相似度筛选、键值和查询的不同来源及两处冻结标记。"
+        }
+      }
+    },
+    {
+      "id": "a31c70605115",
+      "title": "Existence Precedes Value: Joint Modeling of Observational Existence and Evolving States in Time Series Forecasting",
+      "authors": "Yifan Hu, Hongzhou Chen, Peiyuan Liu, Yiding Liu, Zewei Dong, Jiang-Ming Yang",
+      "rank": "Paper",
+      "sha256": "d5253ee585dff08b3b78473b8aee09361a4acec9490f938e27c4365de09adc89",
+      "sourcePdfSha256": "a349f289f47d8283a034bdb7b2630b937488bbf6d73d514ec38de0f92610ac2c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.13571v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/a31c70605115.png",
+      "paper": "https://arxiv.org/abs/2606.13571v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/148905",
+      "pdf": "https://arxiv.org/pdf/2606.13571v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 时序数值与缺失信息的双流预测",
+      "content": {
+        "zh-CN": {
+          "heading": "时序数值与缺失信息的双流预测",
+          "analysis": "蓝色数值流和绿色观测流横贯三段结构，向上的渐变箭头显示可靠性参与数值编码，中部虚框展开注意力，末端分列状态和缺失概率。",
+          "draw": "将原始观测曲线置于上方，缺失掩码和时间间隔置于下方，分别嵌入后送入分层注意力框，右端经融合和双预测头输出两类时序图。",
+          "revise": "给中间注意力公式增加横向空间，并加粗左下间隔示意的刻度，保持可靠性到数值流的方向、双头连接以及观测概率与缺失概率的换算。"
+        }
+      }
+    },
+    {
+      "id": "e879013fd896",
+      "title": "MixRoute: Rethinking Single-Distribution Training for Generalizable Neural Routing",
+      "authors": "Hang Yi, Ziwei Huang, Yining Ma, Zhiguang Cao",
+      "rank": "Paper",
+      "sha256": "8a4029fee5e8fb75d6dc7170e04a22117eee00c65157759d62a541f2f4f760a6",
+      "sourcePdfSha256": "3652867f0b9401d364081c86a5e903a3efa69dc74f31b5a773a6696e7ee8e8cd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.11977v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/e879013fd896.png",
+      "paper": "https://arxiv.org/abs/2611.11977v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/151615",
+      "pdf": "https://arxiv.org/pdf/2611.11977v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 车辆路径问题的多起点解码与节点采样",
+      "content": {
+        "zh-CN": {
+          "heading": "车辆路径问题的多起点解码与节点采样",
+          "analysis": "米色侧栏展示训练分布和四种未见分布，顶层蓝灰编码器横贯主体，下面绿色多起点轨迹与紫色单步采样相邻，便于从整条路径追到单个节点。",
+          "draw": "左侧给出带仓库的路线小图及点云分布，上方用叠层卡片展开注意力、前馈网络和两次残差归一化。下方并列多起点共享解码和单步选点，标出掩码、概率柱及返回路径。",
+          "revise": "将右下方的当前节点、已访问节点和抽样标记加大，分离残差虚线与层边框。保持四类未见分布、各起点、共享基线公式、剩余容量及示例采样编号。"
+        }
+      }
+    },
+    {
+      "id": "d24dfdf283f8",
+      "title": "Efficient Serving for Dynamic Agent Workflows with Prediction-based KV-Cache Management",
+      "authors": "Haoyu Zheng, Fangcheng Fu, Jia Wu, Binhang Yuan, Yongqiang Zhang, Hao Wang, Yuanyuan Zhu, Xiao Yan, Jiawei Jiang",
+      "rank": "Paper",
+      "sha256": "6789bdeb6f03072c64c9c8eefbceb30740f1a3e62929fc13fcbd5deb6c59b2bb",
+      "sourcePdfSha256": "eb2cc2a7750f972a228519376ad27214cc4d674686c2e7209207c8d47b0da301",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.06472v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/d24dfdf283f8.png",
+      "paper": "https://arxiv.org/abs/2605.06472v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/151165",
+      "pdf": "https://arxiv.org/pdf/2605.06472v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 预测分数驱动的双层缓存管理",
+      "content": {
+        "zh-CN": {
+          "heading": "预测分数驱动的双层缓存管理",
+          "analysis": "四列浅色底板把输入、预测、策略和存储分开，评分节点向上接红色驱逐、向下接绿色预取，右侧双圆柱对应两层存储。",
+          "draw": "把工作流、调用图和嵌入汇入同一预测器，用网格表达多步预测结果，将共享分数放在策略区中央，分两路连接右侧的分层存储。",
+          "revise": "让红色驱逐支路与绿色预取支路在两列间留出间隔，区分层间迁移和底部丢弃箭头，保留各策略的触发条件与方向。"
+        }
+      }
+    }
+  ]
+}

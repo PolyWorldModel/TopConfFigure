@@ -1,7 +1,7 @@
 {
   "purpose": "inference",
   "page": 5,
-  "pages": 19,
+  "pages": 27,
   "next": "data/agent/inference/06.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",

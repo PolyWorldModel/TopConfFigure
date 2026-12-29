@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 42,
+  "pages": 56,
+  "next": "data/agent/pipeline/43.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "fb1eddc27d10",
+      "title": "PhysioWave: A Multi-Scale Wavelet-Transformer for Physiological Signal Representation",
+      "authors": "Yanlong Chen, Mattia Orlandi, Pierangelo Maria Rapa, Simone Benatti, Luca Benini, Yawei Li",
+      "rank": "Paper",
+      "sha256": "2d8daca2f39b935ad458ce8c3fcf5c140deebcc4a2c1f0e45bdeca90573eac3c",
+      "sourcePdfSha256": "e87b990f4c1ab1ed635512b2670f60cc3fb91b68ffc399a51f5eb45ee2a7a328",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.10351v4",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/fb1eddc27d10.png",
+      "paper": "https://arxiv.org/abs/2506.10351v4",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/f7a7bb369e48f10e85fce85b67d8c516-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2506.10351v4#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 多尺度小波分解与掩码重构双层流程",
+      "content": {
+        "zh-CN": {
+          "heading": "多尺度小波分解与掩码重构双层流程",
+          "analysis": "上层用重复三行的蓝粉滤波器和门控模块展现尺度递进，下层让蓝红特征格依次进入掩码与重构。橙色弧线跨过主干，把损失所比较的两端连接起来。",
+          "draw": "以水平虚线划分两阶段，顶层从滑窗信号与候选小波引入三级滤波，右端纵排拼接分量。底层将分块矩阵分出频率评分支路，再接回掩码、编码器和输出矩阵。",
+          "revise": "加粗顶层由近似分量折回下一级的细线，放大右下采样与频带图例。保持各级高低通色码、采样倍率、重要性评分到掩码的方向和重构损失两端不变。"
+        }
+      }
+    },
+    {
+      "id": "afe806ab54fe",
+      "title": "Improving Multi-Step Reasoning Abilities of Large Language Models with Direct Advantage Policy Optimization",
+      "authors": "Jiacai Liu, Chaojie Wang, Chris Yuhao Liu, Liang Zeng, Rui Yan, Yiwen Sun, Yang Liu, Yahui Zhou",
+      "rank": "Paper",
+      "sha256": "b6400c617041b84a8c0609e98b52589d2a4b5b79cc8221da1686dcf28471d37d",
+      "sourcePdfSha256": "ed6c0d343f6a60a612ef8da1059488375c0b0189ec4e6cd827c2679c029bc98d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.18279v1",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/afe806ab54fe.png",
+      "paper": "https://arxiv.org/abs/2412.18279v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6789f033ebde742552e5db84fb5d414a-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2412.18279v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 四象限展示价值估计与优势策略优化",
+      "content": {
+        "zh-CN": {
+          "heading": "四象限展示价值估计与优势策略优化",
+          "analysis": "虚线十字把左侧评价器训练和右侧策略优化各分成上下两步。蓝色圆柱重复出现以标记数据交接，黄色答案与优势框对应两阶段的计算依据，末端红色公式突出优化目标。",
+          "draw": "按先左列后右列的顺序布置生成、补全、计算优势和直接优化。左下并排展示三次补全的判定和蒙特卡洛比例，右上从同一状态分出候选动作并汇入预训练评价器，右下单独排策略目标。",
+          "revise": "把两列上半区的回转箭头与步骤标题错开，在左下答案标记和参考值之间增加留白。保持三次补全的对错顺序、比例、两类数据集符号及目标函数中策略概率比的分子分母。"
+        }
+      }
+    },
+    {
+      "id": "e2c89f9c3f34",
+      "title": "ADAPT: Hybrid Prompt Optimization for LLM Feature Visualization",
+      "authors": "João N. Cardoso, Arlindo L. Oliveira, Bruno Martins",
+      "rank": "Paper",
+      "sha256": "332c1b6186aabe4e4a24f2a67a4ca1f3ba95cb2529abe7c68a14387f91828985",
+      "sourcePdfSha256": "f965630fb60a667199972fe5494d188c66fbdd9bcfb31db7a9a7463702d1bd12",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.17867v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/e2c89f9c3f34.png",
+      "paper": "https://arxiv.org/abs/2602.17867v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/150038",
+      "pdf": "https://arxiv.org/pdf/2602.17867v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "算法流程 束搜索初始化与主循环的分组色条",
+      "content": {
+        "zh-CN": {
+          "heading": "束搜索初始化与主循环的分组色条",
+          "analysis": "上层浅黄框展示分组色条展开再筛选，下层浅蓝框区分保留和自由位置。红绿蓝贯穿两轮，白色竖条标出评估环节，读者可直接追踪候选来源。",
+          "draw": "上下排布初始化和主循环，用三色短条表示不同候选组，虚线连接扩展前后的组边界。将评估步骤画成纵向窄门，下层另用红黑虚框区分两类位置。",
+          "revise": "给上下框之间的选择与补齐说明靠近转接线排版，放大下层候选编号。保留组内条数、保留位置与自由位置的分界、半透明补位及循环箭头。"
+        }
+      }
+    },
+    {
+      "id": "b25d00b3c865",
+      "title": "QT-Net: Rethinking Evaluation of AI Models in Atomic Chemical Space",
+      "authors": "Pablo Martínez Crespo, Stefano Ribes, Richard Beckmann, Marisa Gliege, Santiago Miret, Robert S. Jordan, Vijay Kris Narasimhan, Martin Rahm, Rocío Mercado",
+      "rank": "Paper",
+      "sha256": "ea442b4901f7874b75e609215183f42ebdf4c14b0972a2a2af6fe03eed1d3304",
+      "sourcePdfSha256": "3a25bb222cebbcd3260ffdbb1772c7f79dcc2d12e4500a8f58f5a3f403c33848",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.10458v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/b25d00b3c865.png",
+      "paper": "https://arxiv.org/abs/2605.10458v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/148714",
+      "pdf": "https://arxiv.org/pdf/2605.10458v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 原子环境划分与留出样本计分",
+      "content": {
+        "zh-CN": {
+          "heading": "原子环境划分与留出样本计分",
+          "analysis": "淡紫、青绿和浅绿三块横排划分数据、比较模型与评估结果。下排在分子图上用亮绿圈标出留出环境的原子，再由向上箭头联系到相应的评估图。",
+          "draw": "上方按三阶段排布聚类散点、交叉验证示意和两种评估结果。下方接出留出环境的样本，用空心圆精确圈出参与评分的原子，将两种求和表达式分别对准上方结果。",
+          "revise": "加大散点图和右端偶极箭头的显示面积，调整绿色圈线与化学键的遮挡。保留全部圈选原子、交叉验证次数及仅留出环境和全体原子两种求和范围。"
+        }
+      }
+    },
+    {
+      "id": "e50cfb4ed3b6",
+      "title": "FiRe: Fine-grained Multimodal Reasoning for Enhanced Image Generation",
+      "authors": "Yongjin Kim, Yoonjin Oh, Yerin Kim, Hyomin Kim, Jeeyoung Yun, Yujung Heo, Minjun Kim, Sungwoong Kim",
+      "rank": "Paper",
+      "sha256": "6e2417147ef68a040f1d105a7d25d24860af0b2a530ae60608ce96ae05522769",
+      "sourcePdfSha256": "a8f82a73f7e1b4a97334a4003a96685d467f126bd9eff194c1828c4252d26201",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.13491v5",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/e50cfb4ed3b6.png",
+      "paper": "https://arxiv.org/abs/2604.13491v5",
+      "conference": "https://neurips.cc/virtual/2026/poster/152686",
+      "pdf": "https://arxiv.org/pdf/2604.13491v5#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 从对象计数核查到图像迭代纠正",
+      "content": {
+        "zh-CN": {
+          "heading": "从对象计数核查到图像迭代纠正",
+          "analysis": "深蓝轮廓把六步排成一列横向流程，首尾生成图呈现数量变化。中段问答用红绿底色标记不符与符合项，红字反馈和底部虚线让错误如何进入下一轮清晰可见。",
+          "draw": "把同一提示下的初始与修正样例放在两端，中间依次列摘要、对象属性、逐条核验和反馈。将每个属性与对应问答水平对齐，在下方放通用提示条，另画回到摘要环节的虚线。",
+          "revise": "收紧反馈栏的大块留白以加宽问答区，用文字标记补充红绿底色。保留风筝和消防栓前后的准确数量、每项判断、底部提示的三个入口与纠正回路的终点。"
+        }
+      }
+    },
+    {
+      "id": "eb4d63c461c0",
+      "title": "Structured Masked Diffusion for Shared-Codebook Unsourced Random Access Decoding",
+      "authors": "Taekyun Lee, Jiyoung Yun, Jeffrey G. Andrews, Hyeji Kim",
+      "rank": "Paper",
+      "sha256": "768b1d6e3fcf8b86d9594bfcfce97556ba6e435b227e85f0b28d311ae09bedd9",
+      "sourcePdfSha256": "944ba4441549425e58b101beaedb003f3408d500a65137094c1bbaa29f5f3896",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.26580v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/eb4d63c461c0.png",
+      "paper": "https://arxiv.org/abs/2605.26580v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/153855",
+      "pdf": "https://arxiv.org/pdf/2605.26580v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 共享码本与无线接收的符号追踪图",
+      "content": {
+        "zh-CN": {
+          "heading": "共享码本与无线接收的符号追踪图",
+          "analysis": "蓝黄绿红小格把码本行与发送序列连起来，左侧灰蓝人物区分活跃状态。黑色粗箭头横贯信道和证据矩阵，右边另用橙绿底框对比解码方案。",
+          "draw": "把码本置于发送端上方，以同色方格表示同一符号。让活跃用户的序列汇入叠加节点，依次连接信道、软检测器、证据矩阵和解码器，在末端并列画出恢复序列与无序消息集合。",
+          "revise": "放大码本行号及证据矩阵的行列标记，给右侧方案比较图标留足间距。保留活跃用户数、码本尺寸、选中的两行及输出集合之间的对应。"
+        }
+      }
+    },
+    {
+      "id": "4fe02160aed1",
+      "title": "LogicTree-RAG: Logic Tree-guided Retrieval-Augmented Generation for Long-form Patent Drafting",
+      "authors": "Jiaqi Zhu, Naili Xing, Hexiang Pan, Haotian Gao, Jianwei Yin, Xiaokui Xiao, Beng Chin Ooi",
+      "rank": "Paper",
+      "sha256": "4d17283b047c5b9865ae42694d88709ff580a74ce34be0453337e31c5a93bc42",
+      "sourcePdfSha256": "c072e023b3ead3135cfd6079bfdbdaf0538a6c7dde9b1549622805b332d49321",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.30943v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/4fe02160aed1.png",
+      "paper": "https://arxiv.org/abs/2609.30943v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/153327",
+      "pdf": "https://arxiv.org/pdf/2609.30943v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 逻辑树生长循环与遍历成文",
+      "content": {
+        "zh-CN": {
+          "heading": "逻辑树生长循环与遍历成文",
+          "analysis": "左上以紫色分块和蓝底树模板说明初始化，右上用蓝紫黄三色环对应检索、重排、递归生成。下排再次展开同色树枝，令读者从节点追溯到成文段落。",
+          "draw": "先并置语义分块与章节树模板，再在右方安排三段循环。用小表格显示证据重排前后次序，从入选证据引向提示与子节点生成，底部以带遍历箭头的完整树接排版后文本。",
+          "revise": "将重排表中分数列加宽，移开靠近表格的历史记录回线。保留三步循环的返回位置、章节颜色映射，以及下方虚线树枝与实线遍历箭头的区别。"
+        }
+      }
+    },
+    {
+      "id": "6fb889626d5d",
+      "title": "PROLA: Principal-Orthogonal Low-rank Adaptation for Predictive Spatiotemporal Weather Downscaling",
+      "authors": "Minseo Yoon, Minseong Bae, Sojin Lee, Hyunwoo J. Kim",
+      "rank": "Paper",
+      "sha256": "28b833b9afacd77f78ca056e19c9f2415f79e9dae243770da9d818227e03be89",
+      "sourcePdfSha256": "6996ac581581ff2e4e3eb065bd839ee00b75231f0ad938972b33b457f3b63653",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.11318v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/6fb889626d5d.png",
+      "paper": "https://arxiv.org/abs/2611.11318v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/155892",
+      "pdf": "https://arxiv.org/pdf/2611.11318v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 折返式时空校正流程",
+      "content": {
+        "zh-CN": {
+          "heading": "折返式时空校正流程",
+          "analysis": "灰色圆角背景承托两行相反方向的通路，蓝色方框分别表示空间上采样与时间插值，绿色方框标出两次校正。上下相接的网格热图让分辨率变化和预测序列一目了然。",
+          "draw": "上排由左到右从两帧低分辨率网格开始，穿过上采样和主干，在右端以加号汇入空间校正。下排折返向左连接时间插值与时间校正，将预测和真值堆栈并列于左端，下面安放粉色损失框。",
+          "revise": "加宽右端折返线和中间时间索引的间隔，将损失框对准预测与真值之间的双向箭头。保留两个加法节点的旁路来源、时间步上下标与空间阶段先于时间阶段的顺序。"
+        }
+      }
+    }
+  ]
+}

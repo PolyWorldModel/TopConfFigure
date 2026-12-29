@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 46,
+  "pages": 56,
+  "next": "data/agent/pipeline/47.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "ce52a2cbf1c5",
+      "title": "CRANE: Constrained Reasoning Injection for Code Agents via Nullspace Editing",
+      "authors": "Mingzhi Zhu, Michele Merler, Raju Pavuluri, Stacy Patterson",
+      "rank": "Paper",
+      "sha256": "ea569b4ea23694f8e3a7ee7f65dd38fc935348f5d33880857a193d4baf61bde8",
+      "sourcePdfSha256": "0ee0ccaa64c05c9517af542429a0155961a4d00fe999e3c475b4339207277590",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.14084v3",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/ce52a2cbf1c5.png",
+      "paper": "https://arxiv.org/abs/2605.14084v3",
+      "conference": "https://neurips.cc/virtual/2026/poster/155462",
+      "pdf": "https://arxiv.org/pdf/2605.14084v3#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 矩阵稀疏化到投影保护的分栏流程",
+      "content": {
+        "zh-CN": {
+          "heading": "矩阵稀疏化到投影保护的分栏流程",
+          "analysis": "蓝框三阶段依次用双色矩阵、柱图和紫色曲线解释筛选、门控与投影，绿色末栏汇总结果。起始栏三种校准集的颜色在后续公式上复现，方便追溯各自作用。",
+          "draw": "将输入模型与校准集放在窄首栏，依次画阈值处理前后矩阵、双目标门控图和分解到投影的三个小步骤。末栏以绿色框单列合并模型与工具使用环路。",
+          "revise": "把柱图下的门控公式放大，减少栏间灰箭头对色标的遮盖。维持矩阵正负配色、保留比例和缩放倍数、两项目标的取小运算以及曲线拐点与投影公式。"
+        }
+      }
+    },
+    {
+      "id": "dc0c6932c352",
+      "title": "Beyond RAG for Agent Memory: Retrieval by Decoupling and Aggregation",
+      "authors": "Zhanghao Hu, Qinglin Zhu, Runcong Zhao, Di Liang, Hanqi Yan, Yulan He, Lin Gui",
+      "rank": "Paper",
+      "sha256": "3df087b529669252b69cd197c7df9657054ea31a9ba9376e97bdb289e2c18fd6",
+      "sourcePdfSha256": "dab7e73744bbf87bb27ba8b53258270775767057c759d623086e5ffbd6d44180",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.02007v4",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/dc0c6932c352.png",
+      "paper": "https://arxiv.org/abs/2602.02007v4",
+      "conference": "https://neurips.cc/virtual/2026/poster/150607",
+      "pdf": "https://arxiv.org/pdf/2602.02007v4#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 分层记忆的构建维护与检索路径",
+      "content": {
+        "zh-CN": {
+          "heading": "分层记忆的构建维护与检索路径",
+          "analysis": "浅黄片段、粉色组件和青色分组贯穿三栏。左侧自下而上构建层次，中间逐行展示挂接、拆分和合并，右侧反向检索时用虚实边框突出实际展开的路径。",
+          "draw": "以三栏依次画消息到分组的层次树、三种局部结构变更和从查询向下展开的检索树。沿用同一组节点色，突出命中分支，将选中的不同层级内容装入窄列后送到阅读模型。",
+          "revise": "将维护栏中新增连线的红色说明与节点错开，增加右栏虚线节点的可见度。不要改动分片到组件的多重连接、先选主干再扩展的顺序或送入阅读模型的层级组成。"
+        }
+      }
+    },
+    {
+      "id": "c71c8ebb6d1d",
+      "title": "Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts",
+      "authors": "Woojin Kim, Jaeyoung Do",
+      "rank": "Paper",
+      "sha256": "324bdb414e0e8bb6c2e4fb7b5522199f44aea88e3da7b4588533ee0bfb43693a",
+      "sourcePdfSha256": "eb9b22794c5dd57b769757034e8789bc8ab65cce429a04ff09f3ce9c285871b9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2612.26341v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/c71c8ebb6d1d.png",
+      "paper": "https://arxiv.org/abs/2612.26341v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/154170",
+      "pdf": "https://arxiv.org/pdf/2612.26341v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 四栏价值画像与三类信号对照",
+      "content": {
+        "zh-CN": {
+          "heading": "四栏价值画像与三类信号对照",
+          "analysis": "四条深蓝标题带从左向右编号，中间最宽一栏按表达状态、强度和关系分行。色阶、曲线、节点图分别接续到右侧分布与关系网，读者可追踪从语句到群体画像的整理方式。",
+          "draw": "依次分栏画出语料清洗、句子赋值、结构化提取和画像汇总。为第三栏预留约双倍宽度，用横向小表、渐变值轴和有向节点对展示三类信号，最后在过滤示例下并排绘制两幅分布图和一张关系网。",
+          "revise": "扩大关系类别文字与彩色底条的反差，把右上筛选门槛紧贴保留与舍弃示例。保持初始赋值分数与质量评分的不同量表、关系极性箭头及三类汇总结果。"
+        }
+      }
+    },
+    {
+      "id": "c8f7d9f512a1",
+      "title": "MAST: Label-Efficient, Robust, and Generalizable Sound Detection for Biodiversity Monitoring via Masked Audio Pretraining and Self-Training",
+      "authors": "Tianyi Xu, Daniel Pimentel-Alarcón, Zuzana Buřivalová, Claudia Solís-Lemus",
+      "rank": "Paper",
+      "sha256": "2974aa0a4a7750913e2a3c4cd90262c96d2e71459ae305bb6e20997825aaa432",
+      "sourcePdfSha256": "3445613e4ebf6fe3c83a451dbd7e90766d95340102d7c9591c73f29f87ff6c5e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.15221v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/c8f7d9f512a1.png",
+      "paper": "https://arxiv.org/abs/2609.15221v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/148863",
+      "pdf": "https://arxiv.org/pdf/2609.15221v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 声谱重建与分阶段自训练循环",
+      "content": {
+        "zh-CN": {
+          "heading": "声谱重建与分阶段自训练循环",
+          "analysis": "左侧上下两块用绿色编码器和蓝色特征串起预训练与检测，火焰和雪花区分参数状态。右栏以灰色、橙色数据池和回折虚线标明伪标签与专家标注的迭代次序。",
+          "draw": "将掩蔽频谱、编码器、潜变量和重建图横排在左上，左下安排检测训练及特征金字塔。右栏沿纵向画模型与数据池交替的自训练流程，用虚线回到起始模型。",
+          "revise": "加深右栏两段浅橙训练说明并增加边距，使回程虚线避开阶段文字。保留编码器训练状态切换、频谱掩蔽位置、两种损失的指向及伪标签先于专家标注的流程。"
+        }
+      }
+    },
+    {
+      "id": "c3500bf1245c",
+      "title": "MDPBench: A Benchmark for Multilingual Document Parsing in Real-World Scenarios",
+      "authors": "Zhang Li, Zhibo Lin, Qiang Liu, Ziyang Zhang, Shuo Zhang, Zidun Guo, Jiajun Song, Jiarui Zhang, Xiang Bai, Yuliang Liu",
+      "rank": "Paper",
+      "sha256": "f610f64a4b0e21b758692545addce780b12e65f4ed589e3479135282dac0c731",
+      "sourcePdfSha256": "b40560631653a53545f13a15d05dec30a34f116cf262f57d32153e43437b3dff",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.28130v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/c3500bf1245c.png",
+      "paper": "https://arxiv.org/abs/2603.28130v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/139726",
+      "pdf": "https://arxiv.org/pdf/2603.28130v2#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 专家预标注与人工质检双层流程",
+      "content": {
+        "zh-CN": {
+          "heading": "专家预标注与人工质检双层流程",
+          "analysis": "蓝色上带依次呈现版面定位、裁块、专家识别和投票，绿色下带将人工准备、双人回查与文件导出分开。上下重复出现的文件图标把机器输出接到人工入口。",
+          "draw": "在上半幅用四块浅蓝底承载专家标注步骤，三路候选在菱形判断前汇合，分画高共识与再识别路径。下面以浅绿背景放校对准备和双向质检环，最右并列两种发布范围。",
+          "revise": "把共识判断的阈值和两条分支说明放大，增大下层回查箭头与文字之间的间距。保留文本及表格的独立评分式、判定不等号、返工方向和公开与私有文件的区别。"
+        }
+      }
+    },
+    {
+      "id": "bba0f84bb165",
+      "title": "MemArena: An Ego-Centric Benchmark for On-Device Agentic Personal Memory Assistants at Scale",
+      "authors": "Jiadong Zhang, Xiaosong Ma",
+      "rank": "Paper",
+      "sha256": "88c8fe44bfa3c3e05136c3da6c22f74f0f6a8376646665b5d432bd317ed49a02",
+      "sourcePdfSha256": "3130bbb0c11fbbe5bd370e79995e1b8fd447d25bdd877814fa889a019d0542eb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2608.02613v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/bba0f84bb165.png",
+      "paper": "https://arxiv.org/abs/2608.02613v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/139685",
+      "pdf": "https://arxiv.org/pdf/2608.02613v2#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 社交关系到个人时间线的五步投影",
+      "content": {
+        "zh-CN": {
+          "heading": "社交关系到个人时间线的五步投影",
+          "analysis": "左端灰色窄栏归纳已有方案的局限，右侧五步从关系图延伸到问题生成。蓝橙紫三色沿人物、日期轨道与个人视图贯穿全图，使共享事件与权限差别可以对应起来。",
+          "draw": "先用灰色小框列出对照方案，再画三人社交网络、模拟要素列和共用日期轴。让每人保有独立颜色，以竖向虚线跨接相关事件，经漏斗生成带锁标识的个人视图，末端连接不同问题类型。",
+          "revise": "拉开时间轴上相邻的地点和对话图标，把底部关系强度图例与人物对话色键分组。保持日期位置、三人颜色、跨轨连线、可见权限和右栏六类问题的原始对应。"
+        }
+      }
+    },
+    {
+      "id": "b74f0c940d3d",
+      "title": "CAPER: Clause-Aligned Process Supervision for Text-to-SQL",
+      "authors": "Lujie Ban, Jiasheng Shi, Jinyang Li, Xiaolin Han, Tsz Nam Chan, Chenhao Ma",
+      "rank": "Paper",
+      "sha256": "6d87e70afcc3e9b7ba233be385be9cf99db6b1ed976f5fa409159984a36129ed",
+      "sourcePdfSha256": "b9170899ae8da71bcad2c2995d01316def7d663a532a4e2e2aa16190de714c7c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.03327v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/b74f0c940d3d.png",
+      "paper": "https://arxiv.org/abs/2606.03327v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/149623",
+      "pdf": "https://arxiv.org/pdf/2606.03327v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 查询轨迹的语法树扰动与子句奖励",
+      "content": {
+        "zh-CN": {
+          "heading": "查询轨迹的语法树扰动与子句奖励",
+          "analysis": "顶部粗蓝箭头串起训练全程，左下对齐正确与错误语法树的不同处理，右上红色节点及橙色路径标出奖励归因，右下把子句奖励送回策略更新环。",
+          "draw": "先用横条总览问题输入至策略更新，再把收集与分类置于左侧小格，分两行绘制故障注入和反事实干预。在右侧依次放路径标色、节点集合、子句奖励表和策略回路。",
+          "revise": "扩大语法树圆节点以容纳拆行的词名，拉开右上路径旁的数值和底色边界。保留成功与失败轨迹的分支、示例中的节点分值以及回路中的两路奖励。"
+        }
+      }
+    },
+    {
+      "id": "a6858f33498c",
+      "title": "Geometric Gain Graph: Zero-Token Graph Construction for Multi-Hop RAG",
+      "authors": "Zeliang Li, Xiaofen Xing, Kailing Guo, Wenyu Tao, Xiangmin Xu",
+      "rank": "Paper",
+      "sha256": "8df16893042f19a3e0b277e721fd1620c6e754c2ed2b4e992e5613f422018192",
+      "sourcePdfSha256": "a597ddef6da14f9931b5b38895cc1e1e9139e26378d7031ec5989f0724a3dd4b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.19622v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/a6858f33498c.png",
+      "paper": "https://arxiv.org/abs/2609.19622v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/151572",
+      "pdf": "https://arxiv.org/pdf/2609.19622v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 离线几何增益建图与在线扩散检索",
+      "content": {
+        "zh-CN": {
+          "heading": "离线几何增益建图与在线扩散检索",
+          "analysis": "顶端黑色虚框用粗浅蓝箭头概括建图和问答，底部蓝色虚框按同样宽度展开。深浅矩阵与衰减曲线并排，让边权来源和右侧筛选后扩散的衔接更清楚。",
+          "draw": "把离线区设为在线区两倍多的宽度，上层简画文档到图索引再到应答的主链。下层从相似矩阵分出几何计算和密度惩罚两条线，合成边权后跨栏接入扩散公式。",
+          "revise": "放大三张矩阵的数字并增强深色背景上红字的明度，在线区两条小柱图共用对齐的起点。保持惩罚广播方向、筛选前后的节点对应和扩散乘法次序。"
+        }
+      }
+    }
+  ]
+}

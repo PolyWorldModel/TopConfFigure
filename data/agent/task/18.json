@@ -1,0 +1,264 @@
+{
+  "purpose": "task",
+  "page": 18,
+  "pages": 19,
+  "next": "data/agent/task/19.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "9211db9b8803",
+      "title": "Zero-shot causal learning",
+      "authors": "Hamed Nilforoshan, Michael Moor, Yusuf Roohani, Yining Chen, Anja Šurina, Michihiro Yasunaga, Sara Oblak, Jure Leskovec",
+      "rank": "Paper",
+      "sha256": "7d4df5223e6cfbf643cdd2974dc93050cbc107e254b138f1bd41a931c22c999c",
+      "sourcePdfSha256": "dbcede124319c30e1fb66400c9fbd40612a78de4e39ed589d8e38efb8148a32b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2301.12292v4",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/9211db9b8803.png",
+      "paper": "https://arxiv.org/abs/2301.12292v4",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/15ddb1773510075ef44981cdb204330b-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2301.12292v4#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "任务示意 潜在结果与新干预预测的三段示意",
+      "content": {
+        "zh-CN": {
+          "heading": "潜在结果与新干预预测的三段示意",
+          "analysis": "左侧灰底区以深浅区分可观测和未观测结果，中间五列训练样本按特征、干预和结果对齐。右侧绿色闪电和区间条使新干预与训练样例分开。",
+          "draw": "在左边为同一个体并列各种潜在结果，用明暗区分观测状态。中段竖排每个训练样本并汇入网络，右端单列新个体与新干预，在底部写出效应估计式。",
+          "revise": "加深左侧浅灰未观测标签并保留与已观测项的明度层级，扩大各列特征条。保持五个训练样本的干预组合、测试颜色和潜在结果差分的顺序。"
+        }
+      }
+    },
+    {
+      "id": "ed98522fa138",
+      "title": "BiVLC: Extending Vision-Language Compositionality Evaluation with Text-to-Image Retrieval",
+      "authors": "Imanol Miranda, Ander Salaberria, Eneko Agirre, Gorka Azkune",
+      "rank": "Paper",
+      "sha256": "8b76132821bc22f11940b9feda31c334c7641034483444a94b3fd155c55bdb53",
+      "sourcePdfSha256": "efb1fee6f078d70989dc470572fa6b58f3d8b845e3d6b5d50d582c494be29027",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.09952v2",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/ed98522fa138.png",
+      "paper": "https://arxiv.org/abs/2406.09952v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/b8b93c48f5bfa385d071342089d70422-Abstract-Datasets_and_Benchmarks_Track.html",
+      "pdf": "https://arxiv.org/pdf/2406.09952v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "任务示意 一组图文样本展开四种双向检索",
+      "content": {
+        "zh-CN": {
+          "heading": "一组图文样本展开四种双向检索",
+          "analysis": "左侧蓝框把橙色图像块与蓝色文本块组成正负样本，右侧四组一分二箭头展示检索方向。红色阶梯边界把新增样本和新增任务联系起来。",
+          "draw": "先在左栏放置正负图像和两条对应描述，单独框出新增图像。右栏按两行两列排检索示例，一列由图找文，一列由文找图，每个查询分出两个候选。",
+          "revise": "将阶梯形红线与相邻候选框稍微分开，给新增提示留出固定位置。保留正负号、四次检索的起点与候选顺序，以及红色边界所覆盖的三组新增示例。"
+        }
+      }
+    },
+    {
+      "id": "cf1d66a4d2b3",
+      "title": "Discrete Flow Matching",
+      "authors": "Itai Gat, Tal Remez, Neta Shaul, Felix Kreuk, Ricky T. Q. Chen, Gabriel Synnaeve, Yossi Adi, Yaron Lipman",
+      "rank": "Paper",
+      "sha256": "483475f4816881bba04a4d7fc1ded919b141898e761279b85256c749b8874fe6",
+      "sourcePdfSha256": "5ff582a1ccb3e6584b23450a8f4ff05b3829d4fa29a9d240e5d31d15b0e140bd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.15595v2",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/cf1d66a4d2b3.png",
+      "paper": "https://arxiv.org/abs/2407.15595v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/f0d629a734b56a642701bba7bc8bb3ed-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2407.15595v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "任务示意 续写与多处代码填空的行级对照",
+      "content": {
+        "zh-CN": {
+          "heading": "续写与多处代码填空的行级对照",
+          "analysis": "三栏等宽字符保留了程序缩进，灰底表示已知条件，淡黄底标出新生成的行。左栏连续色块和后两栏间隔色带让两种生成任务的区别直接可见。",
+          "draw": "把一个顺序续写例与两个分散填空例顶端对齐。按行绘制覆盖整栏宽度的灰黄色带区分输入和生成区域，再用统一语法配色排入带缩进的等宽代码。",
+          "revise": "在三栏上方补充简洁的条件与生成底色图例，稍加深黄色以适应白底打印。保留每段代码的空行和缩进，不合并中间及右栏相隔的生成区域。"
+        }
+      }
+    },
+    {
+      "id": "f30ff6235d3e",
+      "title": "Distributional Successor Features Enable Zero-Shot Policy Optimization",
+      "authors": "Chuning Zhu, Xinqi Wang, Tyler Han, Simon S. Du, Abhishek Gupta",
+      "rank": "Paper",
+      "sha256": "dd2fd8c9932f5506dbb2ec8c2ed1e21ea32462bccf4209129e6d8c5b1736431e",
+      "sourcePdfSha256": "0b33b19ad8593d03c84f7324b1860c7ed55644cde26851f2521d56ec9c2201ff",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.06328v4",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/f30ff6235d3e.png",
+      "paper": "https://arxiv.org/abs/2403.06328v4",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e15ef893e137cd40e6c7313a04307437-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2403.06328v4#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "任务示意 同一迷宫中的离线学习与目标迁移",
+      "content": {
+        "zh-CN": {
+          "heading": "同一迷宫中的离线学习与目标迁移",
+          "analysis": "蓝色竖虚线将离线阶段和下游任务分开。黄色模型块上下连接结果分布与动作示意，右侧复用相同深蓝迷宫，星标和亮黄折线突出了目标与路径的变化。",
+          "draw": "左边画含多条轨迹的无标签环境，将它送入上下排列两个条件分布的模块。用气泡分别表现可能结果和行动选择，再向右引出两张同地图、不同终点的任务图。",
+          "revise": "把上方结果示意中的小色块放大，并增强左侧历史轨迹与棋盘纹底色的反差。两式的条件变量、右侧各任务的起点、星形目标和转弯次序均须保持。"
+        }
+      }
+    },
+    {
+      "id": "97a9a617bd10",
+      "title": "MTBBench: A Multimodal Sequential Clinical Decision-Making Benchmark in Oncology",
+      "authors": "Kiril Vasilev, Alexandre Misrahi, Eeshaan Jain, Phil F Cheng, Petros Liakopoulos, Olivier Michielin, Michael Moor, Charlotte Bunne",
+      "rank": "Paper",
+      "sha256": "065c17796cfd6465d5eb4c66cbafcb8542f1d5fecb60c1b4be0bcbc194ab9db5",
+      "sourcePdfSha256": "be981dd4e76144f1d64d6c35c8700afe450edbe60af0eaae4e6af93daa140813",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.20490v1",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/97a9a617bd10.png",
+      "paper": "https://arxiv.org/abs/2511.20490v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/103ea9d6b26ed1eceb881f5d588879e5-Abstract-Datasets_and_Benchmarks_Track.html",
+      "pdf": "https://arxiv.org/pdf/2511.20490v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "任务示意 多模态病史时间线与肿瘤会诊评测",
+      "content": {
+        "zh-CN": {
+          "heading": "多模态病史时间线与肿瘤会诊评测",
+          "analysis": "左上将检查图标与分行病史时间线组合，右侧资源清单和下方蓝框共同指向深蓝模型圆点。会诊团队单独置顶，让患者资料、评测问题和决策角色各有位置。",
+          "draw": "用一列抽象检查图标说明数据类型，下方对齐时间轴绘制事件点、持续区间与观测曲线。右边让资源、模型和问题栏汇入中心节点，再朝上连接会诊团队。",
+          "revise": "增加时间线左侧各事件名称的行距，给底部选择题选项加深背景。保持原始事件先后、连续与离散记录的区别、模型输入方向和会诊团队的位置关系。"
+        }
+      }
+    },
+    {
+      "id": "511c0cfd08e2",
+      "title": "Pre-trained Large Language Models Learn Hidden Markov Models In-context",
+      "authors": "Yijia Dai, Zhaolin Gao, Yahya Sattar, Sarah Dean, Jennifer J. Sun",
+      "rank": "Paper",
+      "sha256": "40feeecce5864acbf118112331f759adf29649cb256fcba2ec5263ef2c9a85a4",
+      "sourcePdfSha256": "edfa5fc5f82f0f3e31fdae40c6902652a32bf7edadae951baea6e37aae566d90",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.07298v3",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/511c0cfd08e2.png",
+      "paper": "https://arxiv.org/abs/2506.07298v3",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/29a0ea49a103a233b17c0705cdeccb66-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2506.07298v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "任务示意 从隐状态序列到行为选择的三问",
+      "content": {
+        "zh-CN": {
+          "heading": "从隐状态序列到行为选择的三问",
+          "analysis": "左栏用灰色隐状态和浅蓝观测区上下对照，中栏以不同颜色序列展示两个生成模型，右栏将左右选择也写成色块序列，串起三个预测问题。",
+          "draw": "按原理、条件对照、行为实例分三栏排布。把灰色状态节点和观测色块用垂直虚线逐时刻配对，中间上下放两组待续序列，右侧用左右选择及奖励说明接入末组序列。",
+          "revise": "加宽右栏末尾的浅蓝容器，让问号与画布边界留有间隙。保留隐状态的转移和发射方向、两组色块顺序及左右选择对应的奖励条件。"
+        }
+      }
+    },
+    {
+      "id": "e058d8a82856",
+      "title": "Towards Comprehensive Scene Understanding: Integrating First and Third-Person Views for LVLMs",
+      "authors": "Insu Lee, Wooje Park, Jaeyun Jang, Minyoung Noh, Kyuhong Shim, Byonghyo Shim",
+      "rank": "Paper",
+      "sha256": "f64fc3bad0a2a12d4ee805965865500f621a4dac1ea8da2069882c2afa731ed3",
+      "sourcePdfSha256": "02be2eab60b9984017856712e06d578a07431c43624934e28987701a7f09bf20",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.21955v2",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/e058d8a82856.png",
+      "paper": "https://arxiv.org/abs/2505.21955v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/1af83ab66b4f07a3f55788e67dab5782-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2505.21955v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "任务示意 厨房与球场中的双视角问答",
+      "content": {
+        "zh-CN": {
+          "heading": "厨房与球场中的双视角问答",
+          "analysis": "两块等宽虚框各由场景和三轮问答组成，半透明黄区与灰区交叠显示第一和第三人称可见范围。对话左右交替，便于把物体和方位问题对回场景。",
+          "draw": "将两种活动场景画成并列的简洁俯视插图，标出佩戴相机者与外部相机的位置，叠加两种视野色块。每幅右侧用三组对话展示局部观察和联合观察的问题。",
+          "revise": "收小重复的角色图标，把两组视野图例放在相同高度并增强灰色遮罩边界。保留观察者朝向、视野交叠范围、场内对象数量及各轮问答的先后对应。"
+        }
+      }
+    },
+    {
+      "id": "cbefea111fd5",
+      "title": "Solving Every Step Is Not Enough: Milestone Oracles Reveal a Composition Gap in LLM Math Reasoning",
+      "authors": "Zhuohan Wang, Haoran Ma, Tianyu Wu, Yuanlin Duan, Zichun Liao, Jieming Yu",
+      "rank": "Paper",
+      "sha256": "3f005c1a4a7a0e8186e81f8ee2d8d1cdde33d1e3459b45e095993ef5a2e1af50",
+      "sourcePdfSha256": "103b805ff48341e6fc92202efc39ffe482966c12bea78c14d1e4740ab9f32e08",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.32235v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/cbefea111fd5.png",
+      "paper": "https://arxiv.org/abs/2609.32235v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/139575",
+      "pdf": "https://arxiv.org/pdf/2609.32235v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "任务示意 里程碑独测与分级提示双轨评估",
+      "content": {
+        "zh-CN": {
+          "heading": "里程碑独测与分级提示双轨评估",
+          "analysis": "顶部深蓝编号卡展示教师拆出的里程碑，底部绿色横向独测与紫色纵向原题测试并置。绿色通过箭头横向出列，红色失败箭头逐级下移，直观解释四种结果的来源。",
+          "draw": "先由原题和参考解生成一列里程碑卡片，旁列每张卡包含的信息。下方左支逐项独立验证，右支自上而下增加辅助信息，让每级通过连接对应类别，仅最后一级失败进入未解决类别。",
+          "revise": "把右侧三个帮助等级的输入框加宽，避免说明文字挤压符号图例。保留教师冻结状态、独测全部通过的条件、原题各级增加的信息和四个结果出口的映射。"
+        }
+      }
+    }
+  ]
+}

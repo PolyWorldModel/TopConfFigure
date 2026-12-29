@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 42,
+  "pages": 66,
+  "next": "data/agent/architecture/43.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8f1e9145d207",
+      "title": "ABCFair: an Adaptable Benchmark approach for Comparing Fairness Methods",
+      "authors": "MaryBeth Defrance, Maarten Buyl, Tijl De Bie",
+      "rank": "Paper",
+      "sha256": "6fb4e712df2a4a7558bd4b71aed0e9d49765155f972690ad1fef3bbd654513de",
+      "sourcePdfSha256": "95390567164709eb53fc1d0aba985fdf3997dc5696c7b574fe54954f5546ffe8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.16965v2",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/8f1e9145d207.png",
+      "paper": "https://arxiv.org/abs/2409.16965v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/46bae562da84d63269673808e8eff777-Abstract-Datasets_and_Benchmarks_Track.html",
+      "pdf": "https://arxiv.org/pdf/2409.16965v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 公平性基准的三列四项标注",
+      "content": {
+        "zh-CN": {
+          "heading": "公平性基准的三列四项标注",
+          "analysis": "蓝色通栏把数据集、方法及评估器排在同一层，纵向淡蓝虚框对应不同角色。橙色标签横跨上下两排图标，提示敏感数据、干预阶段和评价定义等关注点。",
+          "draw": "在蓝色表头下设置三列，左右画数据与评估对象，中间放方法和模型。上排用虚线指向相关对象，下排横向连接处理过程，橙色注释用斜线指向各干预位置。",
+          "revise": "将左右橙色标签向外平移，为锁形图标与天平留白。保留上排从公平性定义指向方法的方向、敏感数据跨列通路以及干预阶段通向下排的三条分支。"
+        }
+      }
+    },
+    {
+      "id": "ed9b11913de1",
+      "title": "Graph Structure Inference with BAM: Introducing the Bilinear Attention Mechanism",
+      "authors": "Philipp Froehlich, Heinz Koeppl",
+      "rank": "Paper",
+      "sha256": "ddc98efc08c43778fc340d0fc795472aa00420cea807476724fdf6d69aa08072",
+      "sourcePdfSha256": "d849c85ec2510cc10bc8ceace62ad06688d47d2e6e4b6f686311bfcac9e8dc8f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.07735v2",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/ed9b11913de1.png",
+      "paper": "https://arxiv.org/abs/2402.07735v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e8ccaec7aea6f5740a3a3fdba390e466-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2402.07735v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 张量透视图中的两轴注意力交替",
+      "content": {
+        "zh-CN": {
+          "heading": "张量透视图中的两轴注意力交替",
+          "analysis": "浅黄张量上的横向与斜向连线区分两个注意维度，半透明紫色空间包围蓝色矩阵，清楚划出协方差运算之后的几何处理阶段。",
+          "draw": "按统一视角从左向右排布带维度标记的张量，用两组不同方向的细箭头表现注意力轴，在中段罩上浅紫立体框，末端展开类别切片。",
+          "revise": "缩小紫色区域标题并加深张量虚线边，避免双向箭头与内部连线相接，维持协方差转换、几何映射和三类输出的先后次序。"
+        }
+      }
+    },
+    {
+      "id": "bebfbaf13a42",
+      "title": "Towards Universal Mesh Movement Networks",
+      "authors": "Mingrui Zhang, Chunyang Wang, Stephan Kramer, Joseph G. Wallwork, Siyi Li, Jiancheng Liu, Xiang Chen, Matthew D. Piggott",
+      "rank": "Paper",
+      "sha256": "873296adf9992ad285e3daca47467a99d6e404cd6e766fe1f457470f28a355a6",
+      "sourcePdfSha256": "f0570c23b85bdadd783cadfd8d19f01d2d383393d42c4bc67c23882a4f1cfb32",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.00382v4",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/bebfbaf13a42.png",
+      "paper": "https://arxiv.org/abs/2407.00382v4",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/1b0da24d136f46bfaee78e8da907127e-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2407.00382v4#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 顶点编码与边特征汇合的网格网络",
+      "content": {
+        "zh-CN": {
+          "heading": "顶点编码与边特征汇合的网格网络",
+          "analysis": "左侧同一网格拆成顶点和边两支，桃色长框展示上支自注意力，浅蓝框表示下支图注意力解码。回折线把嵌入带到下行，左右网格可直接比较。",
+          "draw": "左边画原始网格和两幅弱化互补元素的分解图。沿上路合并监测量与位置编码，经过编码器后折回下路与边特征拼接，再接多层感知机和重复的图注意力块。",
+          "revise": "把长回折线与两条短残差连接区分开，增大下方拼接符号及其图例。保持原网格连接关系、各拼接点的输入、解码块重复次数标记与末端网格形状。"
+        }
+      }
+    },
+    {
+      "id": "d7b38711233f",
+      "title": "Brain-tuning Improves Generalizability and Efficiency of Brain Alignment in Speech Models",
+      "authors": "Omer Moussa, Mariya Toneva",
+      "rank": "Paper",
+      "sha256": "d9fc4dcbefe73daa6d7bc73e0e6f353086fc6fc12b6fa5d75bf2fe41293f7281",
+      "sourcePdfSha256": "2cd2f2c3c4797322a287d4c3a979c410c15b7b0ab15626ed2bd908b932062caa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.21520v1",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/d7b38711233f.png",
+      "paper": "https://arxiv.org/abs/2510.21520v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b0dfbc465fa47c7c31cbfc0f454df460-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2510.21520v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 语音编码和脑响应对齐的双路训练",
+      "content": {
+        "zh-CN": {
+          "heading": "语音编码和脑响应对齐的双路训练",
+          "analysis": "上排深蓝特征提取器和金色网络层用雪花与火焰区分更新状态，右侧紫色映射层下接预测响应。下排按参与者对齐脑响应，红色损失位于两端之间，明确监督来源。",
+          "draw": "上排从紫色波形开始画特征提取、分层编码、池化和全连接映射，向下折回预测响应。下排并列原始与对齐的参与者序列，用相向箭头把两路响应送入同一损失框。",
+          "revise": "扩大右侧预测响应框，横排其标签以免与竖直回线挤在一起。保留特征提取器冻结、网络层和全连接层可训练的区分，以及对齐前后每名参与者的编号。"
+        }
+      }
+    },
+    {
+      "id": "6c297f524987",
+      "title": "C-LoRA: Contextual Low-Rank Adaptation for Uncertainty Estimation in Large Language Models",
+      "authors": "Amir Hossein Rahmati, Sanket Jantre, Weifeng Zhang, Yucheng Wang, Byung-Jun Yoon, Nathan M. Urban, Xiaoning Qian",
+      "rank": "Paper",
+      "sha256": "6ffb94e3bd91bb60331c62b7a8cc6db517326d8675457c2f2bce6174d9001dda",
+      "sourcePdfSha256": "4a8aeb3c9a8a756206d75b27b36b909d2beb9ecd8255a01c66cba56f5aeb68f7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.17773v3",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/6c297f524987.png",
+      "paper": "https://arxiv.org/abs/2505.17773v3",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/615e48e9f5200d8f6d31ae08a348a497-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2505.17773v3#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 低秩适配中的上下文分支与参数分布",
+      "content": {
+        "zh-CN": {
+          "heading": "低秩适配中的上下文分支与参数分布",
+          "analysis": "左侧叠层展开注意力权重，中间紫色分支连到轻量适配器，右侧蓝色分支显示另一种参数化。共用黄色权重矩阵和梯形因子，便于定位两者的结构差别。",
+          "draw": "从层叠模型中引出权重矩阵，以虚线放大到中央适配模块。将两种适配器并列，固定原始矩阵与上下低秩因子的位置，分别在侧面和下方标出分布参数的来源。",
+          "revise": "拉大三个投影权重标签的垂直间隔，调整紫色分布框与中央矩阵间的留白。维持两类分布各自连接的因子、上下文输入方向和原有均值方差符号。"
+        }
+      }
+    },
+    {
+      "id": "d8f4b0a8ced0",
+      "title": "FastLongSpeech: Enhancing Large Speech-Language Models for Efficient Long-Speech Processing",
+      "authors": "Shoutao Guo, Shaolei Zhang, Qingkai Fang, Zhengrui Ma, Min Zhang, Yang Feng",
+      "rank": "Paper",
+      "sha256": "d54429732b31e617a9d1135772e45e00f14d18fe46eff3bd099815a586a98af9",
+      "sourcePdfSha256": "d7f995b23d4f34a918bcdd4ed29868bb353235e69794d3851c7b634127a7b606",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2507.14815v2",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/d8f4b0a8ced0.png",
+      "paper": "https://arxiv.org/abs/2507.14815v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/f13159aecc416659a3c6cef0aecd0d94-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2507.14815v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 长语音逐轮合并的帧序列详图",
+      "content": {
+        "zh-CN": {
+          "heading": "长语音逐轮合并的帧序列详图",
+          "analysis": "左侧以黄色波形和蓝色模块标出语音入口，用绿圆、蓝条与浅绿竖片区分三类表示。右侧把帧序列逐层缩短，红黑间距数字和蓝色底数分开表示相似度与内容密度。",
+          "draw": "左栏从音频编码器向上连接提取器、投影器和主模型，画出解码与融合之间的连接。右栏由下至上排列每轮帧，用虚线包围待合并区段，帧间写相似度，帧下写内容密度。",
+          "revise": "为右侧数字补充两行图例，放大处于帧间的红色小数，并让区段框避开双向箭头。保持每轮分组、帧数和全部示例分值，以及雪花与火焰的模块归属。"
+        }
+      }
+    },
+    {
+      "id": "02c4592ae1b3",
+      "title": "Gated Integration of Low-Rank Adaptation for Continual Learning of Large Language Models",
+      "authors": "Yan-Shuo Liang, Jia-Rui Chen, Wu-Jun Li",
+      "rank": "Paper",
+      "sha256": "b0c5af3ef2f1f3951b95bd979d584a4dac7071612953c859497e5b5c17ed6ebe",
+      "sourcePdfSha256": "8d627663e699ee050c2cd1e74dcb12f90aeabf3428eb7d54f94fc17cca66e608",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.15424v2",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/02c4592ae1b3.png",
+      "paper": "https://arxiv.org/abs/2505.15424v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/63692d8d567db671c700df5df912204a-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2505.15424v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 低秩分支扩展与独立门控对照",
+      "content": {
+        "zh-CN": {
+          "heading": "低秩分支扩展与独立门控对照",
+          "analysis": "左侧虚线把语言模型中的权重放大成浅绿旧分支和浅蓝新分支，乘号与加号显示系数如何汇入权重。右侧保持相同色序，能逐个追踪门控系数来自哪个任务。",
+          "draw": "先从主模型引出局部放大框，把历史分支与新增分支分别排在两种底色上。各支经系数相乘后汇入加法节点，右栏重画对应门控网络并在上方安放约束传递流程。",
+          "revise": "加宽中间系数与矩阵之间的间隔，将新增分支的三条文字说明沿同一边对齐。保留旧门控冻结、新门控可训练、任务下标及约束对当前门控的回接方向。"
+        }
+      }
+    },
+    {
+      "id": "71d7e4160290",
+      "title": "HAWAII: Hierarchical Visual Knowledge Transfer for Efficient Vision-Language Models",
+      "authors": "Yimu Wang, Mozhgan Nasr Azadani, Sean Sedwards, Krzysztof Czarnecki",
+      "rank": "Paper",
+      "sha256": "bbfd1f43ca513bbecbe0e53dd16a7a7e4dd843ef4d265bb781c658b99eed66dc",
+      "sourcePdfSha256": "204903916b7c87415d0ba0bc9362481367b1dc28b5c2de53e3a800a53680995a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.19072v2",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/71d7e4160290.png",
+      "paper": "https://arxiv.org/abs/2506.19072v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/018af723a54a6d3bc5706d3a3126abf0-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2506.19072v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 视觉主干下的双路由与两级蒸馏",
+      "content": {
+        "zh-CN": {
+          "heading": "视觉主干下的双路由与两级蒸馏",
+          "analysis": "上部黑色主线从图像通向回答，底部绿灰、淡蓝与浅紫三栏拆解适配器和蒸馏。粗粒度损失向上连接汇总特征，细粒度损失横向配对教师与学生，监督层级清晰。",
+          "draw": "先画图像经视觉编码、投影和语言模型输出回答的主干，再在下方展开双路由适配器。中栏将教师特征合并后向上连到主干损失，右栏把各学生特征按编号反向接到对应教师。",
+          "revise": "为跨越中右两栏的损失框留出白色通道，将底部词元重要性图例与分图题分开。保留两个路由器的支路归属、师生逐对匹配与汇总蒸馏的连接层次。"
+        }
+      }
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "purpose": "pipeline",
   "page": 26,
-  "pages": 26,
-  "next": null,
+  "pages": 56,
+  "next": "data/agent/pipeline/27.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
     "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
@@ -102,6 +102,161 @@
           "analysis": "左右两幅黑白迷宫共享绿起点、红色子目标和蓝终点，右图增加分段彩色路径与黄色虚框。下方序列先列出三个空隙，再用同色方框指出选中的插入位置。",
           "draw": "在相同网格迷宫上分别画初始锚点和细化路径，用不同线色连接各段。下方用箭头序列依次展示锚点、可选空位、选中空位和新坐标，使黄框与地图中的新路标呼应。",
           "revise": "加深白色走廊里的淡黄路线，把插入坐标移到不挡转弯的位置并加细引线。下方两排虚框按列对齐，确认新点仍落在两个红色子目标之间且路径未穿墙。"
+        }
+      }
+    },
+    {
+      "id": "47908c75d675",
+      "title": "Truncate-Split-Contrast: A Framework for Learning from Mislabeled Videos",
+      "authors": "Zixiao Wang, Junwu Weng, Chun Yuan, Jue Wang",
+      "rank": "Paper",
+      "sha256": "591c5d9fbaad8597a96c31bb44cb419438f89c48a2de446b80205f6054ee9c12",
+      "sourcePdfSha256": "7ec82af2a45c4bc8be5520fee84089715dd892172105e888268b6762a9f1790e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2212.13495v2",
+      "venue": "AAAI",
+      "year": 2023,
+      "image": "gallery/2023/AAAI/47908c75d675.png",
+      "paper": "https://arxiv.org/abs/2212.13495v2",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/25375",
+      "pdf": "https://arxiv.org/pdf/2212.13495v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 噪声检测与模型更新的双层回路",
+      "content": {
+        "zh-CN": {
+          "heading": "噪声检测与模型更新的双层回路",
+          "analysis": "上层以红绿两路区分未标注集和干净集，右侧点阵让正负样本关系可见。下层采用灰色冻结模块，末端重新出现同色数据框，呼应下一轮更新。",
+          "draw": "用横向虚线框上下排布训练和筛选阶段，竖向对齐两组共享权重的提取器。在训练分支旁绘制两幅样本邻域图，筛选分支依次画出截断、匹配和拆分。",
+          "revise": "拉宽下方判别力估计区域，让投票符号与帧序列分开。保留共享权重标记、冻结与更新图例，以及三项损失分别接收的特征路径。"
+        }
+      }
+    },
+    {
+      "id": "030335836550",
+      "title": "Repair Is Nearly Generation: Multilingual Program Repair with LLMs",
+      "authors": "Harshit Joshi, José Cambronero, Sumit Gulwani, Vu Le, Ivan Radiček, Gust Verbruggen",
+      "rank": "Paper",
+      "sha256": "04ed8b974e9b7cc7d1a14c8bdfa87925551a9bc3b1d3506847cb084a1df129e8",
+      "sourcePdfSha256": "0a86762f71e772a03cebeccb95bbc00b6844a7117e13fe8d7e13ee75151102cb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2208.11640v3",
+      "venue": "AAAI",
+      "year": 2023,
+      "image": "gallery/2023/AAAI/030335836550.png",
+      "paper": "https://arxiv.org/abs/2208.11640v3",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/25642",
+      "pdf": "https://arxiv.org/pdf/2208.11640v3#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 程序修复中的提示构造与候选排序",
+      "content": {
+        "zh-CN": {
+          "heading": "程序修复中的提示构造与候选排序",
+          "analysis": "中间的大号提示框用橙色突出示例，绿色突出报错位置，蓝色排序框衔接右下角修改结果。代码前后的粉绿描边让人方便追踪具体改动。",
+          "draw": "左上放待修代码，向下连接修复模块及其示例选择和错误处理分支。把不同来源的文字以底色对应到中央提示框，再从右侧模型向下接排序和修复结果。",
+          "revise": "缩小右下扳手并给修改行留出空白，增强中央灰字与底色的对比。保留示例与目标代码的先后顺序、报错定位信息及删除标记。"
+        }
+      }
+    },
+    {
+      "id": "f5f821c6238f",
+      "title": "Offline Model-Based Optimization via Policy-Guided Gradient Search",
+      "authors": "Yassine Chemingui, Aryan Deshwal, Trong Nghia Hoang, Janardhan Rao Doppa",
+      "rank": "Paper",
+      "sha256": "bc5589f77abe64bb90b5ddf4e18a4bdc06aa26bed3361c311c4fdf4fecf468df",
+      "sourcePdfSha256": "ba61fd3e3a2f535fd2d8b35db319ca2a70313241b5dae441746730449d739078",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.05349v1",
+      "venue": "AAAI",
+      "year": 2024,
+      "image": "gallery/2024/AAAI/f5f821c6238f.png",
+      "paper": "https://arxiv.org/abs/2405.05349v1",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/29001",
+      "pdf": "https://arxiv.org/pdf/2405.05349v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 离线轨迹学习与梯度搜索执行双栏图",
+      "content": {
+        "zh-CN": {
+          "heading": "离线轨迹学习与梯度搜索执行双栏图",
+          "analysis": "淡蓝圆柱引出离线样本，杏色大框将代理模型、两行金色轨迹和转移数据纵向串起，绿色窄栏再以椭圆节点展示策略执行，训练和使用阶段一目了然。",
+          "draw": "从左侧数据圆柱指向策略学习区，在模型下按行画样本对组成的示例轨迹，用向下箭头连接转移记录和离线算法。把策略箭头横向引入执行区，沿竖直方向排搜索状态和步长公式。",
+          "revise": "加深浅蓝轨迹连线和转移元组文字，拉开执行区的策略符号与曲线间距。图中两个相邻状态都标为同一下标，重绘须照录，保留奖励差、步长约束及转移方向。"
+        }
+      }
+    },
+    {
+      "id": "3a5ba23965c0",
+      "title": "AnchorInv: Few-Shot Class-Incremental Learning of Physiological Signals via Feature Space-Guided Inversion",
+      "authors": "Chenqi Li, Boyan Gao, Gabriel Davis Jones, Timothy Denison, Tingting Zhu",
+      "rank": "Paper",
+      "sha256": "940dc889e2916df0583613203bce0f1df29e76893cfe2662d5e7f849aa6f7633",
+      "sourcePdfSha256": "f34cd98b5aaf47b214246ac9193d120a64fc39951127411b49964f2754214731",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.13714v1",
+      "venue": "AAAI",
+      "year": 2025,
+      "image": "gallery/2025/AAAI/3a5ba23965c0.png",
+      "paper": "https://arxiv.org/abs/2412.13714v1",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/33563",
+      "pdf": "https://arxiv.org/pdf/2412.13714v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 用红蓝回路追踪增量学习中的锚点记忆",
+      "content": {
+        "zh-CN": {
+          "heading": "用红蓝回路追踪增量学习中的锚点记忆",
+          "analysis": "左上基准阶段将多色波形投到特征空间，下排并列首次和后续增量阶段。红色反演回路与蓝色微调回路分占上下两侧，右端逐次增高的锚点列显示记忆如何累积。",
+          "draw": "先在左上画波形堆叠、嵌入网络、点簇和锚点选择，在右上安排符号表。下方以省略号连接两个增量阶段，各自上行从旧锚点追踪反演误差，下行从新样本和类别标签接出分类损失。",
+          "revise": "把末轮左边的历史样本并集公式与波形框分开排，增大红蓝反馈线箭头。保留两种损失各自回传的对象、各轮网络参数上标及旧锚点与新增锚点的次序。"
+        }
+      }
+    },
+    {
+      "id": "ab5ee78cb160",
+      "title": "DeepSN: A Sheaf Neural Framework for Influence Maximization",
+      "authors": "Asela Hevapathige, Qing Wang, Ahad N. Zehmakan",
+      "rank": "Paper",
+      "sha256": "621ab55ed277ce3569eb11b7cdafc60fb0e068c2419e2d1774d07429df29d7cb",
+      "sourcePdfSha256": "e6fd1084a31b2e6c815ce8fc8f0f0c91158712f7eccb5f3be34a8813b6470b0b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.12416v1",
+      "venue": "AAAI",
+      "year": 2025,
+      "image": "gallery/2025/AAAI/ab5ee78cb160.png",
+      "paper": "https://arxiv.org/abs/2412.12416v1",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/33888",
+      "pdf": "https://arxiv.org/pdf/2412.12416v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 层网络扩散与种子节点选择",
+      "content": {
+        "zh-CN": {
+          "heading": "层网络扩散与种子节点选择",
+          "analysis": "两个浅灰圆角框由中间带权网络接续。矩阵、单点与耦合动态图解释前半段，末图才集中使用红绿橙三色，使读者能辨认种子、激活和易感节点。",
+          "draw": "水平绘制原图、层拉普拉斯矩阵和两种动力学示意，再借带权图过渡到社区划分和子图。将两个网络间的选点与训练箭头反向并列，末端重绘着色后的原图。",
+          "revise": "提高中间边权数字和社区底纹的对比度，给下方跨阶段连线留出距离。保持各图节点连接、双向箭头各自的含义和三种状态对应的颜色。"
         }
       }
     }

@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 13,
+  "pages": 27,
+  "next": "data/agent/agents/14.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "a8383236a31e",
+      "title": "AgentTrek: Agent Trajectory Synthesis via Guiding Replay with Web Tutorials",
+      "authors": "Yiheng Xu, Dunjie Lu, Zhennan Shen, Junli Wang, Zekun Wang, Yuchen Mao, Caiming Xiong, Tao Yu",
+      "rank": "Paper",
+      "sha256": "16b834aa5b4fa4538a7b984dd27a9851e1111ef0f9d54e27a0f6d72aef99f473",
+      "sourcePdfSha256": "0b87b1b3f63d07c0359ac99095510be78fc677f3aeef74aa9f6c883c92c83b7b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=EEgYUccwsV",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/a8383236a31e.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/c681fb2bf1d785fbc766f3ea14758aab-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30416",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/c681fb2bf1d785fbc766f3ea14758aab-Paper-Conference.pdf#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "agents",
+      "layout": "square",
+      "featured": false,
+      "keywords": "智能体交互 目标下的观察与动作循环",
+      "content": {
+        "zh-CN": {
+          "heading": "目标下的观察与动作循环",
+          "analysis": "四层白底说明框以黄、蓝、橙、绿标签区分职能，观察层另配三枚媒体图标。左右弧线只串起下方三层，使全局目标与单步交互的作用范围清晰可见。",
+          "draw": "在最上方独立列出任务目标，其下依次安排观察记录、低层指令和动作命令。沿左外缘画两段向下转换箭头，右外缘用长弧将动作送回观察框，在观察说明下并排画出媒体类型。",
+          "revise": "给观察框内的图标和文字增加上下间隔，统一标签与黑色边框重叠的高度。维持三条弧线的原始端点与朝向，避免将顶层目标误连进循环。"
+        }
+      }
+    },
+    {
+      "id": "69a9c39a0e14",
+      "title": "Are Large Vision Language Models Good Game Players?",
+      "authors": "Xinyu Wang, Bohan Zhuang, Qi Wu",
+      "rank": "Paper",
+      "sha256": "7cc3095a4538f0da85087d1d4920ac1ac42a2c1fc7b803e8b2ee2e5cd0d3fd87",
+      "sourcePdfSha256": "bb882d418caab6680d60eb5a463d5afb1a83a178f527337ea00778db5b9fee50",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=c4OGMNyzPT",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/69a9c39a0e14.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/27881a19f100fdbf57f0ba1c3d499b08-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29074",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/27881a19f100fdbf57f0ba1c3d499b08-Paper-Conference.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 游戏模拟器与搜索对手双路径评测",
+      "content": {
+        "zh-CN": {
+          "heading": "游戏模拟器与搜索对手双路径评测",
+          "analysis": "浅绿棋局和淡紫规则提示从两侧汇入蓝色视觉语言模型，黄色模拟器与橙色评估器分列下方。实线串起模型动作，虚线单独画出搜索对手和战果路径，清楚区分两种交互。",
+          "draw": "把视觉输入与四类文字提示安排在上排两端，中间放模型和下一步动作。将动作回送左下模拟器并连接棋局画面，另用虚线从游戏状态引出搜索对手和对方动作，右下汇集任务输出与对战结果。",
+          "revise": "把右侧竖排任务和游戏名改为横排短行，给两枚下一步动作框加上对应主体标识。保持实线模型回路、虚线对手回路以及任务输出和对战结果分别进入评估器的方向。"
+        }
+      }
+    },
+    {
+      "id": "c4907b764da0",
+      "title": "InsightBench: Evaluating Business Analytics Agents Through Multi-Step Insight Generation",
+      "authors": "Gaurav Sahu, Abhay Puri, Juan A. Rodriguez, Amirhossein Abaskohi, Mohammad Chegini, Alexandre Drouin, Perouz Taslakian, Valentina Zantedeschi, Alexandre Lacoste, David Vazquez, Nicolas Chapados, Christopher Pal, Sai Rajeswar, Issam Hadj Laradji",
+      "rank": "Paper",
+      "sha256": "368b88e4f722a95f841c3eba393e4399d3f6ab6194e36fb2e7a30ddb56069c95",
+      "sourcePdfSha256": "2c468e9e383fbad652b0e9ce434423c0ee4eeb0d80f482e4a9aa99635d9dca25",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=ZGqd0cbBvm",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/c4907b764da0.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/0dfe31d6e703e138d46a7d2fced38b7c-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29227",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/0dfe31d6e703e138d46a7d2fced38b7c-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 专家提问与智能体分解任务的双行对照",
+      "content": {
+        "zh-CN": {
+          "heading": "专家提问与智能体分解任务的双行对照",
+          "analysis": "上下虚线框共用提问者、智能体和答复三列，米色文本框中的蓝字突出任务要求。下排额外展开四色分析卡片，再接回红蓝柱图，读者能顺着连线找到建议的由来。",
+          "draw": "在上行安排明确的统计问题、机器人图标和带拟合线的散点图，在下行放宽泛目标、分析智能体及带重点色柱子的结果图。由下行智能体引出描述、诊断、预测、建议四类子任务，并连回结果区。",
+          "revise": "缩小两行头像以腾出空间给坐标轴，将红柱顶端的事件注释放到图外用引线标记。保留上行决定系数说明、下行各类别柱高与建议文字，区分直接输出和经过子任务汇合的路径。"
+        }
+      }
+    },
+    {
+      "id": "72bf955ace89",
+      "title": "Safety-Prioritizing Curricula for Constrained Reinforcement Learning",
+      "authors": "Cevahir Koprulu, Thiago D. Simão, Nils Jansen, ufuk topcu",
+      "rank": "Paper",
+      "sha256": "6dc4339ea431f76539fa3f3babaa92eca0c9c0a556c888728fa1aae989c9c43e",
+      "sourcePdfSha256": "87e271c17c2a7932ea2fa2248d9149b4d0f7a3e11c91c0f086f321591aa9bd8e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=f3QR9TEERH",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/72bf955ace89.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/120ed726cf129dbeb8375b6f8a0686f8-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28899",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/120ed726cf129dbeb8375b6f8a0686f8-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 双判断分流与约束学习闭环",
+      "content": {
+        "zh-CN": {
+          "heading": "双判断分流与约束学习闭环",
+          "analysis": "浅绿上区用两个深绿菱形依次判定安全性和表现，三块编号卡片共用一条输出线。浅蓝下区的策略循环通过左侧回路连接上区，区分了两层反馈。",
+          "draw": "在上方串联两个判断菱形，否定分支各自向下，连续肯定分支折向第三项。把三路合并后在右侧纵向安排分布和采样，底部画智能体与环境交互并从左侧返回判断入口。",
+          "revise": "拓宽三项策略下方的走线空间，让汇合线与绿色外框明显分开。保留安全优先的判断顺序、回报与成本的反馈方向，以及采样后进入约束学习的箭头。"
+        }
+      }
+    },
+    {
+      "id": "1b7b3c63ff8e",
+      "title": "Q-RAG: Long Context Multi‑Step Retrieval via Value‑Based Embedder Training",
+      "authors": "Artyom Sorokin, Nazar Buzun, Aleksandr Anokhin, Egor Vedernikov, Petr Anokhin, Mikhail Burtsev, Evgeny Burnaev",
+      "rank": "Paper",
+      "sha256": "526835c0122cb1ac2c2964ddc496a5f407cf6fa6df2709a4eeef007df4755792",
+      "sourcePdfSha256": "674cd1e557fed1f2900045a6a83e24c86625531098bdd138e11b2228dbe154af",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=MS9nWFY7LG",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/1b7b3c63ff8e.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/372dee09e0c3c17df69d990b4735adac-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009944",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/372dee09e0c3c17df69d990b4735adac-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 检索片段选择与状态更新回路",
+      "content": {
+        "zh-CN": {
+          "heading": "检索片段选择与状态更新回路",
+          "analysis": "浅绿智能体和浅蓝环境之间横排六张文档片段，灰色已选片段与黄色候选形成区别。粉色问题在前后状态中复现，读者能沿外圈箭头追踪新增片段。",
+          "draw": "在上层绿框安放状态与动作两种嵌入模块，向同一组价值函数聚合。中层用折角纸片表示文档分块，下层放新状态和奖励计算，用两侧长折线把本次选择与下一步输入闭合。",
+          "revise": "将中央片段编号与橙色虚线的拐角错开，增强环境区淡蓝虚线的可见度。保留原有灰色片段的屏蔽叉号、所选第三号片段、问题和答案进入评估器的不同路径。"
+        }
+      }
+    },
+    {
+      "id": "1fb854e5683f",
+      "title": "Shoot First, Ask Questions Later? Building Rational Agents that Explore and Act Like People",
+      "authors": "Gabriel Grand, Valerio Pepe, Joshua B. Tenenbaum, Jacob Andreas",
+      "rank": "Paper",
+      "sha256": "52ae9f74e6bd8721b5ef1a3214c69e345172e7724621420bdddca3a4e0d3ffe7",
+      "sourcePdfSha256": "9476e95c6fb78de44b3daacb4fd96de624a041c3d93ca57c96d0151abda338c8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=EQhUvWH78U",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/1fb854e5683f.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/2720270c315bd769b1ecb8513f865c1c-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010679",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2720270c315bd769b1ecb8513f865c1c-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 双视角协作棋盘与提问决策",
+      "content": {
+        "zh-CN": {
+          "heading": "双视角协作棋盘与提问决策",
+          "analysis": "中央透视棋盘由黄蓝两名角色分居左右，实色和斜纹区分公开与受限信息。左侧虚框展开行动或提问两条路径，右侧窄框以完整棋盘解释答复依据。",
+          "draw": "用中间大幅棋盘展示两个角色间的对话，直接在格子下标明两种可见范围。左边将局部观察接到决策菱形，分成动作热图与提问信息量曲线，右边放另一角色看到的全图和应答示意。",
+          "revise": "加深透视棋盘的浅灰网格并放大左右侧栏注释，让颜色较淡的斜纹仍能分辨。保持两种视野范围、船只朝向、坐标、问题及对应答复，不改决策分叉。"
+        }
+      }
+    },
+    {
+      "id": "f0b04c623776",
+      "title": "PerfGuard: A Performance-Aware Agent for Visual Content Generation",
+      "authors": "Zhipeng Chen, Zhongrui Zhang, Chao Zhang, Yifan Xu, Lan Yang, Jun Liu, Ke Li, Yi-Zhe Song",
+      "rank": "Paper",
+      "sha256": "3181f806fcd077f749bde5c5c1f84b8f242bb8b938b3889800c43166d1d20628",
+      "sourcePdfSha256": "69689156ebb9fb960b7dafe760ab9648f4a1c4077c0cc3b82d464d79ce9d41c6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.22571v2",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/f0b04c623776.png",
+      "paper": "https://arxiv.org/abs/2601.22571v2",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006962",
+      "pdf": "https://arxiv.org/pdf/2601.22571v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 分解图像请求并逐步选择工具",
+      "content": {
+        "zh-CN": {
+          "heading": "分解图像请求并逐步选择工具",
+          "analysis": "上方蓝色子任务框沿水平线展开，左下黄底放大工具打分过程。各步小型选型图和生成结果上下对应，弧箭把前一步图像接入下一轮，说明工具如何接续工作。",
+          "draw": "先用虚框承载用户请求，再把对象生成、添加对象和风格转换排成连续任务。将偏好权重、性能分布与评分表画成放大图，逐步标注选定工具及其生成样例。",
+          "revise": "为工具名称预留足够列宽，避免表内单词折断，拉开选型缩图和粗箭头的距离。保持原评分数值、每步工具选择、图像状态和跨步传递方向。"
+        }
+      }
+    },
+    {
+      "id": "46e46756ff06",
+      "title": "Shop-R1: Rewarding LLMs to Simulate Human Behavior in Online Shopping via Reinforcement Learning",
+      "authors": "Yimeng Zhang, Tian Wang, Jiri Gesi, Ziyi Wang, Yuxuan Lu, Jiacheng Lin, Sinong Zhan, Vianne Gao, Ruochen Jiao, Junze Liu, Kun Qian, Yuxin Tang, Ran Xue, Houyu Zhang, Qingjun Cui, Yufan Guo, Dakuo Wang",
+      "rank": "Paper",
+      "sha256": "ea288d092ff3b8cd46e9fd962d7b5f7172af0f2454cf20035e6c00e71ce63ae1",
+      "sourcePdfSha256": "6bc306d7fead292bba6ae9546e99fbca32c73fdd411cb314cc0d7fb90e4a188e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2507.17842v2",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/46e46756ff06.png",
+      "paper": "https://arxiv.org/abs/2507.17842v2",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008210",
+      "pdf": "https://arxiv.org/pdf/2507.17842v2#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 购物行为预测与分项奖励反馈",
+      "content": {
+        "zh-CN": {
+          "heading": "购物行为预测与分项奖励反馈",
+          "analysis": "灰底会话卡交替呈现环境和行为，蓝色模型与预测卡组成前向主线。粉色真实动作和黄色奖励表各有回箭，便于区分监督样本和强化信号的来源。",
+          "draw": "将观测与动作历史叠成带时间索引的卡片，旁列可选动作。上排接入语言模型和预测结果，下排并放真实下一动作与奖励明细，用不同颜色的弧线回指训练模块。",
+          "revise": "增大结构化字段的行距，让下方奖励表中的数值与错误标记右对齐。保留观测与动作的时间差、真实动作和预测的比较路径，以及两条反馈箭头各自的起点。"
+        }
+      }
+    }
+  ]
+}

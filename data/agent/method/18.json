@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 18,
+  "pages": 29,
+  "next": "data/agent/method/19.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "20260886dc97",
+      "title": "Solver-as-Teacher: Solver-Guided On-Policy Post-Training Framework for PDE Foundation Models",
+      "authors": "Hao Wei, Shangzhe Li, Nils Thuerey",
+      "rank": "Paper",
+      "sha256": "3d18a6daacd4f134f5af1133fab7df230bc45fa2df7335abecd729a783b231d9",
+      "sourcePdfSha256": "ea173701473423b70a52acc427bf2878a51a487047c7b00a6884962da0cb2bf9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.37497v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/20260886dc97.png",
+      "paper": "https://arxiv.org/abs/2611.37497v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/151443",
+      "pdf": "https://arxiv.org/pdf/2611.37497v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 学生轨迹分叉与求解器向量化",
+      "content": {
+        "zh-CN": {
+          "heading": "学生轨迹分叉与求解器向量化",
+          "analysis": "浅蓝带上黑框顺次展现学生状态，浅绿三角点阵承接蓝色教师分支，右侧相同的递减链条换用按行和按列着色，突出两种并行组织方式。",
+          "draw": "先画学生的水平预测链，从每个已访问状态向下分出长度递减的教师轨迹，在旁边列两级损失，再用上下两组三角阵列示意向量化。",
+          "revise": "加深浅粉色损失回线，拉开最右两块虚线框的间隔，保留每个教师分支的起点、步数以及按求解器和状态分组的颜色对应。"
+        }
+      }
+    },
+    {
+      "id": "b5ed35cf0b02",
+      "title": "CHASM: Cross-frequency Harmonized Axis-Separable Mixing for Spectral Token Operators",
+      "authors": "Pengcheng Fang, Hongli Chen, Yuxia Chen, Tengjiao Sun, Jiaxin Liu, Xiaohao Cai",
+      "rank": "Paper",
+      "sha256": "9083a888e9bfd2df4dbd4e39b38c5e82884ae32c592a631a374f86713f39c45e",
+      "sourcePdfSha256": "91a214d726e71b93ee0d8a2b7bf06362e18ae133bb3b5e2eb4d89f51a056867c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.14727v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/b5ed35cf0b02.png",
+      "paper": "https://arxiv.org/abs/2605.14727v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/148306",
+      "pdf": "https://arxiv.org/pdf/2605.14727v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 独立频率混合与共享谱基对照",
+      "content": {
+        "zh-CN": {
+          "heading": "独立频率混合与共享谱基对照",
+          "analysis": "三栏由浅蓝标题线和灰色竖虚线分隔。左侧逐频率使用不同颜色的矩阵，中部蓝色共享基夹着橙色增益，右侧沿用蓝橙标识轴向操作，便于从差异看到模块实现。",
+          "draw": "在左栏为各频率逐行配独立矩阵，中栏把共享基、对角增益及逆向变换按乘法顺序展开，下置频率与通道组成的增益表。右栏竖排两个轴向模块、局部细化和带残差的融合。",
+          "revise": "将中栏共享基示意矩阵与增益表拉开，增大右栏两种变换公式的上下标。明确同一轴内跨频率共享与不同轴各用独立基，保留正增益约束及残差支路。"
+        }
+      }
+    },
+    {
+      "id": "9ee846b1910a",
+      "title": "Learning-to-Memorize: Dynamic Context Management for Long-Horizon Autoregressive Video Generation",
+      "authors": "Haowei Zhu, Qijie Wang, Jia Li, Xing Wang, Tianyu Zhao, Jiexi Wang, Xurui Peng, Xinglong Wu, Junhai Yong, Bin Wang",
+      "rank": "Paper",
+      "sha256": "65072160335be20a5efab94c830d4f2e8670b0e4d4c0313fcd32e7b314d76be8",
+      "sourcePdfSha256": "af6a1db780be0300e5cc3ce3c3723c6c00d15e3c89c8a6288137bbe2fb98f73a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.01858v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/9ee846b1910a.png",
+      "paper": "https://arxiv.org/abs/2611.01858v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/154562",
+      "pdf": "https://arxiv.org/pdf/2611.01858v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 视频帧路由训练与长期记忆更新",
+      "content": {
+        "zh-CN": {
+          "heading": "视频帧路由训练与长期记忆更新",
+          "analysis": "左边上下堆叠路由器与师生模型，右边四行方格展示帧集合变化，红叉、蓝框和米色框分别识别淘汰帧、驻留帧和新帧。",
+          "draw": "用同一串历史帧对照完整上下文教师和剪枝学生，将软分与硬选择排成上下两行，右侧依次展开打分、淘汰、记忆初始化及更新。",
+          "revise": "将学生路径的红叉缩至方格内部，拉开右栏连续两行的步骤标题，保留各帧分数、二值结果、三项训练损失和滑动平均更新方向。"
+        }
+      }
+    },
+    {
+      "id": "afbfd3e38f23",
+      "title": "RegimeVGGT: Layer-Wise Spatially Preserving Redundancy Removal for Visual Geometry Grounded Transformer",
+      "authors": "Jinhao You, Shuo Lyu, Zhuohang Lyu, Tanxuan Li, Zibo Zhao, Jiaxiang Hu, Kai Tang, Yichen Guo",
+      "rank": "Paper",
+      "sha256": "3af964ea0cb56304bf90a3daafcf49a8450158f8c692be2b8cefac067215a869",
+      "sourcePdfSha256": "eb27810dc7293b741a96286afda85c1006a3256b15cc9423254c3620838f9d50",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.18439v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/afbfd3e38f23.png",
+      "paper": "https://arxiv.org/abs/2606.18439v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/155954",
+      "pdf": "https://arxiv.org/pdf/2606.18439v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 按层分段的令牌合并与键值抽样",
+      "content": {
+        "zh-CN": {
+          "heading": "按层分段的令牌合并与键值抽样",
+          "analysis": "左半紫框和红框各分三段，粉色合并条与绿色键值条按层对齐。右半以聚合器为中心，上方局部网格展示令牌归并，下方多帧方格展示抽样，两个操作的范围容易区分。",
+          "draw": "将网络深度划成同高的三段，在并排两列中标出每段首末层及对应参数。用上下两个放大区域分别解释局部格子的移动合并和跨帧键值保留，以不同颜色标出首帧和其余帧。",
+          "revise": "降低左上角加速数值的渐变与投影强度，放大右下键值图例及采样间隔标记。保留加速倍数、三段层号、各段合并和抽样参数，以及首帧完整保留的表示。"
+        }
+      }
+    },
+    {
+      "id": "34936f9e7648",
+      "title": "Learning Multimodal One-step Flow Policy via Value-weighted Optimal Transport",
+      "authors": "Jaehun Shon, Jinha Choi, Jongwook Jeon, Jongmin Lee",
+      "rank": "Paper",
+      "sha256": "2022b4f6b8e5aabaa996aa6075a0f58b3384957b7a68f709deded069ff18b6f5",
+      "sourcePdfSha256": "5fd9a96be13887f3a30b3fd2faefdd3456ca39955cd13767f8b5508c84256240",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.15883v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/34936f9e7648.png",
+      "paper": "https://arxiv.org/abs/2609.15883v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/154723",
+      "pdf": "https://arxiv.org/pdf/2609.15883v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 策略分布、代价矩阵与输运计划",
+      "content": {
+        "zh-CN": {
+          "heading": "策略分布、代价矩阵与输运计划",
+          "analysis": "蓝色参考策略与粉色单步策略分据左侧上下两路，橙色评价器向中栏传递信息。蓝色代价矩阵和紫色输运矩阵共用动作排序，配合下方质量分配小图，便于辨别代价和权重。",
+          "draw": "在左侧用等高线绘制两组策略形态，把评价器置于它们与矩阵之间。中栏顶部画参考边缘分布，下置两张行列对齐的矩阵。将输运计划和目标动作分别引入右侧蒸馏更新框。",
+          "revise": "增加矩阵上方动作下标与边缘分布曲线间的空隙，将右栏虚线和实线的入口错开。保留两类动作的轴向、输运计划高亮格位置和蒸馏损失中权重的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "d731816d0929",
+      "title": "SymADiT: Symmetry-Aware Crystal Generation with Latent Flow Matching",
+      "authors": "Anmar Karmush, Cedric Mathieu Brandenburg, Soheil Ershadrad, Johanna Rosen, Michael Felsberg, Filip Ekström Kelvinius",
+      "rank": "Paper",
+      "sha256": "75f18a1c2234db229b9891c0dd0db797200f4b1cd83d3b80f06ef1f9cebced38",
+      "sourcePdfSha256": "b1d7fb5edfefc4c55a9d8456b4aa6ba9935a5fd9e6fef174b2e4ca58047a3fe7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.10115v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/d731816d0929.png",
+      "paper": "https://arxiv.org/abs/2605.10115v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/151926",
+      "pdf": "https://arxiv.org/pdf/2605.10115v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 晶体结构重建与隐空间流匹配",
+      "content": {
+        "zh-CN": {
+          "heading": "晶体结构重建与隐空间流匹配",
+          "analysis": "上下两路分别展示自编码重建与潜表示采样，青色梯形标出编解码器，亮绿框突出潜表示，下排密集轨迹联系随机噪声与结构生成。",
+          "draw": "在上排两端放置对称的晶格示意，中间用编码、潜表示和解码串联，下排从随机噪声展开多条流轨迹，经采样潜表示接入同色解码器。",
+          "revise": "留出底部去噪标注与轨迹框之间的距离，调弱背景轨迹以突出示例路径，保留上排重建晶格和下排生成晶格各自的原子位置及连边。"
+        }
+      }
+    },
+    {
+      "id": "a5523b3d77b8",
+      "title": "PORT: Preference Optimization via Robust Token-Level Reweighting",
+      "authors": "Ding Zhu, Xiukun Wei, Tian Xie, Zhihui Zhu, Xueru Zhang, Mohammad Mahdi Khalili",
+      "rank": "Paper",
+      "sha256": "b7ee18e38262d863c676c315f936fa9d2d916a3457bcfdc08bf19060d0f4572f",
+      "sourcePdfSha256": "4965da66aef5d43bca5fbf9ce3ef742de846c33c3fb9288f1413850dfa501775",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.12763v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/a5523b3d77b8.png",
+      "paper": "https://arxiv.org/abs/2611.12763v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/151657",
+      "pdf": "https://arxiv.org/pdf/2611.12763v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 词元偏好分布差到加权更新",
+      "content": {
+        "zh-CN": {
+          "heading": "词元偏好分布差到加权更新",
+          "analysis": "五个编号沿横向推进，绿红词元对在中栏变成经验分布上的两点，黄红渐变带把差值映射到权重，紫色求和框汇入独立的词元信号。",
+          "draw": "把成对响应按位置对齐，同时接入模型与参考策略，先画全局排序分布，再用双点投影展示差值，另一路沿底部把原始信号接入加权求和。",
+          "revise": "把经验分布纵轴的两处彩色标注上下拉开，拓宽权重框以容纳两端不等式，保留拒选项减优选项的顺序、指数关系及逐位置求和。"
+        }
+      }
+    },
+    {
+      "id": "aaf370f17b8e",
+      "title": "A Separation Principle for Cooperative Multi-Agent Reinforcement Learning",
+      "authors": "Lucia Pezzetti, Nicolas Lanzetti, Antonio Terpin, Florian Dörfler, Giorgia Ramponi",
+      "rank": "Paper",
+      "sha256": "80c35fd02e7119600d80b49bce70779ce09593e018206391eca870fc1f0a858c",
+      "sourcePdfSha256": "0d0b244448c12916f06508e2335455b201f65a69a661fcd7a30e3c794136757b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.09644v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/aaf370f17b8e.png",
+      "paper": "https://arxiv.org/abs/2611.09644v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/149847",
+      "pdf": "https://arxiv.org/pdf/2611.09644v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 多智能体分配与单体路由拆分",
+      "content": {
+        "zh-CN": {
+          "heading": "多智能体分配与单体路由拆分",
+          "analysis": "左起密集交叉线逐渐转为青色圆点与蓝色方块的分布配对，末栏上下两框拆开分配和路由，双向信息传递让职责区别清楚。",
+          "draw": "依次展示联合策略、分布表示、分离原理和实现方法，沿用圆点表示当前群体、方块表示目标，在实现栏分别标出学习成本与分配结果。",
+          "revise": "将分离原理栏的成本说明从多条连线上移开，增加末栏上下反馈标签间距，保持源与目标符号、分配方向及单体成本返回路径。"
+        }
+      }
+    }
+  ]
+}

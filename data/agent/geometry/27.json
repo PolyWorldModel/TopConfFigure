@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 27,
+  "pages": 30,
+  "next": "data/agent/geometry/28.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "82480dec8221",
+      "title": "SoftJAX & SoftTorch: Empowering Automatic Differentiation Libraries with Informative Gradients",
+      "authors": "Anselm Paulus, Andreas René Geist, Vít Musil, Sebastian Hoffmann, Georg Martius",
+      "rank": "Paper",
+      "sha256": "4392c47a10d72748d999df0cc0c24ca47db284fa75587c1c671491b3d2da6734",
+      "sourcePdfSha256": "57a9cd949023b59e7724b114a857a1df88a56076d16b63895b455da22f12e548",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/82480dec8221.png",
+      "paper": "https://proceedings.mlr.press/v306/paulus26a.html",
+      "conference": "https://proceedings.mlr.press/v306/paulus26a.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 离散阶梯与软排序曲面的双视角对照",
+      "content": {
+        "zh-CN": {
+          "heading": "离散阶梯与软排序曲面的双视角对照",
+          "analysis": "两幅同视角立体图把阶梯边界和连续近似面叠在一起，蓝青白共用色标单独编码梯度。底部等宽代码框与上方曲面分层，便于对照方法与模式。",
+          "draw": "并排绘制两种软排序近似，固定横向输入轴和斜向软化参数轴，在每幅图里同时标注离散秩与近似秩。将梯度映射为曲面颜色，跨图居中放置对数色条，底部附调用示例。",
+          "revise": "将两幅图左下角的方法和模式说明移至各自图框下沿，避免贴近斜轴。强化浅色曲面的轮廓，保留原曲面交线、梯度色标的数量级和代码示例对应的方法配置。"
+        }
+      }
+    },
+    {
+      "id": "0b824442ca8f",
+      "title": "Improving the Performance and Learning Stability of Parallelizable RNNs Designed for Ultra-Low Power Applications",
+      "authors": "Julien Brandoit, Arthur Fyon, Damien Ernst, Guillaume Drion",
+      "rank": "Paper",
+      "sha256": "2b61b7d58b5e527aec783af1e62e16913f4982ec0829761d55cf64e8c031017d",
+      "sourcePdfSha256": "58a17b16dd0c6b1b2ac68ac214f302d98acef4b90fa3d244294a74ee102b994c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/0b824442ca8f.png",
+      "paper": "https://proceedings.mlr.press/v306/brandoit26a.html",
+      "conference": "https://proceedings.mlr.press/v306/brandoit26a.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 双固定点与累积状态的转移示意",
+      "content": {
+        "zh-CN": {
+          "heading": "双固定点与累积状态的转移示意",
+          "analysis": "黑色自环与邻层弧线围绕彩色固定点，红色水平线和竖虚线分开表示状态值及门控阈值。右图向上下渐隐延伸，直观看出可达状态的重复结构。",
+          "draw": "将两个参数条件放在并列坐标系中，左侧只画上下两个稳定状态，右侧由零点向正负方向重复排列。用成对竖虚线标阈值，在各点周围分别绘制自环和跨层转移。",
+          "revise": "略微加深右图最外层的红色数值与弧线，同时维持向外渐隐的延伸感。保持正负阈值、零状态、各层间距与两种门控取值所对应的箭头方向。"
+        }
+      }
+    },
+    {
+      "id": "b603725c179e",
+      "title": "LiftQuant: Continuous Bit-Width LLM via Dimensional Lifting and Projection",
+      "authors": "Liulu He, Xuan Ang Liu, Juntao Liu, Taolue Feng, Ting Lu, Chunsheng Gan, Zhiyv Peng, Yuan Du, Huanrui Yang, Yijiang Liu, Li Du",
+      "rank": "Paper",
+      "sha256": "3100e2ca3b601e1f7ddd2e61c9051c429a854f88e13c135dcd31a7e69e88b431",
+      "sourcePdfSha256": "7065ebbde21fc8e7454aa249ec778ce06b2444f9d9f3f16bb42ad6c526107e01",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/b603725c179e.png",
+      "paper": "https://proceedings.mlr.press/v306/he26z.html",
+      "conference": "https://proceedings.mlr.press/v306/he26z.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "图与几何 从线投影到立体码本的四联图",
+      "content": {
+        "zh-CN": {
+          "heading": "从线投影到立体码本的四联图",
+          "analysis": "左图用蓝色垂直虚线把斜方形顶点投至金色直线，随后两幅平面图与一幅立体图沿用红色码点和灰色连边。下方逐图列出维数和比特数，便于对照几何变化。",
+          "draw": "横向安排四幅投影示意，先把正方形的四个顶点垂投至一条直线，再用等比例坐标绘制两组二维码点和一组三维码点。统一以深红圆点压住细灰连线，在图下对齐映射式和位宽。",
+          "revise": "给最右侧三维坐标盒顶部多留白并调淡后方网格，放大其刻度数字。保持所有投影点的真实间距、连边关系和原始视角，各子图维数与位宽一一对应。"
+        }
+      }
+    },
+    {
+      "id": "07a58b46914d",
+      "title": "Provably Convergent Actor-Critic for MARL through Risk-aversion",
+      "authors": "Yizhou Zhang, Eric Mazumdar",
+      "rank": "Paper",
+      "sha256": "1e357118f8a0ca56d36af6291892b84491aef88ee5d31b5693e96492b3ec9486",
+      "sourcePdfSha256": "c9c267fcc1e43ad21358e268bc42f7ff92c17e1b730acc70818f8c5e6ed1d3f6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/07a58b46914d.png",
+      "paper": "https://proceedings.mlr.press/v306/zhang26ei.html",
+      "conference": "https://proceedings.mlr.press/v306/zhang26ei.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 四方博弈的正则与零和关系矩形",
+      "content": {
+        "zh-CN": {
+          "heading": "四方博弈的正则与零和关系矩形",
+          "analysis": "浅杏色圆角框把两位玩家放在相对的角上，另两个角放对手。橙色双向箭头沿四边连接，用水平方向表示正则关系、垂直方向表示零和关系，省去交叉连线。",
+          "draw": "将一号玩家和二号玩家分别放在左上与右下，同编号对手放在各自同一列。用双向箭头联结相邻节点，在水平边标正则项与参数，竖直边的外侧标零和收益符号。",
+          "revise": "扩大矩形下沿留白并适度缩短两条竖向箭头，避免下方公式和两侧标签挤到边缘。核对两条正则项的参数顺序，保持四方位置及全部双向关系。"
+        }
+      }
+    },
+    {
+      "id": "778d4461b2be",
+      "title": "Symmetry in language statistics shapes the geometry of model representations",
+      "authors": "Dhruva Karkada, Daniel James Korchinski, Andres Nava, Matthieu Wyart, Yasaman Bahri",
+      "rank": "Paper",
+      "sha256": "9b0993c9892290fe6d713449621deb204693e0967ad4712d65aff7306dddadca",
+      "sourcePdfSha256": "05c7873275b662a423ebcc028b5cc278910cc2dd78891caa3cd1f1624e338cf8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/778d4461b2be.png",
+      "paper": "https://proceedings.mlr.press/v306/karkada26a.html",
+      "conference": "https://proceedings.mlr.press/v306/karkada26a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 月份环与年份轨迹的矩阵对读",
+      "content": {
+        "zh-CN": {
+          "heading": "月份环与年份轨迹的矩阵对读",
+          "analysis": "左半用彩色圆点排出月份环，右半用渐变轨迹表现历史年份，旁边各配紫黄内积热图。理论、词嵌入与隐藏激活逐行对齐，可对照轨迹形态与矩阵纹理。",
+          "draw": "划出周期边界和开放边界两组列，每组先画主成分投影，后排时间索引一致的格拉姆矩阵。让时间控制点色，三行依次呈现理论曲线、词嵌入和模型隐藏激活，各矩阵单列色标。",
+          "revise": "错开左下相邻月份的浅色字标，给中排八月标签增加右侧留白。保留中排主成分轴排除五月的说明、月份点位、历史年份的三维坐标及六条独立色标。"
+        }
+      }
+    },
+    {
+      "id": "1eab4a92bbe5",
+      "title": "The Utility of \"Even if...\" Semifactual Explanation to Optimise Positive Outcomes",
+      "authors": "Eoin M. Kenny, Weipeng Huang",
+      "rank": "Paper",
+      "sha256": "792d832aec3c61ec8f818bb2378144fe70735ef2ae39e2a4349bd38bcbcb9b43",
+      "sourcePdfSha256": "0e67b660ae7f0d2532e2c3d539af49493ad3bb419f2147566feb0aff3825a101",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.18937v1",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/1eab4a92bbe5.png",
+      "paper": "https://arxiv.org/abs/2310.18937v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/a5e146ca55a2b18be41942cfa677123d-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2310.18937v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 分类边界内外的两种解释路径",
+      "content": {
+        "zh-CN": {
+          "heading": "分类边界内外的两种解释路径",
+          "analysis": "蓝橙曲面区隔两类结果，中心黑点向外发出三条绿色弧线和一条红色短线。虚线邻域环绕同类终点，使类别变化和解释范围可以同时观察。",
+          "draw": "先画一条弯曲决策边界，在蓝侧选取共同起点。用短红箭头跨越边界，用多条绿色箭头指向同侧不同邻域，再为每个示例加带指针的文字框。",
+          "revise": "移开下方图例与右下虚线邻域间的拥挤区域，提高绿色箭头和蓝底的对比。保留各示例数值、结果、起点与边界相对位置及虚线所示范围。"
+        }
+      }
+    },
+    {
+      "id": "ae083e76e0b4",
+      "title": "Graphcode: Learning from multiparameter persistent homology using graph neural networks",
+      "authors": "Michael Kerber, Florian Russold",
+      "rank": "Paper",
+      "sha256": "9a2f9fc73c729573c4136c5191f0e5b63d7fc5b1655bc5cd7c4d67c914488dad",
+      "sourcePdfSha256": "da3c8ea5db82639bc32017969113395e88faf0f1a12bd76a924ee9a20be8bf1e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.14302v1",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/ae083e76e0b4.png",
+      "paper": "https://arxiv.org/abs/2405.14302v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/4822d9adc9cec7a39e254d007aa78276-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2405.14302v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 双参数过滤切片到分层图编码",
+      "content": {
+        "zh-CN": {
+          "heading": "双参数过滤切片到分层图编码",
+          "analysis": "左侧黄色三角网格沿横纵两个方向展开，绿色箭头连接右侧倾斜平面。蓝色节点与跨层线条把同层持久图和层间映射区分开来。",
+          "draw": "在左半区按两个参数方向排列逐渐变化的三角复形，每行用虚框归组。右侧为各行画对应的倾斜平面，并用蓝线跨层连接节点，绿色弧线标记映射。",
+          "revise": "加深右侧浅绿映射文字并将其移离斜面边界，分开密集的蓝色线段。保持过滤箭头方向、切片与平面的对应关系和省略层的虚线延伸。"
+        }
+      }
+    },
+    {
+      "id": "85c00b1fe2e0",
+      "title": "Certified Machine Unlearning via Noisy Stochastic Gradient Descent",
+      "authors": "Eli Chien, Haoyu Wang, Ziang Chen, Pan Li",
+      "rank": "Paper",
+      "sha256": "39d670ac605d41d0e6f20c17cf946ee49f9f67af59c9f9a8e876eb62540835f6",
+      "sourcePdfSha256": "aad885893132d4323e19d734ce694dba42770ec83f6c28e69ebfa0b77e1851f4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2403.17105v3",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/85c00b1fe2e0.png",
+      "paper": "https://arxiv.org/abs/2403.17105v3",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/448abd486677165ceedfa790e9a61802-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2403.17105v3#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "图与几何 学习与遗忘的分布距离示意",
+      "content": {
+        "zh-CN": {
+          "heading": "学习与遗忘的分布距离示意",
+          "analysis": "浅黄大框容纳更新公式和四步推导，小三角用红边与绿色弧线标出分布邻域。右侧桃色和淡绿两图上下对齐，分叉与趋近的黑色路径分别展示两段过程。",
+          "draw": "将证明步骤放在左侧，配一张以蓝点代表分布的三角示意。右上自共同起点画向两个终点，右下从分离的起点向右推进，用竖直双向箭头标明起末距离。",
+          "revise": "扩大左下三角示意与推导文字的间隔，避免绿色弧线碰到下标。保留训练和遗忘各自的时间变量、端点分布标记、初始距离及有限步后的界。"
+        }
+      }
+    }
+  ]
+}

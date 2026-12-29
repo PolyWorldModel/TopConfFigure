@@ -1,7 +1,7 @@
 {
   "purpose": "distribution",
   "page": 2,
-  "pages": 13,
+  "pages": 14,
   "next": "data/agent/distribution/03.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",

@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 29,
+  "pages": 30,
+  "next": "data/agent/geometry/30.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "4f9d9916d54f",
+      "title": "RAP: Radial-Angular Random Projection for Hyperbolic Representations",
+      "authors": "Jiahong Liu, Wenhao Yu, Yifan Li, Yanyu Chen, Rex Ying, Menglin Yang, Irwin King",
+      "rank": "Paper",
+      "sha256": "f5cca42b46b8e67871e495429c80407a293d1a58802bea6b86887f0791601148",
+      "sourcePdfSha256": "71dcabaf83e81586dd37f3f11bec548edf50482307ac15897478e8511df8dce4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.34298v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/4f9d9916d54f.png",
+      "paper": "https://arxiv.org/abs/2611.34298v1",
+      "conference": "https://openreview.net/forum?id=ijKTLDpoKI",
+      "pdf": "https://arxiv.org/pdf/2611.34298v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 双曲降维三条路径的径向层级对照",
+      "content": {
+        "zh-CN": {
+          "heading": "双曲降维三条路径的径向层级对照",
+          "analysis": "左侧蓝色曲面与俯视同心圆共享三色点，中部三行依次展开不同投影，右侧用橙绿曲面呈现投影后层级，使点的相对径向位置可直接追踪。",
+          "draw": "用同一组彩色样本画曲面视图和俯视图，横向展开切空间投影、双曲投影和径向角度分解三条路线，右侧对齐输出曲面并标清层级变化。",
+          "revise": "给第一行对数映射的斜箭头和近旁点标增加空隙，加深第三行角度弧线。保持三色样本的前后对应、半径不变条件和角方向归一化公式。"
+        }
+      }
+    },
+    {
+      "id": "02cbc634eec2",
+      "title": "Purifying Backdoored Large Vision-Language Models by Removing Hijacked Directions",
+      "authors": "Bojun Yang, Haochen Zhou, Zhifang Zhang, Haobo Wang, Songze Li, Lei Feng",
+      "rank": "Paper",
+      "sha256": "6520c6a380c95075e64479abcc4e160631c870390e78f476a956945cc229c392",
+      "sourcePdfSha256": "80a8c9457982a9a8d2245de625ce393f742da0e0d6a954f580750abca24568d2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.09941v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/02cbc634eec2.png",
+      "paper": "https://arxiv.org/abs/2610.09941v1",
+      "conference": "https://openreview.net/forum?id=OnQCb08Xe9",
+      "pdf": "https://arxiv.org/pdf/2610.09941v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "图与几何 共享子空间与正交投影前后对照",
+      "content": {
+        "zh-CN": {
+          "heading": "共享子空间与正交投影前后对照",
+          "analysis": "中央浅绿斜面承载蓝色共享方向，向外抬起的红向量和圆弧强调夹角。右侧浅蓝平面继续使用同一观察角度，红叉与虚线说明被去除的方向，下方青色区域交代参考来源。",
+          "draw": "在画布中央用透视网格表示子空间，令蓝色实虚箭头与红色离面箭头共用原点。左下独立安排参考轨迹，把分析结果连到右侧同视角的投影图，并在图下排入原始投影式。",
+          "revise": "将大角度弧线旁的文字移出网格，增强浅青参考箭头的对比度。保留实虚向量配对、移除方向、正交补标记及投影式中矩阵转置的位置。"
+        }
+      }
+    },
+    {
+      "id": "19cfe980c527",
+      "title": "AnchorPose: Geometry-Aware MOF Assembly through Meso-Grained Pose Generation",
+      "authors": "Zhonglong Peng, Rui Jiao, Chang Chen, Geng Zhong, Qiuliang Liu, Shifeng Jin",
+      "rank": "Paper",
+      "sha256": "5f9165dda876e473986ae501a378831db09ccbe59f2ffc78d32ffda0be86458d",
+      "sourcePdfSha256": "1c94416e2c53730da064bacc7358c97464c965289cf79e19c844c9a94862ea2a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Iqm7249gqD",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/19cfe980c527.png",
+      "paper": "https://openreview.net/forum?id=Iqm7249gqD",
+      "conference": "https://openreview.net/forum?id=Iqm7249gqD",
+      "pdf": "https://openreview.net/pdf?id=Iqm7249gqD#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "图与几何 等角旋转对照与四色锚点装配",
+      "content": {
+        "zh-CN": {
+          "heading": "等角旋转对照与四色锚点装配",
+          "analysis": "左侧上下叠放紧凑和细长构件，浅灰重影显出等角旋转下的位移差别。右侧四栏沿用红蓝橙绿锚点，方便从分子原子一直追踪到刚性重建和周期装配。",
+          "draw": "先给两种长宽比例的构件叠加同角度旋转前后的球棍图，在下方列误差公式。向右依次画固定身份采样、坐标生成、刚体对齐和周期组装，贯穿各步使用同色同号锚点。",
+          "revise": "把右栏总标题中相互覆盖的方法名与说明分开排版，增强锚点编号与浅色虚线的对比。保留旋转中心、两种构件的相同转角以及刚性锚点回接下一状态的虚线。"
+        }
+      }
+    },
+    {
+      "id": "cae300a4c28d",
+      "title": "ALF: Spectrally Anchored Latent Flow Matching for Wireless Signal Generation",
+      "authors": "Yiyang Li, Sai Shankar Narasimhan, Priam Alataris, Avi Bagchi, Kaushik Chowdhury, Sanjay Shakkottai",
+      "rank": "Paper",
+      "sha256": "b359d7beb896854bf524b002baa239ec550caf521ece780783c1854c1e886c57",
+      "sourcePdfSha256": "c5fa0d0a13bd154dde88c8afcc8211d704521b25b711ec254c16a3d7ce2b968a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.36385v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/cae300a4c28d.png",
+      "paper": "https://arxiv.org/abs/2609.36385v2",
+      "conference": "https://openreview.net/forum?id=wJUY7dQT0c",
+      "pdf": "https://arxiv.org/pdf/2609.36385v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 从条件点簇到重建空间的潜流",
+      "content": {
+        "zh-CN": {
+          "heading": "从条件点簇到重建空间的潜流",
+          "analysis": "上方以斜置平面展示彩色源分布和紫色弯曲点带，黑箭头沿时间推进。下方用青色与灰色区分训练监督和自编码器参照，层次与线型互相印证。",
+          "draw": "沿横轴画起始点簇、潜流模块、终止点带与信号解码结果。下方左置频谱锚点，右置冻结自编码器，用不同颜色的虚线分别引向监督层与共享重建空间。",
+          "revise": "提高灰色参考路径对比度，将起止时刻和点云说明移离斜面边缘。保留频谱锚点仅用于训练、监督层编号以及二维散点只是编码示意的注记。"
+        }
+      }
+    },
+    {
+      "id": "d3d34743d659",
+      "title": "MeshCarve: Artisan Mesh Generation with Flow Matching in Compact Latent Spaces",
+      "authors": "Xiyu Wang, Ruocheng Wu, Yufei Wang, Zhihao Li, Lanqing Guo, Bihan Wen",
+      "rank": "Paper",
+      "sha256": "ed501517d1f8e0c3b87168d1a18dd59d5efd0e529600bf329f04329433e910ad",
+      "sourcePdfSha256": "aab873efe4911b95cdd5ac4c3e64e478b1668d62a175138370f29792e0fac45c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=LfKYZHX5GT",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/d3d34743d659.png",
+      "paper": "https://openreview.net/forum?id=LfKYZHX5GT",
+      "conference": "https://openreview.net/forum?id=LfKYZHX5GT",
+      "pdf": "https://openreview.net/pdf?id=LfKYZHX5GT#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 顶点与边的双通道网格生成",
+      "content": {
+        "zh-CN": {
+          "heading": "顶点与边的双通道网格生成",
+          "analysis": "顶栏橙色占据格与蓝色相对位置分支围绕中央彩色潜空间对称排布，底栏用同色串起顶点流和边流。同一模型的点云与线框使几何变化可追踪。",
+          "draw": "上半部用局部放大框抽出网格邻接关系，沿两路展示下投影、压缩空间和上投影。下半部从点云和粗表面体素画到锚点、顶点与边，跨顶边引入条件线。",
+          "revise": "增加右上连接预测局部图的尺寸，给上下投影的重复次数留白。保留双分支共享空间、顶点先于边生成的次序，以及点云分别进入两条流的连接。"
+        }
+      }
+    },
+    {
+      "id": "2e20e4328a5a",
+      "title": "CAST: Real-Time Monocular Motion Capture and Animation for Any Skeleton Topology",
+      "authors": "Pu Pang, Zhongfei Qing, Ling-Hao Chen, Songnan Li, Hua Huang, Bo Hu",
+      "rank": "Paper",
+      "sha256": "f5c076b0c95a76eeaa246ca503c2a9aba85871c1faca3a80106d5a3fc0b8f414",
+      "sourcePdfSha256": "4e47e6b57ce396c9b871c16a40d6ef3c0cfe2534e0b6b964bb119059036f9575",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=HFDcgwr5dU",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/2e20e4328a5a.png",
+      "paper": "https://openreview.net/forum?id=HFDcgwr5dU",
+      "conference": "https://openreview.net/forum?id=HFDcgwr5dU",
+      "pdf": "https://openreview.net/pdf?id=HFDcgwr5dU#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 骨架拓扑与关节旋转可观测性",
+      "content": {
+        "zh-CN": {
+          "heading": "骨架拓扑与关节旋转可观测性",
+          "analysis": "上方蓝橙双流把图像和骨架接到旋转解码器，下方三块灰底图用骨段、旋转弧和扇形对照不同子关节数。浅蓝末框把方向校正独立放大，便于联读网络和几何约束。",
+          "draw": "在顶栏画出视频特征和骨架查询的融合路径，将初始旋转与骨方向置信信息分别接入校正模块。下栏依次示意叶关节、单子关节与双子关节，再画校正前后的方向向量。",
+          "revise": "增大右下方向向量及帽号标签间距，分开上栏辅助头与主干转折线。保留三类关节对应的秩值零、二和三，明确单骨轴向扭转及双骨不共线条件。"
+        }
+      }
+    },
+    {
+      "id": "f958eaf3c04d",
+      "title": "Hand in Silhouette: Synthetic-to-Real Multi-View Hand Reconstruction via Binary Masks",
+      "authors": "Leiyao Cui, Lecheng Ruan, Zihang Zhao",
+      "rank": "Paper",
+      "sha256": "18f31c3cb2d58017f2393854140208291cad2948368124eaa8373ad554e2a1e5",
+      "sourcePdfSha256": "0cef8dbe3ea99bc3c720d6cadd50e17dd409831a5a634c44fc9a503f78482d3b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=KGShJUWHMf",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/f958eaf3c04d.png",
+      "paper": "https://openreview.net/forum?id=KGShJUWHMf",
+      "conference": "https://openreview.net/forum?id=KGShJUWHMf",
+      "pdf": "https://openreview.net/pdf?id=KGShJUWHMf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "图与几何 多视图轮廓汇聚与规范空间手部重建",
+      "content": {
+        "zh-CN": {
+          "heading": "多视图轮廓汇聚与规范空间手部重建",
+          "analysis": "左侧黑色轮廓和多彩射线图分路编码，中央橙框按掩码与视角相似度加权，右侧紫框从三维网格转入规范空间，便于追踪位姿和形状的分离。",
+          "draw": "用环绕手部的多个相机平面示意观测，将网格采样点投影到各视图。把两种相似度并列送入归一化权重模块，再接三维聚合、规范化和双输出解码。",
+          "revise": "给双线性采样的引线分配平行通道，放大右上方姿态估计式中的下标。保留空值分支、各视图加权次序、腕关节平移及形状与姿态两项预测。"
+        }
+      }
+    },
+    {
+      "id": "0efaa24b90a8",
+      "title": "Symmetry-Breaking De Novo Crystal Generation via Markovian Jump Diffusion",
+      "authors": "Van Khoa Nguyen, Alexandros Kalousis",
+      "rank": "Paper",
+      "sha256": "2f25767849b6b268ddbc2e3c7ec8571e263483d33b76c8fa28c3f5755b516265",
+      "sourcePdfSha256": "7e664cdeda8f82039be4bbb66007c258067aedcc41680008bfb6ac5280c53f0e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2608.13457v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/0efaa24b90a8.png",
+      "paper": "https://arxiv.org/abs/2608.13457v2",
+      "conference": "https://openreview.net/forum?id=mJr4tXbGvH",
+      "pdf": "https://arxiv.org/pdf/2608.13457v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "图与几何 晶格约束解除与空间群跳变",
+      "content": {
+        "zh-CN": {
+          "heading": "晶格约束解除与空间群跳变",
+          "analysis": "品红楔形区在跳变时刻截止，青色渐变底延续到扩散终点。下方六种晶格线框展示约束形式，右侧三角形内同色方圆标记将空间群的离散变化与连续扩散并置。",
+          "draw": "沿顶端时间箭头标明跳变前后的空间群，画出嵌入青色背景的粉色约束楔形区。在两条竖虚线间标注时间间隔，底排放六种晶格示例，右侧以三角域和混合公式表示离散状态。",
+          "revise": "将六个晶格小框的顶边对齐，放大六方晶格约束公式，并使跳变色带中心与时间虚线重合。保留空间群名称、各约束等式、方圆符号及混合权重的对应关系。"
+        }
+      }
+    }
+  ]
+}

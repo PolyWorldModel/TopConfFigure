@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 38,
+  "pages": 57,
+  "next": "data/agent/comparison/39.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "0b4a3b19eb6e",
+      "title": "SketchXAI: A First Look at Explainability for Human Sketches",
+      "authors": "Zhiyu Qu, Yulia Gryaditskaya, Ke Li, Kaiyue Pang, Tao Xiang, Yi-Zhe Song",
+      "rank": "Paper",
+      "sha256": "56cfd69b4af878f5984acf5f407bdf5a164ede05ac6565f18807ebc4d6883988",
+      "sourcePdfSha256": "15adc1dc32dcfbafaf9e313e37980f2b7ae929d2e69f6bc1ca7fc6f6ed74c60c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2304.11744v1",
+      "venue": "CVPR",
+      "year": 2023,
+      "image": "gallery/2023/CVPR/0b4a3b19eb6e.png",
+      "paper": "https://arxiv.org/abs/2304.11744v1",
+      "conference": "https://openaccess.thecvf.com/content/CVPR2023/html/Qu_SketchXAI_A_First_Look_at_Explainability_for_Human_Sketches_CVPR_2023_paper.html",
+      "pdf": "https://arxiv.org/pdf/2304.11744v1#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 自行车草图的静态解释与多路径反演",
+      "content": {
+        "zh-CN": {
+          "heading": "自行车草图的静态解释与多路径反演",
+          "analysis": "灰色虚线隔开左侧九宫格与右侧迭代序列，左栏按解释类型分行，右栏用固定颜色追踪同一笔画。逐帧百分数让读者能同时比较构形变化与分类器响应。",
+          "draw": "左上用简笔草图引出分类问题，下面依次排显著图、自注意力与规则扰动示例。右上拆开彩色笔画，下方用平行箭头串起不同起点的优化轨迹，给各帧右上角标上对应百分数。",
+          "revise": "把左栏竖排的方法名移到各格下方，给右侧帧内的分数留出独立空白，避免和车把笔画相碰。各路径的笔画颜色、原始位置变化、分数与中间跳步标记均须保留。"
+        }
+      }
+    },
+    {
+      "id": "4a0788b7db64",
+      "title": "Structured Sparsity Learning for Efficient Video Super-Resolution",
+      "authors": "Bin Xia, Jingwen He, Yulun Zhang, Yitong Wang, Yapeng Tian, Wenming Yang, Luc Van Gool",
+      "rank": "Paper",
+      "sha256": "d3b05bf0d4b3fde6d4affa0bd09731913d0bea55568358fd3aa1973fc00b372c",
+      "sourcePdfSha256": "3918d849d6d48433cfc7bb9ede048a7f3ad018fa467f1225feacc77f393a5ea8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2206.07687v3",
+      "venue": "CVPR",
+      "year": 2023,
+      "image": "gallery/2023/CVPR/4a0788b7db64.png",
+      "paper": "https://arxiv.org/abs/2206.07687v3",
+      "conference": "https://openaccess.thecvf.com/content/CVPR2023/html/Xia_Structured_Sparsity_Learning_for_Efficient_Video_Super-Resolution_CVPR_2023_paper.html",
+      "pdf": "https://arxiv.org/pdf/2206.07687v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 残差块四种通道裁剪方案",
+      "content": {
+        "zh-CN": {
+          "heading": "残差块四种通道裁剪方案",
+          "analysis": "浅橙、蓝灰、浅绿和粉红底条将四种残差结构上下对齐，特征图叠片与带编号网格相间排列，便于沿同一列检查保留的通道。",
+          "draw": "以完整残差块作首行基准，随后逐行画跳过末层裁剪、结构对齐和稀疏连接，用相同编号标出对应通道，在最下行单独画选择支路。",
+          "revise": "将小网格周围的红色通道编号放大，拉开末行下方选择连线与图题的距离，保持各行叠片数量、卷积矩阵形状和跳连加法位置。"
+        }
+      }
+    },
+    {
+      "id": "b88c1cd7c4b8",
+      "title": "Auto-Encoded Supervision for Perceptual Image Super-Resolution",
+      "authors": "MinKyu Lee, Sangeek Hyun, Woojin Jun, Jae-Pil Heo",
+      "rank": "Paper",
+      "sha256": "2b4dc15b5c53e15a649bc4277f80248117a8927e9391111cd1156df23d6117d7",
+      "sourcePdfSha256": "4b58d677333ca00ac76c1eeb81cefaae7ce1753f99cae13b375ed28b7fdc4166",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.00124v2",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/b88c1cd7c4b8.png",
+      "paper": "https://arxiv.org/abs/2412.00124v2",
+      "conference": "https://openaccess.thecvf.com/content/CVPR2025/html/Lee_Auto-Encoded_Supervision_for_Perceptual_Image_Super-Resolution_CVPR_2025_paper.html",
+      "pdf": "https://arxiv.org/pdf/2412.00124v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 用椭圆收缩对照两种超分辨率引导",
+      "content": {
+        "zh-CN": {
+          "heading": "用椭圆收缩对照两种超分辨率引导",
+          "analysis": "浅蓝预测空间和灰色解空间构成首栏图例。中栏黄色椭圆逐渐收窄，右栏绿色椭圆保持宽度，配合红线长度变化把保真偏差与感知方差分开表达。",
+          "draw": "先在左栏用菱形表示图像、圆点表示保真位置，连接相应网络来源。另两栏固定起始和目标椭圆，在同向斜路径上分别画收窄与保持跨度的中间区域，上方各放对应损失表达式。",
+          "revise": "把下方训练进展标尺与红色说明适当分离，增强黄色虚线和浅底之间的反差。保持各阶段红线的相对长度、菱形类别以及自编码器前后两组符号的对应。"
+        }
+      }
+    },
+    {
+      "id": "28c2abcbb910",
+      "title": "Exploring Spatiotemporal Feature Propagation for Video-Level Compressive Spectral Reconstruction: Dataset, Model and Benchmark",
+      "authors": "Lijing Cai, Zhan Shi, Chenglong Huang, Jinyao Wu, Qiping Li, Zikang Huo, Linsen Chen, Chongde Zi, Xun Cao",
+      "rank": "Paper",
+      "sha256": "8db763fd5436cc9e53ee495a9d049834c830c7818302df6ed42fbf8a57089a93",
+      "sourcePdfSha256": "71a5e724a5d0da583ed67fa062604577746613791136227b76298aa9a3ea22d6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.00611v1",
+      "venue": "CVPR",
+      "year": 2026,
+      "image": "gallery/2026/CVPR/28c2abcbb910.png",
+      "paper": "https://arxiv.org/abs/2603.00611v1",
+      "conference": "https://openaccess.thecvf.com/content/CVPR2026/html/Cai_Exploring_Spatiotemporal_Feature_Propagation_for_Video-Level_Compressive_Spectral_Reconstruction_Dataset_CVPR_2026_paper.html",
+      "pdf": "https://arxiv.org/pdf/2603.00611v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 双光路与三帧光谱重建对照",
+      "content": {
+        "zh-CN": {
+          "heading": "双光路与三帧光谱重建对照",
+          "analysis": "左侧灰底用两条光路交代采集原理，右侧浅黄与浅蓝两行依次对齐掩膜、三帧重建和强度曲线。星标把局部观察点与曲线关联起来，便于比较时间波动。",
+          "draw": "在左栏从光谱立方体画到传感器测量，分两行展示光栅和棱镜的不同配置。右栏按三个连续时刻绘制掩膜叠层、带圆形放大窗的对应帧及星标位置的强度曲线，只在下排标出向中间帧汇聚的传播箭头。",
+          "revise": "给每个放大圆与取样位置增加细引线，缩小胶片彩边以免压过色彩差异。保留两条光路的元件次序、相邻帧向中心帧传递的方向、星标位置和两组曲线的波动形态。"
+        }
+      }
+    },
+    {
+      "id": "a35dfc07eb7a",
+      "title": "Language Modelling with Pixels",
+      "authors": "Phillip Rust, Jonas F. Lotz, Emanuele Bugliarello, Elizabeth Salesky, Miryam de Lhoneux, Desmond Elliott",
+      "rank": "Paper",
+      "sha256": "9b86f21b6e212724647d11620c9b055b566ae6f89fbce45778e12b794f8d443a",
+      "sourcePdfSha256": "a508eb8f93c276106dab7ecb25fd64e84c3073fe90eaeadc21a7765ecc90f262",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2207.06991v2",
+      "venue": "ICLR",
+      "year": 2023,
+      "image": "gallery/2023/ICLR/a35dfc07eb7a.png",
+      "paper": "https://arxiv.org/abs/2207.06991v2",
+      "conference": "https://iclr.cc/virtual/2023/poster/11621",
+      "pdf": "https://arxiv.org/pdf/2207.06991v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 像素文本预训练与微调的双列剖面",
+      "content": {
+        "zh-CN": {
+          "heading": "像素文本预训练与微调的双列剖面",
+          "analysis": "两列从底部文本逐级向上排列，浅蓝编码器处在同一高度。左边灰色斜纹掩码一直对应到重建条带，右边薄荷绿分类头和概率框让读者看清任务输出如何替换。",
+          "draw": "左右各从等宽文本和字符图块起笔，向上对齐投影、位置嵌入及编码阶段。左列给连续遮蔽区覆斜纹并接深蓝解码器，右列保留完整图块序列，用分类标记连到感知机与概率输出。",
+          "revise": "增大底端文本图块中细字符的字号，降低遮蔽格底纹的深度而保留斜线。核对左列可见块与箭头的对应，保持右列分类标记位置、两项概率及上下阅读方向。"
+        }
+      }
+    },
+    {
+      "id": "dd71ca56ad97",
+      "title": "Wasserstein Auto-encoded MDPs: Formal Verification of Efficiently Distilled RL Policies with Many-sided Guarantees",
+      "authors": "Florent Delgrange, Ann Nowé, Guillermo A. Pérez",
+      "rank": "Paper",
+      "sha256": "285eec79d3acb77508930ed95d968bda294397365c3f564794b06f6158d7e7e8",
+      "sourcePdfSha256": "a8b58da11e908ece961b783939ae0a6ac002bf38c3c021270d2cabc4ae5ae4ae",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2303.12558v2",
+      "venue": "ICLR",
+      "year": 2023,
+      "image": "gallery/2023/ICLR/dd71ca56ad97.png",
+      "paper": "https://arxiv.org/abs/2303.12558v2",
+      "conference": "https://iclr.cc/virtual/2023/poster/11247",
+      "pdf": "https://arxiv.org/pdf/2303.12558v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 原空间与潜空间的策略映射对照",
+      "content": {
+        "zh-CN": {
+          "heading": "原空间与潜空间的策略映射对照",
+          "analysis": "两幅图都以浅蓝和浅绿划分原空间与潜空间，黑色实箭头追踪状态、动作和后继状态。红色点线跨过可比较的量，使距离与随机映射一眼可辨。",
+          "draw": "并列绘制两种策略执行方式，沿纵向对齐状态、动作和下一状态。为原空间与潜空间分配固定底色，跨区标明映射，在右图多留一列给稳态样本及其演化。",
+          "revise": "拉开底排带星号变量与红色损失下标之间的空隙，加深浅绿底上的采样标注。保持两幅图动作映射方向的差别，保留奖励距离、转移距离和右图额外的稳态关系。"
+        }
+      }
+    },
+    {
+      "id": "292127107db6",
+      "title": "Boosting Differentiable Causal Discovery via Adaptive Sample Reweighting",
+      "authors": "An Zhang, Fangfu Liu, Wenchang Ma, Zhibo Cai, Xiang Wang, Tat-seng Chua",
+      "rank": "Paper",
+      "sha256": "bd1917127490d3895be47f7f9915b64a104df0c97bad45b9e799b0326ec042a0",
+      "sourcePdfSha256": "6d1f7ab07ffe12a4632aba970ea4d2182ab41d6437e638e067cb7da49e0adae5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2303.03187v1",
+      "venue": "ICLR",
+      "year": 2023,
+      "image": "gallery/2023/ICLR/292127107db6.png",
+      "paper": "https://arxiv.org/abs/2303.03187v1",
+      "conference": "https://iclr.cc/virtual/2023/poster/10711",
+      "pdf": "https://arxiv.org/pdf/2303.03187v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 三种噪声配比下的因果链恢复",
+      "content": {
+        "zh-CN": {
+          "heading": "三种噪声配比下的因果链恢复",
+          "analysis": "淡黄框固定真实三节点链和噪声方程，浅绿框用两行三列展示估计图。红色箭头突出错误连接，图下距离值便于核对结构偏差。",
+          "draw": "左侧把真实图放在生成方程上方，用红蓝字区分混合分量。右侧统一三节点坐标，按方法分行、按比例分列，下接各图对应的结构汉明距离。",
+          "revise": "给每列底部的两种概率留出间隙，适当加粗距离数字。须保留右上角反向边与缺失边的组合、所有噪声分布参数以及六幅图各自的距离值。"
+        }
+      }
+    },
+    {
+      "id": "6e65aa980889",
+      "title": "Gaining Wisdom from Setbacks: Aligning Large Language Models via Mistake Analysis",
+      "authors": "Kai Chen, Chunwei Wang, Kuo Yang, Jianhua Han, Lanqing Hong, Fei Mi, Hang Xu, Zhengying Liu, Wenyong Huang, Zhenguo Li, Dit-Yan Yeung, Lifeng Shang, Xin Jiang, Qun Liu",
+      "rank": "Paper",
+      "sha256": "7a37fa254bef25ed5eb843eb672748910a82b5b804861d44675947c0d6bf03da",
+      "sourcePdfSha256": "20b4be70346f3827fcc4bd0d570fcfe12c973a64c4f0fd70e387856a6cf249ce",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.10477v6",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/6e65aa980889.png",
+      "paper": "https://arxiv.org/abs/2310.10477v6",
+      "conference": "https://iclr.cc/virtual/2024/poster/18375",
+      "pdf": "https://arxiv.org/pdf/2310.10477v6#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 四种语言模型对齐流程与错误分析回路",
+      "content": {
+        "zh-CN": {
+          "heading": "四种语言模型对齐流程与错误分析回路",
+          "analysis": "灰色分栏让短流程上下叠放、长流程纵向贯通，黄色虚框统一指令和反馈的表示。底部浅绿条归纳各自学习内容，右栏单独划出训练和推理。",
+          "draw": "把两种直接微调流程叠在左栏，偏好排序和奖励反馈放在中栏，最右栏分列错误分析训练与引导推理。用表情区分反馈类型，给每套方法配一条对齐的学习目标摘要。",
+          "revise": "略减右侧灰底斜体字的视觉重量，使分析回线与旁注保持间隔。区分偏好奖励回路和错误分析微调回路，保留是否触发的两种状态及独立的推理指令入口。"
+        }
+      }
+    }
+  ]
+}

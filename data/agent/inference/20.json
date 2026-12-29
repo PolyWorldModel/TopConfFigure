@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 20,
+  "pages": 27,
+  "next": "data/agent/inference/21.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "042f1b5d1a2d",
+      "title": "Pre-training Multi-party Dialogue Models with Latent Discourse Inference",
+      "authors": "Yiyang Li, Xinting Huang, Wei Bi, Hai Zhao",
+      "rank": "Paper",
+      "sha256": "eb4a0c561975c9d6fdf2bbd3945e715d48cb907032e312b8b1e9fa3830bc00c5",
+      "sourcePdfSha256": "e61eee0e9bace09b024892ee1353cd85fc3542e00ccf31af0f9321709e02c9da",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/042f1b5d1a2d.png",
+      "paper": "https://aclanthology.org/2023.acl-long.533/",
+      "conference": "https://aclanthology.org/2023.acl-long.533/",
+      "pdf": "https://aclanthology.org/2023.acl-long.533.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 对话轮次推断与篇章图回路",
+      "content": {
+        "zh-CN": {
+          "heading": "对话轮次推断与篇章图回路",
+          "analysis": "左侧灰色轮次块逐行展开，中部蓝色小柱展示候选分布，右侧两组三角阵列沿斜线对照，橙绿蓝回线标出不同更新与采样路径。",
+          "draw": "将期望与最大化步骤分上下两行区域，按轮次递增摆放候选块，逐行连接概率小图，在右侧用对角分区对照两组篇章分布。",
+          "revise": "将斜排的散度表达式移到矩阵外并用引线指回比较位置，错开底部两组采样说明，保留各轮下标、更新对象及阶段回流方向。"
+        }
+      }
+    },
+    {
+      "id": "acb42455c60d",
+      "title": "Neural Unsupervised Reconstruction of Protolanguage Word Forms",
+      "authors": "Andre He, Nicholas Tomlin, Dan Klein",
+      "rank": "Paper",
+      "sha256": "161fe803174906246a368714c9a35321de3fb59e1dab03edcb57d82b55de2155",
+      "sourcePdfSha256": "d8dbee6a01d93749f20ca48b1a9d7c8ed7d87a9a5837c504560056a3bbb14f28",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/acb42455c60d.png",
+      "paper": "https://aclanthology.org/2023.acl-long.91/",
+      "conference": "https://aclanthology.org/2023.acl-long.91/",
+      "pdf": "https://aclanthology.org/2023.acl-long.91.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 祖语词形重建的期望最大化循环",
+      "content": {
+        "zh-CN": {
+          "heading": "祖语词形重建的期望最大化循环",
+          "analysis": "黑白线框将左侧生成模型与右侧推断步骤分区，灰底框突出关键词形。右栏的回路串起编辑与替换估计，旁出的水平箭头通往候选条形图和最终重建。",
+          "draw": "左栏上下画字符对齐及祖形分支树，右栏按四格布置候选推断、重建选择和两项编辑计算。以有向折线闭合更新过程，另用水平条长表现不同候选的相对权重。",
+          "revise": "加粗过细的字符对齐线，增大音标和公式下标，避免右侧回路与分框边缘粘连。保留六个子图编号、逐字符编辑、候选条形长度和最大值选择出口。"
+        }
+      }
+    },
+    {
+      "id": "1a9d7f4fd411",
+      "title": "Improved Logical Reasoning of Language Models via Differentiable Symbolic Programming",
+      "authors": "Hanlin Zhang, Jiani Huang, Ziyang Li, Mayur Naik, Eric Xing",
+      "rank": "Findings",
+      "sha256": "dbdaab6bd9c640f79718624bf9317c53d8e9866fc50ab820aa1386a757e281fc",
+      "sourcePdfSha256": "0e905eab4aad502db2c52ef9a4ba2b6a0d163036e69a1f07294c89aa1de4ac7b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/1a9d7f4fd411.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.191/",
+      "conference": "https://aclanthology.org/2023.findings-acl.191/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.191.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 概率事实到符号推理的双损失回路",
+      "content": {
+        "zh-CN": {
+          "heading": "概率事实到符号推理的双损失回路",
+          "analysis": "蓝色故事与提问分占左侧上下两行，黄色事实和查询接入红色推理模块，紫框给出预测。顶部回流线将两种损失与参数更新联系起来。",
+          "draw": "按输入、关系提取、概率事实、规则推理、答案五列组织画面。沿底边单列问题和查询，在末端对齐预测与真值，把损失汇合后的梯度线绕到顶边。",
+          "revise": "提高浅黄概率数字对比度，为规则分隔线两侧增加留白。保留所有关系参数的次序、查询变量、概率值和两条梯度箭头各自指向的模块。"
+        }
+      }
+    },
+    {
+      "id": "c9737917747f",
+      "title": "Recursion of Thought: A Divide-and-Conquer Approach to Multi-Context Reasoning with Language Models",
+      "authors": "Soochan Lee, Gunhee Kim",
+      "rank": "Findings",
+      "sha256": "027cece1d1d9a66f4d98e6668d5660cb8f47c7c9aae24e00724feb25812131da",
+      "sourcePdfSha256": "7df171e22ee47a844beab6bd23859bb84d0f986cbbceb4fe1b713de693f83c2f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/c9737917747f.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.40/",
+      "conference": "https://aclanthology.org/2023.findings-acl.40/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.40.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 递归加法的子题调用与回填",
+      "content": {
+        "zh-CN": {
+          "heading": "递归加法的子题调用与回填",
+          "analysis": "灰色横表分三层错落展开，粉色思考标记牵出向下的子题，蓝色虚线框和回箭头指出答案填回位置，能按调用顺序追踪五个上下文。",
+          "draw": "在最高一行标出原题及各次子问，把新建上下文排到相应触发点下方，分用粉色下行弧线和蓝色上行弧线表示调用及答案回传。",
+          "revise": "增加中层两个表格间的横向留白，将回传弧线避开上标和表头，逐一保留五个上下文编号、算式、停止标记及答案插入位置。"
+        }
+      }
+    },
+    {
+      "id": "fa8abe09b9a2",
+      "title": "An Expert is Worth One Token: Synergizing Multiple Expert LLMs as Generalist via Expert Token Routing",
+      "authors": "Ziwei Chai, Guoyin Wang, Jing Su, Tianjie Zhang, Xuanwen Huang, Xuwu Wang, Jingjing Xu, Jianbo Yuan, Hongxia Yang, Fei Wu, Yang Yang",
+      "rank": "Paper",
+      "sha256": "a3b39d76ed5b93d2345b8206501fa83b009b64c6f9661b477973eff4338ea7a6",
+      "sourcePdfSha256": "62056f08a6b24cc40eb76a6b0472a8c0925243d8c41b02fd4405a2ef996e2c3d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/fa8abe09b9a2.png",
+      "paper": "https://aclanthology.org/2024.acl-long.614/",
+      "conference": "https://aclanthology.org/2024.acl-long.614/",
+      "pdf": "https://aclanthology.org/2024.acl-long.614.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 专家词元触发的对话模型切换",
+      "content": {
+        "zh-CN": {
+          "heading": "专家词元触发的对话模型切换",
+          "analysis": "灰色普通词元和三色专家词元在中间上下叠放，左边图标与行色对应，绿色得分条经虚线放大到对话中，标清接管回答的专家。",
+          "draw": "将专家库贴在扩展输出头旁，逐行配色并画出对应得分条，在右侧按轮次排布对话，把选中的专家词元、激活标志和后续回答用同色关联。",
+          "revise": "调深浅绿回答文字并给切换箭头留出独立空隙，保留普通词元和专家词元共同预测的结构、各行分值相对长度与第二位专家的接管位置。"
+        }
+      }
+    },
+    {
+      "id": "7efd20b98be7",
+      "title": "Explanation-aware Soft Ensemble Empowers Large Language Model In-context Learning",
+      "authors": "Yue Yu, Jiaming Shen, Tianqi Liu, Zhen Qin, Jing Nathan Yan, Jialu Liu, Chao Zhang, Michael Bendersky",
+      "rank": "Paper",
+      "sha256": "3f112fbe72de9fe0d690c2870a449f75e55916cada41e2514967477bc35ae647",
+      "sourcePdfSha256": "93f4b816aae10b68eecd7569ebd14195b1459df0f15d0d79ae0f687efa667b44",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/7efd20b98be7.png",
+      "paper": "https://aclanthology.org/2024.acl-long.755/",
+      "conference": "https://aclanthology.org/2024.acl-long.755/",
+      "pdf": "https://aclanthology.org/2024.acl-long.755.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 解释权重与答案概率逐列汇合",
+      "content": {
+        "zh-CN": {
+          "heading": "解释权重与答案概率逐列汇合",
+          "analysis": "左侧粉绿底分开示范题和测试题，中段黄蓝卡片配对解释与答案，右上权重正对右下概率色列，乘号和求和节点展示两路信息的结合。",
+          "draw": "让模型从同一测试题展开多张解释卡，按卡片上下区分别引出双色虚线，右侧逐列对齐解释权重和各选项概率，再连接到总预测。",
+          "revise": "把解释卡到两路模型的交叉虚线分出不同入口，增大权重行与乘号间距，保持每张卡的答案、各列权重、选项顺序及最终预测。"
+        }
+      }
+    },
+    {
+      "id": "40d5d9211c17",
+      "title": "Identifying Semantic Induction Heads to Understand In-Context Learning",
+      "authors": "Jie Ren, Qipeng Guo, Hang Yan, Dongrui Liu, Quanshi Zhang, Xipeng Qiu, Dahua Lin",
+      "rank": "Findings",
+      "sha256": "c4b757536eea6763d4dde78bedd6a12f3185e998f32faf5c6e0b9043eb7d58ac",
+      "sourcePdfSha256": "181479d1978b9e49eb151988cb31ca38e8c9f8cf74160087ce278e836f5d0cd8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/40d5d9211c17.png",
+      "paper": "https://aclanthology.org/2024.findings-acl.412/",
+      "conference": "https://aclanthology.org/2024.findings-acl.412/",
+      "pdf": "https://aclanthology.org/2024.findings-acl.412.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 词元跳线对照复制、句法与语义归纳",
+      "content": {
+        "zh-CN": {
+          "heading": "词元跳线对照复制、句法与语义归纳",
+          "analysis": "灰白相间的三行对齐同一开头的词元格，浅绿强调匹配位置或关系头，浅蓝与下划线突出对应词及输出。上下两侧的折线把注意位置和后续预测分开呈现。",
+          "draw": "按复制、句法依存、语义关系分成三条横带，左栏列机制与关系三元组，右栏逐词排虚线小格。把回看路径放在句子上方，下方分别画复制实线和关系引导的虚线。",
+          "revise": "增加第二、三行词元格下的空白，错开短程和长程虚线的箭头。维持三句原词序、关系头尾、输出下划线，并保留最后一行源词与预测词的不同词形。"
+        }
+      }
+    },
+    {
+      "id": "4eb96f2bc044",
+      "title": "Efficient Domain Adaptation for Non-Autoregressive Machine Translation",
+      "authors": "WangJie You, Pei Guo, Juntao Li, Kehai Chen, Min Zhang",
+      "rank": "Findings",
+      "sha256": "e87fc8349d2f2142d9442348bcb83a9fa38a56b1be2e00b751aca4b778a7a0e9",
+      "sourcePdfSha256": "812a071d04473d0f0f2231b9b9180f94cfe17c00931961c26c35ae71b720a238",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/4eb96f2bc044.png",
+      "paper": "https://aclanthology.org/2024.findings-acl.810/",
+      "conference": "https://aclanthology.org/2024.findings-acl.810/",
+      "pdf": "https://aclanthology.org/2024.findings-acl.810.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 键值库更新与双分布插值",
+      "content": {
+        "zh-CN": {
+          "heading": "键值库更新与双分布插值",
+          "analysis": "上排三张表依次给出原库、更新库与近邻距离，红虚框和删除线突出条目变化。右下橙黄柱形在同一组候选词上堆叠，直观显示两项预测如何合并。",
+          "draw": "沿顶边排出两张键值表和一张距离表，用浅橙圆点列表示向量，虚框标出更新行。下方从输入向上连接建库与查询，用同序柱形展示两种分布和合成结果。",
+          "revise": "把两类箭头的图例放进空白区，并加粗元网络旁过细的斜线。保持训练与解码路径可区分，逐项保留检索距离、候选词顺序及两个互补权重的对应关系。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 52,
+  "pages": 56,
+  "next": "data/agent/pipeline/53.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "17811b0d52ee",
+      "title": "SceneBloom: Agentic Indoor Environment Generation with Realistic and Diverse Layouts for Embodied Learning",
+      "authors": "Yuhan Liu, Lianhui Qin, Shenji Wan",
+      "rank": "Paper",
+      "sha256": "4a4b8344fa6ec622e3de7d0d10101b888eb1da934ced4299c8b7cb68b7055969",
+      "sourcePdfSha256": "85304f47a7ca653a9444cf0f223e8a05a38967b3405abcdd924981714d776fbd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.32978v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/17811b0d52ee.png",
+      "paper": "https://arxiv.org/abs/2610.32978v1",
+      "conference": "https://openreview.net/forum?id=WmKScf8BXx",
+      "pdf": "https://arxiv.org/pdf/2610.32978v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 卧室分区提案与空间关系编译",
+      "content": {
+        "zh-CN": {
+          "heading": "卧室分区提案与空间关系编译",
+          "analysis": "蓝底采样区以蓝、橙、绿三色标识睡眠、工作与收纳区，暖色编译区沿用分区色。上方虚线传递物体关系，下方实线传递几何布局，两路在编译器会合后通往房间视图。",
+          "draw": "左侧竖排房间描述和检索布局，接入分区图与逐区提示，再以同色边框展示各区生成提案。由提案向上提取朝向和对齐关系，向右恢复三维布局，合并后绘制家具平面与多个房间视角。",
+          "revise": "给工作区的家具列表和最终平面上的桌椅引线留出横向间距，增强橙色关系虚线对比。维持三区颜色对应、关系约束汇入几何编译器的位置和右侧不同观察视角。"
+        }
+      }
+    },
+    {
+      "id": "7a8bb37344b0",
+      "title": "Principia: Test-Time Hypotheses to Principle Construction for Scientific Discovery",
+      "authors": "Dongki Kim, Sangwoo Park, Jinheon Baek, Soyeong Jeong, Sung Ju Hwang",
+      "rank": "Paper",
+      "sha256": "634bc9a75e9738594c4fb51ed0f3c596b05b90c86791059c22e7ee346fc067aa",
+      "sourcePdfSha256": "d17a2bc83abbb7b016abde00d6abbf61b8e60dbf0b1fb61b0d6ec185d55b2b30",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.32195v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/7a8bb37344b0.png",
+      "paper": "https://arxiv.org/abs/2610.32195v1",
+      "conference": "https://openreview.net/forum?id=G2nehA5BO3",
+      "pdf": "https://arxiv.org/pdf/2610.32195v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 比较证据到假设修订的折返流程",
+      "content": {
+        "zh-CN": {
+          "heading": "比较证据到假设修订的折返流程",
+          "analysis": "粗黑箭头从左上证据指向右侧聚类，再折回下排归纳与修订。灰色叠卡表示多条假设，红绿升降符号关联局部结构与观察方向，虚线区分存储和生成。",
+          "draw": "把结构样本与观测值按行配对，选取其中两行放大为比较证据。向右接相似性分组，再沿下排从右向左绘制簇内归纳、检索和新观测修订，用虚线返回假设区。",
+          "revise": "调整左下假设生成文字与虚线的间距，扩大簇内结构式和升降指示之间的空白。保留各样本观测编号、效应方向及检索和存储两条独立路径。"
+        }
+      }
+    },
+    {
+      "id": "1ec4955cd621",
+      "title": "WorldExpand: Building Coherent 3D Worlds via Sparse Joint Panoramic Expansion",
+      "authors": "Yuyang Yin, Chenjie Cao, Xuhui Zuo, Yuning Gong, Pengfei Wang, Junta Wu, Zhenwei Wang, Yao Zhao, Tengfei Wang, Yunchao Wei, Chunchao Guo",
+      "rank": "Paper",
+      "sha256": "ac661c96f312c54b2d4c393e47f00cca063ecf552928ef244f64950600b8f64d",
+      "sourcePdfSha256": "034bc420a47153b434332b1e2fb675a492dd349b1b9cf280a7f166405b57d36a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=YAV7X1GQDH",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/1ec4955cd621.png",
+      "paper": "https://openreview.net/forum?id=YAV7X1GQDH",
+      "conference": "https://openreview.net/forum?id=YAV7X1GQDH",
+      "pdf": "https://openreview.net/pdf?id=YAV7X1GQDH#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 四视点全景扩展与深度对齐",
+      "content": {
+        "zh-CN": {
+          "heading": "四视点全景扩展与深度对齐",
+          "analysis": "蓝橙绿三栏分别承载视点选择、联合生成与三维重建。四种视点颜色从投影小图延伸到注意力块和局部点云，右下大幅俯视结果展示整合后的空间。",
+          "draw": "从文字生成的全景示意起笔，依次画出候选点、覆盖评分与四象限选择。中栏穿插全局和局部层，按相同色序排列生成视图，右栏将透视深度和输入全景深度接入对齐模块。",
+          "revise": "增大左栏已见与未见区域色块的明度差，拉开候选星号与图框。保持四个视点的颜色和编号、局部层选择位置、透视视图数量表达式与冻结标志。"
+        }
+      }
+    },
+    {
+      "id": "8d8b2f9941cb",
+      "title": "Radioactive Feedback: Tracing Models Trained by Label-Only LLM Supervision",
+      "authors": "Yuejia Li, JunHeng Li, Hao Wu, Ke He, Mang Ye",
+      "rank": "Paper",
+      "sha256": "48cf4039c38de36a71a80b2d60682307fd8e1081839898f76417b557eb1acc87",
+      "sourcePdfSha256": "6095b635dd1f560028f41552a709483a3fa1416a8fe79ba0d590f660ab9d066a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.15685v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/8d8b2f9941cb.png",
+      "paper": "https://arxiv.org/abs/2610.15685v1",
+      "conference": "https://openreview.net/forum?id=7NBlFCtd2e",
+      "pdf": "https://arxiv.org/pdf/2610.15685v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 反馈训练闭环与黑盒追踪双层图",
+      "content": {
+        "zh-CN": {
+          "heading": "反馈训练闭环与黑盒追踪双层图",
+          "analysis": "上层蓝区把问答、普通评分与偏好信号合并，红区用上下两组仪表盘表示正负反馈，沿底边回接学生模型。下层绿色横带复用正负符号，把逐项匹配和最终判定连起来。",
+          "draw": "以左蓝右红两块画出评分生成和分组更新，回传箭头沿外框返回学生端。下层并行画出预期偏好与待测回答的提取路径，汇入对齐的匹配行，再分到两张带条件的结论卡。",
+          "revise": "减淡三块斜纹底色并加深浅灰操作标签，把可选的密钥推导路径单独标注。保持正负组更新方向、参数回路，以及检测成立需同时满足两个条件的原始判定逻辑。"
+        }
+      }
+    },
+    {
+      "id": "c2743e4e6618",
+      "title": "Unlocking Traditional TSP Heuristic Guided-Sampling via Neural Instance Modification",
+      "authors": "Wei Huang, Hanchen Wang, Dong Wen, Wenjie Zhang",
+      "rank": "Paper",
+      "sha256": "ab92a856068954931d074b6db5bbc175672b605059a3a92246299f61e0ab5f03",
+      "sourcePdfSha256": "fb3b3014531666243830452be6b0c898101f411e9d5bd40d06060761c713c4e7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=r7DgYVqy1d",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/c2743e4e6618.png",
+      "paper": "https://openreview.net/forum?id=r7DgYVqy1d",
+      "conference": "https://openreview.net/forum?id=r7DgYVqy1d",
+      "pdf": "https://openreview.net/pdf?id=r7DgYVqy1d#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 坐标采样与巡回路径回映闭环",
+      "content": {
+        "zh-CN": {
+          "heading": "坐标采样与巡回路径回映闭环",
+          "analysis": "橙色箭头把原始点集经蓝色修改器引向分布图，再上下分成两组红点样本。黑线只在构造路径后出现，顶端折返箭头将最佳修改实例与可选细化步骤联系起来。",
+          "draw": "固定城市编号，用两块浅橙虚线区分开采样和路径构造。把分布图分叉接到两套修改坐标，各自经相同启发式模块连成环后映回原坐标，末端分列最佳实例与最佳路线。",
+          "revise": "加大每幅小图中红点与编号的距离，将上方折返线的可选说明放到线旁。映回前后须保留各自的访问顺序，让两条路径在原点集上比较，确保回路从最佳修改实例引出。"
+        }
+      }
+    },
+    {
+      "id": "415b373de581",
+      "title": "Learning to Select Source Domains: Proxy-Rewarded Policy Optimization for Molecular OOD Generalization",
+      "authors": "Zhuohao Lin, Kun Li, Jiameng Chen, Jiajun Yu, Duanhua Cao, Yizhen Zheng, Wenbin Hu",
+      "rank": "Paper",
+      "sha256": "7cc270501eb7bb40b22702e1e858e8be3f843044f3e9f6e6cb661fcda22f42c0",
+      "sourcePdfSha256": "88feb804e7f7935ec9aca85b8a814a622120e334fafd7c1961c1aac6868b01f2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.13932v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/415b373de581.png",
+      "paper": "https://arxiv.org/abs/2605.13932v2",
+      "conference": "https://openreview.net/forum?id=NDNTmpXIBj",
+      "pdf": "https://arxiv.org/pdf/2605.13932v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 代理目标筛选与多源适配三阶段图",
+      "content": {
+        "zh-CN": {
+          "heading": "代理目标筛选与多源适配三阶段图",
+          "analysis": "蓝色大区以分子骨架、排序条和相似度热图说明筛选依据，橙区把状态、策略网络和奖励闭合成环，橄榄色末栏以并行矩阵展示全局和子结构两个尺度。",
+          "draw": "按底部连续色箭头划分三段，先从无标签目标和来源池构造代理目标并展开排序表，再画采样子集和代理奖励反馈，最后将所选来源与目标送入共享编码器及两路对齐模块。",
+          "revise": "放大来源排序表的样本量和得分列，给橙色回线增加边距，保留代理与真实目标的标签条件、奖励差值方向、两尺度对齐及权重控制器的位置。"
+        }
+      }
+    },
+    {
+      "id": "16462e150739",
+      "title": "CiteVQA: Benchmarking Evidence Attribution for Trustworthy Document Intelligence",
+      "authors": "Dongsheng Ma, Jiayu Li, Zhengren Wang, Yijie Wang, Jiahao Kong, Weijun Zeng, Jutao Xiao, Jie Yang, Bangrui Xu, Yuhan Wang, Bin Wang, Conghui He",
+      "rank": "Paper",
+      "sha256": "9aaefbf694e7f93828d2b72b34f4c49ede0560d71b0ef8252a7e5b0a65ad835e",
+      "sourcePdfSha256": "e674a951ad8062e66d323ba7be21069b2f188883f7b8946994d7c54978345ede",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=5RupDwqAIh",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/16462e150739.png",
+      "paper": "https://openreview.net/forum?id=5RupDwqAIh",
+      "conference": "https://openreview.net/forum?id=5RupDwqAIh",
+      "pdf": "https://openreview.net/pdf?id=5RupDwqAIh#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 从文档关联到证据消融的四步问答构建",
+      "content": {
+        "zh-CN": {
+          "heading": "从文档关联到证据消融的四步问答构建",
+          "analysis": "桃绿蓝紫四块按先左后右的列序排列，黑实箭在块内串联子步骤，虚箭跨块转向。右下用相同机器人和不同遮挡位置对照证据消融结果，便于辨认关键依据。",
+          "draw": "左上先用同色段落跨文档连线表示聚合，再向下抽取文字、边界框和逻辑关系。沿斜虚箭转到右上生成问答，在右下并列验证和改写环节及两种消融判定。",
+          "revise": "给四周贴边的圆角框增加留白，放大从左下到右上的转向箭头，去掉解析工具的装饰性图标并保留名称。维持证据包三项组成和两类遮挡结果的勾叉对应。"
+        }
+      }
+    },
+    {
+      "id": "fb4802c76b33",
+      "title": "WIDE: Boosting Adaptive LLM Inference via Token-level Dynamic Width Pruning",
+      "authors": "Haozhe Hu, Hao Wu, Peiran Yin, Chao Han, Yunpu Ma, Xiaoyu Shen",
+      "rank": "Paper",
+      "sha256": "63c81c27d554e1e9bd7178d9baf1caa4524a0f224e8e8b46cd8f9bac1a1f66b1",
+      "sourcePdfSha256": "331caef24a464cebd81dcf2254b02d560eafd16793e88fb53685f203daedfa34",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.28418v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/fb4802c76b33.png",
+      "paper": "https://arxiv.org/abs/2607.28418v2",
+      "conference": "https://openreview.net/forum?id=moFf9vJeAN",
+      "pdf": "https://arxiv.org/pdf/2607.28418v2#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 掩码重排与三级矩阵计算跳过",
+      "content": {
+        "zh-CN": {
+          "heading": "掩码重排与三级矩阵计算跳过",
+          "analysis": "上栏用绿色活动格与灰色跳过格展示排序前后的行分布，并保留单独的索引表。下栏从流水线牵出蓝橙紫三个详图，分别解释整块退出、装载跳过和乘加跳过。",
+          "draw": "先画左右操作数、路由掩码、排序掩码和索引，再把输出活动行还原至结果矩阵。下方横排初始化、装载、主循环和写回，以对应色虚线引到三种粒度的计算示例。",
+          "revise": "给排序掩码的分块虚线与行号留出间隔，加大最右下三组硬件说明的字号。维持矩阵维度、索引次序、整块退出条件及不同乘加指令对应的分组行数。"
+        }
+      }
+    }
+  ]
+}

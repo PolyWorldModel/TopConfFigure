@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 9,
+  "pages": 29,
+  "next": "data/agent/method/10.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8e4c1934696c",
+      "title": "Student-Informed Teacher Training",
+      "authors": "Nico Messikommer, Jiaxu Xing, Elie Aljalbout, Davide Scaramuzza",
+      "rank": "Paper",
+      "sha256": "ec3744d60d1437b1dbe1ad182ed26f8d9a5a54a9837d623f7341c575590bb9e5",
+      "sourcePdfSha256": "cb1a707a368d82a023331f786c99c2d36c0953dab925862c9ebea4d9077e1fd3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Dzh0hQPpuf",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/8e4c1934696c.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/a8223b0ad64007423ffb308b0dd92298-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30431",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/a8223b0ad64007423ffb308b0dd92298-Paper-Conference.pdf#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 三角损失总览与三阶段冻结状态",
+      "content": {
+        "zh-CN": {
+          "heading": "三角损失总览与三阶段冻结状态",
+          "analysis": "首栏三角连线汇总三条网络的关系，黄红蓝分别突出惩罚、散度损失和对齐损失。其余栏沿用梯形、圆形和方形，灰色填充让各阶段冻结范围直接可比。",
+          "draw": "先以三角形安放三路动作输出，向上延伸各自的模块与观测框。再按采样、策略更新和对齐分三栏展开，统一隐藏表示与动作层的高度，沿用总览的彩色损失箭头。",
+          "revise": "把总览左下并行的红黄斜线略微分开，避免惩罚与损失文字相碰。按阶段逐个核对灰色冻结框、带帽变量和观测来源，保留虚线梯度方向及末栏三组蓝色配对关系。"
+        }
+      }
+    },
+    {
+      "id": "018483d29adb",
+      "title": "FALCON: Few-step Accurate Likelihoods for Continuous Flows",
+      "authors": "Danyal Rehman, Tara Akhound-Sadegh, Artem Gazizov, Yoshua Bengio, Alexander Tong",
+      "rank": "Paper",
+      "sha256": "a943f28c7038384a78c4d2ed99d54c2cfa7feca5f801e2cf33b048818e4a5809",
+      "sourcePdfSha256": "a1079def3d1af28bc5374378a47f3439f907ff6ec0ed2d9fabc97415a2ba824a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=FbssShlI4N",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/018483d29adb.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/72bcad2c3fe7625fc233fabe84a6d7ef-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010585",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/72bcad2c3fe7625fc233fabe84a6d7ef-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 从偏置目标到重加权密度的轨迹图",
+      "content": {
+        "zh-CN": {
+          "heading": "从偏置目标到重加权密度的轨迹图",
+          "analysis": "紫色侧向密度依次标出源分布、偏置目标与校正结果。多条细轨迹中突出一条深蓝曲线，红蓝短箭头标局部方向，浅色真实密度叠层使校正前后能直接比较。",
+          "draw": "沿水平方向依次放三条纵向密度轮廓，前两条之间用半透明曲线连接样本，选一条加粗标出两个时刻及方向。后两条间插入自归一化重要性采样公式，两处目标都叠加真实密度。",
+          "revise": "把高亮轨迹下方的蓝色向量文字与红色斜标注拉远，给末列密度右侧留白。保留所有峰的高度关系、真实密度参照、采样权重分母及两段箭头的实际方向。"
+        }
+      }
+    },
+    {
+      "id": "9fc742735d65",
+      "title": "Fast training of accurate physics-informed neural networks without gradient descent",
+      "authors": "Chinmay Datar, Taniya Kapoor, Abhishek Chandra, Qing Sun, Erik Bolager, Iryna Burak, Anna Veselovska, Massimo Fornasier, Felix Dietrich",
+      "rank": "Paper",
+      "sha256": "58bbcc51218d34fbd21358b6ed86ff8a5763c3bf7876019e64b702d541e5e2de",
+      "sourcePdfSha256": "ee5a46cdc22ef686132b956cc573e0b9fd969544c1c1f179b8889b07c7517ac7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=3VdSuh3sie",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/9fc742735d65.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ab435f7130455143fd9489f389777552-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10011637",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ab435f7130455143fd9489f389777552-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 时空分离网络与三项损失对应图",
+      "content": {
+        "zh-CN": {
+          "heading": "时空分离网络与三项损失对应图",
+          "analysis": "蓝橙渐变边框内用蓝色标冻结空间基、橙色标随时间变化的系数，两边曲线逐色对应。右框把总损失分成三段，下括号分别指向相应求解方法。",
+          "draw": "以小型网络为中心，左放空间基函数曲线，右放同色成对的时间系数曲线，底部写加权和并标出冻结一侧。另一面板横排三项损失，在每个下括号正下方接入相应处理框。",
+          "revise": "稍放宽右侧三项损失之间的距离，确保每个下括号与下方文字框对齐。保留空间参数的冻结标志、时间系数颜色对应及方程项、边界项和初值项各自的求解方式。"
+        }
+      }
+    },
+    {
+      "id": "d73aefc7a6ae",
+      "title": "Scaling Atomistic Protein Binder Design with Generative Pretraining and Test-Time Compute",
+      "authors": "Kieran Didi, Zuobai Zhang, Guoqing Zhou, Danny Reidenbach, Zhonglin Cao, Sooyoung Cha, Tomas Geffner, Christian Dallago, Jian Tang, Michael M. Bronstein, Martin Steinegger, Emine Kucukbenli, Arash Vahdat, Karsten Kreis",
+      "rank": "Paper",
+      "sha256": "6b65ae03eecddcb20171f556cf61f537db868b01ef2a7d7e26e7f464222a11fa",
+      "sourcePdfSha256": "efdfebbdcb7809e2ff7228f350cb7e49a7ca2df8330b389f8b88fdc8940898dd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=qmCpJtFZra",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/d73aefc7a6ae.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/639d992f819c2b40387d4d5170b8ffd7-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007211",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/639d992f819c2b40387d4d5170b8ffd7-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 结构快照与分支轨迹的上下对照",
+      "content": {
+        "zh-CN": {
+          "heading": "结构快照与分支轨迹的上下对照",
+          "analysis": "上层四个白底立体结构由粗灰箭头串联，下层在深紫色场中以青、黄曲线强调路径分叉。右下四排浅橙框与末端勾叉对齐，能沿线读出各路径的去向。",
+          "draw": "上半幅沿一条中线依次排出四幅结构快照，把阶段名嵌入连接箭头。下半幅用有色背景衬托不同线型的分支轨迹，竖点线划分阶段，右端以引线分别接入四排判断框。",
+          "revise": "增强蓝色点线与亮紫背景的明暗差，给右侧四条引线留出更宽的转折区。保持各节点原始位置、橙线终点、路径中途两个叉号及末列勾叉对应关系。"
+        }
+      }
+    },
+    {
+      "id": "d17525a6c02b",
+      "title": "Semi-Supervised Preference Optimization with Limited Feedback",
+      "authors": "Seonggyun Lee, Sungjun Lim, Seojin Park, Soeun Cheon, Kyungwoo Song",
+      "rank": "Paper",
+      "sha256": "df0b6c3255fa687c0f1a169d1c9cf53d28c9f4b36fa5eabcaa4eb891f9870c05",
+      "sourcePdfSha256": "209df46f2cb994a8da19fee06d7dd5cc5fc92bd4850b16479b725f3405684273",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=ghwxbTx7do",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/d17525a6c02b.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/543ec10715d964122ab7cb15f648772b-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008126",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/543ec10715d964122ab7cb15f648772b-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 阈值线两侧的偏好伪标记",
+      "content": {
+        "zh-CN": {
+          "heading": "阈值线两侧的偏好伪标记",
+          "analysis": "绿色圆点与橙色叉号以虚线配对，蓝色三角表示未配对样本。中段三角变色并落在红线两侧，末段竖箭头由线向外伸展，把分组和优化两个动作分开呈现。",
+          "draw": "从左到右安排原始配对、伪标记和偏好优化三幕。给独立样本使用第三种形状，进入中段只改变其颜色和纵向位置。将红色阈值线延伸至末段，画出上下两组背向的竖箭头。",
+          "revise": "让右侧标题避开竖箭头，压低大块渐变底的饱和度并加深粉色组名。不要把三角换成圆叉，维持原始配对虚线、阈值上下关系及末段各箭头方向。"
+        }
+      }
+    },
+    {
+      "id": "42e91a278654",
+      "title": "Taming Momentum: Rethinking Optimizer States Through Low-Rank Approximation",
+      "authors": "Zhengbo Wang, Jian Liang, Ran He, Zilei Wang, Tieniu Tan",
+      "rank": "Paper",
+      "sha256": "0bbed5907cdf201bfae62ae55d8d60124fa108f1750790f91b0d16e8016f1297",
+      "sourcePdfSha256": "9b51c265aeff920ebf46f997e0b4edbc4ba740e093fc15a91c794711ff23e9cd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=9Q0dNBYeEY",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/42e91a278654.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/2f4b6febe0b70805c3be75e5d6a66918-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10011115",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2f4b6febe0b70805c3be75e5d6a66918-Paper-Conference.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 在线梯度流与低秩分解的公式对照",
+      "content": {
+        "zh-CN": {
+          "heading": "在线梯度流与低秩分解的公式对照",
+          "analysis": "米色虚框内，左侧用蓝色双向箭头对照动量更新与回归目标，中间宽箭头导向双色梯形组成的低秩因子。两侧的输入流和下方更新式相互对应，便于核对变量变化。",
+          "draw": "把原始递推式和等价目标上下排在左栏，用双头箭头相连。以横向大箭头指向右栏，把单一方块拆成上下相接的两块梯形，保留两侧的时间序列输入，在各模块下方分别对齐更新公式。",
+          "revise": "将右下两个长公式的偏导分式放大，增加第二行距底边的余量。保留因子乘积次序、两处二阶项的逆、时间索引和双向等价箭头，避免与单向压缩箭头混用。"
+        }
+      }
+    },
+    {
+      "id": "1186dde2587b",
+      "title": "TROLL: Trust Regions Improve Reinforcement Learning for Large Language Models",
+      "authors": "Philipp Becker, Niklas Freymuth, Serge Thilges, Fabian Otto, Gerhard Neumann",
+      "rank": "Paper",
+      "sha256": "01bd6074ea227698dac8bd9bb35fb7c5862ff07e74961d3f05d632355e53083a",
+      "sourcePdfSha256": "41a6fe816674c2a64db5c21adebfb9a19fc7d909026f82a058c6c84af9a4f3df",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=X9D5MVpPJ9",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/1186dde2587b.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/56fbf5a2109a6c17372209c9fa698857-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008998",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/56fbf5a2109a6c17372209c9fa698857-Paper-Conference.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 信赖域投影的双分布输入图",
+      "content": {
+        "zh-CN": {
+          "heading": "信赖域投影的双分布输入图",
+          "analysis": "上排黑色柱形轮廓展示模型输出与稀疏化结果，橙框内的蓝色分区存放上下文和旧概率。两条灰箭头流入绿色约束框，说明投影同时使用当前与历史分布。",
+          "draw": "从左到右画模型、概率柱组、稀疏化箭头、投影框和结果柱组。下方安排两个并列缓存单元，让上下文向上连接模型，让旧概率从侧面接到投影框。",
+          "revise": "分开投影框内目标函数和约束两行的下标，增加右侧输出柱与等号之间的留白。保留两个散度各自的参数次序、容差不等式和三组概率柱的相对高度。"
+        }
+      }
+    },
+    {
+      "id": "0e6c5b745e2f",
+      "title": "A Joint Diffusion Model with Pre-Trained Priors for RNA Sequence-Structure Co-Design",
+      "authors": "Xiner Li, Masatoshi Uehara, Xingyu Su, Gabriele Scalia, Shuiwang Ji",
+      "rank": "Paper",
+      "sha256": "c0fb65b06c35f210df57da456f5d60758d2f258c38ee08fd640fb3787caf2e41",
+      "sourcePdfSha256": "b76874fb4c1a94be13cb556b99d5eb13fa89b6e2846b39e5ea279fa1dc217a4d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=cpc63YrVWN",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/0e6c5b745e2f.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ac53ed2035d09614763414c2803dd272-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008469",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ac53ed2035d09614763414c2803dd272-Paper-Conference.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 双行时间切片与黑底结构样例",
+      "content": {
+        "zh-CN": {
+          "heading": "双行时间切片与黑底结构样例",
+          "analysis": "浅粉主框内在同一时间点上下对应符号行与结构快照，两条灰箭头反向包围时间轴。右侧双幅黑底图突出绿橙轮廓，底下白底三图则区分类别。",
+          "draw": "把宽幅画面分成浅色主区和深色样例栏，主区以三列对齐两个状态行，顺向箭头在上、反向箭头在下。最右小插图独占一格，类别示意并列安放在主区下方。",
+          "revise": "将浅灰方向箭头稍微加深，放大右侧小坐标图的标记，给底部第三幅图留出顶间距。保留两行的时间索引对应、三个类别和黑底示例中曲线的原位置。"
+        }
+      }
+    }
+  ]
+}

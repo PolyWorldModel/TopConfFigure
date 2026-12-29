@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 46,
+  "pages": 57,
+  "next": "data/agent/comparison/47.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "3a34e736d3d1",
+      "title": "Dendritic Localized Learning: Toward Biologically Plausible Algorithm",
+      "authors": "Changze Lv, Jingwen Xu, Yiyang Lu, Xiaohua Wang, Zhenghua Wang, Zhibo Xu, Di Yu, Xin Du, Xiaoqing Zheng, Xuanjing Huang",
+      "rank": "Paper",
+      "sha256": "2143c76e9f9ba69d2f9d6244e0e4ca4af2b9246f6e36e32a8780bcd5dce5030c",
+      "sourcePdfSha256": "a08a7177b404e0497b9fc6a494db6e9ee45ae5f4276579ccca84b082d439abd2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/3a34e736d3d1.png",
+      "paper": "https://proceedings.mlr.press/v267/lv25c.html",
+      "conference": "https://proceedings.mlr.press/v267/lv25c.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 八种学习规则与局部误差通路对照",
+      "content": {
+        "zh-CN": {
+          "heading": "八种学习规则与局部误差通路对照",
+          "analysis": "左侧两行四列共用浅绿层框，橙蓝紫箭头指出反馈和局部支路的差别，右侧放大蓝色上行与红色下行路径，突出逐层误差位置。",
+          "draw": "先以相同层高绘制八套学习路径，把变化集中到箭头、侧接分类器与权重标签，用竖虚线隔出加大的目标方法，分别呈现输入和目标。",
+          "revise": "增加左侧小图标题之间的间隔，调深橙色和浅灰注释，维持各方法的箭头方向、层间连接、权重上标及右侧误差下标。"
+        }
+      }
+    },
+    {
+      "id": "b6c3fc2d0666",
+      "title": "Disentangling and Integrating Relational and Sensory Information in Transformer Architectures",
+      "authors": "Awni Altabaa, John Lafferty",
+      "rank": "Paper",
+      "sha256": "7da5fa767f7bf309f195fc864002dde3358605648c37d6f9a255e29d074e557e",
+      "sourcePdfSha256": "a8ebad365c8ccdafe6a5fed20b1f7faa3bda8d3bfcc5ee18a7ece3f62d32b8aa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/b6c3fc2d0666.png",
+      "paper": "https://proceedings.mlr.press/v267/altabaa25a.html",
+      "conference": "https://proceedings.mlr.press/v267/altabaa25a.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 感知值与关系标签的双扇形聚合",
+      "content": {
+        "zh-CN": {
+          "heading": "感知值与关系标签的双扇形聚合",
+          "analysis": "两个扇形都让黑色权重箭头汇入左端暗红目标。左图用玫红圆点表示感知值，右图换成蓝色关系式与绿色标识的组合，保留相同排列使信息差异一目了然。",
+          "draw": "并排搭建两套同角度的扇形连线，在左端设目标节点，右侧按索引展示前两项与末项。第一套从源节点引出感知值，第二套将关系项和来源标识以加号并置，虚线隔开原对象。",
+          "revise": "为右侧蓝色关系项和绿色符号留出等宽间隔，把权重标签沿射线移向中段以免挤在目标处。保持两图权重索引一致，保留左图由对象到感知值的红箭头和向目标汇聚的黑箭头。"
+        }
+      }
+    },
+    {
+      "id": "16d3763ecb37",
+      "title": "Fast and Low-Cost Genomic Foundation Models via Outlier Removal",
+      "authors": "Haozheng Luo, Chenghao Qiu, Maojiang Su, Zhihan Zhou, Zoe Mehta, Guo Ye, Jerry Yao-Chieh Hu, Han Liu",
+      "rank": "Paper",
+      "sha256": "12b14c6c6281bab9d269fea145a51b5c795d0eeadb5cb91f3c04c22bab64059b",
+      "sourcePdfSha256": "2f919eb3b86b512bb316618df78f74243d58f21328ad4f6ee8940c0c6f82eb4f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/16d3763ecb37.png",
+      "paper": "https://proceedings.mlr.press/v267/luo25g.html",
+      "conference": "https://proceedings.mlr.press/v267/luo25g.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 注意力模块替换与输出分布对照",
+      "content": {
+        "zh-CN": {
+          "heading": "注意力模块替换与输出分布对照",
+          "analysis": "上下两行复用彩色序列、淡蓝分词框和位置编码框，粉红与浅橙底板把注意力计算圈出。红绿替换块正对右侧灰色与青绿直方图，方便对照结构差异和远端离群柱。",
+          "draw": "画两条等长的水平处理链，使输入、分词和位置编码上下对齐。在浅色底板内分列查询、键和值，把两种待比较的处理块放在同一位置，右端各接一幅输出分布示意图。",
+          "revise": "横排显示左端模型名称，放大右侧直方图说明，并为上图远端孤立柱保留间隔。保持两行的输入序列及分词结果一致，勿改变值分支绕过替换模块的连接方式。"
+        }
+      }
+    },
+    {
+      "id": "5e8bf47ee067",
+      "title": "FloE: On-the-Fly MoE Inference on Memory-constrained GPU",
+      "authors": "Yuxin Zhou, Zheng Li, Jun Zhang, Jue Wang, Yiping Wang, Zhongle Xie, Ke Chen, Lidan Shou",
+      "rank": "Paper",
+      "sha256": "98f2a339717f0358e711881c7eda5acea826d2a832d93a27f5e37e3f819aee78",
+      "sourcePdfSha256": "168baeccf1fd30d5826780a73c4ee360135d2cf9ef0253370416c20d28506dd0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/5e8bf47ee067.png",
+      "paper": "https://proceedings.mlr.press/v267/zhou25j.html",
+      "conference": "https://proceedings.mlr.press/v267/zhou25j.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 三列专家卸载与分块传输对照",
+      "content": {
+        "zh-CN": {
+          "heading": "三列专家卸载与分块传输对照",
+          "analysis": "三套推理方案都按显卡、总线和处理器分栏，灰底上用黄蓝网格区分专家激活状态。红色缺失提示与黑色步骤号充当共同参照，便于比较总线搬运的块大小和路径。",
+          "draw": "并排绘制三套同尺度硬件布局，用最窄的中列承载总线传输。将处理器内专家按层排成矩阵，在显卡侧画缓存和预测器，沿箭头放步骤号，底部横排不同网格粒度的图例。",
+          "revise": "拉开中间和右侧方案中总线旁的编号与折线，增大下方权重分块公式的上下标。保持各层专家索引、整块与分块的尺寸差异以及激活、未激活、缺失和误载的配色。"
+        }
+      }
+    },
+    {
+      "id": "473aab5ba3a3",
+      "title": "Going Deeper into Locally Differentially Private Graph Neural Networks",
+      "authors": "Longzhu He, Chaozhuo Li, Peng Tang, Sen Su",
+      "rank": "Paper",
+      "sha256": "0d1d8f9423f04bed45ba16f117661e79bde8bcd327721ee9874b36d65e91d2a2",
+      "sourcePdfSha256": "5f931e5e3694690a3143755dad9836c3196083246139b80c5ca40d081f584af4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/473aab5ba3a3.png",
+      "paper": "https://proceedings.mlr.press/v267/he25k.html",
+      "conference": "https://proceedings.mlr.press/v267/he25k.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 同构客户端与服务端插件对照",
+      "content": {
+        "zh-CN": {
+          "heading": "同构客户端与服务端插件对照",
+          "analysis": "上下两行共用蓝色用户卡片和灰色传输箭头，重复的客户端公式突出共同前提。右下绿色插头标识额外计算层，右端红字让读者沿同一列比较两种效用描述。",
+          "draw": "按客户侧与服务侧划为两列，基线与改进方法分置虚线两侧。左列复用叠卡和本地扰动公式，右列只在改进路径的图网络前加入绿色模块符号，底部给出符号释义。",
+          "revise": "将底部浅灰层名称加深，给绿色插头、加号和图网络方块留出独立间隔。维持两行相同的本地扰动与上传关系，原样保留两层缩写和定性效用标签。"
+        }
+      }
+    },
+    {
+      "id": "259812ab3912",
+      "title": "Hierarchical Masked Autoregressive Models with Low-Resolution Token Pivots",
+      "authors": "Guangting Zheng, Yehao Li, Yingwei Pan, Jiajun Deng, Ting Yao, Yanyong Zhang, Tao Mei",
+      "rank": "Paper",
+      "sha256": "aeca5b0befc687104a2894070e13cffd420bc0a1ba0e6c07dc3b2622f3f17b73",
+      "sourcePdfSha256": "e32f2115df92a6962084a3ebe817fcf49b6f360cd72279a8c8088db4c0761dde",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/259812ab3912.png",
+      "paper": "https://proceedings.mlr.press/v267/zheng25i.html",
+      "conference": "https://proceedings.mlr.press/v267/zheng25i.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 图像词元预测的三种注意力连线",
+      "content": {
+        "zh-CN": {
+          "heading": "图像词元预测的三种注意力连线",
+          "analysis": "三栏共用带编号的彩色网格和浅橙模型条，灰噪纹指示遮蔽位置，右栏额外的低分辨率小网格与金色线束突出跨尺度条件。",
+          "draw": "将二维网格按编号展成一维词元，前两栏分别连出因果预测和掩码双向预测，第三栏先画低分辨率预测，再将所得词元接到高分辨率序列前。",
+          "revise": "降低黑色注意力连线的线宽并加深金色跨层连线，保留因果依赖范围、各尺度掩码位置、类别词元和下方实际预测的编号。"
+        }
+      }
+    },
+    {
+      "id": "72e753e07647",
+      "title": "Identifying Neural Dynamics Using Interventional State Space Models",
+      "authors": "Amin Nejatbakhsh, Yixin Wang",
+      "rank": "Paper",
+      "sha256": "545c55292f6e4ed658a5277e1782abdde0b4f7403131ae69b62bda7073cfc918",
+      "sourcePdfSha256": "35d12f5722ba42a1ca0ef70c801f1efa3eaf65c6acdcaa2f0e56e865eb7fe8b7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/72e753e07647.png",
+      "paper": "https://proceedings.mlr.press/v267/nejatbakhsh25a.html",
+      "conference": "https://proceedings.mlr.press/v267/nejatbakhsh25a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 神经记录、状态轨迹与图模型双行对照",
+      "content": {
+        "zh-CN": {
+          "heading": "神经记录、状态轨迹与图模型双行对照",
+          "analysis": "两行并列自然状态和刺激条件，灰黑记录栅格、旋转向量场与概率图沿三列展开。蓝色时窗和闪电在前两列互相呼应，右下红叉定位干预条件下发生变化的连接。",
+          "draw": "用两道竖虚线划分记录、状态空间与图模型，沿上下两行复用相同视角。下排给记录添加蓝色时间窗，在向量场上并列两条有图例的假设轨迹，最右用红叉标出受影响的边。",
+          "revise": "增大右下图中红色条件式与跨时间箭头之间的留白，增强中列蓝绿轨迹的线型区别。保持两行时间轴方向、两种假设的对应关系及每个红叉所在的具体连接。"
+        }
+      }
+    },
+    {
+      "id": "ecb663667883",
+      "title": "Parameter-Efficient Fine-Tuning of State Space Models",
+      "authors": "Kevin Galim, Wonjun Kang, Yuchen Zeng, Hyung Il Koo, Kangwook Lee",
+      "rank": "Paper",
+      "sha256": "97bc808900215243a10766359ba26aef0079f9459f8d338ebd6f1d45bdeb4d2c",
+      "sourcePdfSha256": "ff2473d89d33e64ff7478706924826acc4b20a09a37176b3a02c4435de21e370",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/ecb663667883.png",
+      "paper": "https://proceedings.mlr.press/v267/galim25a.html",
+      "conference": "https://proceedings.mlr.press/v267/galim25a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 状态空间模型的参数微调横向比较",
+      "content": {
+        "zh-CN": {
+          "heading": "状态空间模型的参数微调横向比较",
+          "analysis": "蓝色代表冻结，红色标出可训练部分，四组方案之间直接插入比较符号，右侧放大矩阵、通道和状态的冻结示意，解释差异来自哪些维度。",
+          "draw": "从其他方法列表开始，依次画线性投影适配、附加状态空间适配和稀疏维度微调，复用相同骨架，在方案之间标出原有比较关系及证据章节。",
+          "revise": "放大末组矩阵中的蓝色条带与状态下标，错开比较符号和章节索引，保持各模块冻结与训练色块、适配器指向及小于和近似等于关系。"
+        }
+      }
+    }
+  ]
+}

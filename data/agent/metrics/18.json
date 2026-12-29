@@ -1,0 +1,78 @@
+{
+  "purpose": "metrics",
+  "page": 18,
+  "pages": 18,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "301e223bee8b",
+      "title": "Seeing Is Not Acting: WARD Diagnoses the Evidence-to-State-to-Action Gap in Longitudinal Clinical Agents",
+      "authors": "Chao Ding, Yidong Jiang, Junzhi Ning, Juncheng Wu, Yuhan Wang, Renjie Lu, Minjia Yuan, Gaopeng Wang, Liyang Wang, Pengcheng Chen, Dong Yin, Meiping Wang, Jinru Ding, Yuyin Zhou",
+      "rank": "Paper",
+      "sha256": "42b1e72492ff08e1e8b4ae883050a8cd0572ae45e78f4e6b1437118a579e5850",
+      "sourcePdfSha256": "ab82a0e9e034c4c9f2bbe4297d322cd5f4dad7d3792601df6c8f34efcfd6be26",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=BPVtZ8KxVc",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/301e223bee8b.png",
+      "paper": "https://openreview.net/forum?id=BPVtZ8KxVc",
+      "conference": "https://openreview.net/forum?id=BPVtZ8KxVc",
+      "pdf": "https://openreview.net/pdf?id=BPVtZ8KxVc#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "多指标对比 纵向检查点与连续交互的双轨评测",
+      "content": {
+        "zh-CN": {
+          "heading": "纵向检查点与连续交互的双轨评测",
+          "analysis": "顶行蓝绿黄卡片展示基准构造，下面两行以相同的时间轴、条件清单和右端评价框组织两条轨道。淡粉色横带单列指标，便于对照两种任务各自的评估范围。",
+          "draw": "画三条通栏圆角区，顶行从数据整理和复核接入轨迹统计。中行把独立判断放在各检查点正下方，底行按状态变化排列交互环节，右侧对齐各轨的两组结果框。",
+          "revise": "压缩图标周围无效空隙，增大橙黄色小字与浅底的对比度。保留病例统计、复核人数、轨迹与检查点数量，以及独立调用和连续记忆两种设定的区别。"
+        }
+      }
+    },
+    {
+      "id": "844ab48566b4",
+      "title": "MiraBench: Evaluating Action-Conditioned Reliability in Robotic World Models",
+      "authors": "Tianzhuo Yang, Zihan Shen, Zirui Mi, Zhaoyi Zhang, Jiayi Zhou, Jiaming Ji, Juntao Dai, Jiawei Chen, Boyuan Chen, Yaodong Yang",
+      "rank": "Paper",
+      "sha256": "5844c4e988442cff6dc1b860f21748d1f91bd28da7ee1f363efab9bac4a87260",
+      "sourcePdfSha256": "75453257bcb5664a4ae7092ca4c8f95afb628c0f287fdd8887cdc78fbd3a8e3b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=7vCv12dD04",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/844ab48566b4.png",
+      "paper": "https://openreview.net/forum?id=7vCv12dD04",
+      "conference": "https://openreview.net/forum?id=7vCv12dD04",
+      "pdf": "https://openreview.net/pdf?id=7vCv12dD04#page=7",
+      "pdfPage": 7,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "metrics",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "多指标对比 世界模型生成视频的三维度判评",
+      "content": {
+        "zh-CN": {
+          "heading": "世界模型生成视频的三维度判评",
+          "analysis": "顶部虚框把首帧与动作输入接到预测视频，中段黄蓝绿三栏分别展开物理约束、动作执行和失败情形。三条同色箭头汇入紫色投票带，底部对应三项得分。",
+          "draw": "先在顶行画首帧和动作条件到视频的生成过程。下方依次用物体状态对照、熟悉和新场景、扰动前后结果展示三类检验，汇入评委投票后分列三个分数。",
+          "revise": "扩大绿色栏的横向空间，错开扰动箭头与勾叉标记，为两种场景统一图标比例。保留物理规律公式、原动作与受扰动作的结果对照及失败测试对应的乐观偏差指标。"
+        }
+      }
+    }
+  ]
+}

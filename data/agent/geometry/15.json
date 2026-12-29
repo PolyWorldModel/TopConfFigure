@@ -1,7 +1,7 @@
 {
   "purpose": "geometry",
   "page": 15,
-  "pages": 24,
+  "pages": 30,
   "next": "data/agent/geometry/16.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -12,6 +12,37 @@
     "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
   },
   "items": [
+    {
+      "id": "6a4a68585270",
+      "title": "Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching",
+      "authors": "Aleksandar Makelov, Georg Lange, Neel Nanda",
+      "rank": "Poster",
+      "sha256": "c01e60a2a640973670dc170e42b54ff857cd70fe6705e66d3855f91a3f337a4c",
+      "sourcePdfSha256": "0a7180b9e05c4224e23b414502f821cb1c098404517a0ec3fe9633c48560d09d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2311.17030",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/6a4a68585270.png",
+      "paper": "https://arxiv.org/abs/2311.17030",
+      "conference": "https://iclr.cc/virtual/2024/poster/19100",
+      "pdf": "https://arxiv.org/pdf/2311.17030#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "square",
+      "featured": false,
+      "keywords": "causally disconnected feature activation to patch into activation to patch from",
+      "content": {
+        "zh-CN": {
+          "heading": "正交分量合成激活修补向量",
+          "analysis": "绿箭头在水平轴上指向相反两端，红色斜轴给出修补方向和正交补。蓝色编号箭头分别取两侧的投影分量，虚线闭合到竖直向下的合成结果。",
+          "draw": "先画水平与竖直特征轴，叠加一对垂直的红色斜轴。从左右绿色激活分别取修补方向分量和正交补分量，以蓝色编号标出两投影，用虚线平行四边形作出向下的合向量。",
+          "revise": "把横轴右侧的特征名与蓝色投影虚线错开，给下端竖排结果文字增加底边距。校验两个蓝色分量分别沿红色斜轴，合向量端点仍落在两条虚线交点。"
+        }
+      }
+    },
     {
       "id": "eb67bcb26f8c",
       "title": "SORTeD Rashomon Sets of Sparse Decision Trees: Anytime Enumeration",
@@ -226,37 +257,6 @@
           "analysis": "左组蓝色势能曲线由单谷变成对称双谷，右组橙线的极值在原点两侧变化。绿色实心点与灰色空心点区分稳定性，红箭头标出越过临界值后的流向。",
           "draw": "分两组各绘临界前后两幅势能图，上方给对应多项式。蓝色叉形分岔画对称双阱，橙色跨临界分岔保留曲线非对称性，以虚线十字标原点。",
           "revise": "缩小空心圆外径并加宽相邻极值点之间的画面间隔，使右组浅谷可见。红箭头悬在曲线上方，左组超临界时指向两侧，右组仅指向右侧。"
-        }
-      }
-    },
-    {
-      "id": "f08a140fafe6",
-      "title": "FAFE: Immune Complex Modeling with Geodesic Distance Loss on Noisy Group Frames",
-      "authors": "Ruidong Wu, Ruihan Guo, Rui Wang, Shitong Luo, Yue Xu, Jiahan Li, Jianzhu Ma, Qiang Liu, Yunan Luo, Jian Peng",
-      "rank": "Spotlight",
-      "sha256": "7e066c28de1139a6344b43208331f3dd3d306804629785c153f8fc4f8621b9d5",
-      "sourcePdfSha256": "bf6e51125cd91cedc8347d549e2c6389bc5ebdd3047667379c3b59f3235ca8d9",
-      "license": "CC-BY-4.0",
-      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
-      "venue": "ICML",
-      "year": 2024,
-      "image": "gallery/2024/ICML/f08a140fafe6.png",
-      "paper": "https://proceedings.mlr.press/v235/wu24g.html",
-      "conference": "https://icml.cc/virtual/2024/poster/34273",
-      "pdf": "",
-      "pdfPage": 3,
-      "reference": "Figure 1",
-      "version": "PMLR",
-      "category": "geometry",
-      "layout": "wide",
-      "featured": false,
-      "keywords": "",
-      "content": {
-        "zh-CN": {
-          "heading": "结构叠合与旋转误差的几何表示",
-          "analysis": "左边灰绿两套带状结构叠放，红色弧箭标出姿态偏差。中间折线按旋转角展示样本占比，右图先画两点之间的连线，再用三角标记和延长虚线示意方向夹角。",
-          "draw": "沿横轴安排结构叠合图、角度频率折线和一对几何示意。沿用灰绿两色区分已有姿态，折线以弧度标刻度，末幅用虚线与圆弧标出角度。",
-          "revise": "缩细左图红弧，避开两套结构的交叠处。加深中间占比刻度和右图灰色轮廓，把向量标签放到连线外侧，保持角弧端点贴合两条方向虚线。"
         }
       }
     }

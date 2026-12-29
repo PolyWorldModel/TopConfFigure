@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 50,
+  "pages": 57,
+  "next": "data/agent/comparison/51.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "4699d1cebdcb",
+      "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+      "authors": "Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, Luke Zettlemoyer",
+      "rank": "Paper",
+      "sha256": "cb96e53f6edd0a0297bd93c94e07fcccab57fb3c629b5ed8d886d4d86f9f135b",
+      "sourcePdfSha256": "33a4e757c19d6ea8d3cca8958fce8fe405e290272e135c99ee66065c775d5bd1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.14314v1",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/4699d1cebdcb.png",
+      "paper": "https://arxiv.org/abs/2305.14314v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/1feb87871436031bdc0f2beaa62a049b-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2305.14314v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 微调显存结构与三类流向",
+      "content": {
+        "zh-CN": {
+          "heading": "微调显存结构与三类流向",
+          "analysis": "三栏共用优化器、适配器和基础模型三层基线，空心框大小表现结构差别。蓝色向下更新与绿色向上梯度互相区分，品红分页线仅出现在右栏。",
+          "draw": "按完整微调、低秩适配和量化适配排三列，对齐各层并标注位宽。在量化列旁加处理器存储虚框，以独立颜色画分页流，底角集中标识箭头含义。",
+          "revise": "为最后一栏的分页弧线和处理器虚框留足间距，扩大底部图例。维持各位宽、全量微调无适配器的布局及参数更新与梯度的相反方向。"
+        }
+      }
+    },
+    {
+      "id": "d1ed6a8b1a6c",
+      "title": "Rethinking the Role of Token Retrieval in Multi-Vector Retrieval",
+      "authors": "Jinhyuk Lee, Zhuyun Dai, Sai Meher Karthik Duddu, Tao Lei, Iftekhar Naim, Ming-Wei Chang, Vincent Y. Zhao",
+      "rank": "Paper",
+      "sha256": "d2a2073de3c5af2aa351da7e3cb00b22e451185cb42cf1bffdeae525b1e42a36",
+      "sourcePdfSha256": "b909c5d3d83d10777b7cad7dddd1ed066908e825bebcd0966e8dc02fa096b63b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2304.01982v3",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/d1ed6a8b1a6c.png",
+      "paper": "https://arxiv.org/abs/2304.01982v3",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/31d997278ee9069d6721bc194174bb4c-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2304.01982v3#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 词元检索后两条评分路径及代价对比",
+      "content": {
+        "zh-CN": {
+          "heading": "词元检索后两条评分路径及代价对比",
+          "analysis": "黄色查询格和蓝色命中文档格在上下两组重复出现，上组用虚线突出额外收集步骤。下组右侧并列计算量与召回率条形图，使流程差异对应到指标。",
+          "draw": "上下重复同一组查询和文档格，在上排用虚线补齐未命中的词元并标出新增行，下排直接从命中行引向得分。留出右下角对比两项检索指标。",
+          "revise": "放大新增标记和评分函数下标，降低浅灰未命中格对比度。保留各文档的命中行、上排收集路径以及两幅指标图的原始数值和倍率说明。"
+        }
+      }
+    },
+    {
+      "id": "fd4019e7cb8e",
+      "title": "A General Framework for Robust G-Invariance in G-Equivariant Networks",
+      "authors": "Sophia Sanborn, Nina Miolane",
+      "rank": "Paper",
+      "sha256": "19de26c870285e7235d3e3182365f359a26829bd6d73d9f5bb8fdf1a023e69ec",
+      "sourcePdfSha256": "a48fef1d5ab924ddd384f067e117e46c9441c178563d3b11a06f3737ff18dcaf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.18564v2",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/fd4019e7cb8e.png",
+      "paper": "https://arxiv.org/abs/2310.18564v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/d42523d621194ba54dda098669645f91-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2310.18564v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 旋转卷积与两种群不变量的色阶对照",
+      "content": {
+        "zh-CN": {
+          "heading": "旋转卷积与两种群不变量的色阶对照",
+          "analysis": "左侧圆形排列的滤波器对应紫色方向标记，三行黑底符号各自生成色阶向量。右侧将单值池化与多列相关结果上下排列，显出三行信息的保留差异。",
+          "draw": "以方向环组织滤波器变换，右接三种输入和逐方向响应，保持每行等宽。再将响应映射到两个上下分区，分别展示最大值与三重相关生成的数值序列。",
+          "revise": "增强浅紫格内数字的对比度，扩大方向索引与黑底输入符号。逐格保持响应顺序、池化结果及相关向量原值，保留前两行与第三行的对照。"
+        }
+      }
+    },
+    {
+      "id": "57d0ef2a7202",
+      "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+      "authors": "Shunyu Yao, Dian Yu, Jeffrey Zhao, Izhak Shafran, Thomas L. Griffiths, Yuan Cao, Karthik Narasimhan",
+      "rank": "Paper",
+      "sha256": "8919c6948122dc2cc0adbb428ed6053f55fdef00d14dae63baa7217baf786ff2",
+      "sourcePdfSha256": "79c5237e3f63953a73f2b0d6894327702ee1f7e981450c251bb1b5cb4f8d7b8f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.10601v2",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/57d0ef2a7202.png",
+      "paper": "https://arxiv.org/abs/2305.10601v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/271db9922b8d1f4dd7aaef84ed5ac703-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2305.10601v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 四种推理路径由直线展开为搜索树",
+      "content": {
+        "zh-CN": {
+          "heading": "四种推理路径由直线展开为搜索树",
+          "analysis": "四组输入与输出椭圆上下对齐，灰框代表中间思路。右侧用竖虚线划出树形方案，深绿连续路径和淡红旁支能与左侧并行投票直观比较。",
+          "draw": "按直达、单链、多链投票和树形搜索顺序横排四例，固定首尾椭圆高度。多链下加汇总括号，树中通过深浅色和线宽区分延续与停止的分支。",
+          "revise": "拉开树形面板底部各节点并加深淡红连线，分离投票括号与说明。保留原有分支层数、路径终点及多数投票关系，重复的小图编号需对照原文核校。"
+        }
+      }
+    },
+    {
+      "id": "372aeaebfa44",
+      "title": "Convolutional State Space Models for Long-Range Spatiotemporal Modeling",
+      "authors": "Jimmy T. H. Smith, Shalini De Mello, Jan Kautz, Scott W. Linderman, Wonmin Byeon",
+      "rank": "Paper",
+      "sha256": "4eb3569a668b8ec73822658315ed7d2f19cf967c86ae59553c31491502acdd44",
+      "sourcePdfSha256": "7182ff60f0375aebf25b02f9f76b5f2d159206ed55c6c7eb5c9f04a34f9191ef",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.19694v1",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/372aeaebfa44.png",
+      "paper": "https://arxiv.org/abs/2310.19694v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/ff9783ec29688387d44779d67d06ef66-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2310.19694v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 三种状态更新的向量与张量对照",
+      "content": {
+        "zh-CN": {
+          "heading": "三种状态更新的向量与张量对照",
+          "analysis": "三栏共享上方输入、横向状态更新和向下读出的布局，绿色体块与细条区分张量和向量。橙蓝公式框分别标明非线性与线性，便于逐项对照。",
+          "draw": "画三条同高的状态递推链，从绿色序列中抽取当前输入并向下接入公式框。用薄片或立方体表现状态形状，在右端统一接出读出函数和输出。",
+          "revise": "给中栏离散参数的上横线和下标留出高度，移动左下配色图例以远离模型名。保留三栏输入维度、卷积与矩阵运算符以及读出函数的非线性标记。"
+        }
+      }
+    },
+    {
+      "id": "e28c51b94b53",
+      "title": "Discriminative Feature Attributions: Bridging Post Hoc Explainability and Inherent Interpretability",
+      "authors": "Usha Bhalla, Suraj Srinivas, Himabindu Lakkaraju",
+      "rank": "Paper",
+      "sha256": "6cb43568bc0961bb4b47f1ffe3384721da0d5181aa29fd9fb3a34f8e6d2beca6",
+      "sourcePdfSha256": "9f2b3571d447e526d42e3dd882f97ca49a1b87e6b15f597c18f799a3c5e49b60",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2307.15007v2",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/e28c51b94b53.png",
+      "paper": "https://arxiv.org/abs/2307.15007v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/89beb2a345269f3f9afe48cee35403aa-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2307.15007v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 擦除干扰前后的预测分组",
+      "content": {
+        "zh-CN": {
+          "heading": "擦除干扰前后的预测分组",
+          "analysis": "左侧两组虚框分别容纳自然输入和擦除后的简笔头像，右侧红绿两行共享这些输入。预测文字按对应组分框排列，便于查看发色判断是否随干扰变化。",
+          "draw": "左列用同一简化头像演示背景更替与遮挡，再将两组样本共同引向上下两种模型。每行依次排模型、四项预测和两条评价，以符号辅助区分结论。",
+          "revise": "将下排两组预测的虚线边缘略微分开，提高黄色星形在浅绿背景上的对比度。保留四个输入原有顺序、两模型各自输出及两项判据的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "a298797a8533",
+      "title": "The Clock and the Pizza: Two Stories in Mechanistic Explanation of Neural Networks",
+      "authors": "Ziqian Zhong, Ziming Liu, Max Tegmark, Jacob Andreas",
+      "rank": "Paper",
+      "sha256": "7c787c260e222be823a26a3a84487ea18ec0d68ba42b383bab2f053a0425954c",
+      "sourcePdfSha256": "29c3534b19fede179d518c2dcd3fa5aa2c477dea870d1b5df8b602092047b9f5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.17844v2",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/a298797a8533.png",
+      "paper": "https://arxiv.org/abs/2306.17844v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/56cbfbf49937a0873d451343ddc8c57d-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2306.17844v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 两种算法的圆周表示与归并方式",
+      "content": {
+        "zh-CN": {
+          "heading": "两种算法的圆周表示与归并方式",
+          "analysis": "左侧金色网络层串联总流程，中央灰底区将共享步骤横跨两栏，差异步骤左右对照。底部两组圆盘配合红色矢量，把公式中的操作对应到圆周位置。",
+          "draw": "沿左侧放置网络简图，右侧按共享嵌入、两种中间计算、共同评分分成三层。用红框圈出两条输出公式，各自在下方配一幅向量图和一幅同标签结果图。",
+          "revise": "放大圆周边缘的小号数字与结果图内的注释，减少两栏灰底的色差。保留圆盘编号、矢量端点、同标签样本的落点及两条评分表达式的系数差异。"
+        }
+      }
+    },
+    {
+      "id": "30057aa003ce",
+      "title": "Truly Scale-Equivariant Deep Nets with Fourier Layers",
+      "authors": "Md Ashiqur Rahman, Raymond A. Yeh",
+      "rank": "Paper",
+      "sha256": "3981b6fbef4ea4b4de03771026162e8424ebb4b23f6e99620521e786c1857316",
+      "sourcePdfSha256": "f4f0d84dfa697a3db87e568bd09706802dc7caebed37721bbace73794ccb8981",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2311.02922v1",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/30057aa003ce.png",
+      "paper": "https://arxiv.org/abs/2311.02922v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/1343edb2739a61a6e20bd8764e814b50-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2311.02922v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 尺度变化前后的特征图交换路径",
+      "content": {
+        "zh-CN": {
+          "heading": "尺度变化前后的特征图交换路径",
+          "analysis": "两个并置方形流程都以黑白数字为输入，用紫绿热图呈现特征。横向提取与纵向降采样构成两种运算顺序，红叉只标出普通网络一侧的差异。",
+          "draw": "将高低分辨率输入上下对齐，左右两组各自通过相应网络连接到特征热图。沿两列画向下的降采样箭头，在出现不一致的特征路径上标出红叉。",
+          "revise": "增加两种网络之间的空隙，将竖向说明与热图边缘稍微分离。原样保持各热图的纹理、尺寸比例和输入像素形态，红叉仍只指向左组的特征降采样。"
+        }
+      }
+    }
+  ]
+}

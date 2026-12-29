@@ -1,7 +1,7 @@
 {
   "purpose": "task",
   "page": 7,
-  "pages": 15,
+  "pages": 19,
   "next": "data/agent/task/08.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -71,37 +71,6 @@
           "analysis": "左侧对话气泡与散点同色，虚线前沿和等认可斜线交于蓝点。右侧依次列出议题、提问倾向与回答立场，用乘号和抽取箭头说明问卷组合。",
           "draw": "把评价定义和调查设计并排绘制。一边用两群体认可度作坐标，将回答类别映射为彩色点；另一边用竖列色签展示组合因素，再接抽取的问项与参与者图标。",
           "revise": "缩短左图斜线旁文字的占用范围，避开黑点和蓝点。右图把乘号放在列间中线，给抽样卡片加宽，保留两倍提问数量标记和每人抽取的题数。"
-        }
-      }
-    },
-    {
-      "id": "ea3b5130be31",
-      "title": "Position: The Platonic Representation Hypothesis",
-      "authors": "Minyoung Huh, Brian Cheung, Tongzhou Wang, Phillip Isola",
-      "rank": "Oral",
-      "sha256": "5861de84532971ed1a8a8a0e79d8ba04ec37654d5de16f83a888c8b35e49748a",
-      "sourcePdfSha256": "51a87d2e762e1afe90a8ecfa12dec6b5c5a4a0ff877a520851d02fd9952c3db5",
-      "license": "CC-BY-4.0",
-      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
-      "venue": "ICML",
-      "year": 2024,
-      "image": "gallery/2024/ICML/ea3b5130be31.png",
-      "paper": "https://proceedings.mlr.press/v235/huh24a.html",
-      "conference": "https://icml.cc/virtual/2024/oral/35559",
-      "pdf": "",
-      "pdfPage": 1,
-      "reference": "Figure 1",
-      "version": "PMLR",
-      "category": "task",
-      "layout": "square",
-      "featured": false,
-      "keywords": "",
-      "content": {
-        "zh-CN": {
-          "heading": "立体物体的图文投影与编码",
-          "analysis": "顶部圆锥和红球代表共同的现实对象，左下透视平面呈现图像，右下气泡给出文字。两路编码各自指向灰阶格条，把不同模态映射到表征层。",
-          "draw": "按三角形布局组织现实、图像与文本，顶部绘有明暗的球和锥体。以相机视锥构造左侧投影，右侧放描述气泡，底部为两种编码函数和等长灰阶向量。",
-          "revise": "将相机辅助虚线置于投影色块下层，避免贯穿红球时干扰轮廓。保留现实到文字的虚箭头与图像到文字的实箭头，底部两组灰阶值分别照原图排布。"
         }
       }
     },
@@ -257,6 +226,37 @@
           "analysis": "青色外框内三条彩带分别列出俚语数量、社群覆盖和志愿者规模，对话、彩虹与地球图标辅助识别。橙色外框中浅蓝双列表格以一条例词展示四个字段。",
           "draw": "制作横向数据集介绍卡，左边按词汇、社群和参与者绘三条带图标的统计条，右侧用一条原始记录示范词项、释义、例句和社群字段，保留示例值的引号与列表形式。",
           "revise": "把左栏三个图标限定在等宽尾区，避免彩虹压住第二条文字。对齐两侧标题与内容顶边，右表给较长释义多留一行，核对数量后的加号和社群字段括号。"
+        }
+      }
+    },
+    {
+      "id": "81664ad8afd2",
+      "title": "Algorithms with Calibrated Machine Learning Predictions",
+      "authors": "Judy Hanwen Shen, Ellen Vitercik, Anders Wikum",
+      "rank": "Spotlight",
+      "sha256": "3f5440f9b73f437748360ae2467ace133ab3bafa2ee277190d5e0f6d5687d8f1",
+      "sourcePdfSha256": "18df64974030a5102908bd49ae47cdfeea29e589d0ebce85bacad0f069fbe850",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/81664ad8afd2.png",
+      "paper": "https://proceedings.mlr.press/v267/shen25f.html",
+      "conference": "https://icml.cc/virtual/2025/poster/45433",
+      "pdf": "",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "双层概率轴上的六项作业重排",
+          "analysis": "两条概率轴共用三根竖虚线，分别标出零点、分界值和右端点。上层六个预测叉点各指向一个编号框，下层各区间汇到单个叉点再分出三根箭头，展现粗粒度预测下的排序变化。",
+          "draw": "画出上下两种校准粒度的作业排序。上轴给六个独立概率各放叉号和向上编号框，以折线将两个区间各自收拢到下轴代表点，再向下扇出原有编号。",
+          "revise": "加宽左侧三个密排编号框的间隙，用短斜箭头保持原叉点位置。将下方两组三叉箭线与区间汇聚线区分粗细，逐项核对上下编号顺序和分界值所在竖线。"
         }
       }
     }

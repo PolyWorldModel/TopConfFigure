@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 25,
+  "pages": 27,
+  "next": "data/agent/agents/26.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "a129ebc9ae5a",
+      "title": "Co-Evolving Agents: Learning from Failures as Hard Negatives",
+      "authors": "Yeonsung Jung, Trilok Padhi, Sina Shaham, Dipika Khullar, Joonhyun Jeong, Ninareh Mehrabi, Eunho Yang",
+      "rank": "Paper",
+      "sha256": "64f40838f3d072a5457623cc97c8db78a034b0ccf65e034f3abe5bc7ddb17447",
+      "sourcePdfSha256": "aafd3f6aced319fb81507db4347aa5a4697617cce0953a3b7a0e50ee8811117a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=bgJW02fenF",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/a129ebc9ae5a.png",
+      "paper": "https://openreview.net/forum?id=bgJW02fenF",
+      "conference": "https://openreview.net/forum?id=bgJW02fenF",
+      "pdf": "https://openreview.net/pdf?id=bgJW02fenF#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 双智能体共享难负例的偏好回路",
+      "content": {
+        "zh-CN": {
+          "heading": "双智能体共享难负例的偏好回路",
+          "analysis": "蓝圆点和砖红方块区分两类失败轨迹，紫色菱形串代表专家成功轨迹。金色难负例标签在上下比较中换边，清楚显示同一示例的偏好角色不同。",
+          "draw": "将环境置于两个智能体之间，向右引出各自的轨迹和奖励条。上框画两组失败与专家的比较，下框画失败之间的比较，用同色虚线沿外围返回相应智能体。",
+          "revise": "错开中央蓝红折线与双环箭头，增大金色难负例标签和对应轨迹的间距，保持所有小于号方向、轨迹终止点、奖励高低和训练回路的归属。"
+        }
+      }
+    },
+    {
+      "id": "724aecdffc7b",
+      "title": "Composing Task-specific Agent Harnesses at Test Time with Reusable Primitives",
+      "authors": "Peng Kuang, Haibo Jin, Dehao Wu, Feiyang Deng, Xiaopeng Yuan, Jerry Wang, Haohan Wang",
+      "rank": "Paper",
+      "sha256": "e3263dc2536db23dde3effea9241e85b34a605c8517770be800fbf7503c4cbd0",
+      "sourcePdfSha256": "42018d91deccf0c421b124f15607427a846045cc00123a013acb81dab24e5515",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.38912v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/724aecdffc7b.png",
+      "paper": "https://arxiv.org/abs/2609.38912v1",
+      "conference": "https://openreview.net/forum?id=R1co80WXfa",
+      "pdf": "https://arxiv.org/pdf/2609.38912v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 从失败轨迹提炼组件再按任务组装",
+      "content": {
+        "zh-CN": {
+          "heading": "从失败轨迹提炼组件再按任务组装",
+          "analysis": "上排浅蓝区用红叉、聚类点和绿色勾呈现从失败到验证的过程，右侧组件库把能力做成彩色卡片。下排三个任务复用相同图标，能看出各自选择和连接的差异。",
+          "draw": "沿上排画失败记录、反复出现的问题簇、候选组件验证与公共组件库。把下排分成三个任务栏，按提示、组装者、选中组件、编译器和执行链对齐，用红色回线标出需要修复的分支。",
+          "revise": "增加组件库中适用范围和约定标签的字号，缩短下排卡片重复的装饰边框。各任务实际选用的组件及其顺序须保持，第三栏沿用直接输出的路径。"
+        }
+      }
+    },
+    {
+      "id": "9c9cd994cca8",
+      "title": "E$^3$-Orch: Towards Effective, Efficient, and Extensible Agentic Orchestration with Reinforcement Learning",
+      "authors": "Junnan Liu, Linhao Luo, Thuy-Trang Vu, Gholamreza Haffari",
+      "rank": "Paper",
+      "sha256": "2cbca41853b6e12a67876956d319c4d0d0d31d7eade6bf7a092a5f4b435bbaa6",
+      "sourcePdfSha256": "54e76167cbd6b4c4cd9337ce21457e82dd8e8420b66f81f4d42d28e56a04ed20",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=9AJ5zK2BI8",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/9c9cd994cca8.png",
+      "paper": "https://openreview.net/forum?id=9AJ5zK2BI8",
+      "conference": "https://openreview.net/forum?id=9AJ5zK2BI8",
+      "pdf": "https://openreview.net/pdf?id=9AJ5zK2BI8#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 里程碑调度与树状训练反馈",
+      "content": {
+        "zh-CN": {
+          "heading": "里程碑调度与树状训练反馈",
+          "analysis": "左半以浅紫执行图和浅绿里程碑链表现计划与结果的往返，右半把同样的靶标和清单展开成树。紫色三项评估框经橙色更新框回连黄色调度器，训练反馈清晰可循。",
+          "draw": "以并排双面板区分运行和训练，沿用同一套靶标、清单与机器人图标。左边画出执行图和计划节点之间的双向交互，右边以绿色虚线扩出备选分支，经三项评估和更新框回接调度器。",
+          "revise": "将右侧三条蓝色评估文字移到各自箭杆上方，给树底部图例留出独立边距。保持分支虚线、里程碑与执行节点的对应关系，区分冻结的工具集和接受更新的调度器。"
+        }
+      }
+    },
+    {
+      "id": "e192910a95b5",
+      "title": "DuoDiscover: Code Optimization by Discovering What to Optimize and How to Evaluate",
+      "authors": "Shubham Agarwal, Akshat Gupta, Mike Heddes, Dilara Soylu, Rui Meng, Patrick Tser Jern Kon, Jiefeng Chen, Mert Cemri, Shu Liu, Abe Gonzalez, Akanksha Jain, Bhavana Dalvi Mishra, Linfeng Song, Vilobh Meshram, Xiangru Tang, Jinsung Yoon, Aditya Parameswaran, Ion Stoica, Vahab Mirrokni, Burak Gokturk, Parthasarathy Ranganathan, Tomas Pfister, Nanyun Peng, Chun-Liang Li",
+      "rank": "Paper",
+      "sha256": "99ca641b598a99c1cfd0aadf4cc71c934595f2f79371e724677f37751de67773",
+      "sourcePdfSha256": "bd289b081c9fd86d766ad20a43195c052306158419c523e3c2a210ad5315b204",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=8ToDSnOfqT",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/e192910a95b5.png",
+      "paper": "https://openreview.net/forum?id=8ToDSnOfqT",
+      "conference": "https://openreview.net/forum?id=8ToDSnOfqT",
+      "pdf": "https://openreview.net/pdf?id=8ToDSnOfqT#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 多智能体调度与快慢评估双循环",
+      "content": {
+        "zh-CN": {
+          "heading": "多智能体调度与快慢评估双循环",
+          "analysis": "左侧蓝色协调器居中连接五个代理，红叉单独标出终止对象。橙色连线从其中一个代理展开到右侧，秒级内环和小时级外环用暖橙、浅绿分层。",
+          "draw": "以协调器为中心放置工作代理，标出终止、合并和简报三种动作。选一个代理向右放大，上层连接代码修改与低成本评分，下层连接真实评估和保真检验。",
+          "revise": "将右下角验证结果的返回线与通往最终代码的输出线拉开，维持两个循环的时间量级、代理合并来源、终止标记和确认收益后才输出的路径。"
+        }
+      }
+    },
+    {
+      "id": "759ae15ad074",
+      "title": "MUSE: Agentic 3D Scene Authoring via Memory-Grounded Incremental Requirement Satisfaction",
+      "authors": "Ruijie Xu, Xinnan Zhu, Jiayu Ying, Daoguo Dong, Yuzhou Ji, Xin Tan",
+      "rank": "Paper",
+      "sha256": "fa039ac35a0a9feefc37737428cd0136732c7355d2d52b22d012cbaf1161813d",
+      "sourcePdfSha256": "94279073e27ca8708a3fcd6ab28ceeb5bd138d43cf98bd9dfe79dc39e90e4cba",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.14168v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/759ae15ad074.png",
+      "paper": "https://arxiv.org/abs/2606.14168v1",
+      "conference": "https://openreview.net/forum?id=2Gy7G3WFnG",
+      "pdf": "https://arxiv.org/pdf/2606.14168v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 三类代理协同更新三维房间与记忆",
+      "content": {
+        "zh-CN": {
+          "heading": "三类代理协同更新三维房间与记忆",
+          "analysis": "蓝橙绿三种机器人分别对应需求编译、场景编辑和检查，五个编号框重复使用同视角房间，底部三类记忆通过跨栏连线解释编辑时可用的上下文。",
+          "draw": "从指令和当前房间起步，保留固定俯视角并标出候选区与保护区。按五步排布需求约束、状态定位、局部调整、验证更新及全局检查，底边分别以卡片、树图和表格表达三种记忆。",
+          "revise": "给定位图外围的区域标签增加对比度，分离下方记忆读写线和局部修复回路。保留左右床侧的不同进度、书桌保护条件、测试时只读的技能记忆及最终场景。"
+        }
+      }
+    },
+    {
+      "id": "b42c712138f1",
+      "title": "$\\Delta\\tau$-Bench: Pushing Agents toward a Moving Capability Frontier",
+      "authors": "Shuofei Qiao, Xuanguang Pan, Yijun Chen, Wendi Feng, Bin Wu, Runnan Fang, Yuqi Zhu, Shumin Deng, Emine Yilmaz",
+      "rank": "Paper",
+      "sha256": "b045f45e6dd0b7f65690b5320243c0a27a4c58852eb5017b76c73ca5d945c36a",
+      "sourcePdfSha256": "ad9fc5bc5d2e6825897426330073a424ff5334410392a291ba0875ff989281a1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=xgCSt7IRVo",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/b42c712138f1.png",
+      "paper": "https://openreview.net/forum?id=xgCSt7IRVo",
+      "conference": "https://openreview.net/forum?id=xgCSt7IRVo",
+      "pdf": "https://openreview.net/pdf?id=xgCSt7IRVo#page=7",
+      "pdfPage": 7,
+      "reference": "Figure 5",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 资源树、管理器与任务视图",
+      "content": {
+        "zh-CN": {
+          "heading": "资源树、管理器与任务视图",
+          "analysis": "左边蓝色工具行和绿色技能树定义共享资源，灰色虚框隔开停用项。中间三条色带分开知识维护、初始配置和按需补充，右侧沿用蓝绿卡片显示任务实际获得的能力。",
+          "draw": "从左右两个容器着手，左边画分层技能与工具的对应关系，右边画缩小的任务视图。中间放管理器，分别展示版本更新、伪计划检索和缺口触发检索，在视图下方连接智能体与用户。",
+          "revise": "加深工具与技能间偏淡的灰色虚线，拉开管理器左侧编辑、检索两条异向箭头。原样保留知识版本号、停用区、橙色新增标记和需求反馈的返回方向。"
+        }
+      }
+    },
+    {
+      "id": "4bb5d77ad297",
+      "title": "Teacher–Student Gaps Are Not Enough: Outcome-Guided On-Policy Distillation for Multi-Turn Autonomous Agents",
+      "authors": "Tong Zhang, Zhou Liu, Yihao Liu, Jiahua Bao, Xuchen Li, Honglin Lin, Tao Cheng, Zhihan Yu, Kai Tang, Xiaoxi Jiang, Guanjun Jiang",
+      "rank": "Paper",
+      "sha256": "f626ea06d002ad72c458340971de36edb1d9b905204d485fdc475e6c739e679a",
+      "sourcePdfSha256": "10211526e1947c74482720f7c997b597cceac45d6beda72d58b08f44dbe26fd9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=o8vtAxsted",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/4bb5d77ad297.png",
+      "paper": "https://openreview.net/forum?id=o8vtAxsted",
+      "conference": "https://openreview.net/forum?id=o8vtAxsted",
+      "pdf": "https://openreview.net/pdf?id=o8vtAxsted#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 同状态分叉的师生动作与结果校准",
+      "content": {
+        "zh-CN": {
+          "heading": "同状态分叉的师生动作与结果校准",
+          "analysis": "蓝色学生动作与金色教师动作从同一微波炉状态分成两行，后续重复的动作图标直接暴露分叉位置。末端红叉与绿勾接到底部校准条，左下紫色折线说明选取哪个回合。",
+          "draw": "在顶部写任务目标与先前动作，让共享状态框接出上下两条轨迹。用两色突出首个不同动作，之后对齐相同执行者的动作与结局，左下绘制带星标的差距曲线，底部汇合权重与结果校准。",
+          "revise": "把下排加热步骤和上排直接取出之间的水平差异留得更明显，加深左侧选中回合引线。保持分支后的冻结学生身份、失败与成功的对应关系，以及监督权重作用于学生原始轨迹。"
+        }
+      }
+    },
+    {
+      "id": "41e9e4427d4a",
+      "title": "Online Automated Algorithm Design with Large Language models",
+      "authors": "Zhiyao Zhang, Yichen Li, Xingyu Wu, Liang Feng, Kay Chen Tan",
+      "rank": "Paper",
+      "sha256": "022a2bba73f39c8548799ec93b3b74c890511d399809a41fda75c113edbbd3ac",
+      "sourcePdfSha256": "aec1ba55938d24ecaead44edf492a64a6db919ebddac331e9d8b841c58d58b9e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=mm4pTeeEST",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/41e9e4427d4a.png",
+      "paper": "https://openreview.net/forum?id=mm4pTeeEST",
+      "conference": "https://openreview.net/forum?id=mm4pTeeEST",
+      "pdf": "https://openreview.net/pdf?id=mm4pTeeEST#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 提议者与仲裁者的算法设计双回路",
+      "content": {
+        "zh-CN": {
+          "heading": "提议者与仲裁者的算法设计双回路",
+          "analysis": "青色状态分析区把观测汇成报告，紫色区将多名提议者纵向排布并汇聚至仲裁者。灰色档案栏贯穿右侧，下方蓝色优化行与黄色指南更新行反向排列，能追踪两类反馈。",
+          "draw": "以运行观测为起点，上接状态报告和多路独立提议。为每位提议者横排方向、理由和建议三个小符号，在仲裁节点合成算法并下接搜索评估；沿底边反向绘制历史指南到新版指南的更新链。",
+          "revise": "加深浅黄指南更新箭头和灰色档案虚线，错开评估结果上送与历史记录回读的转角。保留状态报告和历史算法的共同输入、仲裁后部署路径及指南返回分析端的方向。"
+        }
+      }
+    }
+  ]
+}

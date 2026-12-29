@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 12,
+  "pages": 29,
+  "next": "data/agent/method/13.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "c96eff59fa16",
+      "title": "CLARIFY: Contrastive Preference Reinforcement Learning for Untangling Ambiguous Queries",
+      "authors": "Ni Mu, Hao Hu, Xiao Hu, Yiqin Yang, Bo Xu, Qing-Shan Jia",
+      "rank": "Paper",
+      "sha256": "455374fb08e1278bde5d6168577180c246554e523716cdd70e294e6a51df363c",
+      "sourcePdfSha256": "09643116017c122acf9defcc8eacc054568026d5e205e19b1d4352a9c93731ac",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/c96eff59fa16.png",
+      "paper": "https://proceedings.mlr.press/v267/mu25a.html",
+      "conference": "https://proceedings.mlr.press/v267/mu25a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 轨迹嵌入距离与查询筛选",
+      "content": {
+        "zh-CN": {
+          "heading": "轨迹嵌入距离与查询筛选",
+          "analysis": "黄蓝渐变把轨迹片段质量映射到散点，底部虚线引向双层概率曲线。右侧用相近色和反差色分别画出两类点对，红叉绿勾标明筛选去向。",
+          "draw": "从左到右绘制点对图例、轨迹嵌入散点和距离概率示意图，沿底边用弧形虚线连接采样准则。曲线右方分两支画出模糊与易分辨的配对实例。",
+          "revise": "收窄左侧图例的留白并拉开横轴距离公式与底部采样说明的间距，弱化箭头光晕。保留黄色至蓝色的质量方向、两条曲线轮廓以及拒绝和接受标记。"
+        }
+      }
+    },
+    {
+      "id": "4654156b9303",
+      "title": "DreamDPO: Aligning Text-to-3D Generation with Human Preferences via Direct Preference Optimization",
+      "authors": "Zhenglin Zhou, Xiaobo Xia, Fan Ma, Hehe Fan, Yi Yang, Tat-Seng Chua",
+      "rank": "Paper",
+      "sha256": "950a544947071b13b792b6c9aaf4e29d687026ade4964a7e1f473121ed48f0d6",
+      "sourcePdfSha256": "42c0decf81d39bf166a921335cd381d11196f0af9ed86b0a79cea4af4b4935e9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/4654156b9303.png",
+      "paper": "https://proceedings.mlr.press/v267/zhou25ae.html",
+      "conference": "https://proceedings.mlr.press/v267/zhou25ae.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 成对生成的偏好比较与梯度回传",
+      "content": {
+        "zh-CN": {
+          "heading": "成对生成的偏好比较与梯度回传",
+          "analysis": "上排以蓝红两支追踪同一三维对象的成对预测，顶部虚线把优化连回输入。下排蓝绿两框分别展开评分和问答，右侧公式延续胜负配色。",
+          "draw": "用同一原创三维示例演示渲染后分成两条噪声分支的过程，将预测样例上下排列并送入比较器。下方并列展开两种比较方式，另引出优化阶段的分段公式。",
+          "revise": "把覆盖在缩略图中央的胜负标识挪到图框外，增强顶部反传虚线的对比。保留红胜蓝负的配对顺序、具体分数以及决定梯度形式的阈值条件。"
+        }
+      }
+    },
+    {
+      "id": "c07983db0df8",
+      "title": "Exponential Family Variational Flow Matching for Tabular Data Generation",
+      "authors": "Andrés Guzmán-Cordero, Floor Eijkelboom, Jan-Willem Van De Meent",
+      "rank": "Paper",
+      "sha256": "619d6b8acbef365ae9c20351f99a063f60597cabb7b87061f5aec223045a1641",
+      "sourcePdfSha256": "f33a25ddb99d8241f1459af117fe71477c32031f508bfb1b8152e95e4ca278a3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/c07983db0df8.png",
+      "paper": "https://proceedings.mlr.press/v267/guzman-cordero25a.html",
+      "conference": "https://proceedings.mlr.press/v267/guzman-cordero25a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 混合表格编码与速度场构造",
+      "content": {
+        "zh-CN": {
+          "heading": "混合表格编码与速度场构造",
+          "analysis": "浅黄大框内的两条数据路径分别对应三角形与密度曲线，随后汇入蓝色生成区。黑色环绕箭头组织采样次序，金色内支路突出充分统计量匹配。",
+          "draw": "把表格中的离散与连续字段上下分组，用两条平行箭头连接独热编码和归一化示意。合流后在右侧宽框沿四边安排模型、参数、速度场与样本，把匹配目标放在中心。",
+          "revise": "加宽蓝框左缘与速度公式之间的间距，给顶端虚线目标和实线采样路径留出分隔。保留时间轴两端的原有顺序、速度表达式和金色匹配支路的箭头方向。"
+        }
+      }
+    },
+    {
+      "id": "ae72c673027c",
+      "title": "Graph Generative Pre-trained Transformer",
+      "authors": "Xiaohui Chen, Yinkai Wang, Jiaxing He, Yuanqi Du, Soha Hassoun, Xiaolin Xu, Liping Liu",
+      "rank": "Paper",
+      "sha256": "d4118d495511453d14fca66da01f34c6419761581db549ff8d97c2eb2abe915a",
+      "sourcePdfSha256": "2e9e41c749ccccd1ac3e6f0b628be68ebc606364c9eb8a5a2a5029c792095e33",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/ae72c673027c.png",
+      "paper": "https://proceedings.mlr.press/v267/chen25bl.html",
+      "conference": "https://proceedings.mlr.press/v267/chen25bl.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 图节点与边的共享词表映射",
+      "content": {
+        "zh-CN": {
+          "heading": "图节点与边的共享词表映射",
+          "analysis": "左栏用同一拓扑展示标号前后的节点，右栏把带彩色类型块的符号序列和数字序列分置词表两侧，颜色贯穿映射过程便于追查编号。",
+          "draw": "沿左栏向下画原图、编号图和采样边序，转向右栏底部依次铺开节点定义和边定义，在其上分组绘制共享词表与最终数字串。",
+          "revise": "把下缘节点二元组和边三元组的括号错层放置，保持类型色、词元编号及起止符位置一致，确保每个符号都能回查上行数字。"
+        }
+      }
+    },
+    {
+      "id": "bb70e5f9be60",
+      "title": "Instruction-Following Pruning for Large Language Models",
+      "authors": "Bairu Hou, Qibin Chen, Jianyu Wang, Guoli Yin, Chong Wang, Nan Du, Ruoming Pang, Shiyu Chang, Tao Lei",
+      "rank": "Paper",
+      "sha256": "2a44e887ed6e46f3a69eb47dc3f1711d87bd04428468bd95e166e81eeb0cd5c6",
+      "sourcePdfSha256": "8e47e6d9754e5ab1e0e254b5fb8b68c2ccfe88dcbe0c29b65e37433607d57fc9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/bb70e5f9be60.png",
+      "paper": "https://proceedings.mlr.press/v267/hou25b.html",
+      "conference": "https://proceedings.mlr.press/v267/hou25b.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 按请求剪枝的掩码与性能对照",
+      "content": {
+        "zh-CN": {
+          "heading": "按请求剪枝的掩码与性能对照",
+          "analysis": "淡蓝外框内分出左侧请求与剪刀掩码、中部网格剪枝、右侧分组条形图，交叉阴影把具体被裁位置与参数选择关联起来。",
+          "draw": "从左下的叠放请求卡向上连接稀疏度预测器，以剪刀标出各层掩码，横向接入模型剪枝，再用上下两组条形图呈现准确性和延迟。",
+          "revise": "将右上图例移到条形末端以外的留白，增大倾斜任务名及单位，保持上下两图的不同横轴起点、模型配色和原掩码位置。"
+        }
+      }
+    },
+    {
+      "id": "5747bf20968d",
+      "title": "M2PDE: Compositional Generative Multiphysics and Multi-component PDE Simulation",
+      "authors": "Tao Zhang, Zhenhai Liu, Feipeng Qi, Yongjun Jiao, Tailin Wu",
+      "rank": "Paper",
+      "sha256": "fb2c5225dd71806f1b9139a72d3857bd47017cf0a13929d2e25404415c1bfc9e",
+      "sourcePdfSha256": "a4f88bea26264d455edda25a7896b28f3f6d32f7d1a44a6f7f34a67a9f76f48a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/5747bf20968d.png",
+      "paper": "https://proceedings.mlr.press/v267/zhang25bb.html",
+      "conference": "https://proceedings.mlr.press/v267/zhang25bb.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 双行对照的物理场与构件组合模拟",
+      "content": {
+        "zh-CN": {
+          "heading": "双行对照的物理场与构件组合模拟",
+          "analysis": "上下两行共享左侧蓝框求解和青底训练公式，右侧分别用彩色场图和三角点阵显示组合结果，能顺着同一列比较两类问题的局部结构。",
+          "draw": "把两种模拟任务各放在一个带跨栏标题的长框内，左列展示训练数据与更新式，右列由局部几何示意经过小型网络图指向完整场或构件阵列。",
+          "revise": "扩大区域耦合与界面耦合的线型图例，避免底行公式挤到相邻构件示意，保留两组条件变量、网络内连接以及输出阵列的原始规模。"
+        }
+      }
+    },
+    {
+      "id": "14375a5f768d",
+      "title": "On Understanding Attention-Based In-Context Learning for Categorical Data",
+      "authors": "Aaron T Wang, William Convertino, Xiang Cheng, Ricardo Henao, Lawrence Carin",
+      "rank": "Paper",
+      "sha256": "0af83b80e595ba7289228a45aeab4b0c1db90227aeda21299cd81adb7d6aae61",
+      "sourcePdfSha256": "a16fa3eb74541493844948525695c50cf1d72bdeaadf8640ebcee7ad21bb81dd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/14375a5f768d.png",
+      "paper": "https://proceedings.mlr.press/v267/wang25u.html",
+      "conference": "https://proceedings.mlr.press/v267/wang25u.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 向量分色展示注意力的三步读写",
+      "content": {
+        "zh-CN": {
+          "heading": "向量分色展示注意力的三步读写",
+          "analysis": "三列向量的蓝色上半段位置固定，淡黄下半段逐步改变，深色折线绕向右侧公式，清楚对应每个注意力头的读出与写入位置。",
+          "draw": "横排三根等高分段向量，把保持不变的分量放在蓝区，将更新分量放在黄区，在向量旁用括号和回指箭头连接选取范围与计算式。",
+          "revise": "把前两栏的公式基线移到对应更新段中央，放大求和下标与括号内积，保留擦除后的零向量和交叉注意力写回的目标位置。"
+        }
+      }
+    },
+    {
+      "id": "92864b96cd81",
+      "title": "Self-Consistency Preference Optimization",
+      "authors": "Archiki Prasad, Weizhe Yuan, Richard Yuanzhe Pang, Jing Xu, Maryam Fazel-Zarandi, Mohit Bansal, Sainbayar Sukhbaatar, Jason E Weston, Jane Yu",
+      "rank": "Paper",
+      "sha256": "b1e8d55943b31456b082b0992ffeb7f563b70b155835b95825b30a680708bf95",
+      "sourcePdfSha256": "b57b14237d29858946b42a9ce81b3852b9fd971b22e2cae53a70b566d74ea033",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/92864b96cd81.png",
+      "paper": "https://proceedings.mlr.press/v267/prasad25a.html",
+      "conference": "https://proceedings.mlr.press/v267/prasad25a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 投票筛题与偏好配对的迭代闭环",
+      "content": {
+        "zh-CN": {
+          "heading": "投票筛题与偏好配对的迭代闭环",
+          "analysis": "淡紫、浅黄、杏色三栏重复使用同组票数柱图，红虚线从门槛变成票差标记，薄荷绿与粉色贯穿入选和拒绝回答，顶部回箭头交代迭代。",
+          "draw": "让三栏依次呈现新题筛选、偏好配对及加权训练。用叠纸表示多次采样，柱图两端用虚线连向对应回答卡，在最右栏把票差公式接入损失框，再沿顶部折返模型。",
+          "revise": "给中间柱图下方的两条虚线预留空白，避免遮住横轴答案。把右栏红色差值括号与公式对齐，保留左栏筛选不等式、票差分母和损失中两项的括号范围。"
+        }
+      }
+    }
+  ]
+}

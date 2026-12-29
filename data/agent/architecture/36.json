@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 36,
+  "pages": 66,
+  "next": "data/agent/architecture/37.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "257e5173545f",
+      "title": "Quantum Positional Encodings for Graph Neural Networks",
+      "authors": "Slimane Thabet, Mehdi Djellabi, Igor Olegovich Sokolov, Sachin Kasture, Louis-Paul Henry, Loic Henriet",
+      "rank": "Paper",
+      "sha256": "62d32bbe82051de53ef37653f7f5c4c379ab75d6fed7153842b77b3e40f67dde",
+      "sourcePdfSha256": "e24916a3bae8ecfa241b07a2937e70cdc36664532f06ea4d00e743bcb0c25855",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/257e5173545f.png",
+      "paper": "https://proceedings.mlr.press/v235/thabet24a.html",
+      "conference": "https://proceedings.mlr.press/v235/thabet24a.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 混合计算闭环与三种图位置编码",
+      "content": {
+        "zh-CN": {
+          "heading": "混合计算闭环与三种图位置编码",
+          "analysis": "左栏蓝色云朵和绿色模型由训练环相连，右上沿灰色连线铺开预测过程。下方三条分支从位置编码框伸出，把不同计算方式和相关矩阵放在同一视野。",
+          "draw": "用独立侧栏画经典优化器与混合模型的迭代关系，主栏按图输入、位置编码、网络和输出排列。向下展开三种编码，在相同拓扑上标出区别并连接到矩阵元素。",
+          "revise": "加深白底上的浅绿计算单元标签和底部方法标线，避免矩阵箭头遮住格线。保留三种编码的静态或可训练属性、各自使用的处理器以及分类和回归两类出口。"
+        }
+      }
+    },
+    {
+      "id": "ec623cd74811",
+      "title": "Towards efficient deep spiking neural networks construction with spiking activity based pruning",
+      "authors": "Yaxin Li, Qi Xu, Jiangrong Shen, Hongming Xu, Long Chen, Gang Pan",
+      "rank": "Paper",
+      "sha256": "307c5ac972202884ce71301627c5f609f73be38fcb3562cb3a9b5a840a940bb0",
+      "sourcePdfSha256": "e05357bda7979fc7e2697ae413123a8390f0b3ccf26c11404bdcf630e73fe322",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/ec623cd74811.png",
+      "paper": "https://proceedings.mlr.press/v235/li24bz.html",
+      "conference": "https://proceedings.mlr.press/v235/li24bz.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 脉冲通道剪枝和选择性再生长",
+      "content": {
+        "zh-CN": {
+          "heading": "脉冲通道剪枝和选择性再生长",
+          "analysis": "蓝黄交替的叠层把训练期间通道变化展开为四个状态，空白虚线层表示已剪通道。下方分解脉冲评分与梯度筛选，右侧两列网络便于对照激活顺序。",
+          "draw": "以透视平层叠出各次训练的通道配置，在相邻配置间放结构学习弧箭。下方用波形与横条展示剪枝，用梯度数值和圆点展示再生长，右侧按层排列两种网络。",
+          "revise": "增强浅灰通道边界和数值的对比度，使每行波形、分数和通道格对齐。保留剪枝前后各格状态、梯度数值、两种激活次序及右列残差支路。"
+        }
+      }
+    },
+    {
+      "id": "5ac348f6d82b",
+      "title": "Translation Equivariant Transformer Neural Processes",
+      "authors": "Matthew Ashman, Cristiana Diaconu, Junhyuck Kim, Lakee Sivaraya, Stratis Markou, James Requeima, Wessel P Bruinsma, Richard E. Turner",
+      "rank": "Paper",
+      "sha256": "ce4bbc2738fe98abda0ab3d238dd24ebe891dcad5cb4d43c5d272aaf859802d7",
+      "sourcePdfSha256": "2a46a6081ef916531ade2878548eda7118e68642e3c14ae8d7422dc4026fab46",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/5ac348f6d82b.png",
+      "paper": "https://proceedings.mlr.press/v235/ashman24a.html",
+      "conference": "https://proceedings.mlr.press/v235/ashman24a.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 平移等变编码器的坐标双路对照",
+      "content": {
+        "zh-CN": {
+          "heading": "平移等变编码器的坐标双路对照",
+          "analysis": "绿色自注意力和青色交叉注意力在两栏等高排列，橙色输入层的数量差异与右栏并行的坐标箭头共同显出编码方式的变化。",
+          "draw": "由下向上绘制两套编码器，把首层和末层放在相同高度，以竖向省略号缩短重复部分，为右栏坐标和令牌各留独立的输入位置。",
+          "revise": "适当增加两套架构之间的空白，统一坐标变量与令牌变量的基线，保留右栏独立坐标输入和上下文通往目标的横向箭头。"
+        }
+      }
+    },
+    {
+      "id": "a04e038f1969",
+      "title": "DMOSpeech: Direct Metric Optimization via Distilled Diffusion Model in Zero-Shot Speech Synthesis",
+      "authors": "Yinghao Aaron Li, Rithesh Kumar, Zeyu Jin",
+      "rank": "Paper",
+      "sha256": "8a34aaf792282cfa9fc66f18578bfd1d03643ef27854c7e3bcd5e7b0265fd3ae",
+      "sourcePdfSha256": "475d15c1039f95a1ba285a2c87511a5cd1416ec3bd84ab4a9306599d24ce30f6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/a04e038f1969.png",
+      "paper": "https://proceedings.mlr.press/v267/li25ay.html",
+      "conference": "https://proceedings.mlr.press/v267/li25ay.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 推理与三项语音训练目标的四色分区",
+      "content": {
+        "zh-CN": {
+          "heading": "推理与三项语音训练目标的四色分区",
+          "analysis": "浅绿、浅蓝、淡粉和淡紫底区围绕潜变量展开，波形与彩条区分声音和内部表示，不同颜色的箭头帮助追踪多条训练支路。",
+          "draw": "把推理链放在左上，以波形和分格向量作端点，围绕生成器布置指标优化、分布匹配和对抗训练三个区块，标注冻结与更新状态。",
+          "revise": "加深跨过浅色底板的紫色及橙色连线，分开噪声注释与虚线箭头，保持教师和学生模型的角色、损失去向与冻结标记一致。"
+        }
+      }
+    },
+    {
+      "id": "b8642acbd6df",
+      "title": "EvoMesh: Adaptive Physical Simulation with Hierarchical Graph Evolutions",
+      "authors": "Huayu Deng, Xiangming Zhu, Yunbo Wang, Xiaokang Yang",
+      "rank": "Paper",
+      "sha256": "9ae85b8c157812ae2a759426b01d0cb75718026b629282b448fb8cac717cb3a7",
+      "sourcePdfSha256": "c7f7020909f8214be27b0aa674ab70d3313cb6c6861749783996c6243db4f3fb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/b8642acbd6df.png",
+      "paper": "https://proceedings.mlr.press/v267/deng25j.html",
+      "conference": "https://proceedings.mlr.press/v267/deng25j.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 自适应网格的多尺度图演化",
+      "content": {
+        "zh-CN": {
+          "heading": "自适应网格的多尺度图演化",
+          "analysis": "顶部两帧红蓝流场对应下方粉、蓝、黄三级图结构的两端，逐级下沉再上升的构图显示分辨率变化。右栏用局部图单独解释邻域权重和池化。",
+          "draw": "在上沿并排绘制相邻时刻的同一障碍物流场，向下接出分辨率逐级变化的对称图网络。分开画同层消息传递和跨层缩放，在右侧用带权邻接图放大两类操作。",
+          "revise": "增大右栏节点旁的小数标注并分离反向的平行箭头。保持两帧网格和场值的空间对应、节点选择的红圈，以及主图与局部图各自的实虚线含义。"
+        }
+      }
+    },
+    {
+      "id": "bbe120ad1117",
+      "title": "Guided Structural Inference: Leveraging Priors with Soft Gating Mechanisms",
+      "authors": "Aoran Wang, Xinnan Dai, Jun Pang",
+      "rank": "Paper",
+      "sha256": "ab886c02820fbf52a6138d278c928b491a4eccaaaea9aa34d4078df78477a563",
+      "sourcePdfSha256": "278c4ff426a66634a73d3229c736cd20bd16a57a1926758908682e1bd26c3704",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/bbe120ad1117.png",
+      "paper": "https://proceedings.mlr.press/v267/wang25w.html",
+      "conference": "https://proceedings.mlr.press/v267/wang25w.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 软门控接入编码器的双层结构图",
+      "content": {
+        "zh-CN": {
+          "heading": "软门控接入编码器的双层结构图",
+          "analysis": "橙蓝交替的编码块和紫色解码块构成上层主线，粉色门控量沿下方分送至两个乘法点，虚线下的绿橙面板分别解释门控与目标函数。",
+          "draw": "把节点到边和边到节点的变换横向排在编码器内，从下方门控模块分两路接入指定乘法点，再在底层放大门控计算和损失项对应关系。",
+          "revise": "将门控共享支路与编码器边框拉开，给目标函数内的小下标留足间距，保留已知边约束、两处乘法连接和各损失项对应的箭头。"
+        }
+      }
+    },
+    {
+      "id": "321bbbbb30d7",
+      "title": "MoH: Multi-Head Attention as Mixture-of-Head Attention",
+      "authors": "Peng Jin, Bo Zhu, Li Yuan, Shuicheng Yan",
+      "rank": "Paper",
+      "sha256": "04d1152deb59bf4eb8f2bcb78ec021ed35636d6ca01ad3a942d24801ba63357b",
+      "sourcePdfSha256": "d1cf8430023a216e7f323658114993e800e32bacd29cf6fc441d48af8ab46528",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/321bbbbb30d7.png",
+      "paper": "https://proceedings.mlr.press/v267/jin25l.html",
+      "conference": "https://proceedings.mlr.press/v267/jin25l.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 共享头与路由头的并排注意力图",
+      "content": {
+        "zh-CN": {
+          "heading": "共享头与路由头的并排注意力图",
+          "analysis": "中央黑色虚线分隔两种注意力结构，左边灰色头全部向上汇合，右边绿色与淡紫色头配合金色虚线路径，突出路由权重如何参与汇总。",
+          "draw": "在两栏保持输入、注意力带与顶端加和节点等高，右栏增设路由器和权重柱列，用金色虚线接向乘法节点并以双色图例标明头的类型。",
+          "revise": "将部分金色虚线移至注意力头之间的留白，减轻与黑色输入线交叉时的混淆，保留各头下标、虚框位置及乘法后再求和的关系。"
+        }
+      }
+    },
+    {
+      "id": "5f1dba7fce10",
+      "title": "MultiPDENet: PDE-embedded Learning with Multi-time-stepping for Accelerated Flow Simulation",
+      "authors": "Qi Wang, Yuan Mi, Wang Haoyun, Yi Zhang, Ruizhi Chengze, Hongsheng Liu, Ji-Rong Wen, Hao Sun",
+      "rank": "Paper",
+      "sha256": "bc63e8943a88fdae88841df72d2aa453cc22ce6f63915f15561ce625f8531f95",
+      "sourcePdfSha256": "901b7822a002740338eda713955c8a46c3f352043a573ef5524cffc93da61515",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/5f1dba7fce10.png",
+      "paper": "https://proceedings.mlr.press/v267/wang25bz.html",
+      "conference": "https://proceedings.mlr.press/v267/wang25bz.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 多时间步流场预测的两级模块展开",
+      "content": {
+        "zh-CN": {
+          "heading": "多时间步流场预测的两级模块展开",
+          "analysis": "左上横向串起多个微步并汇入宏步，淡紫底展开单个物理块，右侧浅蓝长栏再细分方程模块，红蓝流场切片标明输入输出。",
+          "draw": "沿时间方向重复绘制物理块与上方累加节点，把跨越微步的长支路放在外围，在下方展开单块计算，并于右侧纵排方程模块内部步骤。",
+          "revise": "在左下积分式与返回线之间增加间隔，放大微步变量的上下标，同时保留宏步汇合点、旁路来源和右栏滤波器的双路输入。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 27,
+  "pages": 29,
+  "next": "data/agent/method/28.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "2cf425570c48",
+      "title": "HyperGuide: Hyperbolic Guidance for Efficient Multi-Step Reasoning in Large Language Models",
+      "authors": "Yuyu Liu, Haotian Xu, Yanan He, Sarang Rajendra Patil, Mengjia Xu, Tengfei Ma",
+      "rank": "Paper",
+      "sha256": "27a1dca5b7975b1ba2875b663bb0a9d47b579e3584f30614fd66488bf13316c4",
+      "sourcePdfSha256": "65b3c79b2300ddba67acefbe454fc3a3f90c70e0fedeb51d710e7b057b89daa0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.24140v5",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/2cf425570c48.png",
+      "paper": "https://arxiv.org/abs/2605.24140v5",
+      "conference": "https://openreview.net/forum?id=49G8coxaba",
+      "pdf": "https://arxiv.org/pdf/2605.24140v5#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 推理树的双曲表示与方向引导",
+      "content": {
+        "zh-CN": {
+          "heading": "推理树的双曲表示与方向引导",
+          "analysis": "上栏深蓝、橙色和灰色节点在推理树与庞加莱球中对应，突出状态层级。下栏用浅绿训练模块和浅蓝监督目标分层，实线返回下一步、虚线连接访问状态与候选步骤。",
+          "draw": "先在上栏从状态输入画到双曲投影头，右侧并列带标号的树和同心虚线球域。下栏沿用前三个模块，再接方向引导和适配模型，将候选步骤、转移方向与损失放在对应模块下方。",
+          "revise": "给球域外圈的时间标记和橙色节点留出空间，减少下栏图例与反馈线的挤压。保持树与球域的节点配色对应、冻结和训练状态，以及两类回路和损失项的原有连接。"
+        }
+      }
+    },
+    {
+      "id": "f4f66a46b4db",
+      "title": "ProtoLIP: From Sentence-Level to Object-Level Evidence Disentanglement",
+      "authors": "Yan Zhu, Yongbo Chen, Zhengming Ding, Rebecca Faust",
+      "rank": "Paper",
+      "sha256": "0586b61ebbb720606a5bd759569810e5b94599d80aa0e2f6ae5ff7552238cda9",
+      "sourcePdfSha256": "358433e1fb70915eaab2fd1310b93a3272665025c93e0c52ae9196635653f0ce",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=E4vog7t7dY",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/f4f66a46b4db.png",
+      "paper": "https://openreview.net/forum?id=E4vog7t7dY",
+      "conference": "https://openreview.net/forum?id=E4vog7t7dY",
+      "pdf": "https://openreview.net/pdf?id=E4vog7t7dY#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 红框定位与句级证据求和",
+      "content": {
+        "zh-CN": {
+          "heading": "红框定位与句级证据求和",
+          "analysis": "浅绿顶栏用虚线把离线语义分类接入原型层，浅蓝主线依次展开图文双编码和查询。右侧同一运球人物插画上叠加红格，直观看到人物与篮球两类证据如何合并。",
+          "draw": "把训练文本、离线模型和固定语义类排在上沿，另画图文输入和冻结双编码器送入彩色原型库。右边上层分列两次对象查询，下层用加号与等号对齐分项得分、红框位置及合并结果。",
+          "revise": "放大句级查询的小号公式，并让人物与球的红格采用较细描边以露出插画轮廓。保持两类证据的定位坐标、分数相加关系和离线分类虚线的接入位置。"
+        }
+      }
+    },
+    {
+      "id": "be792d578e66",
+      "title": "Latent On-Policy Self-Distillation",
+      "authors": "Guibin Zhang, Jiayang Lyu, Ran Sun, Xinlei Yu, Haoyu Zhao, Qibing Ren, Shuicheng Yan",
+      "rank": "Paper",
+      "sha256": "ded4455b01820da1ce4f4609a59a84d50365788a9b7550a89788c970514057d2",
+      "sourcePdfSha256": "4a1e935d84bd434c015dcce11bc02cb5b19b3e85b1aad1dd6ed7f18024b80aac",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2608.13040v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/be792d578e66.png",
+      "paper": "https://arxiv.org/abs/2608.13040v1",
+      "conference": "https://openreview.net/forum?id=jUUDfdBcxb",
+      "pdf": "https://arxiv.org/pdf/2608.13040v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 共享轨迹前缀的师生自蒸馏",
+      "content": {
+        "zh-CN": {
+          "heading": "共享轨迹前缀的师生自蒸馏",
+          "analysis": "浅绿教师通道从经验压缩出紫色潜在上下文，浅蓝学生通道用环形箭头展示环境交互。竖虚线传递同一前缀，两列概率条在右端汇入目标框，清晰呈现监督关系。",
+          "draw": "上行画经验编码、压缩、潜在词元和教师输出，下行让学生与环境循环交互并生成轨迹。把轨迹前缀向上接入教师，将两路输出接入共同目标，沿外缘分别返回参数更新。",
+          "revise": "给右侧目标框增加公式留白，避免两路概率下标碰到边界，拉开动作与观测箭头。保持教师冻结标记、前缀共享方向、头部与尾部分组及两个参数更新回路。"
+        }
+      }
+    },
+    {
+      "id": "b36a96f3d705",
+      "title": "Reading is not Reasoning: Bridging the Agentic Policy Gap in Vision-Text Compression",
+      "authors": "Cheng Fan, Junyi Zhou, Tingzhang Luo, RongJian Xu, Qiyanhui Lu, Mingjian Zhu, Hanting Chen, Jianyuan Guo",
+      "rank": "Paper",
+      "sha256": "31b9d1861dd5ad74141d589a5fac63f4fe44a4fac28a01ba784457b795668788",
+      "sourcePdfSha256": "397531961c48235862deb90a953fe8cd53004008e5c09e7411d868d554c10f71",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2608.08960v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/b36a96f3d705.png",
+      "paper": "https://arxiv.org/abs/2608.08960v2",
+      "conference": "https://openreview.net/forum?id=IVM6ixB865",
+      "pdf": "https://arxiv.org/pdf/2608.08960v2#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 离线轨迹筛选与在线策略蒸馏",
+      "content": {
+        "zh-CN": {
+          "heading": "离线轨迹筛选与在线策略蒸馏",
+          "analysis": "橙色上栏以逐行轨迹和勾叉说明成功样本筛选，蓝色左下栏把轨迹映射为优势值。右下绿色框将两排同词概率柱对齐，提示在线比较落在每个词的分布上。",
+          "draw": "上排依次排出历史缓存、文本教师、轨迹矩阵与图像学生的监督损失，用灰底标出未通过的轨迹。下排左侧画分组优势估计，右侧上下对齐师生的词分布并标注散度。",
+          "revise": "缩小右下角色图标以扩大词分布之间的间隙，调整上下两排词的中心位置。保留观测与动作交替顺序、成功失败标志、三项损失和两种历史输入的归属。"
+        }
+      }
+    },
+    {
+      "id": "f26f4042efb4",
+      "title": "Is Real-World Training Data Necessary for Generalist Graph Anomaly Detection?",
+      "authors": "Yujing Liu, Yixin Liu, Yue Tan, Xiaofeng Cao, Alan Wee-Chung Liew, Heng Tao Shen, Shirui Pan",
+      "rank": "Paper",
+      "sha256": "4efec8bfc9ff4fbaa0ce8ee17b74e3645e3946c382e2e09d4bef5ec32af3f8d4",
+      "sourcePdfSha256": "822ad4f345d64febff7b12fa3f9af054969b8327fd7aa8eb29f387165f33c39e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.12167v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/f26f4042efb4.png",
+      "paper": "https://arxiv.org/abs/2610.12167v1",
+      "conference": "https://openreview.net/forum?id=tEGsIB9xna",
+      "pdf": "https://arxiv.org/pdf/2610.12167v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 合成图异常注入与难度递进",
+      "content": {
+        "zh-CN": {
+          "heading": "合成图异常注入与难度递进",
+          "analysis": "上方灰虚线框串联四类结构、三种特征和四类红色异常，右下绿红渐变排列课程难度。左下蓝粉双路分别处理拓扑和语义，汇合的预测与两侧支路可单独辨认。",
+          "draw": "先排生成参数、图结构、分组、特征与异常示例，在右下角沿难度箭头放合成图序列。按阈值筛取示例后向左接入检测器，分色绘出拓扑与语义两路及加权融合预测。",
+          "revise": "加深下方粉色权重与蓝色拓扑标签，将难度阈值旁的弧形箭头向右移。保留各异常图的红色节点与边、三个预测损失、移动平均路径和课程样本的筛选条件。"
+        }
+      }
+    },
+    {
+      "id": "61f37dc76fe1",
+      "title": "Masked Generative Motion Planning with Geometry-Guided Token Search",
+      "authors": "Lipeng Zhuang, Yingdong Ru, Shiyu Fan, Edmond S. L. Ho, Gerardo Aragon Camarasa, Paul Henderson",
+      "rank": "Paper",
+      "sha256": "31ce6d1db3705741af2d7a3c2d2fcf037e9218e33ef0b21f0c8b3a972249b90d",
+      "sourcePdfSha256": "1a3f8af27cb90d033cbe079a3f1d68a22bba7611955ab36ef12b5f538888d865",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.10646v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/61f37dc76fe1.png",
+      "paper": "https://arxiv.org/abs/2610.10646v1",
+      "conference": "https://openreview.net/forum?id=aL9J4dXkWG",
+      "pdf": "https://arxiv.org/pdf/2610.10646v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 几何引导的迷宫轨迹局部修复",
+      "content": {
+        "zh-CN": {
+          "heading": "几何引导的迷宫轨迹局部修复",
+          "analysis": "上排方格由灰色掩码转为橙色待修区和绿色已接受位置，下排相同迷宫逐步叠加候选轨迹，虚线回环与浅绿末栏区分反复验证和可选连续优化。",
+          "draw": "按初始采样、定位、筛选、验证和可选微调分列，在每列下复制同一障碍地图，固定星形起点与环内目标，用不同线型叠出初始路径、候选路线与最终轨迹。",
+          "revise": "加强细虚线路径与黑色墙体的明暗差异，拉开验证分数与勾叉标记，保留修复位置、候选检验次序、重新掩码的循环范围及末步可选属性。"
+        }
+      }
+    },
+    {
+      "id": "4ac9df35bd61",
+      "title": "FlowCred: Hierarchical Credit Assignment and Functional Coordination for Joint Text-to-Video Post-Training",
+      "authors": "Mingxuan Zhu, Yanwei Huang, Shiyuan Liu, Xinzhi Zhang, Shujie Li, Yuanxing Zhang, Lu Chen",
+      "rank": "Paper",
+      "sha256": "c3838608f82bf7f2d73ede2010515cdff9708368e7af2942a5d4e7eb06861578",
+      "sourcePdfSha256": "d71b2ae6755e56529d52c16306101043cab47265a2c3f7c73c616d65d0886106",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.18142v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/4ac9df35bd61.png",
+      "paper": "https://arxiv.org/abs/2610.18142v1",
+      "conference": "https://openreview.net/forum?id=VsdwxAGyay",
+      "pdf": "https://arxiv.org/pdf/2610.18142v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 提示与视频的分层贡献和更新方向",
+      "content": {
+        "zh-CN": {
+          "heading": "提示与视频的分层贡献和更新方向",
+          "analysis": "左侧浅蓝矩阵按提示行、种子列排列合成示意帧，蓝橙两窗区分跨提示与提示内比较；右侧粉色面板围绕同一状态放射展开响应，连接两类更新。",
+          "draw": "画出候选提示与配对种子的矩阵，以纵横两种括线引出提示层贡献和生成器残差，从选中轨迹放大一个状态，再将替代提示响应沿辐射方向排列并接到两张向量图。",
+          "revise": "加大右侧局部向量与投影虚线的间距，统一选中帧红色虚框粗细，保持列间种子配对、两种差值公式、固定状态和两个优化器的更新方向。"
+        }
+      }
+    },
+    {
+      "id": "5d5252635057",
+      "title": "Do LLMs Know Where Constraints Bite? Towards Fine-Grained Reward Signals for Instruction Following",
+      "authors": "Zhiyuan Yu, Jianhai Zhang, Yuchuan Wu, Chengsheng Zhang, Bingxue Qiu, Yongbin Li, Wenzhong Li",
+      "rank": "Paper",
+      "sha256": "7aab7acc17933053db023b24408145e958621dd19787c28b35633fcbe0b35e09",
+      "sourcePdfSha256": "8d52ae7d4553b5e0b9345c27fb59cb07de187a61fd5b9a07b703589b93f41dd3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=V32KUCuNhr",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/5d5252635057.png",
+      "paper": "https://openreview.net/forum?id=V32KUCuNhr",
+      "conference": "https://openreview.net/forum?id=V32KUCuNhr",
+      "pdf": "https://openreview.net/pdf?id=V32KUCuNhr#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 能力边界内外的逐约束奖励分配",
+      "content": {
+        "zh-CN": {
+          "heading": "能力边界内外的逐约束奖励分配",
+          "analysis": "左栏以蓝橙绿三色记录每条约束的验证情况，上方蓝框比较完整与删减提示，右侧红框另列失败解释，底部横线展示条件触发的示范生成。",
+          "draw": "将多次验证结果按约束拆为三组，用弯箭头接到对应的归因方法，逐项对齐两行相同输出前缀，在最下方独立画出需外部编辑的条件分支。",
+          "revise": "上移中部标题，避开第二组弧形箭头，调整右下公式的换行位置，保留各组勾叉、正负注入项、概率差的运算顺序及示范分支的触发条件。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 23,
+  "pages": 66,
+  "next": "data/agent/architecture/24.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "5a6ad5a17948",
+      "title": "Towards Diverse and Effective Question-Answer Pair Generation from Children Storybooks",
+      "authors": "Sugyeong Eo, Hyeonseok Moon, Jinsung Kim, Yuna Hur, Jeongwook Kim, SongEun Lee, Changwoo Chun, Sungsoo Park, Heuiseok Lim",
+      "rank": "Findings",
+      "sha256": "ad8f483ac8d674c1b48c4e8a5493f0aff9a833f961fc1b91a79d51fe7f6320eb",
+      "sourcePdfSha256": "d147a18cd864cff617cee8db8996bba8be5f7976341c997bee8a132fd47ef07e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/5a6ad5a17948.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.380/",
+      "conference": "https://aclanthology.org/2023.findings-acl.380/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.380.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 六路疑问词扩展与问答对筛选",
+      "content": {
+        "zh-CN": {
+          "heading": "六路疑问词扩展与问答对筛选",
+          "analysis": "浅米色底分隔左侧初始化、中央生成与左下排序三个区域，黄色提问和青色回答模块贯穿六行。右侧虚框单列训练细节，主流程因此更易追踪。",
+          "draw": "从左上初始答案展开六条疑问词分支，逐行穿过提问与作答模块。底部收集候选并回接左下排序器，右边另设窄栏展示各模块训练输入和采样矩阵。",
+          "revise": "增大候选上下标和矩阵图例，给回接排序器的绿线留出独立通道。保持六类疑问词顺序、段落拼接位置以及训练与推断输出的区别。"
+        }
+      }
+    },
+    {
+      "id": "40be3a7e8c34",
+      "title": "Prosody-TTS: Improving Prosody with Masked Autoencoder and Conditional Diffusion Model For Expressive Text-to-Speech",
+      "authors": "Rongjie Huang, Chunlei Zhang, Yi Ren, Zhou Zhao, Dong Yu",
+      "rank": "Findings",
+      "sha256": "4e40c0d89f71827e04a2a8015819f7f08a8365ab67c957a67746b1d4a9de45a8",
+      "sourcePdfSha256": "d343ae9f4a549785d70c516ee06215e38fe84844820e77d3201c45668c3b3873",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/40be3a7e8c34.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.508/",
+      "conference": "https://aclanthology.org/2023.findings-acl.508/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.508.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 掩码韵律编码与扩散生成双面板",
+      "content": {
+        "zh-CN": {
+          "heading": "掩码韵律编码与扩散生成双面板",
+          "analysis": "左图从红色波形和遮挡频谱向上连接四个训练头，右图用蓝色对向梯形突出韵律生成器。两侧重复的紫色编码器让训练阶段的联系清晰可见。",
+          "draw": "将表征学习和语音合成分成左右两幅，左边把可见频谱块送入韵律编码器，再合并语言及说话人信息。右边上下绘出方向相反的扩散路径，放大量化码块。",
+          "revise": "为编码器标签加宽梯形，错开条件连线与量化层放大虚线。保持锁形预训练标记、仅训练使用的虚框、四项损失以及两条扩散路径的原式和方向。"
+        }
+      }
+    },
+    {
+      "id": "2df8a3f7e0e2",
+      "title": "Enhancing Cross-lingual Transfer via Phonemic Transcription Integration",
+      "authors": "Hoang Nguyen, Chenwei Zhang, Tao Zhang, Eugene Rohrbaugh, Philip Yu",
+      "rank": "Findings",
+      "sha256": "b92cf64861ec8577404fd550a34fc7799ff4e18a39f0e8e886ef37a522eeb365",
+      "sourcePdfSha256": "e551c17bc9da4242567dc68d292eaf9ca1d882693d7b4ea54d4e0cc5222c4b45",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/2df8a3f7e0e2.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.583/",
+      "conference": "https://aclanthology.org/2023.findings-acl.583/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.583.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 三组对齐训练与两种标注推断",
+      "content": {
+        "zh-CN": {
+          "heading": "三组对齐训练与两种标注推断",
+          "analysis": "上方蓝底横跨三组绿、深蓝、橙色输入，统一送入共享层。下方紫红两栏分别展示实体和词性标签，格宽变化直观呈现两项任务的切分差异。",
+          "draw": "在训练大框内按字形、音素、语言三行排列每个输入，向上连接共享网络及不同预测头。下排并置两个推断面板，按任务实际粒度划分文本与标签格。",
+          "revise": "加宽含音标和声调的格子，拉开字体相近的掩码与语言标识。保留混合语言序列、各损失对应的预测头，以及推断时逐音节和按词分组的差别。"
+        }
+      }
+    },
+    {
+      "id": "ef62a5650c81",
+      "title": "HyperPELT: Unified Parameter-Efficient Language Model Tuning for Both Language and Vision-and-Language Tasks",
+      "authors": "Zhengkun Zhang, Wenya Guo, Xiaojun Meng, Yasheng Wang, Yadao Wang, Xin Jiang, Qun Liu, Zhenglu Yang",
+      "rank": "Findings",
+      "sha256": "4cd9ae0b66dcfe15cea2d8ed48006417c9a0e94db3b63339d67e2d09c7bb3913",
+      "sourcePdfSha256": "4dca78c4656477f81e664a45076efeadc516306839cb19f11723eab8876eb2c8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/ef62a5650c81.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.725/",
+      "conference": "https://aclanthology.org/2023.findings-acl.725/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.725.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 编码器局部放大与双路超嵌入",
+      "content": {
+        "zh-CN": {
+          "heading": "编码器局部放大与双路超嵌入",
+          "analysis": "左栏从注意力的红色键值前缀和适配器引出放大图，右栏上下对齐两套蓝色嵌入表。实虚框区分任务与视觉分支，绿灰填充另示参数更新状态。",
+          "draw": "先绘一层可重复的编码器，把前缀及适配器分别引到中栏放大。右侧并列对齐层嵌入、块嵌入和第三类输入，让两支各自汇合并接入对应参数生成模块。",
+          "revise": "扩大中间一列虚实连线的横向间距，给上下标留白。保留键和值两条前缀、视觉映射层、任务与视觉分支各自的连线样式以及冻结和更新图例。"
+        }
+      }
+    },
+    {
+      "id": "c98b84ef712b",
+      "title": "FluentSpeech: Stutter-Oriented Automatic Speech Editing with Context-Aware Diffusion Models",
+      "authors": "Ziyue Jiang, Qian Yang, Jialong Zuo, Zhenhui Ye, Rongjie Huang, Yi Ren, Zhou Zhao",
+      "rank": "Findings",
+      "sha256": "ce2c5412be8b39c063f251d80facf0aa11075f52205f3a1ea07f5a7377d14726",
+      "sourcePdfSha256": "a3e49d70252131c088c6676a49310850d60a1d286b7272f261982319149761e0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/c98b84ef712b.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.741/",
+      "conference": "https://aclanthology.org/2023.findings-acl.741/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.741.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 从遮挡频谱到条件去噪器的分栏展开",
+      "content": {
+        "zh-CN": {
+          "heading": "从遮挡频谱到条件去噪器的分栏展开",
+          "analysis": "左栏以绿色模块概括语音编辑，中栏纵排频谱显示遮挡区域的变化。右侧桃色去噪器和灰色条件区相邻放置，便于沿连线辨认声学条件的注入位置。",
+          "draw": "左端画音素编码和带遮挡的频谱输入，中间按从下往上的顺序绘制反向扩散状态。右侧展开残差块和条件分支，把时间步、音高和时长等输入接回相应节点。",
+          "revise": "加宽条件侧栏，分离进入卷积层的曲线与预测器虚线。保持频谱遮挡位置、扩散时间下标、残差与跳接出口，以及各掩码输入和预测器之间的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "8c3d8ff62683",
+      "title": "EfficientVLM: Fast and Accurate Vision-Language Models via Knowledge Distillation and Modal-adaptive Pruning",
+      "authors": "Tiannan Wang, Wangchunshu Zhou, Yan Zeng, Xinsong Zhang",
+      "rank": "Findings",
+      "sha256": "6d285ec31c68e73a05b2d37d026d1d0da755e933650b30a592a0172dc2efef8a",
+      "sourcePdfSha256": "9a74431b024be37d3d535ce9d2d6220ab708501243c3890ecb73d22e66fa4663",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/8c3d8ff62683.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.873/",
+      "conference": "https://aclanthology.org/2023.findings-acl.873/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.873.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 先蒸馏再分模态剪枝",
+      "content": {
+        "zh-CN": {
+          "heading": "先蒸馏再分模态剪枝",
+          "analysis": "紫色视觉、黄绿文本与灰色跨模态框从左侧小模型延续到右侧三座编码塔，中间上下成对的状态条与注意力网格说明蒸馏比较对象。",
+          "draw": "左边先画双模态汇合结构，再将教师与学生的状态、注意力和输出按列对应，右边展开三种编码器，用深浅遮片标示各层剪枝位置。",
+          "revise": "提高灰色遮片下层名称的可读性，给中间竖排预测头留出更宽间距，保留师生对照项和三种编码器各自的层序与剪枝区域。"
+        }
+      }
+    },
+    {
+      "id": "8a7c6a386a0d",
+      "title": "Adversarial Multi-task Learning for End-to-end Metaphor Detection",
+      "authors": "Shenglong Zhang, Ying Liu",
+      "rank": "Findings",
+      "sha256": "05607ab1084dff76aacf55ff7b0782ea4426c3b81585e39fc501a71a096addd8",
+      "sourcePdfSha256": "d34b422d1ef5b621ba4930af4804d9bc930e5a41bccaccd224d3d254ed1a7082",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/8a7c6a386a0d.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.96/",
+      "conference": "https://aclanthology.org/2023.findings-acl.96/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.96.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 局部与全局判别器的双向传播路径",
+      "content": {
+        "zh-CN": {
+          "heading": "局部与全局判别器的双向传播路径",
+          "analysis": "青绿编码器上接粉色分类器，下接灰色梯度反转层。黄色局部判别器与红色全局判别器分框呈现，外围蓝弧线让梯度与黑色前向路径清楚分离。",
+          "draw": "逐行对齐输入词元和编码向量，从顶部分类标记引出预测支路。下方经梯度反转层分出两路局部和一路全局判别，在上下边缘分别画回传箭头和梯度公式。",
+          "revise": "加深预测值通向两个局部特征的灰色细线，为最右端标签框补足边距。保留局部加权项、全局原特征、梯度反转的负系数及蓝色回传方向。"
+        }
+      }
+    },
+    {
+      "id": "5f131562d79d",
+      "title": "NextLevelBERT: Masked Language Modeling with Higher-Level Representations for Long Documents",
+      "authors": "Tamara Czinczoll, Christoph Hönes, Maximilian Schall, Gerard De Melo",
+      "rank": "Paper",
+      "sha256": "e11b634f2bf9ce1938281ff203db6ea4d85fd87fe26c03da12d1b3b6e085db53",
+      "sourcePdfSha256": "b675f769e37eccc6de0208e902d7907ca3cb2e5fe46096abe1c0933d6a95b858",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/5f131562d79d.png",
+      "paper": "https://aclanthology.org/2024.acl-long.256/",
+      "conference": "https://aclanthology.org/2024.acl-long.256/",
+      "pdf": "https://aclanthology.org/2024.acl-long.256.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 分块文本的双层编码与遮蔽",
+      "content": {
+        "zh-CN": {
+          "heading": "分块文本的双层编码与遮蔽",
+          "analysis": "底部连续文本由浅黄渐变至深绿，各段沿同色标签上接蓝色编码器。橙色横带跨越所有位置，将独立编码和跨块处理分成两层。",
+          "draw": "把长文本按块染色，向上逐列画出独立编码、向量与位置嵌入相加的步骤。首尾另设特殊向量，用黄色突出遮蔽位，再用整条共享模块引出各位置输出。",
+          "revise": "为黄色遮蔽格增添清楚的纹理图例，拉开灰色上行箭头与加号的距离。保留第二块和末块的遮蔽关系，以及编码器冻结和上层可训练的标识。"
+        }
+      }
+    }
+  ]
+}

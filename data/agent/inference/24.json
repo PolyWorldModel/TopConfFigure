@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 24,
+  "pages": 27,
+  "next": "data/agent/inference/25.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "05261811438e",
+      "title": "RECKONING: Reasoning through Dynamic Knowledge Encoding",
+      "authors": "Zeming Chen, Gail Weiss, Eric Mitchell, Asli Celikyilmaz, Antoine Bosselut",
+      "rank": "Paper",
+      "sha256": "b2e7678b95511319c1e37f6b8051a36f68201df311793c5ffdb1bc0124d0a53c",
+      "sourcePdfSha256": "e716dc7accf8aa48410442da230844a81564e1765e1a7ecf22c2c994d03a98c4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.06349v3",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/05261811438e.png",
+      "paper": "https://arxiv.org/abs/2305.06349v3",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/c518f504ad5894ccb264a9890f0f5544-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2305.06349v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 事实编码回路与参数更新后问答",
+      "content": {
+        "zh-CN": {
+          "heading": "事实编码回路与参数更新后问答",
+          "analysis": "蓝色虚线框围住事实、初始网络和损失，顶部回箭头单独表示更新。右侧用同构青色网络及紫色边框呈现新参数，彩色节点把变化与最终回答联系起来。",
+          "draw": "先用事实卡片连接浅蓝节点网络，从损失位置画折返箭头指回模型顶部。将更新后的网络置于虚框外，用上方问题和右侧答案形成独立问答通路。",
+          "revise": "将内循环梯度标注放在折返线内侧并放大更新参数下标，给右侧答案留边距。保持两张网络的拓扑、事实仅进入编码阶段以及问题进入更新后模型的箭头。"
+        }
+      }
+    },
+    {
+      "id": "c384cb822176",
+      "title": "In-Context Compositional Learning via Sparse Coding Transformer",
+      "authors": "Wei Chen, Jingxi Yu, Zichen Miao, Qiang Qiu",
+      "rank": "Paper",
+      "sha256": "78228857ddb29d4f1e8e2ed591715558a1b696a52b93684bca25136e7e0c8663",
+      "sourcePdfSha256": "c8d25e42cac32f8c6d9942cc81bef19944e0b590561145d6576f06ad716b7824",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.20194v1",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/c384cb822176.png",
+      "paper": "https://arxiv.org/abs/2511.20194v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3f0c8c5dc6b16e601b78e164a70d68a2-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2511.20194v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 从组合图形谜题到稀疏系数求解",
+      "content": {
+        "zh-CN": {
+          "heading": "从组合图形谜题到稀疏系数求解",
+          "analysis": "黑白九宫格把上下文与绿色问号隔开，中央字典及稀疏系数表用双向箭头相连。右框以蓝色轮廓截取系数块，再以绿色结果回应左侧空位。",
+          "draw": "左边先排八个上下文图形与一个目标格，下方展示组合规则。中间并置编号字典和稀疏系数阵列，右侧依次展开编码、目标系数推断与解码，用同色问号串联未知项。",
+          "revise": "放大系数表左边的罗马编号及顶部列号，将第六项的引导虚线避开格线。保持字典索引、非零系数坐标、示例对应关系和最终图形的方块位置。"
+        }
+      }
+    },
+    {
+      "id": "4c0f80e04757",
+      "title": "Visual Text Compression as Measure Transport",
+      "authors": "Lv Tang, Tianyi Zheng, Yang Liu, Bo Li, Xingyu Li",
+      "rank": "Paper",
+      "sha256": "8f31d7f17ff63c41c6d95387d16be4d632b393382a19b3285c6139f95837e08c",
+      "sourcePdfSha256": "4a109b151dd740ccd017542028ee42428824c72feedd24c2a9f6246dfad11621",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.06708v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/4c0f80e04757.png",
+      "paper": "https://arxiv.org/abs/2605.06708v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/155749",
+      "pdf": "https://arxiv.org/pdf/2605.06708v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 阈值决策下的图像与文本双路推理",
+      "content": {
+        "zh-CN": {
+          "heading": "阈值决策下的图像与文本双路推理",
+          "analysis": "深蓝标题条并列文本基线与路由框架，右侧菱形节点引出蓝色视觉路径和红色文本路径。橙色局部细化框落在图像网格上方，清楚展示额外处理的位置。",
+          "draw": "用左窄右宽两栏分别画固定文本路径和决策流程。右栏顶端依序放探测量与阈值菱形，下方分列图像渲染、编码和文本推理，底部汇入一个标明单路选择的输出框。",
+          "revise": "增大探测量下方的小字与右下数据集统计字号，将视觉分支折角移离橙色细化框。保持阈值的不等号、两条分支对应的判断结果和标题栏原始数值。"
+        }
+      }
+    },
+    {
+      "id": "742f958d7138",
+      "title": "Test-Time Scaling with Diffusion Language Models via Reward-Guided Stitching",
+      "authors": "Roy Miles, Aysim Toker, Andreea-Maria Oncescu, Jiankang Deng, Ismail Elezi",
+      "rank": "Paper",
+      "sha256": "cb64d087118b48cc7f603dd9b4699cc70cb1120fe772ae4703781e9f7503eac2",
+      "sourcePdfSha256": "9365264183dfbf799574c94affb55cb62636ee64b9af46c3b673996770c1798d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.22871v3",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/742f958d7138.png",
+      "paper": "https://arxiv.org/abs/2602.22871v3",
+      "conference": "https://neurips.cc/virtual/2026/poster/155507",
+      "pdf": "https://arxiv.org/pdf/2602.22871v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 跨轨迹挑选并拼接推理步骤",
+      "content": {
+        "zh-CN": {
+          "heading": "跨轨迹挑选并拼接推理步骤",
+          "analysis": "左栏三条波形路径串起不同色块，中栏将获选步骤按阶梯排列并打绿勾，右栏单列最终答案，步骤编号和配色帮助回溯各段来源。",
+          "draw": "让多条采样路径平行展开，给每一步分配短编号和彩色底块，在评分模块下斜向排出选中步骤，汇成单条序列后连接答案重算框。",
+          "revise": "淡化两个模型框背后的交错细线，放大右下复算框中的步骤列表，保留候选编号、绿勾位置、拼接次序和最终答案数值。"
+        }
+      }
+    },
+    {
+      "id": "1f8cfd1a0c62",
+      "title": "PRIM: Meta-Learned Bayesian Root Cause Analysis",
+      "authors": "Christopher Lohse, Anish Dhir, Amadou Ba, Bradley Eck, Marco Ruffini, Jonas Wahl",
+      "rank": "Paper",
+      "sha256": "af9c626a17d2414a59e4c86e2a23b597098c29a9ff25573f46495292fdcdb328",
+      "sourcePdfSha256": "d8dc03f50821a124d5e78e35fb8b958cc942909bc3f6873e6036e974f5d575f7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.08786v4",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/1f8cfd1a0c62.png",
+      "paper": "https://arxiv.org/abs/2605.08786v4",
+      "conference": "https://neurips.cc/virtual/2026/poster/150891",
+      "pdf": "https://arxiv.org/pdf/2605.08786v4#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 训练与单次根因推断的共享模型图",
+      "content": {
+        "zh-CN": {
+          "heading": "训练与单次根因推断的共享模型图",
+          "analysis": "上下两行分别呈现模拟数据和真实系统，黑色中央长框跨行放置同一模型。红色虚线在上排标出真实根因与训练反馈，下排红柱和秒表突出评分结果与时间。",
+          "draw": "用横虚线划分训练和推断两行，左侧分别放采样先验与真实系统，两路数据都送往中央模型。右侧上下对齐预测柱图，训练区绘制损失回路，推断区在柱图旁附上单次用时。",
+          "revise": "把上排反馈弧线抬高以避开真实根因标签，扩大中央隐式平均示意的图内间距。保留两种数据矩阵、症状掩码、真实值与预测柱的差异和原有时延。"
+        }
+      }
+    },
+    {
+      "id": "ed54a2ce2ce8",
+      "title": "EntropyCache: Decoded Token Entropy Guided KV Caching for Diffusion Language Models",
+      "authors": "Minsoo Cheong, Donghyun Son, Woosang Lim, Sungjoo Yoo",
+      "rank": "Paper",
+      "sha256": "1fac6e26a5ff532e5600d59cd8e4aa32d9e428c446fffdffb5b700a4e737c402",
+      "sourcePdfSha256": "dd054356cfb61cc57cc68d3ac3bcbd4735d6f095226345205febfdd40fc5f444",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.18489v3",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/ed54a2ce2ce8.png",
+      "paper": "https://arxiv.org/abs/2603.18489v3",
+      "conference": "https://neurips.cc/virtual/2026/poster/152767",
+      "pdf": "https://arxiv.org/pdf/2603.18489v3#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 解码熵控制的缓存回用闭环",
+      "content": {
+        "zh-CN": {
+          "heading": "解码熵控制的缓存回用闭环",
+          "analysis": "淡紫、浅黄和浅绿三栏顺序展开前向计算、熵评估和跳过决策，彩色小格追踪词元状态，跨栏虚线将下一轮需要的信息送回入口。",
+          "draw": "在首栏并列全量与部分重算的词元格，接入共享模块和缓存，中栏解码并计算熵，末栏依据阈值选取历史词元并画回返路径。",
+          "revise": "区分浅绿新解码格与绿色重算格的边框，放大历史选择下方说明，保持阈值比较方向、最近词元数以及缓存读写箭头的指向。"
+        }
+      }
+    },
+    {
+      "id": "6ed355f279d4",
+      "title": "SLDR: Defending Against Malicious Fine-tuning via Selective Layers Recovery and Dynamic Routing",
+      "authors": "Hui Zhang, Yachao Yuan, Jiayun Wang, Yuanzhuo Li, Hongtao Wang, Yali Yuan",
+      "rank": "Paper",
+      "sha256": "7ddb0199e9e308e6015039d9f2d239fecedb3bf2e73565f99bdbfb50b8a3fa9c",
+      "sourcePdfSha256": "b1fcb8579fa42e768291d78ecd08b3288546614e7efdfdf71e24c4f94126a815",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.10345v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/6ed355f279d4.png",
+      "paper": "https://arxiv.org/abs/2610.10345v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/150237",
+      "pdf": "https://arxiv.org/pdf/2610.10345v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 层敏感度筛选与双路安全推理",
+      "content": {
+        "zh-CN": {
+          "heading": "层敏感度筛选与双路安全推理",
+          "analysis": "左上将红绿层块与零线两侧的条形对应，右上用暖黄和浅绿区分训练阶段。底部浅蓝横带通过菱形判断分成两路，直观看出适配器启用条件。",
+          "draw": "以水平条形图对齐模型层示意，突出两处带符号的层索引。把两步训练放在上排右侧，在下排并列参考表示与请求表示，经评分节点分出直接输出和受保护输出。",
+          "revise": "增大敏感度零线附近短条的辨识度，将下方两条分支的文字挪到各自箭头旁。保留阈值不等号、是与否的去向、训练层和冻结层图例。"
+        }
+      }
+    },
+    {
+      "id": "8a86b5cad88a",
+      "title": "Polestar: Drift-Aware Cache Calibration and Token Commitment for Efficient Inference of Diffusion LLMs",
+      "authors": "Mingyu Lee, Akshat Ramachandran, Souvik Kundu, Tushar Krishna",
+      "rank": "Paper",
+      "sha256": "5f0756f0396039008674a3aaefb18e9e106e592b525425bef9a6f3989d012244",
+      "sourcePdfSha256": "6ab481a0778d0d7aa8c0fd05485a2c4fcd03b014e59217fb0a4f0dc8151d804b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.14107v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/8a86b5cad88a.png",
+      "paper": "https://arxiv.org/abs/2607.14107v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/154799",
+      "pdf": "https://arxiv.org/pdf/2607.14107v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 5",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 缓存漂移校准与分块提交判据",
+      "content": {
+        "zh-CN": {
+          "heading": "缓存漂移校准与分块提交判据",
+          "analysis": "左栏以蓝灰橙色块划分前缀、当前块和后缀，中栏复用位置色标逐层展示缓存刷新，右栏用绿勾和灰色横杠将两种提交规则落实到逐列数值。",
+          "draw": "先把序列画成前中后三段，由两侧窗口引出球面聚类和残差量化。中央按编号安排代理注意力、漂移度量、更新包和刷新，右边上下分列当前块与后缀块的逐项提交示例。",
+          "revise": "将后缀更新包的长回路与置信度说明错开，放大当前块判据的不等号。保留置信度或漂移可触发当前块提交的示例，以及后缀先看更新包归属再按置信度判断的区别。"
+        }
+      }
+    }
+  ]
+}

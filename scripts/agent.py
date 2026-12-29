@@ -13,6 +13,11 @@ ROOT = Path(__file__).resolve().parents[1]
 LANGUAGES = ('en', 'zh-CN', 'ja', 'ko')
 MODES = ('draw', 'revise')
 FIELDS = ('category', 'layout', 'venue', 'year', 'rank')
+# Original review-lock values remain independent of later whole-record reviews.
+DETAIL_LOCKS = {
+    'ea3b5130be31': 'a6d5ea5c9c1f1eadea0ee4e18970fdc856e66f80f19febdb427d5d106b2bd7e3',
+    'e80bd6b7c184': '58f5b41c94211c3171ddf7cf761cd3ab4277a6aac3785fe1139f2c369c7469be',
+}
 
 PAPER = {
     'priority':'Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.',
@@ -28,6 +33,29 @@ def load(name):
 
 def digest(data):
     return hashlib.sha256(data).hexdigest()
+
+def record_digest(d):
+    return digest(json.dumps(d,sort_keys=True,ensure_ascii=False).encode())
+
+def reference_images(d):
+    """One catalog entry, optionally with its immutable earlier crop."""
+    key = d['id']
+    if 'detailCrop' not in d:
+        if key in DETAIL_LOCKS and record_digest(d)!=DETAIL_LOCKS[key]:
+            raise ValueError('Missing original detail crop '+key)
+        if '/full/' in d['image']:
+            raise ValueError('Full image requires a detail crop '+key)
+        return (d,)
+    crop=d['detailCrop']
+    if key not in DETAIL_LOCKS or not isinstance(crop,dict) or record_digest(crop)!=DETAIL_LOCKS[key]:
+        raise ValueError('Unapproved or changed detail crop '+key)
+    if any(d[k]!=crop[k] for k in ('id','sourcePdfSha256','pdfPage','reference','venue','year')):
+        raise ValueError('Mismatched detail source '+key)
+    if d['image']!=f"gallery/{d['year']}/{d['venue']}/full/{key}.png" or d['sha256']==crop['sha256']:
+        raise ValueError('Invalid full image '+key)
+    if any(d['content']['zh-CN'][k].strip()==crop['content']['zh-CN'][k].strip() for k in ('analysis','draw','revise')):
+        raise ValueError('Expected full figure guidance '+key)
+    return (d,crop)
 
 def make_views(items, ui):
     """Called only by the maintainer's build script."""
@@ -145,14 +173,16 @@ def select(items,key,mode,lang):
     d=next((d for d in items if d['id']==key),None)
     if d is None:raise ValueError('Unknown reference ID')
     reviewed=load('scripts/review-lock.json')
-    if digest(json.dumps(d,sort_keys=True,ensure_ascii=False).encode())!=reviewed.get(key):
+    if record_digest(d)!=reviewed.get(key):
         raise ValueError('Unreviewed or changed entry')
-    image=ROOT/d['image']
-    if image.is_symlink() or not image.resolve().is_relative_to((ROOT/'gallery').resolve()) or not image.is_file() or digest(image.read_bytes())!=d['sha256']:
-        raise ValueError('Missing or changed reference image')
+    for ref in reference_images(d):
+        image=ROOT/ref['image']
+        if image.is_symlink() or not image.resolve().is_relative_to((ROOT/'gallery').resolve()) or not image.is_file() or digest(image.read_bytes())!=ref['sha256']:
+            raise ValueError('Missing or changed reference image')
     language=lang if lang in d['content'] else 'zh-CN'
     c=d['content'][language]
     return {'paper_defaults':PAPER,'status':'ok','id':key,'mode':mode,'requested_language':lang,
+            **({'detailCrop':d['detailCrop']} if 'detailCrop' in d else {}),
             'language':language,'fallback':language!=lang,'image':d['image'],'sha256':d['sha256'],
             'heading':c['heading'],'analysis':c['analysis'],'prompt':c[mode],
             'application_prompt':' '.join(PAPER.values())+' Adapt this reference to the supplied facts: '+c[mode],

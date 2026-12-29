@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 6,
+  "pages": 29,
+  "next": "data/agent/method/07.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "b8a54c58d22c",
+      "title": "Compositional Generative Inverse Design",
+      "authors": "Tailin Wu, Takashi Maruyama, Long Wei, Tao Zhang, Yilun Du, Gianluca Iaccarino, Jure Leskovec",
+      "rank": "Paper",
+      "sha256": "2254aefa28bc539963a0b8ce3e1e8fa5f43a9a53b3dbb8e3cee0b63c925b134b",
+      "sourcePdfSha256": "752b308f60dcba5b406ae2cb3304e0064e6bb3a041f0b9d0b26a9274067e03b5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2401.13171v2",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/b8a54c58d22c.png",
+      "paper": "https://arxiv.org/abs/2401.13171v2",
+      "conference": "https://iclr.cc/virtual/2024/poster/17480",
+      "pdf": "https://arxiv.org/pdf/2401.13171v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 设计变量拆解与三种组合方式",
+      "content": {
+        "zh-CN": {
+          "heading": "设计变量拆解与三种组合方式",
+          "analysis": "左框用噪声和流场色图交代训练，中央红色公式衔接目标与能量，右框以三排彩色几何体和结果缩图对照不同组合方式。",
+          "draw": "先用两幅小图和变量图例说明训练输入输出，把带括号的目标项与能量项放在中央，再按三行画不同的组合方式，逐行配上结果示意。",
+          "revise": "放大立方体旁的时间与状态下标，拉开合成符号和边界平面的距离，保留三行中共享轨迹、多物体与时间延长的区别。"
+        }
+      }
+    },
+    {
+      "id": "9aab4465e98f",
+      "title": "TEST: Text Prototype Aligned Embedding to Activate LLM's Ability for Time Series",
+      "authors": "Chenxi Sun, Hongyan Li, Yaliang Li, Shenda Hong",
+      "rank": "Paper",
+      "sha256": "ceb43b7e655c44e7396804372a9599df8efeb66bca4fa380b0bc23914961bbf9",
+      "sourcePdfSha256": "9dc8d100f2a16ed3ed36fdad2df15e3994b3f0283017b1dbda9a9f2d3ab46d7b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2308.08241v2",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/9aab4465e98f.png",
+      "paper": "https://arxiv.org/abs/2308.08241v2",
+      "conference": "https://iclr.cc/virtual/2024/poster/18544",
+      "pdf": "https://arxiv.org/pdf/2308.08241v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 时序三元组的双向编码与文本原型对齐",
+      "content": {
+        "zh-CN": {
+          "heading": "时序三元组的双向编码与文本原型对齐",
+          "analysis": "绿蓝黄三个小块把增强、正负样本和锚点联系起来，上方横纵切片区分实例与特征对比。下方灰色点云按频率、形状和数值拆解，最后以蓝点云汇总。",
+          "draw": "在左侧画增强样本与编码、解码的往返路径。把中间的样本三元组向右上接入投影矩阵，向右下接入文本相似度分支，再按三个语义维度依次展示局部点云。",
+          "revise": "降低灰色点云背景的密度感，给虚线圈中的上下方向与高低频词标加白底衬。保留各色样本在簇内的相对位置、矩阵横纵对比方向及相似度与文本原型间的双箭头。"
+        }
+      }
+    },
+    {
+      "id": "a9d78cfb8178",
+      "title": "Beyond Squared Error: Exploring Loss Design for Enhanced Training of Generative Flow Networks",
+      "authors": "Rui Hu, Yifan Zhang, Zhuoran Li, Longbo Huang",
+      "rank": "Paper",
+      "sha256": "cd16da8ab7b7e874a9698356e232645e289e13e52d5691e414e16ef275747445",
+      "sourcePdfSha256": "88c6af53879cce52d79d161b1ce7f3c9edb2d1d36ff72d614b6aafdb5dd510b4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=4NTrco82W0",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/a9d78cfb8178.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/353ec686503cd7020460d2829578ee4e-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/31016",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/353ec686503cd7020460d2829578ee4e-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 目标函数、最小割与流图三联示意",
+      "content": {
+        "zh-CN": {
+          "heading": "目标函数、最小割与流图三联示意",
+          "analysis": "左栏用浅绿底包住目标函数组件，再以浅黄嵌套平衡损失。中间两式的黄橙底色在右侧网络重复出现，前向蓝线和后向红线让读者把概率符号对应到具体边。",
+          "draw": "先用嵌套圆角框组织目标函数各部分，虚线圈出采样权重和回归损失。中央上下排训练对象与最小割公式，分列两条方向相反的说明箭头。右侧绘制起点到终点的分层流图，在浅橙割区中用亮黄突出一对状态。",
+          "revise": "把左栏参数映射的断词改为完整分行，给中央公式的红蓝上下标留出间距。在高亮边两侧错开前向和后向标签，保留原概率比值、散度参数次序、梯度关系及割区覆盖的节点范围。"
+        }
+      }
+    },
+    {
+      "id": "d8fbece7d4c5",
+      "title": "Bootstrapping Language Models with DPO Implicit Rewards",
+      "authors": "Changyu Chen, Zichen Liu, Chao Du, Tianyu Pang, Qian Liu, Arunesh Sinha, Pradeep Varakantham, Min Lin",
+      "rank": "Paper",
+      "sha256": "42f4edf38e7e44be497af26906df58858676c90012329418cf7190a78f2aab1a",
+      "sourcePdfSha256": "911b9e04c684d2a8eba4d9413416fc78c7538d428feeb674fc20e3b89956927a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=dliIIodM6b",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/d8fbece7d4c5.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/8c4de96b9169aa869cc102afe31055e8-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28967",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/8c4de96b9169aa869cc102afe31055e8-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 偏好信号回路与双模型胜率条形图",
+      "content": {
+        "zh-CN": {
+          "heading": "偏好信号回路与双模型胜率条形图",
+          "analysis": "浅灰底上的回折箭头说明策略如何迭代，下方四个公式框用红边突出隐式奖励。右侧将两种模型各排成紫、青、橙三条，便于并看基线与增益。",
+          "draw": "左上从提示采样连到四选项信号框、偏好数据和训练步骤，沿底边画策略返回线。下方以二乘二公式卡对应信号，右栏按模型分组绘制共用横轴的胜率条。",
+          "revise": "加深左下两张灰色公式卡的文字，保留虚实边框和红色奖励标记。右栏增设标注说明，明确条长表示胜率，带加号的数字表示相对基线的增量，保留原值。"
+        }
+      }
+    },
+    {
+      "id": "d968c1296609",
+      "title": "CBQ: Cross-Block Quantization for Large Language Models",
+      "authors": "Xin Ding, Xiaoyu Liu, Zhijun Tu, Yun Zhang, Wei Li, Jie Hu, Hanting Chen, Yehui Tang, Zhiwei Xiong, Baoqun Yin, Yunhe Wang",
+      "rank": "Paper",
+      "sha256": "063c48d6adf15e57fae82fa8d029a98336bcf3280244d6a3266fdadab042f5f4",
+      "sourcePdfSha256": "8dad7ae156e36d1491058147f979238a1af40a1b4f9fd479c9cf39c2910ccba9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=eW4yh6HKz4",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/d968c1296609.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/15212bd2265c4a3ab0dbc1b1982c1b69-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28924",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/15212bd2265c4a3ab0dbc1b1982c1b69-Paper-Conference.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 跨块量化窗口与局部预处理放大",
+      "content": {
+        "zh-CN": {
+          "heading": "跨块量化窗口与局部预处理放大",
+          "analysis": "沙黄色全精度模块在上，灰绿色量化模块在下，重叠虚框标出跨块依赖，火焰和雪花区分学习状态。右侧放大框分层呈现分布调整与权重舍入。",
+          "draw": "把两条模型链按层上下对准，叠加错开一段的虚线窗口，连出对应区间的重构损失。右边拉出局部放大框，上排画权重截断和激活缩放，下排画低秩矩阵到二值舍入矩阵。",
+          "revise": "将底部长下标分成整齐的两行，放大直方图中被截断的边缘区。保持两个窗口的重叠宽度、可训练块的位置、重构损失连线以及低秩因子和二值矩阵的维度。"
+        }
+      }
+    },
+    {
+      "id": "01e93e537ca3",
+      "title": "Composable Interventions for Language Models",
+      "authors": "Arinbjörn Kolbeinsson, Kyle O'Brien, Tianjin Huang, Shanghua Gao, Shiwei Liu, Jonathan Richard Schwarz, Anurag Vaidya, Faisal Mahmood, Marinka Zitnik, Tianlong Chen, Thomas Hartvigsen",
+      "rank": "Paper",
+      "sha256": "842f7d08550afd5706aec361dcd4e89def183b23cf3aedfcd171d3acdab1f8d4",
+      "sourcePdfSha256": "070a592e4e8d9f990949d3ad1e79c7972f2d9c499fa1bdc6db1c0f65d7f203cd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=tu3qwNjrtw",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/01e93e537ca3.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7f5f9a88c6516469c83d074c6f2976fb-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28014",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/7f5f9a88c6516469c83d074c6f2976fb-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 模型干预从独立操作到串联部署",
+      "content": {
+        "zh-CN": {
+          "heading": "模型干预从独立操作到串联部署",
+          "analysis": "左栏列预训练资源并导向灰色初始模型，右上用黄蓝粉三卡分别图解遗忘、编辑与压缩，右下重复同一配色，直观呈现这些操作的组合顺序。",
+          "draw": "左侧纵列给出资源投入与初始参数，右上并置数据页、关系箭头和剪枝网络三种小图。用弯箭头引出下方部署链，在每两次干预之间标记模型参数。",
+          "revise": "将左栏成本示例的引文与参数分行，并在底部适当拉开各参数下标和箭头。保持上方三类操作的颜色映射，尤其保留部署时编辑、压缩、遗忘的原顺序。"
+        }
+      }
+    },
+    {
+      "id": "33c7f422b5e6",
+      "title": "Decision Tree Induction Through LLMs via Semantically-Aware Evolution",
+      "authors": "Tennison Liu, Nicolas Huynh, Mihaela van der Schaar",
+      "rank": "Paper",
+      "sha256": "27e3cf9cb2b246d92a77876d7650a6bd2aed5d20fbaf19320cfa0172147d1a8f",
+      "sourcePdfSha256": "5da81638f64b9a75db3507028076e1a6d94fcbd29a917ae1c28c9a380443d960",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=UyhRtB4hjN",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/33c7f422b5e6.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/08857467641ad82f635023d530605b4c-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29435",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/08857467641ad82f635023d530605b4c-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 决策树种群的双分支演化闭环",
+      "content": {
+        "zh-CN": {
+          "heading": "决策树种群的双分支演化闭环",
+          "analysis": "左侧蓝橙小树显示种群成员，中间两叠灰框并列展开交叉与变异的三项计算。右端两路汇入适应度评估，底边回箭头让代际更新一目了然。",
+          "draw": "从训练集和任务语义出发，画出带规模标记的树种群容器。上下展开两类算子，框内按序排公式和步骤，将两组后代汇入评估、选择，再从底部连回种群。",
+          "revise": "把两叠算子框右上角的斜排操作次数改成水平角标，增强浅灰回路与背景的反差。保留采样分布、后代集合下标、选择规模与原章节索引。"
+        }
+      }
+    },
+    {
+      "id": "4d4b349257cd",
+      "title": "Differentiable and Learnable Wireless Simulation with Geometric Transformers",
+      "authors": "Thomas Hehn, Markus Peschl, Tribhuvanesh Orekondy, Arash Behboodi, Johann Brehmer",
+      "rank": "Paper",
+      "sha256": "16c2d5afe813aef4dea8748a9895b22113bc347f828998d136f599a290af186a",
+      "sourcePdfSha256": "875fab18f16f1fe698d5d9d98b59e5ed87dcb18bb15b1936d3e018b6d8b38d38",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=9TClCDZXeh",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/4d4b349257cd.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/70596d70542c51c8d9b4e423f4bf2736-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30689",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/70596d70542c51c8d9b4e423f4bf2736-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 无线传播正向模拟与条件生成",
+      "content": {
+        "zh-CN": {
+          "heading": "无线传播正向模拟与条件生成",
+          "analysis": "顶行灰色室内模型和暖色信道图夹着橙色网络与深灰追踪器，双向箭头显示梯度差异。底行用三格依次展示生成框架与两种条件下的空间结果。",
+          "draw": "用同一俯视户型在左右对照场景参数与信道，中央上下放置可学习模型和射线追踪器。下排先画扩散模块，再分别以室内透视图说明几何和接收位置的条件生成。",
+          "revise": "加深灰墙上的蓝色接收端标注，将下排公式置于半透明白底，避免遮盖点云。保留上下两条模拟路径的梯度方向、阻断符号以及两项条件分布的变量。"
+        }
+      }
+    }
+  ]
+}

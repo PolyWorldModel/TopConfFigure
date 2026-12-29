@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 57,
+  "pages": 66,
+  "next": "data/agent/architecture/58.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "1618809c24b4",
+      "title": "Harnessing Coupled Stream Completion For Human-Object Interaction Modeling",
+      "authors": "Dawei Guan, Di Yang, Jiangtao Wang",
+      "rank": "Paper",
+      "sha256": "685bee016f5282fe8a40156c44fdbb5156728668c3d6691ae35f8d945fe5e4ff",
+      "sourcePdfSha256": "c352abc8eb595c806e383556b56cb9b0556417b08dbd9a978b65632beb85f112",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.32551v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/1618809c24b4.png",
+      "paper": "https://arxiv.org/abs/2609.32551v2",
+      "conference": "https://openreview.net/forum?id=wcJotvOM5x",
+      "pdf": "https://arxiv.org/pdf/2609.32551v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 身体、物体和手部三流耦合与补全",
+      "content": {
+        "zh-CN": {
+          "heading": "身体、物体和手部三流耦合与补全",
+          "analysis": "蓝、金、绿三列从底部独立编码，经灰色共享模块后分头解码。右下三行保留相同色序，用小锁和缺色格区分已观测流及待补全流。",
+          "draw": "沿纵向画三组编码器和解码器，中间共用耦合模块与流采样器，从左侧引入文字和物体条件。右上接理解任务，右下逐行演示每次缺一种输入的补全。",
+          "revise": "将右下共享表示的虚线与三组补全式分开，增大被锁定格中的符号。维持身体、物体、手部的通道顺序和每行两项观测、一项补全的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "d54a8126eae0",
+      "title": "MoLE: Mixture of Latent Experts for Complementary Visual Reasoning",
+      "authors": "Yingcheng Liu, Tianyi Jiang, Yujuan Ding, jiangbo Ai, Xun Jiang, Guoqing Wang, Wei Ye, Yi Bin",
+      "rank": "Paper",
+      "sha256": "a3703f86a8b98af2e9e312c25500f752691ef9bac442a4057aa6c9c7d9804a37",
+      "sourcePdfSha256": "5d9211b8d9a49ca17f06488dae67dc748ba6ac7fb4088ce36f9acbddbdfd667e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.01917v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/d54a8126eae0.png",
+      "paper": "https://arxiv.org/abs/2610.01917v2",
+      "conference": "https://openreview.net/forum?id=i8B2eGtvRL",
+      "pdf": "https://arxiv.org/pdf/2610.01917v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 潜在专家路由与值投影局部放大",
+      "content": {
+        "zh-CN": {
+          "heading": "潜在专家路由与值投影局部放大",
+          "analysis": "青色主干上方横排五类词元，虚线弧跨越视觉专家与汇总专家，右侧浅蓝放大框用橙色突出值分支的适配器和残差路径。",
+          "draw": "先画视觉与提示词元，再依次铺开隔离的专家、汇总专家和答案。将上方路由柱图接入视觉专家，右栏分列值、键和查询，在值路径单独插入适配器。",
+          "revise": "加深跨专家的浅色弧线，给右侧残差相加点和多样性损失之间腾出空白。保留查询来自视觉专家、键值来自已路由词元的对应关系及隔离竖线。"
+        }
+      }
+    },
+    {
+      "id": "237dcd0c7c91",
+      "title": "SANA-Video 2.0: Hybrid Linear Attention with Attention Residuals for Efficient Video Generation",
+      "authors": "Junsong Chen, Jincheng Yu, Yitong Li, Shuchen Xue, Haozhe Liu, Jingyu Xin, Yuyang Zhao, Tian Ye, Zhangjie Wu, Zian Wang, Daquan Zhou, Ping Luo, Song Han, Enze Xie",
+      "rank": "Paper",
+      "sha256": "aa0015f56b58d872bd0e95602f4c2ec67bf11eef88e187aea54df12a48178ed4",
+      "sourcePdfSha256": "0265733fb31b62443cb0e8a570bcc649637ae83c94d65c40b02835231c69fe1f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=c4eh9PW3da",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/237dcd0c7c91.png",
+      "paper": "https://openreview.net/forum?id=c4eh9PW3da",
+      "conference": "https://openreview.net/forum?id=c4eh9PW3da",
+      "pdf": "https://openreview.net/pdf?id=c4eh9PW3da#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 八层混合注意力块与跨层残差汇聚",
+      "content": {
+        "zh-CN": {
+          "heading": "八层混合注意力块与跨层残差汇聚",
+          "analysis": "两条竖虚线把单层结构、八层块和深度路由分开。绿色与浅蓝重复编码两类注意力，橙色高亮当前路由位置，右栏弧线汇聚体现加权组合。",
+          "draw": "从下向上画单层模块，用三绿一蓝重复两次表示八层块，在块侧列出完成特征与当前部分和。右栏将输入、历史块与当前量以弧线接至求和节点。",
+          "revise": "加深块间提取特征的虚箭头，分开路由位置标签和当前量引线。保持两种注意力的四分之三与四分之一比例、每块八层及共享查询的聚合公式。"
+        }
+      }
+    },
+    {
+      "id": "2abc1a5b8e3c",
+      "title": "ElectrolyteFM: Unifying Electrolyte Property Prediction through Cross-Property Knowledge Learning",
+      "authors": "Jiaxin Yu, Shuo Wang, Peng Wang, Yongcai Wang, Deying Li",
+      "rank": "Paper",
+      "sha256": "573875a131e4d5ad023b03039dba1a48393e4fc2f12b01b076378d00bf7553f9",
+      "sourcePdfSha256": "22eb86a94ec7b904e3a4c154339c9d56681c19e1bb24508a7b6d2fb0ae45783c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=H24o5d1EpY",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/2abc1a5b8e3c.png",
+      "paper": "https://openreview.net/forum?id=H24o5d1EpY",
+      "conference": "https://openreview.net/forum?id=H24o5d1EpY",
+      "pdf": "https://openreview.net/pdf?id=H24o5d1EpY#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 属性专属与共享专家的残差汇合",
+      "content": {
+        "zh-CN": {
+          "heading": "属性专属与共享专家的残差汇合",
+          "analysis": "浅蓝上支集中展示专属专家，淡绿下支把多位共享专家与配方属性路由器并排，紫色末栏用加号标出残差注入点。雪花和火焰让不同阶段的参数状态可查。",
+          "draw": "将盐、溶剂、组成、条件和目标属性整理成左侧输入列。上下分出两套编码器，在下路把多位专家的输出按路由权重汇总，经残差适配器向上接到专属分支，最后连至属性预测头。",
+          "revise": "增大共享专家旁的下标和路由权重字号，增强浅色加和节点的边缘对比。分别保留两块学习区及融合区的冻结、可训练标识，并维持残差先相加后进入预测头的次序。"
+        }
+      }
+    },
+    {
+      "id": "e6bccd17cf0d",
+      "title": "Structure-Internalized Rule Language Model for Faithful Knowledge Graph Reasoning",
+      "authors": "Xingrui Zhuo, Jiapu Wang, Manzong Huang, Gongqing Wu, Xindong Wu",
+      "rank": "Paper",
+      "sha256": "441cd553183794b4dc5b10fe2c2bef5070e3ba2dd87ceb200ef149d81000aee9",
+      "sourcePdfSha256": "f7976c49225e8ce836e3f8717709ba8cae28339d9254178ad617e9583d5d7416",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=r9wVbCY0Z0",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/e6bccd17cf0d.png",
+      "paper": "https://openreview.net/forum?id=r9wVbCY0Z0",
+      "conference": "https://openreview.net/forum?id=r9wVbCY0Z0",
+      "pdf": "https://openreview.net/pdf?id=r9wVbCY0Z0#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 知识图谱规则生成与两阶段训练展开图",
+      "content": {
+        "zh-CN": {
+          "heading": "知识图谱规则生成与两阶段训练展开图",
+          "analysis": "左侧蓝紫回环连接规则生成和图谱推理，中部橙蓝细框展开检索与嵌入操作，绿色侧栏分上下列出训练过程，底部图例统一解释计算和更新符号。",
+          "draw": "先用编号箭头在查询、规则与实体评分间建立回路，中央放大一次关系预测中的记忆检索和拼接操作。右侧把预训练和后训练分层，统一标出冻结与微调状态。",
+          "revise": "放宽中间关系记忆与指令嵌入之间的分界，增加右栏损失公式的行高。保持四个步骤的方向、逐行拼接和矩阵乘法的区别及火焰雪花标记。"
+        }
+      }
+    },
+    {
+      "id": "95c34bdc4146",
+      "title": "TaxoMFM: A Taxonomy-Aware Foundation Model for the Human Gut Microbiome",
+      "authors": "Haochen Xue, Anastasia Godneva, Yulong Li, Qi Cao, Zhaodong Wu, Kaiyu Liang, Jionglong Su, Eran Segal, Imran Razzak",
+      "rank": "Paper",
+      "sha256": "e352ae6939afd07d77e7a51b9cb0a54369b86b63b4ef86aac526d6fca089fbb9",
+      "sourcePdfSha256": "874d7a445c46488f6c0a1ad6ccf375aa4be9a01299b46c2efe3b1d38bc4d92ca",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.39316v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/95c34bdc4146.png",
+      "paper": "https://arxiv.org/abs/2610.39316v2",
+      "conference": "https://openreview.net/forum?id=Azyz6klPCa",
+      "pdf": "https://arxiv.org/pdf/2610.39316v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 分层树编码、解码与双目标示意",
+      "content": {
+        "zh-CN": {
+          "heading": "分层树编码、解码与双目标示意",
+          "analysis": "蓝、青、紫、橙四种节点颜色贯穿输入树、关系示例和重建树。上排从节点表示读到汇聚结果，底排用两块并列示例区分按层比较和同一父节点下比较。",
+          "draw": "用四级抽象树展示节点汇聚，把单个节点的属性组成独立放大。右侧按关系类型排成四格，底部复用原色展示反向展开的树和两种比较范围。",
+          "revise": "提高关系示例中浅色虚线与小字的对比度，让底部两组目标的数值上下对齐。保留各级节点的从属关系、遮盖位置和两种比较的分组边界。"
+        }
+      }
+    },
+    {
+      "id": "1167551a4629",
+      "title": "XMatch: Enhancing Covariate-Aware Time Series Forecasting through Tree-Structured Exogenous Matching",
+      "authors": "Ziyang Zhang, Hanyin Cheng, Xiangfei Qiu, Yang Shu, Bin Yang, Chenjuan Guo",
+      "rank": "Paper",
+      "sha256": "06a947dd6bbdc9d486012b8f4b33ba9f936ec2aae31883e32bdf150167e8c032",
+      "sourcePdfSha256": "29825fc5de5a809a307ffa27aaf71e8a8f9131f9af7eec3cda8c97ef51ae335a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.34939v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/1167551a4629.png",
+      "paper": "https://arxiv.org/abs/2609.34939v1",
+      "conference": "https://openreview.net/forum?id=mrNTcCHM6j",
+      "pdf": "https://arxiv.org/pdf/2609.34939v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 原型树构建与逐层匹配的放大图",
+      "content": {
+        "zh-CN": {
+          "heading": "原型树构建与逐层匹配的放大图",
+          "analysis": "米黄和浅蓝两侧栏分别围住发现与预测阶段，中部从色块表格过渡到树形结构，底部淡紫底的三棵树用勾叉解释哪些分支会继续向下搜索。",
+          "draw": "左侧把多变量曲线切成对齐片段，中央上排画聚合表与原型树。下排将查询与树接入匹配器，放大三步搜索和加权汇总，右侧接回预测主干。",
+          "revise": "增大下方树节点内的勾叉并调整两条放大引线，避免覆盖匹配标题。保留外生变量的层次顺序、相似度与支持度的共同判定及汇总结果的去向。"
+        }
+      }
+    },
+    {
+      "id": "41834492e55d",
+      "title": "Perceive, Route and Modulate: Dynamic Pattern Recalibration for Time Series Forecasting",
+      "authors": "Siru Zhong, Zhao Meng, Haohuan Fu, Haoyang Li, Qingsong Wen, Yuxuan Liang",
+      "rank": "Paper",
+      "sha256": "61d7dcf3542126dd3313e1359bac18b235d24308a04b2571ac6c59febe0a72ea",
+      "sourcePdfSha256": "eb2c8878ae1e756d31d9ee190a6cd1b06020dea8c37b982e13b23c7479ca6132",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.06310v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/41834492e55d.png",
+      "paper": "https://arxiv.org/abs/2605.06310v1",
+      "conference": "https://openreview.net/forum?id=2TDpev8lZE",
+      "pdf": "https://arxiv.org/pdf/2605.06310v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 时间序列适配器的感知、路由与调制",
+      "content": {
+        "zh-CN": {
+          "heading": "时间序列适配器的感知、路由与调制",
+          "analysis": "顶部淡黄框点明适配器接入主干的位置，下方浅蓝、粉红和绿色三栏逐步展开局部感知、模式分配和特征调制。训练专用约束另置底行，避免与预测流混淆。",
+          "draw": "从主干隐藏状态向下放大，左栏画并行卷积及拼接，中栏将路由分布和多组基向量合成为调制向量，右栏接逐元素乘法。沿底边独立排布行归一化和正交损失。",
+          "revise": "把中栏相似度虚线终点与基向量小图分开，增大右下图例符号。保留卷积核尺寸、各次转置、可学习标量的位置和仅训练时将正交损失并入预测损失的关系。"
+        }
+      }
+    }
+  ]
+}

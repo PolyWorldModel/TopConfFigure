@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 53,
+  "pages": 66,
+  "next": "data/agent/architecture/54.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "6e6bb46ca3d8",
+      "title": "RADIANT: Object-Centric Feed-Forward Global Illumination",
+      "authors": "Sarah Zhang, Zhiyang Dou, Minghao Guo, Benjamin Tod Jones, Wojciech Matusik",
+      "rank": "Paper",
+      "sha256": "1b70c5dbff3473eed13332cfdf9e5fcff0c27e91ca4237401f4825ac365b0d94",
+      "sourcePdfSha256": "9e6d802b6226c01e8f0926d6921459e1bee13d9230d0949fd8d403078562cd07",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=GYfluCvzKV",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/6e6bb46ca3d8.png",
+      "paper": "https://openreview.net/forum?id=GYfluCvzKV",
+      "conference": "https://openreview.net/forum?id=GYfluCvzKV",
+      "pdf": "https://openreview.net/pdf?id=GYfluCvzKV#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 场景编码与视点渲染的上下双层架构",
+      "content": {
+        "zh-CN": {
+          "heading": "场景编码与视点渲染的上下双层架构",
+          "analysis": "上层淡绿区从点样本提取场景表征，下层米色区由相机射线引出查询。场景词元跨层进入交叉注意力，右侧两幅黑底小图用同一视角上下对照参考和渲染结果。",
+          "draw": "上方将几何和材质信息接入点编码器与场景变换器，下方把射线嵌入送至预测变换器。用跨层折线指明场景词元的去向，底部保留三项栅格化样本，右侧纵排参考和渲染视图。",
+          "revise": "分开紫色位置编码线和黑色场景词元传递线，放大底排样本通道标题。维持两阶段的视点依赖差异、两个变换器层数、交叉注意力入口及对照图的视角。"
+        }
+      }
+    },
+    {
+      "id": "38169b65dd7b",
+      "title": "Morpheus-2.0: Multiscale Probabilistic Forecasting with Dual-Axis Attention",
+      "authors": "Aakriti, Manoj Cherukumalli, Prathamesh Patil, Leonidas Tsepenekas, Amit Varshney, Penghang Liu, Elizabeth Fons, Vamsi Potluru",
+      "rank": "Paper",
+      "sha256": "7dcb5f842078e024a0c55d86ff6ff4f74185dcec84778e8c0df6fe7549d9a0f8",
+      "sourcePdfSha256": "28767b64846a476219efa964163dada4fa2aaad58521c1d763e35edfad5ec97e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=lgenoAYj7q",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/38169b65dd7b.png",
+      "paper": "https://openreview.net/forum?id=lgenoAYj7q",
+      "conference": "https://openreview.net/forum?id=lgenoAYj7q",
+      "pdf": "https://openreview.net/pdf?id=lgenoAYj7q#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 时间与变量双轴注意力的四段式预测图",
+      "content": {
+        "zh-CN": {
+          "heading": "时间与变量双轴注意力的四段式预测图",
+          "analysis": "四个灰色栏头沿时间序列的处理方向排列，蓝黄红网格展示变量和目标，绿蓝小窗分别高亮列与行。右侧分位曲线和下方尺度权重补足从编码到预测的关系。",
+          "draw": "沿横向布置数据、分块、双轴编码和解码四栏。在网格内圈出一个时间块并下拉展示掩码，编码器内并排放按列与按行的注意力示意，底部另画跨度采样和尺度融合。",
+          "revise": "将分块示意中未来已知与未知区域的纹理差异加大，右移分位数字以避开曲线点。保留两个注意力方向、门控汇合、残差连接及下方各尺度的加权关系。"
+        }
+      }
+    },
+    {
+      "id": "7a5c5f787b98",
+      "title": "GLoC-EHR: Evidence-Cited Clinical Reasoning over Global Context and Local EHR Events",
+      "authors": "Chaiho Shin, Kwangsoo Kim",
+      "rank": "Paper",
+      "sha256": "2122a9345be83a4a01c5ec2dd0a42e40b6a08f088746e675e90986cb96e2ad6e",
+      "sourcePdfSha256": "d2b35ad2ce738ef8207c6c0aca50a1d2e648eddfe660fb9dd7081aafa89ad9fa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.01076v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/7a5c5f787b98.png",
+      "paper": "https://arxiv.org/abs/2610.01076v2",
+      "conference": "https://openreview.net/forum?id=8y0VmfxbAl",
+      "pdf": "https://arxiv.org/pdf/2610.01076v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 病历全局与局部记忆的分层接入",
+      "content": {
+        "zh-CN": {
+          "heading": "病历全局与局部记忆的分层接入",
+          "analysis": "蓝灰轨迹记忆和桃色事件记忆分居上下，分别连到语言模型的不同位置。底部三块虚线框用黑色编号对应上排模块，沿外侧返回的点线交代证据匹配所用的记录。",
+          "draw": "用字母方块代表观测记录，编码后分出全局重采样和局部筛选两路。把两组记忆分别连接至对应模型层，右端列出证据、推理和答案，底部按编号展开三个阶段的训练目标。",
+          "revise": "增大提示槽与中间层两条入口的垂直距离，提升外沿点线及说明文字的对比度。保留全局记忆的两处接入、局部记忆的晚层接入、冻结状态和各类证据计分。"
+        }
+      }
+    },
+    {
+      "id": "23010aba5ba2",
+      "title": "Double-Take: Improving Capacity, Binding, and Selectivity in Long-Context within Bidirectional Memory",
+      "authors": "Vakul Raghavan, Utkarsh Grover, Mingyang Mao, Chengwen Wang, Xiaomin Lin",
+      "rank": "Paper",
+      "sha256": "3cf65e016ef3d3d22f883de155620628d109cc809969e59dbe001f3b68772a7d",
+      "sourcePdfSha256": "b6559044254df01f75db5e1bf5a203a89d6f20057a6e1c71cfe2cee59c057f5c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=0UjmE0yeHy",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/23010aba5ba2.png",
+      "paper": "https://openreview.net/forum?id=0UjmE0yeHy",
+      "conference": "https://openreview.net/forum?id=0UjmE0yeHy",
+      "pdf": "https://openreview.net/pdf?id=0UjmE0yeHy#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 短窗注意力与跨块记忆的并列标尺",
+      "content": {
+        "zh-CN": {
+          "heading": "短窗注意力与跨块记忆的并列标尺",
+          "analysis": "左端青底双螺旋与窄表交代符号输入，中部蓝色主框上方用青橙双色标出两种上下文跨度。粉色虚线把记忆模块引至右侧放大区，便于对照读写分支。",
+          "draw": "从序列图标和符号表引出主干，以横向模块串联局部卷积、窗口注意力、记忆和前馈层。把记忆框向右展开，分别标注键值更新与查询读取，用上下标尺说明覆盖范围与训练目标。",
+          "revise": "加宽粉色展开区中间的状态框，分开键值输入和查询分支的标注。保留两种跨度的数量级、主块重复次数、下方跳连终点与记忆读写方向。"
+        }
+      }
+    },
+    {
+      "id": "7181c1edfee3",
+      "title": "Structured Learning of Behaviorally Relevant Neural Dynamics in Multimodal Neural Time-series",
+      "authors": "Parastoo Azizeddin, Eray Erturk, Maryam M. Shanechi",
+      "rank": "Paper",
+      "sha256": "534d18acd0074a732fe47658e2f934741fed1c93b5e7acd36d8b496ad06fec7a",
+      "sourcePdfSha256": "a1326176d9995ef6f82a3b762f5be6672087cb55c478b950f417541d23b3ae09",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.05167v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/7181c1edfee3.png",
+      "paper": "https://arxiv.org/abs/2611.05167v2",
+      "conference": "https://openreview.net/forum?id=RJjgy3e1fh",
+      "pdf": "https://arxiv.org/pdf/2611.05167v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 多模态时序的三段潜变量解码",
+      "content": {
+        "zh-CN": {
+          "heading": "多模态时序的三段潜变量解码",
+          "analysis": "浅粉、薄荷绿与淡黄背景分出训练阶段，绿色和蓝色编码器延续输入波形的类别，底部长线独立引出粉红行为预测。",
+          "draw": "把两种时间序列叠片放在左侧，以并行编码器接入第一组循环网络，展开潜变量的多条支路，右端按神经活动和行为分行排列预测。",
+          "revise": "把第二阶段标题与第三阶段标题拉开，扩大右端合并符号周围的留白，保持上路相乘、中路相加和行为单独解码的原始关系。"
+        }
+      }
+    },
+    {
+      "id": "08a2ba797ef1",
+      "title": "EHRAdapt: Adapting Pretrained Language Models to Electronic Health Records with Semantic Priors for Rare Clinical Events",
+      "authors": "Andre R Goncalves, Vincent Liu, Priyadip Ray",
+      "rank": "Paper",
+      "sha256": "085937c7856a3f2b8c01e36d3224550c0ce636519ebcebac47ea2acb0f001c47",
+      "sourcePdfSha256": "bf3466e076d75d74111df7e9b5cc55122335f29832ffb83bbd4ed2a60875ee3e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.34007v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/08a2ba797ef1.png",
+      "paper": "https://arxiv.org/abs/2609.34007v2",
+      "conference": "https://openreview.net/forum?id=1RSsIKmXCB",
+      "pdf": "https://arxiv.org/pdf/2609.34007v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 合成就诊时间线与共享事件表",
+      "content": {
+        "zh-CN": {
+          "heading": "合成就诊时间线与共享事件表",
+          "analysis": "左侧合成时间线选中一条记录，深蓝与棕橙模块区分冻结和可训练参数，顶部虚线将事件向量与右侧预测头的共享关系单独标明。",
+          "draw": "从匿名合成时间线抽取事件元组，在第二栏并列语义与残差路径，将时间偏置独立接入解码层，以跨栏虚线标记输入输出共享的事件表。",
+          "revise": "放大底部时间分桶说明和两处加法节点的下标，保留合成记录提示、仅输入使用的模态向量及共享表绕过解码器的虚线。"
+        }
+      }
+    },
+    {
+      "id": "081bb336a077",
+      "title": "Turnout: Adaptive Attention Switching for Efficient Reasoning",
+      "authors": "Anna Kuzina, Mart van Baalen, Paul N. Whatmough, Babak Ehteshami Bejnordi",
+      "rank": "Paper",
+      "sha256": "1f0f6e2de7b1a0dc4820d2345e345a0f7ac51e86cc04439f80e2cf8976a74df1",
+      "sourcePdfSha256": "ff1c81a3d2fcc0467950d9803d7c991bbaf3782e1aaba4a238f368c50a03a472",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=6ca59ry8Ka",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/081bb336a077.png",
+      "paper": "https://openreview.net/forum?id=6ca59ry8Ka",
+      "conference": "https://openreview.net/forum?id=6ca59ry8Ka",
+      "pdf": "https://openreview.net/pdf?id=6ca59ry8Ka#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 从注意力双支路到逐层词元选择",
+      "content": {
+        "zh-CN": {
+          "heading": "从注意力双支路到逐层词元选择",
+          "analysis": "三个浅灰分区从左至右逐渐变窄，先给出线性化注意力的内部计算，再用蓝绿分支表示路由。最右五列小方格沿层号向上排列，便于按词元追踪切换。",
+          "draw": "在宽栏底部将隐藏状态送入投影和门控支路，顶端标明两路汇合及输出适配。中栏把三项输入连至选择器，用蓝绿箭头引出两类注意力，右栏逐层复用同色方格。",
+          "revise": "扩大卷积下方连线与投影名称之间的空隙，给右栏层号配水平基线。保留冻结标记、归一化所在支路、路由输入和四层五列示例中的每一格选择。"
+        }
+      }
+    },
+    {
+      "id": "ce7012fa60d2",
+      "title": "Diffusion Reward Models",
+      "authors": "Xiangyang Wang, Bingxiang He, Zeyuan Liu, Jiaze Wang, Ziqing Qiao, Yuxin Zuo, Huan-ang Gao, Cheng Qian, Wenbin Zhang, Ran Li, Youbang Sun, Ning Ding, Yuanchun Shi, Zhiyuan Liu, Chaojun Xiao, Chun Yu",
+      "rank": "Paper",
+      "sha256": "c9faa055557d16aa9379db6a35fff07eb6d7afe1dc4922f63539292d4644754a",
+      "sourcePdfSha256": "3c01744a1bdd9310860f68f76bb98b9c3fff0e567e8b1eb37759ec0fef4c09ec",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.33803v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/ce7012fa60d2.png",
+      "paper": "https://arxiv.org/abs/2609.33803v2",
+      "conference": "https://openreview.net/forum?id=0luMFw8Art",
+      "pdf": "https://arxiv.org/pdf/2609.33803v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 扩散奖励头的双任务训练与采样推断",
+      "content": {
+        "zh-CN": {
+          "heading": "扩散奖励头的双任务训练与采样推断",
+          "analysis": "红框训练区用不同深浅的箭头将多属性标签和偏好对送入同一橙色奖励头，右端分列损失。蓝框推断区复用编码器和奖励头，用叠放的噪声格及彩色样本突出多次采样。",
+          "draw": "在上排用上下两路表现训练样本，令文本编码共享、标签加噪分列，在奖励头右方分别接入相应损失。下排从多份噪声出发画迭代去噪回路，接彩色奖励向量和聚合器。",
+          "revise": "加深下方浅灰偏好路径，给右上两组损失虚线各留转角。保持冻结标识、两类标签与损失的配对，以及推断阶段采样数量和聚合方向。"
+        }
+      }
+    }
+  ]
+}

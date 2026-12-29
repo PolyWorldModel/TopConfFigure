@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 16,
+  "pages": 27,
+  "next": "data/agent/agents/17.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "7eb2457f9386",
+      "title": "LLM-AutoSciLab: Closed-Loop Scientific Discovery via Active Experimentation with LLMs",
+      "authors": "Sanchit Kabra, Nikhil Abhyankar, Saaketh Desai, Prasad Iyer, Chandan K Reddy",
+      "rank": "Paper",
+      "sha256": "b76f9fe1d58bd9eb6a218cffc61362be893d5f5cba31f8a82ec96b27f79a74e5",
+      "sourcePdfSha256": "2f467b173c2c82ab0fbda33aedeedfb67371cf6190e2d084bee4feb5d9a66e46",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.24043v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/7eb2457f9386.png",
+      "paper": "https://arxiv.org/abs/2605.24043v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/149204",
+      "pdf": "https://arxiv.org/pdf/2605.24043v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 三色环形布局追踪假设修订",
+      "content": {
+        "zh-CN": {
+          "heading": "三色环形布局追踪假设修订",
+          "analysis": "紫色提议区与绿色选择区并列占据上半幅，橙色优化区横跨底部。粗蓝箭头把三块首尾相连，右上分歧曲线与下排稳定性曲线分别说明选点和反馈的依据。",
+          "draw": "在左上放三张输入卡汇入语言模型，下接主假设与候选分布。右上用多曲线和阴影区标示分歧，再接采集步骤。下排从右向左依次画参数优化、稳定与不稳定两类检查图、三种记忆状态，最后回到起点。",
+          "revise": "放大绿色面板内曲线的区域标签，将候选分布和假设编号之间的箭头分开。保留下排从右向左的阅读方向、记忆中三种处置状态及原始得分，避免混淆实验选择和置信度检查。"
+        }
+      }
+    },
+    {
+      "id": "10e42cbf2656",
+      "title": "CAFE: Causally-Guided Automated Feature Engineering with Multi-Agent Reinforcement Learning",
+      "authors": "Arun Vignesh Malarkkan, Wangyang Ying, Yanjie Fu",
+      "rank": "Paper",
+      "sha256": "43dc840ad444cbd0f248c561acde3f9f55ef5b626f2aacdadbac61e502545c2f",
+      "sourcePdfSha256": "4b17093a03e888995db6a33320fdecdc7f3b3a59bb6d040dfc78e83bbf724bff",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.16435v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/10e42cbf2656.png",
+      "paper": "https://arxiv.org/abs/2602.16435v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/151842",
+      "pdf": "https://arxiv.org/pdf/2602.16435v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 因果分组驱动的多智能体特征选择",
+      "content": {
+        "zh-CN": {
+          "heading": "因果分组驱动的多智能体特征选择",
+          "analysis": "四个虚线栏从原始变量过渡到彩色候选集合，绿色、蓝色、黄色节点标明三类因果关系，中央紫色策略和奖励框通过下游评测构成反馈。",
+          "draw": "先画指向红色目标的变量关系图，下方按关系分成三组，再把特征组与操作集合接到各自智能体，将下游评测经奖励函数送回策略侧。",
+          "revise": "放大因果分组框里各节点的下标，将奖励回线与右侧输出箭头错开，保持直接、间接和非因果三类成员及奖励分量的原有划分。"
+        }
+      }
+    },
+    {
+      "id": "4e70a895abac",
+      "title": "ToolSearcher: Optimizing Tool Selection at Scale via Reinforcement Learning",
+      "authors": "Zhenlong Dai, Xujie Song, Zitong Wang, Tong Niu, Jian liu, Weiqiang Wang, Xiu Tang, Sai Wu, Chang Yao, Jingyuan Chen",
+      "rank": "Paper",
+      "sha256": "d87e2e71658757b9248799273fdeb6eb9a054dfa360125d315c140c1f53a036c",
+      "sourcePdfSha256": "ba781ea659f780ba80f33c742f642a3b5c77a21b7b36c6b8669b55861a616d72",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.30906v3",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/4e70a895abac.png",
+      "paper": "https://arxiv.org/abs/2609.30906v3",
+      "conference": "https://neurips.cc/virtual/2026/poster/154349",
+      "pdf": "https://arxiv.org/pdf/2609.30906v3#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 工具检索轨迹与选择事件分栏",
+      "content": {
+        "zh-CN": {
+          "heading": "工具检索轨迹与选择事件分栏",
+          "analysis": "上排以黑色回路说明模型、文档和工具库的联系，下排把检索过程展开成多行事件卡。绿色描边区分获奖事件，最右虚框单列选择结果，便于比较两种反馈的来源。",
+          "draw": "在上半幅画需求进入模型、查询经搜索引擎往返工具库的回路。下半幅横向铺开多条搜索轨迹，用不同底色标记目标工具首次与再次出现，将最终选择独立成列，再接两种优势估计框。",
+          "revise": "为下方事件编号和卡片内的小字留出更多水平空间，避免绿色奖励边框与浅绿工具底色混淆。保留未奖励事件、首次命中和已出现工具的区别及两种反馈回路。"
+        }
+      }
+    },
+    {
+      "id": "d88cef7cb427",
+      "title": "RICE-PO: Turning Retrieval Interactions into Credit Signals for Reasoning Agents",
+      "authors": "Mingchen Li, Hansi Zeng, Zhuo Qian, Jiatan Huang, Sunjae Kwon, Hamed Zamani, Hong Yu",
+      "rank": "Paper",
+      "sha256": "fd01d86bc49ae51a435e90aa6d30dbae92be9e827e1c2cc2507f9a8c0a0e1cc8",
+      "sourcePdfSha256": "ee15331dfdfebe34c42dc4dcc0d06667245571f7acc0ab261a00557da7bfd9ec",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.26352v5",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/d88cef7cb427.png",
+      "paper": "https://arxiv.org/abs/2605.26352v5",
+      "conference": "https://neurips.cc/virtual/2026/poster/155818",
+      "pdf": "https://arxiv.org/pdf/2605.26352v5#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 多轮检索中的摘要锚点与门控分配",
+      "content": {
+        "zh-CN": {
+          "heading": "多轮检索中的摘要锚点与门控分配",
+          "analysis": "上方浅蓝长带用橙青小框区分推理片段与可执行摘要，虚线框定位选中的轮次。下排紫、蓝、绿三区分别展示熵排序、反事实分支和门控结果，把一轮决策拆成可对照的证据。",
+          "draw": "先横排多轮检索与响应，框出产生锚点的摘要。左下用短条和数值排列候选熵，中下从共享历史分出原始及替代路径，右下将两项判断与三类令牌的分配格上下对应。",
+          "revise": "提高候选表内紫色短条与选中行边框的反差，增大分支得分的数字和门控公式下标。保留选中摘要与轮次的对应、原始分支基准及门开关各自采用的分配方式。"
+        }
+      }
+    },
+    {
+      "id": "3cc07f1ec1ad",
+      "title": "SPIRAL: Self-Evolving Action-Conditioned Video Generation via Reflective Planning Agents",
+      "authors": "Yu Yang, Yue Liao, Jianbiao Mei, Baisen Wang, Xuemeng Yang, Licheng Wen, Jiangning Zhang, Xiangtai Li, Liang Lv, Hanlin Chen, Botian Shi, Yong Liu, Shuicheng Yan, Gim Hee Lee",
+      "rank": "Paper",
+      "sha256": "67445ba70a59d3d306ea03624e308bf635589256d29b5e3ea14db1ef57896bc1",
+      "sourcePdfSha256": "ae188d63da8cb485ae10a1be1eeee61e46ba3e072fd19d2513416862b896a0be",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.08403v3",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/3cc07f1ec1ad.png",
+      "paper": "https://arxiv.org/abs/2603.08403v3",
+      "conference": "https://neurips.cc/virtual/2026/poster/154309",
+      "pdf": "https://arxiv.org/pdf/2603.08403v3#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 三角色视频生成闭环与组内反馈",
+      "content": {
+        "zh-CN": {
+          "heading": "三角色视频生成闭环与组内反馈",
+          "analysis": "浅蓝大区用三种机器人图标围绕共享记忆，黑色实线和黄色虚线分别指向全局重规划与局部修正。浅黄侧栏把多条视频和奖励纵向排齐，便于追踪两套反馈路径。",
+          "draw": "让规划者、生成器和评估者在左侧围成三角形，中心放可读写的记忆库，分别画出文本反馈和局部重试线。右侧按生成、评估、奖励三层对齐多次采样，外沿留出策略更新回路。",
+          "revise": "压小三个角色名的装饰描边，扩大共享记忆两侧存取标签的间距。保留外层重规划与内层修正的线型和方向、评估器向记忆的奖励线及右侧组内相对奖励回路。"
+        }
+      }
+    },
+    {
+      "id": "379eb9667bfe",
+      "title": "Towards High Semantic Fidelity: Hyperdimensional Symbolic Messages in Multi-Agent Communication",
+      "authors": "Shoucheng Song, Chang Yao, Hao Wu, Youfang Lin, Sheng Han, Kai Lv",
+      "rank": "Paper",
+      "sha256": "4aeffbeb5ddbbb25a180d8c3d351aa2922e5a0b74f73f974d9484a0fe8c6bb47",
+      "sourcePdfSha256": "8ce22eb213b5af496800bf7d576c21c6d57fcf6d4b2077135984f634a7f76278",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.23092v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/379eb9667bfe.png",
+      "paper": "https://arxiv.org/abs/2610.23092v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/153552",
+      "pdf": "https://arxiv.org/pdf/2610.23092v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 收发双区展开的符号消息网络",
+      "content": {
+        "zh-CN": {
+          "heading": "收发双区展开的符号消息网络",
+          "analysis": "左侧灰栏展示单个智能体的决策主干，蓝区放大发送端，黄区放大接收端。红蓝向量持续区分观察和动作，读者可把两种消息的编码一路追踪到相似度融合。",
+          "draw": "在灰色纵栏画轨迹网络、编码、融合与局部价值输出，分别从编码和融合引出蓝黄虚线。上区按实体和动作并排组合字典向量，下区由右向左展开双路相似度加权与汇合。",
+          "revise": "把字典中的斜线纹理间距加大，并在下方两条加权支路间增加垂直留白。保留观察与动作的颜色映射、绑定和捆绑符号、相似度的正负号与本地价值网络输入。"
+        }
+      }
+    },
+    {
+      "id": "d1a89fd040ef",
+      "title": "Qubrio: High-Performance Quantum Compilation via Multi-Agent LLM Collaboration",
+      "authors": "Jixuan Ruan, Zhuo Cui, Zhengding Hu, Zhongkai Yu, Xiang Fang, Yue Guan, Jason Ludmir, Phillip E. Weinberg, Xiuzhe Luo, Shengtao Wang, Sonia Lopez Alarcon, Hezi Zhang, Yufei Ding",
+      "rank": "Paper",
+      "sha256": "8bad15115836134567b8606ab7c6581307bdc241c7aca99fa63a7832162727f9",
+      "sourcePdfSha256": "fd8ac9eb47c2a4bc22cbff215d6334751f079aa7fdc8e4d19e54093ab807fa3e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.02269v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/d1a89fd040ef.png",
+      "paper": "https://arxiv.org/abs/2611.02269v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/149140",
+      "pdf": "https://arxiv.org/pdf/2611.02269v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 量子编译的三组智能体与验证回路",
+      "content": {
+        "zh-CN": {
+          "heading": "量子编译的三组智能体与验证回路",
+          "analysis": "粉色上排依次展示放置、路由验证和硬件模拟，浅绿下排串起对应智能体。竖向反馈和底部粗黑迭代线分开呈现局部修正与整轮更新。",
+          "draw": "以左上目标线路为入口，沿下排依次画出量子位布局、移动选择与调度优化，再把各自的验证条件放在正上方。用成对弧线连接反馈，外圈粗箭头标出迭代返回位置。",
+          "revise": "给路由验证中的时间索引和预记录条增加留白，缩小外圈回路线宽以免盖住分区。保留约束检查的阶段顺序、前后指标、验证箭头与最终硬件调度时序。"
+        }
+      }
+    },
+    {
+      "id": "07911d2663cc",
+      "title": "PatternBloom: Empowering Agentic RAG with Externalized RL-Distilled Graph Patterns",
+      "authors": "Yi Ge, Heng Huang",
+      "rank": "Paper",
+      "sha256": "2b2ddf8e5b58be6a4a25f923f5809a2d37336ba15a813289a05b35f75e7855f8",
+      "sourcePdfSha256": "0ec6350dde387c96d1539a91640f0c76b6243d951f1e9c7e6327c49d4a583808",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.10477v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/07911d2663cc.png",
+      "paper": "https://arxiv.org/abs/2611.10477v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/152560",
+      "pdf": "https://arxiv.org/pdf/2611.10477v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 图模式蒸馏与记忆检索上下分区",
+      "content": {
+        "zh-CN": {
+          "heading": "图模式蒸馏与记忆检索上下分区",
+          "analysis": "金、紫、绿标题依次区分证据构建、模式提炼和策略调整。上方反复出现的彩色实体框与带雪花的存储图标在底栏再次出现，读者可以沿同一符号追踪训练产物如何用于推理。",
+          "draw": "左侧以问题、智能体和证据图说明输入，中间并排画有无证据的回答框，再用三张紫框卡依次表示签名抽取、类型抽象和相似合并。右栏分别放单一模式与多条提示，底部横排检索和多轮输出。",
+          "revise": "增大底栏三个步骤间的间距，把数据库图标与相似度阈值分开。保留单条模式用于奖励归因和三条模式用作提示的区别，以及上下两处记忆库的冻结标记。"
+        }
+      }
+    }
+  ]
+}

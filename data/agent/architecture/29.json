@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 29,
+  "pages": 66,
+  "next": "data/agent/architecture/30.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "79bfcdeab189",
+      "title": "DiTTo-TTS: Diffusion Transformers for Scalable Text-to-Speech without Domain-Specific Factors",
+      "authors": "Keon Lee, Dong Won Kim, Jaehyeon Kim, Seungjun Chung, Jaewoong Cho",
+      "rank": "Paper",
+      "sha256": "788a1ed2211393f05b192f915b39dd4c4b32159549845dff2158a6d70886dd77",
+      "sourcePdfSha256": "31d6f47f3448809fdbb6087a9e53d58641fa83f44612cd73c77268881f218f78",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=hQvX9MBowC",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/79bfcdeab189.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/80e77d9ed2f74dcaf1a42cb1a2593559-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/32067",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/80e77d9ed2f74dcaf1a42cb1a2593559-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 语音片段去噪与长度预测双分支",
+      "content": {
+        "zh-CN": {
+          "heading": "语音片段去噪与长度预测双分支",
+          "analysis": "中右两列自下向上共享蓝色文本条件，黄色方块和灰色噪声块直观标出待恢复区间。左侧浅绿放大框以橙色突出三层运算，让复杂残差路径独立于主流程。",
+          "draw": "并排画片段掩码去噪与因果长度预测，居中设置向两边分流的文本节点。把去噪主块用虚线引至左侧，按自注意力、交叉注意力、感知机的顺序向上堆叠，每级画独立残差回路。",
+          "revise": "增大左侧条件参数下标和跨线拱桥的间隙，拉开中间文本箭头与重复次数标注。保留掩码区间、红色拼接旁路、长度标签递减方向及交叉熵关联的两个端点。"
+        }
+      }
+    },
+    {
+      "id": "319fe2f5aaa8",
+      "title": "DPLM-2: A Multimodal Diffusion Protein Language Model",
+      "authors": "Xinyou Wang, Zaixiang Zheng, Fei YE, Dongyu Xue, Shujian Huang, Quanquan Gu",
+      "rank": "Paper",
+      "sha256": "b8d1da325f07187030e96eb8c356330b8167f649c025d11a0868f694a53f43bf",
+      "sourcePdfSha256": "26c771b98007a18185ee62c87c9155246fbf44534174897d18d3c0df397d2e86",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=5z9GjHgerY",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/319fe2f5aaa8.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/57c30b677add9aa78e1745f0643104d0-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30917",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/57c30b677add9aa78e1745f0643104d0-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 双色符号串贯穿多模态模型总览",
+      "content": {
+        "zh-CN": {
+          "heading": "双色符号串贯穿多模态模型总览",
+          "analysis": "青色与粉色小格从上方训练示意延续至下方五类应用，灰格区分遮挡位置。左上局部模块与右侧主干分开，下方能直接比较不同任务的输入输出形态。",
+          "draw": "给结构和序列各选一种填色，以等宽小格排出符号串，灰色格单列图例。上排区分局部编码示意和主模型视图，底部用五个编号小图并列不同任务的版式。",
+          "revise": "给下排五个编号标题增加一致的上下留白，将靠近边缘的浅色示意轮廓加深。保留原有双色符号对应、灰色遮挡位置和不同任务的输入输出方向。"
+        }
+      }
+    },
+    {
+      "id": "1f6f923b710c",
+      "title": "GenSE: Generative Speech Enhancement via Language Models using Hierarchical Modeling",
+      "authors": "Jixun Yao, Hexin Liu, Chen Chen, Yuchen Hu, EngSiong Chng, Lei Xie",
+      "rank": "Paper",
+      "sha256": "34f5d07313b5f070789a4857f2fe4cda1fea77146c9d1e98962b5b35d505c162",
+      "sourcePdfSha256": "52a1afca2322314d6794466cf6ad3b163d636467e76b0ec75e642408904eff40",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=1p6xFLBU4J",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/1f6f923b710c.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/acde98fb254b8021d194ccdb80a1241e-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/31185",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/acde98fb254b8021d194ccdb80a1241e-Paper-Conference.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 语音增强中的方圆双码与提示链",
+      "content": {
+        "zh-CN": {
+          "heading": "语音增强中的方圆双码与提示链",
+          "analysis": "底部红色波形向两侧分流，中央两条蓝色模型带并列，顶部绿色波形标示输出。方圆区分语义与声学，红绿区分噪声状态，两套编码互不混淆。",
+          "draw": "以带噪波形为底部中心，向两端连接语义提取器与声学编码器。将方形和圆形符号列排在两模型上下，以虚框圈出组合提示链，右上接解码器后向左返回干净波形。",
+          "revise": "扩大右侧提示链中三组符号的组间距，把说明文字下移以避开虚框。保留方圆图例、噪声与干净颜色、各组排列次序和声学解码箭头方向。"
+        }
+      }
+    },
+    {
+      "id": "861f3fd05023",
+      "title": "gRNAde: Geometric Deep Learning for 3D RNA inverse design",
+      "authors": "Chaitanya K. Joshi, Arian R. Jamasb, Ramon Viñas, Charles Harris, Simon V Mathis, Alex Morehead, Rishabh Anand, Pietro Lio",
+      "rank": "Paper",
+      "sha256": "94ccfcd161e9e905c64b1da7e2acef4e40bcdd418ba5db6be617c52dd3c7b8b1",
+      "sourcePdfSha256": "2419fe65f00737b847ffe356ed7e2e096e1945b0814b8d60fcfdd97997a4851f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=lvw3UgeVxS",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/861f3fd05023.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/1b96f01343ff10150e6719eb163e1536-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28493",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/1b96f01343ff10150e6719eb163e1536-Paper-Conference.pdf#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 双色构象叠图与并列骨架视图",
+      "content": {
+        "zh-CN": {
+          "heading": "双色构象叠图与并列骨架视图",
+          "analysis": "杏色与洋红色带状结构在左侧叠放，第二列将同色轮廓上下分开。浅蓝大框集中读者视线，右侧灰框和下方灰字分别承载后续模块与附注。",
+          "draw": "把两种状态用对比色叠绘在第一列，在下一列按原色拆为上下两幅轮廓图。用两条平行箭头连接共用大框，将后续灰框与末端文字沿水平中线对齐，说明列表放在大框下方。",
+          "revise": "给图底的三条等变性说明增加下边距，拉开上方杏色轮廓与文字的间隔。保留构象和骨架的颜色对应、双路汇入位置、固定骨架条件与原序列的省略形式。"
+        }
+      }
+    },
+    {
+      "id": "54e34991651c",
+      "title": "HaDeMiF: Hallucination Detection and Mitigation in Large Language Models",
+      "authors": "Xiaoling Zhou, Mingjie Zhang, Zhemg Lee, Wei Ye, Shikun Zhang",
+      "rank": "Paper",
+      "sha256": "a2312b260a10d7e7e588360e5715a22f4bac165b90f93f32adbe5c787f80352a",
+      "sourcePdfSha256": "39f344310b197d8cf0b362c53e357df51b8e0d429a39153e0a483d2a580e8eca",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=VwOYxPScxB",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/54e34991651c.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/c98987c5ec4f30920d7190dc699e3daf-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29391",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/c98987c5ec4f30920d7190dc699e3daf-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 双支路幻觉检测与折返式校准",
+      "content": {
+        "zh-CN": {
+          "heading": "双支路幻觉检测与折返式校准",
+          "analysis": "浅绿上层把模型输出和内部状态分别引向蓝色树与橙色网络，乘号将两路结果接到右下角。淡黄下层从右向左排列校准前后的红柱，折返阅读顺序与数据流一致。",
+          "draw": "采用上下两条反向阅读的横带，上层从同一模型分出预测特征和隐藏状态，各用一种颜色贯穿检测器至输出。在最右侧标出乘积节点，把向下弯箭头接入下层分布图，再向左比较校准前后并输出。",
+          "revise": "将跨层拐角处的工具图标挪离黑色弧线，增强下层浅绿色左箭头的对比。维持两支检测器与各自特征的连接、乘积符号、四处编号和校准后最大柱的位置。"
+        }
+      }
+    },
+    {
+      "id": "64b2d2d98e03",
+      "title": "Hierarchical Autoregressive Transformers: Combining Byte- and Word-Level Processing for Robust, Adaptable Language Models",
+      "authors": "Pit Neitemeier, Björn Deiseroth, Constantin Eichenberg, Lukas Balles",
+      "rank": "Paper",
+      "sha256": "9e7d6525722741026e3c238e3cf4dade813c72aa73770391db41238899c23c52",
+      "sourcePdfSha256": "43fd1915cc1d486ca048a560a2ac1b0fc533967c0154660bcf0e7d45cf07f36b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=tU074jg2vS",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/64b2d2d98e03.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7f69eee2fafab3743a3d2ae5981c949f-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28049",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/7f69eee2fafab3743a3d2ae5981c949f-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 词与字符两级自回归的训练推理对照",
+      "content": {
+        "zh-CN": {
+          "heading": "词与字符两级自回归的训练推理对照",
+          "analysis": "蓝色字符格按单词成组，橙色编解码器用红色小块连接共享主干。左边推理的紫色短回线和黑色长虚线与右侧并排训练目标相对照，能辨认递归的两个尺度。",
+          "draw": "将推理和训练沿中线分栏，按字符输入、词嵌入、主干、预测和字符分数逐层对齐。推理侧分别画出词内反馈与整词回送，训练侧在各解码器下方逐格标注目标。",
+          "revise": "给推理侧外圈虚线与字符反馈线留出不同走线通道，提高浅色待生成字符的可读性。保留特殊词标记、空格、每处预测向量的编号和训练目标相对输入的偏移。"
+        }
+      }
+    },
+    {
+      "id": "0d09bd8d8fb7",
+      "title": "HMoRA: Making LLMs More Effective with Hierarchical Mixture of LoRA Experts",
+      "authors": "Mengqi Liao, Wei Chen, Junfeng Shen, Shengnan Guo, Huaiyu Wan",
+      "rank": "Paper",
+      "sha256": "36d6362dd74a8ad1221652af056f0a569d011bc4644d2dcf7fc81d5bfc19e074",
+      "sourcePdfSha256": "d558d7d4d628010be564b69fb276aac4985361c6eff7c53de261f3d080a75cdc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=lTkHiXeuDl",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/0d09bd8d8fb7.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/e43a33994a28f746dcfd53eb51ed3c2d-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28518",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/e43a33994a28f746dcfd53eb51ed3c2d-Paper-Conference.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 任务与词元两级路由的专家层展开",
+      "content": {
+        "zh-CN": {
+          "heading": "任务与词元两级路由的专家层展开",
+          "analysis": "蓝色任务表征与绿色隐藏状态分别接入黄色路由器。右上虚线放大框把橙色专家与深蓝预训练权重并列，火焰和雪花又明确区分可训练与冻结部分。",
+          "draw": "由底部三组嵌入方格引出任务编码路径和解码路径，用两套不同颜色的线追踪输入。在解码器前馈层拉出放大框，先画两级门值，再沿专家和稠密权重两路标出运算与汇合。",
+          "revise": "在底部蓝绿虚框交叠处加宽边距，使共享输入的括号与独立任务嵌入可辨。保留两种门值的加法、与专家输出的乘法、末端加法以及各处冻结标记。"
+        }
+      }
+    },
+    {
+      "id": "8aef6c8e7db0",
+      "title": "LaMP: Language-Motion Pretraining for Motion Generation, Retrieval, and Captioning",
+      "authors": "Zhe Li, Weihao Yuan, Yisheng HE, Lingteng Qiu, Shenhao Zhu, Xiaodong Gu, Weichao Shen, Yuan Dong, Zilong Dong, Laurence T. Yang",
+      "rank": "Paper",
+      "sha256": "9eb06d952aad5d4424253f3583e73706d0d9b0ba71f7409e65415c5510fa49a1",
+      "sourcePdfSha256": "15e1165a518e16d2a98fb597ac543e9979f657fd64698e1789707a8f6bd3c303",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=LYawG8YkPa",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/8aef6c8e7db0.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/d1c88f9790765146ec8fb5d02e5653a0-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29989",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/d1c88f9790765146ec8fb5d02e5653a0-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 动作文本双流与四种注意力掩码",
+      "content": {
+        "zh-CN": {
+          "heading": "动作文本双流与四种注意力掩码",
+          "analysis": "浅粉动作支路与浅绿文本支路相向汇入四项训练任务，灰色双向虚线指明权重共享。右侧独立的红白圆点矩阵显示各任务允许关注的位置有何差别。",
+          "draw": "上行用一组逐渐变色的人体轮廓表示动作序列，下行放对应短句。将可学习查询从顶部接入动作支路，用紫色外框收纳四项训练目标，右端逐项画出有名称的四阶掩码矩阵。",
+          "revise": "为任务框和右栏同名掩码加配对编号，消除两处排列顺序不一致带来的误读。保留每张矩阵逐格的红白分布、查询入口、权重共享虚线及各模块训练状态。"
+        }
+      }
+    }
+  ]
+}

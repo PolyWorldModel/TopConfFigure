@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 21,
+  "pages": 27,
+  "next": "data/agent/agents/22.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "a959072fd6ec",
+      "title": "Multi-Agent System Search via Active Substructure-aware Policy Optimization",
+      "authors": "Beicheng Xu, Bowen Fan, Weitong Qian, Lingching Tung, Bin Cui",
+      "rank": "Paper",
+      "sha256": "47a31aff0a5c7dd0a2acf4bc2b90e1a33d470e4e64b29e874d2ac04e2bb13be5",
+      "sourcePdfSha256": "b858cc734196bc5c08e0764865679a20f60a7d03dacf91100aa15814350b1c4c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.32430v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/a959072fd6ec.png",
+      "paper": "https://arxiv.org/abs/2609.32430v1",
+      "conference": "https://openreview.net/forum?id=CE2m5ATPk0",
+      "pdf": "https://arxiv.org/pdf/2609.32430v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 自适应选题与子图奖励的策略回路",
+      "content": {
+        "zh-CN": {
+          "heading": "自适应选题与子图奖励的策略回路",
+          "analysis": "左栏把题池得分、倒弧形采集函数和展开预算上下对齐。右栏浅绿区域展示有向图逐步生长，米黄框拆出局部回报，底部图例解释各类操作节点。",
+          "draw": "将问题池与预算放在左侧窄栏，用双向分开的粗箭头传递统计和选题结果。右侧从共享控制器引出动作，展开分阶段有向图，向下接子图奖励与策略更新。",
+          "revise": "增大图中阶段分隔线与操作节点的距离，放大递归回报式并加深底部更新虚线。保留普通与困难问题的不同预算、即时奖励和递归回报的区分。"
+        }
+      }
+    },
+    {
+      "id": "b2139a2ff27a",
+      "title": "Causal Behavioral Evaluation of AI Agents at Scale via Automated Behavioral Science",
+      "authors": "Soo Yong Lee, Jongha Lee, Jaewan Chun, Hyunjin Hwang, Fanchen Bu, Dongyeong Hwang, Ziv Ben-Zion, Taekwan Kim, Denny Borsboom, Jaemin Yoo, Kijung Shin",
+      "rank": "Paper",
+      "sha256": "38b1da88477d39576d2a55f9946aed86327c9e51721a9f63691bcb4733ffe78b",
+      "sourcePdfSha256": "870a4f6435b78249e335b94daf5f56aef2330fb5199f351246742c89c5cdf663",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=52XFLazzqc",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/b2139a2ff27a.png",
+      "paper": "https://openreview.net/forum?id=52XFLazzqc",
+      "conference": "https://openreview.net/forum?id=52XFLazzqc",
+      "pdf": "https://openreview.net/pdf?id=52XFLazzqc#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 研究管理下的配对模拟与盲审",
+      "content": {
+        "zh-CN": {
+          "heading": "研究管理下的配对模拟与盲审",
+          "analysis": "灰褐横栏串联研究管理动作，下面四列按角色分工。中间两列把成对配置及日志上下对齐，粉红滑块突出只改变的变量，绿色末格强调汇总报告。",
+          "draw": "以一条跨栏管理带统领假设、配置、模拟、盲审四列，每列上方放角色符号。把两套环境的控制滑块和对应日志排在同一水平线上，末列从独立评分引向汇总分析。",
+          "revise": "为管理带下方的三条竖向引线增加边距，提高浅色环境示意的线条对比度。保留配对实验中其余变量的相同位置、配置与日志编号及盲审的评分等级。"
+        }
+      }
+    },
+    {
+      "id": "1441e6da1b6a",
+      "title": "MDS-ZERO: Self-Improving Multimodal Deep Search via Online QA Solver Co-training",
+      "authors": "Xiangyu Peng, Jiaxin Zhang, An Yan, Yu Li, Ran Xu, Zeyuan Chen, Chien-Sheng Wu",
+      "rank": "Paper",
+      "sha256": "18207b4a87032d22c6cbf29fa11c6f80aa4e856fe1ff26eeebf4d633f4201ad4",
+      "sourcePdfSha256": "95cde02ce76683a52f446e36b787e28093eb5133c10b221ae4f64b4caf54d08c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=2l9ub14FXy",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/1441e6da1b6a.png",
+      "paper": "https://openreview.net/forum?id=2l9ub14FXy",
+      "conference": "https://openreview.net/forum?id=2l9ub14FXy",
+      "pdf": "https://openreview.net/pdf?id=2l9ub14FXy#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 问答生成与求解的双向在线更新",
+      "content": {
+        "zh-CN": {
+          "heading": "问答生成与求解的双向在线更新",
+          "analysis": "橙色上层从种子上下文向右输出候选问题，蓝色下层反向排列求解与评分。两条不同颜色的反馈线将求解器更新和生成器奖励分开，避免混淆训练对象。",
+          "draw": "将两个训练区画成上下相接的折返路径。上排排列工具、校验和八个候选问答，下排从右侧接入获准问题，经过多次求解和比率映射后把奖励送回上排。",
+          "revise": "优先将灰底白色的种子公式、求解输入和比率符号改为深色，放大候选编号下的奖励下标。维持每组八个候选、每题八次求解及两条更新路径的原始方向。"
+        }
+      }
+    },
+    {
+      "id": "da719b6ffc7b",
+      "title": "Uncovering Robustness Weaknesses in LLM Agents via Persona Evolution with Task-Integrity Constraints",
+      "authors": "Yutao Xie, Jingbo Yang, Guanyu Yao, Xiaoyu Yang, Duo Ding, Shiyu Chang",
+      "rank": "Paper",
+      "sha256": "23b97f9a5c720d33a5e976d2afff12179ca19aebe2f6b64f061ab5e115192c48",
+      "sourcePdfSha256": "9a913b2c41538c14378b4f9ad4401feba54a33c6258b25cd2081c6ad993d64bb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.16155v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/da719b6ffc7b.png",
+      "paper": "https://arxiv.org/abs/2610.16155v1",
+      "conference": "https://openreview.net/forum?id=O4HXAtmx7v",
+      "pdf": "https://arxiv.org/pdf/2610.16155v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 角色演化与任务完整性筛选环路",
+      "content": {
+        "zh-CN": {
+          "heading": "角色演化与任务完整性筛选环路",
+          "analysis": "左侧粉底集中列出模拟器、任务域和数据划分，中央淡青区从行为证据推到角色变体，右栏自下向上筛选。灰色粗箭头回到活跃集合，说明角色如何进入下一轮。",
+          "draw": "将任务环境和数据划分排成独立侧栏，在中央从活跃集合抽取父角色，向下展开轨迹、反思与改写。把右栏入口放在底部，依次画出文本检查、轨迹检查和按任务进行的帕累托选择。",
+          "revise": "收窄跨栏灰箭头，避免遮住右上帕累托边界左端的点。保留支配关系中的全部与存在条件、任务成功率的判读方向，以及未通过时重新反思的虚线。"
+        }
+      }
+    },
+    {
+      "id": "edf93fbb14f3",
+      "title": "Intrinsic Goals for Autonomous Agents: Hierarchical Exploration Captures Future Volitional Action in Drosophila",
+      "authors": "Declan Kutscher, Reece Keller, Alyn Kirsch, Felix Pei, Aran Nayebi",
+      "rank": "Paper",
+      "sha256": "9c7b24de8f229a101c9453fe7e2d8d09c7ab7c8b7652c62bcb26d672d4cd813d",
+      "sourcePdfSha256": "7dedcfe317e1a907b1a742a5110ed3d95c490e7105530a955ebeb10ba12020aa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=ImKOctG8Ly",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/edf93fbb14f3.png",
+      "paper": "https://openreview.net/forum?id=ImKOctG8Ly",
+      "conference": "https://openreview.net/forum?id=ImKOctG8Ly",
+      "pdf": "https://openreview.net/pdf?id=ImKOctG8Ly#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 内在驱动与运动基元的分层控制",
+      "content": {
+        "zh-CN": {
+          "heading": "内在驱动与运动基元的分层控制",
+          "analysis": "左侧蓝紫色策略模块下接绿色动机框，右侧柱图将动作概率对应到蓝色步态与橙色梳理两支。底部回线把关节目标送回模拟器，闭合感知与动作循环。",
+          "draw": "从模拟器引出多种感知编码并合为共享表征，上接策略与价值网络，下接三个内在驱动分项。放大动作分布并按颜色分配到两类运动控制，最后汇总回传。",
+          "revise": "放大动作柱图下的转向图标，减少关节轨迹文字与橙色曲线重叠。保留技能条件的虚线、梯度阻断点、各动作概率高度及关节与附着输出数量。"
+        }
+      }
+    },
+    {
+      "id": "44b2bc3fda2c",
+      "title": "MAD-OPD: Breaking the Ceiling in On-Policy Distillation via Multi-Agent Debate",
+      "authors": "Jianze Wang, Ying Liu, Jinlong Chen, Xuchun Hu, Qilong Zhang, Yu Cao, Jun Wang, Hua Yang, Yong Xie, Qianglong Chen",
+      "rank": "Paper",
+      "sha256": "5730b01a77da99e7034c64c79df9fa2c56ea64a02230b2ac4006fe191addc3a0",
+      "sourcePdfSha256": "3ab2b8426d897b3abb2241fb1f1f516aaca93872bbfe29c19a50112970ab30a1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=vTPKOmuzFp",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/44b2bc3fda2c.png",
+      "paper": "https://openreview.net/forum?id=vTPKOmuzFp",
+      "conference": "https://openreview.net/forum?id=vTPKOmuzFp",
+      "pdf": "https://openreview.net/pdf?id=vTPKOmuzFp#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 多教师辩论与学生蒸馏的双重回路",
+      "content": {
+        "zh-CN": {
+          "heading": "多教师辩论与学生蒸馏的双重回路",
+          "analysis": "蓝色辩论区分成独立和共享历史两排，右侧青绿区将师生解码并置，红叉点明学生不可见的信息。橙色环境回路与底部灰虚线更新路径容易区分。",
+          "draw": "从左侧上下文分发到学生和多位教师，教师先独立作答再交换历史。把辩论记录单独标紫，右侧让两种解码结果汇入加权损失，外圈分别画环境反馈和梯度更新。",
+          "revise": "扩大右侧学生输入中红叉与动作块的间隔，给动态权重示例的下标单留空间。保持教师独享辩论历史、两种任务对应的散度及仅向学生返回的梯度线。"
+        }
+      }
+    },
+    {
+      "id": "1e5aa9f095bd",
+      "title": "Sprout: Building Dynamic Memory While Reasoning for Agentic Video Understanding",
+      "authors": "Wei Chen, Xuanyu Zheng, Yancheng Long, Haoyang Xu, Kaiyu Jiang, Bin Wen, Tingting Gao, Han Li, Long Chen",
+      "rank": "Paper",
+      "sha256": "45205d6228b091592441772478990324d2caf3efcce56eecb932c01d6877aec9",
+      "sourcePdfSha256": "89865a8e35bc244626ef1388683eb249e75b7d5325ccc26c123b140ad015a2ba",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.35497v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/1e5aa9f095bd.png",
+      "paper": "https://arxiv.org/abs/2609.35497v1",
+      "conference": "https://openreview.net/forum?id=VA0yCrShah",
+      "pdf": "https://arxiv.org/pdf/2609.35497v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 三轮视频问答共用一棵记忆树",
+      "content": {
+        "zh-CN": {
+          "heading": "三轮视频问答共用一棵记忆树",
+          "analysis": "顶端影片带用蓝绿区段和灰色斜纹划分观看进度，中部蓝红绿三行按调用顺序交替排列工具和结果。底栏同色树节点把跨问题复用及局部细化落实到具体时间片。",
+          "draw": "先画整段视频的分块进度条，再用三条彩色横带记录每轮问答。以圆形表示工具、方框表示返回内容，给临时画帧加丢弃记号，底部沿时间轴展开共享节点和子节点。",
+          "revise": "将第二个粗节点下方的三枚子节点拉开，错开文字标签和指向黄色时间摘要的虚线。保留第二轮对已有记忆的检索、第三轮继续观看的位置以及帧与文本的留存差别。"
+        }
+      }
+    },
+    {
+      "id": "c4ab4191981c",
+      "title": "ABSeeker: Training Long-Horizon Search Agents via Answer-Backtracked Credit Assignment",
+      "authors": "Yijun Lu, Rui Ye, Jiajun Wang, Yuwen Du, Tian Jin, Songhua Liu, Siheng Chen",
+      "rank": "Paper",
+      "sha256": "7d3e4b3b859707ba693384ebd93386cebf51ce68f2e2e47067e0d1b81365af45",
+      "sourcePdfSha256": "bedc60c1b0975968f22f8b1c2e64bc57012c46971188225aad3c073edb9d613d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2608.05102v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/c4ab4191981c.png",
+      "paper": "https://arxiv.org/abs/2608.05102v1",
+      "conference": "https://openreview.net/forum?id=bYTx2ULAGC",
+      "pdf": "https://arxiv.org/pdf/2608.05102v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 答案回溯线索与逐步奖励色带",
+      "content": {
+        "zh-CN": {
+          "heading": "答案回溯线索与逐步奖励色带",
+          "analysis": "绿框从问题和答案回溯线索，蓝框同时展示最终答对与答错的轨迹。两行都混用绿灰红三种步骤色，右上再把每步与奖励对齐，说明局部评分可以不同于整条轨迹的结局。",
+          "draw": "先在左栏以拼图表示从答案找回的多条线索。中央上下画两条不同结局的轨迹，按每步质量着色，并列出推理、工具调用和工具响应。右栏逐格配奖励，下方分列两种训练公式。",
+          "revise": "在右上奖励行与对应步骤间增加细对齐线，收小评分图标以容纳完整步号。不要按最终答案统一改色，保留每步示例分数、重新加权的求和项及逐步奖励的定义。"
+        }
+      }
+    }
+  ]
+}

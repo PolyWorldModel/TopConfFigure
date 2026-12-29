@@ -1,8 +1,8 @@
 {
   "purpose": "tradeoffs",
   "page": 19,
-  "pages": 19,
-  "next": null,
+  "pages": 21,
+  "next": "data/agent/tradeoffs/20.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
     "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
@@ -133,6 +133,130 @@
           "analysis": "横轴按对数间隔排压缩体积，纵轴给出每字节比特数。五种颜色分开基础模型，每种颜色再以实线和点线区分两种算法，模型名贴近各自曲线末段。",
           "draw": "按压缩体积对数刻度绘制语言模型的码率表现，每个基础模型分配一种颜色。同一算法的不同位宽用圆点相连，微调版本用同色点线，名称就近标在终点旁。",
           "revise": "减淡密集的纵向次网格，拉开中间红、橙、绿三组末端标签与曲线的距离。为几乎重合的实线和点线选用空实点形，保持同模型内连接及原有体积刻度。"
+        }
+      }
+    },
+    {
+      "id": "020850e6fd97",
+      "title": "EcoRank: Budget-Constrained Text Re-ranking Using Large Language Models",
+      "authors": "Muhammad Rashid, Jannat Meem, Yue Dong, Vagelis Hristidis",
+      "rank": "Findings",
+      "sha256": "ea66dd1c66ad0b72ba53627128ee8a0013cdf7a78da225c2e98464b9ca3d10e5",
+      "sourcePdfSha256": "034624d72d8bc6c0eb64aff0cda4623f85a9322727b4ba8a9c4259478fa772d1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/020850e6fd97.png",
+      "paper": "https://aclanthology.org/2024.findings-acl.773/",
+      "conference": "https://aclanthology.org/2024.findings-acl.773/",
+      "pdf": "https://aclanthology.org/2024.findings-acl.773.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "资源与性能 预算约束下的两轮段落重排",
+      "content": {
+        "zh-CN": {
+          "heading": "预算约束下的两轮段落重排",
+          "analysis": "浅蓝和米黄色划分两种排序方式，金色硬币沿处理路径标出预算消耗。三列文档用编号和填色保持身份，能追踪未处理段落在中间榜与终榜的位置。",
+          "draw": "画出七个带编号的纸页图标，沿查询线串联点式和成对排序模块。在实际付费的输入线上放硬币，用虚框圈出中间与最终排名，并按处理状态给文档着色。",
+          "revise": "把硬币与水平箭头分开少许，给未处理段落的说明留出独立空位。保留七个编号在三列中的次序、各阶段用币数与查询同时进入两个模型的路径。"
+        }
+      }
+    },
+    {
+      "id": "c2adfb2dd38b",
+      "title": "TextGenSHAP: Scalable Post-Hoc Explanations in Text Generation with Long Documents",
+      "authors": "James Enouen, Hootan Nakhost, Sayna Ebrahimi, Sercan Arik, Yan Liu, Tomas Pfister",
+      "rank": "Findings",
+      "sha256": "39c2a900e1d3f45a888dfcdf4581393d817ec78ee3001fd5986429a78d43273a",
+      "sourcePdfSha256": "6a8bbefeff4b749f50d12919d698598bb86f36d8b4fd2e0b75f6dba3df48299e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/c2adfb2dd38b.png",
+      "paper": "https://aclanthology.org/2024.findings-acl.832/",
+      "conference": "https://aclanthology.org/2024.findings-acl.832/",
+      "pdf": "https://aclanthology.org/2024.findings-acl.832.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "资源与性能 从三种任务变化到解释耗时对照",
+      "content": {
+        "zh-CN": {
+          "heading": "从三种任务变化到解释耗时对照",
+          "analysis": "前三列沿粉色下箭头分别展开文本长度、蓝色模型轮廓和输出形式的变化，第四列用红黄横条独立展示解释耗时，方便区分概念示意与计时结果。",
+          "draw": "用三列等高竖向对照展示输入、模型与输出的变化，在每支宽箭头中部嵌入量级或任务说明。右侧单独给出横向计时图，给基准方法与不同参数配置分配两种颜色。",
+          "revise": "加宽最右侧计时栏，把黄条中的配置移至条外对齐，保留横轴原有非等距数值关系、各条时间和单位。前三列仍须对应原有的上下示例与数量级。"
+        }
+      }
+    },
+    {
+      "id": "99d9da0a318f",
+      "title": "One QuantLLM for ALL: Fine-tuning Quantized LLMs Once for Efficient Deployments",
+      "authors": "Ke Yi, Yuhui Xu, Heng Chang, Yuan Meng, Tong Zhang, Jia Li",
+      "rank": "Paper",
+      "sha256": "51ad9f7f104b550d985a89cdde0ff968b787fafe96558c93a3817818ca358092",
+      "sourcePdfSha256": "4430d8c05aa63fbaf89946133e77b068e9ab4484e4ebdd20f9e724304318ebce",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/99d9da0a318f.png",
+      "paper": "https://aclanthology.org/2025.acl-long.1124/",
+      "conference": "https://aclanthology.org/2025.acl-long.1124/",
+      "pdf": "https://aclanthology.org/2025.acl-long.1124.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "资源与性能 多平台量化成本与位宽精度曲线",
+      "content": {
+        "zh-CN": {
+          "heading": "多平台量化成本与位宽精度曲线",
+          "analysis": "两组灰色起点和青绿量化块对应相同部署平台，中间的蓝色圆点突出共享网络。上方成本计数与右侧蓝橙折线并列，使训练投入和不同位宽下的准确率可以一起比较。",
+          "draw": "并排画出逐平台训练和经共享网络再分流的路径，把四类目标设备按行对齐。在每组上方列成本计数，右侧用两条带点折线表示平均位宽与准确率的关系。",
+          "revise": "将曲线旁旋转的训练说明移到空白处，用细引线对准各组采样点，避免注释虚线与数据线混淆。保留两组成本数字、四种精度配置和全部实测坐标。"
+        }
+      }
+    },
+    {
+      "id": "426d8a743c06",
+      "title": "AdaRevD: Adaptive Patch Exiting Reversible Decoder Pushes the Limit of Image Deblurring",
+      "authors": "Xintian Mao, Qingli Li, Yan Wang",
+      "rank": "Paper",
+      "sha256": "4e492455149828aea313aff2cdd918d37eb15d8eab4bce1cce78c3b7c67a0a39",
+      "sourcePdfSha256": "d005bae277a939a4cd2e6132da4de08dd0c9f1bafcfa7b883862d11b2b18c74e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.09135v1",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/426d8a743c06.png",
+      "paper": "https://arxiv.org/abs/2406.09135v1",
+      "conference": "https://openaccess.thecvf.com/content/CVPR2024/html/Mao_AdaRevD_Adaptive_Patch_Exiting_Reversible_Decoder_Pushes_the_Limit_of_CVPR_2024_paper.html",
+      "pdf": "https://arxiv.org/pdf/2406.09135v1#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "资源与性能 解码器结构与显存画质双图对照",
+      "content": {
+        "zh-CN": {
+          "heading": "解码器结构与显存画质双图对照",
+          "analysis": "左侧用紫色渐变梯形展示三种结构，中央的斜纹条以共同基准呈现正负变化，右侧红色连点与其余散点对照显存和画质。",
+          "draw": "把单级、多级与可提前退出的结构放在同一区域，旁边用发散条形图比较继续训练的收益，再用显存作横轴、峰值信噪比作纵轴绘制散点。",
+          "revise": "给右侧靠近边界的散点标签增加内边距，分离左侧继续和退出图标，保留中央基准值、各条增减方向、显存单位及所有方法坐标。"
         }
       }
     }

@@ -1,0 +1,78 @@
+{
+  "purpose": "result",
+  "page": 2,
+  "pages": 2,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "d9621254af5b",
+      "title": "Tilt Matching for Scalable Sampling and Fine-Tuning",
+      "authors": "Peter Potaptchik, Lee Cheuk Kit, Michael Samuel Albergo",
+      "rank": "Paper",
+      "sha256": "57e08ae5ca26b2d48ba2c026ddad4f0a395cd159f66b54dc092b2f9de1da96e9",
+      "sourcePdfSha256": "65d29dfe3d4702e528b755764d483ad76d147dbcc455d1390a3074907b3c1885",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/d9621254af5b.png",
+      "paper": "https://proceedings.mlr.press/v306/potaptchik26a.html",
+      "conference": "https://proceedings.mlr.press/v306/potaptchik26a.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "result",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "实验结果 四行提示词与成对生成样本矩阵",
+      "content": {
+        "zh-CN": {
+          "heading": "四行提示词与成对生成样本矩阵",
+          "analysis": "白底四列将两种方法交替排布，组间留缝大于组内间隙。各行共享一条斜体提示，便于在同一语义条件下横看配对差异，纵看不同题材的表现。",
+          "draw": "为每条文本提示留一行四幅等大方图，将基准与待比较方法作为一对并重复两次。顶部逐列注明方法，行底居中排完整提示，把不同题材按行独立组织。",
+          "revise": "加宽第二与第三列之间的空隙，缩小列标题使相邻组更易分辨，为末行较长提示保留两行高度。保持每组样本顺序、原有图像范围和提示词对应不变。"
+        }
+      }
+    },
+    {
+      "id": "f332a397b796",
+      "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+      "authors": "Sounak Banerjee, Deepak Edakkattil Gopinath, Bonnie Yang, Emily Sumner, Guy Rosman, Eugene Vinitsky, Mark K Ho",
+      "rank": "Paper",
+      "sha256": "3e9857c5500061c03981128f58fb8e37c509d01e96634e192785de3e266a9981",
+      "sourcePdfSha256": "8931f7754afc6ac9137a7c83201f27b02f553802e29d2dd14ca1dad54ad5e273",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2612.04336v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/f332a397b796.png",
+      "paper": "https://arxiv.org/abs/2612.04336v1",
+      "conference": "https://openreview.net/forum?id=VibyhbBwVK",
+      "pdf": "https://arxiv.org/pdf/2612.04336v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "result",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验结果 认知参数驱动的分层策略与碰撞曲线",
+      "content": {
+        "zh-CN": {
+          "heading": "认知参数驱动的分层策略与碰撞曲线",
+          "analysis": "左图用绿蓝橙框区分认知参数、子任务选择与底层动作，右图在浅蓝误差带上以紫至黄色圆点编码注意成本，横轴倒序让可见车辆减少的方向清晰可循。",
+          "draw": "左侧从认知参数向下展开目标、范围和启发式分支，把采样的目标与掩码送入子任务。右侧按每步显示的平均车辆数递减绘制碰撞均值，叠加标准误带和成本色条。",
+          "revise": "加大左图两条采样虚线旁的字距，把右图标准误说明移离最高点。保留横轴逆序、每点地图数量、一个标准误的阴影范围及颜色与注意成本的映射。"
+        }
+      }
+    }
+  ]
+}

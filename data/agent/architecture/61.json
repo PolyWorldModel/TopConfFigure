@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 61,
+  "pages": 66,
+  "next": "data/agent/architecture/62.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "dafe3ef75935",
+      "title": "NeuroDETR: Multiscale Discrete Spatiotemporal Tokenization for Asynchronous EEG Event Detection",
+      "authors": "Yaozhi Wen, Kun Zhao, Wei Wei, Haoyang Chen, Kangning Wang, Yi Sun, Shaowei Gu, Dingkun Liu, Shuang Qiu, Huiguang He",
+      "rank": "Paper",
+      "sha256": "b9dc3d4838298447ae8ec26b7fa2fd8b980316ea3432ce4a74bf7106b1953a50",
+      "sourcePdfSha256": "2c1be91d5faf33d45ac2fde390bee0aa4c0882af08c1bc48914e62c00917fa04",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=JNAe5EpbjI",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/dafe3ef75935.png",
+      "paper": "https://openreview.net/forum?id=JNAe5EpbjI",
+      "conference": "https://openreview.net/forum?id=JNAe5EpbjI",
+      "pdf": "https://openreview.net/pdf?id=JNAe5EpbjI#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 脑电时空量化双支与事件解码",
+      "content": {
+        "zh-CN": {
+          "heading": "脑电时空量化双支与事件解码",
+          "analysis": "上层橙色事件引导模块衔接蓝色多尺度时间量化，下层绿色空间金字塔另取混合前信号。右侧紫色长栏承接两种记忆并解码事件，底部金色横栏单列训练目标。",
+          "draw": "在左端并置电极分布与通道波形。上支让局部注意力输出进入三个时间尺度的独立码本，下支按电极层级做残差量化。用棕色虚线表示密度引导，右端画时空融合、门控和类别起止预测。",
+          "revise": "为时空记忆跨入紫色解码区的连线预留专用间隙，错开局部交叉注意力旁的下标。保留混合前信号的取用位置、逐级相减关系、门控加法顺序及两组损失的组成。"
+        }
+      }
+    },
+    {
+      "id": "0a9e9ed3745f",
+      "title": "IMU4D: 4D Human-Object Understanding from Wearable IMUs",
+      "authors": "Hao-Yu Hsu, Tianhang Cheng, Jing Wen, Alexander G. Schwing, Shenlong Wang",
+      "rank": "Paper",
+      "sha256": "7f40863b5bfd924f9f22c31a7e827c3a98a961b0d88ae72ef6a2467e0bbe3d96",
+      "sourcePdfSha256": "296d0224711bff485878e50cb9a08782cb8d9920888a86ef9163180305a0b622",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=FEqJ91D8ql",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/0a9e9ed3745f.png",
+      "paper": "https://openreview.net/forum?id=FEqJ91D8ql",
+      "conference": "https://openreview.net/forum?id=FEqJ91D8ql",
+      "pdf": "https://openreview.net/pdf?id=FEqJ91D8ql#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 运动分词与惯性传感器的多头解码",
+      "content": {
+        "zh-CN": {
+          "heading": "运动分词与惯性传感器的多头解码",
+          "analysis": "左侧绿色轨迹按时间分窗，并排展示轨迹量化和姿态编码，右侧多色词元夹在灰色编码与解码层之间，说明共享模型怎样分出四类输出。",
+          "draw": "从人体示意的根节点引出分段轨迹，用两条通路分别表示归一化参数分箱与信号量化，再把穿戴设备放在右图底端，向上连接共享模型和各输出头。",
+          "revise": "增大右上动态解码器旁的特征合并说明，分开紫色与红色词元引线，保留根轨迹和姿态的编码差异、冻结标记及首帧和后续时刻的区分。"
+        }
+      }
+    },
+    {
+      "id": "cfe226eb1037",
+      "title": "FuseAlign: Forced Alignment in the Wild",
+      "authors": "Mithilesh Vaidya, Stephen Bailey, Sumukh Badam, Matthew Bendel, Xingzhe He",
+      "rank": "Paper",
+      "sha256": "4142f2dade3551c826ea0d33e7a89741ed9fa15925afdb874264141dea2dfe80",
+      "sourcePdfSha256": "f5eb5a163a36efc76b0f51add84bdb09983f9fb851d41f10a1031d89a7f2015b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.33650v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/cfe226eb1037.png",
+      "paper": "https://arxiv.org/abs/2609.33650v1",
+      "conference": "https://openreview.net/forum?id=mrFYMSBdgo",
+      "pdf": "https://arxiv.org/pdf/2609.33650v1#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 音频与字符的联合编码和词边界预测",
+      "content": {
+        "zh-CN": {
+          "heading": "音频与字符的联合编码和词边界预测",
+          "analysis": "左侧从下向上把蓝色波形片段与多色字符块送入共享编码器，右侧紫色连线串起上采样和词级预测，顶端红色损失框区分边界监督与出现判断。",
+          "draw": "以底部波形和转录文本为起点，将两类序列拼接、联合编码再拆开；右栏让音频特征上采样，文字特征按词池化，分别连接起点、终点与出现概率预测头。",
+          "revise": "将两个边界损失的交叉箭头与预测图块错开，给出现概率阈值留白，保留输入时间步长、上采样分辨率、矩阵维度和低概率词的空边界规则。"
+        }
+      }
+    },
+    {
+      "id": "0885fd7a16be",
+      "title": "TAFFY: A Task-Adaptive Tabular Foundation Model with In-Context Diversity",
+      "authors": "Zijian Li, Xiangchen Song, Gongxu Luo, Jie Qiao, Ruichu Cai, Zhenhao Chen, Xinshuai Dong, Fan Feng, Guangyi Chen, Kun Zhang",
+      "rank": "Paper",
+      "sha256": "aa22b2dcdf7d0aee16f072f8c97154d15248330995266ad053142918b5a5280f",
+      "sourcePdfSha256": "2c7bb54b5368fa81cff8293c2225055152718fa1d66551a11422c0554ea44e2d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=kplY1m9O5W",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/0885fd7a16be.png",
+      "paper": "https://openreview.net/forum?id=kplY1m9O5W",
+      "conference": "https://openreview.net/forum?id=kplY1m9O5W",
+      "pdf": "https://openreview.net/pdf?id=kplY1m9O5W#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 表格分布变换与任务条件循环网络",
+      "content": {
+        "zh-CN": {
+          "heading": "表格分布变换与任务条件循环网络",
+          "analysis": "上排六种配色把原型表、三类分布变化和两种干预分别编码，右端支持集与查询集复用相同条色。下排深蓝回路展示重复计算，绿色支路单独标出支持集统计的作用点。",
+          "draw": "用因果图和简表建立原型，向五个变换卡片分叉，在右侧抽样组装有标注支持集与无标注查询集。下层先列编码再行编码，画出循环主干和接入隐状态更新的门控旁路。",
+          "revise": "把小表中的被遮蔽单元与普通数字拉开对比，给行列编码器弧线留出边距。保留六类数据的编号、示例抽样组合、循环次数符号及任务门控公式。"
+        }
+      }
+    },
+    {
+      "id": "f3e0b5b06b3f",
+      "title": "Adaptive Reward Routing: Dynamic Multi-Reward Optimization for Joint Audio-Video Diffusion via Forward-Process RL",
+      "authors": "Songlin Yang, Xiaotong Zhao, Jiacheng Zhang, Zhe Wang, Toyota Li, Eric Liu, Alan Zhao, Anyi Rao",
+      "rank": "Paper",
+      "sha256": "71d0550548608fea0b215bd12ea5017426707fe5665bd2f59ac13407b5c7804b",
+      "sourcePdfSha256": "674dab30392a9ddb5f8d11f89170e52af0b24e57f71926f9802606d98be3fdfc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=vW2hr4Awpk",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/f3e0b5b06b3f.png",
+      "paper": "https://openreview.net/forum?id=vW2hr4Awpk",
+      "conference": "https://openreview.net/forum?id=vW2hr4Awpk",
+      "pdf": "https://openreview.net/pdf?id=vW2hr4Awpk#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 音视频联合奖励的分层路由",
+      "content": {
+        "zh-CN": {
+          "heading": "音视频联合奖励的分层路由",
+          "analysis": "蓝紫两行贯穿视听注意力模块与损失公式，右上红绿表情把四个样本的三类评价排成矩阵。下方红色跨层线与绿色层内线交错，解释路由信号的不同尺度。",
+          "draw": "上半部分开视频和音频支路，用交叉箭头表示信息交换，右端对齐样本及三列评分。下半部从评分引出归一化与重加权，将逐层和逐词元路由分别回接注意力和损失区。",
+          "revise": "把淡色回传虚线移出文字中央，在重加权框右侧多留一个符号宽度。保持四行评价组合、模态对应颜色、层内与跨层箭头方向及两条损失公式的下标。"
+        }
+      }
+    },
+    {
+      "id": "99827ba36c29",
+      "title": "Mantis: Mamba-native Tuning is Efficient for 3D Point Cloud Foundation Models",
+      "authors": "Zihao Guo, Yiding Sun, Jihua Zhu, Haozhe Cheng, Jian Liu, Ajmal Saeed Mian",
+      "rank": "Paper",
+      "sha256": "6d446c27ab234665bbbe4c04d05b4d5cd29f554f916746554017c4ef6700f7a3",
+      "sourcePdfSha256": "0b8e5153ec379e1db50a6df8e59c93b96738282a01b64c70d95641f008cfe9bf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=5niUOG4ceT",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/99827ba36c29.png",
+      "paper": "https://openreview.net/forum?id=5niUOG4ceT",
+      "conference": "https://openreview.net/forum?id=5niUOG4ceT",
+      "pdf": "https://openreview.net/pdf?id=5niUOG4ceT#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 双序列点云编码与选择性状态调制",
+      "content": {
+        "zh-CN": {
+          "heading": "双序列点云编码与选择性状态调制",
+          "analysis": "左侧从绿色点云逐层连接到蓝黄两种顺序的局部块，中部用堆叠方块概括编码器。右下以虚线圈出控制器，火焰和雪花贯穿全图，能区分训练更新和冻结的部分。",
+          "draw": "由原始点云依次画出最远点采样和近邻成块，在下方放大双序列扫描与嵌入细节。中间堆叠编码块并标出特征和预测对齐，右上排列三种任务结果，右下展开调制信号进入状态空间模块的路径。",
+          "revise": "加深左侧点云和双序列局部块的点迹，把任务结果数值与下方模块边界隔开。保留采样和邻域搜索顺序、编码块重复次数、三项结果的指标单位与各层冻结状态。"
+        }
+      }
+    },
+    {
+      "id": "f2a6f9fc94b8",
+      "title": "EvoBrain: Continual Learning of EEG Foundation Models Across Heterogeneous BCI Tasks",
+      "authors": "Yangxuan Zhou, Sha Zhao, Jiquan Wang, Chenyu Liu, Shijian Li, Gang Pan",
+      "rank": "Paper",
+      "sha256": "92f7faaa30d5085d3502593aecc5deb5166d90c2eefe188bdc6ff5f1bd48ca6d",
+      "sourcePdfSha256": "72eef5e7d55bd7b1c6defb67388a9d50a5f61be55404d6e395aa8a8c3811be6d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.01767v3",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/f2a6f9fc94b8.png",
+      "paper": "https://arxiv.org/abs/2606.01767v3",
+      "conference": "https://openreview.net/forum?id=n6UYUuQcyI",
+      "pdf": "https://arxiv.org/pdf/2606.01767v3#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 脑电任务流与双重蒸馏对齐",
+      "content": {
+        "zh-CN": {
+          "heading": "脑电任务流与双重蒸馏对齐",
+          "analysis": "五列从蓝色任务波形延伸至橙色蒸馏框，中央绿色区域将时域归一与频带门控上下分开。最右两组蓝橙热图成对出现，方便区分关系矩阵匹配与频谱统计对齐。",
+          "draw": "逐行对齐脑电任务和递进的模型版本，用斜虚线连接相邻阶段。中栏上方画历史原型引导的变换，下方排六组频带软掩码，右侧放回放、师生模型与两层矩阵比较。",
+          "revise": "加宽最右列的统计量和门控符号区，让矩阵轴标避开匹配箭头。保留各任务时长、标签数量、六路频带次序、旧模型冻结标志与两类损失对应的公式。"
+        }
+      }
+    },
+    {
+      "id": "2df1503ccf26",
+      "title": "BACAM: Behavior-Aware Continual Agent Merging For Multi-turn Interaction",
+      "authors": "Shuaitong Li, Baochen Xiong, Xiaoshan Yang, Xizhe Zheng, Yifan Xu, Jianhao Huang, Changsheng Xu",
+      "rank": "Paper",
+      "sha256": "a39adc65d94db3d217ecad2acd7b9c74dd6a660094ee7c100106a84f79c93209",
+      "sourcePdfSha256": "75b2da217813a799b3ad238c013e91ff3a415e743b4f19a5640620942a650421",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=aEeLDdvs1d",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/2df1503ccf26.png",
+      "paper": "https://openreview.net/forum?id=aEeLDdvs1d",
+      "conference": "https://openreview.net/forum?id=aEeLDdvs1d",
+      "pdf": "https://openreview.net/pdf?id=aEeLDdvs1d#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 新旧任务双路控制与张量预算",
+      "content": {
+        "zh-CN": {
+          "heading": "新旧任务双路控制与张量预算",
+          "analysis": "左栏以叠放记录和单组记录区分旧任务与新任务，黄色控制框经红线汇向合并节点。右上绿红示例对应两种控制目标，右下三行用蓝色覆盖范围与向量方向解释预算差异。",
+          "draw": "在左侧把候选模型分流至新旧任务轨迹，将两类控制信号合入底部更新回路。右上排列两组对照序列及其散度式，右下逐行画张量格、向量夹角和预算数值。",
+          "revise": "提高左下预算框浅灰底上的文字对比度，分开右下平面向量标签和箭头尖端。保留两类散度的参数顺序、冻结与训练图标、三行预算值及各行对应的向量方向。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 43,
+  "pages": 56,
+  "next": "data/agent/pipeline/44.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "445eb229fc5e",
+      "title": "SplitZip: Ultra Fast Lossless KV Compression for Disaggregated LLM Serving",
+      "authors": "Yipin Guo, Siddharth Joshi",
+      "rank": "Paper",
+      "sha256": "24f69a8a11cc0babe0421eafdc23e4219ebb5e050b9d9706359531e403913fa3",
+      "sourcePdfSha256": "e43bfa5a9653f660811cf8de592912d85fb36af88aa2a97cb9fc530df552f280",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.01708v4",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/445eb229fc5e.png",
+      "paper": "https://arxiv.org/abs/2605.01708v4",
+      "conference": "https://neurips.cc/virtual/2026/poster/148973",
+      "pdf": "https://arxiv.org/pdf/2605.01708v4#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 指数压缩与例外值回填的三栏图",
+      "content": {
+        "zh-CN": {
+          "heading": "指数压缩与例外值回填的三栏图",
+          "analysis": "顶栏先交代缓存的传输路径和占用差异，左下两张直方图区分指数与尾数的分布。中栏蓝色常规编码和红色例外表并行，右侧绿色编号框对应还原步骤。",
+          "draw": "在顶端放一条跨设备传输链和同尺度容量条。下方先拆分浮点字段展示直方图，再从缓存分出指数及原样保留字段，将常见值映射表和例外记录表分色，末栏逐步画出解码与回填。",
+          "revise": "将例外表和覆盖率注释拉开，放大顶栏位宽及右栏吞吐量数字。保留字段位数、码本大小、例外位置与原指数的配对，以及两处传输量对比的基准。"
+        }
+      }
+    },
+    {
+      "id": "7e205a3050a8",
+      "title": "SAGE: Scalable Automated Robustness Augmentation for LLM Knowledge Evaluation",
+      "authors": "Xiaoyuan Li, Yuzhe Wang, Moxin Li, Keqin Bao, Rui Men, Yichang Zhang, Dayiheng Liu, Wenjie Wang, Fuli Feng",
+      "rank": "Paper",
+      "sha256": "a59d4df9398e509acb687b44bda98ac573c8514faa54b7262b5c1491c776145b",
+      "sourcePdfSha256": "b0c6f00aad398d17113b3f8f2b4113820516481f5537c2e5fe9c36e5fd779880",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.12022v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/7e205a3050a8.png",
+      "paper": "https://arxiv.org/abs/2605.12022v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/150164",
+      "pdf": "https://arxiv.org/pdf/2605.12022v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 题目变体生成与评分的双路训练图",
+      "content": {
+        "zh-CN": {
+          "heading": "题目变体生成与评分的双路训练图",
+          "analysis": "桃色上栏对照显式和隐式评分准则，蓝色下栏用叠卡表示成组采样。右侧弧箭头把奖励分数引回生成器，绿色末框将大规模生成与前面的训练区分开。",
+          "draw": "将奖励模型置顶，策略模型置底。上方分两栏画逐项二元判断和联合判断，下方把人工标注数据连接到成组候选，向上送评后从右侧绕回更新模型，末端单列生成任务。",
+          "revise": "为上栏三项二元判断分别留出标注位置，把下方样本组大小移离虚线边界。保留显式判断的逻辑与、隐式联合项、样本数及优势计算分母中的稳定项。"
+        }
+      }
+    },
+    {
+      "id": "1cd42fc6a26c",
+      "title": "Structuring Open-Ended NAS: Semi-Automated Design Knowledge Structuring with LLMs for Efficient Neural Architecture Search",
+      "authors": "Yuiko Sakuma, Masakazu Yoshimura, Marcel Gröpl, Zitang Sun, Junji Otsuka, Atsushi Irie, Takeshi Ohashi",
+      "rank": "Paper",
+      "sha256": "100f719b030dc787403f991afe4ddd7a30d46762a739a6459a11bfcef6d1b468",
+      "sourcePdfSha256": "5a542cd5aa1dba00d96cec3e4a6f63835be194f852b8c6104d602a588a9a9ea8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.19247v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/1cd42fc6a26c.png",
+      "paper": "https://arxiv.org/abs/2605.19247v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/151464",
+      "pdf": "https://arxiv.org/pdf/2605.19247v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 设计属性树与架构搜索反馈环",
+      "content": {
+        "zh-CN": {
+          "heading": "设计属性树与架构搜索反馈环",
+          "analysis": "上半以浅黄树框从粒度逐级展开到子类，右侧知识库接收树结构与论文输入。下半紫色带内三种变异以蓝绿粉平行排列，底部黑色长箭头把历史记录送回候选端。",
+          "draw": "让参考模型和模板从左侧进入三列属性树，以论文检索结果共同构建右侧知识库。下半幅从右向左画三种并行变异、反馈和评估，再沿底边把历史记录连回模型候选。",
+          "revise": "给知识库引出的虚线留出弯折空间，避免与候选模型的分支交叉。保持树内粒度和子类的归属、三种变异的独立入口以及历史库到候选的回流方向。"
+        }
+      }
+    },
+    {
+      "id": "a97756356c17",
+      "title": "DiagnosticIQ: A Benchmark for LLM-Based Industrial Maintenance Action Recommendation from Symbolic Rules",
+      "authors": "Devin Yasith De Silva, Dhaval Patel, Christodoulos Constantinides, Shuxin Lin, Nianjun Zhou, Dharmashankar Subramanian, Paul J Adams, Sal Rosato, Nicolas Constantinides, Deborah L. McGuinness, Jayant Kalagnanam",
+      "rank": "Paper",
+      "sha256": "b42dae746545b03b095f708f492756a9b7baba4980bea0fdf8aa25fb8def2ad0",
+      "sourcePdfSha256": "eda0e3dda4fa79bca591276eb47400b7fd69d0dc5cc9ca7d9c0b10a5af2e6e36",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.08614v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/a97756356c17.png",
+      "paper": "https://arxiv.org/abs/2605.08614v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/139853",
+      "pdf": "https://arxiv.org/pdf/2605.08614v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 从专家规则到五种诊断题变体",
+      "content": {
+        "zh-CN": {
+          "heading": "从专家规则到五种诊断题变体",
+          "analysis": "三个灰底圆角区由浅紫箭头串联，左边黄色规则展开与蓝色干扰项采样汇入同一叠卡。中栏基准下接五个变体，右栏把评测内容分成四层，方便逐类查阅。",
+          "draw": "用最宽的左栏容纳规则解析和干扰项采样，配一张相似度热图与彩色语义散点图。向中栏输出题目集合，在基准题下分列五种改写方式，右侧列出四组评测并突出其内部对比。",
+          "revise": "放大相似度矩阵旁的色条与语义空间坐标，减小规则框内换行拥挤。保留专家规则总数、逻辑归一化关系、五个变体各自改变的因素及评测分组。"
+        }
+      }
+    },
+    {
+      "id": "09d218824bad",
+      "title": "GReFEM: Multimodal LLMs as Zero-Shot Semantic Assistants for Physics-Guided 3D Mesh Refinement",
+      "authors": "Kartik Bali, Mahish K. Guru, Christian J Cyron, Roland Aydin",
+      "rank": "Paper",
+      "sha256": "fb170d40ae8e9e962bcaa8c2a450202597a1af06301d092f948be4f0efeaa54b",
+      "sourcePdfSha256": "e64fb4d9e50f945dfcfd4e828243c8c4eed7e296fec0120e8f14490dd29a11cb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.08798v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/09d218824bad.png",
+      "paper": "https://arxiv.org/abs/2607.08798v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/154294",
+      "pdf": "https://arxiv.org/pdf/2607.08798v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 从零件多视图定位到表面网格细化",
+      "content": {
+        "zh-CN": {
+          "heading": "从零件多视图定位到表面网格细化",
+          "analysis": "灰色机械件视图与文字提示从左侧汇入绿色网络，右侧四色标题依次对应区域、特征、投影与网格，红线轮廓把二维检测位置和三维表面联系起来。",
+          "draw": "把正交视图与网格覆盖示例并排放在入口，将物理任务说明从下方接入模型。输出按四列展示候选单元编号、局部边缘、射线投影与最终离散网格。",
+          "revise": "加宽候选区域文字框并放大局部视图下方的格号，适度加深投影红线。保留视图编号与单元的对应、射线方程及最终网格的局部疏密变化。"
+        }
+      }
+    },
+    {
+      "id": "701571c99e5f",
+      "title": "Ask in the Crowd: Differentially Private LLM Inference via Dummy-Augmented Shuffling",
+      "authors": "Zhihao Liu, Zixiong Guo, Shuo Shao, Yu He, Wenli Wang, Meihui Chen, Di Wang, Yuke Hu",
+      "rank": "Paper",
+      "sha256": "2802f26e261c9cf8c1b723d3c810bc409c3155f3946177d06af77fa2a6d52834",
+      "sourcePdfSha256": "79475fca740d02fddbb9d1727df1d63a75bad10d80129a13c06af947fe5a1a4f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.25669v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/701571c99e5f.png",
+      "paper": "https://arxiv.org/abs/2611.25669v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/149860",
+      "pdf": "https://arxiv.org/pdf/2611.25669v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 本地扰动与服务端乱序推理",
+      "content": {
+        "zh-CN": {
+          "heading": "本地扰动与服务端乱序推理",
+          "analysis": "深蓝编号将本地处理拆成五步，绿蓝网格从候选生成一路跨过客户端边界，服务端答案经逆排列回到右上方，可追踪真实答案位置。",
+          "draw": "以上下两区分隔本地与服务器，将前后缀处理并列在上排，在中排展示候选乱序和答案还原，使用跨界箭头连接底部统一推理。",
+          "revise": "放大两处扰动后矩阵的上下标，给逆排列交叉线两端留出节点间距，保留前缀投影、伪后缀生成顺序及真实候选的索引映射。"
+        }
+      }
+    },
+    {
+      "id": "b602e97a48e2",
+      "title": "OpenMarkX: An Extensible Platform for Watermarking Open-Source Model and Agent Outputs",
+      "authors": "Jiaqi Xue, Yifei Zhao, Mansour Al Ghanim, Shangqian Gao, Ruimin Sun, Qian Lou, Mengxin Zheng",
+      "rank": "Paper",
+      "sha256": "630cacc7d92ed28bf218524ac5c5f9fe9a7c47761f801f87b8124bd913da1298",
+      "sourcePdfSha256": "5af8cea2489924db4273e218cba36eb57e38ac5100cce2a828d738137d4b11a1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.23891v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/b602e97a48e2.png",
+      "paper": "https://arxiv.org/abs/2510.23891v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/152540",
+      "pdf": "https://arxiv.org/pdf/2510.23891v2#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 水印平台的方法选择与评测链",
+      "content": {
+        "zh-CN": {
+          "heading": "水印平台的方法选择与评测链",
+          "analysis": "深蓝栏头区分输入、平台和输出，宽阔中栏上层以暖橙突出所提方法，下层五个图标串起评测，虚框说明两类编辑均为可选。",
+          "draw": "将模型、方法和评测配置叠成输入列，中央先并排画出方法库选项，再展开嵌入至验证的流程，右侧分类呈现权重、检测和报告。",
+          "revise": "为权重编辑说明与底部评测指标之间增添行距，调整左侧图标及换行位置，保留两个可选步骤、各阶段次序和三类输出范围。"
+        }
+      }
+    },
+    {
+      "id": "9ef7ae6e65e2",
+      "title": "APPSolver: Adaptive Patch Partitioning for Point-Wise Ship Flow Prediction on Unstructured Meshes",
+      "authors": "Wenhua Huo, Fenglei Han, Wangyuan Zhao, Xiao Peng, Chunhui Wang, Jialin Wu, Jiayi Han",
+      "rank": "Paper",
+      "sha256": "de7bc327988f863e1d144a166e44b00753407f1da24f670fcbac4f3d5392963d",
+      "sourcePdfSha256": "d8373078c98b4110141da817fa8541fcbd36ecd0f84a17b820a843cb9d973918",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2608.29355v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/9ef7ae6e65e2.png",
+      "paper": "https://arxiv.org/abs/2608.29355v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/149116",
+      "pdf": "https://arxiv.org/pdf/2608.29355v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 船体近场分块与逐点预测三层图",
+      "content": {
+        "zh-CN": {
+          "heading": "船体近场分块与逐点预测三层图",
+          "analysis": "青、蓝、紫横栏沿流场输入、分块、预测推进，三组虚线在中层对齐船体附近的放大窗口。下方以蓝绿橙点阵接续分块层级，使局部加密和令牌生成能逐级追溯。",
+          "draw": "在顶部按相同比例画出原始点集、粗网格和近场细网格，依次引出同一区域的局部视图。底部分栏展开分裂阈值、填充与降采样、条件编码，用深红方块单列条件令牌。",
+          "revise": "加深局部放大窗的细网格，避开虚线引线与船体边缘重合处。逐项保留距离和点数判据、不等号方向、两种采样操作及冻结编码器到条件令牌的路线。"
+        }
+      }
+    }
+  ]
+}

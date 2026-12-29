@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 24,
+  "pages": 66,
+  "next": "data/agent/architecture/25.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "c7caf54b9cf7",
+      "title": "Chunk, Align, Select: A Simple Long-sequence Processing Method for Transformers",
+      "authors": "Jiawen Xie, Pengyu Cheng, Xiao Liang, Yong Dai, Nan Du",
+      "rank": "Paper",
+      "sha256": "0cee3b909eecaadadea5be6630f0813506cb30facc2db66c155e165991ccbac6",
+      "sourcePdfSha256": "c09d0dbdcbc215abad07164ddf9c669758e18e19d0be4541410eea11ac5e28a4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/c7caf54b9cf7.png",
+      "paper": "https://aclanthology.org/2024.acl-long.729/",
+      "conference": "https://aclanthology.org/2024.acl-long.729/",
+      "pdf": "https://aclanthology.org/2024.acl-long.729.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 长序列分块对齐与解码反馈",
+      "content": {
+        "zh-CN": {
+          "heading": "长序列分块对齐与解码反馈",
+          "analysis": "粉紫绿三组词元从下往上进入共享编码层，红蓝线交代块间首尾对齐，浅蓝选择区和淡黄解码塔借竖排词元与顶部反馈线相连。",
+          "draw": "用连续色块划分长输入并分别补齐边界和填充位，在共享注意力上画两条跨块对齐通路，将顺序筛出的状态竖排送入交叉注意力层。",
+          "revise": "扩大首尾对齐区域的层间距，错开红蓝线的交叉点，保留块内词元次序、选中序列以及输出与注意力反馈回到选择区的方向。"
+        }
+      }
+    },
+    {
+      "id": "f983e8bd4ca3",
+      "title": "MobileSpeech: A Fast and High-Fidelity Framework for Mobile Zero-Shot Text-to-Speech",
+      "authors": "Shengpeng Ji, Ziyue Jiang, Hanting Wang, Jialong Zuo, Zhou Zhao",
+      "rank": "Paper",
+      "sha256": "677b57073acb2e1be2c89b345c4d8a3bb3eae115549407b9e391700c6b1c9ec6",
+      "sourcePdfSha256": "3a17c900336026957081ce5d48b6c6439e8b495ff0fa6f18ca61526d97e39af0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/f983e8bd4ca3.png",
+      "paper": "https://aclanthology.org/2024.acl-long.733/",
+      "conference": "https://aclanthology.org/2024.acl-long.733/",
+      "pdf": "https://aclanthology.org/2024.acl-long.733.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 语音合成主干与多通道掩码解码详图",
+      "content": {
+        "zh-CN": {
+          "heading": "语音合成主干与多通道掩码解码详图",
+          "analysis": "左侧蓝色语音和绿色文本双路上行，经浅黄色时长模块汇合。右侧放大解码过程，三组带斜纹的方格矩阵共用顶端图例，使各通道的掩码位置可以逐格比较。",
+          "draw": "左栏自下向上绘制语音与音素两路编码，在长度调节处合流并接至波形。右栏并排放提示矩阵和三种采样矩阵，用斜线标记掩码，把各支连接到同一解码横条。",
+          "revise": "加深交叉注意力的浅蓝箭头，令其与下方弯向矩阵的黑线分离。补齐左右分图标识，保留三种采样标记、各行掩码分布及两类声学输出的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "f136ddcca1c4",
+      "title": "D2LLM: Decomposed and Distilled Large Language Models for Semantic Search",
+      "authors": "Zihan Liao, Hang Yu, Jianguo Li, Jun Wang, Wei Zhang",
+      "rank": "Paper",
+      "sha256": "55a042ceaa1f8703ce28e7bd34687dbaa03b0ae359fc35859b5f22105dea761e",
+      "sourcePdfSha256": "7cf5a707c8af9f45b512590f8c18c4dec4954ce6af85499246b7b4de5145ba46",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/f136ddcca1c4.png",
+      "paper": "https://aclanthology.org/2024.acl-long.791/",
+      "conference": "https://aclanthology.org/2024.acl-long.791/",
+      "pdf": "https://aclanthology.org/2024.acl-long.791.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 检索师生模型与三层模仿损失",
+      "content": {
+        "zh-CN": {
+          "heading": "检索师生模型与三层模仿损失",
+          "analysis": "粉蓝紫三色分别跟随查询、段落与提示，左边教师联合处理，右边学生分路汇合，上方三条点划线把不同层次的模仿目标连接起来。",
+          "draw": "让师生模型共享底部输入基线，在教师端并排画两种检索提示，在学生端分开编码查询和段落，用紫色交互区汇总，再跨栏标出三类损失。",
+          "revise": "将顶部损失标签与点划线分离，给右上角双输出增加横向空间，保留对称和非对称路径的下标、池化连接以及三种监督信号的端点。"
+        }
+      }
+    },
+    {
+      "id": "e35772ee7b9a",
+      "title": "SPIN: Sparsifying and Integrating Internal Neurons in Large Language Models for Text Classification",
+      "authors": "Difan Jiao, Yilun Liu, Zhenwei Tang, Daniel Matter, Jürgen Pfeffer, Ashton Anderson",
+      "rank": "Findings",
+      "sha256": "a5852a73bb23628682a5ade70a7f614a594b40a009a31f553dbeb585e407a4b8",
+      "sourcePdfSha256": "ba0b2f33dfd03072d0f3a3170fcced51d00e5275a6a7c26f2c747925b2abf02e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/e35772ee7b9a.png",
+      "paper": "https://aclanthology.org/2024.findings-acl.277/",
+      "conference": "https://aclanthology.org/2024.findings-acl.277/",
+      "pdf": "https://aclanthology.org/2024.findings-acl.277.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 末层池化与跨层神经元筛选",
+      "content": {
+        "zh-CN": {
+          "heading": "末层池化与跨层神经元筛选",
+          "analysis": "左侧浅绿模型层和蓝边隐藏状态交替堆放，顶端短路直达末层池化。下方灰底大框用深浅不同的节点展示筛选和整合，两条路径终点相同，便于对照特征来源。",
+          "draw": "把输入和网络层自下而上置于画布左边，从末层单独引出基线。用另一根竖线收集内部表示，在宽面板中依次画池化、线性探测、显著节点选择与整合，右端接分类头。",
+          "revise": "提高浅灰节点与底板的反差，以粗实线强调保留的连接。分开左侧相邻取样点，保持基线只用末层、另一支从多层取值的差异及两路共享的分类终点。"
+        }
+      }
+    },
+    {
+      "id": "b366b21bd976",
+      "title": "Conversational Question Answering with Language Models Generated Reformulations over Knowledge Graph",
+      "authors": "Lihui Liu, Blaine Hill, Boxin Du, Fei Wang, Hanghang Tong",
+      "rank": "Findings",
+      "sha256": "1dbe8a25e1daee8137aa9f1d1a67b7014d881e0ae1a41da056e26252510d9fdd",
+      "sourcePdfSha256": "ef518be20baf426a5df201a1d8e05b40fc7ae8bf42711d3865fe7a58496ad57e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/b366b21bd976.png",
+      "paper": "https://aclanthology.org/2024.findings-acl.48/",
+      "conference": "https://aclanthology.org/2024.findings-acl.48/",
+      "pdf": "https://aclanthology.org/2024.findings-acl.48.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 问题改写合并与图谱问答决策",
+      "content": {
+        "zh-CN": {
+          "heading": "问题改写合并与图谱问答决策",
+          "analysis": "浅蓝左区将原问题和改写句编码成成排金色圆点，纵向递归单元串起多轮表示。浅绿右区展开实体选择、候选动作与策略网络，中央水平箭头说明两区如何衔接。",
+          "draw": "用左右两种浅色底划分学生模型和问答模块。左下放原问及两条改写，经编码合并后接最上层递归单元。右侧将当前状态上接实体选择器、下接策略网络，候选动作单独成列。",
+          "revise": "为顶端两区标题增加留白，加宽右侧状态向量和候选动作列表间的走线区。保持历史轮次从下向上的顺序、改写表示的汇合位置及策略网络各输入和概率输出。"
+        }
+      }
+    },
+    {
+      "id": "c7d99e92265e",
+      "title": "Knowledge Context Modeling with Pre-trained Language Models for Contrastive Knowledge Graph Completion",
+      "authors": "Guangqian Yang, Yi Liu, Lei Zhang, Licheng Zhang, Hongtao Xie, Zhendong Mao",
+      "rank": "Findings",
+      "sha256": "0e9365b175f97e764a94affc8192c7771a577df0dd6e38f263cd3a986a9016ee",
+      "sourcePdfSha256": "bf80ad50ae8acdd940ea98d9e038977fdda14685f44f45f06588ba65a5b3ddf5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/c7d99e92265e.png",
+      "paper": "https://aclanthology.org/2024.findings-acl.509/",
+      "conference": "https://aclanthology.org/2024.findings-acl.509/",
+      "pdf": "https://aclanthology.org/2024.findings-acl.509.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 邻域采样与双路编码补全关系",
+      "content": {
+        "zh-CN": {
+          "heading": "邻域采样与双路编码补全关系",
+          "analysis": "底部三个蓝色节点图保持相同布局，中图橙边指出采样邻域，上方两块绿色编码器汇合到黄色评分框，右图用虚线显示待补关系。",
+          "draw": "横向复制同一组节点位置，从原图、邻域高亮过渡到补边图，将中间的两组邻域描述向上送入并排编码器，在顶端合并为三元组得分。",
+          "revise": "缩窄横跨中间关系标签的灰箭头，放大蓝色条内的上下文文字，保留头实体与关系同路编码、尾实体单独编码及预测边的方向。"
+        }
+      }
+    },
+    {
+      "id": "1fd90bad680f",
+      "title": "Discourse Structure-Aware Prefix for Generation-Based End-to-End Argumentation Mining",
+      "authors": "Yang Sun, Guanrong Chen, Caihua Yang, Jianzhu Bao, Bin Liang, Xi Zeng, Min Yang, Ruifeng Xu",
+      "rank": "Findings",
+      "sha256": "1ead391ca1c244f88dbd98eec5b3074b479aea87ab24b1423e0c954cc69ee745",
+      "sourcePdfSha256": "08cff5115fb46e85477e2f71aab4c3f5384faa42e5e20b09fa0113527096c5bc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/1fd90bad680f.png",
+      "paper": "https://aclanthology.org/2024.findings-acl.689/",
+      "conference": "https://aclanthology.org/2024.findings-acl.689/",
+      "pdf": "https://aclanthology.org/2024.findings-acl.689.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 语篇图到编码前缀的局部展开",
+      "content": {
+        "zh-CN": {
+          "heading": "语篇图到编码前缀的局部展开",
+          "analysis": "上方用浅蓝和浅黄横条显示编码与解码，下方放大粉色前缀生成区。蓝灰语篇图和灰色论证图通过原文里的同色词段对齐，便于核对两类关系。",
+          "draw": "把生成模型横排在上层，用两根引线将前缀模块展开至下层。以原文为中轴上下放两种关系图，把对应片段着成同色，左边竖排结构编码和注意力运算。",
+          "revise": "提高粉色前缀标题的对比度，把下方关系标签移离箭头。保留两种图各自的节点编号、原文配色映射以及顶层三个任务与损失的连线。"
+        }
+      }
+    },
+    {
+      "id": "6de6a4a8c4dd",
+      "title": "emotion2vec: Self-Supervised Pre-Training for Speech Emotion Representation",
+      "authors": "Ziyang Ma, Zhisheng Zheng, Jiaxin Ye, Jinchao Li, Zhifu Gao, ShiLiang Zhang, Xie Chen",
+      "rank": "Findings",
+      "sha256": "43c4b77b3ad96c51ec7720c753290869c4b356fe1148568fda6236a606906a0d",
+      "sourcePdfSha256": "5e6f3ad6a10b71b08150ee1ba2a6f6473e23b223263f59afa84794c43aadecac",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/6de6a4a8c4dd.png",
+      "paper": "https://aclanthology.org/2024.findings-acl.931/",
+      "conference": "https://aclanthology.org/2024.findings-acl.931/",
+      "pdf": "https://aclanthology.org/2024.findings-acl.931.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 语音蒸馏与下游冻结的并列网络",
+      "content": {
+        "zh-CN": {
+          "heading": "语音蒸馏与下游冻结的并列网络",
+          "analysis": "浅绿圆角框内的师生网络自下而上对齐，蓝色虚线横向传递参数，灰绿黑小方块区分表征状态。竖线隔出的右栏沿用学生结构，便于辨认下游冻结范围。",
+          "draw": "让底部波形分流至对称的教师与学生网络，在顶端分别汇入语句级和帧级损失。用横虚线区分两处参数更新，右侧另画冻结的学生网络和可训练的输出层。",
+          "revise": "错开顶端两组蓝色括线的交叉位置，增大教师端停止梯度符号。保留两类损失选取的原始位置、掩码序列、复制与移动平均方向及右栏冻结标记。"
+        }
+      }
+    }
+  ]
+}

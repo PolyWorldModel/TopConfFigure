@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 27,
+  "pages": 56,
+  "next": "data/agent/pipeline/28.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "c806b19280f4",
+      "title": "Temporal-Aware Evaluation and Learning for Temporal Graph Neural Networks",
+      "authors": "Junwei Su, Shan Wu",
+      "rank": "Paper",
+      "sha256": "8a9f9a695f9c00055e92527b92ab293ae8370a2c1c6486217ba6dde0bbc14eee",
+      "sourcePdfSha256": "b2d5cc7e77a218a9969a1ed2078e447e53e2cae0627875e0148ce02e8f25c371",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.07273v2",
+      "venue": "AAAI",
+      "year": 2025,
+      "image": "gallery/2025/AAAI/c806b19280f4.png",
+      "paper": "https://arxiv.org/abs/2412.07273v2",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/34273",
+      "pdf": "https://arxiv.org/pdf/2412.07273v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 时序图事件带与批内嵌入更新",
+      "content": {
+        "zh-CN": {
+          "heading": "时序图事件带与批内嵌入更新",
+          "analysis": "左边蓝灰事件带上用棕绿箭头串起离线数据与嵌入更新。右边采用浅橙、黄、蓝跟踪同一节点在消息表和表示表中的位置，编号区分先后步骤。",
+          "draw": "将带时间戳的图和按时间排列的事件条上下对应，标明训练、测试及回到服务的时刻。右侧从正负采样合成批次，用重复底色串联消息、节点表示、边概率和更新反馈。",
+          "revise": "给左侧时间端点与训练测试文字留出不同基线，绕开右侧节点表示标题布置回弧。保持同一节点在两个时刻的独立条目及解码、损失和更新次序。"
+        }
+      }
+    },
+    {
+      "id": "be4d044e6b88",
+      "title": "MAPF-GPT: Imitation Learning for Multi-Agent Pathfinding at Scale",
+      "authors": "Anton Andreychuk, Konstantin Yakovlev, Aleksandr Panov, Alexey Skrynnik",
+      "rank": "Paper",
+      "sha256": "640f36672c6cb1fd847a7d36759981f0e8e2d50be7dd76febf47b00ab8216684",
+      "sourcePdfSha256": "a7146300701c7993f93666bbd7403ee248b96b47dd855bf9625cead8b890c082",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.00134v5",
+      "venue": "AAAI",
+      "year": 2025,
+      "image": "gallery/2025/AAAI/be4d044e6b88.png",
+      "paper": "https://arxiv.org/abs/2409.00134v5",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/34477",
+      "pdf": "https://arxiv.org/pdf/2409.00134v5#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 多智能体寻路数据的四阶段折返流程",
+      "content": {
+        "zh-CN": {
+          "heading": "多智能体寻路数据的四阶段折返流程",
+          "analysis": "底行从右向左用棕灰和紫色圆柱交代地图、实例与轨迹规模，顶行折返，通过红绿箭头将网格位置映射到观测词元，青色训练模块突出最终去向。",
+          "draw": "将四个编号虚线框从右下开始顺时针排布，底部连接地图生成与专家求解。向上折回局部网格，分别引出位置代价和动作历史，经过筛选后连接样本库与训练模型。",
+          "revise": "拉宽网格到样本库之间的筛选说明，调整左侧折返箭头与边框的距离。保留地图和轨迹规模、求解时限、词元次序及输入观测与监督动作的不同路径。"
+        }
+      }
+    },
+    {
+      "id": "8164c75c5dc0",
+      "title": "Breeding Machine Translations: Evolutionary approach to survive and thrive in the world of automated evaluation",
+      "authors": "Josef Jon, Ondřej Bojar",
+      "rank": "Paper",
+      "sha256": "4b032a4bfa425b3e12d7ca5c6a00636b336673419ce3c46b8ca3ea6e91d651b0",
+      "sourcePdfSha256": "1a764da3932612be11797b22180676f9b5a73ddac1a15aeed10edf9d34577ed1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/8164c75c5dc0.png",
+      "paper": "https://aclanthology.org/2023.acl-long.122/",
+      "conference": "https://aclanthology.org/2023.acl-long.122/",
+      "pdf": "https://aclanthology.org/2023.acl-long.122.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 词格交叉与变异的遗传迭代",
+      "content": {
+        "zh-CN": {
+          "heading": "词格交叉与变异的遗传迭代",
+          "analysis": "浅黄色横带放置候选译文、适应度和选择，浅蓝底展开交叉与变异。绿竖线切开亲本词格，左侧深蓝回箭把新一代送回起点，便于追踪一轮更新。",
+          "draw": "先用等宽小格对齐四条候选序列，在同一行向右连接评分与亲本选择。下方分两列画出不同切点的重组，给待变异格着色，并用外侧曲线闭合循环。",
+          "revise": "把倾斜的交叉标签改为水平排字，压缩蓝区顶部留白，给底部回箭留出边距。逐格保留空位、变异前后的词语、两处切点以及亲本编号和分数。"
+        }
+      }
+    },
+    {
+      "id": "4255b16e2380",
+      "title": "Are Experts Needed? On Human Evaluation of Counselling Reflection Generation",
+      "authors": "Zixiu Wu, Simone Balloccu, Ehud Reiter, Rim Helaoui, Diego Reforgiato Recupero, Daniele Riboni",
+      "rank": "Paper",
+      "sha256": "5e24e3b235fe257460b1a0e5d5dafd8f6d42bfd5962ff4a4d0963f32726cec90",
+      "sourcePdfSha256": "ce591b3697af2bc2359aefcc4e6cb1d0b03a6d75ce8df79629ea818e92dbbd08",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/4255b16e2380.png",
+      "paper": "https://aclanthology.org/2023.acl-long.382/",
+      "conference": "https://aclanthology.org/2023.acl-long.382/",
+      "pdf": "https://aclanthology.org/2023.acl-long.382.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "square",
+      "featured": false,
+      "keywords": "算法流程 两轮咨询回应的人工评估设计",
+      "content": {
+        "zh-CN": {
+          "heading": "两轮咨询回应的人工评估设计",
+          "analysis": "紫色对话与橙色人工回应从同一数据集拆出，绿、青两组生成卡片则分别进入左右评估栏。并排的同构表格配合两侧人形图标，突出两种评审身份与共同判据。",
+          "draw": "将样本拆分和两种模型生成过程放在上半幅，以下方并列卡组表现同一批人工回应分别混入两轮。表格两边画普通评审与专家，中央标出轮次之间的时间间隔。",
+          "revise": "把间隔箭头和至少三天的标注从虚线交点移开，适当加宽错误标签列。两轮中相同的橙色人工样本、各自的模型样本和两类评审入口都要保留。"
+        }
+      }
+    },
+    {
+      "id": "588e8e8081c0",
+      "title": "Target-Side Augmentation for Document-Level Machine Translation",
+      "authors": "Guangsheng Bao, Zhiyang Teng, Yue Zhang",
+      "rank": "Paper",
+      "sha256": "3ac477010c7b056efbbbd3e458d177adb54040eb1ac09f788d1f9b4ba8f908b9",
+      "sourcePdfSha256": "226eb938e923d26bb5d6b2c960570e16646da990b6832fe7d73b79625803ee12",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/588e8e8081c0.png",
+      "paper": "https://aclanthology.org/2023.acl-long.599/",
+      "conference": "https://aclanthology.org/2023.acl-long.599/",
+      "pdf": "https://aclanthology.org/2023.acl-long.599.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 目标语采样衔接三步翻译训练",
+      "content": {
+        "zh-CN": {
+          "heading": "目标语采样衔接三步翻译训练",
+          "analysis": "三条横向流程共用左侧橙色原句和居中浅绿模型框，右边绿色文本由单条参考扩展为多个样本。蓝色虚线向下传递采样结果，清楚区别生成和使用译文的阶段。",
+          "draw": "将训练增强模型、目标端采样、训练翻译模型分三行排列，每行左侧复用相同源句。把参考译文与采样译文放在右栏，用有向线标明各步的输入和输出。",
+          "revise": "拓宽右侧译文区并为各样本编号设置悬挂缩进，让跨行虚线远离正文。保留首行目标语变量的两处输入，以及采样译文流向翻译训练的方向与符号。"
+        }
+      }
+    },
+    {
+      "id": "b652fabf75d6",
+      "title": "Hard Sample Aware Prompt-Tuning",
+      "authors": "Yuanjian Xu, Qi An, Jiahuan Zhang, Peng Li, Zaiqing Nie",
+      "rank": "Paper",
+      "sha256": "7a7653daa7f3b357f1c4f35ce62a0c86d1e7646b2b1f663068b56e9dc9e322dc",
+      "sourcePdfSha256": "12e2c36d2877c40d7be21b1958b9fe899ac8b92372a6e4b451d8d2a1b98d2bd6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/b652fabf75d6.png",
+      "paper": "https://aclanthology.org/2023.acl-long.690/",
+      "conference": "https://aclanthology.org/2023.acl-long.690/",
+      "pdf": "https://aclanthology.org/2023.acl-long.690.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 样本难度分层与对比训练",
+      "content": {
+        "zh-CN": {
+          "heading": "样本难度分层与对比训练",
+          "analysis": "上半部用浅蓝箭头串联原句、标签、预测和分层结果，绿黄红三色标明难度，下半部沿用绿黄两条路径展示不同训练输入。",
+          "draw": "在上排将每条样本横向对齐到标签和预测，再按难度归组，下排单独展开困难样本的正负对照，用虚线接入共享编码器。",
+          "revise": "加深黄色困难组标题，拉开上下两条虚线与文本框的距离，保持标签纠正信息、三个分层结果及下半图两类输入的原有连接。"
+        }
+      }
+    },
+    {
+      "id": "0fefb0ece92c",
+      "title": "On the Compositional Generalization in Versatile Open-domain Dialogue",
+      "authors": "Tingchen Fu, Xueliang Zhao, Lemao Liu, Rui Yan",
+      "rank": "Paper",
+      "sha256": "2dd4247e1aa7c0fba372ed271cd4edc5eaeefc853ecf7ab70c3ff6fc97d29616",
+      "sourcePdfSha256": "09e9433ab78167d536a5a33ef81a3d2b2a37c5f49363f26cc4904c0e0648091e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/0fefb0ece92c.png",
+      "paper": "https://aclanthology.org/2023.acl-long.760/",
+      "conference": "https://aclanthology.org/2023.acl-long.760/",
+      "pdf": "https://aclanthology.org/2023.acl-long.760.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 对话程序的生成与树状执行",
+      "content": {
+        "zh-CN": {
+          "heading": "对话程序的生成与树状执行",
+          "analysis": "左右浅灰面板各自从底向上阅读，左边把语境编码为连续操作码，右边用蓝色表头把片段逐层合成回复。跨栏虚线把紧凑代码和展开后的执行树联系起来。",
+          "draw": "将对话放在左栏底部，经编码网络和递归单元向上生成分格代码条。右栏从带索引的片段起步，逐层合并复制、推断及修饰结果，在树顶放完整答复。",
+          "revise": "加深执行树层间的浅灰上箭头，给相邻蓝色操作表头增加横向间隔。逐项核准操作码次序、片段起止索引和各分支对应文本，保持最终合成回复完整。"
+        }
+      }
+    },
+    {
+      "id": "1a4fe23dbbb0",
+      "title": "Visually-augmented pretrained language models for NLP tasks without images",
+      "authors": "Hangyu Guo, Kun Zhou, Wayne Xin Zhao, Qinyu Zhang, Ji-Rong Wen",
+      "rank": "Paper",
+      "sha256": "a16b79cc3ee0c6d708c0076476d3aea503ad415cc8d1d8212520276d50f9c585",
+      "sourcePdfSha256": "dcbc72abb25285f314a7d65c77c4b6c8cdfe3674b449489a1f495c1146a0fa61",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/1a4fe23dbbb0.png",
+      "paper": "https://aclanthology.org/2023.acl-long.833/",
+      "conference": "https://aclanthology.org/2023.acl-long.833/",
+      "pdf": "https://aclanthology.org/2023.acl-long.833.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 三栏展开视觉知识增强的词表示",
+      "content": {
+        "zh-CN": {
+          "heading": "三栏展开视觉知识增强的词表示",
+          "analysis": "图顶空心箭头串联蓝绿橙三段流程，各段下方分别放大选词、跨注意力和嵌入插入。黄色、绿色与蓝色行贯穿表示矩阵，说明增强信息对应哪些词。",
+          "draw": "把例句沿顶栏依次送入选词器、固定文本编码器、重构层与分类模型。下方蓝区纵向排列三种选词途径，绿区展开交叉注意力，橙区按词位画出插入增强表示后的矩阵。",
+          "revise": "放大左栏句法弧线与右栏词行的注释，增加中栏残差回线的转角间距。保留三种选词方式、梯度截断标记及彩色增强行紧随对应原词的排列次序。"
+        }
+      }
+    }
+  ]
+}

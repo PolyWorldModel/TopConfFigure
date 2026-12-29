@@ -12,7 +12,7 @@
 
 <table><tr><td width="61%" align="center"><a href="../../docs/exploration.svg"><img width="100%" src="../../docs/exploration.svg" alt="多机器人协同探索"></a><br><strong>多机器人协同探索</strong> · <a href="../../docs/exploration.svg">SVG</a> · <a href="https://arxiv.org/abs/2407.14931">构图参考</a></td><td width="39%" align="center"><a href="../../docs/accuracy.svg"><img width="100%" src="../../docs/accuracy.svg" alt="计算预算与准确率 (示例数据)"></a><br><strong>计算预算与准确率 (示例数据)</strong> · <a href="../../docs/accuracy.svg">SVG</a> · <a href="https://arxiv.org/abs/2502.20087">构图参考</a></td></tr></table>
 
-<p align="center"><strong>1,851 张顶会范图 · 3,702 条专属提示词 · 6 个会议 · 2024–2026</strong></p>
+<p align="center"><strong>3,267 张顶会范图 · 6,534 条专属提示词 · 7 个会议 · 2023–2027</strong></p>
 
 精选顶会论文中的优秀图表，逐图拆解构图、配色、视觉层次和表达技巧，让你的 AI 助手学会如何绘制和改进论文插图。
 
@@ -50,17 +50,18 @@ Jialin Wu, Xia Hu, Yaqing Wang, Bo Pang, Radu Soricut · [Omni-SMoLA: Boosting G
 
 ## 收录规模与会议分布
 
-| 会议 | 2024 | 2025 | 2026 | 合计 |
-| --- | ---: | ---: | ---: | ---: |
-| ICLR | [145](../../browse/ICLR-2024/01.md) | [219](../../browse/ICLR-2025/01.md) | [156](../../browse/ICLR-2026/01.md) | 520 |
-| ICML | [157](../../browse/ICML-2024/01.md) | [169](../../browse/ICML-2025/01.md) | [281](../../browse/ICML-2026/01.md) | 607 |
-| NeurIPS | [145](../../browse/NeurIPS-2024/01.md) | [218](../../browse/NeurIPS-2025/01.md) | [172](../../browse/NeurIPS-2026/01.md) | 535 |
-| CVPR | [51](../../browse/CVPR-2024/01.md) | [60](../../browse/CVPR-2025/01.md) | [66](../../browse/CVPR-2026/01.md) | 177 |
-| ACL | [7](../../gallery/layers.md) | — | — | 7 |
-| EMNLP | [5](../../gallery/pruning.md) | — | — | 5 |
-| 合计 | 510 | 666 | 675 | **1851** |
+| 会议 | 2023 | 2024 | 2025 | 2026 | 2027 | 合计 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| ICLR | [15](../../browse/ICLR-2023/01.md) | [151](../../browse/ICLR-2024/01.md) | [334](../../browse/ICLR-2025/01.md) | [211](../../browse/ICLR-2026/01.md) | [406](../../browse/ICLR-2027/01.md) | 1117 |
+| ICML | [35](../../browse/ICML-2023/01.md) | [207](../../browse/ICML-2024/01.md) | [267](../../browse/ICML-2025/01.md) | [353](../../browse/ICML-2026/01.md) | — | 862 |
+| NeurIPS | [36](../../browse/NeurIPS-2023/01.md) | [186](../../browse/NeurIPS-2024/01.md) | [259](../../browse/NeurIPS-2025/01.md) | [373](../../browse/NeurIPS-2026/01.md) | — | 854 |
+| CVPR | [6](../../browse/CVPR-2023/01.md) | [56](../../browse/CVPR-2024/01.md) | [64](../../browse/CVPR-2025/01.md) | [68](../../browse/CVPR-2026/01.md) | — | 194 |
+| ACL | [61](../../browse/ACL-2023/01.md) | [50](../../browse/ACL-2024/01.md) | [81](../../browse/ACL-2025/01.md) | [15](../../browse/ACL-2026/01.md) | — | 207 |
+| EMNLP | — | [5](../../gallery/pruning.md) | — | — | — | 5 |
+| AAAI | [5](../../browse/AAAI-2023/01.md) | [7](../../browse/AAAI-2024/01.md) | [15](../../browse/AAAI-2025/01.md) | [1](../../browse/AAAI-2026/01.md) | — | 28 |
+| 合计 | 158 | 662 | 1020 | 1021 | 406 | **3267** |
 
-数量按图表统计。四个主要会议收录 Figure 1，ACL 和 EMNLP 为其他图表专题。点击数量进入对应分册。展示类别不代表获奖。
+数量按图表统计，点击数量进入对应分册。展示类别不代表获奖。 年份指会议届次。部分已录用论文使用投稿版或预印本的图，图号和页码以标注的来源版本为准。 ACL 合计中有 94 张图表来自 Findings，单独标注，不计作主会论文。
 
 ## 按读者的问题选择设计模式
 
@@ -80,7 +81,7 @@ Jialin Wu, Xia Hu, Yaqing Wang, Bo Pang, Radu Soricut · [Omni-SMoLA: Boosting G
 
 新图使用用户提供的方法描述和数据。改图附可编辑源、图注和引用段落，标明不能更改的标签、数值和关系。把提示词交给你选择的绘图工具，再按论文实际栏宽验收。画廊本身不运行生成模型。
 
-README、操作界面和 12 个精选案例支持中英日韩四语。其余 1839 个条目显示中文原文。Markdown 分册使用中文。
+README、操作界面和 12 个精选案例支持中英日韩四语。其余 3255 个条目显示中文原文。Markdown 分册使用中文。
 
 <details><summary>Agent 接入与命令</summary>
 
@@ -94,7 +95,7 @@ README、操作界面和 12 个精选案例支持中英日韩四语。其余 183
 
 ```sh
 python -B scripts/agent.py describe
-python -B scripts/agent.py search "shared scale heatmap" --lang zh-CN
+python -B scripts/agent.py search "one scale for four heatmaps" --lang zh-CN
 python -B scripts/agent.py get cf78bce36ddf --mode draw --lang zh-CN
 ```
 

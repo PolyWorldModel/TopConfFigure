@@ -1,0 +1,171 @@
+{
+  "purpose": "geometry",
+  "page": 30,
+  "pages": 30,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8b565e37af9a",
+      "title": "A Geometric View for Understanding Concept Learning and Neuron Interpretation in Sparse Autoencoders",
+      "authors": "Chenhao Zhang, Chris Lin, Xiaojian Chen, Hanqi Feng, Su-In Lee",
+      "rank": "Paper",
+      "sha256": "808cbbc26029c1e0df9e6e2f39accd0f960869a6e3dae8326b08149d46bf19d5",
+      "sourcePdfSha256": "572bd71df3b089d95f4942091324c461a45e39e7c5f3c01b1d5cbcda02eec9fe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.07007v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/8b565e37af9a.png",
+      "paper": "https://arxiv.org/abs/2606.07007v2",
+      "conference": "https://openreview.net/forum?id=q16xUYFs76",
+      "pdf": "https://arxiv.org/pdf/2606.07007v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 从激活区域到集合对齐与概念格",
+      "content": {
+        "zh-CN": {
+          "heading": "从激活区域到集合对齐与概念格",
+          "analysis": "黄绿蓝箭头标题横跨三栏，左边以半空间图解释激活区域，中间用橙色概念和红色边界区分遗漏与混入，右边用同色行列把关系表连接到格节点。",
+          "draw": "先用相交集合和四幅红线切分图展示输入区域，再以双向箭头连接概念与神经元。中栏纵向比较检测、分离和近似，右栏将一个概念行和一个神经元列高亮并延伸到下方概念格。",
+          "revise": "放大左下几何小图的边界编号，并为右侧关系表和概念格补足外边距。保留交叉标记的包含含义、两种映射方向、匿名节点与概念示例的闭包关系。"
+        }
+      }
+    },
+    {
+      "id": "7331f42ef3ca",
+      "title": "Manifold-Stable Flow Matching",
+      "authors": "Amirhossein Nazerian, Ali Pezeshki, Jianguo Zhao",
+      "rank": "Paper",
+      "sha256": "7409a96163587b1982368413102bf3604536fcb16f382093c73ec97a9e9a23ed",
+      "sourcePdfSha256": "0565b812ad5c0193160b9df3750e110d163c3023b3adebec368c9c51bd61088b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.35454v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/7331f42ef3ca.png",
+      "paper": "https://arxiv.org/abs/2609.35454v1",
+      "conference": "https://openreview.net/forum?id=QCbrLkzuUX",
+      "pdf": "https://arxiv.org/pdf/2609.35454v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 直线路径与流形收缩轨迹的分量对照",
+      "content": {
+        "zh-CN": {
+          "heading": "直线路径与流形收缩轨迹的分量对照",
+          "analysis": "上排复制同一浅青网格曲面与蓝绿先验点云，左侧红色离面终点和右侧绿色弯曲路径构成直接对照。下排沿一条轨迹配对画出金色切向和深蓝法向箭头，说明曲线由哪些分量构成。",
+          "draw": "在两个等宽坐标场中复用相同点云与曲面，左边从点云引出直线并用红色突出面外终点，右边用绿色曲线连接面上橙点。在通栏细节中截取一条绿色轨迹，从各采样位置引出切向与收缩法向分量。",
+          "revise": "将两栏的先验文字挪到竖轴旁，避开黑色箭杆，为下排曲面局部补上清楚的截取边界。保持初末时刻、面外点和虚线方向，以及切向可学习、法向预设收缩的区分。"
+        }
+      }
+    },
+    {
+      "id": "b30f92029c73",
+      "title": "Beyond Hierarchical Alignment: Distilling Teacher Diversity for Brain Visual Decoding",
+      "authors": "Dongyang Li, Peng Jiang, Jiayu Zuo, Chen Wei, Mei Wang, Liyuan Wang, Xiaoxuan Jia, Quanying Liu",
+      "rank": "Paper",
+      "sha256": "a1d7a2def48835c4d14948d5451b83005d4d36bc67084a661421f8e2fd3ca435",
+      "sourcePdfSha256": "cc6bf52e62178666ad3b9a92ec7cae4f7b36c4697abb4bb5c480571207a376c9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=YXMCrebFiU",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/b30f92029c73.png",
+      "paper": "https://openreview.net/forum?id=YXMCrebFiU",
+      "conference": "https://openreview.net/forum?id=YXMCrebFiU",
+      "pdf": "https://openreview.net/pdf?id=YXMCrebFiU#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "图与几何 多教师嵌入空间的簇间彩带映射",
+      "content": {
+        "zh-CN": {
+          "heading": "多教师嵌入空间的簇间彩带映射",
+          "analysis": "左上彩色流形并置多个独立空间与融合空间，左下用重叠轮廓连接多个读出。右侧两组黑色散点簇由浅色带相连，显示跨空间的对应可以分叉。",
+          "draw": "左侧上排陈列不同教师的几何轮廓和融合结果，下排把共享表征分支到各教师。右侧用错位虚框表现多个图像空间，以同色带连接脑空间与图像空间的对应簇。",
+          "revise": "减弱交错色带的填充并加深轮廓，避免遮住黑色点簇。保持原有逐簇连线、不同教师的空间标签、共享表征的分支及加权目标公式。"
+        }
+      }
+    },
+    {
+      "id": "b086c36d950a",
+      "title": "TOPS: Reshaping Flow Source and Transport for Multi-Task Robot Manipulation",
+      "authors": "Tuo An, Chuhao Zhou, Jiahua Dong, Jingliang Li, Jiaqi Bai, Jindou Jia, Jianfei Yang",
+      "rank": "Paper",
+      "sha256": "c3fe2c4dd419a9250bdeb920f983b71b27a20b9f0964eaaf4f5551a4148ff52c",
+      "sourcePdfSha256": "7766171dc016c5fe70c2bb611978c262f50df62df37e1dcc85f4b23badc478fa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=JCmY9onR3T",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/b086c36d950a.png",
+      "paper": "https://openreview.net/forum?id=JCmY9onR3T",
+      "conference": "https://openreview.net/forum?id=JCmY9onR3T",
+      "pdf": "https://openreview.net/pdf?id=JCmY9onR3T#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 任务噪声源重塑与谱方向传输路径",
+      "content": {
+        "zh-CN": {
+          "heading": "任务噪声源重塑与谱方向传输路径",
+          "analysis": "上层用倾斜平面和蓝紫绿色密度椭圆描绘多任务分布，经逆向流与拟合后用星号定位所选任务。下层青底并排展示彩色先慢后快路径与灰色线性路径，前后投影框标出坐标变换。",
+          "draw": "沿上排依次画出高斯源、分任务目标、逆向噪声与拟合后分量，用选择器连接带星号的任务起点。虚线转至下排，在相同时间刻度下绘制扩张方向与其余方向的传输轨迹，最后投影回目标。",
+          "revise": "扩大右上任务选择器和星形起点间的距离，增强下方时间截面线和谱方向条件的可读性。保留上排逆向流箭头、两支路径的阈值区分、投影公式和同一任务起终点的颜色对应。"
+        }
+      }
+    },
+    {
+      "id": "fef3aa5c988a",
+      "title": "Watermark Basins: Black-Box Detection of Distilled LLMs",
+      "authors": "Hongyan Chang, Hady Elsahar, Tom Sander, Pierre Fernandez, Saeed Mahloujifar, Sylvestre-Alvise Rebuffi, Tomáš Souček, Tuan Tran, Valeriu Lacatusu, Surya Parimi, Rashel Moritz, Vanessa Stark, Alexandre Mourachko",
+      "rank": "Paper",
+      "sha256": "ea855a028f889d99707b00c3062bfec8e0bfab93cca68bfe2458ab2280ff5fb5",
+      "sourcePdfSha256": "4b5bdb7edfa78d973cd3c63eeccf609cc03851e50f5b0e6c8dd6597ccf657c6e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.37266v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/fef3aa5c988a.png",
+      "paper": "https://arxiv.org/abs/2610.37266v1",
+      "conference": "https://openreview.net/forum?id=zJjpNWymXH",
+      "pdf": "https://arxiv.org/pdf/2610.37266v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "图与几何 梯度投影前后的夹角与排名检验",
+      "content": {
+        "zh-CN": {
+          "heading": "梯度投影前后的夹角与排名检验",
+          "analysis": "蓝、青、紫三个浅色框依次展示文本来源、向量几何和柱形排序。粉色代表待测输出，黄色标记声明键，灰色参照向量在投影前后保持一致，便于追踪夹角来源。",
+          "draw": "将两组文本记录接到共同的探测模型，随后并排绘制原始向量与残差向量，各图内所有线从同一点出发。用小弧线标出目标夹角，右栏按原图颜色列出得分及判定。",
+          "revise": "拉开左栏叠页上方两类键的标签，给中栏残差夹角加深弧线。保留向量与柱子的颜色映射、余弦评分定义和首位判定条件，不将证据不足改写为排除蒸馏。"
+        }
+      }
+    }
+  ]
+}

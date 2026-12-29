@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 14,
+  "pages": 27,
+  "next": "data/agent/agents/15.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "002a74bec672",
+      "title": "Social learning spontaneously emerges by searching optimal heuristics with deep reinforcement learning",
+      "authors": "Seungwoong Ha, Hawoong Jeong",
+      "rank": "Paper",
+      "sha256": "fe760b32efa862143a0e5659a246ae6aa55ee2cfa367d957b66572a4253c66f0",
+      "sourcePdfSha256": "b61b3f0fe5e0190921dfd393892e0adcaede54a718196dc1a74965fd7ecb2898",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/002a74bec672.png",
+      "paper": "https://proceedings.mlr.press/v202/ha23a.html",
+      "conference": "https://proceedings.mlr.press/v202/ha23a.html",
+      "pdf": "https://proceedings.mlr.press/v202/ha23a/ha23a.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 收益地形与两类社会学习策略",
+      "content": {
+        "zh-CN": {
+          "heading": "收益地形与两类社会学习策略",
+          "analysis": "左图通过红蓝虚线将网络中的学习者和邻居映射到绿色收益地形。右图把相同的观察表分流到传统策略与强化学习流程，粗红回路明确展示动作如何带来奖励。",
+          "draw": "在左侧画上下两层的收益曲面和社交网络，以同色节点及虚线标出跨层对应。右侧先列二进制向量、收益与特征，再分出四格传统策略和包含状态、策略网络、采样及反馈的横向回路。",
+          "revise": "为右上四种策略增加内边距，放大二进制向量和采样示例中的小数字。保留红色学习者与蓝色邻居的身份、表中各收益值、网络的置换不变性标注和奖励返回方向。"
+        }
+      }
+    },
+    {
+      "id": "3396dc42d733",
+      "title": "World Model Implanting for Test-time Adaptation of Embodied Agents",
+      "authors": "Minjong Yoo, Jinwoo Jang, Sihyung Yoon, Honguk Woo",
+      "rank": "Paper",
+      "sha256": "1d938e381c9dc39725ab9e26abd167761490c454ef72aec0edbb3e02213c11df",
+      "sourcePdfSha256": "b0f655f02389b956a2858230ae68b9bbc918398b9dcccb8147e44bf28783e520",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/3396dc42d733.png",
+      "paper": "https://proceedings.mlr.press/v267/yoo25a.html",
+      "conference": "https://proceedings.mlr.press/v267/yoo25a.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 四种智能体适配方式的交互回路",
+      "content": {
+        "zh-CN": {
+          "heading": "四种智能体适配方式的交互回路",
+          "analysis": "四格灰底重复蓝色地球和黑线机器人，双向箭头统一标明状态与动作。右下角以彩色存储卡和红绿箭头突出世界模型的移入与移出。",
+          "draw": "用四宫格固定环境和智能体的相对方位，逐格添加领域模型、检索样例或可装卸模块。在最后一格以横条连接注意力与插槽，给模块匹配独立颜色。",
+          "revise": "扩大右下角插槽与文字之间的空隙，使移除箭头和黄色卡片不挤占底框，保留状态与动作各自方向、领域模型连线和植入移除的颜色对应。"
+        }
+      }
+    },
+    {
+      "id": "6b9cd5f64532",
+      "title": "Latent Collaboration in Multi-Agent Systems",
+      "authors": "Jiaru Zou, Ruizhong Qiu, Gaotang Li, Xiyuan Yang, Katherine Tieu, Pan Lu, Ke Shen, Hanghang Tong, Yejin Choi, Jingrui He, James Zou, Mengdi Wang, Ling Yang",
+      "rank": "Paper",
+      "sha256": "5f882d662ff1ecd6465d613e4813ea4a09534a6125676c87ff06a99eb92a273e",
+      "sourcePdfSha256": "4790c9124d76761ede9a11dd97b6ada6f82fa0ae07edcd134c16a07899c2ab64",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/6b9cd5f64532.png",
+      "paper": "https://proceedings.mlr.press/v306/zou26k.html",
+      "conference": "https://proceedings.mlr.press/v306/zou26k.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "PMLR",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 潜在通信链与分层键值记忆展开图",
+      "content": {
+        "zh-CN": {
+          "heading": "潜在通信链与分层键值记忆展开图",
+          "analysis": "灰底横带用机器人和文件夹交替展示多智能体接力，下面的虚线区放大相邻两位智能体。浅蓝嵌入、橙色隐状态和成对圆点分别标出信息形态，红虚线追踪记忆交接。",
+          "draw": "先用三位智能体和两处通信节点画出横向总览。下方左侧自底向上展开序列嵌入和潜在步骤，右上把键值对按层装入工作记忆，再用红虚线指向右下的跨智能体拼接位置。",
+          "revise": "给右下拼接符号两侧增加间距，将表示两位智能体条件的括线与上方记忆框分隔。保持输入及潜在步骤的索引、逐层转移方向和两组键值对的拼接顺序。"
+        }
+      }
+    },
+    {
+      "id": "a403c1ed87d8",
+      "title": "Large Language Models can Implement Policy Iteration",
+      "authors": "Ethan Brooks, Logan Walls, Richard L. Lewis, Satinder Singh",
+      "rank": "Paper",
+      "sha256": "bfa2d9a8f2e600656572b2815b792443d6116b4fbff635bf617a8d34c51a1679",
+      "sourcePdfSha256": "a0d456bcacde31c55ac0bd15d4a7f1b94269cda158ff6ab567e9f82bb7f09a3c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2210.03821v2",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/a403c1ed87d8.png",
+      "paper": "https://arxiv.org/abs/2210.03821v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/60dc7fa827f5f761ad481e2ad40b5573-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2210.03821v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 候选动作的并行推演与贪心选择",
+      "content": {
+        "zh-CN": {
+          "heading": "候选动作的并行推演与贪心选择",
+          "analysis": "浅灰区域以首尾两行代表不同候选动作，黄色模型框交替连接状态圆、动作菱形与奖励五边形。右侧集中比较折扣回报，底部绿色环境和虚线标明实际交互。",
+          "draw": "从共享当前状态展开多条候选路径，以首末两行和省略号压缩重复部分。每行交替画出状态转移与动作选择，在右侧汇总回报并取最大值，沿外框接回环境。",
+          "revise": "增大候选动作括号与时间上标的间距，分开跨步状态弧线和中间省略号。保留每处数据输入、折扣求和公式及选定动作经环境返回当前状态的虚线方向。"
+        }
+      }
+    },
+    {
+      "id": "c0d38bcfce59",
+      "title": "SwiftSage: A Generative Agent with Fast and Slow Thinking for Complex Interactive Tasks",
+      "authors": "Bill Yuchen Lin, Yicheng Fu, Karina Yang, Faeze Brahman, Shiyu Huang, Chandra Bhagavatula, Prithviraj Ammanabrolu, Yejin Choi, Xiang Ren",
+      "rank": "Paper",
+      "sha256": "e5c120ef023d5c81b8cc5af1c0d0f1cab8406bc5d2043a0e657ab6739956f302",
+      "sourcePdfSha256": "193dbdfb2bcf9a155dda81eeab11a951628754bb69d3a91e0ccf89a9c005456f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.17390v2",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/c0d38bcfce59.png",
+      "paper": "https://arxiv.org/abs/2305.17390v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/4b0eea69deea512c9e2c469187643dc2-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2305.17390v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 同一交互任务下的四种决策流程",
+      "content": {
+        "zh-CN": {
+          "heading": "同一交互任务下的四种决策流程",
+          "analysis": "四个窄栏沿纵轴排出示范、历史和行动，橙块表示语言模型，黄条强调行动或新增信息。最右绿色小模型与折返箭头让按需调用的机制一目了然。",
+          "draw": "为同一任务并排绘制四种代理决策方法，将每步输入、历史和动作自上而下排布。把按轮反思放到单步流程上方，在末栏单独展开小模型和大模型间的调用循环。",
+          "revise": "压缩灰色示例区的段间空白以增大字号，给末栏红色返回路径留出右侧边距。保留按轮和按步的时间差别、各栏特有的输入信息及原有动作输出。"
+        }
+      }
+    },
+    {
+      "id": "56d13aef2b71",
+      "title": "ACES: Generating Diverse Programming Puzzles with with Autotelic Generative Models",
+      "authors": "Julien Pourcel, Cédric Colas, Gaia Molinaro, Pierre-Yves Oudeyer, Laetitia Teodorescu",
+      "rank": "Paper",
+      "sha256": "ce4ac5539c8345a7c5796a77c50841f96f1692753d4063b9d82c66358bfbb86a",
+      "sourcePdfSha256": "38d5d4107fea77343adee60be048b1620fde4b8c88f623c9913cffab8be92bdd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.10692v4",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/56d13aef2b71.png",
+      "paper": "https://arxiv.org/abs/2310.10692v4",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/7d0c6ff18f16797b92e77d7cc95b3c53-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2310.10692v4#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 生成、求解与标注围成编程题库更新回路",
+      "content": {
+        "zh-CN": {
+          "heading": "生成、求解与标注围成编程题库更新回路",
+          "analysis": "左侧题库用点阵表示已有样本，三块酒红色模型框分别配淡粉色提示卡。玫红线向右传递题目和候选解，青色回线带回难度与技能，能区分选题目标和最后归档的位置。",
+          "draw": "把题库画成方格，用虚圈标出目标单元。从近邻引出样题，依次送入上方的生成器和求解器，右侧竖排带正误符号的候选解，再把题解对传给底部标注器，沿外圈回填技能和难度。",
+          "revise": "将下侧技能回线和中部难度回线拉开，增大代码小框内的等宽字。保持目标与归档单元各自的技能组合、难度数值、候选解总数以及四个步骤的顺序。"
+        }
+      }
+    },
+    {
+      "id": "1e8d6054a2be",
+      "title": "Learning to Discuss Strategically: A Case Study on One Night Ultimate Werewolf",
+      "authors": "Xuanfa Jin, Ziyan Wang, Yali Du, Meng Fang, Haifeng Zhang, Jun Wang",
+      "rank": "Paper",
+      "sha256": "8ec247bb5572e48dfdc37d059f939304e6fab4bf75a6d9421bc5a2292b30808b",
+      "sourcePdfSha256": "d8e37798441b6b476930ba189dfa4d0aa01c596a2aa783617501b74dcad15420",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.19946v2",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/1e8d6054a2be.png",
+      "paper": "https://arxiv.org/abs/2405.19946v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/8cea78701eb986f3ec357eb9b7c6badd-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2405.19946v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 角色交换、讨论与投票的分区图",
+      "content": {
+        "zh-CN": {
+          "heading": "角色交换、讨论与投票的分区图",
+          "analysis": "蓝底初始分配与绿底夜后身份在左侧上下对应，灰色横条按时间列出夜间操作。黄色人物环展示白天轮流讨论，紫色投票框与橙色胜负条件分开展示。",
+          "draw": "用可重复的线描图标对应身份，将初始名单、角色池和变更后名单置于左列。在上方按顺序连接夜间角色，中央以环形箭头围住讨论轮数，下面接投票，右列分列胜负条件。",
+          "revise": "给左侧两份名单设置相同的编号基线，稍放宽右侧条件栏，避免短语频繁换行。保持每位玩家前后的身份、夜间操作次序、讨论轮数、投票限制和全部胜负条件。"
+        }
+      }
+    },
+    {
+      "id": "eea6558908ca",
+      "title": "Debate or Vote: Which Yields Better Decisions in Multi-Agent Large Language Models?",
+      "authors": "Hyeong Kyu Choi, Xiaojin Zhu, Sharon Li",
+      "rank": "Paper",
+      "sha256": "933bea4c08c7bce6cf4e86c7572682b54eee4a10ad2dec87d2b8e052aa69f48e",
+      "sourcePdfSha256": "746419f4aabe6fd0f305b4a3d8b9e2aa5924d40bd422b423d93b2803ecf07060",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2508.17536v2",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/eea6558908ca.png",
+      "paper": "https://arxiv.org/abs/2508.17536v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/934252acd87f254d5d4672fbde283bd2-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2508.17536v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "square",
+      "featured": false,
+      "keywords": "智能体交互 多数投票与多轮辩论的并排对照",
+      "content": {
+        "zh-CN": {
+          "heading": "多数投票与多轮辩论的并排对照",
+          "analysis": "左右同用三个蓝色机器人和黄色答案框，底端严格对齐。左边独立回答直接汇总，右边多出带交叉连线的轮次框，额外的发言交流一目了然。",
+          "draw": "用相同的问题框、智能体数和回答符号构造左右两组。左列单轮向下汇总，右列把回答逐一连到下一轮所有智能体，在轮次框外标出重复次数，两个终点等高。",
+          "revise": "增大右栏上下轮之间的距离，使交叉线落点与机器人轮廓分离。保持各智能体原有编号、轮间全部通信边和重复标记，不改变左栏三票独立汇总关系。"
+        }
+      }
+    }
+  ]
+}

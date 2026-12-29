@@ -1,0 +1,171 @@
+{
+  "purpose": "task",
+  "page": 19,
+  "pages": 19,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "40c5c969fd1a",
+      "title": "DISCERN: Can AI Agents Work Like Scientists and Guide Discovery?",
+      "authors": "Nan Huang, Mario Tapia-Pacheco, Kun Zhou, Yiming Huang, Kevin José Barrientos Díaz, Tiffany Amariuta, Jingbo Shang",
+      "rank": "Paper",
+      "sha256": "5ba1b36384738b03b958b7a99c6e273629a52cb6be4c44195f2b2b709d410e5a",
+      "sourcePdfSha256": "e30ae8bdae928bd90e6fcca6aa3d764c5533eb42393253b9671a2c0c33caaefa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.33357v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/40c5c969fd1a.png",
+      "paper": "https://arxiv.org/abs/2609.33357v2",
+      "conference": "https://openreview.net/forum?id=yMEAHAXufV",
+      "pdf": "https://arxiv.org/pdf/2609.33357v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "任务示意 三级科学任务矩阵与覆盖环图",
+      "content": {
+        "zh-CN": {
+          "heading": "三级科学任务矩阵与覆盖环图",
+          "analysis": "左侧用蓝、赭、青三列对齐各级的输入、测试条件、动作和度量，右上同心环对应任务数量、方向与领域，右下三条分段条带补充各级构成。",
+          "draw": "按四行三列组织独立评测等级，让各列沿纵向贯穿同一主题色；右侧先画由内到外的计数、研究方向和学科环，再排列各级任务总量与细分类别。",
+          "revise": "增大内圈数字与扇区间的留白，把左侧示意分条和右侧实际计数的标识分开，保留各等级独立设置、扇区归属、样本总数和每段数量。"
+        }
+      }
+    },
+    {
+      "id": "87b7375b12b9",
+      "title": "Signal or Noise? Understanding Generative Models for Real-World Sensor Time Series",
+      "authors": "Zitao Shuai, Zongzhe Xu, Yuntian Wu, Sirui Li, Tianhong Li, Yuzhe Yang",
+      "rank": "Paper",
+      "sha256": "700bc336c60fb0664846c4176841a7d27e20a56609bd08a72201c8cb6f58d385",
+      "sourcePdfSha256": "15e0799fc2b76c734f7087c95361205875329b9470750f16021813fd4b65aaee",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=HENtAi0uVN",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/87b7375b12b9.png",
+      "paper": "https://openreview.net/forum?id=HENtAi0uVN",
+      "conference": "https://openreview.net/forum?id=HENtAi0uVN",
+      "pdf": "https://openreview.net/pdf?id=HENtAi0uVN#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "任务示意 传感信号任务与生成模型三栏总览",
+      "content": {
+        "zh-CN": {
+          "heading": "传感信号任务与生成模型三栏总览",
+          "analysis": "蓝灰任务卡和淡紫模型卡分列两侧，中央用方框场景图标围住两排圆形传感模态。底部并列波形、采样点和时间条，让三个覆盖维度可直接区分。",
+          "draw": "在左栏用输入输出波形示范四类任务，虚线框圈出补全或修改区间。中间分排四个场景和十二种模态，下放三条覆盖范围图，右侧以五行微型流程展示各模型家族。",
+          "revise": "给最右侧的生成波形留出白边，提升中央浅色模态图标对比度。保留插值与外推的缺口位置、采样频率各级刻度、序列长度和时间跨度端点。"
+        }
+      }
+    },
+    {
+      "id": "da50cca6186b",
+      "title": "BrainBench: Benchmarking Large Language Models for Comprehensive EEG Understanding",
+      "authors": "Yangxuan Zhou, Yuning Chen, Chen Wu, Jiquan Wang, Shijian Li, Gang Pan, Sha Zhao",
+      "rank": "Paper",
+      "sha256": "7f7d8e8c37f170e86900011e531cee845d0a1fecf677003651293043570ea458",
+      "sourcePdfSha256": "5832c849e52e9fb52e2d26f51de74ec4b56f01102ef914df663073b0a329c7df",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2608.04156v3",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/da50cca6186b.png",
+      "paper": "https://arxiv.org/abs/2608.04156v3",
+      "conference": "https://openreview.net/forum?id=xuuGeDYUIb",
+      "pdf": "https://arxiv.org/pdf/2608.04156v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "任务示意 脑电理解任务的四角分区与中央流程",
+      "content": {
+        "zh-CN": {
+          "heading": "脑电理解任务的四角分区与中央流程",
+          "analysis": "中央围绕波形图标用虚线串联指令、脑电记录、分析和结论，四角蓝橙绿紫框分别容纳信号、认知、睡眠和跨模态任务，底部数字栏另列评测规模。",
+          "draw": "把两种评估方式并排放在中央标题下，以顺时针三段箭头围出分析路径。两侧各放两张任务卡，用频谱、脑地形图、睡眠分期和多信号组合表现差异，底边横排四项统计。",
+          "revise": "为右上睡眠分期纵轴和事件图例增大字号，让左上频谱坐标与下方标题分开。保留四类任务归属、两种评估方式、信号组合，以及各项数量和加号标记。"
+        }
+      }
+    },
+    {
+      "id": "29b190dcd524",
+      "title": "VGenST-Bench: A Benchmark for Spatio-Temporal Reasoning via Active Video Synthesis",
+      "authors": "Jinho Park, Youbin Kim, Hogun Park, Eunbyung Park",
+      "rank": "Paper",
+      "sha256": "590d525853d802d3192e7037e1a6af854acaaa200d5123babcdc86e94cb9da48",
+      "sourcePdfSha256": "ce6a503ed16b2996c19dc6cd4564f5188ea93e01687b2959a80f08aa61b9863c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=6esPh0zPcM",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/29b190dcd524.png",
+      "paper": "https://openreview.net/forum?id=6esPh0zPcM",
+      "conference": "https://openreview.net/forum?id=6esPh0zPcM",
+      "pdf": "https://openreview.net/pdf?id=6esPh0zPcM#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "任务示意 合成视频基准的任务分类与分级统计",
+      "content": {
+        "zh-CN": {
+          "heading": "合成视频基准的任务分类与分级统计",
+          "analysis": "蓝底生成区从主题卡通往代理和三条胶片，黄底设计区按空间尺度、视角与场景动态列出选择项。右下粉色统计区单列四个计数，分开呈现任务组合与问答层次。",
+          "draw": "先用横排主题卡、生成过程和自制连续帧示意视频来源。左下排三行分类选项，用标记指向同一示例的三个属性，再并列放置三种能力层级，右下以四个数值格概括数据规模。",
+          "revise": "放大粉色问答框的浅色文字，将分类项上方选择标记移至边界以内。保留各主题与示例的对应、三乘二乘二的分类方式、三级能力归属及四项原统计值。"
+        }
+      }
+    },
+    {
+      "id": "79c1162235b5",
+      "title": "What If TSF: Evaluating Scenario-Guided Multimodal Time Series Forecasting",
+      "authors": "Jinkwan Jang, Hyunbin Jin, Hyungjin Park, Kyubyung Chae, Taesup Kim",
+      "rank": "Paper",
+      "sha256": "20db5f3cdde4aa29579f66eca4067aa0e277822e2f87e7acf867a1b9091d97a6",
+      "sourcePdfSha256": "6769ea4ec77714e71e0f23917b29dd8c4031b358d26c6532cdcf4e454ea7d85d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.08509v3",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/79c1162235b5.png",
+      "paper": "https://arxiv.org/abs/2601.08509v3",
+      "conference": "https://openreview.net/forum?id=6Wr00SZDjl",
+      "pdf": "https://arxiv.org/pdf/2601.08509v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "任务示意 同一预测起点发散的五色情景轨迹",
+      "content": {
+        "zh-CN": {
+          "heading": "同一预测起点发散的五色情景轨迹",
+          "analysis": "左侧把历史曲线与背景材料放在同一框中，中央按类别配色情景文本。右侧竖虚线将共同历史和五条彩色预测分开，曲线颜色可以反查情景来源。",
+          "draw": "固定左侧历史序列与领域背景，向右分出中性、事实、替代和无关情景框，经蓝色模型块连接时间轴。让五条预测从同一空心点分开，在末段直接写同色标签。",
+          "revise": "把靠近橙线和黑线的文字向空白处微移，缩小历史区的表情符号。保持五条曲线的形状与同一起点，中性基线和文本配色不变，避免为无关情景增画曲线。"
+        }
+      }
+    }
+  ]
+}

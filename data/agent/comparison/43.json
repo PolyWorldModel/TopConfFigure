@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 43,
+  "pages": 57,
+  "next": "data/agent/comparison/44.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "3fc53f95d70e",
+      "title": "BPipe: Memory-Balanced Pipeline Parallelism for Training Large Language Models",
+      "authors": "Taebum Kim, Hyoungjoo Kim, Gyeong-In Yu, Byung-Gon Chun",
+      "rank": "Paper",
+      "sha256": "1a9250ac7449310cda69edd81b01774174fdcad07b18874e2d43b21568b3612d",
+      "sourcePdfSha256": "0cd8c6a94cdd924363380730f504abea3add12d749a1b4e3fe3a82ba7723c579",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/3fc53f95d70e.png",
+      "paper": "https://proceedings.mlr.press/v202/kim23l.html",
+      "conference": "https://proceedings.mlr.press/v202/kim23l.html",
+      "pdf": "https://proceedings.mlr.press/v202/kim23l/kim23l.pdf#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 显存供需与转移的双组柱示意",
+      "content": {
+        "zh-CN": {
+          "heading": "显存供需与转移的双组柱示意",
+          "analysis": "黑色空框表示容量，浅灰填充表示需求，深灰虚边小块专指转移量。左组点线标出两端需求落差，右组用一条水平线贯通等高填充，让容量约束和负载变化分开可读。",
+          "draw": "将两对设备图标排在同一基线，每台上方绘等高空心容量柱。左组允许一处填充越出框顶，用双向竖箭头量出需求落差。右组把需求线对齐，柱间另画带虚边的转移量和水平双箭头。",
+          "revise": "将顶部三项图例与左组上界点线拉开，避免右组转移块被误作第三根柱。保留所有容量框高度、左侧溢出量、均衡后的共同水位和双箭头方向。"
+        }
+      }
+    },
+    {
+      "id": "6d9f94f63f93",
+      "title": "Interpretable Neural-Symbolic Concept Reasoning",
+      "authors": "Pietro Barbiero, Gabriele Ciravegna, Francesco Giannini, Mateo Espinosa Zarlenga, Lucie Charlotte Magister, Alberto Tonda, Pietro Lio, Frederic Precioso, Mateja Jamnik, Giuseppe Marra",
+      "rank": "Paper",
+      "sha256": "cd70a0a29688561d0e9355413353fdadd5aead6b8283e06e941d0058726b6683",
+      "sourcePdfSha256": "a7814c100078d613fe880046b6c1dabb849784e5d9a40e61b0e14a4780a9e51e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/6d9f94f63f93.png",
+      "paper": "https://proceedings.mlr.press/v202/barbiero23a.html",
+      "conference": "https://proceedings.mlr.press/v202/barbiero23a.html",
+      "pdf": "https://proceedings.mlr.press/v202/barbiero23a/barbiero23a.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 概念推理链与带误差棒的性能对照",
+      "content": {
+        "zh-CN": {
+          "heading": "概念推理链与带误差棒的性能对照",
+          "analysis": "左侧以灰底竖框并置两个分子概念，横框内用逻辑合取连到预测符号。右侧蓝橙绿三柱与灰柱按可解释性分组，黑色误差棒让方法间的波动也能直接比较。",
+          "draw": "把原始输入、成对概念、逻辑规则从左到右排开，底部以数学符号复述编码与预测的映射。在右侧另置分组柱图，按是否可解释划组，为各方法分配固定颜色并画出误差棒。",
+          "revise": "加深左侧输入名和编码器虚线，拉开右侧图例与横轴标题的间距。保留两种概念的合取关系、四个方法的分组和任务曲线下面积百分比及误差范围，勿把两个示例误连成测量流程。"
+        }
+      }
+    },
+    {
+      "id": "fd07312e0cab",
+      "title": "Latent Traversals in Generative Models as Potential Flows",
+      "authors": "Yue Song, T. Anderson Keller, Nicu Sebe, Max Welling",
+      "rank": "Paper",
+      "sha256": "9f5f49e4b2885302e1a258c06b235222edbf201d680ebeb7659465878e2e883f",
+      "sourcePdfSha256": "1e7812d4365780f9a03ae7add26ed8f62122e63c1286c6e8ca9c20964ba7aec5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/fd07312e0cab.png",
+      "paper": "https://proceedings.mlr.press/v202/song23d.html",
+      "conference": "https://proceedings.mlr.press/v202/song23d.html",
+      "pdf": "https://proceedings.mlr.press/v202/song23d/song23d.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 双轨对齐的潜空间遍历流程",
+      "content": {
+        "zh-CN": {
+          "heading": "双轨对齐的潜空间遍历流程",
+          "analysis": "上下两道深色点划框共享采样入口与势函数方程框，差异集中在右侧生成和损失部分。下排新增的编码支路将给定变换与模型路径并置，便于追踪两种设置的训练信号。",
+          "draw": "在两个横向点划框内按同一列宽排布路径采样、势函数方程和生成模块。上行接入预训练生成器与图像对，下行从左下另引编码器支路，将各项损失写在相应输出旁。",
+          "revise": "将上下两处场景标题移至框内同一角，给下排长损失公式留出独立行。逐一保留势函数的偏导、时间下标、路径更新式及编码结果与建模路径之间的虚线连接。"
+        }
+      }
+    },
+    {
+      "id": "f7548c900b4d",
+      "title": "Hierarchies of Reward Machines",
+      "authors": "Daniel Furelos-Blanco, Mark Law, Anders Jonsson, Krysia Broda, Alessandra Russo",
+      "rank": "Paper",
+      "sha256": "3e7809242463638945187f3086518bd6b9d581ea56b5b29f807112ec8f2dfa71",
+      "sourcePdfSha256": "5d3d55f029c3c31e5910678e4b02420b8300435b4dd9b368c26ebba163cf2efb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/f7548c900b4d.png",
+      "paper": "https://proceedings.mlr.press/v202/furelos-blanco23a.html",
+      "conference": "https://proceedings.mlr.press/v202/furelos-blanco23a.html",
+      "pdf": "https://proceedings.mlr.press/v202/furelos-blanco23a/furelos-blanco23a.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 同一网格任务的平坦与分层奖励机",
+      "content": {
+        "zh-CN": {
+          "heading": "同一网格任务的平坦与分层奖励机",
+          "analysis": "左侧黑框网格给出任务物件，中部状态图沿纵向展开，右部将根机和两台子机并排放置。黑白小图标贯穿各栏，双圈能迅速定位接受状态。",
+          "draw": "先在方格环境里标出各类物件，再把相同图标用作转移条件。居中画平坦状态机，右侧分开绘制根机和两条子机链，为各机标清入口。",
+          "revise": "缩窄网格外围过重的黑边，增大根机斜边上调用符与条件符的间距。保留物件坐标、逻辑否定、每条转移的走向以及双圈接受状态。"
+        }
+      }
+    },
+    {
+      "id": "443ffa51315c",
+      "title": "Personalized Subgraph Federated Learning",
+      "authors": "Jinheon Baek, Wonyong Jeong, Jiongdao Jin, Jaehong Yoon, Sung Ju Hwang",
+      "rank": "Paper",
+      "sha256": "d3bbbd85bd51d4a2cdd1807d8eb11f6b18d794900e355714e862cdc7b0bc579f",
+      "sourcePdfSha256": "feb0a1502d0922c1b7877a2b1355ae51bbd8a9c8bc5e8ba4097d16719ec23f06",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/443ffa51315c.png",
+      "paper": "https://proceedings.mlr.press/v202/baek23a.html",
+      "conference": "https://proceedings.mlr.press/v202/baek23a.html",
+      "pdf": "https://proceedings.mlr.press/v202/baek23a/baek23a.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 社区协作示意与局部精度并排对照",
+      "content": {
+        "zh-CN": {
+          "heading": "社区协作示意与局部精度并排对照",
+          "analysis": "前三格沿用蓝绿红节点和淡色社区底纹，重叠节点与虚线缺边容易定位，右侧再用折线和横条分开呈现轮次变化与分组结果。",
+          "draw": "固定各用户子图的相对位置，依次画原始缺边、统一汇集和按社区协作三种情形，靠右排入随轮次变化的曲线与各组横条。",
+          "revise": "将黄色底上的红色说明移至连线外侧，给两幅结果图留出更宽的图例空间，保证社区编号、方法颜色及各轮数据不变。"
+        }
+      }
+    },
+    {
+      "id": "efdd26633939",
+      "title": "SOM-CPC: Unsupervised Contrastive Learning with Self-Organizing Maps for Structured Representations of High-Rate Time Series",
+      "authors": "Iris A.M. Huijben, Arthur Andreas Nijdam, Sebastiaan Overeem, Merel M Van Gilst, Ruud Van Sloun",
+      "rank": "Paper",
+      "sha256": "214522279d11af6b93131739104788faeb444608fe01c4117e2a2ca14c840ec8",
+      "sourcePdfSha256": "e450b7931bbd998c2b670b4af33439b15216e8dd2a76136c58e88eca75941f98",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/efdd26633939.png",
+      "paper": "https://proceedings.mlr.press/v202/huijben23a.html",
+      "conference": "https://proceedings.mlr.press/v202/huijben23a.html",
+      "pdf": "https://proceedings.mlr.press/v202/huijben23a/huijben23a.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 三种自组织映射模型的梯度路径",
+      "content": {
+        "zh-CN": {
+          "heading": "三种自组织映射模型的梯度路径",
+          "analysis": "三栏共用黄绿模块与红色损失标签，黑实线标前向计算，绿虚线绕行标反向传播。右栏淡化相邻时间窗，能辨出当前时刻的计算主线。",
+          "draw": "把三套结构的自组织映射模块排在相近高度，左栏绘两条重建支路，中栏绘单路重建，右栏沿波形排列编码器和自回归模块，用不同线型区分传播方向。",
+          "revise": "适度加深右栏两侧时间窗和编码器的浅色标签，将绿色弧线绕开损失下标。维持首栏解码器相互独立、末栏编码器共享参数及原有梯度终点。"
+        }
+      }
+    },
+    {
+      "id": "61a3d79f85ae",
+      "title": "Auto-Encoding Morph-Tokens for Multimodal LLM",
+      "authors": "Kaihang Pan, Siliang Tang, Juncheng Li, Zhaoyu Fan, Wei Chow, Shuicheng Yan, Tat-Seng Chua, Yueting Zhuang, Hanwang Zhang",
+      "rank": "Paper",
+      "sha256": "9b9899c1cca552a71408f72c81e063e257ff262c1dc2cc3638f16d05181799b9",
+      "sourcePdfSha256": "73286de15b9a04513762652c88bf459a9ab972a36bb1cb79295ad91b996f5a09",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/61a3d79f85ae.png",
+      "paper": "https://proceedings.mlr.press/v235/pan24h.html",
+      "conference": "https://proceedings.mlr.press/v235/pan24h.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 模型前后视觉词元的等式对照",
+      "content": {
+        "zh-CN": {
+          "heading": "模型前后视觉词元的等式对照",
+          "analysis": "居中浅蓝大框上下各排一行黑方块和红圆点，图像编码与解码沿竖向连接。右侧虚线只括住视觉词元，等号和不等号点出训练约束的区别。",
+          "draw": "把输入图标与编码器置于底部，沿上行方向排列词元、模型和解码器。用形状兼颜色区分文本与视觉，在右侧引出上下两组视觉词元的关系说明。",
+          "revise": "减轻右侧关系框渐变，给虚线分叉与红色词元边框增加间距。严格保留已有模型对应等号、本方法对应不等号，以及图像输入输出的箭头方向。"
+        }
+      }
+    },
+    {
+      "id": "f53a379046b5",
+      "title": "DPN: Decoupling Partition and Navigation for Neural Solvers of Min-max Vehicle Routing Problems",
+      "authors": "Zhi Zheng, Shunyu Yao, Zhenkun Wang, Tong Xialiang, Mingxuan Yuan, Ke Tang",
+      "rank": "Paper",
+      "sha256": "56617e38c837dbee0f8c8c1d4e021197ab38b51cdec7fd90eb13e11130bbf884",
+      "sourcePdfSha256": "fcbffaf572b7d6dbdd4841874c2431c4cf84e4e5b8388eb318b8074da75506c2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/f53a379046b5.png",
+      "paper": "https://proceedings.mlr.press/v235/zheng24m.html",
+      "conference": "https://proceedings.mlr.press/v235/zheng24m.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 四类车辆路径与两种规划网络对照",
+      "content": {
+        "zh-CN": {
+          "heading": "四类车辆路径与两种规划网络对照",
+          "analysis": "左侧四组彩色线路共用站点图例，中右两栏按输入、编码、顺序规划与损失纵向配齐。红蓝线对应两类特征，金星标出右栏改动，读者能逐层比对。",
+          "draw": "用二乘二网格放置四种路径实例，以圆、菱形、星形区分站点类型。将两套规划框架纵向对齐，右栏分画分区和导航模块，在底部并列单组与多组解。",
+          "revise": "增加右栏编码器下方红蓝折线的间隔，将更新用金星与取送点图例中的空心星拉开。保留每例的站点和车辆数、智能体排列次数以及最长路径至损失的关系。"
+        }
+      }
+    }
+  ]
+}

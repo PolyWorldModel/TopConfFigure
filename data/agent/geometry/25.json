@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 25,
+  "pages": 30,
+  "next": "data/agent/geometry/26.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "b6a6548dee6e",
+      "title": "Finsler-Laplace-Beltrami Operators with Application to Shape Analysis",
+      "authors": "Simon Weber, Thomas Dagès, Maolin Gao, Daniel Cremers",
+      "rank": "Paper",
+      "sha256": "1fbe921c8d37f080ff078958711b76711cc275a87c33e8a8c7d98b9529ad12d8",
+      "sourcePdfSha256": "37579bf73860908953f5e06e8c5bc2554c5488f9b5f84c8cce4925eefe1a365c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.03999v1",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/b6a6548dee6e.png",
+      "paper": "https://arxiv.org/abs/2404.03999v1",
+      "conference": "https://openaccess.thecvf.com/content/CVPR2024/html/Weber_Finsler-Laplace-Beltrami_Operators_with_Application_to_Shape_Analysis_CVPR_2024_paper.html",
+      "pdf": "https://arxiv.org/pdf/2404.03999v1#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "图与几何 用猫形轮廓并排推导两种扩散算子",
+      "content": {
+        "zh-CN": {
+          "heading": "用猫形轮廓并排推导两种扩散算子",
+          "analysis": "上下两路依次用青色、黄色、绿色标识度量、微分算子和扩散系数。相同猫形轮廓上红色向量与末端不同方向的蓝红渐变，让抽象公式之间的差异具备直观参照。",
+          "draw": "沿两行分别放置黎曼与芬斯勒度量，在左侧轮廓相同的位置标注切向量，并在下行加红色方向项。用粗箭头连接黄色算子框、绿色扩散框和灰底结果，在两行之间放置共用的散度表达式。",
+          "revise": "给下行黄色长公式留出左右内边距，提高中部灰框内白字的对比度。保留两条虚线指向、由下指上的零向量条件、简化特例标记及两个结果轮廓内各自的渐变方向。"
+        }
+      }
+    },
+    {
+      "id": "28a7d1c707a9",
+      "title": "Towards General Robustness Verification of MaxPool-based Convolutional Neural Networks via Tightening Linear Approximation",
+      "authors": "Yuan Xiao, Shiqing Ma, Juan Zhai, Chunrong Fang, Jinyuan Jia, Zhenyu Chen",
+      "rank": "Paper",
+      "sha256": "b3b47c282f4d8c07ec80ba42d8d331b8106c1c3cbaf19763331daa503d9af4df",
+      "sourcePdfSha256": "1242a9f52b809761820b3c1892d91903196b2381021cdf381240de71b72e04ec",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.00699v1",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/28a7d1c707a9.png",
+      "paper": "https://arxiv.org/abs/2406.00699v1",
+      "conference": "https://openaccess.thecvf.com/content/CVPR2024/html/Xiao_Towards_General_Robustness_Verification_of_MaxPool-based_Convolutional_Neural_Networks_via_CVPR_2024_paper.html",
+      "pdf": "https://arxiv.org/pdf/2406.00699v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 三维曲面逐层展示线性上下界",
+      "content": {
+        "zh-CN": {
+          "heading": "三维曲面逐层展示线性上下界",
+          "analysis": "虚线分栏从卷积、激活推进到最大池化，前两列各有上下两个神经元，第三列汇合成一幅曲面。蓝色函数面被橙色上界和绿色下界夹住，公式箭头直接点明各面含义。",
+          "draw": "从左侧两个输入变量及区间开始，以空心箭头串起三列。先上下绘制两张蓝色线性平面，在相应激活图中叠加上下界网格，再把两路结果汇到居中的最大池化曲面，分别引线标注上下界公式。",
+          "revise": "将压在蓝色平面上的卷积等式移向上方空白，缩短指示线并加深坐标刻度。保持各图原有视角、输入范围及纵轴尺度，区分局部与全局界符号的大小写和层次下标。"
+        }
+      }
+    },
+    {
+      "id": "38110cad24ab",
+      "title": "Git Re-Basin: Merging Models modulo Permutation Symmetries",
+      "authors": "Samuel K. Ainsworth, Jonathan Hayase, Siddhartha Srinivasa",
+      "rank": "Paper",
+      "sha256": "b729cb311c9d577e0facdcd9af718f25034d9f439e56c2b6b66de46b69cf7f7c",
+      "sourcePdfSha256": "2d8350e70134c66d2ef0dddb58c32675d920408bf075a1aa913c2ddcd1099583",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2209.04836v6",
+      "venue": "ICLR",
+      "year": 2023,
+      "image": "gallery/2023/ICLR/38110cad24ab.png",
+      "paper": "https://arxiv.org/abs/2209.04836v6",
+      "conference": "https://iclr.cc/virtual/2023/poster/10807",
+      "pdf": "https://arxiv.org/pdf/2209.04836v6#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 参数置换前后的双盆地连线",
+      "content": {
+        "zh-CN": {
+          "heading": "参数置换前后的双盆地连线",
+          "analysis": "蓝色背景上两片暖色等高区形似分离的盆地，白色虚弧从右侧参数点指向左上。红叉横线和绿勾斜线共用一个起点，凸显置换前后插值路径的差异。",
+          "draw": "先以层叠等值色带画出相隔的两个区域，标出初始两点和一个置换后的等价点。从右侧原点向等价点画带箭头的虚弧，再用两条直线比较原始与置换后的连接。",
+          "revise": "加深白色直线在浅色等值带上的轮廓，把左上参数标签向外挪以露出终点叉号。保留置换弧线方向、三个点所属盆地、勾叉所在的线段及参数符号。"
+        }
+      }
+    },
+    {
+      "id": "73de291c9f1c",
+      "title": "Bringing NeRFs to the Latent Space: Inverse Graphics Autoencoder",
+      "authors": "Antoine Schnepf, Karim Kassab, Jean-Yves Franceschi, Laurent Caraffa, Flavian Vasile, Jeremie Mary, Andrew Comport, Valerie Gouet-Brunet",
+      "rank": "Paper",
+      "sha256": "eb435cb7a0284e1bd1e6c09c2a643f085f5efba280f1db28fe3dda1cc4a40874",
+      "sourcePdfSha256": "425ef515dbddd1e15544ff138f514c255fbd04773290d21a589df8247f1d38a3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=LTDtjrv02Y",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/73de291c9f1c.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/4606fdbc720ec73074d51b7e74dca4c1-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29995",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/4606fdbc720ec73074d51b7e74dca4c1-Paper-Conference.pdf#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "图与几何 三维空间类比与编码解码双向映射",
+      "content": {
+        "zh-CN": {
+          "heading": "三维空间类比与编码解码双向映射",
+          "analysis": "左侧上下对齐三维物体与二维投影，用青绿底标出对应的潜空间。右侧重复同一建筑外形，在淡橙框内用反向梯形和两条折线分开编码与解码。",
+          "draw": "用同一个几何物体演示两套空间，把带三轴的立体视图置于下排，方框投影视图置于上排。旁列相反方向的渲染和逆图形学箭头，再将两种投影经编码器与解码器往返相连。",
+          "revise": "提高中间灰色竖箭头与方向文字的对比度，统一两列投影框到标签的间距。保留潜空间的模糊表现、三轴方位、编码与解码参数下标和各自的流向。"
+        }
+      }
+    },
+    {
+      "id": "dff8be51842c",
+      "title": "Do Vision-Language Models Represent Space and How? Evaluating Spatial Frame of Reference under Ambiguities",
+      "authors": "Zheyuan Zhang, Fengyuan Hu, Jayjun Lee, Freda Shi, Parisa Kordjamshidi, Joyce Chai, Ziqiao Ma",
+      "rank": "Paper",
+      "sha256": "0c4ad6bf4aaa43eba1332bb63f5733694b54daaeda35550d6b04363569f78583",
+      "sourcePdfSha256": "aefa29cedaab106222819ea5e0caf3e832d043fbe740608f97eeaec979746cfa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=84pDoCD4lH",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/dff8be51842c.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/af2d9fb5bcee19ef2dfa70d843520c97-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30786",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/af2d9fb5bcee19ef2dfa70d843520c97-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "图与几何 空间方位歧义的三栏参照系图解",
+      "content": {
+        "zh-CN": {
+          "heading": "空间方位歧义的三栏参照系图解",
+          "analysis": "浅灰底三栏从视角切换过渡到坐标变换，再到连续运动。左侧三色文字对应取景框，中段红蓝球配轴向图，右侧半透明球影将离散判断延伸到连续位置。",
+          "draw": "在首栏用同一场景展示三种观察方向，逐行匹配文字和边框颜色。中栏以带字母的球阵配三组方向坐标，末栏固定蓝球并沿弧线画出红球的多个位置。",
+          "revise": "提高浅黄文字与背景的反差，为中栏的小坐标图留出更宽的前后方向标签区。维持各字母所指位置、翻转与旋转的次序及末栏运动弧的原始方向。"
+        }
+      }
+    },
+    {
+      "id": "f890b97f8e00",
+      "title": "Understanding the Generalization of In-Context Learning in Transformers: An Empirical Study",
+      "authors": "Xingxuan Zhang, Haoran Wang, Jiansheng Li, Yuan Xue, Shikai Guan, Renzhe Xu, Hao Zou, Han Yu, Peng Cui",
+      "rank": "Paper",
+      "sha256": "c19c27e0e3b78f79d40d34e74d0eb02be1d2678c18c29d3fee4c40f4c7efd72c",
+      "sourcePdfSha256": "b283e5031fd16637eade719c418fe4e0767a7a5e6d99a24317baccbe7e77de86",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=yOhNLIqTEF",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/f890b97f8e00.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/bd19ca8039547b339a6a37bd4df24405-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/27730",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/bd19ca8039547b339a6a37bd4df24405-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "图与几何 函数任务的三层泛化边界",
+      "content": {
+        "zh-CN": {
+          "heading": "函数任务的三层泛化边界",
+          "analysis": "左边纵列用米色到青绿区分基础函数，右边上下两组按加法与乘法展开。虚线框约束问题范围，顶端长弧和侧边短弧对应不同层次的泛化。",
+          "draw": "先以色块和公式逐行列出基础任务，再用灰色分叉连接两类组合运算。在组合式前拼接对应色片，以跨框长箭头和框内短箭头标出不同泛化范围。",
+          "revise": "把右侧两组竖排泛化名称移到各自弧线旁的留白内并加深灰绿色字，保持运算符、函数下标、色片配对和虚线问题边界完全对应。"
+        }
+      }
+    },
+    {
+      "id": "c69aa32ec148",
+      "title": "Proxy Denoising for Source-Free Domain Adaptation",
+      "authors": "Song Tang, Wenxin Su, Yan Gan, Mao Ye, Jianwei Dr. Zhang, Xiatian Zhu",
+      "rank": "Paper",
+      "sha256": "b86c79f0880f0f1ad881f2228b1074cb45563cd154fc334e3fc083e9565cfb0e",
+      "sourcePdfSha256": "6dd57acb04b55f2dea3a2d4e1cc1405535c019f1c0355c5e95f3e691fc746ae0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=FIj9IEPCKr",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/c69aa32ec148.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/cd5404354496e39d37b7947d8a0d7b72-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30349",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/cd5404354496e39d37b7947d8a0d7b72-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 域适应路径与代理误差方向分解",
+      "content": {
+        "zh-CN": {
+          "heading": "域适应路径与代理误差方向分解",
+          "analysis": "灰色粗虚线串起源域、训练中模型和右侧目标区域，蓝橙椭圆的错位由紫线标明。黑、浅蓝、紫、黄箭头共用起点，能同时比较各方向的偏差。",
+          "draw": "把源域置于左上，训练中模型放在下方转折点，右侧叠放代理与潜在空间。由同一黑点绘出四个方向，以细虚线辅助比较，底部逐一列出路径及方向图例。",
+          "revise": "移开右侧误差文字引线，使其箭头与蓝色样本点互不遮挡，加深浅蓝空心箭头。保留椭圆重叠范围、紫线两端黑点和四个方向向量的相对角度。"
+        }
+      }
+    },
+    {
+      "id": "f4086bab7f4d",
+      "title": "Multi-Domain Riemannian Graph Gluing for Building Graph Foundation Models",
+      "authors": "Li Sun, Zhenhao Huang, Silei Chen, Lanxu Yang, Junda Ye, Sen Su, Philip S. Yu",
+      "rank": "Paper",
+      "sha256": "1536b7323d58f87308d0c2a60dda8b8f0e864c71d55fa0297e63cadc64153e08",
+      "sourcePdfSha256": "b051b518a7bfbb4e2f05b9aec56da1399572e5740fcd8cb0c93c3c2045497094",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=G3uNHQpP7J",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/f4086bab7f4d.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/3e9dfea4bb53006684177ba49ac11ec7-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010537",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/3e9dfea4bb53006684177ba49ac11ec7-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "geometry",
+      "layout": "square",
+      "featured": false,
+      "keywords": "图与几何 六个图数据域的拼接流形网格",
+      "content": {
+        "zh-CN": {
+          "heading": "六个图数据域的拼接流形网格",
+          "analysis": "透视网格从蓝色缓坡过渡到多色起伏区，半透明色面让接界处的网格仍能辨认。右上六色图例独立悬在留白中，能将各局部曲面对应到数据域。",
+          "draw": "按斜俯视角画一张连贯的细网格曲面，用六组离散色区分局部区域。保留外缘较平缓与内部起伏交叠的形态，使用浅填充和细轮廓，在右上空白逐行配色列出域名。",
+          "revise": "适当加深浅黄与浅绿色的局部网线，将右上图例和曲面最高处隔开。维持六个数据域与色块的映射及原拼接关系，不给示意高度附加定量刻度。"
+        }
+      }
+    }
+  ]
+}

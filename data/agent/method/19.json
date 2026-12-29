@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 19,
+  "pages": 29,
+  "next": "data/agent/method/20.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "41bd330b7e63",
+      "title": "Sparsely-Supervised Data Assimilation via Physics-Informed Schr\\\"odinger Bridge",
+      "authors": "Dohyun Bu, Chanho Kim, Seokun Choi, Jong-Seok Lee",
+      "rank": "Paper",
+      "sha256": "7c279f54d763d5cabdb4f10810a09f77544a0c2e4bd1797963f599315547812c",
+      "sourcePdfSha256": "4c8be08b3a8c1548987faae366cabef0f85efb66ae5e5a2e1eaa6efe1e56ba6e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.22319v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/41bd330b7e63.png",
+      "paper": "https://arxiv.org/abs/2603.22319v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/155316",
+      "pdf": "https://arxiv.org/pdf/2603.22319v2#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 静态采样与物理残差训练的双层桥接",
+      "content": {
+        "zh-CN": {
+          "heading": "静态采样与物理残差训练的双层桥接",
+          "analysis": "上下两排红蓝场图展示相似的采样次序，中间灰色虚线把初值与代理终点送入布朗桥。蓝、红、绿三种箭头分别标记推进、投影和优化，使参数更新路径与状态路径容易区分。",
+          "draw": "先将低保真输入和稀疏观测接入红色投影节点，沿上排交替绘出采样与投影。把上下排之间的桥状态框连接到两端，再沿下排画可训练采样器和残差损失，从底边引回绿色虚线。",
+          "revise": "加深桥状态两侧的灰色虚线，分开顶端参数刷新标记和第一排标题。保留静态与可训练参数的记号差别、周期复制方向、两排采样区间及物理残差的反馈终点。"
+        }
+      }
+    },
+    {
+      "id": "3916c0162fe7",
+      "title": "RAPTOR: Ridge-Adaptive Logistic Probes",
+      "authors": "Ziqi Gao, Yaotian Zhu, Qingcheng Zeng, Xu Zhao, Ziqing Wang, Feng Ruan, Kaize Ding",
+      "rank": "Paper",
+      "sha256": "6f6a38ed838cd8646e89b12a8b1c10ad2b0a011eaf2e26646424d4a4e7c5ece8",
+      "sourcePdfSha256": "e993677515de539d600f7a90519aa6b58fb7c239a7f5340141910d1ed1ca238a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.00158v4",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/3916c0162fe7.png",
+      "paper": "https://arxiv.org/abs/2602.00158v4",
+      "conference": "https://neurips.cc/virtual/2026/poster/152988",
+      "pdf": "https://arxiv.org/pdf/2602.00158v4#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 镜像层栈之间的概念向量提取",
+      "content": {
+        "zh-CN": {
+          "heading": "镜像层栈之间的概念向量提取",
+          "analysis": "左右两组浅紫层栈把训练样本和推理提示放在相同高度，中部用黄紫绿矩阵承接末位表示。粉色求解器和青色向量条区分训练步骤与最终注入对象，便于确认干预层。",
+          "draw": "在两端绘制相同层号的竖向网络，从左侧指定层的最后一个令牌引出隐藏矩阵。按折线路径排列标准化、逻辑回归和重缩放模块，把归一化后的向量横向接入右侧同层。",
+          "revise": "减弱隐藏矩阵外框的黑色投影，增大求解器小图的正则参数标记。保留矩阵与向量各自维数、标准化和还原顺序、注入层号及加性更新公式。"
+        }
+      }
+    },
+    {
+      "id": "f94e6b388f50",
+      "title": "Accelerating Neural Network Training with Augmented Koopman Dynamics",
+      "authors": "Jingyi Huang, Keyan Miao, Kostas Margellos, Paul Goulart",
+      "rank": "Paper",
+      "sha256": "b931f9563a7c4367b4ced00bce100a1d3bf6e2df061f1695907cea4b2931c6d1",
+      "sourcePdfSha256": "9f6b7a9597c39029f8f5bb43906459e4781b8307a34608a7004108636bddb9c4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2612.18399v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/f94e6b388f50.png",
+      "paper": "https://arxiv.org/abs/2612.18399v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/149064",
+      "pdf": "https://arxiv.org/pdf/2612.18399v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 参数快照与多步预测交替加速",
+      "content": {
+        "zh-CN": {
+          "heading": "参数快照与多步预测交替加速",
+          "analysis": "顶部蓝红框交替表示优化器更新和预测更新，下方蓝黄矩阵区分参数与增广状态，橙色弧箭头用同一红星对应损失低点和所选参数。",
+          "draw": "铺开交替更新的时间线，在下方虚线框内串起快照、双平面映射和多步预测，左右并列损失曲线与参数曲线，用相同标记对齐选定步长。",
+          "revise": "将橙色长弧线移离叠放曲线的纵轴下标，增大底部两段说明之间的空隙，保留采样步幅、预测范围与同一选定步长对应的参数。"
+        }
+      }
+    },
+    {
+      "id": "829496b58c01",
+      "title": "Towards Optimism-Pessimism Trade-off in Model-based Offline-to-Online Reinforcement Learning",
+      "authors": "Guochen Zhou, Yijun Yang, Qiqi Duan, Qing Su, Weiming Ou, Li Shen, Shihao Ji, Yuhui Shi, Zhisong Zhang",
+      "rank": "Paper",
+      "sha256": "d6cfbd3e50d1d9feaf0e1cfa8604af8dbb997e921ac24f10d97e5a9d4d0bf69f",
+      "sourcePdfSha256": "f8bee7be0d0532b74e7014aefa7fb30bc289652790d64c7fc61802b79240da2a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.22172v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/829496b58c01.png",
+      "paper": "https://arxiv.org/abs/2611.22172v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/154067",
+      "pdf": "https://arxiv.org/pdf/2611.22172v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 从离线策略池到在线分布选策",
+      "content": {
+        "zh-CN": {
+          "heading": "从离线策略池到在线分布选策",
+          "analysis": "左侧灰底策略池与右侧蓝底候选集使用同色机器人，五根彩柱把候选策略和选择分布一一对应，右端两组缓冲区与环境构成在线反馈。",
+          "draw": "先在灰区放置轨迹数据、冻结环境模型与多目标策略池，用跨区箭头把策略送到候选框。对齐策略图标和概率柱，在其下画状态与奖励更新模块，右侧分画环境和模型产生的样本回路。",
+          "revise": "将顶部迁移线与最大概率选策线错开，拉开右边虚线采样接口和实线状态流。各策略色序、分布公式、两类样本缓冲和环境模型的训练状态均要保持。"
+        }
+      }
+    },
+    {
+      "id": "0f6479cfe087",
+      "title": "Forgetting is Not Always Bad: A Neuro-Inspired Memory Repair Mechanism for Poisoned LLM Agents",
+      "authors": "Lei Liu, Yunji Liang, Xiaowen Zhang, Jingqi Liu, Qi Li, Bin Guo, Zhiwen Yu",
+      "rank": "Paper",
+      "sha256": "3e1414ce9c4d920f13cc697c2c0c49279782d5f580c5dc6ddbf18a341baf67b0",
+      "sourcePdfSha256": "f791c1a56a8c73b0cf8d611cf4f1b339f5a20bbe24c1b38a0161b691f8becfef",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.13267v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/0f6479cfe087.png",
+      "paper": "https://arxiv.org/abs/2610.13267v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/155114",
+      "pdf": "https://arxiv.org/pdf/2610.13267v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 在线检索与离线记忆修复双层图",
+      "content": {
+        "zh-CN": {
+          "heading": "在线检索与离线记忆修复双层图",
+          "analysis": "上层以黑线串起记忆、加权检索和任务反馈，下层灰框将探测、诊断和遗忘排成三步。红蓝点在散点、分布和权重曲线间复用，便于比较两类记录如何演变。",
+          "draw": "横向铺设在线查询链，在右端把任务反馈折回下层。离线区从带扰动的散点起步，经阈值分布图连接两组权重更新式和时间曲线，末列用点阵表示各类记录的最终状态。",
+          "revise": "加宽诊断分布图横轴并把阈值注释移至曲线外，将权重时间图的刻度与更新式拉开。红蓝类别、阈值公式、在线信号流向以及两条曲线的不同极限都应保留。"
+        }
+      }
+    },
+    {
+      "id": "702ce16d29f3",
+      "title": "Stochastic Grouping Conformal Prediction for Effective Subgroup Reliability",
+      "authors": "Meihui Zhong, Wenxin Tai, Ting Zhong, Fan Zhou",
+      "rank": "Paper",
+      "sha256": "414ddb3bf866e4772b4c1ff673456343490d04ce4186fbb6c2111e175ce270dc",
+      "sourcePdfSha256": "311f5c9cbb2938b00f6d3e6eb3b071fac7284984696da7de1ac1416a8fd591ab",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.11957v3",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/702ce16d29f3.png",
+      "paper": "https://arxiv.org/abs/2610.11957v3",
+      "conference": "https://neurips.cc/virtual/2026/poster/149803",
+      "pdf": "https://arxiv.org/pdf/2610.11957v3#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 随机分组权重到局部得分分布",
+      "content": {
+        "zh-CN": {
+          "heading": "随机分组权重到局部得分分布",
+          "analysis": "左侧彩色折纸动物标识样本，中上方由校准状态引出多组直方图，中下方彩色曲线加权形成红色局部分布，右侧红叉明确候选取舍。",
+          "draw": "先用红圈标出测试样本，从骨干网络连接校准状态和多次采样的权重柱图，下排将分量曲线汇成条件分布，右栏以阈值筛选候选集合。",
+          "revise": "拉开分组平均公式与下方权重小柱的距离，避开底部曲线符号和虚线的交叠，保留阈值不等号、各分量权重和最终入选类别。"
+        }
+      }
+    },
+    {
+      "id": "9ba5e4195241",
+      "title": "Hallucination-Guided Unlearning: Using Hallucination Traces to Reveal Overfitted Memories",
+      "authors": "Jiayu Zhang, Ziqi Zhong, Yuliang Gai, Canran Xiao",
+      "rank": "Paper",
+      "sha256": "808612abb78d3753ae6e34b7c151728f778b783f43fab739ca22d6ae1f752ef3",
+      "sourcePdfSha256": "14bdca50e630d8a3f64ed1a1033db9ece65fa77168521e3edb839025257caa42",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.10697v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/9ba5e4195241.png",
+      "paper": "https://arxiv.org/abs/2611.10697v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/152918",
+      "pdf": "https://arxiv.org/pdf/2611.10697v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 由证据冲突追踪到稀疏通道门控",
+      "content": {
+        "zh-CN": {
+          "heading": "由证据冲突追踪到稀疏通道门控",
+          "analysis": "蓝紫绿三栏按发现、追踪和抑制展开，红色词元与通道圆点跨栏呼应，右侧把异常和普通示例上下对齐，便于比较门控前后的变化。",
+          "draw": "在左栏并排标记模型回复与可信证据的冲突，中央从冻结网络指定层放大通道阵列，右栏标出受抑制通道并展示两类样例的前后词元带。",
+          "revise": "加大右下概率曲线的图例字及轴标签，拉开被抑制圆点与门控符号的间距，保留原始异常跨度、归因层次和普通样例的前后对应。"
+        }
+      }
+    },
+    {
+      "id": "33f1b14376d7",
+      "title": "iCATS: Fast Video Generation via Interaction-Aware Sparse Attention and Timestep-Adaptive Sparsity",
+      "authors": "Chengfeng Han, Ang Wang, Baole Ai, Xianlu Bian, Jie Yao, Zilong Huang, Dandan Ding",
+      "rank": "Paper",
+      "sha256": "645e03a5c883903f084816478502ba7b3efbbf4d71a2518580d473b52e69e2c4",
+      "sourcePdfSha256": "f2c31640fe507956e5e6afa75df72290780bf917b9c4def31922253008115216",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.11302v3",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/33f1b14376d7.png",
+      "paper": "https://arxiv.org/abs/2610.11302v3",
+      "conference": "https://neurips.cc/virtual/2026/poster/152851",
+      "pdf": "https://arxiv.org/pdf/2610.11302v3#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 圆方标记串起聚类与稀疏注意力",
+      "content": {
+        "zh-CN": {
+          "heading": "圆方标记串起聚类与稀疏注意力",
+          "analysis": "彩色圆点和方块分别跟随查询与键序列，三段编号框把聚类、稀疏掩膜和尾部合并连成折行阅读路径。红框标记计算块，使填充与合并的差别直观可数。",
+          "draw": "上排用圆形和方形两套标记画序列到簇的变换，并在右端放时间步与聚类箭头图例。下排从簇级分数矩阵出发，经柱图与稀疏掩膜，最后上下对照合并和填充的块占用。",
+          "revise": "将右下合并示意的文字挪出红色块框，放大左下分数矩阵的小数。保留首个稀疏时间步前后的聚类规则、信噪比与筛选比例关系、选中键簇及每块标记数。"
+        }
+      }
+    }
+  ]
+}

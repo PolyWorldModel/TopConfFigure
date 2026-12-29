@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 63,
+  "pages": 66,
+  "next": "data/agent/architecture/64.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "4b5fdb159f4b",
+      "title": "NARA: Anchor-Conditioned Representation Learning for Heterogeneous Vector Geoentities",
+      "authors": "Jina Kim, Gengchen Mai, Lingyi Zhao, Khurram Shafique, Yao-Yi Chiang",
+      "rank": "Paper",
+      "sha256": "cd9fd178972b5b166156f697f79a95b538e72ad62ec6fbc3b17e05bcd6cf47ba",
+      "sourcePdfSha256": "edb6dc59c4ac517c8ea7610198c2031fe344b39f1b6ee8e5620f24dbab5b89fb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.12276v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/4b5fdb159f4b.png",
+      "paper": "https://arxiv.org/abs/2605.12276v2",
+      "conference": "https://openreview.net/forum?id=ImIKLKKfVy",
+      "pdf": "https://arxiv.org/pdf/2605.12276v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 地理实体双路编码与空间上下文学习",
+      "content": {
+        "zh-CN": {
+          "heading": "地理实体双路编码与空间上下文学习",
+          "analysis": "蓝色几何通路和绿色语义通路在左端汇合，紫色注意力模块位于中央，四个浅色训练目标排成方阵，右端分隔出三种对象对应的下游任务。",
+          "draw": "左侧按点、折线和多边形列坐标输入，另列语义属性，两组编码方块按实体配对后送入空间感知注意力；中右放四项学习目标，最后从固定预训练模型引出应用。",
+          "revise": "给几何坐标示例和语义属性之间留出空行，扩大预训练模块旁上下文嵌入图例，保留两类特征的配对次序、四项目标以及各几何类型对应的任务。"
+        }
+      }
+    },
+    {
+      "id": "48f9642a30a4",
+      "title": "CRPS-LAM: Probabilistic Regional Weather Forecasting with Continuous Ranked Probability Score",
+      "authors": "Erik Larsson, Joel Oskarsson, Tomas Landelius, Fredrik Lindsten",
+      "rank": "Paper",
+      "sha256": "a17375d5a31817b4c25aeccccf730fa63084f3644b8490041e7acd14a20e2d97",
+      "sourcePdfSha256": "e19734b72d1553a0e847b82f0472bef23a68dfb2741ade36c158d504e9d47628",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=OihfOj2bYc",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/48f9642a30a4.png",
+      "paper": "https://openreview.net/forum?id=OihfOj2bYc",
+      "conference": "https://openreview.net/forum?id=OihfOj2bYc",
+      "pdf": "https://openreview.net/pdf?id=OihfOj2bYc#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 区域预报的边界与内部双路编码",
+      "content": {
+        "zh-CN": {
+          "heading": "区域预报的边界与内部双路编码",
+          "analysis": "橙点边界图经图网络编码，灰色内域网格经卷积编码，两路紫色潜表示在顶层合并。青色收缩与扩张层居中，底部横向长箭头保留内域状态和残差通路。",
+          "draw": "把边界点集与多时刻内域场分别置于底边，在各自上方画图编码器和卷积编码器。将两块潜网格叠合后送入顶层处理器，右侧向下解码到下一时刻内域场。",
+          "revise": "提高浅紫网格与白底的反差，给底部状态变量的上标和时间下标留空间。保持各组件接入同一噪声向量的标记、跨编码解码的残差线与当前状态直达路径。"
+        }
+      }
+    },
+    {
+      "id": "48952b7875fc",
+      "title": "Neural State Prediction: Obstructing Shortcut Learning in EEG Foundation Models",
+      "authors": "Kieren Yu, Ziyang Liu, Chang Huang, Jintai Chen, Kaishun Wu",
+      "rank": "Paper",
+      "sha256": "7874d3dcc596a661fd3b3ee34bfdd7c7cbce46b789315cd613869dc709c280da",
+      "sourcePdfSha256": "17b862416cf369d4157b1866c7f5410bb245252c4302d230972a40e825e4cf40",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=XFjtmKHspO",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/48952b7875fc.png",
+      "paper": "https://openreview.net/forum?id=XFjtmKHspO",
+      "conference": "https://openreview.net/forum?id=XFjtmKHspO",
+      "pdf": "https://openreview.net/pdf?id=XFjtmKHspO#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 脑电状态预测的双编码与矩约束",
+      "content": {
+        "zh-CN": {
+          "heading": "脑电状态预测的双编码与矩约束",
+          "analysis": "蓝色目标支路与绿色上下文支路沿水平线平行排开，左下用四色网格说明掩码周边结构。紫色完整输入路径跨越两层直达矩约束，红色虚线只从选中的状态引向预测损失。",
+          "draw": "从通道与时间二维信号引出词元矩阵，向右绘制完整目标分支，向下分出拓扑掩码和上下文编码器。以同色边框标记参与比较的位置，另沿顶边引出完整输入正则路径，在右下合并损失。",
+          "revise": "加大右侧正则公式与注意力示意之间的间隙，将停止梯度符号移到对应连接线上。保持上下文到目标编码器的指数移动平均方向、完整输入共享参数以及仅在目标位置计分的限制。"
+        }
+      }
+    },
+    {
+      "id": "43706f5bb9be",
+      "title": "InfraWorld: Motion-Aware World Modeling for Roadside 4D Occupancy Forecasting",
+      "authors": "Songkai Wang, Xiaokai Bai, Lei Yang, Hui-liang Shen",
+      "rank": "Paper",
+      "sha256": "e546f5bac2b3383a1849ad8d7c210043a7baf740efcd1705ed67e87e18c54d17",
+      "sourcePdfSha256": "2367cab206a83290788ff3b0c9cbafa37a01b64ff1ed84787863a862fb0fb846",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=cdEhL4sZlE",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/43706f5bb9be.png",
+      "paper": "https://openreview.net/forum?id=cdEhL4sZlE",
+      "conference": "https://openreview.net/forum?id=cdEhL4sZlE",
+      "pdf": "https://openreview.net/pdf?id=cdEhL4sZlE#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 占据预测主干与双模块下钻图",
+      "content": {
+        "zh-CN": {
+          "heading": "占据预测主干与双模块下钻图",
+          "analysis": "左侧把粉绿占据图转成历史队列，浅黄主干从空间注意力流向查询更新。下方两块蓝绿虚线框展开时间融合和查询注入，颜色与主干模块对应。",
+          "draw": "先画历史队列与移动区域查询初始化两列，再在上方横排自回归预测器。将两个关键模块向下展开，分别绘制长短时融合及置信度加权注意力，右端连接解码输出。",
+          "revise": "加宽下方两个细节框之间的间隙，分离长时残差支路与短时融合回线，保留历史时标、查询初值、置信度乘法位置及下一时刻的双输出。"
+        }
+      }
+    },
+    {
+      "id": "ad04f537a682",
+      "title": "Expert-Space Exploration in MoE Reinforcement Learning",
+      "authors": "Hongyi He, Zhenghao Lin, Xiao Liu, Peng Cheng, Yan Lu, Yeyun Gong",
+      "rank": "Paper",
+      "sha256": "ba21db6e9fc4a2021f35c4da3690fb6b6de87065247e2b8ebe2842ec3b6af2e4",
+      "sourcePdfSha256": "5d298ad25cb49b43d9b766bdfe27d1ed7f974d0976cb54ad0ddd576224d78991",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=RTVMtjYD8j",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/ad04f537a682.png",
+      "paper": "https://openreview.net/forum?id=RTVMtjYD8j",
+      "conference": "https://openreview.net/forum?id=RTVMtjYD8j",
+      "pdf": "https://openreview.net/pdf?id=RTVMtjYD8j#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 4",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 双支专家选择与路由回放",
+      "content": {
+        "zh-CN": {
+          "heading": "双支专家选择与路由回放",
+          "analysis": "浅蓝采样区里，蓝色固定专家走上支，橙色候选经直方图和紫色噪声模块进入下支。两路合并后以跨区圆柱连接浅绿优化区，呈现专家路径记录和回放的关系。",
+          "draw": "用虚线放大专家混合模块的内部路由。将原始分数分出锚定支路和探索池，让归一化熵以紫色虚线控制噪声幅度，再将两组入选专家汇合。右边隔着存储圆柱画回放与更新。",
+          "revise": "给紫色噪声控制虚线和蓝色路径存储虚线增加间距，放大优化区标记活跃专家的实心点。保留两处独立的选取步骤、噪声注入位置以及回放箭头指向的专家集合。"
+        }
+      }
+    },
+    {
+      "id": "7e4adc070b6b",
+      "title": "See What I See, Know What I Think: Dense Latent Communication Across Heterogeneous Agents",
+      "authors": "Siyi Chen, Xiaoyan Zhang, Meng Wu, Shaowen Xiang, Jonathan Tremblay, Valts Blukis, Stan Birchfield, Rene Vidal, Alvaro Velasquez, Joyce Yanran Wang, Sijia Liu, Qing Qu",
+      "rank": "Paper",
+      "sha256": "788f748ffb9517d208c58e4136357b1791f0f7db8f3525189db6a3da3573af81",
+      "sourcePdfSha256": "1bc911ed282ab6f3fd1073473c8501a729ea2e7725244d956677a71fda4c636c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.13594v3",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/7e4adc070b6b.png",
+      "paper": "https://arxiv.org/abs/2606.13594v3",
+      "conference": "https://openreview.net/forum?id=soo58PvdjY",
+      "pdf": "https://arxiv.org/pdf/2606.13594v3#page=8",
+      "pdfPage": 8,
+      "reference": "Figure 6",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 蓝橙镜像的跨智能体缓存变换",
+      "content": {
+        "zh-CN": {
+          "heading": "蓝橙镜像的跨智能体缓存变换",
+          "analysis": "左右以蓝橙两色标识发送端和接收端，上层画网络层序列，下层按层与头排布缓存。中央灰栏从上到下拆解变换，使跨模型的信息传递可以逐步追踪。",
+          "draw": "把输入提示和输出答案置于两端，中央用竖栏展示位置解耦、层对齐、头变换和信息选择。左右各配一块缓存网格，发送侧箭头向下，接收侧向上。",
+          "revise": "为中央估计缓存符号增加上下留白，放大两端网格下标与省略号，区分发送与接收端各自的层数和头数，保留原有变换次序与连线方向。"
+        }
+      }
+    },
+    {
+      "id": "a4bb249130f2",
+      "title": "Post-Trained MoE Can Skip Half Experts via Self-Distillation",
+      "authors": "Xingtai Lv, Li Sheng, Kaiyan Zhang, Yichen You, Siyan Gao, Xueheng Luo, Yuxin Zuo, Yuchen Fan, Junlin Yang, Ganqu Cui, Bingning Wang, Fan Yang, Youbang Sun, Ning Ding, Bowen Zhou",
+      "rank": "Paper",
+      "sha256": "9b1690e24385139a9b0592a193c8aa98ec30a1f64fb4c5fae3b22d1e7ea9083e",
+      "sourcePdfSha256": "ae1c140a5a3d1caefb11e23107524064c3c55792288ab6727234296ca3ce970d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.18643v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/a4bb249130f2.png",
+      "paper": "https://arxiv.org/abs/2605.18643v2",
+      "conference": "https://openreview.net/forum?id=ZsaL6YMViH",
+      "pdf": "https://arxiv.org/pdf/2605.18643v2#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 零专家注入对照与双阶段自蒸馏",
+      "content": {
+        "zh-CN": {
+          "heading": "零专家注入对照与双阶段自蒸馏",
+          "analysis": "浅绿与浅褐底并列两套自下而上的路由图，灰色零专家同淡蓝普通专家分列。橙色虚线右侧上下展示两轮训练，冰块和火焰标明冻结教师与可训练学生，箭头区分数据和监督流向。",
+          "draw": "把原模型与动态模型的输入、路由器、专家行和残差加法节点水平对齐，在动态模型右侧追加灰色专家并标明注入数量。另画上下两组师生模块，上组连接监督数据，下组以相反方向分别表示在线采样与反向散度监督。",
+          "revise": "略微右移专家色块图例，增大灰底零专家的下标对比度。保留激活与未激活专家的实虚线框、路由权重虚线、残差旁路和两阶段各自的损失公式以及教师冻结状态。"
+        }
+      }
+    },
+    {
+      "id": "ee3805d95e4a",
+      "title": "Oscillatory Phase Coding Emerges in Adaptive RNNs for Flexible Working Memory",
+      "authors": "Kehan Lu, Tianhao Chu, Aiersi Tuerhong, Yiwen Sun, Huan Luo, Fang Fang, Si Wu",
+      "rank": "Paper",
+      "sha256": "0431078ca727a712b120b423c41cf661a6c91cc1c921af111861252ed8caa7d2",
+      "sourcePdfSha256": "0c34409a9dead6f61b1c9b37625bb277a638757d84db39bac8b352ca62f0dab4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=eLLVmc3fat",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/ee3805d95e4a.png",
+      "paper": "https://openreview.net/forum?id=eLLVmc3fat",
+      "conference": "https://openreview.net/forum?id=eLLVmc3fat",
+      "pdf": "https://openreview.net/pdf?id=eLLVmc3fat#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 相位编码任务与自适应循环网络四联图",
+      "content": {
+        "zh-CN": {
+          "heading": "相位编码任务与自适应循环网络四联图",
+          "analysis": "左上用三种几何物和波形对齐记忆项相位，右上橙青红色卡表示编码、延迟和提取。下方用蓝橙绿分层画出网络，旁置红色频率曲线，把单元适应与网络开关联系起来。",
+          "draw": "按两行四区安排机制、时间线、模型和单元响应。画两个周期的振荡曲线并对齐不同记忆项，再横排三个任务阶段。底行由图像及提示双编码器汇入循环层，双输出头连接加权积分式。",
+          "revise": "加大相位轴刻度与时间轴单位，拉开下方内容读出和门控输出的引线。保留可变延迟的分布、序号提示对应的目标数字、加权积分的时间范围和频率衰减曲线的起止标记。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "purpose": "distribution",
+  "page": 14,
+  "pages": 14,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "c734e7e85e80",
+      "title": "Seizure-Semiology-Suite($S^3$): A Clinically Multimodal Dataset, Benchmark, and Models for Seizure Semiology Understanding",
+      "authors": "Lina Zhang, Tonmoy Monsoor, Peizheng Li, Jiarui Cui, Xinyi Peng, Chong Han, Prateik Sinha, Siyuan Dai, Jessica Nichole Pasqua, Colin M Mccrimmon, Weiting Liu, Hailey Marie Miranda, Bing Hu, Xiangting Wu, Tengyou Xu, Chunhan Li, Jiaye Tian, Jiarui Tang, Detao Ma, Lingye Kong, Junnan Lyu, Jungang Li, Yan Zan, Junhua Huang, Rajarshi Mazumder, Vwani Roychowdhury",
+      "rank": "Paper",
+      "sha256": "e7fa98e11b26dd95df817092d53c46c5d76ae81268ef0db0f61571cd90833794",
+      "sourcePdfSha256": "9ce0c9fab5d27c1565399870bb97e45e7a099611e22b627681a6e6b1f4fc754e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/c734e7e85e80.png",
+      "paper": "https://proceedings.mlr.press/v306/zhang26el.html",
+      "conference": "https://proceedings.mlr.press/v306/zhang26el.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "distribution",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "分布与散点 胶片帧与症状时间带联读",
+      "content": {
+        "zh-CN": {
+          "heading": "胶片帧与症状时间带联读",
+          "analysis": "黑色胶片框排列五幅合成人物示例，顶部彩点对应下方两层时间带，重叠症状得以分别追踪。浅蓝报告框将单个示例与底部三种总体统计分开。",
+          "draw": "沿横向胶片放置五张合成情境示意帧，给每类表现分配一种标记色。在胶片下按实际起止时间绘制可重叠色带，再置入报告摘录和时长饼图、词云、分组柱图。",
+          "revise": "拉开相邻起止时间标签并为浅黄条增加描边，放大右下柱图横轴类别。保留合成人物说明、各段重叠关系、报告原文和两组百分比。"
+        }
+      }
+    },
+    {
+      "id": "7c64c3635a2f",
+      "title": "PASS: Path-selective State Space Model for Event-based Recognition",
+      "authors": "Jiazhou Zhou, Kanghao Chen, Lei Zhang, Lin Wang",
+      "rank": "Paper",
+      "sha256": "28022f0f18921bd5a7afcb72e512bd1165d28e334d27a511fb420dde7313803d",
+      "sourcePdfSha256": "97c794825a1b23ef6fa64533f711860a8c30dcd3d84f73cca8e876eafb1a3d45",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.16953v2",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/7c64c3635a2f.png",
+      "paper": "https://arxiv.org/abs/2409.16953v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/f5dbd98d426772945099ccace06418ba-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2409.16953v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "分布与散点 事件长度分布与采样频率双侧对照",
+      "content": {
+        "zh-CN": {
+          "heading": "事件长度分布与采样频率双侧对照",
+          "analysis": "中央灰色与杏色方法卡向两侧分出粗箭头，左边三行紫色直方图叠加红线，右边三组红蓝事件云配采样切面。箭头覆盖的行数显示各方法对应的条件。",
+          "draw": "以方法名称为中轴向两侧分支，左栏按长度上限递增排列三幅分布图，右栏分行摆事件点云与切面。让训练及验证频率紧贴对应点云，用灰色和杏色区分方法。",
+          "revise": "扩大左侧直方图细小刻度并减窄中央折箭头，给右栏频率数字留统一边距。逐行保留长度范围、切面数量、原有训练验证频率和箭头指向。"
+        }
+      }
+    },
+    {
+      "id": "2fc26e6da8cf",
+      "title": "EventFM: Zero-Shot Forecasting of What Happens When",
+      "authors": "Theodore Glavas, Ritwik Sadhu, Hanyu Zhang, Alexandra Djorno, Prateek Sasan, Zhishi Wang, Youxin Zhang, Mayank Jauhari, Mengfei Cao, Mark Coates, Michael W. Mahoney, Dmitry Efimov, Boris N. Oreshkin",
+      "rank": "Paper",
+      "sha256": "f0bcde071b9c1006eb807ea78bfd3f7a2a692ee235913dea8d9978b468186fbf",
+      "sourcePdfSha256": "fe9a5dfed3ddc7005b32a31c14726274872ff0dbdbf3783cc46103601fe86d2d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2612.08454v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/2fc26e6da8cf.png",
+      "paper": "https://arxiv.org/abs/2612.08454v1",
+      "conference": "https://openreview.net/forum?id=shkTJ66cvj",
+      "pdf": "https://arxiv.org/pdf/2612.08454v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "distribution",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "分布与散点 事件时间轴与时间类型双头分布",
+      "content": {
+        "zh-CN": {
+          "heading": "事件时间轴与时间类型双头分布",
+          "analysis": "顶部绿圆、橙三角和紫方框沿时间线标记事件，下部实框历史网格对照虚框候选查询。双头输出分别用区间与柱高表示时间及类型分布，颜色贯穿始终。",
+          "draw": "在上方铺设带时间刻度的事件序列，下方按时间、类型、类型上下文和位置分行编码。将候选查询与历史网格并排接入双轴注意力，分两路输出时间区间和类型柱图。",
+          "revise": "让顶部预测区间的回接虚线绕开图例，放大候选网格中各类型的下标。保持时间轴事件位置、类型形色对应、两个注意力方向和条件时间分布的含义。"
+        }
+      }
+    }
+  ]
+}

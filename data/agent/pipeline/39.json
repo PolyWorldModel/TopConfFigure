@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 39,
+  "pages": 56,
+  "next": "data/agent/pipeline/40.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "f5a145c7ae43",
+      "title": "FedClean: A General Robust Label Noise Correction for Federated Learning",
+      "authors": "Xiaoqian Jiang, Jing Zhang",
+      "rank": "Paper",
+      "sha256": "d569f61427011246b0bd1e1c4cab7dce3a1199caa2bed8701381738ee6bffb84",
+      "sourcePdfSha256": "6c8a3bf077b381922400ca1e165e4a73aff54f1dbc9b939e84e0ab64f95fc450",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/f5a145c7ae43.png",
+      "paper": "https://proceedings.mlr.press/v267/jiang25m.html",
+      "conference": "https://proceedings.mlr.press/v267/jiang25m.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 联邦星形网络与单客户端放大图",
+      "content": {
+        "zh-CN": {
+          "heading": "联邦星形网络与单客户端放大图",
+          "analysis": "左边星形网络中红圈选中一条连接，右侧红框放大对应客户端。蓝红成对箭头表示两类通信，黑线串接本地步骤，粉黄底色把标签修正细分为两个阶段。",
+          "draw": "先画服务器与多个客户端的星形拓扑，从指定连线引出放大框。将服务器置于框内顶端，下方横排预处理与两个修正子阶段，按步骤给本地流转和远端交换分别编号。",
+          "revise": "加深左下预处理标题的黄色，错开两个子阶段边界附近的集合标记与编号。保留蓝色下载、红色上传和黑色本地路径的方向，以及十个步骤与数据子集的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "8cd2e0cfb8f7",
+      "title": "Griffin: Towards a Graph-Centric Relational Database Foundation Model",
+      "authors": "Yanbo Wang, Xiyuan Wang, Quan Gan, Minjie Wang, Qibin Yang, David Wipf, Muhan Zhang",
+      "rank": "Paper",
+      "sha256": "1b91ad17ed4416a1486fd0b3f24c52cd3dc19d2f13bdb822fce3061014b0c4f7",
+      "sourcePdfSha256": "767e1b32ac3a5abf3ab9e303f1d936e9a045030c3e2fc30e40048ead64981f09",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/8cd2e0cfb8f7.png",
+      "paper": "https://proceedings.mlr.press/v267/wang25da.html",
+      "conference": "https://proceedings.mlr.press/v267/wang25da.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 从关系表到预测子图的三栏映射",
+      "content": {
+        "zh-CN": {
+          "heading": "从关系表到预测子图的三栏映射",
+          "analysis": "灰色栏头把原始表、采样子图和模型顺次串联，红色问号持续标注目标单元。中栏的蓝绿橙虚框与右栏模型配色呼应，便于把数据范围对应到计算模块。",
+          "draw": "左侧纵排用户、购买与商品表，用键值连线跨表关联记录。中间展开目标行的邻接记录并标出时间限制，右侧把特征编码和交叉注意力接入消息传递与任务解码。",
+          "revise": "加深表间主外键连线与右侧细箭头，扩宽中栏日期字段。保持待预测评分的位置、被时间条件遮蔽的记录、三个注意力输入和分类回归分支的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "4f08f4691234",
+      "title": "RuleAdapter: Dynamic Rules for training Safety Reward Models in RLHF",
+      "authors": "Xiaomin Li, Mingye Gao, Zhiwei Zhang, Jingxuan Fan, Weiyu Li",
+      "rank": "Paper",
+      "sha256": "77ef7eb0b3b7484d382dfdadd9f1d8c09eeab53dd9dc2505e39b319b46d31ed0",
+      "sourcePdfSha256": "579f2b3416026b76c7c0d20d7996d275b99f90c43cd7ec7c5bc718695fb6b1a3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/4f08f4691234.png",
+      "paper": "https://proceedings.mlr.press/v267/li25o.html",
+      "conference": "https://proceedings.mlr.press/v267/li25o.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 从规则筛选到偏好学习的上下双线",
+      "content": {
+        "zh-CN": {
+          "heading": "从规则筛选到偏好学习的上下双线",
+          "analysis": "上层浅粉圆框把适配器训练和绿色逐条评分支路合在一起，下层复用红色圆形适配器，顺次连到模型裁判、奖励训练和强化学习。",
+          "draw": "将成对候选回答设为上下两行的共同起点，先在上框分出大规则池的评分路线并汇入所选规则，下行再展开裁判聚合与偏好数据传递。",
+          "revise": "调深蓝底框中的规则编号和绿色评分区内的数字，给下行偏好数据标签增加间隔，保留筛选条件、两条回答的分数对应和最终选择标识。"
+        }
+      }
+    },
+    {
+      "id": "d775e06e95a1",
+      "title": "Topology-Aware Dynamic Reweighting for Distribution Shifts on Graph",
+      "authors": "Weihuang Zheng, Jiashuo Liu, Jiaxing Li, Jiayun Wu, Peng Cui, Youyong Kong",
+      "rank": "Paper",
+      "sha256": "b4c4c0d6ee96a99bf309f5f694ee07b0b770a7ed0a7d8f9a75d9906fa79f182c",
+      "sourcePdfSha256": "45287fd0d3371099e85805b3fc087a880ee89ab5c9228d9c3d98308621657d3a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/d775e06e95a1.png",
+      "paper": "https://proceedings.mlr.press/v267/zheng25k.html",
+      "conference": "https://proceedings.mlr.press/v267/zheng25k.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 图拓扑变化与节点权重再分配",
+      "content": {
+        "zh-CN": {
+          "heading": "图拓扑变化与节点权重再分配",
+          "analysis": "四个虚线分格复用同一套浅蓝节点坐标，先以红叉标出边的变化，再用节点内数字、虚箭头和红柱分别承载损失、梯度流和样本权重，便于跟踪单个节点前后变化。",
+          "draw": "固定各节点的平面位置，依次绘出原图、拓扑变换、损失计算和重新赋权四个阶段。前两格在节点旁安排特征小格，后两格用数字标损失并以红柱表示权重，底部统一解释符号。",
+          "revise": "把分格顶部的流程箭头移离虚线框，为第三格的梯度虚箭头与黑色边留出间隔。逐一核对删边位置、特征遮盖、损失数字和梯度流向，保持初始等权及末格各红柱相对高度。"
+        }
+      }
+    },
+    {
+      "id": "b99da17aff5c",
+      "title": "Mechanistic Data Attribution: Tracing the Training Origins of Interpretable LLM Units",
+      "authors": "Jianhui Chen, Yuzhang Luo, Liangming Pan",
+      "rank": "Paper",
+      "sha256": "839deafa4374c673ebaeca102b2ceb7ea4e0da9f8962a59c6fa9fe33263b3f71",
+      "sourcePdfSha256": "3c60e3f706573e521bf9f269233d43d53a378edf6928efe8123d11cb1d824b52",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/b99da17aff5c.png",
+      "paper": "https://proceedings.mlr.press/v306/chen26cv.html",
+      "conference": "https://proceedings.mlr.press/v306/chen26cv.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "portrait",
+      "featured": false,
+      "keywords": "算法流程 从可解释单元定位到训练数据干预",
+      "content": {
+        "zh-CN": {
+          "heading": "从可解释单元定位到训练数据干预",
+          "analysis": "浅橙、淡蓝和薄荷绿三层横带串起单元定位、样本影响估计和干预。中层把公式和降序柱图并置，末层左右分区让训练动态与干预对照分开阅读。",
+          "draw": "沿竖向堆叠三个带标题的圆角框。先由模型结构经分析工具指向单元示意，再从语料样本引出影响函数与排序柱，末行并列展示行为分析小图和不同训练方案曲线。",
+          "revise": "放大中层公式下方两组彩色解释并减少样本文档图标的占位，为末层曲线标签留出净空。保留梯度项与参数项的对应关系、影响排序以及三种训练方案的线型与走势。"
+        }
+      }
+    },
+    {
+      "id": "a4769baced23",
+      "title": "Incremental BPE Tokenization",
+      "authors": "Shenghu Jiang, Ruihao Gong",
+      "rank": "Paper",
+      "sha256": "32c61a882d351e2435001461cceb0f3a4c402f078bfabcc18e45093b3aa5d9e9",
+      "sourcePdfSha256": "052d972f9bf453dedeedb271f491a763fac354c7fe9751db4c7b6410c007c765",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/a4769baced23.png",
+      "paper": "https://proceedings.mlr.press/v306/jiang26l.html",
+      "conference": "https://proceedings.mlr.press/v306/jiang26l.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 沿两列折返的分词预处理链",
+      "content": {
+        "zh-CN": {
+          "heading": "沿两列折返的分词预处理链",
+          "analysis": "左列白色直角框写各阶段文本状态，右列淡紫与浅橙圆角框列操作。折线把每一步接回下一行，末行以粗体和加深框线突出逐块编码。",
+          "draw": "将文本状态和处理操作分成左右两列，逐行以水平箭头配对。把处理结果从右框底部折回下一行左框上边，最后用淡紫底粗边框突出逐块执行的编码步骤。",
+          "revise": "把前两道折返线的竖直落点对准左列中心，给末行粗体文字增加左右留白。保留特殊标记切分、规范化、预分词的先后关系和逐块编码范围。"
+        }
+      }
+    },
+    {
+      "id": "78685d9ba6eb",
+      "title": "Jailbreak to Protect: Buffering and Reinforcing via Temporary Jailbreaking for Safe Fine-Tuning in Large Language Models",
+      "authors": "Seokil Ham, Jaehyuk Jang, Wonjun Lee, Changick Kim",
+      "rank": "Paper",
+      "sha256": "9017ec7827e39cb02bd1ffb72764441e0548fe1479b6c4a56f45dae9a53a8d76",
+      "sourcePdfSha256": "cdebca2349de68d1dc574875882eb279c72cad6e5fb0da6eb7101fb8568b7b33",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/78685d9ba6eb.png",
+      "paper": "https://proceedings.mlr.press/v306/ham26a.html",
+      "conference": "https://proceedings.mlr.press/v306/ham26a.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 适配器组合与训练状态分阶段图",
+      "content": {
+        "zh-CN": {
+          "heading": "适配器组合与训练状态分阶段图",
+          "analysis": "浅蓝方块和粉绿紫三种沙漏形模块区分基础权重与适配器，灰色虚线切出三个阶段。角标独立表达冻结或训练状态，同一模块跨阶段的变化容易追踪。",
+          "draw": "将准备阶段横铺全宽，在下方左右并列用户微调和微调后组合。用加号串联基础权重与不同色的适配器，给各模块放置训练状态角标，把数据类型单独置于蓝色虚线框内。",
+          "revise": "给右下绿色模块的上下投影条各增加留白，统一状态角标相对模块边框的偏移。逐一保留三阶段中的模块组合、训练与冻结归属以及对应数据类别。"
+        }
+      }
+    },
+    {
+      "id": "d7769f7538af",
+      "title": "On the Interplay of Pre-Training, Mid-Training, and RL on Reasoning Language Models",
+      "authors": "Charlie Zhang, Graham Neubig, Xiang Yue",
+      "rank": "Paper",
+      "sha256": "c666f3844b2d890bc8d0d157a217ba18e0fe0f1205ecbf9b3964675eb6f0666b",
+      "sourcePdfSha256": "787f7c6ee1cf30d198d52d052a73d54613fe66a5f9d2b420de01216aa3f5c73f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/d7769f7538af.png",
+      "paper": "https://proceedings.mlr.press/v306/zhang26en.html",
+      "conference": "https://icml.cc/virtual/2026/poster/63850",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 推理数据生成与逐步验算",
+      "content": {
+        "zh-CN": {
+          "heading": "推理数据生成与逐步验算",
+          "analysis": "三栏从依赖图与模板展开到难度区间，再落到解析后的双图对照，中栏红绿斜纹强调训练范围，末栏红色标记定位关系和运算差异。",
+          "draw": "左栏组合依赖图与语境模板生成例题，中栏上下排列外推和语境泛化设置，右栏从解答引出预测图和标准图，在差异位置标注错误类型。",
+          "revise": "移开压在生成箭头旁的变量释义框，增加中栏难度轴与研究问题之间的行距，保留两组训练覆盖范围及过程与答案联合判定条件。"
+        }
+      }
+    }
+  ]
+}

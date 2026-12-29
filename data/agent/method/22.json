@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 22,
+  "pages": 29,
+  "next": "data/agent/method/23.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "9dd108b8af25",
+      "title": "Multi-Objective Protein Optimization via Modular Diffusion Steering",
+      "authors": "Meir Roketlishvili, Felix Huber, Wenda Chu, Yisong Yue, Raul Astudillo",
+      "rank": "Paper",
+      "sha256": "7abf82f9f283521444e0ab48895427c5c279d58b891fb36b3900d85e9608d299",
+      "sourcePdfSha256": "527ee503f15f6c133ef784c5e24673e8deb60b2836a66026303472a59cbe0fc6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.28943v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/9dd108b8af25.png",
+      "paper": "https://arxiv.org/abs/2610.28943v1",
+      "conference": "https://openreview.net/forum?id=ixUogerGig",
+      "pdf": "https://arxiv.org/pdf/2610.28943v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 双目标平面上的分区采样回路",
+      "content": {
+        "zh-CN": {
+          "heading": "双目标平面上的分区采样回路",
+          "analysis": "灰色等高区域与中央蓝、粉、青三片分布构成对照，同色圆点和横向箭头将平面位置关联到右侧评价图标。底部粗黑回线独立于主线，方便追踪反馈方向。",
+          "draw": "用方形双轴图作为视觉中心，把灰色起始区域与三片彩色等高带叠放，分别用曲线指向各自标记点。对齐右侧三行标签与评价图标，沿底边预留一条完整的返回箭头。",
+          "revise": "将三个标记点的水平引线与右侧标签基线对齐，增加粉色和青色重叠处的辨识度。保持两轴标记、各点与原标签的对应关系及底部箭头的方向。"
+        }
+      }
+    },
+    {
+      "id": "27301630cb5e",
+      "title": "What You Observe Determines How You Identify Causal Effects: Evaluating Causal Models across Observational Views",
+      "authors": "Heejin Jung, Gyeongdeok Seo, Hoyoon Byun, Joseph Lee, Kyungwoo Song",
+      "rank": "Paper",
+      "sha256": "cb02604071df1e478c31729824347ef9b3fc92cb54f3a22e00cba6b8f2065281",
+      "sourcePdfSha256": "c45b8b94d3fc619c356ab98e1053a3adf7bf8c91e36e596b5b19affdcd27636e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=A4D0Gz5VV2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/27301630cb5e.png",
+      "paper": "https://openreview.net/forum?id=A4D0Gz5VV2",
+      "conference": "https://openreview.net/forum?id=A4D0Gz5VV2",
+      "pdf": "https://openreview.net/pdf?id=A4D0Gz5VV2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 固定因果结构的四种观测视图",
+      "content": {
+        "zh-CN": {
+          "heading": "固定因果结构的四种观测视图",
+          "analysis": "浅绿上区把完整因果图与四个同构小图并置，灰白节点编码变量可见性。底部绿、紫、橙三块顺次交代视图输入、模型类别和评测指标。",
+          "draw": "先锁定左边完整结构及目标效应，在右边按二乘二复制相同节点布局。只按各视图的观测条件更换节点填充，附统一图例，下沿再展开输入到评估的流程。",
+          "revise": "放大四个小图里的上下标，增强灰色观测节点与白色掩蔽节点的区分。保持所有有向边、各视图的可见变量集合及底部三项误差指标原样。"
+        }
+      }
+    },
+    {
+      "id": "1cb7cc452bb6",
+      "title": "LEGO-OPD: Factorized Teacher Composition for Multimodal On-Policy Distillation",
+      "authors": "Jaeyun Shin, Hangeol Chang, Jong Chul Ye",
+      "rank": "Paper",
+      "sha256": "f1a8ee49512e8f829a89ee49158456d96b49256d9a46d1b1e41819a09e517c57",
+      "sourcePdfSha256": "c62d2f196f6479ddefbf22f5595f820cb356a563599823d3ecb6eaa7e181f9c6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.00333v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/1cb7cc452bb6.png",
+      "paper": "https://arxiv.org/abs/2610.00333v1",
+      "conference": "https://openreview.net/forum?id=46ccnONDJU",
+      "pdf": "https://arxiv.org/pdf/2610.00333v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 视觉似然与语言先验的积木式组合",
+      "content": {
+        "zh-CN": {
+          "heading": "视觉似然与语言先验的积木式组合",
+          "analysis": "左区用蓝绿区分视觉和语言专家，灰色虚边块单列无图先验。粉色校准条横跨中部双色积木，右栏以公式和学生框收束，便于对应每个因子的来源与用途。",
+          "draw": "从视觉专家分出有图和无图两路，另一侧放纯文本专家。在下方用可拼合色块表示似然比与语言先验，将校准系数做成跨块顶条，右端依次排教师分布、蒸馏目标与学生模型。",
+          "revise": "给中部根式和顶端校准公式增加上下留白，拉开底边汇入箭头与色块边框。保留无图分母、有图分子、独立语言先验和校准指数的作用范围。"
+        }
+      }
+    },
+    {
+      "id": "1c1d07ba86f5",
+      "title": "Monosemantic Retrieval",
+      "authors": "Aishik Nagar, Bryan Wilder",
+      "rank": "Paper",
+      "sha256": "fc1fb8d736acf6e4dd13451ce1932e8492d59c625ecfd1e7adaf9fabf667765a",
+      "sourcePdfSha256": "7a41994fd377220d7eb0f50666745ff149c38e05e27a8aa5b8762bbb7121dddb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2612.27275v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/1c1d07ba86f5.png",
+      "paper": "https://arxiv.org/abs/2612.27275v1",
+      "conference": "https://openreview.net/forum?id=ODSOEKvyoC",
+      "pdf": "https://arxiv.org/pdf/2612.27275v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 单义特征检索的四格机制与评测侧栏",
+      "content": {
+        "zh-CN": {
+          "heading": "单义特征检索的四格机制与评测侧栏",
+          "analysis": "左上用彩条和稀疏圆点对照两种表示，右上橙色增益改变点径，左下显示召回重排，右下以紫圈追踪选定特征。独立窄栏收纳模型与评测范围。",
+          "draw": "用两行两列分别组织索引评分、增益训练、两阶段检索和推理时引导。让同一特征在各格保持同色，用空心点表示缺位，用点径展示权重变化。",
+          "revise": "将右下角圆点行与旁边的说明分开，给侧栏补足右侧留白，保留正负文档的组合、差值监督箭头、候选集规模与特征入库条件。"
+        }
+      }
+    },
+    {
+      "id": "a0e0a0ebc058",
+      "title": "Optimal Design for Active Preference Learning with Biased LLM Judges",
+      "authors": "Zhongman Du, Huiming Zhang, Haodong Zhu, Baochang Zhang",
+      "rank": "Paper",
+      "sha256": "d96b32c1c4a3768caf7c4e3ac3f4c8adb9b20a8402c097a86701db0a6388b1aa",
+      "sourcePdfSha256": "eace12227561bf6d8102ac728631b724e94921cc82583be472966c81bc37d567",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.38860v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/a0e0a0ebc058.png",
+      "paper": "https://arxiv.org/abs/2609.38860v1",
+      "conference": "https://openreview.net/forum?id=Wk9CEDXx8m",
+      "pdf": "https://arxiv.org/pdf/2609.38860v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 从历史偏好到主动选对与联合估计",
+      "content": {
+        "zh-CN": {
+          "heading": "从历史偏好到主动选对与联合估计",
+          "analysis": "三个竖框把查询前、样本选择和查询后分开，中栏最宽，以红紫并置的方向示意和公式比较两种目标信息，再用蓝绿色模块区分人工与评判器反馈。",
+          "draw": "左栏画出历史反馈、固定设计状态和待选样本池，中央将候选对拆成目标与偏差分量，用并排小图对比信息计算，向下接加权选对，右栏再合并两路标签。",
+          "revise": "将中央紫框的公式和箭头示意留出更大间距，放大底部设计权重标识，保留查询前结果不可见的标注、信息修正公式及选定后联合估计的顺序。"
+        }
+      }
+    },
+    {
+      "id": "6205a931f502",
+      "title": "How Linear Attention Remembers",
+      "authors": "Kichang Lee, JaeYeon Park, Songkuk Kim, JeongGil Ko",
+      "rank": "Paper",
+      "sha256": "27ad97319b95fb7b6f1c2f16ca12948e2ec942a471bfaf58a520e5a6f9e6e931",
+      "sourcePdfSha256": "25bfe0281c019179f981461f9f6a80aa6379d658dae1b04b540660420f7c5781",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=b3lZofUyGC",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/6205a931f502.png",
+      "paper": "https://openreview.net/forum?id=b3lZofUyGC",
+      "conference": "https://openreview.net/forum?id=b3lZofUyGC",
+      "pdf": "https://openreview.net/pdf?id=b3lZofUyGC#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 递归记忆的写入与读出干预",
+      "content": {
+        "zh-CN": {
+          "heading": "递归记忆的写入与读出干预",
+          "analysis": "顶排四个彩色标题按时间区分写入、状态演化、查询前和查询时，浅蓝与粉色持续区分两条运行轨迹。底部紫栏把单事实干预扩展到多事实共存。",
+          "draw": "按时间横排四栏，在每栏对齐接收与供体路径。用虚线箭头指出状态替换，末栏分两行演示输出替换和恢复。底部另画多个事实汇入同一递归状态的流程。",
+          "revise": "增加读出栏两条替换箭头旁的空白，放大状态符号的上下标。保持写入阻断、供体替换和输出恢复分别作用的节点，以及两种读出结果与原运行的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "ece1e5fdfc50",
+      "title": "Same Target, Different Origins: Aligning Latent Rollout for Consistent PDE Emulation",
+      "authors": "Xinying Li, Jing Xu, Wenjun Wang, Limei Han, Fenglei Cao, Ruoxi Jiang, Yuan Qi",
+      "rank": "Paper",
+      "sha256": "1339f47089eb6cf54914714a8a8339ebee727756b30342a72c3a809c0d2ffb43",
+      "sourcePdfSha256": "1796905fce891d8c5263c50c1316a9690be118bfd8c071eadaf304bbd8816bcf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=NSvIJnAORy",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/ece1e5fdfc50.png",
+      "paper": "https://openreview.net/forum?id=NSvIJnAORy",
+      "conference": "https://openreview.net/forum?id=NSvIJnAORy",
+      "pdf": "https://openreview.net/pdf?id=NSvIJnAORy#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 异时起点汇抵同一时刻的潜状态对齐",
+      "content": {
+        "zh-CN": {
+          "heading": "异时起点汇抵同一时刻的潜状态对齐",
+          "analysis": "两行红蓝场图从不同橙色起点出发，在绿色目标刻度上下对齐。红色虚线连接同期潜变量，绿色折线标出局部演化，浅绿公式框把两种约束放在比较位置。",
+          "draw": "画一根共用时间轴，上排先起步，下排从第二个初值起步，按时刻对齐两路场图与编解码器。目标列用竖向双箭头联系潜状态，并在相邻空白放状态和动力学损失。",
+          "revise": "加大目标时刻两块绿色潜图与上下标的距离，把随机向量注释放到竖向比较线一侧。保留两路起点错位、目标时刻重合、局部映射方向和两项范数的原式。"
+        }
+      }
+    },
+    {
+      "id": "f6d8a912b996",
+      "title": "PORTER: Edge–Cloud Residency for Persistent 3D Scene Graph Memory",
+      "authors": "Yue Chang, Yifan Tian, Jiajing Peng, Dazhi Huang, Rufeng Chen, Zhaofan Zhang, Li Chen, Sihong Xie",
+      "rank": "Paper",
+      "sha256": "f4dc82e302e1bcea9fdffe5124518c037630c75ace104bf556df940a9aeb535e",
+      "sourcePdfSha256": "9082cd42f34e49fab3c6491737aab3a738e1f4428a813dddb5150d1af0121838",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=KAHOmLtOMn",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/f6d8a912b996.png",
+      "paper": "https://openreview.net/forum?id=KAHOmLtOMn",
+      "conference": "https://openreview.net/forum?id=KAHOmLtOMn",
+      "pdf": "https://openreview.net/pdf?id=KAHOmLtOMn#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 客厅点云上的端云记忆调度",
+      "content": {
+        "zh-CN": {
+          "heading": "客厅点云上的端云记忆调度",
+          "analysis": "左侧米黄与灰色对话表现两次任务切换，中栏展示机器人和云端之间方向相反的蓝橙箭头，右侧客厅点云复用双色标注具体物体。灰色说明单列留在端侧的轻量锚点。",
+          "draw": "从两轮相隔一段时间的人机对话起笔，中间画端侧和云端两列存储内容。用橙箭头表示上传暂时无需的载荷，用蓝箭头表示取回所需载荷，在右侧三维场景中给两类物品加同色引注。",
+          "revise": "加深客厅浅色点云和灰色锚点引线，扩大端云之间的双箭头区域。保留两小时任务间隔、门窗与软装分组、上传和取回的方向，以及端侧留存标识和嵌入的说明。"
+        }
+      }
+    }
+  ]
+}

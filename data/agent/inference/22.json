@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 22,
+  "pages": 27,
+  "next": "data/agent/inference/23.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8a4bfc682b81",
+      "title": "Probe Pruning: Accelerating LLMs through Dynamic Pruning via Model-Probing",
+      "authors": "Qi Le, Enmao Diao, Ziyan Wang, Xinran Wang, Jie Ding, Li Yang, Ali Anwar",
+      "rank": "Paper",
+      "sha256": "f368efb1cdd1443c0c630cb526758708358c3ee658e774bb79912b29e09b60f0",
+      "sourcePdfSha256": "5e898d4658917225c4e5c64e5e3b8026463d61238403e2ce5434c9c07da1e739",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=WOt1owGfuN",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/8a4bfc682b81.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/b44efaa3b7a389ea56c7ee9d6589e800-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29365",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/b44efaa3b7a389ea56c7ee9d6589e800-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 四色串联的探测与剪枝双阶段图",
+      "content": {
+        "zh-CN": {
+          "heading": "四色串联的探测与剪枝双阶段图",
+          "analysis": "左侧橙色矩阵标出被选列，蓝色小网络显示探测路径。右侧紫色历史信息从上方汇入绿色大网络，空心节点让被剪位置一目了然。",
+          "draw": "左右排布带旁路的两组归一化模块，让橙色选列向蓝色探测网络传递。将两张状态矩阵并置于右上方，用紫色汇合箭头连接融合结果与下方绿色网络。",
+          "revise": "给顶部橙色重要性标注和紫色汇合线多留间隔，加深绿色阶段名，保留矩阵全部数值、虚线框所选列、空心节点及黑色旁路方向。"
+        }
+      }
+    },
+    {
+      "id": "2e08433450b0",
+      "title": "TidalDecode: Fast and Accurate LLM Decoding with Position Persistent Sparse Attention",
+      "authors": "Lijie Yang, Zhihao Zhang, Zhuofu Chen, Zikun Li, Zhihao Jia",
+      "rank": "Paper",
+      "sha256": "5fed96a900ac3d621af677146f84438932e258690928eccfb23dbe3cedbd56a7",
+      "sourcePdfSha256": "454a9e597a2a50070ae2dcebcc0405f39d7d6c1a8c0eac441b13139fa7f771b0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=EkfLaCJ7bk",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/2e08433450b0.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/11440c427f0f76f191ac06b50d7a2517-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30389",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/11440c427f0f76f191ac06b50d7a2517-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 沿层展开的两次词元选择与索引复用",
+      "content": {
+        "zh-CN": {
+          "heading": "沿层展开的两次词元选择与索引复用",
+          "analysis": "浅黄、浅绿、浅蓝三种底色分别分隔全注意力、选择与稀疏阶段，上方缓存由整列缩为三项，编号跨层重复出现，明确哪段沿用同一组选中位置。",
+          "draw": "横排网络层并在每层上方画对应的键值缓存。两处绿色选择区分别插入分数表和选中索引，让高亮行与后续蓝底各层的短缓存逐一对应，用省略号压缩重复层。",
+          "revise": "增大两张分数表的行高，把各组选中索引与上方缓存连线错开，保留第零至三十一层的标号、两次选择所在层及各自复用的索引和原始分数。"
+        }
+      }
+    },
+    {
+      "id": "e21767ef28b7",
+      "title": "Compositional Exemplars for In-context Learning",
+      "authors": "Jiacheng Ye, Zhiyong Wu, Jiangtao Feng, Tao Yu, Lingpeng Kong",
+      "rank": "Paper",
+      "sha256": "7dff6cc4dc398507c09b21e60538ee85ec07bc39dc95993407ad266b2cfe79dc",
+      "sourcePdfSha256": "096519c381ebef7d8d40815732bcd42b458306db26a7838092297e13b83c81ab",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/e21767ef28b7.png",
+      "paper": "https://proceedings.mlr.press/v202/ye23c.html",
+      "conference": "https://proceedings.mlr.press/v202/ye23c.html",
+      "pdf": "https://proceedings.mlr.press/v202/ye23c/ye23c.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 检索器训练与样例推断双栏图",
+      "content": {
+        "zh-CN": {
+          "heading": "检索器训练与样例推断双栏图",
+          "analysis": "白底推断区把测试输入和最优示例汇入黑色语言模型，浅绿训练区以蓝粉条形图并列呈现两组打分。红色反向箭头与雪花标记共同说明对齐时更新哪一侧。",
+          "draw": "把推断过程放在左栏，画出输入直达语言模型和经检索再汇入模型的两条路径。在右栏上方生成训练样例，下方分别接检索器和冻结模型，用相向的分数条及红色箭头表示对齐损失。",
+          "revise": "把左栏叠放的示例卡稍微错开，给最大后验推断标记与箭头留出空隙。保留训练栏中语言模型冻结符号、检索器更新回路、两组分数朝向及对齐损失的传递方向。"
+        }
+      }
+    },
+    {
+      "id": "a292d500a927",
+      "title": "Accelerating Iterative Retrieval-augmented Language Model Serving with Speculation",
+      "authors": "Zhihao Zhang, Alan Zhu, Lijie Yang, Yihua Xu, Lanting Li, Phitchaya Mangpo Phothilimthana, Zhihao Jia",
+      "rank": "Paper",
+      "sha256": "dbc863682398a17ae77e915e8cdbd8094a8701838894afc2c945be8a6336b42d",
+      "sourcePdfSha256": "9b91ba5429a4f4269da43890849dff65b1bb022864cae8af5319185c1faba19c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/a292d500a927.png",
+      "paper": "https://proceedings.mlr.press/v235/zhang24cq.html",
+      "conference": "https://proceedings.mlr.press/v235/zhang24cq.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "square",
+      "featured": false,
+      "keywords": "训练与推理 检索解码交替与缓存批量验证时序",
+      "content": {
+        "zh-CN": {
+          "heading": "检索解码交替与缓存批量验证时序",
+          "analysis": "深蓝、金黄、浅蓝分别标知识库检索、缓存检索和模型解码。上图交替折返，中图多出缓存和纠正支路，下方编号条把各步对应到时间轴上。",
+          "draw": "先用双行泳道画逐次检索与解码，再加入本地缓存泳道，将多条查询合并送去验证。用勾叉注明各文档是否匹配，把两条分段时序带起点对齐。",
+          "revise": "加深底部两处彩色说明，分开验证后通往缓存和末次解码的折线。保留第三次缓存失配及其纠正结果、两套步骤编号和时序条的分段长度。"
+        }
+      }
+    },
+    {
+      "id": "2e36611ad512",
+      "title": "DITTO: Diffusion Inference-Time T-Optimization for Music Generation",
+      "authors": "Zachary Novack, Julian Mcauley, Taylor Berg-Kirkpatrick, Nicholas J. Bryan",
+      "rank": "Paper",
+      "sha256": "1affa782953c1d71bec5885d2c34a6e3b477c7684b5334ca1b9acfeb67d2f198",
+      "sourcePdfSha256": "5f28ae679cd74c040b0557f7ba5a0ef9851aac871f0056d6368471732f6981a3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/2e36611ad512.png",
+      "paper": "https://proceedings.mlr.press/v235/novack24a.html",
+      "conference": "https://proceedings.mlr.press/v235/novack24a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 从频谱特征损失回溯初始噪声",
+      "content": {
+        "zh-CN": {
+          "heading": "从频谱特征损失回溯初始噪声",
+          "analysis": "左端红色等高线标出初始点和更新点，黑色实线串起扩散、频谱与特征损失，红色虚线反向贯穿蓝框。下方目标特征单独入框，便于区分两路输入。",
+          "draw": "先在等高线图上标出优化前后的点，再按编号横排文本条件、扩散模块、频谱和特征提取。将目标特征放在损失下方，用红色虚线沿上缘画出反向路径。",
+          "revise": "抬高红色虚线给梯度符号留空，把扩散框下方的中间状态与回线分开。保留锁形标记、五步编号、损失的两个输入和初始噪声的更新方向。"
+        }
+      }
+    },
+    {
+      "id": "9e02be188d74",
+      "title": "Learning to Infer Generative Template Programs for Visual Concepts",
+      "authors": "R. Kenny Jones, Siddhartha Chaudhuri, Daniel Ritchie",
+      "rank": "Paper",
+      "sha256": "d1b92009c5d9c053ce3bbcdd56d1142bc77cf8f98c9b411020aa86831c72233f",
+      "sourcePdfSha256": "8fd076b1902fc0a4223e9316e10e97b126b48647372cea82d22e511e9ea284c4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/9e02be188d74.png",
+      "paper": "https://proceedings.mlr.press/v235/jones24a.html",
+      "conference": "https://proceedings.mlr.press/v235/jones24a.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 三色图形共享模板与程序展开",
+      "content": {
+        "zh-CN": {
+          "heading": "三色图形共享模板与程序展开",
+          "analysis": "红蓝绿三组几何图形从左侧输入贯穿到底部执行结果。黄色网络框与灰色指令块交替，公共模板置顶，个别结构和参数逐行展开，显示哪些程序片段由各样本共享。",
+          "draw": "先按颜色逐行编码几何图形，将编码合并后在右上生成一条模板。把模板分至三条结构展开路径，再于下半幅逐行填充变量，附完整指令和与输入对应的执行图形。",
+          "revise": "加深跨区折返的浅黄虚线，在长程序与参数行之间留出固定行距。保持占位符索引、每组变换参数、指令次序以及红蓝绿输入与生成图形的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "e93e5b6b71e2",
+      "title": "Can Transformers Reason Logically? A Study in SAT Solving",
+      "authors": "Leyan Pan, Vijay Ganesh, Jacob Abernethy, Chris Esposo, Wenke Lee",
+      "rank": "Paper",
+      "sha256": "ccd4ca94fa9be58cadf5c72447610de3430bcf312c95b876eeab9b668d3fa39b",
+      "sourcePdfSha256": "5b3b41f925befa479cecba657cccf84e4afc14888d3b0cd08d0d47c4873234de",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/e93e5b6b71e2.png",
+      "paper": "https://proceedings.mlr.press/v267/pan25d.html",
+      "conference": "https://proceedings.mlr.press/v267/pan25d.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 从逻辑子句追踪假设与回溯",
+      "content": {
+        "zh-CN": {
+          "heading": "从逻辑子句追踪假设与回溯",
+          "analysis": "上方两排淡黄子句与下方三行推理记录隔线相对。蓝紫假设、黄褐推导和红色冲突沿黑箭头展开，淡色曲线进一步指明推导依赖的输入子句。",
+          "draw": "将输入公式切分为独立子句框并保留逻辑连接符。下方按尝试顺序分行，操作说明写在等宽输出符号上方，逐步连接假设、推导、回溯和最终判断。",
+          "revise": "调深黄色说明文字，把跨行的子句引线绕开中部标题及节点文字。逐项保留正负号、变量下标、两次冲突后的学习内容和最后的满足性判断。"
+        }
+      }
+    },
+    {
+      "id": "6d0b8512de93",
+      "title": "Flow of Reasoning: Training LLMs for Divergent Reasoning with Minimal Examples",
+      "authors": "Fangxu Yu, Lai Jiang, Haoqiang Kang, Shibo Hao, Lianhui Qin",
+      "rank": "Paper",
+      "sha256": "0bac0013504e9af8a06aaf5d8f15d5570f2f8582ea0611e10eade0e7f3518bc6",
+      "sourcePdfSha256": "0b61a7f83ec6925318d058de14baeebc46dd627ff30b849b70d9039e14b37d2c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/6d0b8512de93.png",
+      "paper": "https://proceedings.mlr.press/v267/yu25k.html",
+      "conference": "https://proceedings.mlr.press/v267/yu25k.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 六类任务的分叉与汇合路径",
+      "content": {
+        "zh-CN": {
+          "heading": "六类任务的分叉与汇合路径",
+          "analysis": "浅黄首栏用黑、蓝、红三类箭头叠加展示算术解题路径，其余灰底栏各自使用积木、色格或文字节点。底部的勾叉使跨任务的终点判断易于对照。",
+          "draw": "根据各题分支数量分配列宽，横排六幅有向图。首列叠画三种方法的路径和出现次数，其他列保留领域特有的状态表示，将操作标在连线旁，终点下方写任务名。",
+          "revise": "给首栏的彩色倍数标注增加间隔，压缩底部说明与任务名之间的空白，调深灰色说明。保留各列的分支汇合结构、采样次数、具体状态和正误标记。"
+        }
+      }
+    }
+  ]
+}

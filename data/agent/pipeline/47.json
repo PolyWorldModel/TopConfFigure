@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 47,
+  "pages": 56,
+  "next": "data/agent/pipeline/48.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "39c248ebf262",
+      "title": "WavNAF: Learning Wave Propagation Priors for Neural Acoustic Fields",
+      "authors": "Taeho Kim, Hyunjun Kim, Minkyu Lee, SuBeen Lee, Inkyu An, Jae-Pil Heo",
+      "rank": "Paper",
+      "sha256": "5f353ecd51e9a940b831441cf78bd84b49d68546954f7b7d12ad7ca48b5d0cb2",
+      "sourcePdfSha256": "753c79785b11f97d845ccc8be474cce376ced2f7f70a91c94f77e3f2336fa0d4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2612.08113v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/39c248ebf262.png",
+      "paper": "https://arxiv.org/abs/2612.08113v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/150632",
+      "pdf": "https://arxiv.org/pdf/2612.08113v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 从密度网格到声场频谱的分层流程",
+      "content": {
+        "zh-CN": {
+          "heading": "从密度网格到声场频谱的分层流程",
+          "analysis": "顶部绿蓝紫模块用薄层切片串起参数网格、声压序列和频谱结果，底部同色展开三组计算。橙色强调特定时刻的声压图与特征条，有助于跟踪查询。",
+          "draw": "用一条总览横带列出网格、模拟、表示与声场结果，向下用同色尖角连接细节区。下层从体素投影展开到声压堆栈，取出查询切片并与位置特征并列送至右侧预测模块。",
+          "revise": "把顶栏各公式编号和切片缩图之间的间距统一，给下方时刻索引与归一化路径留出独立行。保留声源和麦克风的位置、方向两类编码以及单个频谱单元与汇总图的区别。"
+        }
+      }
+    },
+    {
+      "id": "dac9d2138d64",
+      "title": "Retrieval-Augmented Diffusion Modeling for Stochastic Discount Factor Portfolios",
+      "authors": "Kelvin J. L. Koa, Xinyang Li, Ke-Wei Huang",
+      "rank": "Paper",
+      "sha256": "ebea8df8a1be6c204c5244ea324a169c893b49cc9044bb4e4344d8b85ea1670b",
+      "sourcePdfSha256": "9929a78ae2a0a880d2bab659c7f4be95f36bde19a6101876becd4ad88e9a1b2a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.35086v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/dac9d2138d64.png",
+      "paper": "https://arxiv.org/abs/2609.35086v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/154413",
+      "pdf": "https://arxiv.org/pdf/2609.35086v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 价格与新闻双路检索增强扩散",
+      "content": {
+        "zh-CN": {
+          "heading": "价格与新闻双路检索增强扩散",
+          "analysis": "四格黑框用浅绿、蓝、橙和粉色标题区分模块，价格与文本在编码、噪声检索和扩散中保持上下两轨，末格以橙色表征接入权重与收益运算。",
+          "draw": "将双模态编码器与上下文检索并排放在上行，画出双线性汇合和两套相似片段统计。左下复用两行圆节点表示扩散步骤，右下用列向量和乘号呈现权重、观测收益与优化目标。",
+          "revise": "加深跨格连接的灰色虚箭头，并为检索统计量的上下标预留更宽间隔。价格和新闻对应的均值方差、扩散步方向、两列向量数值及目标函数要保持一致。"
+        }
+      }
+    },
+    {
+      "id": "ae90b281c8f8",
+      "title": "Recovery-Directed Symbolic Distillation of Neural Likelihoods",
+      "authors": "Kianté Fernandez, Xinwei Li",
+      "rank": "Paper",
+      "sha256": "4ec0f61ea99bea6dae71dcce2298a896530bf91a72b01dcb3cbea04f9d6b9498",
+      "sourcePdfSha256": "f8b25267d40cb153fbae420af00cb3c89e7c32abee0ee971153359844acec2a7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.32409v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/ae90b281c8f8.png",
+      "paper": "https://arxiv.org/abs/2609.32409v1",
+      "conference": "https://openreview.net/forum?id=V8MDFQbPcY",
+      "pdf": "https://arxiv.org/pdf/2609.32409v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 符号蒸馏与参数恢复的回转流程",
+      "content": {
+        "zh-CN": {
+          "heading": "符号蒸馏与参数恢复的回转流程",
+          "analysis": "深浅蓝色竖条把数据划成三部分，实线向右连接生成模型、神经代理和符号搜索。右下蓝色网格用红粉两点对照参数位置，底行箭头反向经过校准返回估计式。",
+          "draw": "在上排左端绘制采样分布与一条模拟轨迹，紧接分层数据条和推断网络。右端上下叠放表达式树、优化目标与参数网格，沿下排向左连接候选筛选、校准及最终估计。",
+          "revise": "将右侧回箭头移出粉色公式框，错开网格旁的两条彩色指示线。保留各数据划分的虚线去向、真实参数与极值位置的差别和筛选前后的函数集合标记。"
+        }
+      }
+    },
+    {
+      "id": "06176407f7e4",
+      "title": "Improve Large Language Model Systems with User Logs",
+      "authors": "Changyue Wang, Weihang Su, Qingyao Ai, Xingzhao Yue, Rui Zhang, Xiaojia Chang, Yiqun Liu",
+      "rank": "Paper",
+      "sha256": "463dcbf82f826b02be75c024fdd778a83f593dac8e744894398e95465645d514",
+      "sourcePdfSha256": "21f2223f74322f433078432622188786f4e21896ced1a11e68d4bfccf5b6f772",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=e7mxvL0i2r",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/06176407f7e4.png",
+      "paper": "https://openreview.net/forum?id=e7mxvL0i2r",
+      "conference": "https://openreview.net/forum?id=e7mxvL0i2r",
+      "pdf": "https://openreview.net/pdf?id=e7mxvL0i2r#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 从用户反馈分流到专家与评议模块",
+      "content": {
+        "zh-CN": {
+          "heading": "从用户反馈分流到专家与评议模块",
+          "analysis": "灰底左区以红色编号串起日志处理步骤，仪表下方的绿黄支路区分认知差距。右侧浅黄推理区复用两种颜色，并以独立蓝线标出无匹配时的去向。",
+          "draw": "将原始问答、反馈蒸馏和聚类沿左区上排铺开，下方用仪表向两种训练模块分流。在右区从新请求向下画匹配过程，让专家、未匹配及评议三路各自指向对应回答。",
+          "revise": "加深高低差距两支浅色箭头，拉开评议建议与初始回答的并行线路。保留验证后转入反思训练的分支、未匹配时的直接生成路径及聚类与匹配之间的虚线。"
+        }
+      }
+    },
+    {
+      "id": "fcc45665a408",
+      "title": "Learning What to Remember: Long-horizon Counterfactual Memory Optimization",
+      "authors": "Jiaming Tang, Mingyan Liu, Armin Sarabi",
+      "rank": "Paper",
+      "sha256": "78c6506d8a240227ce7d390b0e6f1ff72f47d8144a12e938cd88f1556965333d",
+      "sourcePdfSha256": "d7a95de1d3a40a825daef3d17c667bcfce2f55039e89c2f0d357c9a6eb82b886",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=1xjSetmIGX",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/fcc45665a408.png",
+      "paper": "https://openreview.net/forum?id=1xjSetmIGX",
+      "conference": "https://openreview.net/forum?id=1xjSetmIGX",
+      "pdf": "https://openreview.net/pdf?id=1xjSetmIGX#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 记忆状态逐步改写与反事实反馈",
+      "content": {
+        "zh-CN": {
+          "heading": "记忆状态逐步改写与反事实反馈",
+          "analysis": "橙色记忆链在顶端横向传递，蓝色读取器按时间步向下对齐，浅绿目标带引回左侧优化模块。最上方橙色虚线越过整条链，将对照作用与实际更新区分开。",
+          "draw": "用交替的状态小框和写入器搭建横向时间轴，每个时间步垂直排输入合并点、读取器、输出与目标。在上方加虚线对照支路，从目标带左端引回更新模块。",
+          "revise": "加大顶端虚线与叠放状态框的间隔，让每个合并点落在相应读取器的中轴线上。保留各时刻下标、写入与读取的训练状态和反事实对照箭头的起止位置。"
+        }
+      }
+    },
+    {
+      "id": "86a345f88985",
+      "title": "Rubric-Aware On-Policy Self-Distillation for LLM Personalization",
+      "authors": "Yilun Qiu, Xiaoyan Zhao, Chengbing Wang, Cilin Yan, Rui Zu, Wanyang Zhang, Xiaolong Jiang, Jiayin Cai, Yang Zhang",
+      "rank": "Paper",
+      "sha256": "2074a7446077b2d4800eaf87fb1d2a862c498701e3bd06bec09799b8a716c2b0",
+      "sourcePdfSha256": "8d154bca6de98be974a737d5ad0f302d9f68a4c77056314f52f3d7731cb5a201",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.35262v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/86a345f88985.png",
+      "paper": "https://arxiv.org/abs/2609.35262v1",
+      "conference": "https://openreview.net/forum?id=LUrQEH43d5",
+      "pdf": "https://arxiv.org/pdf/2609.35262v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 评分准则筛选与逐词蒸馏双层图",
+      "content": {
+        "zh-CN": {
+          "heading": "评分准则筛选与逐词蒸馏双层图",
+          "analysis": "浅蓝上栏用绿色和蓝色区分学生与教师的输入，灰底曲线逐列对齐词元分布。下栏在判分节点分出红绿两条分支，绿色上行箭头说明哪些样本进入蒸馏。",
+          "draw": "将提问与用户准则排成两行，按各自去向连接学生和教师。在学生采样序列下方并列两排小分布图，右侧画策略更新回路。下层另画教师验证与阈值分流，把通过的数据连回上层。",
+          "revise": "给学生生成的词元与两排分布之间增添留白，移开上缘策略回线和文字。保留教师单独接收准则、两排分布的时间对应和阈值相等时进入保留集的条件。"
+        }
+      }
+    },
+    {
+      "id": "080a046702bc",
+      "title": "Efficient RLVR Scheduling via Graph-Structured Online Difficulty Estimation",
+      "authors": "Zhizhao Liu, Zhiliang Tian, Xi Wang, Zhihua Wen, Yihang Xiong, Zhiquan Lai, Dongsheng Li",
+      "rank": "Paper",
+      "sha256": "ff682a76024dcf9f7dfb6d926ae10261af1eece27603e9c3ad65bdb3ce899fa6",
+      "sourcePdfSha256": "d44407323bffef8c380a248933b50353b649ff108c7e9bb8312c39c157e1268f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=93WJUnP2GC",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/080a046702bc.png",
+      "paper": "https://openreview.net/forum?id=93WJUnP2GC",
+      "conference": "https://openreview.net/forum?id=93WJUnP2GC",
+      "pdf": "https://openreview.net/pdf?id=93WJUnP2GC#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 从样本关系图到难度调度的反馈环",
+      "content": {
+        "zh-CN": {
+          "heading": "从样本关系图到难度调度的反馈环",
+          "analysis": "左侧窄栏串起策略迭代，右侧蓝框展示样本图，橙框并排放置潜变量模型与在线推断，底部红黄绿簇色贯穿样本分配和难度估计。",
+          "draw": "先把相似度矩阵与聚类图横向相接，中段并列画出分布假设、逐次近似和参数更新，底部逐例展示簇概率到估计值的映射，并将结果接回策略迭代。",
+          "revise": "增大顶部标题和边框间的空隙，分开右侧更新公式与弧线注释，保留簇色映射、每个样本的概率和估计值，以及预算与采样率两条不同曲线。"
+        }
+      }
+    },
+    {
+      "id": "e3825f1d5ef3",
+      "title": "\\textit{MedGym}: A Unified Benchmark for Dynamic Medical Treatment Reinforcement Learning",
+      "authors": "Yuepeng Wang, Ken Kawano, Yoshihiko Fujisawa, Yongqi Zhou, Akifumi Wachi, Mehrshad Sadria, Lei Zhou, Richard Weiss, Katsuki Fujisawa, Ying Chen, Xin Liu, Kyoung-Sook Kim, Xiao Hu, Sebastien Gros, Xun Shen",
+      "rank": "Paper",
+      "sha256": "a470a3097a65fbbc032055360e6ca4ec67b8fa4fa1f7728e9fe345372e4873aa",
+      "sourcePdfSha256": "051a47db63bbc11978e3f143b8ecf7d16e970bc74964c3a52b954c809a487c6a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=pMH2TPrjT9",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/e3825f1d5ef3.png",
+      "paper": "https://openreview.net/forum?id=pMH2TPrjT9",
+      "conference": "https://openreview.net/forum?id=pMH2TPrjT9",
+      "pdf": "https://openreview.net/pdf?id=pMH2TPrjT9#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 统一仿真环境下的在线与离线评估",
+      "content": {
+        "zh-CN": {
+          "heading": "统一仿真环境下的在线与离线评估",
+          "analysis": "左侧绿色数据柱与杏色连续时间模型构造粉色环境，中间上下两路以蓝紫和浅青卡片区分学习方式。右侧同一评估栏承接两路，便于核对其共同指标。",
+          "draw": "先用一列自上而下构造仿真环境，再将其分送到并列对齐的在线交互与离线训练两行。在线策略与离线环境之间加一条向下连接，两行共同接到右侧评价栏。",
+          "revise": "将中部行为策略说明与竖直箭头拉开，在右栏分行列出指标及控制比较项。保留在线双向交互、离线数据生成方向、可替换数据源虚线及原有指标名称。"
+        }
+      }
+    }
+  ]
+}

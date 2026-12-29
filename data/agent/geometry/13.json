@@ -1,7 +1,7 @@
 {
   "purpose": "geometry",
   "page": 13,
-  "pages": 24,
+  "pages": 30,
   "next": "data/agent/geometry/14.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -12,6 +12,37 @@
     "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
   },
   "items": [
+    {
+      "id": "2e06269482e7",
+      "title": "Efficient and Scalable Graph Generation through Iterative Local Expansion",
+      "authors": "Andreas Bergmeister, Karolis Martinkus, Nathanaël Perraudin, Roger Wattenhofer",
+      "rank": "Poster",
+      "sha256": "7f8822f19fb2e3559da8ab13618d7b23e3c8d3f577d89cc03c6b14d1016bdc10",
+      "sourcePdfSha256": "e02b05fa03dbe2e48ba4df5f17f20a7f2b16160d84501414e4683a67ac61ce06",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2312.11529",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/2e06269482e7.png",
+      "paper": "https://arxiv.org/abs/2312.11529",
+      "conference": "https://iclr.cc/virtual/2024/poster/19545",
+      "pdf": "https://arxiv.org/pdf/2312.11529#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Coarsening",
+      "content": {
+        "zh-CN": {
+          "heading": "节点收缩与反向扩展的四步图",
+          "analysis": "从左至右五个图依次缩为单点，彩色轮廓与连边标出将被合并的节点，下一层填色承接合并关系。上下反向长箭头区分粗化与扩展细化。",
+          "draw": "在浅灰横带上排布从 G₀ 到 G₄ 的五级图，按节点数量逐级收窄白底画框。给同一收缩集配相同描边，下一层沿用作填充色，另绘相向的粗化和生成箭头。",
+          "revise": "减薄上下灰箭头并加深箭头内文字，给最右单点图补足外侧留白。沿层级逐一核对彩色边与下一图节点的映射，尤其保留未合并节点的独立身份。"
+        }
+      }
+    },
     {
       "id": "b427d9bea0dd",
       "title": "Automating the Selection of Proxy Variables of Unmeasured Confounders",
@@ -226,37 +257,6 @@
           "analysis": "左侧直线穿过橙色插值点连接绿蓝端点，右侧灰色流形以两条弧线表现不同映射。中部向右的解码箭头与向左的拉回度量箭头交代约束来源。",
           "draw": "在左右两空间重复绘制三簇彩点。潜空间只画一条线性插值路径，参数空间从相同端点引出两条过不同橙点的曲线，中间标注解码器和度量正则项。",
           "revise": "将右图两条曲线的名称移到各自弧段旁，避开端点参数下标。给中央正则公式加宽排版，检查拉回度量与解码方向相反，两个橙点仍分属不同路径。"
-        }
-      }
-    },
-    {
-      "id": "1b7044dc3f9c",
-      "title": "An Efficient Algorithm for Thresholding Monte Carlo Tree Search",
-      "authors": "Shoma Nameki (1), Atsuyoshi Nakamura (2), Junpei Komiyama (3 and 4), Koji Tabata (5) ((1) Graduate School of Information Science and Technology, Hokkaido University, (2) Faculty of Information Science and Technology, Hokkaido University, (3) Mohamed bin Zayed University of Artificial Intelligence (MBZUAI), (4) RIKEN AIP, (5) Research Institute for Electronic Science, Hokkaido University)",
-      "rank": "Poster",
-      "sha256": "f14775806a6eab5d5bc6db3b91a7adbd508cbaa2cac1e08fd72543d7d82a4503",
-      "sourcePdfSha256": "5d92c3797bba4a6bef80e76327bb91262c8a8e56d466bbbc87a0746621886367",
-      "license": "CC-BY-4.0",
-      "rightsEvidence": "https://arxiv.org/abs/2601.22600",
-      "venue": "NeurIPS",
-      "year": 2026,
-      "image": "gallery/2026/NeurIPS/1b7044dc3f9c.png",
-      "paper": "https://arxiv.org/abs/2601.22600",
-      "conference": "https://neurips.cc/virtual/2026/poster/153387",
-      "pdf": "https://arxiv.org/pdf/2601.22600#page=5",
-      "pdfPage": 5,
-      "reference": "Figure 1",
-      "version": "arXiv",
-      "category": "geometry",
-      "layout": "landscape",
-      "featured": false,
-      "keywords": "",
-      "content": {
-        "zh-CN": {
-          "heading": "六叶极值树与采样权重对位",
-          "analysis": "黑白树图以一个取大根节点连接两个取小节点，每支各有三个叶子。下方两行数字直接按叶列对齐，左上角另列阈值、置信参数与总量公式。",
-          "draw": "画一棵三层极值树，在圆内填节点值、圆外注取大取小规则。每个叶下垂直排放归一化权重及其乘以总量的结果，左侧统一写行名和参数定义。",
-          "revise": "给左上计算式和根节点之间留白，两个取小标签向右平移避开斜边。用等宽数字对齐六列权重及对应数量，保留右侧三个叶下方的全部零值。"
         }
       }
     }

@@ -1,7 +1,7 @@
 {
   "purpose": "geometry",
   "page": 22,
-  "pages": 24,
+  "pages": 30,
   "next": "data/agent/geometry/23.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -12,6 +12,37 @@
     "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
   },
   "items": [
+    {
+      "id": "77464a579826",
+      "title": "Geometry of Lightning Self-Attention: Identifiability and Dimension",
+      "authors": "Nathan W. Henry, Giovanni Luca Marchetti, Kathlén Kohn",
+      "rank": "Poster",
+      "sha256": "adefffe4eeae4a97732647e9035e4ec2e4aa3f255a2d2ec00bd3c1d12f8d6d41",
+      "sourcePdfSha256": "e6dfe54769c24441f78bf32e5ec60137c9887bdb128f9bbb470d29d30b18d363",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2408.17221",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/77464a579826.png",
+      "paper": "https://arxiv.org/abs/2408.17221",
+      "conference": "https://iclr.cc/virtual/2025/poster/29285",
+      "pdf": "https://arxiv.org/pdf/2408.17221#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "折叠曲面的两处注意力切片示例",
+          "analysis": "蓝色明暗交替勾出曲面折叠，橙色实线和点线沿曲面延伸。两个黑点各经弧形箭头指向右侧一组三节点连弧图，建立几何位置与机制示意的对应。",
+          "draw": "在深蓝光照曲面上绘制橙色截线，按原图分段切换实线和点线。选取上下两处样点，借黑色引箭接到右栏等宽的三节点图，用深浅蓝区分两组连弧。",
+          "revise": "让下方黑色引箭的切线避开曲面暗部，箭头停在三节点图左侧。对照橙线穿过折叠处的顺序，保持实线与点线的切换位置，别把虚段描成可见轮廓。"
+        }
+      }
+    },
     {
       "id": "e91543ab63a7",
       "title": "L2G-NET: Local to Global Spectral Graph Neural Networks via Cauchy Factorizations",
@@ -226,37 +257,6 @@
           "analysis": "菱形平面前缘的红星是查询，左右蓝绿虚线弧指向近处圆点或远处四角星。越远的虚线椭圆覆盖越多灰点，表示以更粗的簇质心近似。",
           "draw": "在倾斜平面上铺灰色键点，把查询放在前方中央。近邻逐点连细弧，远处用不同尺度的虚线椭圆成簇，让两侧弧线落在蓝绿两组对应的四角星质心上。",
           "revise": "将红星附近的出射弧分开起笔，提高远处灰键与白底的对比。保留近处箭头落在圆点、远处落在四角星的区别，图例中明确两种星形的尖角数。"
-        }
-      }
-    },
-    {
-      "id": "acb1b7a917fa",
-      "title": "Manifold-Aware Perturbations for Constrained Generative Modeling",
-      "authors": "Katherine Keegan, Lars Ruthotto",
-      "rank": "Spotlight",
-      "sha256": "382bffea750375df283b7399480d345dc83801a1d705d1da2baedadebd1bec5c",
-      "sourcePdfSha256": "a75f5cf700267bb14d2c545afdc7d1f693ffa26b916637a55dc88a643b0cebba",
-      "license": "CC-BY-4.0",
-      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
-      "venue": "ICML",
-      "year": 2026,
-      "image": "gallery/2026/ICML/acb1b7a917fa.png",
-      "paper": "https://proceedings.mlr.press/v306/keegan26a.html",
-      "conference": "https://icml.cc/virtual/2026/poster/63710",
-      "pdf": "",
-      "pdfPage": 2,
-      "reference": "Figure 1",
-      "version": "PMLR",
-      "category": "geometry",
-      "layout": "wide",
-      "featured": false,
-      "keywords": "",
-      "content": {
-        "zh-CN": {
-          "heading": "直线与螺旋上的法向扰动投影",
-          "analysis": "两行分别展示直线和螺旋，五列从原始密度推进到两种噪声及各自投影。淡蓝点云表示扰动，橙色双向箭头显示局部法向，末两列列出密度误差。",
-          "draw": "按相同尺度复刻两种流形，首列和末两列用紫黄渐变表达曲线上密度。中间对照各向同性散点与仅沿法向的散点，后者附逐点转向的双箭头，投影下方写原误差。",
-          "revise": "增加末两列标题间距，将两行误差值分别对齐到投影图中心。沿螺旋逐个核对橙箭头垂直于局部切线，保持直线与螺旋各自的可达半径标注。"
         }
       }
     }

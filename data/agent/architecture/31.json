@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 31,
+  "pages": 66,
+  "next": "data/agent/architecture/32.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "4f37ea8ebbeb",
+      "title": "NetMoE: Accelerating MoE Training through Dynamic Sample Placement",
+      "authors": "Xinyi Liu, Yujie Wang, Fangcheng Fu, Xupeng Miao, Shenhan Zhu, Xiaonan Nie, Bin CUI",
+      "rank": "Paper",
+      "sha256": "294eef7a240fdeabb5cd1a8190529e7ecb674601e9e1ce262aab55d79c43ff1a",
+      "sourcePdfSha256": "ad0685ecbc8a0b2e11db503cdfd9685a0e102277ab790c728c279ae430da10ce",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=1qP3lsatCR",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/4f37ea8ebbeb.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/e0c256700465c158de71081b4cf5e8c3-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/31182",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/e0c256700465c158de71081b4cf5e8c3-Paper-Conference.pdf#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 跨设备分发与汇集的双横带",
+      "content": {
+        "zh-CN": {
+          "heading": "跨设备分发与汇集的双横带",
+          "analysis": "黑色细框按设备纵向划分，绿色注意力与蓝色门控整齐重复。粉色分发和汇集长条横跨多列，包夹橙色专家，使数据并行区和模型并行区的边界容易辨认。",
+          "draw": "画出首两台与最后一台设备并用省略号连接，逐列放入注意力、门控、两个专家和输出。以跨列横带表示两次全互联通信，另用横向虚框在右边标注两类并行范围。",
+          "revise": "将专家编号改成横排，放宽设备列，让横带上下的细连线在端点处留有间隙。保留设备总数与专家数的索引关系、每台两个不同专家及先分发后汇集的顺序。"
+        }
+      }
+    },
+    {
+      "id": "23b22ff0df2e",
+      "title": "Partition Generative Modeling: Masked Modeling Without Masks",
+      "authors": "Justin Deschenaux, Lan Tran, Caglar Gulcehre",
+      "rank": "Paper",
+      "sha256": "43e84e86d9a91b860c4c708154761c836e80c0fe1e0b520b09a604c146bce5e0",
+      "sourcePdfSha256": "330c76a22417c30402d0dae93f4129c23c72463c94fadd130f08c83dab4d2300",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.18883v3",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/23b22ff0df2e.png",
+      "paper": "https://arxiv.org/abs/2505.18883v3",
+      "conference": "https://iclr.cc/virtual/2026/oral/10006830",
+      "pdf": "https://arxiv.org/pdf/2505.18883v3#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 分组交换网络的总览与逐层展开",
+      "content": {
+        "zh-CN": {
+          "heading": "分组交换网络的总览与逐层展开",
+          "analysis": "左栏用淡紫模块自下而上串起编码、交换和解码，右栏以虚线划出同标号的三层。红蓝嵌入块和浅绿注意力模块把分组关系与计算操作区分开。",
+          "draw": "将主干层按输入至输出从底向上排列，在右侧为每层画一条横向计算路径。用红蓝交错方块表示位置分组，以独立橙色序列标明初始化查询，画出查询、键、值各自的来源。",
+          "revise": "给上下两处较长的残差回路增加留白，放大中层查询初始化说明。保留编码器同组连线、交换层的跨组信息及解码器交叉注意力，勿给解码器增画自注意力。"
+        }
+      }
+    },
+    {
+      "id": "6626865dcc2f",
+      "title": "Triple-BERT: Do We Really Need MARL for Order Dispatch on Ride-Sharing Platforms?",
+      "authors": "Zijian Zhao, Sen Li",
+      "rank": "Paper",
+      "sha256": "b0f1ab281371d10f31348f775bd180fdf9742215389346f14c8956839d51ce5c",
+      "sourcePdfSha256": "d26507fe2d35c2b43ea50a6ec93699a2a801fe07e41c7fc5c0bec5f9d9ae8ddd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=symgW6FhA6",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/6626865dcc2f.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/f9a2243223a8d325008b642ea7a2c254-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007020",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/f9a2243223a8d325008b642ea7a2c254-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 订单调度的两条匹配路径与状态回流",
+      "content": {
+        "zh-CN": {
+          "heading": "订单调度的两条匹配路径与状态回流",
+          "analysis": "青色司机和粉色订单在左右两端复用，中间虚框分为逐对估值和集中计算两层。两种矩阵接到相同形式的二部图，外圈状态更新线说明分配如何影响下一轮。",
+          "draw": "左侧上下排司机池和订单池，给订单加入与过期移除各留一个竖向接口。上支画逐对估值网络，下支画池内对象的联合输入，两支经过各自矩阵和匹配图后指向右侧分配示例。",
+          "revise": "把最上方状态回路线与虚线框拉开，增大矩阵索引和优化目标小字。维持两条路径各自的矩阵含义、二部匹配关系和新增与删除订单的相反箭头。"
+        }
+      }
+    },
+    {
+      "id": "d2eeabb0c315",
+      "title": "WAVE: Learning Unified & Versatile Audio-Visual Embeddings with Multimodal LLM",
+      "authors": "Changli Tang, Qinfan Xiao, Ke Mei, Tianyi Wang, Fengyun Rao, Chao Zhang",
+      "rank": "Paper",
+      "sha256": "f597b8b79b817b3c7979880f13e474386f5f2781ae0cba4d4f79088019b16d90",
+      "sourcePdfSha256": "a9c037722c3c722e51acbeaad4cbfb51c69bd03b22c66dcb701c0f9ec8c9cb5d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=MiV3WXDYJb",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/d2eeabb0c315.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/648631aac2e6d9f139f4b309b8a4d08a-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009925",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/648631aac2e6d9f139f4b309b8a4d08a-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 多模态词元拼接与末位表示分流",
+      "content": {
+        "zh-CN": {
+          "heading": "多模态词元拼接与末位表示分流",
+          "analysis": "底部粉、黄、绿、灰四色编码器对应四行输入组合，上方蓝色层条把各层末词元汇成竖列。右边用直通与青色融合模块分开纯文本和多模态的表示路径。",
+          "draw": "按由下向上的阅读顺序排原始输入、编码器、词元序列与多层语言模型。让各层末位输出沿右侧纵列对齐，纯文本取末层输出，其他输入经梯形融合模块接到共同的任务列表。",
+          "revise": "拉开中间词元序列与图例边框，给分支条件留出独立行距。保持语音与音频事件的不同配色、各输入组合的顺序、纯文本只用末层以及多模态汇集各层末位的区别。"
+        }
+      }
+    },
+    {
+      "id": "7df5210fd16d",
+      "title": "3DSMT: A Hybrid Spiking Mamba-Transformer for Point Cloud Analysis",
+      "authors": "Zhiming Zhou, Yong He, Qiaoyun Wu, Chaoxu Mu, Ajmal Mian",
+      "rank": "Paper",
+      "sha256": "b8e13923dcdf29ea240bd2128cd630bc7a113a1d2a92c8abd2ca675fb60e5bc8",
+      "sourcePdfSha256": "d9556c21b492a5d741cd59bb1d01b233bb4361bae4354b8057713d089b880b6f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=KkoS6y0pHP",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/7df5210fd16d.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/27c8b849acba6793f0b73f7ee7ea7397-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010096",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/27c8b849acba6793f0b73f7ee7ea7397-Paper-Conference.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 点云脉冲主干与三级子模块放大",
+      "content": {
+        "zh-CN": {
+          "heading": "点云脉冲主干与三级子模块放大",
+          "analysis": "上方虚线框贯穿点云、嵌入和任务头，下方以黄绿竖框定位主模块，再用粉、青、橙三块展开运算，色带把细节连回来源。",
+          "draw": "把点云分组与重复混合块串成顶部主链，右上列运算符图例，下方竖排嵌入和混合结构，用三条半透明色带引出各自放大的子模块。",
+          "revise": "给顶层任务头和图例之间增加留白，把红色中间变量移离运算节点，保持分层抽取位置、跳接路径和加减乘符号的区别。"
+        }
+      }
+    },
+    {
+      "id": "84a87a3a0c32",
+      "title": "Autoregressive Models Rival Diffusion Models at ANY-ORDER Generation",
+      "authors": "Tianqi Du, Lizhe Fang, Weijie Yang, Chenheng Zhang, Zeming Wei, Yifei Wang, Yisen Wang",
+      "rank": "Paper",
+      "sha256": "c0888eba1c26a3f4ea4725da7b0157f97857a82a6cf50e87293e2fbdaa94e6cf",
+      "sourcePdfSha256": "d3f604442f146d3cb48a9d1b189470b4bf93516289d40eefa0d65c4e816082c0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=vtDUomlazQ",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/84a87a3a0c32.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8ee95cb7a0bbc000beb0c906e02487ef-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006772",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/8ee95cb7a0bbc000beb0c906e02487ef-Paper-Conference.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 共享分组边界的双流注意力掩码",
+      "content": {
+        "zh-CN": {
+          "heading": "共享分组边界的双流注意力掩码",
+          "analysis": "并排两张蓝白六阶网格共用青、紫、橙三组边框，组内方块的填色变化一目了然。底部彩色词元和灰色查询向量分线输入，顶部汇接逐位置的损失计算。",
+          "draw": "给内容流和查询流各画一张同尺度方阵，以纵向查询和横向键标出坐标。按同一分组圈出对角块，逐格填入掩码颜色，再从底部引入各自的查询、键和值。",
+          "revise": "在空白处补充蓝格为零、白格为负无穷的简短图例，增粗单格紫框。保留三个组的非顺序编号、查询流对组内位置的遮蔽以及跨流键值箭头的来源。"
+        }
+      }
+    },
+    {
+      "id": "55b2ffd93536",
+      "title": "Calibrated Information Bottleneck for Trusted Multi-modal Clustering",
+      "authors": "Shizhe Hu, Zhangwen Gou, Shuaiju Li, Jin Qin, Xiaoheng Jiang, Pei Lv, Mingliang Xu",
+      "rank": "Paper",
+      "sha256": "86dc58c418d62b1938bcaf6dcb033b1360e8704354df2e0209a4d21079442efd",
+      "sourcePdfSha256": "ab7d45fc291644f59e3b8e189e83eb9e4ef91e659344d9b4f32a800e63929a50",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=iedlZOdI0d",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/55b2ffd93536.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/988fca84a5240fbd15601e17df57256a-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007948",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/988fca84a5240fbd15601e17df57256a-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 多模态信息瓶颈与三路校准反馈",
+      "content": {
+        "zh-CN": {
+          "heading": "多模态信息瓶颈与三路校准反馈",
+          "analysis": "蓝橙两组网络穿过淡蓝椭圆瓶颈，分支输出在中线加权汇合。三张杏色直方图把校准与聚类结果排成一列，红色损失线和黑色特征线便于分别追踪。",
+          "draw": "将上下两个模态的特征提取器画成镜像布局，保留中间加权融合节点。把各自校准头与融合聚类头分三行接到分布小图，两侧分支经过滤后指向同一散点框，右上放筛选细节。",
+          "revise": "缩小两处青色过滤文字，避免碰到红色校准损失标记，增强顶端浅紫箭头。维持各权重下标、分布间的约束、动态筛选公式以及伪标签回到聚类损失的方向。"
+        }
+      }
+    },
+    {
+      "id": "83665380c2ab",
+      "title": "Closing the Safety Gap: Surgical Concept Erasure in Visual Autoregressive Models",
+      "authors": "Xinhao Zhong, Yimin Zhou, Zhiqi Zhang, Junhao Li, Yi Sun, Bin Chen, Shu-Tao Xia, Xuan Wang, Ke Xu",
+      "rank": "Paper",
+      "sha256": "42e4c2afcd3d1257655f11d3ba39cc9708811b9f3ea0ec9476b6fb01f1196d2a",
+      "sourcePdfSha256": "6bfed563b0049230ad2bc3892e0ac9eaaf64930d40994f1069316cd4bfcd9a19",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.22400v2",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/83665380c2ab.png",
+      "paper": "https://arxiv.org/abs/2509.22400v2",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006953",
+      "pdf": "https://arxiv.org/pdf/2509.22400v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 视觉自回归模型的双损失路径",
+      "content": {
+        "zh-CN": {
+          "heading": "视觉自回归模型的双损失路径",
+          "analysis": "左侧浅蓝和桃色模块配合雪花与火焰标出冻结和可训练部分，多尺度方块分流至右侧。顶部保留损失与底部筛选交叉熵分置，便于辨认各自的输入。",
+          "draw": "从两条文本输入画到共享编码器，分出冻结和可训练的视觉变换器，用逐级增大的网格表现不同尺度。将保留损失单列在顶端，在下方展开筛选条件与求和节点。",
+          "revise": "移开右侧判断菱形附近的交叉线，放大小数向量并为图例留白。保留各尺度输出进入两项损失的路径、阈值比较符号及红叉与绿色箭头的含义。"
+        }
+      }
+    }
+  ]
+}

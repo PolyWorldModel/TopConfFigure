@@ -1,7 +1,7 @@
 {
   "purpose": "metrics",
   "page": 3,
-  "pages": 15,
+  "pages": 18,
   "next": "data/agent/metrics/04.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",

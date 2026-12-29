@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 21,
+  "pages": 66,
+  "next": "data/agent/architecture/22.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "63e3b44baa3b",
+      "title": "Dynamic Spiking Framework for Graph Neural Networks",
+      "authors": "Nan Yin, Mengzhu Wang, Zhenghan Chen, Giulia De Masi, Huan Xiong, Bin Gu",
+      "rank": "Paper",
+      "sha256": "b528f9bdc649ad2f3216a74c0748087b8486a2c1bf99776d2492b9914e853946",
+      "sourcePdfSha256": "8d57832d15639a9dd3c47b21a0e168da968f0b44614f8adcab437fad0cc8bc42",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2401.05373v4",
+      "venue": "AAAI",
+      "year": 2024,
+      "image": "gallery/2024/AAAI/63e3b44baa3b.png",
+      "paper": "https://arxiv.org/abs/2401.05373v4",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/29587",
+      "pdf": "https://arxiv.org/pdf/2401.05373v4#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 动态图快照与跨时刻脉冲网络",
+      "content": {
+        "zh-CN": {
+          "heading": "动态图快照与跨时刻脉冲网络",
+          "analysis": "浅黄色快照按三个时刻排列，向下对应灰色脉冲图网络。蓝色水平箭头跨越相邻网络，红色回弧留在单块内部，底部汇集条把多时刻输出连向预测。",
+          "draw": "选起点、代表性中间时刻和终点三幅节点图，保留各自边集。每幅下方重复同构的方框与圆节点网格，分层横接信息补偿箭头，末行用长条收集最终层表征。",
+          "revise": "缩窄左侧灰色粗弧，为中间时刻的图符号与竖排信息补偿标签留白。勿挪动红色回弧落点，保持各快照连边、层索引和内部时间索引的区别。"
+        }
+      }
+    },
+    {
+      "id": "da433eb5112a",
+      "title": "Behavior Importance-Aware Graph Neural Architecture Search for Cross-Domain Recommendation",
+      "authors": "Chendi Ge, Xin Wang, Ziwei Zhang, Yijian Qin, Hong Chen, Haiyang Wu, Yang Zhang, Yuekui Yang, Wenwu Zhu",
+      "rank": "Paper",
+      "sha256": "5b16b059330a8f6c0b0a6ee84d9281b9a9412669aaf532061002d02bd6a6a1df",
+      "sourcePdfSha256": "9e0255c424551019d829868808a25658e9d53c7023186364036cf1dc637d379c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.07102v1",
+      "venue": "AAAI",
+      "year": 2025,
+      "image": "gallery/2025/AAAI/da433eb5112a.png",
+      "paper": "https://arxiv.org/abs/2504.07102v1",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/33274",
+      "pdf": "https://arxiv.org/pdf/2504.07102v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 跨域推荐的双层优化回路",
+      "content": {
+        "zh-CN": {
+          "heading": "跨域推荐的双层优化回路",
+          "analysis": "左侧蓝色用户串联绿色六边形与橙色菱形，两域配色延伸到中央嵌入条。右侧绿色框汇合三种行为信息，粗折线把两路梯度与前向计算区分开。",
+          "draw": "从三列异构图开始，分色绘制源域、用户和目标域表示，在中央虚线框中展示两层算子选择。右侧放置三个局部图汇合成的重要性估计器，沿上下边缘布置梯度回路。",
+          "revise": "加深超网内浅绿的算子与连接线，将底部梯度式下移以远离反馈箭头。保持两域预测分别接入的损失、三项行为权重和双层梯度流向。"
+        }
+      }
+    },
+    {
+      "id": "87469116832e",
+      "title": "STD-PLM: Understanding Both Spatial and Temporal Properties of Spatial-Temporal Data with PLM",
+      "authors": "YiHeng Huang, Xiaowei Mao, Shengnan Guo, Yubin Chen, Junfeng Shen, Tiankuo Li, Youfang Lin, Huaiyu Wan",
+      "rank": "Paper",
+      "sha256": "1940025bee03df27d6d6f4f051d685f9654db95b39a2ec3d60404794c3304fea",
+      "sourcePdfSha256": "031731734478997c577cf7218174e89966e090f28165734a1395cc530929e42f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.09096v4",
+      "venue": "AAAI",
+      "year": 2025,
+      "image": "gallery/2025/AAAI/87469116832e.png",
+      "paper": "https://arxiv.org/abs/2407.09096v4",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/33286",
+      "pdf": "https://arxiv.org/pdf/2407.09096v4#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 时空词元汇合与沙漏注意力",
+      "content": {
+        "zh-CN": {
+          "heading": "时空词元汇合与沙漏注意力",
+          "analysis": "中轴从含缺失块的时间序列向上延伸到两幅输出曲线。黄、橙、绿立方块区分时间、节点和区域词元，两侧放大框解释参数状态及空间维度变化。",
+          "draw": "沿竖轴排出时空嵌入、并列分词器、预训练模型与统一投影。把空间词元先压缩再恢复的形状单独画在右端，左栏展开嵌入来源和冻结层，顶部并排展示插补与预测。",
+          "revise": "将右侧沙漏示意的引线沿外缘错开，移开遮住位置嵌入文字的火焰图标。保持两类缺失纹理、各层训练状态、输出张量维度与词元颜色映射。"
+        }
+      }
+    },
+    {
+      "id": "75b8fb686756",
+      "title": "Learning Cross-Domain Representations for Transferable Drug Perturbations on Single-Cell Transcriptional Responses",
+      "authors": "Hui Liu, Shikai Jin",
+      "rank": "Paper",
+      "sha256": "2062b2a2666dddce175542520c78040d2779537ea7696b4910063000e05a230d",
+      "sourcePdfSha256": "3c720aad271a27f9c9d28379eb964f44f1ec6e8013b045bdc35079b23cbc73aa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2412.19228v2",
+      "venue": "AAAI",
+      "year": 2025,
+      "image": "gallery/2025/AAAI/75b8fb686756.png",
+      "paper": "https://arxiv.org/abs/2412.19228v2",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/34073",
+      "pdf": "https://arxiv.org/pdf/2412.19228v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 双色交叉迁移与分组重建损失",
+      "content": {
+        "zh-CN": {
+          "heading": "双色交叉迁移与分组重建损失",
+          "analysis": "黄色编码区与橙色解码区夹住浅青色交换区，绿蓝弧线交叉传递表征，直线保留原配对。右侧用虚线把彩色矩阵两两分组，便于核对不同损失的对象。",
+          "draw": "上下排列两路输入矩阵，用两个扇形编码模块引出成对的竖条向量。在中央用同色直线和跨行弧线画出原配与交换两类组合，经过共享解码器后分组画输出矩阵及对应损失。",
+          "revise": "放大中央竖条上的类别和域下标，为交叉弧线与水平连线留出清晰交点。维持两类向量各自的去向、相似性与正交约束的位置以及右侧三组重建目标。"
+        }
+      }
+    },
+    {
+      "id": "02c1d16a8f52",
+      "title": "Data-Free Black-Box Federated Learning via Zeroth-Order Gradient Estimation",
+      "authors": "Xinge Ma, Jin Wang, Xuejie Zhang",
+      "rank": "Paper",
+      "sha256": "03da457399a9da8de680dae2c7c24a702937a0882a5df00c45d8888c7f93da5b",
+      "sourcePdfSha256": "1e3b7994d5a31490b5a330afc3f715ba2038a6f97abe7200939468f625d002d5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.06028v1",
+      "venue": "AAAI",
+      "year": 2025,
+      "image": "gallery/2025/AAAI/02c1d16a8f52.png",
+      "paper": "https://arxiv.org/abs/2503.06028v1",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/34126",
+      "pdf": "https://arxiv.org/pdf/2503.06028v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 服务器与多客户端的蒸馏梯度路径",
+      "content": {
+        "zh-CN": {
+          "heading": "服务器与多客户端的蒸馏梯度路径",
+          "analysis": "浅橙服务器横跨顶部，浅蓝客户端逐行重复相同结构。黑实线、红实线和红虚线让读者在模型输出与各损失之间区分前向传播、反向传播和零阶梯度估计。",
+          "draw": "顶行从标签与噪声起笔，横向放置生成器、合成数据、全局模型和输出，在右端竖排损失。下方按客户端复用本地模型与蒸馏结构，沿左右边缘分别引入共享数据与集成结果。",
+          "revise": "分开集成输出下方平行的红黑竖线，拓宽服务器损失标签之间的空隙。保留各损失连接对象、三种箭头语义、客户端省略标记和本地数据边界。"
+        }
+      }
+    },
+    {
+      "id": "ff540720d6f9",
+      "title": "JAQ: Joint Efficient Architecture Design and Low-Bit Quantization with Hardware-Software Co-Exploration",
+      "authors": "Mingzi Wang, Yuan Meng, Chen Tang, Weixiang Zhang, Yijian Qin, Yang Yao, Yingxin Li, Tongtong Feng, Xin Wang, Xun Guan, Zhi Wang, Wenwu Zhu",
+      "rank": "Paper",
+      "sha256": "f382549a7d8314d08e761a83aedd39f218bb95cd840f8f45e805bbc15d8c9877",
+      "sourcePdfSha256": "88f5763159110b4011b444e953da4e27d352300331eb49b9a6a9d18540ad7321",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2501.05339v1",
+      "venue": "AAAI",
+      "year": 2025,
+      "image": "gallery/2025/AAAI/ff540720d6f9.png",
+      "paper": "https://arxiv.org/abs/2501.05339v1",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/35415",
+      "pdf": "https://arxiv.org/pdf/2501.05339v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 网络位宽与加速器映射的双向搜索",
+      "content": {
+        "zh-CN": {
+          "heading": "网络位宽与加速器映射的双向搜索",
+          "analysis": "蓝橙虚线框划开网络与硬件两侧。左侧多色通道叠片和并行算子展示两类选择，右侧用浅蓝阵列刻画硬件，中央相反方向的箭头说明交换对象。",
+          "draw": "在蓝框内将激活和权重分开加权后接到卷积，再并排画出卷积与跳连候选。橙框依次放置编译映射、参数搜索和处理单元阵列，框间画出网络传递与硬件指标反馈。",
+          "revise": "把中央硬件指标小框与两侧虚线拉开，增强浅绿色位宽色块的边界。保持四种位宽标识、两类系数下标、各算子尺寸与缓冲区相对位置。"
+        }
+      }
+    },
+    {
+      "id": "7a25ea63a4cc",
+      "title": "Long-Tailed Question Answering in an Open World",
+      "authors": "Yi Dai, Hao Lang, Yinhe Zheng, Fei Huang, Yongbin Li",
+      "rank": "Paper",
+      "sha256": "4f26713c47be9b9fc0661c420357e02b7cc8cb8d4b6f09db756528031aac4df7",
+      "sourcePdfSha256": "533dbf92ffe5c0ec5fab2a0cd9e5b980533f79372cf61178b76f21aa43506489",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/7a25ea63a4cc.png",
+      "paper": "https://aclanthology.org/2023.acl-long.351/",
+      "conference": "https://aclanthology.org/2023.acl-long.351/",
+      "pdf": "https://aclanthology.org/2023.acl-long.351.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 知识挖掘与提示共享双路问答",
+      "content": {
+        "zh-CN": {
+          "heading": "知识挖掘与提示共享双路问答",
+          "analysis": "绿色背景承载检索和重排，橙色提示池单独置于下方，二者汇入紫色问答模型。右侧对话框复用橙绿配色，把抽象输入组合映射到具体问答。",
+          "draw": "把检索、语言模型和重排放在上半区，下面用圆点和方块表示提示键与提示池。将选中的提示和挖掘出的知识并排接入问答模块，在右栏用同一配色拆解实例。",
+          "revise": "放大提示池下标并拉开虚框与实心橙块的间隔，给上方两条示例的汇入线增加空间。保留输入直达问答模型的路径、被选提示的编号和示例答案。"
+        }
+      }
+    },
+    {
+      "id": "9236aef15021",
+      "title": "Efficient Transformers with Dynamic Token Pooling",
+      "authors": "Piotr Nawrot, Jan Chorowski, Adrian Lancucki, Edoardo Maria Ponti",
+      "rank": "Paper",
+      "sha256": "5ecacfb629ac63b122c1af72a2828de0c138e08663c44403d89fd9c50a51a772",
+      "sourcePdfSha256": "026430901b8c44ed8a42cb779a0c17af1f3d2a501ff3bf091debf9fe62cf9a0f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/9236aef15021.png",
+      "paper": "https://aclanthology.org/2023.acl-long.353/",
+      "conference": "https://aclanthology.org/2023.acl-long.353/",
+      "pdf": "https://aclanthology.org/2023.acl-long.353.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 动态分段压缩与上采样的残差桥",
+      "content": {
+        "zh-CN": {
+          "heading": "动态分段压缩与上采样的残差桥",
+          "analysis": "三组浅蓝色变换层横向排开，红色边界预测器引出分段，彩色条带先收缩后展开，顶部残差线把相同长度的序列连起来。",
+          "draw": "把输入画成细长的竖排词元栈，分支预测边界后用同色框包住各段，每段缩成一格经中间层处理，再按原段长复制并接回残差。",
+          "revise": "将顶部绕线的终点与加法符号对齐，扩大空位标记和短序列之间的间隔，保留各段长度、上采样偏移和首尾词元下标。"
+        }
+      }
+    }
+  ]
+}

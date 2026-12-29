@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 49,
+  "pages": 57,
+  "next": "data/agent/comparison/50.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "f43105bf9302",
+      "title": "MACKO: Sparse matrix-vector multiplication for low sparsity",
+      "authors": "Vladimír Macko, Vladimír Boža",
+      "rank": "Paper",
+      "sha256": "7ad2af9bac65fe8122cabd21430eb6148fbe1da825dd9876ed6cbbc59e4fd1af",
+      "sourcePdfSha256": "6d8e22fa01ac7bf7d2b43d4395453633acbd81f0dcc62ef5244c28eae0d80eb3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/f43105bf9302.png",
+      "paper": "https://proceedings.mlr.press/v306/macko26a.html",
+      "conference": "https://proceedings.mlr.press/v306/macko26a.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 稀疏行的列索引与增量存储开销",
+      "content": {
+        "zh-CN": {
+          "heading": "稀疏行的列索引与增量存储开销",
+          "analysis": "蓝色中带列出十六格稠密行，上橙下绿分列绝对列索引与增量编码。虚箭和括号逐项对齐原始位置，右端总位数让额外零值与索引节省的关系可以直接核算。",
+          "draw": "把带列号的稠密向量放在中间，上方分行绘制非零值和绝对列索引，下方分行绘制增量和值。用绿色突出额外存储的零，以虚箭连接位置，逐项写出位数和合计。",
+          "revise": "加深列号与虚箭头，拉开增量括号和中间色框的距离。保留第九列的绿色零、五项增量次序及三种表示各自的一百二十八、二百五十六和九十位总开销。"
+        }
+      }
+    },
+    {
+      "id": "4ec8d5d2dae5",
+      "title": "On the Sharp Input-Output Analysis of Nonlinear Systems under Adversarial Attacks",
+      "authors": "Jihun Kim, Yuchen Fang, Javad Lavaei",
+      "rank": "Paper",
+      "sha256": "b9f9ed218eb60323f5cd548f4673a718b862f88be99a94e28936b860ce0c6d12",
+      "sourcePdfSha256": "40e555f43bd9a4c3d32ec87f9c172b570b75834b6b6c05026e4ed29d52dec766",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/4ec8d5d2dae5.png",
+      "paper": "https://proceedings.mlr.press/v306/kim26m.html",
+      "conference": "https://proceedings.mlr.press/v306/kim26m.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "结构对照 非线性映射近似与两类输出路径",
+      "content": {
+        "zh-CN": {
+          "heading": "非线性映射近似与两类输出路径",
+          "analysis": "上部复用蓝色输入、紫色输出和橙色求和节点，对照深蓝网络与绿色基函数组。下部用实线和虚线分开两种情形，红色星形使异常输出与常规输出易于区分。",
+          "draw": "把原始网络与线性参数化映射上下对齐，保留相同的输入输出框，在两行之间放近似符号与精度说明。下半页从一个控制输入分出两路，分别标示检测修正和异常输出。",
+          "revise": "给下方两条路径的情形编号预留空白，减轻红色星形阴影并加深绿色函数框的文字。保留近似精度符号、求和节点及可检测与不可检测两种情形的线型对应。"
+        }
+      }
+    },
+    {
+      "id": "98c43e6aa086",
+      "title": "RelaxFlow: Text-Driven Amodal 3D Generation",
+      "authors": "Jiayin Zhu, Guoji Fu, Xiaolu Liu, Qiyuan He, Yicong Li, Angela Yao",
+      "rank": "Paper",
+      "sha256": "20d55a025e8fee717ce792c16d7d38251a6cabe7b8452596d374853676e8cef9",
+      "sourcePdfSha256": "c0b4c06d03adccd95e4ef3dbfb5c46b7f1318331a36660405c46748807e8fe5b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/98c43e6aa086.png",
+      "paper": "https://proceedings.mlr.press/v306/zhu26m.html",
+      "conference": "https://proceedings.mlr.press/v306/zhu26m.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 单视角观测分出多种家具解释",
+      "content": {
+        "zh-CN": {
+          "heading": "单视角观测分出多种家具解释",
+          "analysis": "同一正面观测位于顶部中央，三条带文字的绿色曲线引向浅绿至浅蓝区域的不同家具，右侧红箭头单独通向粉色区域。每组并列两个观察角度，显出正面未能揭示的轮廓差别。",
+          "draw": "以正面观测为共同起点，向左下扇形排开三组由不同文本引导的三维结果，向右单列对照方法。每组在白色圆角框内放主视角与辅助视角，沿对应箭线标注提示词。",
+          "revise": "将梳妆台文字移到绿色箭头弯折处旁的空白区，提高浅色家具和背景之间的明度差。保留同一观测起点、三条文字引导的对应关系和右侧独立的单结果对照。"
+        }
+      }
+    },
+    {
+      "id": "200666af2e5b",
+      "title": "Skill-Pro: Learning Reusable Skills from Experience via Non-Parametric PPO for LLM Agents",
+      "authors": "Qirui Mi, Zhijian Ma, Mengyue Yang, Haoxuan Li, Yisen Wang, Haifeng Zhang, Jun Wang",
+      "rank": "Paper",
+      "sha256": "b96cac5c2842f3f76633b1944cb546d31d68934f869779c191b934fab8dce893",
+      "sourcePdfSha256": "475d6ce43b9ed6ab152afe7bd190a9fb4120962d22f4b6b45aca6cde55bd984b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/200666af2e5b.png",
+      "paper": "https://proceedings.mlr.press/v306/mi26d.html",
+      "conference": "https://proceedings.mlr.press/v306/mi26d.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 历史书与可执行脚本的记忆对照",
+      "content": {
+        "zh-CN": {
+          "heading": "历史书与可执行脚本的记忆对照",
+          "analysis": "细竖线左侧用棕色旧书、交织的箭头和困惑的机器人表现回溯推理，右侧用青色脚本卡与动作图标表现直接调用，底部并排短句点出认知成本差异。",
+          "draw": "以相同大小的机器人串联两幅场景。左图围绕翻开的书布置检索与多向选择符号，右图把层叠脚本中的当前步骤提亮并连接动作图标。在同一基线上写出两条决策路径。",
+          "revise": "减弱右侧发光边框以突出脚本文字，加深左侧书页上淡色的树状关系。保持情景记忆的检索、解释、推理、行动次序及程序记忆的情境到策略映射。"
+        }
+      }
+    },
+    {
+      "id": "edecdb2ef7cb",
+      "title": "Uncovering the Latent Potential of Deep Intermediate Representations",
+      "authors": "Arnesh Batra, Arush Gumber, Aniket Khandelwal, Jashn Khemani, Anubha Gupta",
+      "rank": "Paper",
+      "sha256": "f485387be96aa2e6110de9b62c14a5becee7aa6b93584b0a13e9ea5a59e2cf36",
+      "sourcePdfSha256": "fc036b0140a4dfd076d5e634f0b764b5fc64f64eb3d883fcc375c9427c1e25a6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/edecdb2ef7cb.png",
+      "paper": "https://proceedings.mlr.press/v306/batra26a.html",
+      "conference": "https://proceedings.mlr.press/v306/batra26a.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "结构对照 八层编码器的三路抽取与融合",
+      "content": {
+        "zh-CN": {
+          "heading": "八层编码器的三路抽取与融合",
+          "analysis": "两列均以橙色编码器和绿色解码器包住蓝色层栈。中间黄色选择器引入监督，右列用红色层号及折线展示三个抽取位置，和左列单出口形成直观对比。",
+          "draw": "并排画出两套从输入到预测的竖向结构，各置入编号零至七的水平层条。左图由末层直达解码器，右图在侧边排融合块，让监督信号进入居中选择器，并从选定层分别接出箭头。",
+          "revise": "加深右列选中层号并在相应层条边缘补短刻线，错开融合块上方三个箭头。保持第三、第四、第六号层的原始编号、监督来源及融合后进入解码器的路径。"
+        }
+      }
+    },
+    {
+      "id": "b214e3741ba4",
+      "title": "Cocktail: Mixing Multi-Modality Controls for Text-Conditional Image Generation",
+      "authors": "Minghui Hu, Jianbin Zheng, Daqing Liu, Chuanxia Zheng, Chaoyue Wang, Dacheng Tao, Tat-Jen Cham",
+      "rank": "Paper",
+      "sha256": "3a38aab0faa8ee37e90440f73a4adecf67661ecd731284777feafc77bb933f88",
+      "sourcePdfSha256": "ca32b8f45b8fdbb70b7c552f8aff4ebb02fecc97e24186f0cc236213299b6eac",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.00964v1",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/b214e3741ba4.png",
+      "paper": "https://arxiv.org/abs/2306.00964v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/668563ef18fbfef0b66af491ea334d5f-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2306.00964v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 多模态控制的汇聚、直连与重叠三种画法",
+      "content": {
+        "zh-CN": {
+          "heading": "多模态控制的汇聚、直连与重叠三种画法",
+          "analysis": "三栏用同色圆形追踪各模态。左侧先并入渐变先验，中间多路直接指向黄色扩散模块，右边把半透明圆叠入同一外圈，能从连接位置区分三种控制方式。",
+          "draw": "横排三个独立小图，给相同模态固定圆形配色。首图用渐变大圆串联输入与蓝色解码器，次图让上下分散的圆直接连入黄色模块，末图在大圆内展示交叠区域并向下连接文本条件扩散。",
+          "revise": "将右侧重叠区的斜排文字稍作平移并增强对比度，拉开中栏底部两支箭头。保留左栏解码器和另两栏扩散模块的名称差异、各模态编号及模块两侧的输入输出方向。"
+        }
+      }
+    },
+    {
+      "id": "b846cf70452a",
+      "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+      "authors": "Rafael Rafailov, Archit Sharma, Eric Mitchell, Stefano Ermon, Christopher D. Manning, Chelsea Finn",
+      "rank": "Paper",
+      "sha256": "f43825efc5ec2192c8973de9be560146d473fa7be2507d368653482664235599",
+      "sourcePdfSha256": "92cb3a2b71362acda98a789b03d88688fd33cf5fcf13f81d2b1de30ee7d3b67a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.18290v3",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/b846cf70452a.png",
+      "paper": "https://arxiv.org/abs/2305.18290v3",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/a85b405ed65c6477a4fe8302b5e06ce7-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2305.18290v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 偏好数据出发的循环与直连路径",
+      "content": {
+        "zh-CN": {
+          "heading": "偏好数据出发的循环与直连路径",
+          "analysis": "左侧宽粉框在奖励模型和语言模型之间安放两条反向弧线，右侧窄青框以单箭头直达最终模型。相同的奖杯图标与青绿色训练标签提供共同起点，突出两条路径的长度差别。",
+          "draw": "将两种训练方法横向并置，按节点数量分配宽度。两边从成对回答和偏好符号起步，左边在两个网络间标注奖励与采样方向，右边仅保留通往最终网络的路径，统一共用训练标签的颜色。",
+          "revise": "加深浅色网络节点，略微分开左侧弧线与上下两段文字，防止动作归属混淆。保留共同偏好样本、两条弧线的原方向、两侧最大似然标签和左侧强化学习标记。"
+        }
+      }
+    },
+    {
+      "id": "4821b7900f68",
+      "title": "MultiModN- Multimodal, Multi-Task, Interpretable Modular Networks",
+      "authors": "Vinitra Swamy, Malika Satayeva, Jibril Frej, Thierry Bossy, Thijs Vogels, Martin Jaggi, Tanja Käser, Mary-Anne Hartley",
+      "rank": "Paper",
+      "sha256": "f71eacb727c04cf2d06bd79ae384826a0081f9581b769a120652fe9f8b875dca",
+      "sourcePdfSha256": "f9aff9812bc2b2c3b146273f9c1ee398976c82fed934bf1cff4dca3204684b77",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2309.14118v2",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/4821b7900f68.png",
+      "paper": "https://arxiv.org/abs/2309.14118v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/5951641ad71b0052cf776f9b71f18932-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2309.14118v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 模态缺失时的顺序更新与并行拼接",
+      "content": {
+        "zh-CN": {
+          "heading": "模态缺失时的顺序更新与并行拼接",
+          "analysis": "橙蓝绿三条色带分别标记编码、状态和解码，左右同层对齐。灰色缺失输入在左侧被跳过、右侧保留占位，直观解释两条处理路径的差别。",
+          "draw": "底边对齐两组相同模态的输入图标，把缺失项标灰。左侧逐个更新蓝色状态并向上分叉到多个解码器，右侧将并行编码结果拼接后送往单一解码器。",
+          "revise": "加深橙色说明与绿色任务示意的线条，将灰色模块背景与缺失模态标记区分开。保持各阶段状态传递的方向、缺失项处理方式及上方解码器数目的差异。"
+        }
+      }
+    }
+  ]
+}

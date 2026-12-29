@@ -12,7 +12,7 @@
 
 <table><tr><td width="61%" align="center"><a href="docs/exploration.svg"><img width="100%" src="docs/exploration.svg" alt="Multi-robot exploration"></a><br><strong>Multi-robot exploration</strong> · <a href="docs/exploration.svg">SVG</a> · <a href="https://arxiv.org/abs/2407.14931">Design reference</a></td><td width="39%" align="center"><a href="docs/accuracy.svg"><img width="100%" src="docs/accuracy.svg" alt="Accuracy vs. compute (Illustrative data)"></a><br><strong>Accuracy vs. compute (Illustrative data)</strong> · <a href="docs/accuracy.svg">SVG</a> · <a href="https://arxiv.org/abs/2502.20087">Design reference</a></td></tr></table>
 
-<p align="center"><strong>1,851 figures and tables · 3,702 tailored prompts · 6 conferences · 2024–2026</strong></p>
+<p align="center"><strong>3,267 figures and tables · 6,534 tailored prompts · 7 conferences · 2023–2027</strong></p>
 
 Each example breaks down layout, color and visual hierarchy. Your AI assistant can use those design choices to draw a figure from your method or refine an existing draft.
 
@@ -50,17 +50,18 @@ Jialin Wu, Xia Hu, Yaqing Wang, Bo Pang, Radu Soricut · [Omni-SMoLA: Boosting G
 
 ## Coverage by conference
 
-| Conference | 2024 | 2025 | 2026 | Total |
-| --- | ---: | ---: | ---: | ---: |
-| ICLR | [145](browse/ICLR-2024/01.md) | [219](browse/ICLR-2025/01.md) | [156](browse/ICLR-2026/01.md) | 520 |
-| ICML | [157](browse/ICML-2024/01.md) | [169](browse/ICML-2025/01.md) | [281](browse/ICML-2026/01.md) | 607 |
-| NeurIPS | [145](browse/NeurIPS-2024/01.md) | [218](browse/NeurIPS-2025/01.md) | [172](browse/NeurIPS-2026/01.md) | 535 |
-| CVPR | [51](browse/CVPR-2024/01.md) | [60](browse/CVPR-2025/01.md) | [66](browse/CVPR-2026/01.md) | 177 |
-| ACL | [7](gallery/layers.md) | — | — | 7 |
-| EMNLP | [5](gallery/pruning.md) | — | — | 5 |
-| Total | 510 | 666 | 675 | **1851** |
+| Conference | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| ICLR | [15](browse/ICLR-2023/01.md) | [151](browse/ICLR-2024/01.md) | [334](browse/ICLR-2025/01.md) | [211](browse/ICLR-2026/01.md) | [406](browse/ICLR-2027/01.md) | 1117 |
+| ICML | [35](browse/ICML-2023/01.md) | [207](browse/ICML-2024/01.md) | [267](browse/ICML-2025/01.md) | [353](browse/ICML-2026/01.md) | — | 862 |
+| NeurIPS | [36](browse/NeurIPS-2023/01.md) | [186](browse/NeurIPS-2024/01.md) | [259](browse/NeurIPS-2025/01.md) | [373](browse/NeurIPS-2026/01.md) | — | 854 |
+| CVPR | [6](browse/CVPR-2023/01.md) | [56](browse/CVPR-2024/01.md) | [64](browse/CVPR-2025/01.md) | [68](browse/CVPR-2026/01.md) | — | 194 |
+| ACL | [61](browse/ACL-2023/01.md) | [50](browse/ACL-2024/01.md) | [81](browse/ACL-2025/01.md) | [15](browse/ACL-2026/01.md) | — | 207 |
+| EMNLP | — | [5](gallery/pruning.md) | — | — | — | 5 |
+| AAAI | [5](browse/AAAI-2023/01.md) | [7](browse/AAAI-2024/01.md) | [15](browse/AAAI-2025/01.md) | [1](browse/AAAI-2026/01.md) | — | 28 |
+| Total | 158 | 662 | 1020 | 1021 | 406 | **3267** |
 
-Counts refer to figures, not papers. The four main collections use Figure 1. ACL and EMNLP include additional figures and tables. Select a count for the corresponding collection. Presentation categories do not imply awards.
+Counts refer to figures and tables. Select a count to open the collection. Presentation categories do not imply awards. Years denote conference editions. Some accepted papers are illustrated using the submitted or preprint version. See each figure for the exact source. The ACL total includes 94 figures and tables from Findings, a separate publication track from the main conference.
 
 ## Choose a pattern by the reader’s question
 
@@ -80,7 +81,7 @@ We select examples with an identifiable design choice, legible relationships and
 
 For a new figure, use the method and data supplied by the user. For revisions, attach the editable source, caption and relevant paragraph. State which labels, values and relationships must stay fixed. Check the result at its final printed size. The gallery provides prompts. Rendering takes place in your chosen tool.
 
-The README, controls and 12 featured examples are available in English, Chinese, Japanese and Korean. The other 1839 entries display the original Chinese notes and prompts. The Markdown collections are in Chinese.
+The README, controls and 12 featured examples are available in English, Chinese, Japanese and Korean. The other 3255 entries display the original Chinese notes and prompts. The Markdown collections are in Chinese.
 
 <details><summary>Agent setup and commands</summary>
 
@@ -94,7 +95,7 @@ With a trusted local copy and Python 3.10+, try this example from the repository
 
 ```sh
 python -B scripts/agent.py describe
-python -B scripts/agent.py search "shared scale heatmap" --lang en
+python -B scripts/agent.py search "one scale for four heatmaps" --lang en
 python -B scripts/agent.py get cf78bce36ddf --mode draw --lang en
 ```
 

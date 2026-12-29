@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 45,
+  "pages": 56,
+  "next": "data/agent/pipeline/46.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8747422f28d2",
+      "title": "Controllable and Content-Based Recommendations",
+      "authors": "Fırat Öncel, Jihoon Jeong, Emiliano Penaloza, Mirco Ravanelli, Laurent Charlin, Cem Subakan",
+      "rank": "Paper",
+      "sha256": "4d33cc93720cfa57773e30faf2f540747b1dc4b540334321b8b13fa56530be55",
+      "sourcePdfSha256": "18f751cec67ba48747242b344d2fa2d51124b03f419295e6c4625c0897bcee97",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.20938v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/8747422f28d2.png",
+      "paper": "https://arxiv.org/abs/2607.20938v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/152374",
+      "pdf": "https://arxiv.org/pdf/2607.20938v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 用户画像与标签、协同信号的双重对齐",
+      "content": {
+        "zh-CN": {
+          "heading": "用户画像与标签、协同信号的双重对齐",
+          "analysis": "三栏蓝色编号组织内容到推荐的方向，橙色模块标出参与训练的编码解码环节，蓝色雪花框单列冻结分支。中间的双向箭头把画像向量与协同向量的对齐位置说清楚。",
+          "draw": "将图像、音频和视频图标汇入内容库，经描述和语言模型生成用户画像。第二栏从画像向量向下引出标签分布，第三栏并排放交互记录与冻结编码器，用横向双箭头表示潜空间对齐，再画重构分支。",
+          "revise": "加宽第二与第三栏间距，使对齐损失的下标不压住虚线分栏。保留火焰和雪花的训练状态、从画像到协同解码器的连接，以及最终目标中的三项损失。"
+        }
+      }
+    },
+    {
+      "id": "1055a146658b",
+      "title": "GlycoGen: Glycan Structure Prediction with Crystallizing Flows",
+      "authors": "Romain Lacombe",
+      "rank": "Paper",
+      "sha256": "63c06bcd9cb17a8e0a1142979047100c9d8625727acd91c2e40f033274505742",
+      "sourcePdfSha256": "b4bd1a5bada98a88cac4ed8bcf68332f00f7655c0657b24054689ac29d763396",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.40991v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/1055a146658b.png",
+      "paper": "https://arxiv.org/abs/2611.40991v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/150492",
+      "pdf": "https://arxiv.org/pdf/2611.40991v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 质谱峰编码与糖链结构预测",
+      "content": {
+        "zh-CN": {
+          "heading": "质谱峰编码与糖链结构预测",
+          "analysis": "四个浅灰面板按序号串起谱峰、蓝色编码器、橙色解码器与绿色预测结果，首末两幅糖链复用底部形状图例，便于核对结构对应。",
+          "draw": "左上将分支结构与谱峰示意并排，右上放置编码器，折线向下接到宽幅并行解码面板，在右下同时展示预测序列和对应的分支图。",
+          "revise": "补足四周灰框的留白，把蓝色跨栏连线与输出面板边缘分开，保留峰标记、表示维度、并行位置顺序、糖链图例和原图性能读数。"
+        }
+      }
+    },
+    {
+      "id": "f61041ffe3e4",
+      "title": "CodeQuant2: Enhanced Outlier Mitigation and Adaptive Clustering for Low-Precision LRMs",
+      "authors": "Xingyu Liu, Xiangyang Yin, Tianhua Xia, Haiyu Wang, Sai Qian Zhang",
+      "rank": "Paper",
+      "sha256": "7a45bfa242bce56927f76034076ad22fe3a7ebbd62fdc09a1e584eaf7424f26c",
+      "sourcePdfSha256": "d24feb5def86672a962fcf94cd23a4ca2e0e716b85edcdb5fa8ddcab50eec9d3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.09868v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/f61041ffe3e4.png",
+      "paper": "https://arxiv.org/abs/2611.09868v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/150265",
+      "pdf": "https://arxiv.org/pdf/2611.09868v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 推理感知校准与分阶段低精度量化",
+      "content": {
+        "zh-CN": {
+          "heading": "推理感知校准与分阶段低精度量化",
+          "analysis": "左侧前馈和注意力局部图用粉色标出变换位置，上排绿蓝橙框递进到红框查表计算，下方紫框将校准数据和解码曲线对应到前三阶段。",
+          "draw": "先展开两类网络层并突出变换插入点，上排依次画变换矩阵、聚类数分配、可微指派和查表计算，将校准框横跨前三项下方并向上接线。",
+          "revise": "增大解码步曲线上两种点型的差别，给查找表的索引位宽单独留行，保持阶段零的三个接入点、候选聚类数及共享内存连接。"
+        }
+      }
+    },
+    {
+      "id": "11c1034a9a42",
+      "title": "NestedVLA: Learning to Consolidate and Generate Skills for Vision-Language-Action Models",
+      "authors": "Guodong Du, Wanyu Lin",
+      "rank": "Paper",
+      "sha256": "c84c1d62b579a8f758d85c220a60fe310c868aef8cd2e896be6d6fd62cec1037",
+      "sourcePdfSha256": "5cc42e935c4d41bfae2a171ecf5c8c155f886e36cb212205344d95beeaef41b7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.23271v3",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/11c1034a9a42.png",
+      "paper": "https://arxiv.org/abs/2610.23271v3",
+      "conference": "https://neurips.cc/virtual/2026/poster/152507",
+      "pdf": "https://arxiv.org/pdf/2610.23271v3#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 三栏拼图串联技能获取与生成",
+      "content": {
+        "zh-CN": {
+          "heading": "三栏拼图串联技能获取与生成",
+          "analysis": "红蓝黄拼图贯穿首栏的稀疏技能与中栏的技能库，紫框突出共享网络。第三栏用橙色单片和加号指向基础模型的组合操作，绿色终点聚合观察与指令。",
+          "draw": "从左至右设置技能获取、整合、生成三栏，首栏把多个任务压缩为各色拼片，中栏将其送入共享网络并在下方列损失，右栏以任务编号查询单片后与基础模型相加。",
+          "revise": "减弱卡片阴影并提高列间浅蓝箭头的对比度，给底部动作标记留出独立位置。保留各任务索引、向量差公式、带掩码损失和生成技能与基础参数的加法关系。"
+        }
+      }
+    },
+    {
+      "id": "7d758b288193",
+      "title": "TRACE: Structure-Aware Character Encoding for Robust and Generalizable Document Watermarking",
+      "authors": "Jiale Meng, Jie Zhang, Runyi Hu, Zhe-Ming Lu, Tianwei Zhang, Yiming Li",
+      "rank": "Paper",
+      "sha256": "8dc964a4fd5ad62f5c62fa97a416241390b18d4cada09638ca55943899c75bd2",
+      "sourcePdfSha256": "28e6663193aeb0090cb7a542a237eb15c35cc0f90b9e017a18fa865e981ae127",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.12873v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/7d758b288193.png",
+      "paper": "https://arxiv.org/abs/2603.12873v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/153866",
+      "pdf": "https://arxiv.org/pdf/2603.12873v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 同一字形贯穿关键点与掩膜替换",
+      "content": {
+        "zh-CN": {
+          "heading": "同一字形贯穿关键点与掩膜替换",
+          "analysis": "上方浅蓝长条沿字母轮廓依次展示骨架点、评分和目标位置，下方淡紫区展开编码，粉色框并排比对局部替换。黄色小框让读者始终能定位被编辑的笔画。",
+          "draw": "用同一大写字母贯穿三个分区，在顶部依次展示关键点检测、评分、目标点估计和掩膜绘制。下方并排展示编码与替换，左侧竖列保留输入和结果，以顶部图例统一点形和颜色。",
+          "revise": "把顶栏小号坐标公式与字形底端分开，扩大右下掩膜框并增加其边线对比度。保持端点和交点的区分、选中点编号、目标斜率公式、判定回路及替换范围一致。"
+        }
+      }
+    },
+    {
+      "id": "e2b916ee521d",
+      "title": "ASTOR: Multi-Task Code Reinforcement Learning via Utility-Driven Coordination",
+      "authors": "Yujia Chen, Yang Ye, Xiao Chu, Yuchi Ma, Cuiyun Gao",
+      "rank": "Paper",
+      "sha256": "9c0d7ac7126fb4c631cbd1c3397980f418588f68abd05d58ba7503a562c026d6",
+      "sourcePdfSha256": "6309675056158561013ee2ed8ae3f9beb6db05707214075b72f8c2f5b74b443a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.06111v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/e2b916ee521d.png",
+      "paper": "https://arxiv.org/abs/2605.06111v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/154519",
+      "pdf": "https://arxiv.org/pdf/2605.06111v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 两级效用调度与共享策略优化",
+      "content": {
+        "zh-CN": {
+          "heading": "两级效用调度与共享策略优化",
+          "analysis": "橙色任务列和绿色提示列从上方效用估计落到下方配额与排序操作，右边紫色区域组合奖励项和策略更新。重复出现的任务效用框标明两部分的联系。",
+          "draw": "在左端列出异构任务，中间将跨任务和任务内的效用计算画成并列双栏。下方用配额条和候选点阵展示先分配再排序，汇入批次后连接右侧多项奖励及带自适应正则的策略图。",
+          "revise": "放大配额图旁的下标和右下角正则化公式，疏开共享策略周围的更新线。不得合并任务级与提示级效用，保留奖励项目、参考策略冻结状态及训练批次的构成。"
+        }
+      }
+    },
+    {
+      "id": "fed9c803a8a9",
+      "title": "MemReward: Graph-Based Experience Memory for LLM Reward Prediction with Limited Labels",
+      "authors": "Tianyang Luo, Tao Feng, Zhigang Hua, Yan Xie, Shuang Yang, Ge Liu, Jiaxuan You",
+      "rank": "Paper",
+      "sha256": "da8e735383db3e872c773671134183d9cd5c4064cfb86099c4a5c0f22d856a1c",
+      "sourcePdfSha256": "ceaab4210092a90c4aa9de1336dc958ea127c3f07771d6bc3e071da83fbbed58",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.19310v5",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/fed9c803a8a9.png",
+      "paper": "https://arxiv.org/abs/2603.19310v5",
+      "conference": "https://neurips.cc/virtual/2026/poster/154901",
+      "pdf": "https://arxiv.org/pdf/2603.19310v5#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 从异质经验图到双路奖励分配",
+      "content": {
+        "zh-CN": {
+          "heading": "从异质经验图到双路奖励分配",
+          "analysis": "两个大虚线框将经验建图与策略微调分开，深蓝和亮青标出两类查询。右侧菱形分支把两种奖励汇到同一优势估计框，跨栏青线说明无标签查询如何借用已有图。",
+          "draw": "左侧按任务、采样、构图顺序展开，用圆点、矩形、三角形区分三类节点，并在下方补边型图例。右侧由标签判断分流到真实奖励和图预测奖励，两路并入优势估计。",
+          "revise": "将左侧图例的三种边型拉长，在右侧为青色跨栏线和冻结图说明增加间隔。保留初始与当前策略的区别、无标签节点的使用阶段及判断框两支通向各奖励的方向。"
+        }
+      }
+    },
+    {
+      "id": "e288837c96fc",
+      "title": "DiffATS: Diffusion in Aligned Tensor Space",
+      "authors": "Jinhua Lyu, Tianmin Yu, Brian Kim, Lizhuo Zhou, Chanwook Park, Naichen Shi",
+      "rank": "Paper",
+      "sha256": "0ebefd8b718dee43c7f0407bcf358a335fe4d555794f90fd40a5eed056fbf1ea",
+      "sourcePdfSha256": "5675b2c9128766ce8b6f94c673bc02de115a1035c92afedd70f943aec295436a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.09275v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/e288837c96fc.png",
+      "paper": "https://arxiv.org/abs/2605.09275v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/150268",
+      "pdf": "https://arxiv.org/pdf/2605.09275v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 五步张量分解与生成采样",
+      "content": {
+        "zh-CN": {
+          "heading": "五步张量分解与生成采样",
+          "analysis": "五张浅色卡片依次呈现张量切片、核心与因子、对齐、训练和采样。首尾蓝灰切片彼此呼应，中间橙色核心与紫色矩阵沿步骤重复，便于追踪形状变化。",
+          "draw": "按编号横排五栏，首尾以斜向叠片表示输入和生成张量，中间用立方体和薄矩形画出分解关系。对齐公式置于因子上方，训练栏竖放网络，最后以向上箭头表示重组。",
+          "revise": "放大各矩阵下的维度并让末栏底部三个因子对准乘法箭头，减弱卡片投影。保留分解与对齐公式中的转置符号、模态编号、核心维度以及训练和采样的顺序。"
+        }
+      }
+    }
+  ]
+}

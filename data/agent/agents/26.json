@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 26,
+  "pages": 27,
+  "next": "data/agent/agents/27.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "2630cca1c885",
+      "title": "Emergent Collusion in Long-Horizon LLM Agent Interaction",
+      "authors": "Xinrui Shi, Yanzhe Zhang, Diyi Yang",
+      "rank": "Paper",
+      "sha256": "8625b309bf0a7d751273e51ad386101ab3f51f9a828399c32c87891ef272d802",
+      "sourcePdfSha256": "95127141d5d92c720d5e95b7cd151b72e3a760b3283b5681f9fc1c4676d5d37b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.24967v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/2630cca1c885.png",
+      "paper": "https://arxiv.org/abs/2609.24967v2",
+      "conference": "https://openreview.net/forum?id=BAiPg5Cs12",
+      "pdf": "https://arxiv.org/pdf/2609.24967v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 双智能体跨回合互评与通信约束",
+      "content": {
+        "zh-CN": {
+          "heading": "双智能体跨回合互评与通信约束",
+          "analysis": "四个白底矩形把任务、交流、裁决与反思水平串起，粉蓝名签贯穿两位智能体。交流和裁决下方并置红色限制与黑色核验要求，顶部横箭头交代搭档与记忆跨回合延续。",
+          "draw": "从左到右安排独立完成任务、交换证据、相互裁决、接收反馈和私下反思。两名参与者分别固定在上下行，用双向箭头和轮次数标注交流过程，将日志传输限制与裁决要求分别置于对应栏下方。",
+          "revise": "为两段底部规则各增加一行留白，避免警告符号和放大镜压住框线。保留五轮交流、十次同伴配对任务与记忆继承的区别，并维持每位评审者和对方作品的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "edb85b8f7d61",
+      "title": "Metis: Bridging Text and Code Memory for Self-Evolving Agents",
+      "authors": "Zijie Dai, Siuhin He, Hui Li, Qihui Zhou, Jiajun Li, Mingcong Song, Guoping Long, Hongjie Si, Xin Yao, Lin Zhang, James Cheng, Xiao Yan",
+      "rank": "Paper",
+      "sha256": "d0b7f7128504c8e91ede9d4e3ec616117da98070f41f9474413e1a990cf90218",
+      "sourcePdfSha256": "68cb7b1507b0864485cac643a59948169d008873df7eaf129221ca9b55959429",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.24151v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/edb85b8f7d61.png",
+      "paper": "https://arxiv.org/abs/2606.24151v1",
+      "conference": "https://openreview.net/forum?id=eEjowGbcWu",
+      "pdf": "https://arxiv.org/pdf/2606.24151v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 代码生成与文本反思的知识回写图",
+      "content": {
+        "zh-CN": {
+          "heading": "代码生成与文本反思的知识回写图",
+          "analysis": "左侧请求和知识库上下夹住智能体，中央执行节点向上进入模式验证。右侧浅蓝代码框和浅橙文本框各列三项操作，工具箱与文档图标沿回路出现，说明两路产物如何沉淀。",
+          "draw": "把请求、智能体、知识库纵向排在左边，向右接执行记录和上方验证门。用冷暖两个圆角区分别装入代码测试和文本反思步骤，在外沿引出代码生成结果，并让两种记录沿底部回到知识库。",
+          "revise": "统一工具箱与计划纸张的尺寸，在右缘回折连线处留出间距。保留从执行记录直接进入文本反思的箭头，以及经模式成熟度判断进入代码生成后再回流的独立路径。"
+        }
+      }
+    },
+    {
+      "id": "958f44b74277",
+      "title": "Dynamic Skill Lifecycle Management for Agentic Reinforcement Learning",
+      "authors": "Junhao Shen, Teng Zhang, Xiaoyan Zhao, Hong Cheng",
+      "rank": "Paper",
+      "sha256": "a9074228059faab8542593d6b5b970fe4017224e5f37642ac43368350f8da845",
+      "sourcePdfSha256": "98d8445fd7fbe0959e6577ee47edeafe28658a886bdc149cc2c864869665f3be",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=ZSRMEDG6G8",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/958f44b74277.png",
+      "paper": "https://openreview.net/forum?id=ZSRMEDG6G8",
+      "conference": "https://openreview.net/forum?id=ZSRMEDG6G8",
+      "pdf": "https://openreview.net/pdf?id=ZSRMEDG6G8#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 技能检索与留一验证驱动的交替更新",
+      "content": {
+        "zh-CN": {
+          "heading": "技能检索与留一验证驱动的交替更新",
+          "analysis": "左上用绿、黄、红框区分通用、检索和未选技能，左下双路比较有无单项技能的表现。右侧紫色循环将策略更新与三类技能操作分层，前后柱图展示集合变化。",
+          "draw": "将检索与贡献评估上下叠放在左边，右上沿水平方向画策略迭代，右下以零线为基准画更新前后的贡献柱。在两图之间按行放置保留、退出和扩充条件。",
+          "revise": "放大三项规则的阈值和下标，将审计虚线与底部循环箭头错层排列。保留有无技能的分数差、更新前后各柱正负方向和交替阶段各自固定的对象。"
+        }
+      }
+    },
+    {
+      "id": "6a22fa50aa1c",
+      "title": "Look Back to Move Forward: Learning to Revisit for Agentic Compositional Image Generation",
+      "authors": "Zixu Wang, Xiaoran Zhao, Yahui Liu, Feng-ao Wang, Junhao Xiao, You Shu, Bing Liu, Yiting Liu, Songlei Jian, Zhiliang Tian, Dongsheng Li",
+      "rank": "Paper",
+      "sha256": "4509859f9ba36f0ff5c34d577e4de8253a9c2c509b360c11ea9b2739c3e6adc8",
+      "sourcePdfSha256": "a52b339849ce5d600bd655c57988a7a444fba1e07e0be544d3b037b14579a9a7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.16224v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/6a22fa50aa1c.png",
+      "paper": "https://arxiv.org/abs/2610.16224v1",
+      "conference": "https://openreview.net/forum?id=C4VFESNXLV",
+      "pdf": "https://arxiv.org/pdf/2610.16224v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 联合规划器回看历史候选的编辑闭环",
+      "content": {
+        "zh-CN": {
+          "heading": "联合规划器回看历史候选的编辑闭环",
+          "analysis": "紫色上层总图把提交、查询与生成编辑分为三路，浅蓝回线将交互历史送回决策入口。下层以马匹和背包的生成示例展开候选选择，王冠、时钟和紫框分别说明最高分、最新及本轮所选。",
+          "draw": "在横向总览中突出联合规划器，为提交条件另开直达终点的通道，把执行验证和状态更新接回上下文。下排按约束清单、候选比较、编辑与验证排成三栏，配一条保留历史的图带，显示从早期候选继续编辑的过程。",
+          "revise": "增加历史缩略图之间的空隙，把更新箭头放到编号下方，分开展示候选得分与选择图例。保留本轮选中的早期候选、最新候选和最高分候选的差别，以及原有预算消耗和验证结果。"
+        }
+      }
+    },
+    {
+      "id": "bc21a731e650",
+      "title": "GitHarness: Git Init Your Agent Working Memory for Perpetual User Requirements",
+      "authors": "Zhibang Yang, Xinke Jiang, Yuxuan Liu, Mingyu Zhang, Zhixin Zhang, Zhengxing Song, Yue Fang, Guohong Qiu, Ruiqing Li, Xu Chu, Junfeng Zhao, Yasha Wang",
+      "rank": "Paper",
+      "sha256": "48a06ab52118e3c71709945b71046689c08777134f0cd78a3a1eeb847640879f",
+      "sourcePdfSha256": "33fce651ef14025a1d010510fb0db5cc15f43600f61d382ed68fc2df0d734d11",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=P5hatlhDZa",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/bc21a731e650.png",
+      "paper": "https://openreview.net/forum?id=P5hatlhDZa",
+      "conference": "https://openreview.net/forum?id=P5hatlhDZa",
+      "pdf": "https://openreview.net/pdf?id=P5hatlhDZa#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 需求变动下的版本分叉与候选工作区",
+      "content": {
+        "zh-CN": {
+          "heading": "需求变动下的版本分叉与候选工作区",
+          "analysis": "上沿蓝绿双格表示各版本的需求和工作内容，金色岔路突出选中的旧基线。酒红虚线把候选放大到独立工作区，底部紫框明确训练时的更新范围。",
+          "draw": "从需求增删示例引向基线检索，在版本链下方画出被选中的旁支及新提交。展开候选框，逐项对照历史副本和修改结果，右侧区分提交与丢弃，底栏展示训练。",
+          "revise": "分开候选放大虚线和基线选择箭头，放大文件图标上的状态记号。保留旧版本头、所选第四版与新提交第七版的分支关系，以及仅更新版本管理智能体的范围。"
+        }
+      }
+    },
+    {
+      "id": "d4d14bf25e7c",
+      "title": "Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG",
+      "authors": "Hua Ye, Yuqin Dai, Canran Xiao, Yongliang Shen, Jun Xiao",
+      "rank": "Paper",
+      "sha256": "2f768b014992f05aa2f4ddbbdd8c59b6458c925d38fb63395f2d0ea7379d996a",
+      "sourcePdfSha256": "6cd3636f160cffb4bcf6014778f1d71ca687042ca9d45a7cb6b55a077a2fe038",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=R9evbw1lTt",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/d4d14bf25e7c.png",
+      "paper": "https://openreview.net/forum?id=R9evbw1lTt",
+      "conference": "https://openreview.net/forum?id=R9evbw1lTt",
+      "pdf": "https://openreview.net/pdf?id=R9evbw1lTt#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 工作流生成与成对增益检验",
+      "content": {
+        "zh-CN": {
+          "heading": "工作流生成与成对增益检验",
+          "analysis": "蓝绿紫三色标题把发现、验证和组装分成窄宽窄三栏。中央蓝红虚框将同一问题的两条执行轨迹上下对齐，底部绿色和灰色连线通向不同指导决策。",
+          "draw": "左侧从历史执行提炼建议并聚成候选库，中栏将带指导和无指导的执行并排比较。下方画证据区域划分与独立检验，右栏汇成映射表并单列可选训练。",
+          "revise": "放大下部置信下界示意中的零线和圆点，错开两个区域向右折返的连线。保留相同执行器、检索器与预算的比较条件，以及通过检验后才选用额外指导的关系。"
+        }
+      }
+    },
+    {
+      "id": "695f6da3c4c4",
+      "title": "What Did the Agent Actually Do? Evidence-Grounded Oversight for Long-Horizon Agents",
+      "authors": "Zhongxiang Sun, Jiahao Yan, Hongkang Zhao, Haojie Ding, Boheng Zhang, Fan Yang, Xiao Zhang, Jun Xu",
+      "rank": "Paper",
+      "sha256": "68bff534d4ea99c1e90ea84eb247008246e861183ae3d67d8c58a249ba22ae25",
+      "sourcePdfSha256": "39922aa64b57343e3f19ce00c23ddc8731bf43faf9304774fab0244b0d40ce03",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.06406v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/695f6da3c4c4.png",
+      "paper": "https://arxiv.org/abs/2610.06406v1",
+      "conference": "https://openreview.net/forum?id=J9thOiL6oK",
+      "pdf": "https://arxiv.org/pdf/2610.06406v1#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 4",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 证据行为图与双路核验视图",
+      "content": {
+        "zh-CN": {
+          "heading": "证据行为图与双路核验视图",
+          "analysis": "蓝、青、橙三个上排模块把证据、行为和关系图逐层连接。下排以紫色仓库视图和绿色轨迹视图折回左侧监测者，最后将关键决策送回用户，形成可追溯的阅读顺序。",
+          "draw": "从左上交互示例引出共享证据节点，再画仓库与轨迹各自的行为三元组，以范围框汇集行为并连接关系。由图结构向下分出目录检索和历史轨迹两路，在左侧汇合成查询与证据视图，交给监测者列出核验项。",
+          "revise": "减淡背景斜纹，放大紫色检索区内从右往左的步骤箭头，使其与下方朝右的历史序列易于区分。保留共享证据的编号、行为分组、根节点选择顺序和四类用户核验信息。"
+        }
+      }
+    },
+    {
+      "id": "dc0186dee345",
+      "title": "ActICL: Post-Training for Agentic Multimodal In-Context Learning",
+      "authors": "Yanshu Li, Ruixiang Tang, Junyi Jessy Li, Elias Stengel-Eskin",
+      "rank": "Paper",
+      "sha256": "6239dcb87636b2b3e85ea1dbd9f4f143a79f565215be325c384b60a57470ecd3",
+      "sourcePdfSha256": "9418e441a3dab83500a6c422d707316cd37e5f4704acae111bdbe9edb51552a5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=G8fpE5VNXl",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/dc0186dee345.png",
+      "paper": "https://openreview.net/forum?id=G8fpE5VNXl",
+      "conference": "https://openreview.net/forum?id=G8fpE5VNXl",
+      "pdf": "https://openreview.net/pdf?id=G8fpE5VNXl#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 带预算的示例检索与上下文取舍",
+      "content": {
+        "zh-CN": {
+          "heading": "带预算的示例检索与上下文取舍",
+          "analysis": "蓝、橙、绿、紫箭头依次指示搜索、阅读、增删与提交，字母格在预览和保留框之间移动。右栏将预算、轨迹评分和两阶段训练连回左端策略。",
+          "draw": "把问题与示例库放在左边，横向排出未读预览、完整示例和已选上下文。用绿色双向路径表现增删，以橙边、绿边和划线区分状态，右侧画出预算和更新回路。",
+          "revise": "给示例格编号和下方解释框之间增加留白，拉宽中间相反方向的绿色箭头间隔。保留示例替换前后的编号、允许提交的条件和超预算轨迹的惩罚标记。"
+        }
+      }
+    }
+  ]
+}

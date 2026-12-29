@@ -1,0 +1,264 @@
+{
+  "purpose": "task",
+  "page": 16,
+  "pages": 19,
+  "next": "data/agent/task/17.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "eea21e3070be",
+      "title": "Bringing Real-World Relations into Video Generation with Graph-Structured Knowledge",
+      "authors": "Joonhyung Park, Jaeyun Song, Sihwan Park, Eunho Yang",
+      "rank": "Paper",
+      "sha256": "4e089201a7b0d870cb14000b8ac280cc071bb86bcdda9cf2fdba9896a0b31041",
+      "sourcePdfSha256": "6345b5fad8713c8ca6145dc17fd6f6d56e2e1c16cc535d56b8fe3a4bc5b5cf63",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2026,
+      "image": "gallery/2026/ACL/eea21e3070be.png",
+      "paper": "https://aclanthology.org/2026.acl-long.172/",
+      "conference": "https://aclanthology.org/2026.acl-long.172/",
+      "pdf": "https://aclanthology.org/2026.acl-long.172.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "任务示意 逐帧场景图与提示文本对读",
+      "content": {
+        "zh-CN": {
+          "heading": "逐帧场景图与提示文本对读",
+          "analysis": "左侧以浅蓝模型条承接采样帧和深青提示框，下方三幅场景图保持实体和相机的配色。右栏红色关键词与左侧节点角色呼应，便于对照任务要求和逐帧输出。",
+          "draw": "将抽象帧图标与文本输入并排放在模型上方，下排依时间列出三张同尺寸关系图。以矩形表示上下文、蓝色圆点表示实体、粉色圆点表示相机，旁栏分条标明输出规范。",
+          "revise": "把三张关系图内贴边的相机符号和实体标签往内收，适当放大时间下标。逐帧核对节点编号、红黑边和实体增减，保留右栏对节点数、关系格式及上下文的三项要求。"
+        }
+      }
+    },
+    {
+      "id": "063f4a9f8c17",
+      "title": "Equivariant Descriptor Fields: SE(3)-Equivariant Energy-Based Models for End-to-End Visual Robotic Manipulation Learning",
+      "authors": "Hyunwoo Ryu, Hong-in Lee, Jeong-Hoon Lee, Jongeun Choi",
+      "rank": "Paper",
+      "sha256": "853d567982f8cea24f2efe4b65be55999947c336fa2d9bdbcc76188f9446664b",
+      "sourcePdfSha256": "f98493ef821b8399da4cb486ff8baa280cb0f33195c22478cd0dd8e56dfce81e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2206.08321v3",
+      "venue": "ICLR",
+      "year": 2023,
+      "image": "gallery/2023/ICLR/063f4a9f8c17.png",
+      "paper": "https://arxiv.org/abs/2206.08321v3",
+      "conference": "https://iclr.cc/virtual/2023/poster/11342",
+      "pdf": "https://arxiv.org/pdf/2206.08321v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "任务示意 杯子抓放示范与三类未见场景",
+      "content": {
+        "zh-CN": {
+          "heading": "杯子抓放示范与三类未见场景",
+          "analysis": "红杯和绿色支架贯穿全部渲染图，左侧四帧按折返箭头串起抓放示范，右边三列各自上下对照。固定物件颜色便于分辨姿态、实例和干扰物的变化。",
+          "draw": "用四格小场景表现初态、抓取、放置和终态，在中间设置训练箭头及未使用步骤的清单。右侧按新姿态、新物体实例和新干扰物分列，每列垂直配对操作前后的场景。",
+          "revise": "减弱夹爪外围蓝色光晕，为每组场景间的箭头留等宽空白。保留约十次示范的标注、三个叉号的语义、杯柄相对挂钩的姿态以及干扰物前后的对应。"
+        }
+      }
+    },
+    {
+      "id": "dc04b157944a",
+      "title": "Neurosymbolic Grounding for Compositional World Models",
+      "authors": "Atharva Sehgal, Arya Grayeli, Jennifer J. Sun, Swarat Chaudhuri",
+      "rank": "Paper",
+      "sha256": "fc8e8565b171b0b704329e6686309379c3e04e019d291db08a75f3ccae982d39",
+      "sourcePdfSha256": "0e048cb4f32a85f1875389c84252db35477d4441957aa347099ad31d3eb154ed",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.12690v2",
+      "venue": "ICLR",
+      "year": 2024,
+      "image": "gallery/2024/ICLR/dc04b157944a.png",
+      "paper": "https://arxiv.org/abs/2310.12690v2",
+      "conference": "https://iclr.cc/virtual/2024/poster/19472",
+      "pdf": "https://arxiv.org/pdf/2310.12690v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "任务示意 几何图元的实体组合与关系组合预测",
+      "content": {
+        "zh-CN": {
+          "heading": "几何图元的实体组合与关系组合预测",
+          "analysis": "左侧三乘三色形矩阵由上下两组实验共用，灰虚线区分实体组合和关系组合。黑底画面依次给出当前帧、真值与两种预测，突出形状位置和边缘的差异。",
+          "draw": "交叉排列三种颜色和三种形状作为图元集合，选两组组合分别呈现单个对象移动和共享属性对象的联动。将动作条紧贴当前帧下方，再并列下一帧真值及两种模型输出。",
+          "revise": "对齐两行的帧标题与动作格，加深灰色位移箭头以便识别方向。不得锐化预测中的模糊轮廓或补画遗漏对象，维持上下两例不同的移动方向及真实目标位置。"
+        }
+      }
+    },
+    {
+      "id": "67bf1e5539d3",
+      "title": "3D-MolT5: Leveraging Discrete Structural Information for Molecule-Text Modeling",
+      "authors": "Qizhi Pei, Rui Yan, Kaiyuan Gao, Jinhua Zhu, Lijun Wu",
+      "rank": "Paper",
+      "sha256": "c3dbe0547d460e2b6cefad07a0cf80ab6a0dc2e0e0f2b5f5a6a3b95d29cf7fa4",
+      "sourcePdfSha256": "2ab40549e82074572553525ce899d5e09ecd79a2e0d595f379c9b4ba589ae2e3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=eGqQyTAbXC",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/67bf1e5539d3.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/3d4dc72d715bd6415d356293079adf3d-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28938",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/3d4dc72d715bd6415d356293079adf3d-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "任务示意 中心辐射的分子与文本预训练任务",
+      "content": {
+        "zh-CN": {
+          "heading": "中心辐射的分子与文本预训练任务",
+          "analysis": "浅蓝上区的四对样例用于片段恢复，浅绿下区的三对样例用于跨表示翻译。弧线在中央灰色模型处收拢，橙色占位符让缺失位置和输出片段容易对应。",
+          "draw": "将共享模型置于画面正中，两侧按任务一一排布输入与目标，左缘配上表示类型的小图标，右缘注明任务名。用横虚线分隔两类训练目标，跨栏复用占位符颜色。",
+          "revise": "加深两组浅灰任务标题，给长字符串设置不拆开单个标记的换行位置。逐行核查七对输入输出的连线、占位符顺序和三维结构标记，保持原有翻译方向。"
+        }
+      }
+    },
+    {
+      "id": "4fb65e12df3f",
+      "title": "ChroKnowledge: Unveiling Chronological Knowledge of Language Models in Multiple Domains",
+      "authors": "Yein Park, Chanwoong Yoon, Jungwoo Park, Donghyeon Lee, Minbyul Jeong, Jaewoo Kang",
+      "rank": "Paper",
+      "sha256": "c9bedc5600027ef7d594f1b356af8f123c2dbac40832696a0f020d314fc2d6cb",
+      "sourcePdfSha256": "f1e781177715c2007be518211b3c0845a2e0e8aa56b9c03801d55ccae89df364",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=whaO3482bs",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/4fb65e12df3f.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/103474f02fe16ba3e64f8ea74e18a285-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/27828",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/103474f02fe16ba3e64f8ea74e18a285-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "任务示意 知识时变性双时间轴与六幅趋势图",
+      "content": {
+        "zh-CN": {
+          "heading": "知识时变性双时间轴与六幅趋势图",
+          "analysis": "上方粉蓝两条时间轴用循环箭头和等号区分动态与静态事实，中部绿蓝红三组面积图各含两种状态，底部独立横栏留给时间无关的常识和数学。",
+          "draw": "将带日期的事实按状态分成两个水平示例，各取三个时间点并标出关系变化，再汇入题型列表。下方按领域配对排列六幅折线填色图，用斜纹标识已知区域，末行另列无时间项的题目。",
+          "revise": "加大六幅小图两端的年份，特别保留生物医学与另两组不同的时间范围。把斜纹区说明移到一致位置，勿改曲线或区域边界，也勿合并静态事实与时间无关的知识。"
+        }
+      }
+    },
+    {
+      "id": "8b1f0f23533f",
+      "title": "DynamicCity: Large-Scale 4D Occupancy Generation from Dynamic Scenes",
+      "authors": "Hengwei Bian, Lingdong Kong, Haozhe Xie, Liang Pan, Yu Qiao, Ziwei Liu",
+      "rank": "Paper",
+      "sha256": "d75a6791bcf441b378e4236ba415ed5eb0476849082bb30510ac62d5bee4760c",
+      "sourcePdfSha256": "956d290b20d2159a2b1ca8f0bda37125d1e212cb1d1adbd6689c16a1b88a9732",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=M7KyLjuN0A",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/8b1f0f23533f.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/6506964d22ede4d36adae956e6a9919a-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29953",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/6506964d22ede4d36adae956e6a9919a-Paper-Conference.pdf#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "任务示意 关键帧居中的动态城市生成任务图",
+      "content": {
+        "zh-CN": {
+          "heading": "关键帧居中的动态城市生成任务图",
+          "analysis": "顶端的圆形俯视序列以粉框锁定第四帧，中央同色大框切至街景透视。蓝色建筑和黄色车辆贯穿周围五组任务，方便读者跨视角定位同类对象。",
+          "draw": "沿页首用细箭头串起圆形时间切片，选一帧以醒目描边呼应中央大幅三维视图。两侧并排展示带编号的指令响应与物体变化，下沿用三组配对小图展示轨迹引导、场景补全和布局条件生成。",
+          "revise": "把左侧六帧的动作文字移到独立浅底标签，避免转弯指令混入路面纹理。保留第四帧与中央场景的粉色关联、左右序号及下方每组原有的图像对应关系。"
+        }
+      }
+    },
+    {
+      "id": "de45ec517b5c",
+      "title": "Exploring Prosocial Irrationality for LLM Agents: A Social Cognition View",
+      "authors": "Xuan Liu, Jie ZHANG, HaoYang Shang, Song Guo, Chengxu Yang, Quanyan Zhu",
+      "rank": "Paper",
+      "sha256": "141688ae58b65e00dcfaab0be2889a4e4169465c939afc112aa533d67751cb63",
+      "sourcePdfSha256": "4c6408faf6162a0cd7e0b2d9b40820f7cef7ede5830336fca8f38180642c3192",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=u8VOQVzduP",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/de45ec517b5c.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/65b4e84b66ed049f8066919a803e3942-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/27998",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/65b4e84b66ed049f8066919a803e3942-Paper-Conference.pdf#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "任务示意 以认知镜像为中心的九格偏差示例",
+      "content": {
+        "zh-CN": {
+          "heading": "以认知镜像为中心的九格偏差示例",
+          "analysis": "中央格并排放置人物和机器人，其余格用薄荷绿和深灰蓝区分话语与标题。人物投票、传播链、柱形图和相交圆各自承担一个情境，便于横向辨认偏差表现。",
+          "draw": "以三乘三细线网格排布情境，将人的认知偏差和机器幻觉放在中央对照。外围各格只选一种表达手法，如对话、时间线或集合图，在底部等高的标签条中写出情境名称。",
+          "revise": "把浅绿色气泡中的白字换成深色，统一底部情境名称的基线。保留人物选项、传播箭头、柱高相对关系、证据交集位置及右下角开放问题的独立配色。"
+        }
+      }
+    },
+    {
+      "id": "b4c4bcb91fa4",
+      "title": "Seq-VCR: Preventing Collapse in Intermediate Transformer Representations for Enhanced Reasoning",
+      "authors": "Md Rifat Arefin, Gopeshh Subbaraj, Nicolas Gontier, Yann LeCun, Irina Rish, Ravid Shwartz-Ziv, Christopher Pal",
+      "rank": "Paper",
+      "sha256": "42d733bcfee599397ec6d3e0915499ef460a7646e147cf571d0f51c6492bf2cd",
+      "sourcePdfSha256": "4e7f4b7522fbaaaa10ec5940662a5209101d24b5167767af4224cb0d837f4ab5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=30oIfmrcFO",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/b4c4bcb91fa4.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/b577c062bd4f894b7e05fab6440373ed-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/31097",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/b577c062bd4f894b7e05fab6440373ed-Paper-Conference.pdf#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 3",
+      "version": "ICLR Proceedings",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "任务示意 三类算例的蓝框输入输出与红框推演",
+      "content": {
+        "zh-CN": {
+          "heading": "三类算例的蓝框输入输出与红框推演",
+          "analysis": "三块虚线框分别容纳算式、数组和乘法竖式。等宽数字保留逐步运算的对齐关系，蓝色首尾框和红色过程框让读者快速对应三类任务的共同格式。",
+          "draw": "将三道演算示例按内容宽度并排布置，外框顶部独立放任务名，蓝框圈出输入与结果，红框包住中间各行。算式按等号对齐，数组按列对齐，竖式按位对齐。",
+          "revise": "拉开首列蓝框与红框相贴的边缘，统一各栏过程标签的字号和侧边距，逐项保留原题、数组初值及更新顺序、乘法位移和各题答案。"
+        }
+      }
+    }
+  ]
+}

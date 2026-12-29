@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 28,
+  "pages": 66,
+  "next": "data/agent/architecture/29.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "26689f2f8d3d",
+      "title": "Equiformer: Equivariant Graph Attention Transformer for 3D Atomistic Graphs",
+      "authors": "Yi-Lun Liao, Tess Smidt",
+      "rank": "Paper",
+      "sha256": "7f351f4dcbb8ee81ab7bf15af19e3846d8aa1d632da6b449914d63d84dbf13a5",
+      "sourcePdfSha256": "08d5e9a9f9139329daf10b3deee21e8dc74016df6770c2949c62a69023784485",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2206.11990v2",
+      "venue": "ICLR",
+      "year": 2023,
+      "image": "gallery/2023/ICLR/26689f2f8d3d.png",
+      "paper": "https://arxiv.org/abs/2206.11990v2",
+      "conference": "https://iclr.cc/virtual/2023/poster/12104",
+      "pdf": "https://arxiv.org/pdf/2206.11990v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 用匹配色角标展开等变图网络",
+      "content": {
+        "zh-CN": {
+          "heading": "用匹配色角标展开等变图网络",
+          "analysis": "左栏用粉、绿、蓝区分嵌入、图注意力和前馈网络，右侧三个放大框以同色对角标记对应。最长中栏留给双支路注意力运算，便于核对标量权重与值向量如何合流。",
+          "draw": "在左边自上而下绘出三维图、嵌入、重复残差块与输出头。中栏从三路输入推到特征分叉，让标量分支和不可约表示分支相乘后按邻居求和，右栏上下分放嵌入与前馈子图。",
+          "revise": "把中央右缘贯穿多层的边向量连线向外移，给两组张量积输入留出空间。维持乘法、加法、邻居求和三种符号的差别，勿扩大左侧重复虚线框的覆盖范围。"
+        }
+      }
+    },
+    {
+      "id": "f93eb6576282",
+      "title": "Learning Fast and Slow for Online Time Series Forecasting",
+      "authors": "Quang Pham, Chenghao Liu, Doyen Sahoo, Steven C. H. Hoi",
+      "rank": "Paper",
+      "sha256": "1397d0248acdcf8ad8319260152f4e17eb5bbdc98d5ea55baa90ddb9c7cbc992",
+      "sourcePdfSha256": "3973c8efbb00ea3a1a8b98642b2b3e7b923777c71f5e9927a092196144966c93",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2202.11672v2",
+      "venue": "ICLR",
+      "year": 2023,
+      "image": "gallery/2023/ICLR/f93eb6576282.png",
+      "paper": "https://arxiv.org/abs/2202.11672v2",
+      "conference": "https://iclr.cc/virtual/2023/poster/11198",
+      "pdf": "https://arxiv.org/pdf/2202.11672v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 从时序卷积主干逐级放大到快慢学习",
+      "content": {
+        "zh-CN": {
+          "heading": "从时序卷积主干逐级放大到快慢学习",
+          "analysis": "浅绿、淡蓝与浅黄三个区域从左到右逐级放大，黑色虚线定位被展开的卷积块。蓝色适配与记忆路径绕过酒红色滤波框，能追踪两类学习机制的交互。",
+          "draw": "以自下而上的时序预测主干起笔，选一层展开为带跳连的两次扩张卷积，再放大其中一次卷积。用蓝实线、蓝虚线和酒红线分别标记快速、稀疏触发和慢速学习。",
+          "revise": "把适配器下方的梯度滑动平均标记从蓝色回线上移开，放大两个乘法点。保留记忆支路的稀疏触发属性、两个调节参数的作用位置以及卷积块残差的相加顺序。"
+        }
+      }
+    },
+    {
+      "id": "dba0bef780e6",
+      "title": "LightGCL: Simple Yet Effective Graph Contrastive Learning for Recommendation",
+      "authors": "Xuheng Cai, Chao Huang, Lianghao Xia, Xubin Ren",
+      "rank": "Paper",
+      "sha256": "df112e63d51280c014f96216480f24cc624dc316ce4f724a371667d1c7bdd302",
+      "sourcePdfSha256": "c43d7ab0431c1481ce69ba232e00c6c65ae1ac1cd9092ed12512e6883a922c53",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2302.08191v3",
+      "venue": "ICLR",
+      "year": 2023,
+      "image": "gallery/2023/ICLR/dba0bef780e6.png",
+      "paper": "https://arxiv.org/abs/2302.08191v3",
+      "conference": "https://iclr.cc/virtual/2023/poster/11723",
+      "pdf": "https://arxiv.org/pdf/2302.08191v3#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 原图与低秩重构图的双视图推荐",
+      "content": {
+        "zh-CN": {
+          "heading": "原图与低秩重构图的双视图推荐",
+          "analysis": "蓝色用户与橙色物品从左贯穿至损失端，原图和重构图上下平行排列，中间小矩阵说明第二视图的来历。右侧弧线与交叉连线分开表达推荐和对比目标。",
+          "draw": "在左侧建立两类节点的颜色索引，将原始二部图放在上排，经近似奇异值分解向下接到重构图。并列画出两组图卷积层，在右端按任务拆开配对损失和局部全局对比。",
+          "revise": "拉开奇异值分解矩阵下标与重构标注的间距，加强下图红色虚边的可见度。保持两类节点在各视图中的身份和连接关系，并保留用户侧与物品侧各自的损失符号。"
+        }
+      }
+    },
+    {
+      "id": "135250a3068a",
+      "title": "Adaptive Length Image Tokenization via Recurrent Allocation",
+      "authors": "Shivam Duggal, Phillip Isola, Antonio Torralba, William T. Freeman",
+      "rank": "Paper",
+      "sha256": "1ba217ee4590bb3a2a42f8835e3b93b34fd76f6bdbb203f4f280d64d3a7b3aa5",
+      "sourcePdfSha256": "e7107c41d0d77de246a9b121bdf323aec4ed253651637a6e0355d1877e7cb177",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=mb2ryuZ3wz",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/135250a3068a.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/534ec8dfc0312d96e1c1b357304fadc2-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28458",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/534ec8dfc0312d96e1c1b357304fadc2-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 自适应一维标记累积与二维重构回路",
+      "content": {
+        "zh-CN": {
+          "heading": "自适应一维标记累积与二维重构回路",
+          "analysis": "蓝色方阵固定在下排，黄色新标记和橙色已有标记分置上方，灰色竖条切分各次编码。底部虚线从重构端回到循环端，独立呈现可选的动态停止机制。",
+          "draw": "沿水平方向展开两次循环编码，保持二维网格高度一致，在每轮顶部加入新的一维标记。把累积序列量化后与空白掩码网格送进解码器，用下方回线表示重构反馈。",
+          "revise": "把竖排时间标记移近对应方阵，给量化前后的间隙留出水平说明空间。保留初始与历史标记的区别、各轮时间编号以及仅在训练中可选的动态停止回线。"
+        }
+      }
+    },
+    {
+      "id": "cc7caeb12076",
+      "title": "Asymmetric Factorized Bilinear Operation for Vision Transformer",
+      "authors": "Junjie Wu, Qilong Wang, Jiangtao Xie, Pengfei Zhu, Qinghua Hu",
+      "rank": "Paper",
+      "sha256": "79945a7c46953c61e70bf3f52bff3fd7d33e16c7595008bb69bd1a24d756755f",
+      "sourcePdfSha256": "7b2525a90c7a213377108639daefea1a5c8ce719e9697636a970e4308d3cbb9c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=MJyqwBVgMs",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/cc7caeb12076.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/c0d1aabdc86d3d21954f6bb7caca5f7c-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29941",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/c0d1aabdc86d3d21954f6bb7caca5f7c-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 前馈层替换与双路通道映射详解",
+      "content": {
+        "zh-CN": {
+          "heading": "前馈层替换与双路通道映射详解",
+          "analysis": "最左保留注意力与残差骨架，蓝底区域并列常规前馈层和双路运算，右边以绿黄两块展开通道操作，形成从层位置到局部连线的阅读顺序。",
+          "draw": "用点划线从主网络引出前馈层的两种实现，令输入输出上下对齐。再把新实现中的两个彩色算子分别展开为循环移位、分组交叉的张量切片与线性映射图。",
+          "revise": "放大右边循环移位虚框和分组交叉线之间的间隔，统一切片着色与中间算子标签。保持两支激活位置的差异、融合符号、通道顺序和每处维度标注。"
+        }
+      }
+    },
+    {
+      "id": "303d17d487b9",
+      "title": "Concept-ROT: Poisoning Concepts in Large Language Models with Model Editing",
+      "authors": "Keltin Grimes, Marco Christiani, David Shriver, Marissa Connor",
+      "rank": "Paper",
+      "sha256": "1aa65ac3cb6c1dda909d11e9130ca1773ea28bd6d27c721698f1da6ba2c90ae7",
+      "sourcePdfSha256": "eea6c16108fcb1a2e088d5975cf1612afd5cdb5f167c91f2c57ead17e755aae7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=RzUvkI3p1D",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/303d17d487b9.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/cb7baa005c239c1c7c4098c2a9e00450-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29632",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/cb7baa005c239c1c7c4098c2a9e00450-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 概念向量与关联记忆的局部放大",
+      "content": {
+        "zh-CN": {
+          "heading": "概念向量与关联记忆的局部放大",
+          "analysis": "蓝圆、橙方和绿半圆构成多行重复网络。中段降低底图饱和度，两个白色插框突出散点方向与键值结构，紫色序号引线把局部解释接回全图。",
+          "draw": "以并行节点链为背景，在左端上下摆放概念数据与对照数据。将向量散点和关联记忆分成相邻放大框，用圆柱、对置半圆与异色连线表示内部对应，在四周安放步骤注释。",
+          "revise": "把跨越两块插图的黑色回接线移入顶部独立留白，避免与步骤引线混同。保留向量双端箭头、键值圆柱中高亮的一层及隐藏状态、注意力和感知机的符号对照。"
+        }
+      }
+    },
+    {
+      "id": "f594b1842976",
+      "title": "CREMA: Generalizable and Efficient Video-Language Reasoning via Multimodal Modular Fusion",
+      "authors": "Shoubin Yu, Jaehong Yoon, Mohit Bansal",
+      "rank": "Paper",
+      "sha256": "d6171c49ac17c4dd00cb48c601cae803fd51d11f7e90d78c68aea892925a5730",
+      "sourcePdfSha256": "ead6efd471676e3575d9d0299f8232fa9be57f1e9a6f76baab0e82c626365d47",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=3UaOlzDEt2",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/f594b1842976.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/b9079234614422c036c5a92bb8ec04c4-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/31072",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/b9079234614422c036c5a92bb8ec04c4-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 多模态查询融合与分轮停梯度示意",
+      "content": {
+        "zh-CN": {
+          "heading": "多模态查询融合与分轮停梯度示意",
+          "analysis": "左半幅用彩色竖列串起输入、投影和查询，各路汇入青色梯形后接到灰色语言模型。右侧三行仪表沿训练轮次排列，红色禁行符号标出停止梯度的位置。",
+          "draw": "从底部并列绘制八类模态输入，让色彩贯穿各自投影与查询块，跨列画共享编码层和融合层。以雪花与火焰区分冻结和可训练部件，右侧另画逐轮梯度状态表。",
+          "revise": "让查询模块旁的彩色立方体与输入箭头错开，补足浅色虚线的对比度。保留视频直连、融合查询与语言查询三条路径，仪表指针和停止符号仍按原轮次放置。"
+        }
+      }
+    },
+    {
+      "id": "e7381232d4ed",
+      "title": "Diffusion-Based Planning for Autonomous Driving with Flexible Guidance",
+      "authors": "Yinan Zheng, Ruiming Liang, Kexin ZHENG, Jinliang Zheng, Liyuan Mao, Jianxiong Li, Weihao Gu, Rui Ai, Shengbo Eben Li, Xianyuan Zhan, Jingjing Liu",
+      "rank": "Paper",
+      "sha256": "19f7d25eb29a6cbcd6e6d681c616397b11a9a08209c9e101b4e581a9fc7cfa95",
+      "sourcePdfSha256": "aa697c253cfff2f2a3a841563bfaf81700c5b3cfafa659caa80b336114b2d2b0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=wM2sfVgMDH",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/e7381232d4ed.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/5c0cd43063f087eb32e572d040a19cd2-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/27852",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/5c0cd43063f087eb32e572d040a19cd2-Paper-Conference.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 行车场景编码与扩散去噪层展开图",
+      "content": {
+        "zh-CN": {
+          "heading": "行车场景编码与扩散去噪层展开图",
+          "analysis": "上排浅蓝背景把道路场景拆成邻车、车道、静态物体和导航支路，灰色下排展开解码器。粉色注意力层与紫色调制块交替，右侧纵列直观展示去噪步骤。",
+          "draw": "从鸟瞰场景分出多类输入，分别接入混合器或感知机，再将场景特征送往注意力模块。下方放大解码器内部，用顶部连线送入导航和时间条件、底部连线送入场景条件，右侧按步序排列轨迹图。",
+          "revise": "扩大下排竖排层名的间距，增强道路小图中目标车辆与周围车辆的区分度。保留导航绕过场景编码的连线、交叉注意力的键值来源、重复层标记以及右栏时间箭头。"
+        }
+      }
+    }
+  ]
+}

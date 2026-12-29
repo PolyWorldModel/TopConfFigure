@@ -1,0 +1,202 @@
+{
+  "purpose": "inference",
+  "page": 27,
+  "pages": 27,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "15dfcb0496e6",
+      "title": "Graph-Guided Diffusion Language Models for Efficient Multi-Hop Reasoning",
+      "authors": "Senlei Zhang, Linhao Luo, Qian-Wen Zhang, Siyu An, Junnan Dong, Shuhao Zhang, Xing Sun",
+      "rank": "Paper",
+      "sha256": "e810147af071e242c52d8013c9bb9b479e39d76b13808e32386fb9912bb89942",
+      "sourcePdfSha256": "2524bcb2dcb34119de07ae448a0b453086e3ca0b50d5092d5756c1d8c4b7c491",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=j7DhswzDqJ",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/15dfcb0496e6.png",
+      "paper": "https://openreview.net/forum?id=j7DhswzDqJ",
+      "conference": "https://openreview.net/forum?id=j7DhswzDqJ",
+      "pdf": "https://openreview.net/pdf?id=j7DhswzDqJ#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 新实体触发检索的逐步去噪图",
+      "content": {
+        "zh-CN": {
+          "heading": "新实体触发检索的逐步去噪图",
+          "analysis": "绿色横条逐行展示红色遮蔽位被文本替换的过程，新实体用黄色吊牌标明。蓝色知识索引与桃色检索区分列其下，底栏单列训练轨迹，区分在线检索和检索器微调。",
+          "draw": "把残缺回答按去噪步数对齐，在首次出现的新实体下添加触发标记。左中画图索引构建，右中画实体传播与候选文档，沿下沿反向接回更新后回答。虚线下另列轨迹筛选与训练目标。",
+          "revise": "加宽中央灰色步骤栏以容纳触发标记和检索说明，把底部损失公式与红色训练标题分行。保持首次实体出现的步数、证据更新流向及图模型可训练与语言模型冻结的区别。"
+        }
+      }
+    },
+    {
+      "id": "206334c43dcf",
+      "title": "RECAP: Reciprocal Sparse Attention and Hierarchical Caching for Efficient Video Diffusion",
+      "authors": "Tiange Xu, Kai Liu, Linghe Kong, Yulun Zhang",
+      "rank": "Paper",
+      "sha256": "35f36215e6d0efaafe6e244057fd902039457f87fea24424e2b4b303efcb58b8",
+      "sourcePdfSha256": "017298aee47391b4667ace170c3dc7dd3a8f3404ffc7913fd18c72fad73667a3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=qr6p2Cl8xx",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/206334c43dcf.png",
+      "paper": "https://openreview.net/forum?id=qr6p2Cl8xx",
+      "conference": "https://openreview.net/forum?id=qr6p2Cl8xx",
+      "pdf": "https://openreview.net/pdf?id=qr6p2Cl8xx#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 稀疏注意力修正与双层缓存调度",
+      "content": {
+        "zh-CN": {
+          "heading": "稀疏注意力修正与双层缓存调度",
+          "analysis": "左栏以蓝灰格阵和红色差值说明稠密刷新与稀疏修正，右栏用红绿两条时间线分开注意力和预测缓存，底栏把两项误差映射到三种执行选择。",
+          "draw": "上排画稠密矩阵减稀疏近似得到修正项，下排将缓存读数乘漂移权重再加入稀疏结果；对齐右侧两层缓存的去噪步，用方点表示更新、空心圆表示读取。",
+          "revise": "加深右侧预测复用虚线，在两层缓存轨道之间增大间隔，保持逐步读写标记、残差加权运算，以及先判断预测误差再判断修正误差的分支逻辑。"
+        }
+      }
+    },
+    {
+      "id": "c000c490972a",
+      "title": "CANOPY: Adaptive-Granularity Evidence Compression for Multimodal RAG",
+      "authors": "Hyojeong Yun, Jueun Kim, Wook-Shin Han",
+      "rank": "Paper",
+      "sha256": "613ebf90a81b3cf80386e2fbca945fc5f4bd028bc4d7a846dacd3022fc2597bb",
+      "sourcePdfSha256": "27a4e156ea673eb041d4ee7e8772570978802c6ed9efc37c3b0ab6b074aed3fe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=wptKDpt3fz",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/c000c490972a.png",
+      "paper": "https://openreview.net/forum?id=wptKDpt3fz",
+      "conference": "https://openreview.net/forum?id=wptKDpt3fz",
+      "pdf": "https://openreview.net/pdf?id=wptKDpt3fz#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 证据树逐层筛选与补充检索回路",
+      "content": {
+        "zh-CN": {
+          "heading": "证据树逐层筛选与补充检索回路",
+          "analysis": "中央蓝框中浅蓝、实紫和灰虚线节点分别表示探索、保留和剪枝。左侧四种材料展示不同拆分方式，右下绿色菱形把充分性判断接到阅读器或红色返回线。",
+          "draw": "将四种输入先送入检索器，分别绘出文本、表格、图像与视频的层级形式。放大一棵得分树，同时展示保留父节点和叶节点的例子，末端累积证据并判断是否继续查询。",
+          "revise": "放大树下的父子分数比较式，给灰色剪枝节点加深轮廓。保持大于等于条件、每个节点原分值及图像单节点例外，确保只有证据不足的分支沿底边回到检索器。"
+        }
+      }
+    },
+    {
+      "id": "3f426349fbb1",
+      "title": "DuplexOmni: Real-Time Listening, Seeing, Thinking, and Speaking for Full-Duplex Interaction",
+      "authors": "Muye Huang, Lingling Zhang, Xingyu Yu, Lei Shi, Zhanyu Ma, Jun Xu, Jiuchong Gao, Jinghua Hao, Renqing He, Jun Liu",
+      "rank": "Paper",
+      "sha256": "f316938cd3804b5bdf66e231acd26930617093f3825ce3a1193df4daf75777e4",
+      "sourcePdfSha256": "41a9da0d830cecb5764af82fd0cf7d8c67f4c831444b8fa36e26228551866c0a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.09186v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/3f426349fbb1.png",
+      "paper": "https://arxiv.org/abs/2606.09186v1",
+      "conference": "https://openreview.net/forum?id=Y50NtC74B8",
+      "pdf": "https://arxiv.org/pdf/2606.09186v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 双工对话中断与分时词元交互",
+      "content": {
+        "zh-CN": {
+          "heading": "双工对话中断与分时词元交互",
+          "analysis": "上半部以浅绿、紫、米色横带标出用户、交互层和思考层，闪电标出中断时刻。虚线将交互层放大为下半部的两组方格，蓝绿相间的输出标记让语音和文本反馈可逐段比照。",
+          "draw": "沿共享时间轴绘制三行泳道，用气泡与静默区交替表达对话，在用户改口处标出中断。用竖箭头分别标记启动、反馈和停止，再下接说话与思考两条模块带，按时间片排布历史、输入和两类输出词元。",
+          "revise": "把下方每个时间片的细小说明分行对齐对应方格，拉开黑色回路线与模块边缘的距离。保留用户改口前后的搜索内容、停止及重启位置、四种词元配色和跨层反馈方向。"
+        }
+      }
+    },
+    {
+      "id": "dd5db6d893f6",
+      "title": "Utility-WAM: Correcting Future-Induced Action Changes",
+      "authors": "Feihong Zhang, Xi Lin, Yulong Shi, Zuxing Lu, Yanghong Mei, Zhaopeng Gu, Tingyu Yuan, Zihao Liang, Yinuo Wang, Zhaowen Li",
+      "rank": "Paper",
+      "sha256": "5191a628ca7c2b9fa30fe48e1548f8e10398db39643047daccfa047b1745df1f",
+      "sourcePdfSha256": "347cd5ce01e5cc775512cfed20e843142b90b8aebda0459d8e76272f8762ba75",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=YUUe0ur1Re",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/dd5db6d893f6.png",
+      "paper": "https://openreview.net/forum?id=YUUe0ur1Re",
+      "conference": "https://openreview.net/forum?id=YUUe0ur1Re",
+      "pdf": "https://openreview.net/pdf?id=YUUe0ur1Re#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 三阶段训练与阈值分流的动作预测",
+      "content": {
+        "zh-CN": {
+          "heading": "三阶段训练与阈值分流的动作预测",
+          "analysis": "蓝色视频流与金色动作流在左上共享注意力，右侧珊瑚色适配器和紫色门控分开训练。底部横条复用这些颜色，直观显示推理时两条计算路径。",
+          "draw": "左侧画共享模型的双输入与两张掩码表，右侧分两层画目标修正和门控标签生成。每个训练框底端放对应损失，另在下方以阈值分出是否使用视频的两条路线。",
+          "revise": "扩大两张注意力掩码的行列标识，把修正值回传线挪出损失文字区域。保留三组损失系数、各阶段的冻结与训练标记、阈值等号归属及适配器所在支路。"
+        }
+      }
+    },
+    {
+      "id": "ccccd89de701",
+      "title": "Not All Tokens Deserve Equal Resolution: Score-Adaptive Indexing for Sparse Attention in Long-Context LLMs",
+      "authors": "Yanlin Qi, Jingze Shi, Sijie Dong, Baotong Lu, Guang Liu, Botao Peng, Themis Palpanas",
+      "rank": "Paper",
+      "sha256": "7dfecb5593f6fe7e87a9212e7f7d2cf2d064a998accefbe9fe558f8b4ffdc823",
+      "sourcePdfSha256": "c17c692b083660a93847d6acba3006e21d11ff6996680599556622f0ff6f6517",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=KNvYMcsBMp",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/ccccd89de701.png",
+      "paper": "https://openreview.net/forum?id=KNvYMcsBMp",
+      "conference": "https://openreview.net/forum?id=KNvYMcsBMp",
+      "pdf": "https://openreview.net/pdf?id=KNvYMcsBMp#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 4",
+      "version": "OpenReview Submission",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 分块预填充与解码复用的索引流程",
+      "content": {
+        "zh-CN": {
+          "heading": "分块预填充与解码复用的索引流程",
+          "analysis": "左上蓝粉交错网格区分历史分块的方差，绿色下三角标出当前块。右上实线主流与虚线旁流呈现并行构建和等待，底部用同色候选筛选框说明解码复用的步骤。",
+          "draw": "在左侧按查询块行和键块列绘制四阶分区图，右侧让历史摘要筛选后的精确分数与当前稠密分数汇合。用虚线另画分区构建和就绪通知，底栏从固定提示分区出发重画解码筛选链。",
+          "revise": "把左上分块说明限制在竖向分隔线内，给旁流启动点与主流分叉增加留白。完整保留每块长度、八千一百九十二个候选与前两千零四十八项的筛选顺序，以及下一块等待分区就绪的依赖。"
+        }
+      }
+    }
+  ]
+}

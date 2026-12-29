@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 31,
+  "pages": 56,
+  "next": "data/agent/pipeline/32.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "35d54446b8d3",
+      "title": "Flexora: Flexible Low-Rank Adaptation for Large Language Models",
+      "authors": "Chenxing Wei, Yao Shu, Ying Tiffany He, Fei Yu",
+      "rank": "Paper",
+      "sha256": "c56e4cd10f0a8b9f2f01f4f527514285409434621e56611f6d988496e6ac490e",
+      "sourcePdfSha256": "1397570186537566869354220127462dd00bc0d7a8753fc14657c8ecd9d1469a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/35d54446b8d3.png",
+      "paper": "https://aclanthology.org/2025.acl-long.713/",
+      "conference": "https://aclanthology.org/2025.acl-long.713/",
+      "pdf": "https://aclanthology.org/2025.acl-long.713.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 低秩适配的分层选择与剪枝迭代",
+      "content": {
+        "zh-CN": {
+          "heading": "低秩适配的分层选择与剪枝迭代",
+          "analysis": "左侧虚框放大单层的超参数注入，中栏把紫色超参数、粉色模型层和黄色适配器分轨排列，右栏用状态图标和跨层弧线说明选择后的变化。",
+          "draw": "先从输入到输出画出解码层和并联低秩支路，再将多层展开为三排。分别从验证集与训练集引出更新路径，在微调阶段用虚线框和跨越箭头标出被剪去的适配器。",
+          "revise": "中栏顶部的更新次数与回折箭头稍作分隔，右栏放大冻结和剪枝符号。保留验证集与训练集分工、解码层冻结状态及剪枝后的迭代路径。"
+        }
+      }
+    },
+    {
+      "id": "2e7fc5327a52",
+      "title": "Decomposed Opinion Summarization with Verified Aspect-Aware Modules",
+      "authors": "Miao Li, Jey Han Lau, Eduard Hovy, Mirella Lapata",
+      "rank": "Findings",
+      "sha256": "c06e7d08ed48ecf5d73741e3f4bb5334a8a5e8cd90edb3faee409abc15b72da8",
+      "sourcePdfSha256": "8ed0bcc9445c1a780675f3f947e0e936dbf4cd34b6b62b158d8459233795bd20",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/2e7fc5327a52.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.1273/",
+      "conference": "https://aclanthology.org/2025.findings-acl.1273/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.1273.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 跨审稿意见的三色归类与合并",
+      "content": {
+        "zh-CN": {
+          "heading": "跨审稿意见的三色归类与合并",
+          "analysis": "四列从两张文稿出发，蓝、青、橙标记清晰度、可靠性与新颖性。左侧交叉连线追溯意见出处，右侧同色短句显示各方面如何汇入总评。",
+          "draw": "在两个来源段落内标色，再把同色摘句牵引到一组斜边卡片里。各组向右提炼成一条分项评价，最后用空心箭头汇入同一圆角总评框。",
+          "revise": "加深第三列的浅蓝和橙色字，错开第一列右侧相邻的弧线端点。维持三项评价与来源摘句的逐一对应，并保留底栏三类箭头的意义。"
+        }
+      }
+    },
+    {
+      "id": "db522aeefa4d",
+      "title": "CSTRL: Context-Driven Sequential Transfer Learning for Abstractive Radiology Report Summarization",
+      "authors": "Mst. Fahmida Sultana Naznin, Adnan Ibney Faruq, Mostafa Rifat Tazwar, Md Jobayer, Md. Mehedi Hasan Shawon, Md Rakibul Hasan",
+      "rank": "Findings",
+      "sha256": "fcda57f289bfb05e4368ab77b51122e89b5c620810d354db78914c4f9dad29de",
+      "sourcePdfSha256": "2a4ad6d093c2dc0e053329a4d7a177943c0752aa2837a9f1cf8272453cd78b1c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/db522aeefa4d.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.1360/",
+      "conference": "https://aclanthology.org/2025.findings-acl.1360/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.1360.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 句子遮蔽与费舍尔惩罚的两阶段微调",
+      "content": {
+        "zh-CN": {
+          "heading": "句子遮蔽与费舍尔惩罚的两阶段微调",
+          "analysis": "浅蓝语料框经竖直评分列连至两组青底编解码器，绿色圆点标出词元，顶部对角块矩阵和椭圆公式说明惩罚项如何进入摘要阶段。",
+          "draw": "沿下方主线从报告分句、评分遮蔽画到缺句生成和摘要微调，将两阶段间的参数信息向上引至费舍尔矩阵，再经正则项接入第二阶段。",
+          "revise": "增加评分列右侧空间以分离两处掩码及折线，放大顶部矩阵下标和正则项公式，保留被选句编号、对角块近似及惩罚箭头的终点。"
+        }
+      }
+    },
+    {
+      "id": "4c1cac82ccc7",
+      "title": "SYNTHVERIFY: Enhancing Zero-Shot Claim Verification through Step-by-Step Synthetic Data Generation",
+      "authors": "Rongwen Zhao, Jeffrey Flanigan",
+      "rank": "Findings",
+      "sha256": "2f22322e0ee3bac4278ae9443a5d59b9cd9387f0c6ed2301bf40968454c28444",
+      "sourcePdfSha256": "7b10feff87f50738080846a8e279fbf3059502ba9a4ffaef05e3f5b4440c6388",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/4c1cac82ccc7.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.170/",
+      "conference": "https://aclanthology.org/2025.findings-acl.170/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.170.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 左列领域清单与右列证据生成三阶段图",
+      "content": {
+        "zh-CN": {
+          "heading": "左列领域清单与右列证据生成三阶段图",
+          "analysis": "浅蓝长栏把多个知识领域纵向排列，右上橙框展开单个领域的证据规划，右下绿框列出三类断言。重复出现的证据文档把上下两步联系起来。",
+          "draw": "划出通高的左栏，按领域名称、描述与属性叠放样例。将右栏分成上下两块，上块先横排选定领域与计划，再向下连接证据文档，下块承接文档并列出三种断言。",
+          "revise": "拉开右上规划框内各字段的行距，用相同的排版标明上下两处重复的证据段。保留左栏聚类步骤、阶段编号和支持、反驳、证据不足三类标签。"
+        }
+      }
+    },
+    {
+      "id": "d69f42e560b1",
+      "title": "Generate, Discriminate, Evolve: Enhancing Context Faithfulness via Fine-Grained Sentence-Level Self-Evolution",
+      "authors": "Kun Li, Tianhua Zhang, Yunxiang Li, Hongyin Luo, Abdalla Mohamed Salama Sayed Moustafa, Xixin Wu, James R. Glass, Helen M. Meng",
+      "rank": "Findings",
+      "sha256": "b435b749585602289ef0b48491afc8bbea377dd0f5017e81d84e6dd9fca67860",
+      "sourcePdfSha256": "248cb293a4236f28db36a5a203c0b760a65a1e8922a8c866cfe75729cf3a86e8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/d69f42e560b1.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.878/",
+      "conference": "https://aclanthology.org/2025.findings-acl.878/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.878.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 树状句子采样与逐轮自演化",
+      "content": {
+        "zh-CN": {
+          "heading": "树状句子采样与逐轮自演化",
+          "analysis": "浅绿与淡紫色带从树根延伸至两个终止节点，直接关联下方的候选答案。红蓝细框指向不同损失，底部蓝色模型序列则把样本筛选与跨轮训练联系起来。",
+          "draw": "左侧分层画出原始问答、候选负句生成和筛选。中间放大一轮采样树，沿两条路径铺设半透明色带，在树下列出正负选择条件。右边缩写下一轮，用横贯底边的时间线串起各次训练。",
+          "revise": "加宽树下负样本比较区，把红蓝损失引线移到公式外侧并错开交点。保持答案序列、终止位置、评分不等号和训练集指向各次迭代的箭头不变。"
+        }
+      }
+    },
+    {
+      "id": "2bb65eee78bc",
+      "title": "MemBench: Towards More Comprehensive Evaluation on the Memory of LLM-based Agents",
+      "authors": "Haoran Tan, Zeyu Zhang, Chen Ma, Xu Chen, Quanyu Dai, Zhenhua Dong",
+      "rank": "Findings",
+      "sha256": "7eec14632c9996179a19dbc998da553b4a62e1d7f19d5f3aaeeb0f9d18cca531",
+      "sourcePdfSha256": "202dc554e56775bf1d9bfbecff6ff5743c6da8fddf54cf296862edb77013b8d1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/2bb65eee78bc.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.989/",
+      "conference": "https://aclanthology.org/2025.findings-acl.989/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.989.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 从事件属性到带时间戳的对话",
+      "content": {
+        "zh-CN": {
+          "heading": "从事件属性到带时间戳的对话",
+          "analysis": "上半部从用户图谱中用红字定位事件与相对时间，叠放的卡片展示抽样后的对话与问答。下半部浅紫长轴排开多轮对话，展示时间信息落到哪一轮。",
+          "draw": "在顶部用辐射式卡片组织人物属性与相关事件，沿抽样箭头展开属性卡和双色对话，再在右端并置问题与答案。用向下的箭头将样例落到完整会话的时间轴，逐个标出轮次时刻。",
+          "revise": "减淡堆叠卡片和时间轴的厚阴影，把气泡内高亮的相对时间放在同一行。保留抽样事件与问题的对应、答案中的绝对时间、会话时间戳及被复制片段所在的位置。"
+        }
+      }
+    },
+    {
+      "id": "3be23e8ccffd",
+      "title": "MUTANT: A Recipe for Multilingual Tokenizer Design",
+      "authors": "Souvik Rana, Ashish Kulkarni, Arul Menezes, Chandra Khatri, Shubham Agarwal",
+      "rank": "Paper",
+      "sha256": "bf652f433468aaec5ecbcfb190f3c238c58fa5a9965d42236789775e5e3b1210",
+      "sourcePdfSha256": "e3888b51de00780a7640f27f808b6ad6669bc617be465c6250f20446f41c54de",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2026,
+      "image": "gallery/2026/ACL/3be23e8ccffd.png",
+      "paper": "https://aclanthology.org/2026.acl-long.2146/",
+      "conference": "https://aclanthology.org/2026.acl-long.2146/",
+      "pdf": "https://aclanthology.org/2026.acl-long.2146.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 多语分词训练流程与消融参数挂接",
+      "content": {
+        "zh-CN": {
+          "heading": "多语分词训练流程与消融参数挂接",
+          "analysis": "绿、蓝、紫三段以粗箭头串联数据筛选、预分词和训练，橘色底栏独立承载消融选项。细线从下方接入训练阶段，使参数影响位置与主流程分开可读。",
+          "draw": "用横向色带分隔三大环节，在绿色数据区画出过滤后直接汇入及经过采样再汇入的两条路径。把预分词选项竖向排列，在紫色区顺序连接子词学习、多词学习与分词器，并从下方接入五项设计变量。",
+          "revise": "为底栏的词表分配与归一化标签增加宽度，避免单词中途断开。将前四项的汇合线移到阶段框下方留白处，保持它们指向第一阶段及切换点指向第二阶段的关系。"
+        }
+      }
+    },
+    {
+      "id": "9a295a38b069",
+      "title": "HiKEY: Hierarchical Multimodal Retrieval for Open-Domain Document Question Answering",
+      "authors": "Joongmin Shin, Gyuho Shim, Jeongbae Park, Jaehyung Seo, Heuiseok Lim",
+      "rank": "Paper",
+      "sha256": "ca74c07532b1f08548c9c2dff36bc2768bccd62d093f61b56d7452720229e7eb",
+      "sourcePdfSha256": "a40689f12fdd3909d4aaa47ba8f200e0dd20154b64de5f6716134e541203dead",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2026,
+      "image": "gallery/2026/ACL/9a295a38b069.png",
+      "paper": "https://aclanthology.org/2026.acl-long.818/",
+      "conference": "https://aclanthology.org/2026.acl-long.818/",
+      "pdf": "https://aclanthology.org/2026.acl-long.818.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 双索引驱动的分层检索与证据组图",
+      "content": {
+        "zh-CN": {
+          "heading": "双索引驱动的分层检索与证据组图",
+          "analysis": "深蓝、橙、绿标题条依次区分离线建图、在线检索与子图组装。各栏复用彩色文档节点，文档和章节两条索引线分别进入对应检索层，直观展示检索粒度变化。",
+          "draw": "在左栏把文档解析成标题、章节和内容树，向下生成文档卡和章节卡两套索引。中栏上半画文档路由，下半展开图文编码与章节打分。由排名结果引向右栏的祖先节点打包、证据扩展和子图序列化，再接阅读器。",
+          "revise": "增大中栏编码器旁的两路得分下标，给右栏语义关联标注留出独立位置。保持文档索引与章节索引的各自入口、最大相似度计算、红叉标记及同级节点扩展路径。"
+        }
+      }
+    }
+  ]
+}

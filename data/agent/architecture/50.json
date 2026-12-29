@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 50,
+  "pages": 66,
+  "next": "data/agent/architecture/51.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8c96a3478aea",
+      "title": "Empowering Time Series Analysis with Large-Scale Multimodal Pretraining",
+      "authors": "Peng Chen, Siyuan Wang, Shiyan Hu, Xingjian Wu, Yang Shu, Zhongwen Rao, Meng Wang, Yijie Li, Bin Yang, Chenjuan Guo",
+      "rank": "Paper",
+      "sha256": "8f3cd8cf30d5ba0561761a7b9924ee2c4bf6eab18ce18f75f08c0a4b24696135",
+      "sourcePdfSha256": "4b6dc6c8a070820fdb206e05dfe931965bff0271609ca612ef2781d7f1f3ee34",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.05646v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/8c96a3478aea.png",
+      "paper": "https://arxiv.org/abs/2602.05646v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/152727",
+      "pdf": "https://arxiv.org/pdf/2602.05646v2#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 多模态频谱分流与时频专家路由",
+      "content": {
+        "zh-CN": {
+          "heading": "多模态频谱分流与时频专家路由",
+          "analysis": "灰底下半区以粉色文本和蓝色视觉夹住时序频谱，三路在融合条汇合。上半区中央是解码栈，绿色和青色虚框将专家层与路由器拆开，方便追踪权重来源。",
+          "draw": "从底部时序波形分出低频和中高频支路，两侧连接文本与视觉编码，向上汇入自适应融合条。将解码层竖放在中央，左右分别展开专家聚合和时频路由计算。",
+          "revise": "放大底部频谱阈值及两个逆变换标签，避免与波形相压。确保左右模态对齐线、专家激活圆点、路由器权重线及因果注意力到自回归输出的顺序保持不变。"
+        }
+      }
+    },
+    {
+      "id": "93ecb8bcf988",
+      "title": "Towards Generalizable 3D Anomaly Detection via Relational Inconsistency Modeling",
+      "authors": "KunHo Heo, SuYeon Kim, Hayoung Lee, Chanse Oh, MyeongAh Cho",
+      "rank": "Paper",
+      "sha256": "026e2f9810d70fd7951f3eb3e9b4b60628a1ab09613fd05c28ef0eaed6e4bb04",
+      "sourcePdfSha256": "a29fe7ce641685d4fc136b501b2236935821e78df6c0b042357e077af79206d6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.35059v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/93ecb8bcf988.png",
+      "paper": "https://arxiv.org/abs/2609.35059v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/152419",
+      "pdf": "https://arxiv.org/pdf/2609.35059v2#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 点云图细化与簇偏差检测",
+      "content": {
+        "zh-CN": {
+          "heading": "点云图细化与簇偏差检测",
+          "analysis": "左侧用半透明点云和四色圆圈标出局部组，上方边特征与节点流在图细化模块汇合。下方彩色点簇用星号和偏移箭头解释偏差，虚线右侧单列测试流程以便比对。",
+          "draw": "先沿水平线画分组、伪异常、特征提取与节点更新，向上引出几何边特征和细化前后图。下方反向连接聚类偏差与分类器，右侧以竖向窄栏展开测试时的异常打分。",
+          "revise": "提高输入点云轮廓和下方簇边界的对比度，移开与偏差箭头重叠的星号说明。保留四类边特征、掩码监督分支、更新节点与相对偏差的拼接及训练测试分界。"
+        }
+      }
+    },
+    {
+      "id": "80379452b8bc",
+      "title": "Less is More: Compact-Token Masked Feature Prediction for Skeleton Representation Learning",
+      "authors": "Jeonghyeok Do, Yun Chen, Geunhyuk Youk, Munchurl Kim",
+      "rank": "Paper",
+      "sha256": "b7100b25213a4431b2c994d4cbcd1ece896e87e53b616a90823ad64c33bc1d4b",
+      "sourcePdfSha256": "90123b347e467f4d71a1921b41d31ef8b9a7b722b80546cec115f652f4bbd2b2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.10648v4",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/80379452b8bc.png",
+      "paper": "https://arxiv.org/abs/2603.10648v4",
+      "conference": "https://neurips.cc/virtual/2026/poster/153560",
+      "pdf": "https://arxiv.org/pdf/2603.10648v4#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 骨架多视图与师生双损失回路",
+      "content": {
+        "zh-CN": {
+          "heading": "骨架多视图与师生双损失回路",
+          "analysis": "左侧蓝黄区间对应分层重采样和随机采样，绿色教师与桃色学生分占上下。红色网格回路和蓝色分类回路沿右边界分开，能对照局部预测与全局对比两种目标。",
+          "draw": "从一排骨架关键点标出两个时间区间，分别展开长短视图。中间插入增强、分块和掩码竖栏，将未遮挡锚点送往上方教师，将遮挡网格送往学生。右侧用两种线色分别连接特征格与分类标记。",
+          "revise": "拉开右边红蓝损失箭头，给最底部的下游任务和权重符号单独留一行。保留各视图采样长度、教师侧停止梯度标记、学生指向教师的滑动平均更新方向及两个损失的配对。"
+        }
+      }
+    },
+    {
+      "id": "46e641d073ee",
+      "title": "MoT3DVG: A Benchmark for Outdoor 3D Visual Grounding with Motion-Aware Descriptions and Temporal Cues",
+      "authors": "Shijia Zhao, Xusheng Guo, Qiming Xia, Xun Huang, Kezheng Xiong, Zhihong Liu, Chenglu Wen",
+      "rank": "Paper",
+      "sha256": "8da7e21c87188aa860f56edd7c210d91cc769953f8817af6735c8d75808ed971",
+      "sourcePdfSha256": "674c4ffa0350bacd0c84a3592c2b5808ff006d7127a5c67ea0459e087125f1d8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.11334v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/46e641d073ee.png",
+      "paper": "https://arxiv.org/abs/2611.11334v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/139417",
+      "pdf": "https://arxiv.org/pdf/2611.11334v2#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 三维目标定位的短窗编码与长窗移动",
+      "content": {
+        "zh-CN": {
+          "heading": "三维目标定位的短窗编码与长窗移动",
+          "analysis": "左栏以绿色点云特征和紫色语言特征展示定位主路，中栏用剪刀及局部放大解释短窗，右栏用重叠窗口和双向输入的注意力块串起历史与当前。",
+          "draw": "沿左侧从历史帧、当前帧及语言描述画到定位输出，在中栏展开时间窗口切分与窗内自注意力，在右栏将移窗聚合结果同当前特征交叉融合。",
+          "revise": "分开跨模态模块上方重叠的键值标记，并加深右栏淡色窗口轮廓，保留两路点云共享权重、语言分支冻结状态以及各时间下标。"
+        }
+      }
+    },
+    {
+      "id": "03748f6f2848",
+      "title": "SAMoR: Motion Modelling for Articulated Objects of Any Skeleton and Topology",
+      "authors": "Yuhao Zhang, Gerard Pons-Moll, Tolga Birdal",
+      "rank": "Paper",
+      "sha256": "9802934013e34f10be5bb4656ce94b460f59a52055db6b077e339d41e6b7a15b",
+      "sourcePdfSha256": "9682b25a61514c5010ea7df7ef2cb97cdd41bd23c47cc5ac52d5cfdc51d982f7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.02148v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/03748f6f2848.png",
+      "paper": "https://arxiv.org/abs/2607.02148v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/149576",
+      "pdf": "https://arxiv.org/pdf/2607.02148v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 关节到部件的折返式运动编码架构",
+      "content": {
+        "zh-CN": {
+          "heading": "关节到部件的折返式运动编码架构",
+          "analysis": "蓝色上栏由关节运动压缩到部件特征，绿色下栏逆向展开重建，右侧深蓝量化条连接两排，黄色注意力框对齐后便于辨认查询来源的变化。",
+          "draw": "在左侧合并骨架位置和关节名称嵌入，上排以可学习部件查询汇聚运动特征，经右端量化后沿下排反向解码，输入与重建姿态逐帧对齐。",
+          "revise": "将关节特征的长分支与上下虚线框再拉开，扩大部件查询的小方块间距，保留两处查询和键值的不同来源、维度标记与解码方向。"
+        }
+      }
+    },
+    {
+      "id": "e0df1ed7b5e0",
+      "title": "SSR3D-LLM: Structured Spatial Reasoning via Latent Steps for Fine-Grained Grounding in Unified 3D-LLMs",
+      "authors": "Jiawei Li, Ziyi Liu, Weijie Shi, Long Chen, Jiajie Xu, Xiaofang Zhou",
+      "rank": "Paper",
+      "sha256": "0b684c96d880e1790406a8c8560f7eddaae77dd330ca93b07eedf3f0f38d69fe",
+      "sourcePdfSha256": "af78e69016a80c4fdccb87df91d27b642392429201772d5513ccbea9b6afdccb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.28490v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/e0df1ed7b5e0.png",
+      "paper": "https://arxiv.org/abs/2605.28490v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/153040",
+      "pdf": "https://arxiv.org/pdf/2605.28490v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 统一三维模型的文本生成与空间定位分支",
+      "content": {
+        "zh-CN": {
+          "heading": "统一三维模型的文本生成与空间定位分支",
+          "analysis": "左侧用室内点云、候选条和指令组成输入栏，中段统一主干向上分出灰色文本路径，蓝色定位路径居中展开，红绿编号串联底部候选与最终选择。",
+          "draw": "按输入、共享主干、任务路由和输出四段横排。将无几何标记的文本生成置于上方，用蓝箭头依次贯穿空间工作区、评分器和步长掩码，候选条从下方接入。",
+          "revise": "拉宽评分器与步长掩码的标题间距，增强上方默认路径灰字对比度。两条路径的几何标记条件不能互换，目标编号和干扰项颜色要与左侧输入一致。"
+        }
+      }
+    },
+    {
+      "id": "37f8b90427ea",
+      "title": "STRAND: Sequence-Conditioned Transport for Single-Cell Perturbations",
+      "authors": "Boyang Fu, Sameer Gabbita, George Dasoulas, Xiang Lin, Shanghua Gao, Xiaorui Su, Soumya Ghosh, Marinka Zitnik",
+      "rank": "Paper",
+      "sha256": "348e0017b4707d841c0ec0f00da24ae81d572c084967c958f75c33e0148122fc",
+      "sourcePdfSha256": "ed61ba70643c3b382b30a251e9d742acee1112c9c9dc39ca128f41cf0133e739",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.10156v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/37f8b90427ea.png",
+      "paper": "https://arxiv.org/abs/2602.10156v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/152460",
+      "pdf": "https://arxiv.org/pdf/2602.10156v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 双层条件网络与底部参考旁路",
+      "content": {
+        "zh-CN": {
+          "heading": "双层条件网络与底部参考旁路",
+          "analysis": "浅蓝灰底将上下模块错位分组，深青矩形标出可学习部分，砖红色窄条和跨行箭头强调条件流，底部长折线让参考量的独立来源一目了然。",
+          "draw": "用等宽数据条组织上下两行，在上层以汇聚曲线区分两路输入，再用一条醒目折线向下连接主模块。底部单设参考旁路，右端以加号对齐两列输出并在页顶放置图例。",
+          "revise": "将上层交汇处的曲线稍微拉开，底部参考连线与文字之间增留间距。保留冻结标记、可学习模块配色以及跨行条件、回环和加法节点各自的连接方向。"
+        }
+      }
+    },
+    {
+      "id": "ea8baf026766",
+      "title": "CellMSA: Context Modeling for Single-Cell Representation Learning",
+      "authors": "Suyuan Zhao, Minghao Liu, Yizhen Luo, Zaiqing Nie",
+      "rank": "Paper",
+      "sha256": "e340c5a254b680306093d7296c4a6426220f2daf3e0b5a4cddb3253d13ff2dc1",
+      "sourcePdfSha256": "7fb17da8903293f830597adac5ce2b0fbb6e2577d81cc33381573eccb6fb5279",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.38908v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/ea8baf026766.png",
+      "paper": "https://arxiv.org/abs/2609.38908v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/151414",
+      "pdf": "https://arxiv.org/pdf/2609.38908v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 上下两路矩阵的跨模块信息交换",
+      "content": {
+        "zh-CN": {
+          "heading": "上下两路矩阵的跨模块信息交换",
+          "analysis": "两个灰色圆角框承载主要计算，上方蓝绿矩阵用斜纹标记遮蔽列，下方浅橙方阵连续展开。跨行折线和圆形加号让两路信息交汇处格外清晰。",
+          "draw": "用水平双轨安排长方形特征阵列和方形配对表示，把各模块的重复次数放在外框左下。上轨保留斜纹列，下轨经过投影后与注意力分支在圆形加号处汇合。",
+          "revise": "把两处纵排的长模块名称改为分行横排，增加矩阵列名与遮蔽纹理的间距。按原图维持两处重复次数、上下支路传递方向和末端监督标记。"
+        }
+      }
+    }
+  ]
+}

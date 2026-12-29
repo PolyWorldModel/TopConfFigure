@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 3,
+  "pages": 29,
+  "next": "data/agent/method/04.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "b56204aa400c",
+      "title": "Constructing Word-Context-Coupled Space Aligned with Associative Knowledge Relations for Interpretable Language Modeling",
+      "authors": "Fanyu Wang, Zhenping Xie",
+      "rank": "Findings",
+      "sha256": "aad383aa304aa2770a527be958df317ff4a7c5daca24adcea9b0286465f1749e",
+      "sourcePdfSha256": "a02dfc61a3b3e7480c503e4ead4a03e5513518b532a61552f4f2c718eccaca31",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/b56204aa400c.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.532/",
+      "conference": "https://aclanthology.org/2023.findings-acl.532/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.532.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 沿折返路径展开的词与上下文空间",
+      "content": {
+        "zh-CN": {
+          "heading": "沿折返路径展开的词与上下文空间",
+          "analysis": "浅灰、浅蓝和浅黄背景把三个阶段排成折返路线，粗蓝箭头提示先下后上。橙灰模块显示训练状态，绿色语义块跨区域复现，便于辨认映射结果的用途。",
+          "draw": "把初始下游训练置于左上，铺满底栏展示映射、重构、对齐及聚类。再向右上引出上下文合并和特征映射两支，汇入相对距离模块并连接分类器。",
+          "revise": "放大三个阶段编号，将粗蓝过渡箭头靠近对应编号。保留映射网络在不同阶段的橙灰切换，以及重构、对齐和聚类各条虚线的端点。"
+        }
+      }
+    },
+    {
+      "id": "9252e3ac5ae3",
+      "title": "Alleviating Exposure Bias via Multi-level Contrastive Learning and Deviation Simulation in Abstractive Summarization",
+      "authors": "Jiawen Xie, Qi Su, Shaoting Zhang, Xiaofan Zhang",
+      "rank": "Findings",
+      "sha256": "65e3f65a0d009ec65783517bf9a742fc066dad5fd6cf3a5a04b81c5007e3e75d",
+      "sourcePdfSha256": "e8d08ef055beab7ffedd35917ad756b5bba6a9b563c4b41418cdc2494e2903c4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/9252e3ac5ae3.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.617/",
+      "conference": "https://aclanthology.org/2023.findings-acl.617/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.617.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 摘要评分的正组重采样与两级对比",
+      "content": {
+        "zh-CN": {
+          "heading": "摘要评分的正组重采样与两级对比",
+          "analysis": "左侧绿红纸叠、中央绿圆红三角和右侧分组相互呼应，黄色方块始终代表参考摘要。向上展开的虚框把仅对正组执行的重采样单独显示。",
+          "draw": "用堆叠卡片展示两组候选和单独的参考摘要，接入带三角掩码矩阵的解码器。将评分转为三种形状，在正组上方展开多轮抽样，在右栏用括号标明比较范围。",
+          "revise": "加大抽样行之间的空白，避免虚线框压住序号和上下标。保留正负组各自的形状、参考分数标记、重采样估计量与粗细两级括号覆盖的范围。"
+        }
+      }
+    },
+    {
+      "id": "b2b9e4ec2324",
+      "title": "Easy-to-Hard Learning for Information Extraction",
+      "authors": "Chang Gao, Wenxuan Zhang, Wai Lam, Lidong Bing",
+      "rank": "Findings",
+      "sha256": "2c9cf657e0b70806e06757a08091cc22a82f8c40daa93778e12740ce517c6528",
+      "sourcePdfSha256": "65b0ac9caeef47cdad6c8918203235647decbf4ea46b2fe08eb16f235b932e98",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/b2b9e4ec2324.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.754/",
+      "conference": "https://aclanthology.org/2023.findings-acl.754/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.754.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 从分项训练到完整抽取的三阶段示例",
+      "content": {
+        "zh-CN": {
+          "heading": "从分项训练到完整抽取的三阶段示例",
+          "analysis": "主栏以紫色分隔线串起三阶段，红色提示、赭色约束和蓝色模式标记嵌在同一输入中。右侧三组小流程纵向排列，概括其他任务共用的步骤。",
+          "draw": "在左上先解释输入符号，随后按技能把多行示例并排接入同一模型，每行输出与输入等高。向下串联困难和主任务阶段，右侧按其他任务分框概述流程。",
+          "revise": "给技能分组括号与相邻文字留出间距，放大困难阶段多行输出。保留各行具体提示组合、关系抽取结果以及另外三个任务从易到难再到主任务的次序。"
+        }
+      }
+    },
+    {
+      "id": "6ec2040affc4",
+      "title": "WRP: Weight Recover Prune for Structured Sparsity",
+      "authors": "Zhendong Tan, Xingjun Zhang, Zheng Wei",
+      "rank": "Paper",
+      "sha256": "7b47165f8273e155b7244056d7ebbb3e4978055dfb0c23ef4c9fc4f02a45c999",
+      "sourcePdfSha256": "f22ec8ac93ec22a8c5042cf20bbb4f5c020e35b61f2b84fe51a465fa6bb607a3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/6ec2040affc4.png",
+      "paper": "https://aclanthology.org/2024.acl-long.347/",
+      "conference": "https://aclanthology.org/2024.acl-long.347/",
+      "pdf": "https://aclanthology.org/2024.acl-long.347.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 稀疏权重与恢复项的分路存储",
+      "content": {
+        "zh-CN": {
+          "heading": "稀疏权重与恢复项的分路存储",
+          "analysis": "上排绿色网格从稠密矩阵过渡到带空格的稀疏模式，蓝色恢复项沿下路单独展开。橙色索引与蓝色数值并列，便于追踪额外存储来自何处。",
+          "draw": "先为稠密网格逐行编号，再将裁剪后保留的元素以原位填色显示。向右画紧凑矩阵及索引，向下另画原尺寸恢复网格，并将其展开为行偏移、列索引和数值三行数组。",
+          "revise": "在绿色网格每四列的边界加粗竖线，为右上橙色空格补上索引说明。原样保留每个权重的位置和编号、恢复项取值以及三个压缩数组中的元素顺序。"
+        }
+      }
+    },
+    {
+      "id": "a290fc6f5619",
+      "title": "Advancing Abductive Reasoning in Knowledge Graphs through Complex Logical Hypothesis Generation",
+      "authors": "Jiaxin Bai, Yicheng Wang, Tianshi Zheng, Yue Guo, Xin Liu, Yangqiu Song",
+      "rank": "Paper",
+      "sha256": "1123b448af7a551805eccc9a94b12f52103873ddde0fa8170a71a2dfecfcab39",
+      "sourcePdfSha256": "04951964074616c1e2a0652d964f6f102c8b9546cd157c925adb9b081fba6c62",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/a290fc6f5619.png",
+      "paper": "https://aclanthology.org/2024.acl-long.72/",
+      "conference": "https://aclanthology.org/2024.acl-long.72/",
+      "pdf": "https://aclanthology.org/2024.acl-long.72.pdf#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 4",
+      "version": "ACL",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 双路反馈驱动假设生成模型更新",
+      "content": {
+        "zh-CN": {
+          "heading": "双路反馈驱动假设生成模型更新",
+          "analysis": "上部蓝灰双行并排比较当前模型与参考模型的对数概率，底部黄色观测与图谱结论形成另一组比较。两枚橙色指标汇入同一训练框，顶部回线明确更新对象。",
+          "draw": "从左侧假设框分出模型、参考模型和知识图谱三支。将两路概率接入上方散度框，图谱结论与底边观测接入下方相似度框，右侧汇入训练步骤后沿顶边回接模型。",
+          "revise": "给底部观测长线与图谱节点多留垂直间隔，把顶部优化说明居中放在线下。保留散度和相似度各自的两个输入，并确保回线只指向待更新模型。"
+        }
+      }
+    },
+    {
+      "id": "1ed63bf704b0",
+      "title": "Causal-Guided Active Learning for Debiasing Large Language Models",
+      "authors": "Zhouhao Sun, Li Du, Xiao Ding, Yixuan Ma, Yang Zhao, Kaitao Qiu, Ting Liu, Bing Qin",
+      "rank": "Paper",
+      "sha256": "00cf2d0589d50f4adc467b00243a393772e2c7b312c1393dc9fb106c321108eb",
+      "sourcePdfSha256": "5c9e6475460ad17aa4725853fbc646c701dd9ba56adcdeba189ae24b6bd2743c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/1ed63bf704b0.png",
+      "paper": "https://aclanthology.org/2024.acl-long.778/",
+      "conference": "https://aclanthology.org/2024.acl-long.778/",
+      "pdf": "https://aclanthology.org/2024.acl-long.778.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 从成对偏差样本到两种提示修正",
+      "content": {
+        "zh-CN": {
+          "heading": "从成对偏差样本到两种提示修正",
+          "analysis": "左栏用实线与虚线区分因果和相关，中间上排的黄底语句随选项交换而移动。下排由散点逐步归纳出偏差类型，分别与右侧两种淡粉提示框对齐。",
+          "draw": "先用小型因果图和线型图例说明样本关系。中间上方并置模型表示与上下排列的反事实样本对，下方画筛选、聚类和归纳序列，分别将示例和模式接到右栏提示中。",
+          "revise": "给中央模型表示的文字单独留白，避免压到示例边框，统一上下样本的行距。保留选项互换、答案标记及同色高亮的对应关系，并区分替换与拼接两种操作。"
+        }
+      }
+    },
+    {
+      "id": "ef91cec62944",
+      "title": "Modular Sentence Encoders: Separating Language Specialization from Cross-Lingual Alignment",
+      "authors": "Yongxin Huang, Kexin Wang, Goran Glavaš, Iryna Gurevych",
+      "rank": "Paper",
+      "sha256": "bb9681c709c6a134a177728b300a7edb954b44f2b61d5f3daa54725a431c226b",
+      "sourcePdfSha256": "bec411bd7ff16f7c005286c6b92faec210fe7ec8f86004cd6512ca7812deeb83",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/ef91cec62944.png",
+      "paper": "https://aclanthology.org/2025.acl-long.108/",
+      "conference": "https://aclanthology.org/2025.acl-long.108/",
+      "pdf": "https://aclanthology.org/2025.acl-long.108.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 单语适配与跨语对齐的模块分工",
+      "content": {
+        "zh-CN": {
+          "heading": "单语适配与跨语对齐的模块分工",
+          "analysis": "左侧两列把德语训练从嵌入层向上展开，右侧绿色和黄色并排标明两种语言，火焰定位各阶段训练模块。底部两组样本连线说明对齐数据来自哪里。",
+          "draw": "用竖虚线隔开单语训练与跨语对齐，按输入、嵌入、语言适配、句子编码的次序向上叠放模块。给语言固定配色，在右侧单列对齐适配器并接回损失端。",
+          "revise": "给右下两个批次的弧形配对线增加竖向留白，把跨语适配器回到损失的折线与主干分开，维持语言色标、样本配对、各阶段火焰位置及箭头方向。"
+        }
+      }
+    },
+    {
+      "id": "96db02efba21",
+      "title": "Efficient Ensemble for Fine-tuning Language Models on Multiple Datasets",
+      "authors": "Dongyue Li, Ziniu Zhang, Lu Wang, Hongyang R. Zhang",
+      "rank": "Paper",
+      "sha256": "2201b0bd9da13a3483fc61b6e2cce981f1f0bee05490e7eaa5643e7d1f1d9427",
+      "sourcePdfSha256": "aeba9293cccc9e438a2ed262a8b065e7c872e404d01f550e35f72afe933f5b5c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/96db02efba21.png",
+      "paper": "https://aclanthology.org/2025.acl-long.1231/",
+      "conference": "https://aclanthology.org/2025.acl-long.1231/",
+      "pdf": "https://aclanthology.org/2025.acl-long.1231.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 用任务亲和矩阵串联适配器集成",
+      "content": {
+        "zh-CN": {
+          "heading": "用任务亲和矩阵串联适配器集成",
+          "analysis": "灰底三栏先展示加权输出，再把绿色投影梯度转成蓝橙亲和矩阵，末栏沿用分组色标注适配器，让分组依据与后续更新逐一对应。",
+          "draw": "左侧从多份数据集画到底座模型和加权输出，中间以共享参数点和投影梯度引出亲和矩阵，在下方展示重排后的对角色块，右侧用对应颜色标出额外更新前后的适配器。",
+          "revise": "扩大矩阵右侧的索引留白，分开任务编号和分组括号。保持重排前后同一任务的归属、参数上下标、虚框内额外更新步骤及两端的加权关系。"
+        }
+      }
+    }
+  ]
+}

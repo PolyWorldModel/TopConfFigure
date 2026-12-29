@@ -1,0 +1,264 @@
+{
+  "purpose": "tradeoffs",
+  "page": 20,
+  "pages": 21,
+  "next": "data/agent/tradeoffs/21.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "d76028c15128",
+      "title": "APE: Faster and Longer Context-Augmented Generation via Adaptive Parallel Encoding",
+      "authors": "Xinyu Yang, Tianqi Chen, Beidi Chen",
+      "rank": "Paper",
+      "sha256": "15ecbfbb091a10699d95496dfd78b2b4fdb7cd434d0a410a204df2d57eaa180e",
+      "sourcePdfSha256": "212fab13eaca38e92ff628e2c9b8a96dca03eb1ebf6e636c29d83790f0f51404",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=yUC8pU508S",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/d76028c15128.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/ce186a37e63b37638ecd06dee6b9a355-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/27725",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/ce186a37e63b37638ecd06dee6b9a355-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "资源与性能 三种上下文编码的延迟与准确率对照",
+      "content": {
+        "zh-CN": {
+          "heading": "三种上下文编码的延迟与准确率对照",
+          "analysis": "橙色上下文卡片的平铺和堆叠对应串行与并行处理，右侧绿色查询和淡黄回答固定成列。三行对齐的延迟与准确率标记使速度和质量能同时比较。",
+          "draw": "在顶部用三色示例说明上下文、提问和回答。下方排列串行、并行与自适应并行三行，借卡片上的位置区间说明编码范围，在同一列记录延迟和正确率并标出推理起点。",
+          "revise": "加深首行浅黄准确率和提示符的对比度，统一三排数字的起始位置。保留八十秒与两处十九秒、三项准确率原值、各段位置区间和末行的共享前缀及温度与缩放设置。"
+        }
+      }
+    },
+    {
+      "id": "7a8edc2d92cb",
+      "title": "System 1.x: Learning to Balance Fast and Slow Planning with Language Models",
+      "authors": "Swarnadeep Saha, Archiki Prasad, Justin Chen, Peter Hase, Elias Stengel-Eskin, Mohit Bansal",
+      "rank": "Paper",
+      "sha256": "ebf713175d2d31470619946f2ba33a6a268688369f8aaa43493561646d087b4c",
+      "sourcePdfSha256": "e8a58d039d882842145a868aeffd1a9076246d015afff608d111ecc1ba1d11b1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=zd0iX5xBhA",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/7a8edc2d92cb.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/605e59e78284907aa4fce5280838def3-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/27660",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/605e59e78284907aa4fce5280838def3-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "资源与性能 链式与树式规划拼接的迷宫路径图",
+      "content": {
+        "zh-CN": {
+          "heading": "链式与树式规划拼接的迷宫路径图",
+          "analysis": "浅黄底上三栏分别用单链、分叉树、链树拼接表达规划取舍。右侧格网以绿橙路线对应快慢两种规划，灰底与斜纹区分有效和无效探索。",
+          "draw": "在并列的三种规划示意上方放速度和准确性标记，用加号连接混合方案的前段、搜索段与末段，括号标注搜索比例。旁边画带坐标的迷宫并按路段分别着色。",
+          "revise": "增大格网状态坐标与障碍标记的间距，将说明气泡移到路径外侧，保留起终点、每步箭头、探索格纹、混合比例和三组速度准确性标记。"
+        }
+      }
+    },
+    {
+      "id": "5ca48772788e",
+      "title": "STAR: Synthesis of Tailored Architectures",
+      "authors": "Armin W. Thomas, Rom Parnichkun, Alexander Amini, Stefano Massaroli, Michael Poli",
+      "rank": "Paper",
+      "sha256": "4bea72d2d84647f626e83c893e4867ec91f1619dcee7eee8bc4c4dd5ca449e4d",
+      "sourcePdfSha256": "e4df55fd2976b278ae38f47276edc80ee561020822f9825af093978c1ce18486",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.17800v1",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/5ca48772788e.png",
+      "paper": "https://arxiv.org/abs/2411.17800v1",
+      "conference": "https://iclr.cc/virtual/2025/poster/30205",
+      "pdf": "https://arxiv.org/pdf/2411.17800v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "资源与性能 代际散点与架构演化步骤联读",
+      "content": {
+        "zh-CN": {
+          "heading": "代际散点与架构演化步骤联读",
+          "analysis": "左上以粉紫深浅标记候选代次，绿方形、蓝三角与洋红星形区分参照和关注点。右侧三条模块栈显示连接差异，底部以评估表、片段交换和局部替换解释新架构的来源。",
+          "draw": "在左上绘制困惑度与非嵌入参数量散点并附连续代次色条。右上对齐三列模块序列，使用弯线画出跨层连接。沿底边依次列种群、属性和性能表、重组与变异局部示例。",
+          "revise": "将粉色星形缩窄并向左扩展绘图区，保持星形中心的数据坐标不变。保留代次色阶、纵轴科学计数倍率、评估表单位及结构栈中实虚弧线的起止位置。"
+        }
+      }
+    },
+    {
+      "id": "9676db575572",
+      "title": "ReQFlow: Rectified Quaternion Flow for Efficient and High-Quality Protein Backbone Generation",
+      "authors": "Angxiao Yue, Zichong Wang, Hongteng Xu",
+      "rank": "Paper",
+      "sha256": "80fdfdcde545071f7ff2c709c9263eda336423359eec1ddd8e053ee7880c1ff3",
+      "sourcePdfSha256": "15ae5715fbcd95929365df52360a2fc14031646671b7e08cc816bdcd9c901ff8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/9676db575572.png",
+      "paper": "https://proceedings.mlr.press/v267/yue25c.html",
+      "conference": "https://proceedings.mlr.press/v267/yue25c.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "资源与性能 双路径几何示意与时耗气泡图",
+      "content": {
+        "zh-CN": {
+          "heading": "双路径几何示意与时耗气泡图",
+          "analysis": "左侧红蓝路径贯穿两层几何图，右侧气泡以中心位置和圆形大小分别编码指标与规模，暖色虚线帮助追踪同组方法的不同设置。",
+          "draw": "将方法图与性能图并列，左侧用上下对齐的几何小图比较两套变换，右侧以对数时耗为横轴、比例为纵轴画气泡并标注方法。",
+          "revise": "把右上密集的方法名向外挪并用短引线指回圆心，补充气泡大小图例，保留对数刻度、每个圆的中心和同组虚线连接顺序。"
+        }
+      }
+    },
+    {
+      "id": "333c29c7f26e",
+      "title": "Efficient Numeracy in Language Models through Single-Token Number Encodings",
+      "authors": "Linus Kreitner, Paul Hager, Jonathan Mengedoht, Georgios Kaissis, Daniel Rueckert, Martin J. Menten",
+      "rank": "Paper",
+      "sha256": "7c1d3c3d67f5799286002a3fcd2fca20bf64dc2f4281b33ff80d3c8425b4ee6c",
+      "sourcePdfSha256": "f22d49568e35cb4b09be38ae39960af81a9048dd4a58a343ab799f600b1e1c3b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/333c29c7f26e.png",
+      "paper": "https://proceedings.mlr.press/v306/kreitner26a.html",
+      "conference": "https://proceedings.mlr.press/v306/kreitner26a.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "资源与性能 同一乘法题的词元开销与表现象限",
+      "content": {
+        "zh-CN": {
+          "heading": "同一乘法题的词元开销与表现象限",
+          "analysis": "顶端共用算题，左侧红绿箭头分别表示词元开销与算术表现。两个短回答上下错开，右侧淡蓝长文本占据大块空间，让回答长度及正误能同时比较。",
+          "draw": "将共同问题置于画幅上方，在无刻度双轴中布置三种模型图标。给两个短答接小气泡，较长的推理过程放入右侧高框，以勾叉注明每个答案的正误，让框宽与文字量匹配。",
+          "revise": "为右侧长回答增加段落间距，把右下角绿色勾移到框内明确归属。保持算式、三个原始答案与正误标记不变，维持各模型相对位置，避免在示意轴上增添推测数值。"
+        }
+      }
+    },
+    {
+      "id": "d73015f66cd8",
+      "title": "Set Diffusion: Interpolating Token Orderings between Autoregression and Diffusion for Fast and Flexible Decoding",
+      "authors": "Marianne Arriola, Volodymyr Kuleshov",
+      "rank": "Paper",
+      "sha256": "d6a5b7c86930ca993e7f39b9bd93635f1373033c7979c9bff34dabb0907e5852",
+      "sourcePdfSha256": "7e1dc94bc2258ca3a8d421da6835d8a843b6b07f1628989f2ac5093a9e048c5d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/d73015f66cd8.png",
+      "paper": "https://proceedings.mlr.press/v306/arriola26a.html",
+      "conference": "https://proceedings.mlr.press/v306/arriola26a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "资源与性能 解码时间展开与速度精度折线",
+      "content": {
+        "zh-CN": {
+          "heading": "解码时间展开与速度精度折线",
+          "analysis": "左中两列沿向下的时间箭头展示固定分块与灵活位置解码，黄色深浅表达解码可能性。右侧用红色空心菱形和绿色实心方块承接列头配色，便于对应两种速度与精度曲线。",
+          "draw": "并排排布两套逐步补全的词元格，让底部概率色带从深黄渐变至浅黄。在两列上方概括分块与缓存更新差异，右边另设以速度为横轴、测试准确率为纵轴的双折线图。",
+          "revise": "拉开中列末端词元和右图纵轴标题的距离，给浅黄色格子补细描边。保持向下的实际用时方向、每行词元位置与颜色等级，以及两条折线的原始坐标和标记形状。"
+        }
+      }
+    },
+    {
+      "id": "5c8217312a55",
+      "title": "Policy-DRIFT: Dynamic Reward-Informed Flow Trajectory Steering",
+      "authors": "Atharva Mahajan, Abhijeet Vishwasrao, Yuning Wang, Ricardo Vinuesa",
+      "rank": "Paper",
+      "sha256": "6094ef1f9c175b70fe67edceae80dea8aebea3c34fc303ba7ba52021bbd12133",
+      "sourcePdfSha256": "5104b95150e1cde559bdd8d8c777437b799c25d965ed05bb9b29b054a96d3ef3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.14022v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/5c8217312a55.png",
+      "paper": "https://arxiv.org/abs/2605.14022v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/154425",
+      "pdf": "https://arxiv.org/pdf/2605.14022v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "资源与性能 驱动能耗与减阻效果的背向条形图",
+      "content": {
+        "zh-CN": {
+          "heading": "驱动能耗与减阻效果的背向条形图",
+          "analysis": "上方以三条虚线轨迹连接不同流场，右侧把浅绿斜纹能耗条与红色减阻条放在同一中线两边。下方红框再拆开引导与策略探索，方便将效果比较和方法原理对照阅读。",
+          "draw": "横排应用线稿、流场分支和背向条形图，沿统一行序对齐三种控制策略。把两种指标从中心向相反方向延伸，以斜纹辅助区分。下方用两幅密度曲面和环境交互回路展开策略流程。",
+          "revise": "把条形图的两项指标标题向各自一侧移开，在下方为曲面坐标留出空隙。保持三行策略与条长的对应、左右指标方向、引导信号和环境反馈路径，勿从示意条长补造数值。"
+        }
+      }
+    },
+    {
+      "id": "d8053bea98f6",
+      "title": "When LLM Routers Overpay: The Cost of Strong-Model Preference",
+      "authors": "Guannan Lai, Long Chen, Han-Jia Ye",
+      "rank": "Paper",
+      "sha256": "c302b7dc9477e8b66c6eb3eeb4277ad6add3ea962929fcc33d9bce1f1626ffda",
+      "sourcePdfSha256": "3f7320185ba967eb6900ec4086fc56b84cf081e87864733697ba47103c926d4e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.03478v3",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/d8053bea98f6.png",
+      "paper": "https://arxiv.org/abs/2602.03478v3",
+      "conference": "https://neurips.cc/virtual/2026/poster/148797",
+      "pdf": "https://arxiv.org/pdf/2602.03478v3#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "tradeoffs",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "资源与性能 质量近似时的低成本路由判定",
+      "content": {
+        "zh-CN": {
+          "heading": "质量近似时的低成本路由判定",
+          "analysis": "查询与带金币的模型列表从左侧汇入蓝色交互编码器，右侧红框内用浅绿和浅蓝两例并列。大于号与约等号分开表达质量优先和近似时按成本选择。",
+          "draw": "左端上下排查询卡和候选列表，给模型加不同数量的成本圆币。中间竖排投影、交互与评分，右侧对齐两组答案卡和费用标记，底部用虚线连接表示向量与排序损失。",
+          "revise": "扩大右侧浅蓝答案卡内横线的明暗差异，把两组金币行的基线对齐。保留质量明显不同时选优、质量接近时选低成本的两项条件及原本币数。"
+        }
+      }
+    }
+  ]
+}

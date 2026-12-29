@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 48,
+  "pages": 56,
+  "next": "data/agent/pipeline/49.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "cada75d728f9",
+      "title": "A Bird's-Eye View of Iterative Reward Design",
+      "authors": "Logan Mondal Bhamidipaty, Lauren Robson, Linda Petrini, Shengrui Lyu, Kamal Ndousse",
+      "rank": "Paper",
+      "sha256": "a5cc6fb2c506a5c05000fa62be22b775c9ba7bac17529fe378273ca0d64e6358",
+      "sourcePdfSha256": "1383cafeb46747c9046c923b48f1b50c0703ca88380d3a9a73a46c43e248d4d1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.04364v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/cada75d728f9.png",
+      "paper": "https://arxiv.org/abs/2610.04364v1",
+      "conference": "https://openreview.net/forum?id=KCWUnOvhuL",
+      "pdf": "https://arxiv.org/pdf/2610.04364v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 五步折返环追踪奖励候选筛选",
+      "content": {
+        "zh-CN": {
+          "heading": "五步折返环追踪奖励候选筛选",
+          "analysis": "浅蓝、金色、青绿、淡紫和橙色编号框按折返顺序排列。候选文档的字母延续到曲线、行为小人和分数柱，左下反馈线与底端停止箭头清楚区分继续迭代和最终输出。",
+          "draw": "顶端横铺任务规范，第一行依次展示四张候选奖励卡、有效性勾叉与两条训练曲线。向下折到右侧评估框，用相同颜色关联行为和得分，再向左选中高分项。将反馈与选中程序汇成下一轮提示，另画停止出口。",
+          "revise": "把左下反馈和候选程序的汇合点画得更清楚，避免紫色回路线紧贴训练框。保留各候选字母、被剔除项、两项评分及选择结果，底部继续并列奖励程序与已训练策略。"
+        }
+      }
+    },
+    {
+      "id": "e798f7acc3b7",
+      "title": "Preference-Aware Rubric Learning for Personalized Evaluation",
+      "authors": "Yilun Qiu, Xiaoyan Zhao, Yang Zhang, Yuxin Chen, Cilin Yan, Jiayin Cai, Xiaolong Jiang, Yao Hu, Yoko Yamakata, Tat-Seng Chua",
+      "rank": "Paper",
+      "sha256": "83a12e71f8fede0fc3e0b5f540eaaa41f49e0370a86a68e8e80f2c858c16ab1f",
+      "sourcePdfSha256": "72d7c2b7a1b188d5677cb5eb56c4e2744f815bb5231003d05de92a863b18a305",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.31545v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/e798f7acc3b7.png",
+      "paper": "https://arxiv.org/abs/2605.31545v1",
+      "conference": "https://openreview.net/forum?id=VD3ZSgPajK",
+      "pdf": "https://arxiv.org/pdf/2605.31545v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 历史偏好归纳与判别优化的双模块图",
+      "content": {
+        "zh-CN": {
+          "heading": "历史偏好归纳与判别优化的双模块图",
+          "analysis": "左侧聊天记录分流至蓝色归纳区和黄色优化区，漏斗中的勾叉显示准则一致性。下排红绿小柱分开真实与负例得分，右侧回路把策略更新和最终准则列表联系起来。",
+          "draw": "以历史记录作为左栏，分别抽出种子样本和真实参照。上半画候选准则生成与自验证，下半把参照和负例送入同一评分框，分列得分后接奖励与反馈，最右放最终准则示例。",
+          "revise": "把反馈折线与最终输出箭头错层布置，放大漏斗内的逐项检验标记。保持正负样本的来源、两项奖励的命名及输出侧三种评价属性。"
+        }
+      }
+    },
+    {
+      "id": "a42cbea68cd6",
+      "title": "OpenSIR: Open-Ended Self-Improving Reasoner",
+      "authors": "Wai-Chung Kwan, Joshua Ong Jun Leang, Pavlos Vougiouklis, Jeff Z. Pan, Marco Valentino, Pasquale Minervini",
+      "rank": "Paper",
+      "sha256": "61b7d295fc7f43b682979ec0fc65622762ed05c5a78c4e41ca97504ec8657441",
+      "sourcePdfSha256": "4e0505c875a8b8c10b22b1c4a304b12199a5ad527256c0bb85a7e64ec6dea5dc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2511.00602v4",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/a42cbea68cd6.png",
+      "paper": "https://arxiv.org/abs/2511.00602v4",
+      "conference": "https://openreview.net/forum?id=C5y0EAtAV9",
+      "pdf": "https://arxiv.org/pdf/2511.00602v4#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 教师出题与学生作答的四阶段循环",
+      "content": {
+        "zh-CN": {
+          "heading": "教师出题与学生作答的四阶段循环",
+          "analysis": "左下橙色题库连向右下蓝色作答区，右上绿底评分面板按师生角色分色，左上共用策略再次分叉。小柱图与难度曲线让参考答案和新颖度分数各有出处。",
+          "draw": "从左下开始顺次画题目生成、解答采样、评分和模型更新，连成闭环。题库用叠页，解答配多数投票柱图，评分区将难度与多样性放在上层，答案比对放在下层。",
+          "revise": "将题库筒内重叠的示例稍作错位，给评分区小图的轴注留白。务必保留共用策略分别指向两个角色的箭头、多数投票结果与学生判分示例。"
+        }
+      }
+    },
+    {
+      "id": "917ed10c4181",
+      "title": "DataOrchestra: Learning to Orchestrate Per-Example Curation of Pretraining Data",
+      "authors": "Zhen Huang, Yikun Wang, Shijie Xia, Pengfei Liu",
+      "rank": "Paper",
+      "sha256": "3c56268eff293755fdfd19935db3c29ef09330ec8ffb2d8d1aaf46d55d4c2a06",
+      "sourcePdfSha256": "6b3ad4a0ced9ada2e04d9bb5876657fbb6ffb4bbfab186ffe35a2fd80dfaedb5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=6E10PuDM2z",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/917ed10c4181.png",
+      "paper": "https://openreview.net/forum?id=6E10PuDM2z",
+      "conference": "https://openreview.net/forum?id=6E10PuDM2z",
+      "pdf": "https://openreview.net/pdf?id=6E10PuDM2z#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 三种清洗失误与逐样本编排",
+      "content": {
+        "zh-CN": {
+          "heading": "三种清洗失误与逐样本编排",
+          "analysis": "橙绿蓝三个虚线框分别呈现处理不足、重复计算和代码丢失。下方紫框按五步展开，鲜红路径穿过编排器和清理模块，把某一段样本的去向从混合输入中单独凸显出来。",
+          "draw": "把三类旧方法的失误压缩为并列小案例，分别画删除线、近似度比较和输出对错标记。下排用编排角色把混合样本分向丢弃、保留和清理，沿清理支路连续标红并展示结构化输出。",
+          "revise": "加深中间相似度示例中被淡化的多阶段框线，给下排粉色指令注释留足行高。保留原相似度阈值、三条计划分支及清理路径终止位置，区分执行过与尚未执行的模块。"
+        }
+      }
+    },
+    {
+      "id": "64cab4b22d79",
+      "title": "Adaptive Transfer of Representational Signatures for LLM Reliability Detection",
+      "authors": "Yongtong Li, Yixuan Florence Wu, Jiawei Zhang, Naichen Shi",
+      "rank": "Paper",
+      "sha256": "e28cad03b5e389a0e8fe9daf0854c483f3b46e51e0889606ed0d6e3671d7defe",
+      "sourcePdfSha256": "fe15b084dec8d4fc95169b5e13f791263009d599ecddd47a88e149c9f6c45f32",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=1mK4kKsUp1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/64cab4b22d79.png",
+      "paper": "https://openreview.net/forum?id=1mK4kKsUp1",
+      "conference": "https://openreview.net/forum?id=1mK4kKsUp1",
+      "pdf": "https://openreview.net/pdf?id=1mK4kKsUp1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 改写问题构造检测器与折外权重回传",
+      "content": {
+        "zh-CN": {
+          "heading": "改写问题构造检测器与折外权重回传",
+          "analysis": "左上用青红分开正确与错误响应，右侧大框用虚线圈住各折得分，红线将拟合权重送回左下。源域与目标域各有固定色标，便于追踪加权组合。",
+          "draw": "把多个同义问题及其成对表示放在左上，右侧画出留出折与训练折两路，按折拼接打分并引入标签拟合。将权重沿底边送至左下，逐一乘到对应检测器再汇合。",
+          "revise": "增大折外得分矩阵中首行下标的字号，统一训练折标签的底框。保留留出和训练划分、标签到拟合器的独立输入，以及权重到各源域和目标域的对应。"
+        }
+      }
+    },
+    {
+      "id": "bcf4cecab7e2",
+      "title": "FORT-Searcher: Synthesizing Shortcut-Resistant Search Tasks for Training Deep Search Agents",
+      "authors": "Jia Deng, Yimeng Chen, Xiaoqing Xiang, Ziyang Zeng, Shuo Tang, Zhengbo Zhang, Wayne Xin Zhao, Feng Chang, Chuan Hao, Yuan Wei, Ran Tao, Bryan Dai, Ji-Rong Wen",
+      "rank": "Paper",
+      "sha256": "2181d0a5d3a2dde57833417ff9dfb53e14362b816091baa5c6d3f877599871ef",
+      "sourcePdfSha256": "48a94a3b6e07bf91615b24638c86e82ff197b99474720165878b5e97a3304d29",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=HiSOa9i7C2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/bcf4cecab7e2.png",
+      "paper": "https://openreview.net/forum?id=HiSOa9i7C2",
+      "conference": "https://openreview.net/forum?id=HiSOa9i7C2",
+      "pdf": "https://openreview.net/pdf?id=HiSOa9i7C2#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 从证据图扩展到问题修订的四步流程",
+      "content": {
+        "zh-CN": {
+          "heading": "从证据图扩展到问题修订的四步流程",
+          "analysis": "绿色与蓝色上排通过彩色节点跟踪事实来源，橙紫下排转到文本问题的生成与修订。右下两路诊断分支说明不同失败原因如何影响修订。",
+          "draw": "按四个编号分区组织内容，上排画根节点筛选和扩展智能体的双向迭代，下排从子图裁剪进入问题草案，将诊断后两类修订方案汇合到最终问题。",
+          "revise": "给事实验证栏中的叉号和节点留出间隙，扩大右下两个修订框的行距，保留底部来源图例、事实池与新实体的反向传递和两类诊断条件。"
+        }
+      }
+    },
+    {
+      "id": "9e837a4c628a",
+      "title": "Feedback-Robust AI for Patient Knowledge Graphs",
+      "authors": "Mohammed Sameer Syed",
+      "rank": "Paper",
+      "sha256": "a2367e21bcdfc623dd9af5cdee91375f6328db99727714a92d959b557907ee03",
+      "sourcePdfSha256": "eeda22cc0b331fd7aafc3c9a5c908852e7ea27be19b945e58efd8eb5db9956da",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.33248v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/9e837a4c628a.png",
+      "paper": "https://arxiv.org/abs/2609.33248v1",
+      "conference": "https://openreview.net/forum?id=KZ07aP94Nx",
+      "pdf": "https://arxiv.org/pdf/2609.33248v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 从床旁波形到分型关系图",
+      "content": {
+        "zh-CN": {
+          "heading": "从床旁波形到分型关系图",
+          "analysis": "左栏紧凑排列多路波形和干预反馈，中部蓝、赭、绿三行拆开概念、慢关系与逐搏耦合，右栏将对应颜色用于节点和关系，保留证据波段。",
+          "draw": "用带编号的三列框组织信号、处理和患者图。让监测值和干预组成反馈环，中排画对照分布，底排画时间差与斜率，再将关系连至右侧局部波形。",
+          "revise": "给逐搏耦合标题下方增加留白，放大替代数据的灰线与波段高亮。保持策略、响应和关联三条边的各自方向，保留逐搏耦合的无箭头连线。"
+        }
+      }
+    },
+    {
+      "id": "cd0e36f05df4",
+      "title": "Prediction-powered neural architecture search",
+      "authors": "Pascal Janetzky, Yuxin Wang, Michael Klar, Stefan Feuerriegel",
+      "rank": "Paper",
+      "sha256": "c53970787e727d411268a3d0559a5963ec437d1bcd04fc7fc4d2e860b03d6e26",
+      "sourcePdfSha256": "965cabd91ac3a4905bcc8f6b72a64562a7d40153174e8da1a83e17169e57f80d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=ZlzSVYjMAI",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/cd0e36f05df4.png",
+      "paper": "https://openreview.net/forum?id=ZlzSVYjMAI",
+      "conference": "https://openreview.net/forum?id=ZlzSVYjMAI",
+      "pdf": "https://openreview.net/pdf?id=ZlzSVYjMAI#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 双源偏好排序驱动的架构搜索回路",
+      "content": {
+        "zh-CN": {
+          "heading": "双源偏好排序驱动的架构搜索回路",
+          "analysis": "蓝紫两只圆柱区分实测与代理数据，浅绿区把两种偏好汇入共享损失，杏色区并排展示三项排序量。最右蓝栏沿底部虚线返回实测库，说明新增评估流向。",
+          "draw": "将两类数据源上下排列，给出各自的偏好框和共享损失。按来源颜色将损失引至三项排序量，向下合并成带调权项的目标，右边纵排候选采集和评估，再沿底部回接数据源。",
+          "revise": "拉开浅绿和杏色框间平行的蓝紫折线，避免端点重叠。保留两种偏好的比较方向、组合目标中括号内的减项、权重调节位置及评估后仅回写实测库的路径。"
+        }
+      }
+    }
+  ]
+}

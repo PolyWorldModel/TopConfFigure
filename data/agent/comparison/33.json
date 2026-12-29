@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 33,
+  "pages": 57,
+  "next": "data/agent/comparison/34.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "3270f200e616",
+      "title": "TAGPRIME: A Unified Framework for Relational Structure Extraction",
+      "authors": "I-Hung Hsu, Kuan-Hao Huang, Shuning Zhang, Wenxin Cheng, Prem Natarajan, Kai-Wei Chang, Nanyun Peng",
+      "rank": "Paper",
+      "sha256": "db7960d8d642bc9112cd2004a91d7d8da4f4013271c1ebc2055c152d87d7dbb6",
+      "sourcePdfSha256": "c47e510d4df3865606eb6f305875e55ccb9df8b0ba37a710cc0c38005011cbca",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/3270f200e616.png",
+      "paper": "https://aclanthology.org/2023.acl-long.723/",
+      "conference": "https://aclanthology.org/2023.acl-long.723/",
+      "pdf": "https://aclanthology.org/2023.acl-long.723.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 条件与关系提示的三种标注路径",
+      "content": {
+        "zh-CN": {
+          "heading": "条件与关系提示的三种标注路径",
+          "analysis": "左上给出实体目标图，其余三个位置复用浅绿语言模型和蓝色节点，以粉、青、橙色输入条展示提示信息进入模型的位置。",
+          "draw": "先固定一组实体和有向关系，再画三种标注配置，分别在特征层添加条件或在输入端拼接条件、关系文本，用虚线把预测标签对应到边。",
+          "revise": "拉开右上方关系标签与弧线的距离，统一三组多层感知机和模型框的字号，保留每种条件的位置、分隔符及预测关系差异。"
+        }
+      }
+    },
+    {
+      "id": "b66dc1d9b887",
+      "title": "Dense-ATOMIC: Towards Densely-connected ATOMIC with High Knowledge Coverage and Massive Multi-hop Paths",
+      "authors": "Xiangqing Shen, Siwei Wu, Rui Xia",
+      "rank": "Paper",
+      "sha256": "28ac748f36d613e5ef572fca62e23386a84f864a19c1c51f439c46c416fec22e",
+      "sourcePdfSha256": "3418a05529939eff9c26f8d2eec50c434e980faf6520cd8b56121fe666352bb5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/b66dc1d9b887.png",
+      "paper": "https://aclanthology.org/2023.acl-long.742/",
+      "conference": "https://aclanthology.org/2023.acl-long.742/",
+      "pdf": "https://aclanthology.org/2023.acl-long.742.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 同位节点对照知识图谱补边",
+      "content": {
+        "zh-CN": {
+          "heading": "同位节点对照知识图谱补边",
+          "analysis": "两块灰底共用中央橙黄事件节点和外围彩色椭圆，黑实线固定已有关系。左图的红叉与右图的蓝勾、绿色关系签形成局部对照，便于追踪哪些路径新增了连接。",
+          "draw": "用并排双图呈现基础图谱与补边后的图谱，将对应的事件和属性节点放在相近位置。用不同虚线区分簇内外关系，将预测标签贴近各自边线，底部共用图例。",
+          "revise": "将下方横向长弧与关系标签错开，增大绿色标签内的字号。保留左右节点的实际措辞差别、每条有向边的起止点、簇内外线型及可预测状态标记。"
+        }
+      }
+    },
+    {
+      "id": "00d925f69013",
+      "title": "MVP-Tuning: Multi-View Knowledge Retrieval with Prompt Tuning for Commonsense Reasoning",
+      "authors": "Yongfeng Huang, Yanyang Li, Yichong Xu, Lin Zhang, Ruyi Gan, Jiaxing Zhang, Liwei Wang",
+      "rank": "Paper",
+      "sha256": "b83c4ca7d3b36eb6fb7e8c7da5b8a70ac1914df16c0179df668ac6957b1b470e",
+      "sourcePdfSha256": "e093f7d45c9b26e2f952f2527e53bca24ca09937dcc9ae97484c2bf6cb980624",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/00d925f69013.png",
+      "paper": "https://aclanthology.org/2023.acl-long.750/",
+      "conference": "https://aclanthology.org/2023.acl-long.750/",
+      "pdf": "https://aclanthology.org/2023.acl-long.750.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 同一问题下的多跳与多视角检索",
+      "content": {
+        "zh-CN": {
+          "heading": "同一问题下的多跳与多视角检索",
+          "analysis": "上层并放问题和检索问答，粉蓝底色区分两种证据，左下的绿紫节点按跳数展开，右下将共识视角和自身视角隔框相连。",
+          "draw": "在上方列出共享问题和相关问答，让问题分别指向左右子图，左侧沿跳数分列实体，右侧按视角围框并标注跨框关系。",
+          "revise": "把左图斜边上的关系名移到留白处，增加右图蓝色实体间的行距，保留原有边方向、跳数分区和问题通向两图的箭头。"
+        }
+      }
+    },
+    {
+      "id": "f575f11f018f",
+      "title": "A Systematic Study of Knowledge Distillation for Natural Language Generation with Pseudo-Target Training",
+      "authors": "Nitay Calderon, Subhabrata Mukherjee, Roi Reichart, Amir Kantor",
+      "rank": "Paper",
+      "sha256": "33947f7a988c1b9f4325b392b9752a96b77bb87eca6ba2a0ab70f75d6ed82d5f",
+      "sourcePdfSha256": "f6176c074f0aae4256f6b47d84617398858017ad16d9f60a544fa15a7b0208c7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/f575f11f018f.png",
+      "paper": "https://aclanthology.org/2023.acl-long.818/",
+      "conference": "https://aclanthology.org/2023.acl-long.818/",
+      "pdf": "https://aclanthology.org/2023.acl-long.818.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 蒸馏实验的八阶段选项矩阵",
+      "content": {
+        "zh-CN": {
+          "heading": "蒸馏实验的八阶段选项矩阵",
+          "analysis": "顶部黑箭头串起八项建模决策，下面按列给互斥选项分配不同底色。跨列灰条标出不用伪目标的情形，右侧竖线把无标注设置与主实验隔开。",
+          "draw": "以阶段编号为列头，将架构、剪枝、目标及伪目标训练选项依次排开。各列用同一底色纵向堆放备选项，用粗边框复现指定项，最右侧独立列出极端设置。",
+          "revise": "避免首列架构名称在词中断行，给相邻阶段标题增加间隔，拉开末列与独立设置的分隔线。保留八步顺序、灰条的跨列范围和所有原有黑框选择。"
+        }
+      }
+    },
+    {
+      "id": "cbf140e38aaf",
+      "title": "Operator Selection and Ordering in a Pipeline Approach to Efficiency Optimizations for Transformers",
+      "authors": "Ji Xin, Raphael Tang, Zhiying Jiang, Yaoliang Yu, Jimmy Lin",
+      "rank": "Findings",
+      "sha256": "4c2c8ae038db7371ca6feb76b2d16ab278c7fc1493f8e8cd67645709925d50aa",
+      "sourcePdfSha256": "e3a8521eb846c8c120727c74bb1f53c9b55ed44711a523995de9eb80dcfd150f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/cbf140e38aaf.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.180/",
+      "conference": "https://aclanthology.org/2023.findings-acl.180/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.180.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 蒸馏、剪枝与提前退出的层块对照",
+      "content": {
+        "zh-CN": {
+          "heading": "蒸馏、剪枝与提前退出的层块对照",
+          "analysis": "绿色格栅呈现已有参数，黄色标明另行初始化的部分。缩短堆叠、删减格子和侧接分类器分别表现三种操作，读者能直接比较结构变化。",
+          "draw": "并排绘制三组自下而上的网络，把嵌入层作为共同基线。第一组画深浅两个模型，第二组用叉号和窄层展示重连前后，第三组从中间层引出分类头。",
+          "revise": "用细竖线分开三组示例，避免两支横箭头被读作连续流程。保留原有层数、每层被叉掉的格子及侧向分类头位置，并补明绿黄两色的参数来源。"
+        }
+      }
+    },
+    {
+      "id": "dd9e1e0c3548",
+      "title": "Learning to Predict Persona Information for Dialogue Personalization without Explicit Persona Description",
+      "authors": "Wangchunshu Zhou, Qifei Li, Chenle Li",
+      "rank": "Findings",
+      "sha256": "7ead0212f5fb7af6419ac427847fc24a8b866eb0a1019fc0a041c57e593ea6c2",
+      "sourcePdfSha256": "52890078b68f0fe32ead1a2480d845932efc355b2f4d4bbeded8c06a7a69b74c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/dd9e1e0c3548.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.186/",
+      "conference": "https://aclanthology.org/2023.findings-acl.186/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.186.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 对话画像近似与去噪解码对照",
+      "content": {
+        "zh-CN": {
+          "heading": "对话画像近似与去噪解码对照",
+          "analysis": "两幅图共用蓝色历史节点、红色画像节点和绿色对话编码器，左图虚线包围嵌入比较路径，右图双解码器显示不同的输出目标。",
+          "draw": "左右复用同一套彩色圆点表示嵌入，左图并排展示近似与显式画像经各自路径生成回复，右图把画像向量分接画像重建和对话生成。",
+          "revise": "加宽左图虚线与解码器的间距，放大近似向量说明，并将右图两种输出标题对齐，保留相似度目标和各分支所接的输入来源。"
+        }
+      }
+    },
+    {
+      "id": "124fd27cd6ec",
+      "title": "An Exploration of Encoder-Decoder Approaches to Multi-Label Classification for Legal and Biomedical Text",
+      "authors": "Yova Kementchedjhieva, Ilias Chalkidis",
+      "rank": "Findings",
+      "sha256": "e2c079700c8076004b056fca96978ad246e7866e6c442e1214a253387e0e8ac6",
+      "sourcePdfSha256": "e94c9a609fe281dfb8df29eaf24623f6e7803203585af715a6fb36f46cc927a2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/124fd27cd6ec.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.360/",
+      "conference": "https://aclanthology.org/2023.findings-acl.360/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.360.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 四种多标签分类架构的同层对照",
+      "content": {
+        "zh-CN": {
+          "heading": "四种多标签分类架构的同层对照",
+          "analysis": "浅蓝嵌入层共享基线，紫色编码器与绿色解码器成组重复。四栏顶部保留不同输出形状，能对照注意力层、序列输出与按标签分类的差异。",
+          "draw": "把四种模型按是否含解码器相邻编排，用点线分栏。逐层对齐嵌入和编码模块，在相应栏加入注意力块或解码栈，分别标注输入、输出符号。",
+          "revise": "拉宽两个双栈面板中间的间隔，增强跨栈虚线的辨识度。保持各栏预测头所在层、标签描述输入以及序列长度下标的区别。"
+        }
+      }
+    },
+    {
+      "id": "2628696ba8c1",
+      "title": "Augmenting Large Language Model Translators via Translation Memories",
+      "authors": "Yongyu Mu, Abudurexiti Reheman, Zhiquan Cao, Yuchun Fan, Bei Li, Yinqiao Li, Tong Xiao, Chunliang Zhang, Jingbo Zhu",
+      "rank": "Findings",
+      "sha256": "e8cf2fe94258ec97cb3abf991ded05a6c99deaf4e0a9ca9fd1c7dcc909198584",
+      "sourcePdfSha256": "56b7126ae06d97416ccfe6eee60da6f248a55270707fdf9beeafa4f305088618",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/2628696ba8c1.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.653/",
+      "conference": "https://aclanthology.org/2023.findings-acl.653/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.653.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 翻译记忆模板的三色变量对照",
+      "content": {
+        "zh-CN": {
+          "heading": "翻译记忆模板的三色变量对照",
+          "analysis": "上下灰框分别容纳自然语言指令和代码式模板，每框内再次比较有无参考译例。红底待译句、蓝底例句与绿底译文在两种语法中承担相同角色。",
+          "draw": "以两行大框区分提示语法，在每框内先写基础模板再写带参考对的版本。将函数符号靠左对齐，为待译变量及两组双语示例套用一致的三色底纹。",
+          "revise": "调整长句折行，让代码式模板末尾的待译字段与语言标记同处一行。保留两对记忆样本的编号、语言方向和目标待填位置，以及指令原文。"
+        }
+      }
+    }
+  ]
+}

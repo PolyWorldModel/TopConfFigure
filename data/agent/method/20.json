@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 20,
+  "pages": 29,
+  "next": "data/agent/method/21.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "d488563c3e77",
+      "title": "Observations Drift, Structures Remain: Structural Pretraining with Time Alignment for Electromagnetic Signals",
+      "authors": "Wenjin Gui, Junyu Shen, Haibo Xu, Yuchuang Sun, Luqing Luo, Wupeng Xie, Qian Huang, Fengxiang Wang, Yangang Sun, Maosong Sun",
+      "rank": "Paper",
+      "sha256": "23ce66979043642615799f754581ad2c98b51af822faab5c6bb78072454b7a46",
+      "sourcePdfSha256": "a2ad72750dd32ac9cdbd3a8e0cff65ae174fac4532b7d621b35cac5ed5d1c581",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.15566v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/d488563c3e77.png",
+      "paper": "https://arxiv.org/abs/2611.15566v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/151775",
+      "pdf": "https://arxiv.org/pdf/2611.15566v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 按物理时间对齐的双层结构预训练",
+      "content": {
+        "zh-CN": {
+          "heading": "按物理时间对齐的双层结构预训练",
+          "analysis": "左侧蓝灰主干从掩码波形分出绿橙两个预测头，中间用坐标旋转和频次合并拆解细节，右侧彩色点簇补充基础单元的形成过程。",
+          "draw": "使掩码片段沿主栏进入时间对齐和编码层，将两组预测与对应真值上下对齐，在侧栏分别画采样率对照、相邻片段合并及聚类原型。",
+          "revise": "为频次统计框内的成对编号留出间距，放大角度公式中的采样率下标，保留掩码位置、两种时间刻度和双层损失的加权关系。"
+        }
+      }
+    },
+    {
+      "id": "2b6dbaaffbe5",
+      "title": "ProDG: Prototypes for Data-Free Generative Post-Hoc Explainability",
+      "authors": "Piotr Borycki, Magdalena Trędowicz, Jacek Tabor, Łukasz Struski, Przemysław Spurek",
+      "rank": "Paper",
+      "sha256": "b87ee4b5e0540098eaa78c7dc8bb3bf0f6e6b17989bbb091bf0c5fbd1731200d",
+      "sourcePdfSha256": "4ff7005369c46dee1cda3c169e44b6c8aff158f337c0b47db584ff782ae82aca",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.08858v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/2b6dbaaffbe5.png",
+      "paper": "https://arxiv.org/abs/2605.08858v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/148874",
+      "pdf": "https://arxiv.org/pdf/2605.08858v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 概念提示库与通道响应可视化",
+      "content": {
+        "zh-CN": {
+          "heading": "概念提示库与通道响应可视化",
+          "analysis": "上半区以棕粉橙三束箭头把概念簇与三行生成原型对应起来，下半区通过立体网格拆解通道，再以两列热图和标框原型核对响应位置。",
+          "draw": "在左上绘制三组概念点簇，按行连向冻结生成器和原型阵列，下方将选定通道展开成空间纯度与相对幅值两路，合并后配对显示响应热图。",
+          "revise": "拉开左上概念标签与局部圆形图的间隙，增强生成原型上黄色定位框的边缘，保留正交变换回指方向、两项归一化公式和热图配对关系。"
+        }
+      }
+    },
+    {
+      "id": "618ced7c2d9b",
+      "title": "Rethinking Time Series Tokenization from a Frequency Perspective",
+      "authors": "Zelong Tian, Ming Jin, Bo Du, Shirui Pan",
+      "rank": "Paper",
+      "sha256": "49af500695e27bc36a48e6cb32f07a32ee593d6edbc6fee4c6adc73e908103ac",
+      "sourcePdfSha256": "5c15d0608e2b69f8b6f4f8ef30537ac98b0ab3254d30e8c81cc09abaff396406",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.28997v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/618ced7c2d9b.png",
+      "paper": "https://arxiv.org/abs/2610.28997v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/149503",
+      "pdf": "https://arxiv.org/pdf/2610.28997v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 频带平移与采样重排三步图",
+      "content": {
+        "zh-CN": {
+          "heading": "频带平移与采样重排三步图",
+          "analysis": "左侧简短纵轴定位分词模块，右侧蓝绿粉三块沿频域分解、频谱平移和标记提取展开。相同色带从对角分块移至左缘，再进入采样立方体，便于核对每段频率的去向。",
+          "draw": "以输入、分词、模型、输出构成左侧纵向主线，从分词框引出放大图。上方画彩色频率向量到分块矩阵及平移矩阵，下方依次绘出逆变换、采样立方体和重排后的标记矩阵。",
+          "revise": "给第一阶段红色带宽约束留出独立行，增大下方采样立方体的下标。保留各带宽度和补零格位置、平移后起始列、正逆变换方向及最终重排维度。"
+        }
+      }
+    },
+    {
+      "id": "3f381fcd9b7d",
+      "title": "Self-Supervised Doppler-Guided RF Odometry",
+      "authors": "Kunzhe Song, Jialuo Du, Jingkai Lin, Huacheng Zeng",
+      "rank": "Paper",
+      "sha256": "8fbdab2be9df9eeb12ce604efa9ccf7b0b7e99c305bbae897d91a89a3a540f81",
+      "sourcePdfSha256": "b0063eb5ae2d3651edc2834940b7ac05025e25c647c0201cce312308fb2842b5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.39005v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/3f381fcd9b7d.png",
+      "paper": "https://arxiv.org/abs/2610.39005v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/153105",
+      "pdf": "https://arxiv.org/pdf/2610.39005v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 雷达跨帧往返游走与亲和矩阵",
+      "content": {
+        "zh-CN": {
+          "heading": "雷达跨帧往返游走与亲和矩阵",
+          "analysis": "左侧透视网格用蓝星、绿点与橙点区分查询、目标和负样本，时间箭头标出往返过程，右侧上下两帧的速度与强度热图汇入同一评分模块。",
+          "draw": "依时间往返顺序排开五张斜置网格，用连线深浅突出游走路径，在右侧平行放置相邻帧热图，分别加入时间差和位置编码后连接亲和矩阵。",
+          "revise": "加深中间网格之间较淡的候选连线，扩大右端矩阵与评分柱的间距，保留往返时间标注、三类节点符号及两路加法节点的位置。"
+        }
+      }
+    },
+    {
+      "id": "b6e3ff5c61be",
+      "title": "Latent Reasoning in Continuous Space for Unified Multimodal Models",
+      "authors": "Byungwoo Jeon, Yoonwoo Jeong, Hyunseok Lee, Minsu Cho, Jinwoo Shin",
+      "rank": "Paper",
+      "sha256": "c830fd04825b280110cbbc6e01b1ce373be9512581ed2af8e9ba026a2b55f6c7",
+      "sourcePdfSha256": "24efa2966f122374dff86d98458efdc153fdbff6bf2b659c8cd8f2fd9ff4629a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.42149v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/b6e3ff5c61be.png",
+      "paper": "https://arxiv.org/abs/2610.42149v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/153835",
+      "pdf": "https://arxiv.org/pdf/2610.42149v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 潜在推理回输与信息增益奖励回路",
+      "content": {
+        "zh-CN": {
+          "heading": "潜在推理回输与信息增益奖励回路",
+          "analysis": "左侧浅绿色底上下重复专家结构，黄色方格和向下箭头突出隐藏状态回输。右侧浅蓝区域将橙蓝两路分布汇到奖励框，深色折线再回到策略模型。",
+          "draw": "将监督微调排成上下两层，用横跨两类专家的注意力条连接模块，黄色方格标示连续推理输入。右栏从底部上下文出发，并列策略与奖励模型，沿两色路径向上汇集分布。",
+          "revise": "把右上两幅生成结果与橙蓝连线错开，留出分布公式的阅读空间。维持参考模型冻结、策略模型更新的标记差异，隐藏状态回输的起止位置按原图对应。"
+        }
+      }
+    },
+    {
+      "id": "4960499cfaeb",
+      "title": "ReGDiff: Guided Diffusion in Regulated Latent Space for Exploring Metamaterial Voxel Geometry",
+      "authors": "Wangzhi Zhan, Jianpeng Chen, Dongqi Fu, Dawei Zhou",
+      "rank": "Paper",
+      "sha256": "ba7b2cb7f3903b645f580f2c029359cb3ed5b4db3cdddb6036ef406236fd1eba",
+      "sourcePdfSha256": "4b8fc03ad10d3dffeeb83596640ac8e0fea7cea86cbba37dc44e3d54f3f5b6b2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.34231v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/4960499cfaeb.png",
+      "paper": "https://arxiv.org/abs/2609.34231v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/151868",
+      "pdf": "https://arxiv.org/pdf/2609.34231v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 体素几何的潜空间调节与引导采样",
+      "content": {
+        "zh-CN": {
+          "heading": "体素几何的潜空间调节与引导采样",
+          "analysis": "蓝色虚线把嵌入和采样隔成两层，上层用橙蓝散点对照调节前后分布，下层以叠放矩阵标时刻，局部斥力图与函数曲线并置，便于联系机制和距离。",
+          "draw": "将编码器和解码器画成相向的梯形，居中放三枚带点簇和紫色箭头的圆形示意，左右配潜空间散点。下排从时间矩阵序列引出采样结果，旁置距离曲线和公式。",
+          "revise": "放大斥力曲线的横纵轴与阈值标注，把下排公式和外框拉开。固定上排两组散点的颜色对应，保留三种调节箭头、采样时序和解码后的几何差异。"
+        }
+      }
+    },
+    {
+      "id": "07dc45ea6753",
+      "title": "Flash-dLLM: IO-Aware KV Caching and Parallel Decoding for Fast, Memory-Efficient Diffusion LLMs",
+      "authors": "Quan Nguyen-Tri, Mukul Ranjan, Zhiqiang Shen",
+      "rank": "Paper",
+      "sha256": "534471f978b652d9b17b961d6d9f8af8a965056af1fac18d28ff758cccc04679",
+      "sourcePdfSha256": "9a094f4548273a0c8eaef90fbc8c85068ed9a14d19a093f4a995edf85519dcce",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.26796v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/07dc45ea6753.png",
+      "paper": "https://arxiv.org/abs/2609.26796v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/152191",
+      "pdf": "https://arxiv.org/pdf/2609.26796v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 缓存选择与草稿验证的双矩阵图",
+      "content": {
+        "zh-CN": {
+          "heading": "缓存选择与草稿验证的双矩阵图",
+          "analysis": "浅蓝框内绿色满矩阵与浅橙框内灰绿分区矩阵并排，红色追踪块沿左下筛选路径进入右侧，蓝色缓存和橙色草稿在键值条中仍可区分。",
+          "draw": "画两幅等高注意力网格，把查询编号竖排在左、键值编号横排在上。左下用逐层累积条引出选中项，右上按排序、阈值检查和解码结果组织草稿验证过程。",
+          "revise": "把左侧网格内的说明移至边缘并用引线指回红色虚框，减轻文字遮盖。核对右侧灰白遮挡区域、重排后的编号顺序和阈值上方的通过与否标记。"
+        }
+      }
+    },
+    {
+      "id": "b1f1c7c132d3",
+      "title": "Temporal Selective Exploration for Reinforcement Learning-Guided Continuous-Discrete Flow Matching in 3D Molecular Design",
+      "authors": "Lianghong Chen, Yan Yi Li, Gen Zhou, Yuxi Long, Ganlin Feng, Mike Domaratzki, Pingzhao Hu",
+      "rank": "Paper",
+      "sha256": "2475e287ee3d181ddb72e1f2abd3ef85b2b752a51c57ebd8ce2817dfd2c9c782",
+      "sourcePdfSha256": "a1276dbb1f38c64f97081101e29c2cda34d94a7133e373f6609804f61b681aba",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.33417v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/b1f1c7c132d3.png",
+      "paper": "https://arxiv.org/abs/2611.33417v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/150305",
+      "pdf": "https://arxiv.org/pdf/2611.33417v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 探索时间区间的逐目标合并图",
+      "content": {
+        "zh-CN": {
+          "heading": "探索时间区间的逐目标合并图",
+          "analysis": "上半部沿黄绿时间带排列球棍示意，下方用反向箭头串联评价与更新。下半部将多条斜纹区间并到同一时间轴，粉色条段使选中的探索窗口更醒目。",
+          "draw": "分上下两块虚框，先沿主时间线标出状态快照，把反馈按逆向顺序放在第二排。下框对齐各目标的等长时间条，利用斜线、汇合箭头和括号标注最终所选区间。",
+          "revise": "加深每条浅黄色时间带的刻度和箭头，把右下分支的文字与图标分开。保留各区间边界、原来的并集关系和两类动态过程所占的时段。"
+        }
+      }
+    }
+  ]
+}

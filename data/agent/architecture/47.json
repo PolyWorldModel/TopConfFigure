@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 47,
+  "pages": 66,
+  "next": "data/agent/architecture/48.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "699477e8aef9",
+      "title": "Sensorimotor World Models: Perception for Action via Inverse Dynamics",
+      "authors": "Petr Ivashkov, Randall Balestriero, Bernhard Schölkopf",
+      "rank": "Paper",
+      "sha256": "e5cb907807125a10e0ea50f0b1d5e1f3e4322ef7873c5e83496d7489a91123c5",
+      "sourcePdfSha256": "ea614b18985ee76d28b2aca0bfa8b5e351df8544796ada7ed99666a9a093c7b7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.20104v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/699477e8aef9.png",
+      "paper": "https://arxiv.org/abs/2606.20104v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/153770",
+      "pdf": "https://arxiv.org/pdf/2606.20104v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 前向状态预测与逆向动作预测",
+      "content": {
+        "zh-CN": {
+          "heading": "前向状态预测与逆向动作预测",
+          "analysis": "机械臂和杯子的两帧简图在左侧呈现时间变化，蓝绿向量分别指代相邻状态。蓝色前向框与橙色逆向框共享编码结果，两行虚线误差节点让不同监督目标清晰可辨。",
+          "draw": "把相邻时刻观测上下对齐并用动作箭头关联，各经编码器得到向量。上排将当前向量和动作送入前向模型，下排让两时刻向量汇入逆向模型，在右端分别对照预测与目标。",
+          "revise": "错开动作输入虚线和当前状态的向下分支，增大两个误差圆旁的时间下标。保留前向模型的下一状态目标、逆向模型的动作目标及各自的均方误差连接。"
+        }
+      }
+    },
+    {
+      "id": "3f7ac5cf31af",
+      "title": "UFO: A Unified Flow-Oriented Framework for Robust Continual Graph Learning",
+      "authors": "Danhui Zhang, Zhe Wang, Qing Qing, Jiarui Liu, Wentao Gao, Ziqi Xu, Mingliang Hou, Xikun Zhang, Renqiang Luo",
+      "rank": "Paper",
+      "sha256": "e0db133352a271efa63cd4215379882339c4253db2feebada4ffbb1e6e51baa3",
+      "sourcePdfSha256": "22e1d594db3a05823053c290b66b1a791042442dbbca8abb87318c30ee3854dc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.09862v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/3f7ac5cf31af.png",
+      "paper": "https://arxiv.org/abs/2605.09862v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/155759",
+      "pdf": "https://arxiv.org/pdf/2605.09862v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 连续图学习中的分布流与知识保持",
+      "content": {
+        "zh-CN": {
+          "heading": "连续图学习中的分布流与知识保持",
+          "analysis": "左侧虚线框沿时间串联彩色节点图，右侧蓝黄绿三层依次呈现分布曲线、样本评分和跨任务约束，复用特征矩阵串起不同层次。",
+          "draw": "把任务图按时间竖排并框出当前图，顶部横排潜空间与原空间曲线，中层用双色箭头区分损失和相对得分，底层对称画新旧模型。",
+          "revise": "将中层损失图例与评分表再隔开，给顶部四组分布的公式留出间距，保留干净与噪声节点得分、矩阵色序和新旧任务下标。"
+        }
+      }
+    },
+    {
+      "id": "99ac8d9c2380",
+      "title": "TS-ICL: A Flexible Time-Indexed Foundation Model for Time Series via In-Context Learning",
+      "authors": "Etienne Le Naour, Tahar Nabil, Adrien Petralia",
+      "rank": "Paper",
+      "sha256": "f47871b6401d792fcd5d21cb334dcada42ab573077533e66c7aeebd7f142a4fc",
+      "sourcePdfSha256": "eb3a4a44eb81ec5fe784c92ba1a80f5a7efebe3cb3dfdaad84d3b4054fbdf457",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.05878v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/99ac8d9c2380.png",
+      "paper": "https://arxiv.org/abs/2606.05878v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/148825",
+      "pdf": "https://arxiv.org/pdf/2606.05878v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 四格时序编码与上下文分位回归",
+      "content": {
+        "zh-CN": {
+          "heading": "四格时序编码与上下文分位回归",
+          "analysis": "黑色虚线划成四个编号面板，红绿小方块分别跟随上下文和协变量，蓝色代表混合后的表示。右下蓝黄节点与跨时刻弧线把历史输入和预测查询区分开来。",
+          "draw": "从回看窗与预测窗的坐标轴开始，用两种颜色沿编码、值聚合和自注意力追踪通道。第二格展开通道混合，第三格从下方引入查询时刻，第四格以分色弧线表示注意力连接并标出分位输出。",
+          "revise": "上移左下角查询坐标的文字，使它离开虚线边框，给右上角末端向量维度补足边距。保持预测窗内协变量的可见性、各查询键值来源及右下两时刻的条件定义。"
+        }
+      }
+    },
+    {
+      "id": "9fafde090b12",
+      "title": "When to Trust Memory: Retrieval-Guided Probabilistic Spatiotemporal Forecasting under Distribution Shift",
+      "authors": "Haochen Lv, Jianhao Zhang, Zhichen Lei, Yang Jiang, Xiaowei Mao, Shengnan Guo, Youfang Lin, Huaiyu Wan",
+      "rank": "Paper",
+      "sha256": "542502594d2894fbf2513ca12e6065fd7bb6b4dd619fd4e23510f5acddfcca1b",
+      "sourcePdfSha256": "c6f95119b79e288f33886be6c3adb598e8a32b5826455023dc17e081f3ee1d7d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.32329v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/9fafde090b12.png",
+      "paper": "https://arxiv.org/abs/2610.32329v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/151106",
+      "pdf": "https://arxiv.org/pdf/2610.32329v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 时空记忆检索与双支概率融合",
+      "content": {
+        "zh-CN": {
+          "heading": "时空记忆检索与双支概率融合",
+          "analysis": "蓝色检索区自上而下由全局缩至节点，青色校准支路与橙色偏差支路上下并列，右侧双色仪表和重叠密度图显示门控组合。",
+          "draw": "左起画当前观测和分级记忆检索，将结果分送上下两套概率分支，分别以校准曲线与偏差矩阵示意内部运算，让两路混合分布进入融合栏。",
+          "revise": "给下支路的减法与残差加法留出空隙，放大仪表上方两项统计量的下标，保留检索相似度、记忆离散度及两分布的互补权重。"
+        }
+      }
+    },
+    {
+      "id": "914c6af76db4",
+      "title": "CytoWave: Perturbation-Centric Pretraining for Single-Cell Response Prediction",
+      "authors": "Yuwei Miao, Jingquan Yan, Hehuan Ma, Thao M. Dang, Lin Xu, Siyuan Zhang, Junzhou Huang",
+      "rank": "Paper",
+      "sha256": "d5894d944eeac04e393ad0fa4a36f58d035d38233ab870f12582d2c7ed9324f3",
+      "sourcePdfSha256": "89827d17b53e70dec1d4d1dc64a51e5753698b511ae4b008f308825120a754b9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.02311v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/914c6af76db4.png",
+      "paper": "https://arxiv.org/abs/2611.02311v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/149093",
+      "pdf": "https://arxiv.org/pdf/2611.02311v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 共享编码器贯穿双阶段表征学习",
+      "content": {
+        "zh-CN": {
+          "heading": "共享编码器贯穿双阶段表征学习",
+          "analysis": "上下两个浅灰圆角区共用竖向编码器和解码器，蓝绿粉色小矩阵区分不同表征。顶部与底部的损失虚线包围主路径，便于看清哪些计算共享、哪些输出各自受监督。",
+          "draw": "以两个横向面板容纳不同阶段，把共有的编码器和查询解码器画成贯通上下的竖条。左侧分组摆放输入矩阵，中间用拼接括号及加减符号表示组合，右侧排齐预测端，沿外缘回接损失虚线。",
+          "revise": "将底边三组嵌入标签与虚线之间的间隙扩大，把右缘阶段编号转为横排。保留共享模块的跨区位置、两处拼接和差值运算的前后次序，以及各类损失对应的预测端点。"
+        }
+      }
+    },
+    {
+      "id": "95464de404ef",
+      "title": "GAIA: Geometry-Adaptive Operator Learning for Forward and Inverse Problems",
+      "authors": "Meenakshi Krishnan, Pranav Pulijala, Ke Chen, Haizhao Yang, Ramani Duraiswami",
+      "rank": "Paper",
+      "sha256": "102a9df443782cbfcc810c99776ec2032e1d44bbe691fa3946c0dfb746e40d21",
+      "sourcePdfSha256": "5f755acb83cdf94151f83e628d531243ddc87ce51ecd60250d9e9366cb6edacf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.01128v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/95464de404ef.png",
+      "paper": "https://arxiv.org/abs/2607.01128v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/149536",
+      "pdf": "https://arxiv.org/pdf/2607.01128v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 几何条件编码与自适应算子展开图",
+      "content": {
+        "zh-CN": {
+          "heading": "几何条件编码与自适应算子展开图",
+          "analysis": "薄荷色上层并列边界和内部场的词元化支路，蓝色中层串联自适应模块，下方虚线放大编码与解码细节，用橙框强调两端的注意力结构。",
+          "draw": "左上以轮廓点和网格场分送两种词元生成器，中层沿水平方向画模块堆叠与输出场，下方展开单块内部的积分变换和跳连。",
+          "revise": "加宽底层两处竖排积分变换框以放大核函数说明，保留几何词元输入、网格节点入口、编码解码次序及绕过主路的相加支路。"
+        }
+      }
+    },
+    {
+      "id": "dc15ec450971",
+      "title": "Point Cloud Sequence Encoding for Material-conditioned Graph Network Simulators",
+      "authors": "Philipp Dahlinger, Balázs Gyenes, Niklas Freymuth, Luca Geminiani, Tobias Würth, Johannes Mitsch, Nadja Klein, Luise Kärger, Gerhard Neumann",
+      "rank": "Paper",
+      "sha256": "812ce486ba9771ed31f07effd52ce2c305fd3c3f9dc57c6da2ff01ae1e504107",
+      "sourcePdfSha256": "ddce5f1ce5519646edd854bf9f17ad08beafeb226c117345fc91df08358c763b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.20978v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/dc15ec450971.png",
+      "paper": "https://arxiv.org/abs/2605.20978v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/153208",
+      "pdf": "https://arxiv.org/pdf/2605.20978v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 点云材料编码与球体落压网格对照",
+      "content": {
+        "zh-CN": {
+          "heading": "点云材料编码与球体落压网格对照",
+          "analysis": "上排紫色叠块表示多条点云序列的聚合结果，中排蓝色预测面与红色参照网格按同一时间方向排列。下排虚线隔开两个辅助目标，三处红色误差箭头清楚标出监督来源。",
+          "draw": "从球体与平面的连续点云帧出发，把多条序列编码成紫色嵌入并聚合。中层将材料描述与初始网格送入模拟器，按相同时刻并排展示两条轨迹。底层分别画属性预测与带查询点的距离场预测。",
+          "revise": "将两条轨迹下方的时间箭头调整到同样长度，加大右下距离场色标正负端文字。保留序列聚合前后的表示区别、三组均方误差连接和右上独立的迁移示意。"
+        }
+      }
+    },
+    {
+      "id": "6cc96526f0d9",
+      "title": "VolFill: Single-View Amodal 3D Scene Reconstruction with Volumetric Flow Matching",
+      "authors": "Tuan Duc Ngo, Chuang Gan, Evangelos Kalogerakis",
+      "rank": "Paper",
+      "sha256": "ec21819fba1fb27e6001fc2247c824b2aa646c2cf0c27e1402450e7dff7a5607",
+      "sourcePdfSha256": "a6c968fa74293d4f7cbc7cf64655004e5d32115e77a11a6f7ff10ae5b5c6f16a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.31466v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/6cc96526f0d9.png",
+      "paper": "https://arxiv.org/abs/2605.31466v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/151919",
+      "pdf": "https://arxiv.org/pdf/2605.31466v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 三维体素压缩与占用引导稀疏化",
+      "content": {
+        "zh-CN": {
+          "heading": "三维体素压缩与占用引导稀疏化",
+          "analysis": "蓝色编码器与棕色解码器围绕潜变量立方体近似对称，虚实边框区分稀疏和稠密层，底部虚线明确占用监督与整体重建的不同来源。",
+          "draw": "在两端放同视角的真值与重建体素图，按分辨率递减和递增排列层块，以立方体和分布曲线表示潜变量，再从占用头向下连接监督项。",
+          "revise": "将下采样标注移离两条平行虚线并提高图例对比度，保留各级体素分辨率、占用头前后虚实框的切换和三项损失的位置。"
+        }
+      }
+    }
+  ]
+}

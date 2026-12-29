@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 35,
+  "pages": 56,
+  "next": "data/agent/pipeline/36.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "033e67232714",
+      "title": "Overthinking Reduction with Decoupled Rewards and Curriculum Data Scheduling",
+      "authors": "Shuyang Jiang, Yusheng Liao, Ya Zhang, Yanfeng Wang, Yu Wang",
+      "rank": "Paper",
+      "sha256": "cbe3bc017540c1d61082193bc1b9fe44e1d56d2c8d8acbcb208c3a8e3bbf9b2f",
+      "sourcePdfSha256": "aff3c5f333399eebcac98a6b3a2d09392242913f400ceed2e43de60b194eaa62",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=kdeiRledV6",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/033e67232714.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/bb0fea29f7aa6ede17e906ac6a225f34-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007765",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bb0fea29f7aa6ede17e906ac6a225f34-Paper-Conference.pdf#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 2",
+      "version": "ICLR Proceedings",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 推理前缀分割与双路奖励反馈",
+      "content": {
+        "zh-CN": {
+          "heading": "推理前缀分割与双路奖励反馈",
+          "analysis": "淡粉和浅青两张序列卡并排显示检测前后的同组回答，右下用蓝绿词块夹住红色冗余区。左向回路分别指向策略与题目配比，使两类更新各有归宿。",
+          "draw": "把采样问题和策略置于左上，沿横向展示整段生成、检测器和切分结果。下方将同组序列按前缀、冗余与结论重着色，用括号标各段奖励，再分别画回策略和数据调度的箭头。",
+          "revise": "降低序列框阴影，增大红色条纹之间的间距以便辨认短词。保持必要前缀与答案的奖励符号、冗余段长度下标、两条反馈路径及配比更新公式。"
+        }
+      }
+    },
+    {
+      "id": "f919999bec91",
+      "title": "The Shape of Adversarial Influence: Characterizing LLM Latent Spaces with Persistent Homology",
+      "authors": "Aideen Fay, Inés García-Redondo, Qiquan Wang, Haim Dubossarsky, Anthea Monod",
+      "rank": "Paper",
+      "sha256": "d08c81b2134f61b30d57d57d700039a54ab79e659a80ce6cb0aa0cbeb865d081",
+      "sourcePdfSha256": "4ee581e9107ecd488938659be7ee316ed742d9df92cc01d8f210c7dbaef94cf5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=v2PglvLLKT",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/f919999bec91.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ec1ba7d8051b740b3ea54eb0c98efdbc-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006846",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ec1ba7d8051b740b3ea54eb0c98efdbc-Paper-Conference.pdf#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "ICLR Proceedings",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 拓扑特征分析的对称分流与汇合",
+      "content": {
+        "zh-CN": {
+          "heading": "拓扑特征分析的对称分流与汇合",
+          "analysis": "杏色采样框和淡紫色特征处理框居中叠放，接着分成两条同宽浅蓝分析支路，斜向箭头在粉色结果框汇合，明确哪些处理由两种方法共享。",
+          "draw": "按上宽下窄的居中布局书写采样说明，随后用项目符号列出过滤构造、条码计算、向量化与特征筛选。让两个等高方法框各接一条出线，最后归入同一解释框。",
+          "revise": "将顶部两类样本各自的组数和每组数量排成对齐的两行，消除英文单词跨行断开。维持两类采样规模相同、四项预处理顺序与两条分析路线的并列关系。"
+        }
+      }
+    },
+    {
+      "id": "e526454f23df",
+      "title": "Verifying Chain-of-Thought Reasoning via Its Computational Graph",
+      "authors": "Zheng Zhao, Yeskendir Koishekenov, Xianjun Yang, Naila Murray, Nicola Cancedda",
+      "rank": "Paper",
+      "sha256": "dcfd8793a3a03b086d38aa2545dc586ae5bcfa2c2648cb72d483a4b5337f0910",
+      "sourcePdfSha256": "1e1d82c8d0e67c39608d9c4c0c6da827ebd0bbc21b8b3e0f6cbaf2f9b570c310",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=CxiNICq0Rr",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/e526454f23df.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c7b5a35ea98b62512a869c19ea7b03cb-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010813",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c7b5a35ea98b62512a869c19ea7b03cb-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 从逐层转码到归因图判别",
+      "content": {
+        "zh-CN": {
+          "heading": "从逐层转码到归因图判别",
+          "analysis": "左边蓝框与灰框在三条水平层线上一一对应，中间棕色节点和曲线从底部算式汇入顶部结果。右边三类浅色特征框改用纵向流程，突出从结构提取到分类的转换。",
+          "draw": "将残差流竖放在左边，三层转码模块与中央归因图共用水平参考线。在中央只强调参与归因的节点和连线，右列把全局、节点和拓扑特征引向判别器与二类输出。",
+          "revise": "提高浅灰层号和右下错误类别的可见度，给中部交汇的棕色边留出间隔。保持算式各字符与底部节点的位置对应、每条归因边的端点和三类特征的归属。"
+        }
+      }
+    },
+    {
+      "id": "73f523547ad0",
+      "title": "Composition-Grounded Data Synthesis for Visual Reasoning",
+      "authors": "Xinyi Gu, Jiayuan Mao, Zhang-Wei Hong, Zhuoran Yu, Pengyuan Li, Dhiraj Joshi, Rogerio Feris, Zexue He",
+      "rank": "Paper",
+      "sha256": "c44f4ae9a3f08cb228395328a02ac1680089b8d8bb7a1113f62affa124e52c16",
+      "sourcePdfSha256": "93fb82f938f53f7961e8c60fc481a2471f2c1ea9e1723a27db4b5da89563f280",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=FnF3UjiN11",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/73f523547ad0.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4733cee6af505d5e2782a1dc499c0d7e-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10010560",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/4733cee6af505d5e2782a1dc499c0d7e-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 种子题拆分与推理图重组",
+      "content": {
+        "zh-CN": {
+          "heading": "种子题拆分与推理图重组",
+          "analysis": "蓝边种子区和橙边合成区相互呼应，中央用彩色节点和图表来源分成两层，读者可通过节点颜色追踪感知与计算环节的重组。",
+          "draw": "在左框按行配对小图表、问题片段和有向节点图，把拆出的因素集中到中栏上部，下部放新图源，用汇合箭头指向右侧新组合。",
+          "revise": "减淡中央词云并为小圆点加白描边，扩大右侧问题栏的行距，保留节点类别、依赖方向与各行图表和问题的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "79bad87491f1",
+      "title": "Features Emerge as Discrete States: The First Application of SAEs to 3D Representations",
+      "authors": "Albert Miao, Chenliang Zhou, Jiawei Zhou, Cengiz Oztireli",
+      "rank": "Paper",
+      "sha256": "45375b76a899fda4ffeccdbb3bbf755e388c3c8ec393adc936da090f3cae3a3f",
+      "sourcePdfSha256": "2c9f0d3eb6c3ad631f760b189af633afac497944c625b3544ba4bb11d1f9d61a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2512.11263v2",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/79bad87491f1.png",
+      "paper": "https://arxiv.org/abs/2512.11263v2",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009206",
+      "pdf": "https://arxiv.org/pdf/2512.11263v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 三维潜向量的特征分解与重建",
+      "content": {
+        "zh-CN": {
+          "heading": "三维潜向量的特征分解与重建",
+          "analysis": "淡紫编码与解码区域夹住潜向量，蓝绿色竖栏展示特征维度变化。右上四幅相同视角点云用红色定位特征，右下实体渲染补充特征增删后的几何对照。",
+          "draw": "把三维编码器和解码器上下排列，在中间引出潜向量送入稀疏自编码器。右侧上排布置同视角的特征分解点云，下排展示特征消融与添加后的场景重建。",
+          "revise": "加深紫色底板上的浅灰模块名，拉开两条潜向量回线，避免遮挡箭头。保留各阶段维度标记、点云中红色激活位置以及下方三组场景的几何差别。"
+        }
+      }
+    },
+    {
+      "id": "44f2132d972e",
+      "title": "Generating Language Corrections for Teaching Physical Control Tasks",
+      "authors": "Megha Srivastava, Noah Goodman, Dorsa Sadigh",
+      "rank": "Paper",
+      "sha256": "73abd3a18c4958e6261cead3db04f322fc975eb871c52fae47e1b6539c08136c",
+      "sourcePdfSha256": "19c6e6fd83bbdf8765b1b944ead6c68401fec7735ec32a1cff716f588df0f135",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/44f2132d972e.png",
+      "paper": "https://proceedings.mlr.press/v202/srivastava23a.html",
+      "conference": "https://proceedings.mlr.press/v202/srivastava23a.html",
+      "pdf": "https://proceedings.mlr.press/v202/srivastava23a/srivastava23a.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 双色轨迹汇入提示向量带",
+      "content": {
+        "zh-CN": {
+          "heading": "双色轨迹汇入提示向量带",
+          "analysis": "青色横带把三段深灰词嵌入和两段浅灰轨迹嵌入串成一行。粉色与黄绿色箭头从两幅手绘轨迹向上汇入对应区段，读者能沿颜色区分学生与专家的输入。",
+          "draw": "从下往上画两列带边框的轨迹样例、状态动作序列和共享编码器，分别用粉色与黄绿色贯穿。把两列输出穿插在顶部的三个词嵌入之间，整行向右送入冻结的语言模型。",
+          "revise": "提高青底上维度标记的对比度，让三根灰色词嵌入箭头与两根彩色轨迹箭头等距落在对应向量下方。保持拼接顺序、共享编码器参数符号和右侧纠正语句原样。"
+        }
+      }
+    },
+    {
+      "id": "0d24eb38954b",
+      "title": "Learning Deductive Reasoning from Synthetic Corpus based on Formal Logic",
+      "authors": "Terufumi Morishita, Gaku Morio, Atsuki Yamaguchi, Yasuhiro Sogawa",
+      "rank": "Paper",
+      "sha256": "95aed9e327ba2dcf31c368ec9e585e6ad40797eb90737454f1b9a70b9bc53ab5",
+      "sourcePdfSha256": "05dd51be070afa2bc22110c14a8cd8b69f155aff6c7f079085aa0c55e22bee95",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/0d24eb38954b.png",
+      "paper": "https://proceedings.mlr.press/v202/morishita23a.html",
+      "conference": "https://proceedings.mlr.press/v202/morishita23a.html",
+      "pdf": "https://proceedings.mlr.press/v202/morishita23a/morishita23a.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 折行式逻辑推理样本生成图",
+      "content": {
+        "zh-CN": {
+          "heading": "折行式逻辑推理样本生成图",
+          "analysis": "深青色方块标识生成模块，粗浅青箭头串起两排中间结果，绿色细框通过点线注入规则与选项。中间证明树的红色双向阅读提示和右侧实例让符号到文本的转换可追踪。",
+          "draw": "将证明树生成和干扰项生成放在首行，下一行依次安排自然语言赋值与实例转换。用波形边界提示换行续接，以细绿框列出各模块依赖的规则、模板和选项，右端展开一份完整实例。",
+          "revise": "把首行末尾与下一行起点的波形衔接符做成同色同尺寸，扩大证明树与最终实例中的正文字号。保持正向和反向推导箭头、选项数值以及事实编号和证明步骤的引用关系。"
+        }
+      }
+    },
+    {
+      "id": "54f051166bdf",
+      "title": "All in a Row: Compressed Convolution Networks for Graphs",
+      "authors": "Junshu Sun, Shuhui Wang, Xinzhe Han, Zhe Xue, Qingming Huang",
+      "rank": "Paper",
+      "sha256": "2deac1bb5659f783187e6fd93b21a1d584f6c6c7ac1dd7d695e674b103d063dc",
+      "sourcePdfSha256": "c9c39b055225f9073568a94c257602a10aac96d134e8dc4eacb90d7575358c75",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/54f051166bdf.png",
+      "paper": "https://proceedings.mlr.press/v202/sun23k.html",
+      "conference": "https://proceedings.mlr.press/v202/sun23k.html",
+      "pdf": "https://proceedings.mlr.press/v202/sun23k/sun23k.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 从彩色节点到对角卷积窗口",
+      "content": {
+        "zh-CN": {
+          "heading": "从彩色节点到对角卷积窗口",
+          "analysis": "节点的淡彩编号延续到矩阵两轴和下方特征条，灰色斜纹隔开非对角区域，读者可沿投影线追踪窗口如何聚合。",
+          "draw": "从稀疏连边图起笔，按置换顺序把节点编号排到透视网格两边，在网格下对齐特征条，用引线把局部窗口连到上方输出。",
+          "revise": "加深浅黄色单元的轮廓并减淡背景网格，保留两轮卷积的窗口位置、置换次序及斜纹区域与输出之间的真实关系。"
+        }
+      }
+    }
+  ]
+}

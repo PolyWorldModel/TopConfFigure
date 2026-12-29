@@ -1,7 +1,7 @@
 {
   "purpose": "task",
   "page": 13,
-  "pages": 15,
+  "pages": 19,
   "next": "data/agent/task/14.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -12,37 +12,6 @@
     "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
   },
   "items": [
-    {
-      "id": "dfaf9d7e3bc1",
-      "title": "Learning Structured Reasoning via Tractable Trajectory Control",
-      "authors": "Po-Nien Kung, Zhen Yang, Jeffrey Luo, Cheng-Fu Yang, Haikang Deng, Zi-Yi Dou, Yinfei Yang, Nanyun Peng, Zhe Gan, Kai-Wei Chang",
-      "rank": "Spotlight",
-      "sha256": "51938acc1e04c31b159aa73a57eb8034fa563d5d468066482f1ac57a11146ae1",
-      "sourcePdfSha256": "78be43acaffe662d4b3ea3202dd3f754be1d5582d9d5524b3589bd136855e561",
-      "license": "CC-BY-4.0",
-      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
-      "venue": "ICML",
-      "year": 2026,
-      "image": "gallery/2026/ICML/dfaf9d7e3bc1.png",
-      "paper": "https://proceedings.mlr.press/v306/kung26a.html",
-      "conference": "https://icml.cc/virtual/2026/poster/60733",
-      "pdf": "",
-      "pdfPage": 1,
-      "reference": "Figure 1",
-      "version": "PMLR",
-      "category": "task",
-      "layout": "landscape",
-      "featured": false,
-      "keywords": "Pattern Induction Counterfactual",
-      "content": {
-        "zh-CN": {
-          "heading": "五种推理行为的路径对照",
-          "analysis": "上四格用回折、逆序、归纳括号和结果分叉表现不同推理行为，底部通栏将重复步骤引向目标。蓝色斜体短语贴近转折点，帮助将语言线索与步骤变化对应。",
-          "draw": "上方按两行两列画回溯、逆向推理、归纳和反事实，每格给出简短节点序列与一句蓝色语言线索。底部横跨两列展示重复步骤被觉察后转向目标的过程。",
-          "revise": "弱化灰色节点投影，加宽回溯图底部的折返空间，确保箭头从第三步回到第二步。反事实格保留原结果与替代结果间的虚线，底部提示短语两侧各留一段箭距。"
-        }
-      }
-    },
     {
       "id": "cf35bcdf916f",
       "title": "MLE-STAR: Machine Learning Engineering Agent via Search and Targeted Refinement",
@@ -257,6 +226,37 @@
           "analysis": "左侧铅笔分配题分出两条解答，上排三步、下排两步，每步下方附分数。红绿虚框圈出高低不同的首步评分，末端对勾与叉号展示相反的最终结果。",
           "draw": "把一道算术题分成上下两条候选解答，按步骤对齐列并在下方列出过程评分。首步低分用红框、高分用绿框，末尾独立标注答案正误，呈现早期排序的局限。",
           "revise": "减轻题卡投影并缩小末端对勾和叉号，给分数留下视觉重心。将两行首步虚框严格对齐，保持低分路径三步答对、高分路径两步答错的原有对应。"
+        }
+      }
+    },
+    {
+      "id": "2caf2fbc231e",
+      "title": "POGEMA: A Benchmark Platform for Cooperative Multi-Agent Pathfinding",
+      "authors": "Alexey Skrynnik, Anton Andreychuk, Anatolii Borzilov, Alexander Chernyavskiy, Konstantin Yakovlev, Aleksandr Panov",
+      "rank": "Poster",
+      "sha256": "a471d519dea52135fc8bc9ecf255ec322a4b8caf005c689ebf6e0cda4851ea80",
+      "sourcePdfSha256": "eb871bc2a41fce87594ff8027dadc26c1d4b4f8251a4bd9d027569a8551d56ce",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.14931",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/2caf2fbc231e.png",
+      "paper": "https://arxiv.org/abs/2407.14931",
+      "conference": "https://iclr.cc/virtual/2025/poster/30881",
+      "pdf": "https://arxiv.org/pdf/2407.14931#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "Pathfinding Cooperation Coordination",
+      "content": {
+        "zh-CN": {
+          "heading": "多智能体寻路棋盘与分层观测",
+          "analysis": "左边等距网格中每个棋子对应一面同色目标旗，中间把局部观测拆为障碍、智能体和目标三层二值矩阵。右侧六轴雷达图汇总多种求解器的表现。",
+          "draw": "用等距视角画有矮墙的方格地图，给智能体和目的地配对着色。从红色个体视角展开三张错层二值表，右边用一张共享刻度的雷达图比较求解器。",
+          "revise": "略微拉开三张倾斜矩阵，保证彩色占位格与层名同时露出。将雷达图外圈六个标签向外移，尤其让顶部两项避开蓝色虚线和上方的求解器图例。"
         }
       }
     }

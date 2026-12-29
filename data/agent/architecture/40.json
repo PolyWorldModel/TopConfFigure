@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 40,
+  "pages": 66,
+  "next": "data/agent/architecture/41.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "2f29dd697ffa",
+      "title": "Long-Context Modeling with Dynamic Hierarchical Sparse Attention for Memory-Constrained LLM Inference",
+      "authors": "Siheng Xiong, Joe Zou, Faramarz Fekri, Yae Jee Cho",
+      "rank": "Paper",
+      "sha256": "dbd59d80b493700004d19c9304ea275e0a0fcfe9a4b9487ec18d68ed597b8587",
+      "sourcePdfSha256": "9ac4241eef79b4818f680589822097b21718afdec8bddaed92fc818b1431725d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/2f29dd697ffa.png",
+      "paper": "https://proceedings.mlr.press/v306/xiong26q.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61654",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 3",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 稀疏注意力的分块索引放大图",
+      "content": {
+        "zh-CN": {
+          "heading": "稀疏注意力的分块索引放大图",
+          "analysis": "右侧灰底编码层用黄色模块标明插入点，左侧黄虚线框自下而上展开分界、聚合、相似度与索引，彩色词元带连接整体与细节。",
+          "draw": "先在编码器主图标出稀疏预测模块，再引出大幅局部图，用红虚线切分底部词元，以同色短条压缩成块，向上接灰阶矩阵及索引表。",
+          "revise": "为靠近红虚线的边界下标加白底，给索引列表逐行增加间距，保持各词元所属块、相似度矩阵分区及主图残差通路不变。"
+        }
+      }
+    },
+    {
+      "id": "71bdd0534fe6",
+      "title": "TabSwift: An Efficient Tabular Foundation Model with Row-Wise Attention",
+      "authors": "Si-Yang Liu, Han-Jia Ye",
+      "rank": "Paper",
+      "sha256": "2cf9a79c2e79ca8f8cbff839e939e074f5f6a912cbb749597a48830d3c40215e",
+      "sourcePdfSha256": "8ed96d04535fb220d17db8abe8bc0b2e2ef917e2381db3ee863ed31ae259f0f1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/71bdd0534fe6.png",
+      "paper": "https://proceedings.mlr.press/v306/liu26fm.html",
+      "conference": "https://proceedings.mlr.press/v306/liu26fm.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 逐层侧接的行注意力早退结构",
+      "content": {
+        "zh-CN": {
+          "heading": "逐层侧接的行注意力早退结构",
+          "analysis": "灰底编码区把表格行和寄存器送入蓝底主干，主干用放大框展开一层内部结构。粉色右区汇集各层引线，菱形判断上下分开继续计算和输出预测两种去向。",
+          "draw": "用三块浅色竖栏组织输入、主干与早退。底部合并行编码和可学习寄存器，自下而上堆叠网络层，向左放大门控注意力层，向右引出逐层出口并区分寄存器池化和查询输入。",
+          "revise": "增加蓝粉交界处逐层抽头和返回路径的间距，将继续下一层的标注移离横线。保留门控位于多头自注意力之后、仅寄存器走平均池化以及分类和回归两类出口。"
+        }
+      }
+    },
+    {
+      "id": "95a24d79af5a",
+      "title": "Walrus: A Cross-domain Foundation Model for Continuum Dynamics",
+      "authors": "Michael Mccabe, Payel Mukhopadhyay, Tanya Marwah, Bruno Régaldo-Saint Blancard, François Rozet, Cristiana Diaconu, Lucas Thibaut Meyer, Kaze W. K. Wong, Mohammad-Hadi Sotoudeh, Alberto Bietti, Irina Espejo Morales, Rio Alexa Fear, Siavash Golkar, Tom Hehir, Keiya Hirashima, Geraud Krawezik, Francois Lanusse, Rudy Morel, Ruben Ohana, Liam Holden Parker, Mariel Pettee, Jeff Shen, Kyunghyun Cho, Miles Cranmer, Shirley Ho",
+      "rank": "Paper",
+      "sha256": "dee37036679e702dce5546f0b326db4cbc064d741bfaa6c5f83126528b5208a4",
+      "sourcePdfSha256": "b69a31bb67021027a6697bda5372469719a388d6a082da0dcb46f5ca29c2ae80",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/95a24d79af5a.png",
+      "paper": "https://proceedings.mlr.press/v306/mccabe26a.html",
+      "conference": "https://proceedings.mlr.press/v306/mccabe26a.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 物理场预测主干与四个模块放大图",
+      "content": {
+        "zh-CN": {
+          "heading": "物理场预测主干与四个模块放大图",
+          "analysis": "上排淡紫、浅绿、杏色和淡蓝四块分别拆解扰动、分块与两种注意力，下排同色竖框把细节定位回主干。上下两层虚线跨接把参数传递和整体残差分开。",
+          "draw": "在页面下半部从历史场快照向右绘制预测流程，让分块和逆分块围住重复的时空注意力单元。上方以同色四格展开边界处理、计算量分配、时间掩码和空间并行分支。",
+          "revise": "将步幅与填充、相位和尺度三个跨接标注略抬离虚线，增大分块索引字距。保留周期边界分支、时间因果掩码、空间并行加和、重复次数以及最外层残差。"
+        }
+      }
+    },
+    {
+      "id": "f71a5ba0f62a",
+      "title": "Alternating Gradient Descent and Mixture-of-Experts for Integrated Multimodal Perception",
+      "authors": "Hassan Akbari, Dan Kondratyuk, Yin Cui, Rachel Hornung, Huisheng Wang, Hartwig Adam",
+      "rank": "Paper",
+      "sha256": "5d9c5ed0a574fbd6564b5ba6d04116fa8f79e31ab0d830af670594e446820cd1",
+      "sourcePdfSha256": "ce1d702a80c1ca50334b9957e1c4d6fb88be35de488d5194750b73864cc9e6ef",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.06324v2",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/f71a5ba0f62a.png",
+      "paper": "https://arxiv.org/abs/2305.06324v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/fa384d5f9e85380833d523766af5941c-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2305.06324v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 五栏多模态架构与交替梯度回路",
+      "content": {
+        "zh-CN": {
+          "heading": "五栏多模态架构与交替梯度回路",
+          "analysis": "上部五栏从蓝框模态图标过渡到紫色编码模块和深青色目标，编码器内部竖排区分稠密与稀疏层。下部沿用各栏颜色，以虚线回环区分参数更新和前向计算。",
+          "draw": "用五栏展示数据、嵌入展开、专家编码器、任务头和训练目标。居中画从下往上的稠密层与路由分叉，下半幅将多组数据目标对汇入共享模型，分别计算损失后经优化器用虚线回接。",
+          "revise": "将共同空间和对比目标中的六组方向标签逐行对齐，加大路由到专家的箭头间隔。保留两类层各占的层数标识、梯度回路所指模型，以及首末数据目标对的编号对应。"
+        }
+      }
+    },
+    {
+      "id": "d6b6c5072bdc",
+      "title": "Boosting Learning for LDPC Codes to Improve the Error-Floor Performance",
+      "authors": "Hee-Youl Kwak, Dae-Young Yun, Yongjune Kim, Sang-Hyo Kim, Jong-Seon No",
+      "rank": "Paper",
+      "sha256": "ec3add88d99edd9d41413d7ff58c591fe9d260d32cd898106be136f0a5254484",
+      "sourcePdfSha256": "5c6ea9e4d97b68aec47e432e848c57b82f5431eaca09e902a11cb6f38435c7c3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2310.07194v2",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/d6b6c5072bdc.png",
+      "paper": "https://arxiv.org/abs/2310.07194v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/463a91da3c832bd28912cd0d1b8d9974-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2310.07194v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 二部图边编号与四层网络展开",
+      "content": {
+        "zh-CN": {
+          "heading": "二部图边编号与四层网络展开",
+          "analysis": "左图以圆形和方形区分两类节点，右图把相同边号写入交替排列的蓝菱形与红五边形。顶部图例又用绿色圆角框标记输出，使重复出现的输入和最终输出容易区分。",
+          "draw": "先用小幅二部图标明节点和边号，再横向铺开两组各两层的网络。第一、三层使用蓝边菱形，第二、四层使用红边五边形，重复输入用空心圆，最右输出改为绿色圆角方框。",
+          "revise": "把连线旁的权重下标移离线段交叉处，统一四个层名的基线。保留每一条边的编号与连接端点、各轮上标以及重复输入节点和末端输出之间的对应。"
+        }
+      }
+    },
+    {
+      "id": "b21b407c4b5c",
+      "title": "Complexity Matters: Rethinking the Latent Space for Generative Modeling",
+      "authors": "Tianyang Hu, Fei Chen, Haonan Wang, Jiawei Li, Wenjia Wang, Jiacheng Sun, Zhenguo Li",
+      "rank": "Paper",
+      "sha256": "1124b522ba26cc0cfcdf4c87669282e55f1204d504638d09baf6095a0cd4a748",
+      "sourcePdfSha256": "5be43afca867c769f7f9e6d2754d2a312cbd6a2233133f71781bd253ceea0d09",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2307.08283v2",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/b21b407c4b5c.png",
+      "paper": "https://arxiv.org/abs/2307.08283v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/5e8023f07625374c6fdf3aa08bb38e0e-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2307.08283v2#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 折线分隔的两阶段编解码训练",
+      "content": {
+        "zh-CN": {
+          "heading": "折线分隔的两阶段编解码训练",
+          "analysis": "蓝色编码器将左侧样本压到一条窄蓝表示，括号把它引向上绿下红两条解码支路。黑色折虚线错开公共模块与下支，标题颜色与模块边框呼应，突出阶段差别。",
+          "draw": "从左侧叠放样本引箭头至蓝色收窄梯形，在潜表示处用大括号分出两路。上方放绿色辅助解码器，下方放红色实际解码器及生成样本，使用折虚线隔开两个阶段并以同色词标明训练对象。",
+          "revise": "让折虚线避开潜表示分支括号，给右上绿色梯形与第一阶段文字多留空白。保持首阶段更新编码器、次阶段冻结编码器并更新实际解码器，生成样本只接下支。"
+        }
+      }
+    },
+    {
+      "id": "e78ac08f1996",
+      "title": "Decision Stacks: Flexible Reinforcement Learning via Modular Generative Models",
+      "authors": "Siyan Zhao, Aditya Grover",
+      "rank": "Paper",
+      "sha256": "55cff412dd3ea705085f3448198a85e951195005ca8930b093a04d10fd3c03f4",
+      "sourcePdfSha256": "324ad713ea17af868e626beb650e6d55e971a439a59d10e4af47e5ae38288861",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.06253v2",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/e78ac08f1996.png",
+      "paper": "https://arxiv.org/abs/2306.06253v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/fe1c4991d57f37dfef62d01b3901ca54-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2306.06253v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 将迷宫决策拆成观测奖励与动作",
+      "content": {
+        "zh-CN": {
+          "heading": "将迷宫决策拆成观测奖励与动作",
+          "analysis": "顶部时间序列交替排列迷宫、数值和方向箭头，下方把同类元素分别归到绿蓝黄三块。橙色条件框向三处发散，跨栏弧线补足观测直接影响动作的路径。",
+          "draw": "先将一条轨迹按时间交错排出观测、奖励和动作，再用三栏按变量重组。把目标和初始观测置于上方共同输入框，各模块标明条件分布，框下对齐对应样本。",
+          "revise": "为底部跨栏弧箭与奖励数字之间增加留白，放大条件分布的时间下标。保留初始观测与后续观测的区别、奖励数值、动作方向和观测直达动作的连线。"
+        }
+      }
+    },
+    {
+      "id": "cacd115d3b95",
+      "title": "Joint Prompt Optimization of Stacked LLMs using Variational Inference",
+      "authors": "Alessandro Sordoni, Xingdi Yuan, Marc-Alexandre Côté, Matheus Pereira, Adam Trischler, Ziang Xiao, Arian Hosseini, Friederike Niedtner, Nicolas Le Roux",
+      "rank": "Paper",
+      "sha256": "0c345c9a355b5848c69712b2f272be9d797765a77a9466884fd637c1d8a80ebe",
+      "sourcePdfSha256": "3fe82566cc1f8a2ceec716d33e19783bbac9a7f66c564c5fef51e403c51373cd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.12509v2",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/cacd115d3b95.png",
+      "paper": "https://arxiv.org/abs/2306.12509v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/b5afe13494c825089b1e3944fdaba212-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2306.12509v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 单层与双层语言模型的提示注入",
+      "content": {
+        "zh-CN": {
+          "heading": "单层与双层语言模型的提示注入",
+          "analysis": "中央竖虚线分开两种自下而上的推理结构，浅蓝标题栏指认提示和输入，深蓝框标注语言模型。右侧绕行的灰线说明原输入还能直接进入上层模板。",
+          "draw": "在左栏画出输入和一段提示共同进入分类模板的过程，右栏增设隐层模板与中间输出。把第二段提示接到上层模板，再从底部输入绕外缘画一条直达连线。",
+          "revise": "把右侧绕行连线向外移，避免与模板名称挤在一起，放大表示冻结和可训练的角标。保持两段提示的层次顺序、中间文本及原输入的直达路径。"
+        }
+      }
+    }
+  ]
+}

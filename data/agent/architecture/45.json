@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 45,
+  "pages": 66,
+  "next": "data/agent/architecture/46.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "6cb8887420c9",
+      "title": "Unsupervised SE(3) Disentanglement for in situ Macromolecular Morphology Identification from Cryo-Electron Tomography",
+      "authors": "Mostofa Rafid Uddin, Mahek Vora, Qifeng Wu, Muyuan Chen, Min Xu",
+      "rank": "Paper",
+      "sha256": "4e4f24ebd390425e4c70f07d94a17eb3cca8f86c2cd1bad0059f5e44967d438d",
+      "sourcePdfSha256": "ee71264335a3f5ea16d5382a48d4f5e6c85fd1fed2c03a56efc06e09d2d051fd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.01364v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/6cb8887420c9.png",
+      "paper": "https://arxiv.org/abs/2601.01364v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/152492",
+      "pdf": "https://arxiv.org/pdf/2601.01364v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 镜像双分支与候选重建择优",
+      "content": {
+        "zh-CN": {
+          "heading": "镜像双分支与候选重建择优",
+          "analysis": "上下两条路径以粉色编码器、绿色解码器形成镜像，橙紫方块区分形态与变换。灰色体数据沿三个方向展开，右边括号和虚线把多候选重建与损失关系单独标清。",
+          "draw": "将原样本和增强样本上下排列，两条路径采用相同形状的编码与解码模块。用竖向双箭头标记权重共享，将形态表征在中轴与噪声汇合，再向右展开多种变换结果，最外侧单列线型图例。",
+          "revise": "将右侧括号与误差虚线分开，增大潜变量撇号和变换算子下标。保留增强前后两组输入的对应关系、共享权重与相似性损失的不同线型以及每组独立择优的连接。"
+        }
+      }
+    },
+    {
+      "id": "6ffad65ad831",
+      "title": "SAIR: Cost-Efficient Multi-Stage ML Pipeline Autoscaling via In-Context Reinforcement Learning",
+      "authors": "Jianchang Su, Yifan Zhang, Shengkai Lin, Shizhen Zhao, Yusheng Zheng, Yiwei Yang, Wei Zhang",
+      "rank": "Paper",
+      "sha256": "0461ed6f36c0707f7e8f4ccb8957e72b378ea17e8544a533ebc8a89480820a08",
+      "sourcePdfSha256": "238a3a1427144a7819569757c2dcc800bd48445f14d48aa8c64c0031fe5528f3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.22397v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/6ffad65ad831.png",
+      "paper": "https://arxiv.org/abs/2601.22397v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/155120",
+      "pdf": "https://arxiv.org/pdf/2601.22397v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 分层呈现在线扩缩容决策与执行",
+      "content": {
+        "zh-CN": {
+          "heading": "分层呈现在线扩缩容决策与执行",
+          "analysis": "上层从蓝绿序号、观测折线和代价散点过渡到策略输出，下层灰框串联请求处理阶段，跨层蓝线和虚线分开执行指令与遥测回传。",
+          "draw": "将一轮决策沿上栏依次展开为观测、奖励、检索、策略查询和验证，下栏以请求流串起三个服务阶段，用分支线标明控制量的落点。",
+          "revise": "分开推理模块上方的限速和副本调整引线，留出接口符号的标注空间，保持遥测回传方向、六步顺序及各阶段资源变量。"
+        }
+      }
+    },
+    {
+      "id": "f02d5af5f00f",
+      "title": "OceanCBM: A Concept Bottleneck Model for Mechanistic Interpretability in Ocean Forecasting",
+      "authors": "Sanah Suri, Kieran Ringel, Maike Sonnewald",
+      "rank": "Paper",
+      "sha256": "29c8481658f90b63354be644d3c15239758a307234bb855d658cd824626fe5c0",
+      "sourcePdfSha256": "de20145a274c4effd438b9e6963c1263f083e636b53bc9c86f37266e2aefdc75",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.12639v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/f02d5af5f00f.png",
+      "paper": "https://arxiv.org/abs/2605.12639v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/150573",
+      "pdf": "https://arxiv.org/pdf/2605.12639v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 海洋预测的概念瓶颈与热浪诊断",
+      "content": {
+        "zh-CN": {
+          "heading": "海洋预测的概念瓶颈与热浪诊断",
+          "analysis": "淡蓝底的对称网络用高低不同的灰柱表示通道层次，紫色区域叠放预设和自由概念场，右侧红色双向虚线点明热浪区域的检查对象。",
+          "draw": "把多期海洋场叠置在入口，按编码与解码顺序画下降再上升的灰柱并横连跳接，接入概念场和线性卷积，在输出下另列热浪掩膜。",
+          "revise": "延长紫色概念栏的底部留白，让自由概念标签与诊断虚线分离，保留输入月份、各层通道数、跳接方向和单个集成成员的框线。"
+        }
+      }
+    },
+    {
+      "id": "8dc1a30c15da",
+      "title": "Graph Mamba Operator: A Latent Simulator for Interacting Particle Systems",
+      "authors": "Karn Tiwari, Niladri Dutta, Prathosh A P, N M Anoop Krishnan",
+      "rank": "Paper",
+      "sha256": "e3ea7378fedd54e4f7dfded324b2735b714063ca0c7031812ff432dd14543e2b",
+      "sourcePdfSha256": "177153b6a17a189a32e686b2dd71ef41bdcb08e549895246bacaff4941f229ad",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.09432v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/8dc1a30c15da.png",
+      "paper": "https://arxiv.org/abs/2606.09432v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/153220",
+      "pdf": "https://arxiv.org/pdf/2606.09432v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 粒子图序列与单层状态更新放大图",
+      "content": {
+        "zh-CN": {
+          "heading": "粒子图序列与单层状态更新放大图",
+          "analysis": "灰色窄栏从下往上画粒子图编码、重复层和解码，右侧浅粉宽栏把单层展开为多个投影分支。浅绿框、青框和灰框由独立图例解释，能辨认变量角色。",
+          "draw": "在总图用括号标示重复层数，再以宽面板放大一个图算子层。从节点嵌入和边索引开始分出多个投影，按计算次序排布组合框与运算符，沿下边缘画跳连至输出加法节点。",
+          "revise": "拉开顶端嵌套虚框的间隔，将最右侧运算符图例和颜色图例分组。保留状态下标、三种运算记号、跨时间固定量的颜色和原始残差支路的接入点。"
+        }
+      }
+    },
+    {
+      "id": "078ec6cb1372",
+      "title": "ArtCrafter: Feed-Forward Generation of Articulated 3D Object with Analytic Joint Derivation",
+      "authors": "Minh Canh Tu, Quang-Binh Nguyen, Khoi Nguyen",
+      "rank": "Paper",
+      "sha256": "595ea19b9ed022ed54ab015ccbc57faceef20f905f3fbe819a7d92f1f429696c",
+      "sourcePdfSha256": "893511be5b222968d1440d58244f7be4bae0c60c0d80c7d4f8b9546f7c29afb9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.07658v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/078ec6cb1372.png",
+      "paper": "https://arxiv.org/abs/2611.07658v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/151536",
+      "pdf": "https://arxiv.org/pdf/2611.07658v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "square",
+      "featured": false,
+      "keywords": "网络结构 可动部件的双色状态槽与关节推导",
+      "content": {
+        "zh-CN": {
+          "heading": "可动部件的双色状态槽与关节推导",
+          "analysis": "青色基座和橙粉部件槽从左侧贯穿注意力块，右上浅蓝区域以矩阵和分叉规则单列关节判定。底部独立训练带以两组点云对照几何约束的作用。",
+          "draw": "左侧用上下两种开合状态的柜体渲染配合纵向潜变量槽，中央逐层展开局部、三元组、交叉和全局注意力。右栏把变换矩阵拆为旋转与平移区，并列两类关节分支，底部另画点云约束。",
+          "revise": "为变换矩阵旁的符号留出空间，将两类关节条件对齐到中间分界线上。保留基座与两部件的颜色、静止和开启槽的配对、旋转阈值两侧条件及训练区的冻结标记。"
+        }
+      }
+    },
+    {
+      "id": "bcc0acdeb8aa",
+      "title": "Adaptive Coordinate Transforms for Neural Operators",
+      "authors": "Chaoyu Liu, Zhonghao Li, Gaohang Chen, Zakhar Shumaylov, Zhongying Deng, Qian Zhang, Zhonghua Qiao, Carola-Bibiane Schönlieb",
+      "rank": "Paper",
+      "sha256": "3ab8d728e38ec994c1ef595ef3840e97bbbb02e1fa758cf90cf0a901b20d5b52",
+      "sourcePdfSha256": "0fa0c8845dcae9ca4b04e48659521080dc4005904d601904d28c614eca98229d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.06203v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/bcc0acdeb8aa.png",
+      "paper": "https://arxiv.org/abs/2605.06203v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/156121",
+      "pdf": "https://arxiv.org/pdf/2605.06203v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 算子主干下的自适应坐标变换展开",
+      "content": {
+        "zh-CN": {
+          "heading": "算子主干下的自适应坐标变换展开",
+          "analysis": "上排灰色潜在算子间反复插入浅蓝变换块，下排用蓝、米、绿三段展示内部运算。规则网格、位移箭头和弯曲网格连续排列，将抽象坐标操作转成可读的图形。",
+          "draw": "从主干中段的坐标变换块向下引出放大图。先将特征头与原始坐标拼接以预测偏移，再将偏移加回坐标并依据新网格采样，末段画出特征融合、残差相加和归一化。",
+          "revise": "把边界扩展示意上方的多行文字居中，分开底部两条平行虚线并在拐点留白。保留原坐标和特征头各自的旁路、网格采样入口及残差投影在归一化前汇入的位置。"
+        }
+      }
+    },
+    {
+      "id": "6258694efb7b",
+      "title": "$\\delta$-mem: Efficient Online Memory for Large Language Models",
+      "authors": "Jingdi Lei, Di Zhang, Junxian Li, Weida Wang, Kaixuan Fan, Xiang Liu, Qihan Liu, Xiaoteng Ma, Baian Chen, Soujanya Poria",
+      "rank": "Paper",
+      "sha256": "1e0d37c087f5f87251598385e9c3a246dd66bb94b4db31f754ce20646476f676",
+      "sourcePdfSha256": "43562873222d9e85948604065e90b70d4cdebe0f29e046ca6e8ede43c7a8a1c9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.12357v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/6258694efb7b.png",
+      "paper": "https://arxiv.org/abs/2605.12357v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/155770",
+      "pdf": "https://arxiv.org/pdf/2605.12357v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 在线记忆读写与三种写入粒度",
+      "content": {
+        "zh-CN": {
+          "heading": "在线记忆读写与三种写入粒度",
+          "analysis": "灰底冻结主干和桃色记忆模块共享顶部输入，两条校正线分别返回注意力计算前后，右栏以浅黄底并列展示三种状态写入方式的差别。",
+          "draw": "由上方输入分出主干与记忆投影，把旧状态读取和在线更新置于虚线框中，将读取结果接回两个加法节点，右列分三层画不同状态链。",
+          "revise": "把读取分支的蓝橙回线分隔开，扩大多状态示意的上下标空间，保留旧状态到新状态的时序、两处校正位置和各写入粒度的分组。"
+        }
+      }
+    },
+    {
+      "id": "e1fb39a199ae",
+      "title": "BACE: Behavior-Adaptive Connectivity Estimation from Multi-Region Neural Recordings",
+      "authors": "Mehrnaz Asadi, Sina Javadzadeh, Rahil Soroushmojdehi, S. Alireza Seyyed Mousavi, Terence D. Sanger",
+      "rank": "Paper",
+      "sha256": "2f3496453021eb12780b8be7a1e59f11a3f9a427b1b48d4258d82461a204f028",
+      "sourcePdfSha256": "4b4d50aebc4cc92ffcf6489227ac72b1ccde02d87ad1818d05bfa815da753730",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.20831v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/e1fb39a199ae.png",
+      "paper": "https://arxiv.org/abs/2510.20831v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/151970",
+      "pdf": "https://arxiv.org/pdf/2510.20831v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 行为情境选择脑区连接图",
+      "content": {
+        "zh-CN": {
+          "heading": "行为情境选择脑区连接图",
+          "analysis": "多路记录波形以紫、橙、蓝、绿保持输入与预测的一一对应，中央矩阵沿行拼接。上方四张情境图只用橙色实线突出当前选择，灰色虚线使其余候选退居背景。",
+          "draw": "把各脑区的历史波形、独立循环单元和特征矩阵按行对齐，在矩阵末端追加共享时间位置编码。顶部放四个情境关系图并标明当前选择，下方以图投影和自回归预测串接同色未来波形。",
+          "revise": "放大四张小图的有向边和选中图例，让共享位置编码箭头仅指向追加列。保留示例中被选的行为情境、其他三条灰色虚线、区域排序和输入输出各自的采样窗口标记。"
+        }
+      }
+    }
+  ]
+}

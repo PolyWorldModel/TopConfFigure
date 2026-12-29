@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 19,
+  "pages": 27,
+  "next": "data/agent/agents/20.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "1cd4091b00a5",
+      "title": "ChoreoStudio: Planning What, When, and Who in Music-Driven Group Choreography",
+      "authors": "Jing Xu, Cunjian Chen, Qiuhong Ke",
+      "rank": "Paper",
+      "sha256": "1ab2e72f65fbf13c7c4a77ebeec7d3507a806fc4ff6093904e80a5bf0efb5d41",
+      "sourcePdfSha256": "a78ec8312415e99bd12aa9009287d4dcb3f2be786b180337eecdb546558db9aa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=VgioupB3bH",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/1cd4091b00a5.png",
+      "paper": "https://openreview.net/forum?id=VgioupB3bH",
+      "conference": "https://openreview.net/forum?id=VgioupB3bH",
+      "pdf": "https://openreview.net/pdf?id=VgioupB3bH#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 群舞队形规划与验证反馈闭环",
+      "content": {
+        "zh-CN": {
+          "heading": "群舞队形规划与验证反馈闭环",
+          "analysis": "左侧紫框归集输入，蓝色虚框单列跨轮次共用的音频与语义特征。橙色导演面板用队形点图、时间带和人物队列分写计划，粉色生成器与绿色验证器在下方闭合反馈。",
+          "draw": "将稀疏标签和波形放在左端，把宏观描述、分段特征与逐帧特征排成三路。右上用并列子模块汇入队形、转场时刻和角色分配，右下连接舞蹈生成与分段反馈，沿外缘将验证结果送回下一轮规划。",
+          "revise": "加宽橙色计划区的时间条和角色示意图，在右侧给重新规划的虚线标注留出单独通道。保持一次性特征与循环内计算的分界、可训练和冻结图标、各级音乐特征的分流去向。"
+        }
+      }
+    },
+    {
+      "id": "ac688750a71d",
+      "title": "Harness-Zero: Harness Distillation via Agent-as-Harness",
+      "authors": "Haoran Ye, Yuxing Lu, Haonan Dong, Zhaochen Su, Guojie Song",
+      "rank": "Paper",
+      "sha256": "c38db89a559be73567ee5ee0ef8ac40c5c9e3660bf17fd7ce04735100f951355",
+      "sourcePdfSha256": "97be49b622f74fcde9283011acef8a011b7b6fd6e6678c210114f9b7363bebd6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=rZ7eO7DZmc",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/ac688750a71d.png",
+      "paper": "https://openreview.net/forum?id=rZ7eO7DZmc",
+      "conference": "https://openreview.net/forum?id=rZ7eO7DZmc",
+      "pdf": "https://openreview.net/pdf?id=rZ7eO7DZmc#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 提议审核与蒸馏部署的三阶段图",
+      "content": {
+        "zh-CN": {
+          "heading": "提议审核与蒸馏部署的三阶段图",
+          "analysis": "橙红上栏把执行工具转化为审核规则，浅蓝中栏以绿紫两路区分接受和替换，右侧浅绿竖栏单列训练部署。底边两条回合示例将抽象判定对应到实际执行内容。",
+          "draw": "将任务适配过程置于顶部，中央左右分列学生和审核代理，分别标清可见状态与私有信息。在两者之间画接受和替换分支，再把保留轨迹交给右侧训练区，下方逐例展开两种决定。",
+          "revise": "放大中部未执行提议的箭头并移开虚线边界，给右侧隐藏推理框多留一行。保留审核前后的变量区别、环境只执行获准内容的方向及部署阶段省去的组件。"
+        }
+      }
+    },
+    {
+      "id": "78d112b3c59c",
+      "title": "Sherpa: Teaching LLMs to Teach Adaptively",
+      "authors": "Weixian Xu, Yanzhe Zhang, Zora Zhiruo Wang, Changyu Chen, Diyi Yang",
+      "rank": "Paper",
+      "sha256": "2a6051d1f8b10d8fe36e5736e6808c75bc9e317cc49c41fd1445f24d2d5a1b3e",
+      "sourcePdfSha256": "2e02ed132127b14b9b25a81de7ccc111d1d369df68bd71a7ea6b8c402be01688",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=KSMfeUR4AY",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/78d112b3c59c.png",
+      "paper": "https://openreview.net/forum?id=KSMfeUR4AY",
+      "conference": "https://openreview.net/forum?id=KSMfeUR4AY",
+      "pdf": "https://openreview.net/pdf?id=KSMfeUR4AY#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 双重门控与教学前后测试",
+      "content": {
+        "zh-CN": {
+          "heading": "双重门控与教学前后测试",
+          "analysis": "左栏两道门控用灰叉和绿勾分开脚本与自主回复，中栏沿用灰绿气泡展示互动，右栏把教学记录分配给一条测试路径，便于对照表现差异。",
+          "draw": "将指导门与适应门上下串联，画出未通过时的脚本分支。中栏交替排列师生气泡，右栏从同一题目引出有无辅导记录的两组结果，再将进步量反馈给教学环节。",
+          "revise": "拉开中间角色图标与发言末字，增强灰色脚本的文字反差。保留两级门控顺序、私有内容的独立底色、两组答案数值和奖励回传方向。"
+        }
+      }
+    },
+    {
+      "id": "bcd91d14770a",
+      "title": "Plug-and-Play Verifier for Decoupling Process Reward in Stabilizing Long-Horizon Agentic Reasoning",
+      "authors": "Mingwei Xu, Jieyuan Pei, Binghao Tu, Hao Fang",
+      "rank": "Paper",
+      "sha256": "91199f3c19edd7149ae8c5bdcb084307bc0b7ef3c1112e84b839d0e326bad934",
+      "sourcePdfSha256": "b6504766b1b3d2a0a52cb950b3f4ceac793f553e2f03fe18819145992c37af53",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.10305v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/bcd91d14770a.png",
+      "paper": "https://arxiv.org/abs/2611.10305v1",
+      "conference": "https://openreview.net/forum?id=DaYvZlXF7i",
+      "pdf": "https://arxiv.org/pdf/2611.10305v1#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 多轮智能体的可插拔验证与奖励合成",
+      "content": {
+        "zh-CN": {
+          "heading": "多轮智能体的可插拔验证与奖励合成",
+          "analysis": "浅蓝长框逐轮列出交互，紫色中框集中放置解析、路由与领域验证器。逐轮奖杯横向对齐，绿色末栏再加入最终回答奖励，底部括号交代接口的复用范围。",
+          "draw": "把环境放在多轮智能体左侧，以相反箭头标出观察与动作。每轮向右引出一份中间产物，交给统一验证接口，右侧并列过程和结果奖励，底部展开可接入的智能体。",
+          "revise": "让首轮和末轮奖励标签与对应箭头保持同一基线，加深验证器组的虚线边界。保留各轮产物到奖励的对应关系、结果奖励的独立来源和下方复用连接。"
+        }
+      }
+    },
+    {
+      "id": "eb6ae88620c2",
+      "title": "CAFE: Self-Improving Search Agents Need Co-Evolving Feedback",
+      "authors": "Boyang Liu, Senjie Jin, Peixin Wang, Zhangyue Yin, Yibo Wang, Yuhao Zhou, Zhihao Zhang, Xinbing Liang, Shizheng Zhu, Yuhui Wang, Jingqi Tong, Dingwei Zhu, Zhiheng Xi, Jiazheng Zhang, Clive Bai, Clarenceai, Blaze Chen, Tao Gui, Qi Zhang, Xuanjing Huang",
+      "rank": "Paper",
+      "sha256": "bdf283984e1abe7766dd8810cde83528127fccc6dacd17955b58c405689da9cc",
+      "sourcePdfSha256": "f6a40c8bb2add58b48ace5731581309b7738edfc44ea4fb99bf218a74e80a74d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=BOyTp7MiOV",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/eb6ae88620c2.png",
+      "paper": "https://openreview.net/forum?id=BOyTp7MiOV",
+      "conference": "https://openreview.net/forum?id=BOyTp7MiOV",
+      "pdf": "https://openreview.net/pdf?id=BOyTp7MiOV#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 搜索智能体与反馈评估器的五步循环",
+      "content": {
+        "zh-CN": {
+          "heading": "搜索智能体与反馈评估器的五步循环",
+          "analysis": "蓝色在线区并列展示跳过反馈和调用反馈的搜索轨迹，中栏青绿边框圈出共享模型，紫色离线区纵排偏好对构造过程。五个编号沿跨栏箭头串起两种更新。",
+          "draw": "以共享模型为中心绘出智能体和评估器两个角色。左侧把请求前、请求轮与请求后的优势项对准相应轨迹，右侧从最新轨迹筛选同前缀偏好对，借编号箭头连接更新和下一轮迭代。",
+          "revise": "放大左下三段优势公式，缩短跨栏箭头以免遮住步骤编号。保持跳过与请求两条路径、成功和失败反馈的配对条件，以及中间半步参数到下一轮参数的更新顺序。"
+        }
+      }
+    },
+    {
+      "id": "aae198d45968",
+      "title": "ADAPT for Science: A Multi-Agent System for Self-Evolving Scientific Optimization",
+      "authors": "Zhaoran Feng, Yuchen Ni, Jianan Liu, Lemao Liu, Dejing Dou, Kairui Feng",
+      "rank": "Paper",
+      "sha256": "2a1ce53095290e57e18affa74e2c29b2a5f5c18f94e33c650fb98ba371911389",
+      "sourcePdfSha256": "f5f8e9dd6b7b4cca2e95c8894e46271d09c2ff313faaba8f813d5365f98757fc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=jZES6PB14x",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/aae198d45968.png",
+      "paper": "https://openreview.net/forum?id=jZES6PB14x",
+      "conference": "https://openreview.net/forum?id=jZES6PB14x",
+      "pdf": "https://openreview.net/pdf?id=jZES6PB14x#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 起点选择与优化器演化双循环",
+      "content": {
+        "zh-CN": {
+          "heading": "起点选择与优化器演化双循环",
+          "analysis": "黄色匹配栏和粉色验证栏夹住蓝绿两个闭环。粗色箭头表现各自的反馈更新，黑色折线表现跨阶段交接，底行保留最佳工作流与优化器，便于追踪退出路径。",
+          "draw": "在左右两端分别放目标匹配与留出验证。中间画两个带停止菱形的循环，一个选择初始点并运行基线，一个由多智能体分析反馈演化优化器，各自下接保留比较栏。",
+          "revise": "把蓝色循环顶角的工作流索引与停止分支隔开，加宽绿色评分框容纳加权说明。保留基线单独输入、两个停止判定的方向以及选中起点到优化器的跨栏连线。"
+        }
+      }
+    },
+    {
+      "id": "46f38dea72ba",
+      "title": "You're Hired: Strategic Model Selection for LLM Collaboration",
+      "authors": "Zongwan Cao, Ziyuan Yang, Shangbin Feng, Michael Duan, Skyler Hallinan, Bingbing Wen, Lucy Lu Wang, Yulia Tsvetkov",
+      "rank": "Paper",
+      "sha256": "9b101b160f2bd91bd67aedb4aaa279d10fba3ad6050dbcfe28829929f25fb009",
+      "sourcePdfSha256": "d3673ad8d9371753ef5d908889661c69c6f2a0f72bf5fc11491e950ef1cb1ce9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.38816v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/46f38dea72ba.png",
+      "paper": "https://arxiv.org/abs/2609.38816v1",
+      "conference": "https://openreview.net/forum?id=pScfmUrMH1",
+      "pdf": "https://arxiv.org/pdf/2609.38816v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 协作团队选择器的上下拆解",
+      "content": {
+        "zh-CN": {
+          "heading": "协作团队选择器的上下拆解",
+          "analysis": "浅绿上栏用彩色方块串联候选池、选择器与团队，再展开四种协作方式。浅蓝下栏由问号引出表示、相似度矩阵与替代选择方法，说明团队怎样形成。",
+          "draw": "用固定颜色给候选模型编码，在上半部展示开发集与模型池汇入选择器，右侧并列四种组合方式。下半部并排安排信号清单、团队搜索与其他选择器。",
+          "revise": "加深下栏浅黄色图标并增大相似度矩阵旁的高低刻度。保留两种多样性搜索方向、开发集与测试查询的分工，以及彩色方块的身份映射。"
+        }
+      }
+    },
+    {
+      "id": "f810ed5b2f71",
+      "title": "VibeTraining-Bench: Data–Trainer–Harness Co-Design for Iterative System Improvement",
+      "authors": "Ruotian Peng, Yuanyi Ren, Shuaiqi Liu, Xin Guo, Fang Zhu, Yangyi Huang, Yue Wu, Zheng Wang, Yandong Wen, Zhihang Fu",
+      "rank": "Paper",
+      "sha256": "3893322543df0e41084e9e7ece1655d9abf27177de92be79d7cd90ca575ece47",
+      "sourcePdfSha256": "3e82a75c3538c9be9aba44af5f59ce25ee86bc066bcc3b6bb6bb8a90f5f361a2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=9xH6ZcIUv4",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/f810ed5b2f71.png",
+      "paper": "https://openreview.net/forum?id=9xH6ZcIUv4",
+      "conference": "https://openreview.net/forum?id=9xH6ZcIUv4",
+      "pdf": "https://openreview.net/pdf?id=9xH6ZcIUv4#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 受预算约束的研究智能体与独立评分端",
+      "content": {
+        "zh-CN": {
+          "heading": "受预算约束的研究智能体与独立评分端",
+          "analysis": "浅紫左栏列出四种初始资源，浅蓝中栏围绕研究智能体安排三类可改组件，淡绿右栏单列评分服务。虚线反馈和实线终测清楚区分了两种数据用途。",
+          "draw": "用左侧汇流线把模型、运行框架、数据与目标送入研究区。将预算置顶，训练数据、训练器、推理框架纵向并列，验证得分和轨迹从下方返回，最终提交另接隐藏测试。",
+          "revise": "把右边界处交叉的实线和虚线用跨线弧区分，增强预算框及回传标签的文字对比度。保持评分端隔离、验证可见范围和隐藏测试仅用于终评的路径。"
+        }
+      }
+    }
+  ]
+}

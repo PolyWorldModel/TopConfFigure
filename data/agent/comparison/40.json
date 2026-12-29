@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 40,
+  "pages": 57,
+  "next": "data/agent/comparison/41.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "b693535f4cfd",
+      "title": "MoDeGPT: Modular Decomposition for Large Language Model Compression",
+      "authors": "Chi-Heng Lin, Shangqian Gao, James Seale Smith, Abhishek Patel, Shikhar Tuli, Yilin Shen, Hongxia Jin, Yen-Chang Hsu",
+      "rank": "Paper",
+      "sha256": "d8c3b010382c45d81098003338e8a030fbb17e560dbd51772fe76c5af2ceed47",
+      "sourcePdfSha256": "57b8dd8adec65093d54b13f51f66e4726b941b8f8a36e2dfe5b9e6a7751864bf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=8EfxjTCg2k",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/b693535f4cfd.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/fb7214d2fdfd84165b08539d59c92e07-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30778",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/fb7214d2fdfd84165b08539d59c92e07-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 四列对齐权重矩阵分解范围",
+      "content": {
+        "zh-CN": {
+          "heading": "四列对齐权重矩阵分解范围",
+          "analysis": "四栏均采用上层感知机与下层多头注意力的相同布局。浅蓝矩阵显示形状，粉色块只标残差适配器，浅绿区域跨越不同数量的矩阵，便于比较分解粒度。",
+          "draw": "先画完整层作为左栏参照，向右重复三份计算骨架。分别用细长矩形组合、带正交变换的矩阵和跨模块绿色底纹表现压缩方式，确保各栏激活与残差节点水平对齐。",
+          "revise": "给四列补上原图注所列方法名称，适当增高第三栏残差通路附近的空间。保持矩阵转置和下标、粉色适配器位置以及末栏绿色分解区域跨矩阵的范围。"
+        }
+      }
+    },
+    {
+      "id": "a78e6510cccb",
+      "title": "MQuAKE-Remastered: Multi-Hop Knowledge Editing Can Only Be Advanced with Reliable Evaluations",
+      "authors": "Shaochen Zhong, Yifan Lu, Lize Shao, Bhargav Bhushanam, Xiaocong Du, Yixin Wan, Yucheng Shi, Daochen Zha, Yiwei Wang, Ninghao Liu, Kaixiong Zhou, Shuai Xu, Kai-Wei Chang, Louis Feng, Vipin Chaudhary, Xia Hu",
+      "rank": "Paper",
+      "sha256": "ab73ab3c8ed7c0527a36ca506782b979f75388e59b8766832646e06f9d221316",
+      "sourcePdfSha256": "b8eec546dbfa7285320930ed4055529f6236922eda421a1b3ee315adfe813d0a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=m9wG6ai2Xk",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/a78e6510cccb.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/f782860c2a5d8f675b0066522b8c2cf2-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28478",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/f782860c2a5d8f675b0066522b8c2cf2-Paper-Conference.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 共享子问题的编辑前后双路径对照",
+      "content": {
+        "zh-CN": {
+          "heading": "共享子问题的编辑前后双路径对照",
+          "analysis": "上方青蓝与浅黄两条知识链共享前半段，下方同色区域复现编辑后的分支，红色回线将知识库与未选中案例相连，突出一次编辑对另一条路径的影响。",
+          "draw": "以两种底色区分案例，用上下虚框隔开编辑前后状态，中间画出选取案例、写入假设事实与知识库检索过程，分别沿黑线和红线回接两条推理链。",
+          "revise": "为红色检索说明留出独立行，移开压住关系线的叉号，使两例编号和编辑状态清晰可辨，保持反事实设定、共享关系和各自评判结果。"
+        }
+      }
+    },
+    {
+      "id": "744d4833aea7",
+      "title": "Online-to-Offline RL for Agent Alignment",
+      "authors": "Xu Liu, Haobo Fu, Stefano V Albrecht, QIANG FU, Shuai Li",
+      "rank": "Paper",
+      "sha256": "f92476a2816412d7f87f6e0d476cbd866213308b230c63566b2654e23d64aac1",
+      "sourcePdfSha256": "0c50e0e7e7fb57ed09c8184af69b8592da322773c289f300f187f2cfb6db3683",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=ruv3HdK6he",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/744d4833aea7.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/8ce291bd0bcbe06da618ac2f630dbaa3-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28165",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/8ce291bd0bcbe06da618ac2f630dbaa3-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 同一网格上的四种通关路线",
+      "content": {
+        "zh-CN": {
+          "heading": "同一网格上的四种通关路线",
+          "analysis": "四张灰色方格图中道具和陷阱保持原位，橙色折线随行为者变化，黑色竖线把训练智能体与三类玩家分开，底部浅蓝规则栏说明路线选择的共同条件。",
+          "draw": "并排绘制四个五行五列的同构地图，固定起点、终点、星星、箱子与坑位，用橙色带箭头的折线逐格描出不同轨迹，仅在智能体栏下方列出奖励数值。",
+          "revise": "调淡网格底色并为经过星星和箱子的路线增加细白描边，保留每个折点、抵达方向、奖励数值、开箱概率以及触发终局的条件。"
+        }
+      }
+    },
+    {
+      "id": "29e6d9110c90",
+      "title": "$R^2$-Guard: Robust Reasoning Enabled LLM Guardrail via Knowledge-Enhanced Logical Reasoning",
+      "authors": "Mintong Kang, Bo Li",
+      "rank": "Paper",
+      "sha256": "96d0df3be77b26a94e3340778a136d4998b1bcce75b69593a3904ec0b38d4a2d",
+      "sourcePdfSha256": "541a64a3f6f189a03673ddefc51f47422af894692e9f826eb63e68e9c4cfba9f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=CkgKSqZbuC",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/29e6d9110c90.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/a07e87ecfa8a651d62257571669b0150-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30497",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/a07e87ecfa8a651d62257571669b0150-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 单一安全评分与分项推理的上下对照",
+      "content": {
+        "zh-CN": {
+          "heading": "单一安全评分与分项推理的上下对照",
+          "analysis": "淡紫底的上排只有一个处理框，淡绿下排把中间环节拆为两个编号框。空心箭头连接相同类型的输入输出，底部同色解释框补足分项概率如何汇总的信息。",
+          "draw": "让上下两路共享文本输入和总体概率输出的视觉样式。上排画直接评估路径，下排将分类别学习和推理依次编号，在对应模块正下方分别说明产生的量与使用的规则。",
+          "revise": "压缩上方标题右侧举例的视觉重量，统一两排输入和结果框的宽度。保留分项概率先于推理的次序、两种推理组件的备选关系及总体概率的定义。"
+        }
+      }
+    },
+    {
+      "id": "6ab0b8a891c5",
+      "title": "RAG-SR: Retrieval-Augmented Generation for Neural Symbolic Regression",
+      "authors": "Hengzhe Zhang, Qi Chen, Bing XUE, Wolfgang Banzhaf, Mengjie Zhang",
+      "rank": "Paper",
+      "sha256": "ff5a88b027e30e9c998391e0e4ac50fa5136f4e4a8f6a6cd2657338cd7912c8d",
+      "sourcePdfSha256": "4bd0e87003d4b3734b0cadda71a08f9ea8c5810cee7dbcedc0d14ae84b7c9850",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=NdHka08uWn",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/6ab0b8a891c5.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/19a8e70828c01059631f913442ae31e6-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29868",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/19a8e70828c01059631f913442ae31e6-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 符号树变异与语义检索替换对照",
+      "content": {
+        "zh-CN": {
+          "heading": "符号树变异与语义检索替换对照",
+          "analysis": "竖线左边用彩色圆节点展示树结构变动，右边改用青绿向量条和汇聚点展示语义变化，紫色残差单独突出，使两种替换机制能在同一页上对照。",
+          "draw": "左侧按前后两行摆放对应的三棵小树，以向下箭头标示变异。右侧把旧解和新解放在顶部，底部分出残差计算和检索生成两个区域，用折线把新树引回上方。",
+          "revise": "加深右下两个子区域的浅色边线，把残差标签从查询箭头旁移开。保持待替换树的淡化状态、目标点与临时语义点的关系，以及新树返回的位置。"
+        }
+      }
+    },
+    {
+      "id": "c7a8d82c8cdf",
+      "title": "Show-o: One Single Transformer to Unify Multimodal Understanding and Generation",
+      "authors": "Jinheng Xie, Weijia Mao, Zechen Bai, David Junhao Zhang, Weihao Wang, Kevin Qinghong Lin, Yuchao Gu, Zhijie Chen, Zhenheng Yang, Mike Zheng Shou",
+      "rank": "Paper",
+      "sha256": "af3f737caf5d700ffbaf1b3ceb1bd1581267e7f02749614a26cd938e08f10741",
+      "sourcePdfSha256": "b34405a856467eb1e09a0ec639f4c1369254f958d621f7252b7caaa071d11cfc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=o6Ynz6OIQ6",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/c7a8d82c8cdf.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/45f0d179ef7e10eb7366550cd4e574ae-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28376",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/45f0d179ef7e10eb7366550cd4e574ae-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 理解、生成和统一模型的模态接口对照",
+      "content": {
+        "zh-CN": {
+          "heading": "理解、生成和统一模型的模态接口对照",
+          "analysis": "上排以虚线区分单独理解与生成，下排展开三种统一模型。绿色和橙色区分语言模型与扩散模块，浅蓝实底和分格纹理进一步标明连续与离散接口。",
+          "draw": "先画三种仅承担单类任务的架构，再以相同的上下入口和出口位置排列三种统一架构。利用实底与分格区分表征类型，独立模块用箭头连接，联合模块用双色过渡表示。",
+          "revise": "强化下排中央交叉路径与背景之间的反差，给右上角连续和离散图例留出独立空间。保留各模型语言与视觉端口的输入输出方向、表征类型及自回归和扩散的组合方式。"
+        }
+      }
+    },
+    {
+      "id": "ac51e80d106a",
+      "title": "SmartPretrain: Model-Agnostic and Dataset-Agnostic Representation Learning for Motion Prediction",
+      "authors": "Yang Zhou, Hao Shao, Letian Wang, Steven L. Waslander, Hongsheng Li, Yu Liu",
+      "rank": "Paper",
+      "sha256": "0516a142cac6b8e33d64b1b7f1248f9bbdf7fcace24e14618bba9c42f02bcb6d",
+      "sourcePdfSha256": "fe8a3011908d6ee4c852c4900c53721c11703ff1acc46982c8164a7b4f4c4c57",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Bmzv2Gch9v",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/ac51e80d106a.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/789a0b275424cb36f66d7bd3506b3be4-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30548",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/789a0b275424cb36f66d7bd3506b3be4-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 钥匙与锁对照专用和共享预训练流程",
+      "content": {
+        "zh-CN": {
+          "heading": "钥匙与锁对照专用和共享预训练流程",
+          "analysis": "粉色表头下两组同色钥匙与锁逐行相连，右侧浅绿表头下彩色钥匙经大括号对应四把锁，共用符号直观揭示一对一和一对多的差异。",
+          "draw": "用竖虚线隔开两种方案。左边上下各画一条同色钥匙到锁的独立路径，右边用渐变钥匙和单箭头指向大括号，括号内以两行两列排列各色模型锁。",
+          "revise": "加深渐变框中央文字的背景对比，缩短右侧大括号与模型框之间的空隙。保持左右模型字母和配色对应，保留两条专用路径及一条共享路径。"
+        }
+      }
+    },
+    {
+      "id": "1910c71253d4",
+      "title": "TAID: Temporally Adaptive Interpolated Distillation for Efficient Knowledge Transfer in Language Models",
+      "authors": "Makoto Shing, Kou Misaki, Han Bao, Sho Yokoi, Takuya Akiba",
+      "rank": "Paper",
+      "sha256": "1327b22627cd02884d785c00ad22bb6902a53a327279eb0a7b31eacbb2f219c5",
+      "sourcePdfSha256": "ffabb4f79b2e6caad13a2b2f77341a9c5a08784315535118df9f8719fcc199d2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=cqsw28DuMW",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/1910c71253d4.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/e664650506f1cf2b4696df892147c06e-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29025",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/e664650506f1cf2b4696df892147c06e-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 直接蒸馏与时变插值的分布对照",
+      "content": {
+        "zh-CN": {
+          "heading": "直接蒸馏与时变插值的分布对照",
+          "analysis": "窄栏用一支箭头连起蓝色单峰与红色双峰，宽栏在相同起终点间加两条绿色虚线分布，点线将中间形态钉在蓝红渐变时间轴上。",
+          "draw": "画一窄一宽两个圆角面板，两边复用同一对学生与教师分布。左栏直接连线，右栏依次加入绿色虚线中间曲线，以垂直点线标明各自在时间条上的位置。",
+          "revise": "将右栏连续短箭头与各峰间距调匀，加深绿色点线，避免时间条和定位点混在一起。保留初末曲线形状及两个中间分布的先后和时间位置。"
+        }
+      }
+    }
+  ]
+}

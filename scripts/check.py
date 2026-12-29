@@ -6,9 +6,33 @@ import os
 import re
 from pathlib import Path
 from urllib.parse import urlparse
-from build import ROOT, LANGS, VENUES, SOURCE, load, views, store
+from agent import record_digest, reference_images
+from build import ROOT, LANGS, VENUES, FEATURED, SOURCE, load, views, store
 
 REVIEW = 'scripts/review-lock.json'
+SOURCE_HOSTS = {
+    'arXiv': {'arxiv.org'},
+    'PMLR': {'proceedings.mlr.press'},
+    'ACL': {'aclanthology.org'},
+    'OpenReview': {'openreview.net'},
+    'OpenReview Submission': {'openreview.net'},
+    'ICLR Proceedings': {'proceedings.iclr.cc'},
+    'NeurIPS': {'proceedings.neurips.cc', 'papers.nips.cc', 'papers.neurips.cc', 'neurips.cc'},
+}
+EVIDENCE_HOSTS = {
+    **SOURCE_HOSTS,
+    'OpenReview': {'openreview.net', 'api.openreview.net', 'api2.openreview.net'},
+    'ICLR Proceedings': {'openreview.net'},
+}
+CONFERENCE_HOSTS = {
+    'ICLR': {'iclr.cc', 'proceedings.iclr.cc', 'openreview.net'},
+    'ICML': {'icml.cc', 'proceedings.mlr.press', 'openreview.net'},
+    'NeurIPS': SOURCE_HOSTS['NeurIPS'] | {'openreview.net'},
+    'CVPR': {'cvpr.thecvf.com', 'openaccess.thecvf.com'},
+    'ACL': {'aclanthology.org'},
+    'EMNLP': {'aclanthology.org'},
+    'AAAI': {'aaai.org', 'ojs.aaai.org'},
+}
 STATIC = {
     'AGENT_GUIDE.md','scripts/agent.py','scripts/test_agent.py',
     '.gitattributes','.gitignore','.github/workflows/check.yml','CITATION.cff',
@@ -25,7 +49,7 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 def lock(records):
-    return {d['id']:digest(json.dumps(d,sort_keys=True,ensure_ascii=False).encode()) for d in records}
+    return {d['id']:record_digest(d) for d in records}
 
 def inspect_text(text, where):
     patterns = [
@@ -40,6 +64,7 @@ def inspect_text(text, where):
 def inspect_source(items, ui, denied, reviewed=None):
     seen=set()
     images=set()
+    figures=set()
     prompts=set()
     featured=set()
     require(set(ui)==set(LANGS),'interface languages')
@@ -50,23 +75,30 @@ def inspect_source(items, ui, denied, reviewed=None):
         k=d['id']
         require(re.fullmatch('[a-z0-9-]+',k) and k not in seen,'duplicate or invalid ID')
         seen.add(k)
-        for field in ('id','sha256'):
-            require(digest(d[field].encode()) not in denied,'excluded item')
-        require(d['sha256'] not in images,'duplicate image')
-        images.add(d['sha256'])
+        require(digest(k.encode()) not in denied,'excluded item')
+        for ref in reference_images(d):
+            require(digest(ref['sha256'].encode()) not in denied,'excluded item')
+            require(ref['sha256'] not in images,'duplicate image')
+            images.add(ref['sha256'])
         require(d['image'].startswith('gallery/') and Path(d['image']).stem==k and re.fullmatch(r'gallery/[\w/-]+\.png',d['image']),'image mapping '+k)
-        require(d['venue'] in VENUES and d['year'] in range(2024,2027) and d['pdfPage']>0,'venue, date or page '+k)
+        require(d['venue'] in VENUES and d['year'] in range(2023,2028) and d['pdfPage']>0,'venue, date or page '+k)
         require(d['layout'] in ('square','wide','landscape','portrait') and d['category'] in ui['en']['terms'],'facets '+k)
-        require(d['rank'] in ('Oral','Poster','Highlight','Spotlight','Special'),'rank '+k)
+        require(d['rank'] in ('Oral','Poster','Highlight','Spotlight','Special','Paper')
+                or (d['rank']=='Findings' and d['venue']=='ACL'),'rank '+k)
         require(d['license']=='CC-BY-4.0' and all(d[s].strip() for s in ('authors','title','paper','conference','rightsEvidence','reference')),'attribution '+k)
-        hosts={'arXiv':'arxiv.org','PMLR':'proceedings.mlr.press','ACL':'aclanthology.org'}
-        host=hosts[d['version']]
-        require(urlparse(d['paper']).hostname==host and urlparse(d['rightsEvidence']).hostname==host,'source policy '+k)
-        for link in ('paper','pdf','conference','rightsEvidence'):
+        version=d['version']
+        require(version in SOURCE_HOSTS,'source policy '+k)
+        hosts={'paper':SOURCE_HOSTS[version], 'pdf':SOURCE_HOSTS[version],
+               'conference':CONFERENCE_HOSTS[d['venue']], 'rightsEvidence':EVIDENCE_HOSTS[version]}
+        for link,allowed in hosts.items():
             if link=='pdf' and not d[link]:continue
             u=urlparse(d[link])
-            require(u.scheme=='https' and u.hostname in set(hosts.values())|{'iclr.cc','icml.cc','neurips.cc','cvpr.thecvf.com'} and not u.username,'unexpected URL '+k)
+            require(u.scheme=='https' and u.netloc in allowed and u.path not in ('','/'),'unexpected URL '+link+' '+k)
         require(re.fullmatch('[a-f0-9]{64}',d['sourcePdfSha256']),'PDF digest '+k)
+        figure=(d['sourcePdfSha256'],d['reference'].strip().casefold())
+        require(figure not in figures,'duplicate PDF figure '+k)
+        figures.add(figure)
+        require(d['featured'] is (k in FEATURED),'featured identity '+k)
         if d['featured']:
             featured.add((d['venue'],d['year']))
         require(set(d['content'])==(set(LANGS) if d['featured'] else {'zh-CN'}),'language coverage '+k)
@@ -79,7 +111,8 @@ def inspect_source(items, ui, denied, reviewed=None):
                 if field in ('draw','revise'):
                     require(val not in prompts,'duplicate prompt '+k)
                     prompts.add(val)
-    require(featured=={(v,y) for v in VENUES[:4] for y in range(2024,2027)},'featured coverage')
+    require(tuple(d['id'] for d in items[:len(FEATURED)])==FEATURED,'featured order')
+    require(featured=={(v,y) for v in ('ICLR','ICML','NeurIPS','CVPR') for y in (2024,2025,2026)},'featured coverage')
     if reviewed is not None:
         require(reviewed==lock(items),'changed binding or unreviewed content')
 
@@ -120,11 +153,12 @@ def check(record=False):
     ui=load('data/interface.json')
     inspect_source(items,ui,denied,None if record else load(REVIEW))
     generated=dict(views(items))
-    names=STATIC|set(generated)|{d['image'] for d in items}
+    artwork=[ref for d in items for ref in reference_images(d)]
+    names=STATIC|set(generated)|{ref['image'] for ref in artwork}
     actual={p.relative_to(ROOT).as_posix() for p in ROOT.rglob('*')
             if (p.is_file() or p.is_symlink()) and '.git' not in p.relative_to(ROOT).parts and '__pycache__' not in p.parts}
     inventory(names,actual|({REVIEW} if record else set()))
-    for d in items:inspect_png(ROOT/d['image'],d['sha256'])
+    for ref in artwork:inspect_png(ROOT/ref['image'],ref['sha256'])
     for name in sorted(names):
         if name.endswith('.png') or (record and name==REVIEW):continue
         require(not (ROOT/name).is_symlink(),'symlink '+name)
@@ -133,7 +167,7 @@ def check(record=False):
         if name in generated:compare(generated[name],text,name)
         if name.endswith('.md'):link_check(name,text,names)
     if record:store(REVIEW,json.dumps(lock(items),indent=2,sort_keys=True))
-    print(f'PASS: {len(items)} images, {sum(len(d["content"]) for d in items)} localized entries, {len(names)} files.')
+    print(f'PASS: {len(items)} figures, {len(artwork)} PNGs, {sum(len(d["content"]) for d in items)} localized entries, {len(names)} files.')
     return names
 
 def manifest(names):

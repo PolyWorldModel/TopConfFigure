@@ -1,0 +1,264 @@
+{
+  "purpose": "inference",
+  "page": 25,
+  "pages": 27,
+  "next": "data/agent/inference/26.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "4a7562b2a0a3",
+      "title": "ValuSpec: Plug-and-Play Candidate Valuation before Target Verification for Tree-Based Speculative Decoding",
+      "authors": "Liang He, SiYuan Ma, Qishi Zhan, Yongqi Fan, Mingyu Cao, Qizhen Lan, Zhaolu Kang, Xilu Wang",
+      "rank": "Paper",
+      "sha256": "37aa67ec16f34ebc0bef40216063e1fbf64d154acf245b2d02efa32d71fdec5d",
+      "sourcePdfSha256": "32670b29ff29a7f68ae25fad4e5517838cff4961cb7774f55fa48d8a8ec5b9ed",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.31338v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/4a7562b2a0a3.png",
+      "paper": "https://arxiv.org/abs/2610.31338v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/154357",
+      "pdf": "https://arxiv.org/pdf/2610.31338v2#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 候选树供应、校准与目标核验三栏图",
+      "content": {
+        "zh-CN": {
+          "heading": "候选树供应、校准与目标核验三栏图",
+          "analysis": "顶部共享数据库用红线分向紫色供应栏与绿色校准栏，右侧淡蓝栏把候选子树、阈值比较和最终验证垂直对齐，剪去的分支由红叉单独标示。",
+          "draw": "用三块虚线圆角区安排候选、校准和验证。首栏以词节点画候选树，中栏列出校准依据并突出剔除样例，末栏展示保留树与目标验证，用上下两组跨栏箭头区分数据和模型。",
+          "revise": "将最上方数据库两条细红线与分栏标题稍稍分开，放大右下绿色不等式。保留两个数据库划分的角色、原始负阈值与比较方向，不要合并估值和验证步骤。"
+        }
+      }
+    },
+    {
+      "id": "8d8d11bafa68",
+      "title": "QCPruner: Query-Conditioned Population Coverage for Visual Token Pruning",
+      "authors": "Shengli He, Yongchao Liang, Roumeng He, Junjie Zeng, Jiyuan He, Can Wu, Li Zheng",
+      "rank": "Paper",
+      "sha256": "9e6e74b5034c47307afd1acb7b7918751403ec76f243108b4eb77c89bc65c670",
+      "sourcePdfSha256": "ad5b9949c0ad8b40a710b2703730355e38d81a6142b7fefd3ec66c0eb3214e58",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=XY68IzpW9F",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/8d8d11bafa68.png",
+      "paper": "https://openreview.net/forum?id=XY68IzpW9F",
+      "conference": "https://openreview.net/forum?id=XY68IzpW9F",
+      "pdf": "https://openreview.net/pdf?id=XY68IzpW9F#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 查询锚点到视觉令牌裁剪的双线索图",
+      "content": {
+        "zh-CN": {
+          "heading": "查询锚点到视觉令牌裁剪的双线索图",
+          "analysis": "左栏红色锚点对应中栏序列里的同色方块，蓝红热图在紫色融合行汇合，右栏绿色选中框让一次贪心更新可以逐项核对。",
+          "draw": "从提问中圈出匹配词元，向右连接分色序列，在其下并列两张按锚点索引的热图，用同权融合行接入候选增益比较和裁剪后的序列。",
+          "revise": "放大右栏候选编号与增益小数，为热图旁的取最大值箭头留白，保留同权融合、更新前后集合以及未被裁剪的文本顺序。"
+        }
+      }
+    },
+    {
+      "id": "05f74db43b05",
+      "title": "BALAR : A Bayesian Agentic Loop for Active Reasoning",
+      "authors": "Aymen Echarghaoui, Dongxia Wu, Emily B. Fox",
+      "rank": "Paper",
+      "sha256": "eca92825b68b85e2e29aacfc43155644ff354f20ea6fbbef29476d73f5b0cd31",
+      "sourcePdfSha256": "d8c8de009fbef75982489790982c369a1beb128b2afca22444742f16cc021267",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=iO0N2x4fv1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/05f74db43b05.png",
+      "paper": "https://openreview.net/forum?id=iO0N2x4fv1",
+      "conference": "https://openreview.net/forum?id=iO0N2x4fv1",
+      "pdf": "https://openreview.net/pdf?id=iO0N2x4fv1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 信念更新与状态扩展的双分支循环",
+      "content": {
+        "zh-CN": {
+          "heading": "信念更新与状态扩展的双分支循环",
+          "analysis": "左栏以浅蓝色分四步列出初始化，中间绿色区域用两个菱形决定继续提问、扩展维度或退出。紫色答案权重条和蓝绿先后分布并置，方便追踪一次回答如何改变信念。",
+          "draw": "把初始化表格纵向排列，在主循环顶部串接信念状态、互信息和收敛判定。向下分出按得分提问和新增维度两条路径，分别画回流线，最右侧依次放置状态估计、交互历史和输出。",
+          "revise": "加深两个判定菱形旁的分支文字，分开左侧两根并行的返回线。保留扩展时刻在熵曲线和状态数柱图中的标记，按原顺序对齐更新前后的概率。"
+        }
+      }
+    },
+    {
+      "id": "1d37fa090e6f",
+      "title": "Inference-Time Alignment of Diffusion Models via Trust-Region Iterative Twisted Sequential Monte Carlo",
+      "authors": "Weixin Wang, Yu Yang, Wei Deng, Pan Xu",
+      "rank": "Paper",
+      "sha256": "7611b08f4a5bfdea1519e03722a8fb25db26f4a6b9edff643b26e7afccb2045d",
+      "sourcePdfSha256": "a340c1e086c500aa612ef6e4aa3e680f7e1aea904a1ca27f331f35834c42633d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=qkIZk06Rvc",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/1d37fa090e6f.png",
+      "paper": "https://openreview.net/forum?id=qkIZk06Rvc",
+      "conference": "https://openreview.net/forum?id=qkIZk06Rvc",
+      "pdf": "https://openreview.net/pdf?id=qkIZk06Rvc#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 粒子重采样的时间展开与局部放大",
+      "content": {
+        "zh-CN": {
+          "heading": "粒子重采样的时间展开与局部放大",
+          "analysis": "上排沿三个时刻铺开彩色粒子，灰叉标出未延续路径，绿色分叉展示重采样。下排柱图解读权重调整，紫色回线把轨迹收集与信赖域更新连起来。",
+          "draw": "以时间为列、粒子为行，将转移前后的词序列两两配对，在列间写出权重并连接重采样后代。选一条路径放大为两张柱图，右下另画分布更新的示意圈。",
+          "revise": "增大粒子权重与淘汰符号的垂直间距，让底部两个柱图的刻度更易比较。保持原始分叉数量、偏置作用位置和信赖域内各分布标记的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "05f47d51a605",
+      "title": "GradCuit: Credit-Assigned Gradient Flow Enables Robust and Interpretable Test-Time Latent Reasoning",
+      "authors": "Zhaoxin Yu, Qi Shen, Hengli Li, Zhaowei Zhang, Song-Chun Zhu, Chi Zhang, Zilong Zheng",
+      "rank": "Paper",
+      "sha256": "003d9ecc5aa2cd2cf463edd92aae8f21baba62cfb9853cffa8d67226d680665b",
+      "sourcePdfSha256": "03e62d7aced004b1d8d5b6ce76b7cea6bee6b0a6399e6a63a1ca779d18e1f997",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2608.02585v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/05f47d51a605.png",
+      "paper": "https://arxiv.org/abs/2608.02585v2",
+      "conference": "https://openreview.net/forum?id=LzZW4KnC2Y",
+      "pdf": "https://arxiv.org/pdf/2608.02585v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 隐藏状态网格中的反向信用分配",
+      "content": {
+        "zh-CN": {
+          "heading": "隐藏状态网格中的反向信用分配",
+          "analysis": "黄色、藕粉、深蓝按列区分提示、插入前缀和生成词元，灰蓝实线与红虚线分别表示前向和反向路径，右栏曲面解释潜变量迭代。",
+          "draw": "以行表示相邻层、列表示不同词元，灰蓝箭头自下而上贯穿同列并跨列连接。将奖励目标放在上方，红色虚线回接前缀，右侧从新旧潜点引出两张输出卡。",
+          "revise": "调开前缀方块上方相交的红色弧线，把右侧示例中的公式按原值排版。保留旧点向上、新点向下的续写路径和两次不同的奖励值。"
+        }
+      }
+    },
+    {
+      "id": "2687a95ea66e",
+      "title": "From Data to Program: Fast & Direct Generative Program Inference from Empirical Data",
+      "authors": "Simon Klüttermann, Xueying Ding, Leman Akoglu",
+      "rank": "Paper",
+      "sha256": "fb62f0b95945cb3e701b8e281e8fbeb3d4ab633bfeb701be562c2c3a23962f25",
+      "sourcePdfSha256": "4e923e0060574b34c29bc97b55a5ba0a9f606543e9d80d0a673db20bb0f7b46c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.35348v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/2687a95ea66e.png",
+      "paper": "https://arxiv.org/abs/2609.35348v2",
+      "conference": "https://openreview.net/forum?id=gaoXiHgI6p",
+      "pdf": "https://arxiv.org/pdf/2609.35348v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "训练与推理 从样本推断生成程序的三阶段布局",
+      "content": {
+        "zh-CN": {
+          "heading": "从样本推断生成程序的三阶段布局",
+          "analysis": "左侧大框用棕色标记真值程序与损失，蓝色模块依次完成数据编码、模板预测和并行填槽。右上绿色输出接续右下微调，参数角色清楚。",
+          "draw": "将预训练区铺满左栏，从先验生成样本，接入编码器后折返下行。分开画模板和槽位预测，再在右栏上下安排单次推断及固定结构的参数更新回路。",
+          "revise": "加宽模板示例中的参数槽位，分开重建损失与真值程序的虚线。保留非自回归并行填充、单次前向推断和仅微调程序参数三项关键信息。"
+        }
+      }
+    },
+    {
+      "id": "5fd9f0475908",
+      "title": "ViewStruct: View-Grounded Articulation and Connectivity Inference",
+      "authors": "Wenjing Bian, Ranran Huang, Andreas Geiger",
+      "rank": "Paper",
+      "sha256": "3582620f7aa708905342b476499f4d323c6b457df2a3dabc4c020fbd6b5e5246",
+      "sourcePdfSha256": "fd512d649fc4e9efbcf4009c7a353566f73b64746933f08b29f5f70b81409f98",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=1fpq9euXmj",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/5fd9f0475908.png",
+      "paper": "https://openreview.net/forum?id=1fpq9euXmj",
+      "conference": "https://openreview.net/forum?id=1fpq9euXmj",
+      "pdf": "https://openreview.net/pdf?id=1fpq9euXmj#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 从室内观测到部件树与关节参数",
+      "content": {
+        "zh-CN": {
+          "heading": "从室内观测到部件树与关节参数",
+          "analysis": "左侧橙蓝两框分开视觉资料和文字清单，彩色方块形成两列词元，浅绿模型连接右侧两种读法。上方树图交代从属关系，下方房间透视图指明运动方向。",
+          "draw": "在视觉输入区并列房间示意、分割与深度，选填视图单独放在次行。将部件清单与视觉词元送入同一模型，输出端分别用树状节点和空间箭头描述连接与运动。",
+          "revise": "把关节类型的红色小字从树枝旁移到空白处，提高房间中转轴虚线的对比度。保留门与抽屉的不同运动形式、可选输入和各模块训练状态。"
+        }
+      }
+    },
+    {
+      "id": "5f5f8e06fc0f",
+      "title": "BitNest: Bit-Nested Speculative Decoding for Memory-Efficient LLM Inference Acceleration",
+      "authors": "Chence Yang, Ningxi Cheng, Arash Akbari, Qitao Tan, Qingchan Zhu, Ci Zhang, Changdi Yang, Yanzhi Wang, Wei Niu, Jinhui Wang, Jin Lu, Geng Yuan",
+      "rank": "Paper",
+      "sha256": "54fa486cf2b3af5bf5d445c0e3867dd9451597f040c7a9b4ae7deb61062039e7",
+      "sourcePdfSha256": "942994c5625cd8ca39d34f92ca716ded8a0bc0c1bb593a5774edb6b40096132e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.02800v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/5f5f8e06fc0f.png",
+      "paper": "https://arxiv.org/abs/2610.02800v2",
+      "conference": "https://openreview.net/forum?id=z8Y4Oua8RH",
+      "pdf": "https://arxiv.org/pdf/2610.02800v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "inference",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "训练与推理 双平面权重存储与草拟验证分流",
+      "content": {
+        "zh-CN": {
+          "heading": "双平面权重存储与草拟验证分流",
+          "analysis": "灰底上半区用蓝色表示基础权重、橙色表示残差细化，两组网格汇入双层存储。浅黄下半区沿用双色分别画单层与双层读取，直观看到草拟和验证的输入区别。",
+          "draw": "从旋转后的权重矩阵引出基础量化和残差计算，分别绘制蓝橙网格并堆叠存储。下方从同一存储源分出仅读基础层的草拟路径与重建双层权重的目标路径，逐格对齐验证结果。",
+          "revise": "把中部堆叠网格与两侧折线分开，移开靠近重建公式的弧形箭头。保留残差尺度关系、双层重建表达式及末端前三格通过、第四格未通过的示例。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 22,
+  "pages": 26,
+  "next": "data/agent/analysis/23.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "7867ccb4697f",
+      "title": "Why Low-Precision Transformer Training Fails: An Analysis on Flash Attention",
+      "authors": "Haiquan Qiu, Quanming Yao",
+      "rank": "Paper",
+      "sha256": "7275b1e16cda1c62836d50e0edf67d01a86bd346c40eaa83c1db80d63c892d43",
+      "sourcePdfSha256": "4b5a3040fa117ac1a5e8f39500448a4830c25089627c60c29e562a0a2d7e5db7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.04212v4",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/7867ccb4697f.png",
+      "paper": "https://arxiv.org/abs/2510.04212v4",
+      "conference": "https://iclr.cc/virtual/2026/poster/10011903",
+      "pdf": "https://arxiv.org/pdf/2510.04212v4#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 低精度训练失效的双分支归因图",
+      "content": {
+        "zh-CN": {
+          "heading": "低精度训练失效的双分支归因图",
+          "analysis": "左列三只白框借深蓝章号串联故障定位、原因与缓解措施。中央框向右展开为浅蓝区域，两条证据用紫、红公式分别标识，汇入同一梯度误差表达式后再向下推演。",
+          "draw": "先按文章章节自上而下排出三个研究步骤，沿中框右侧拉出一块放大区。把两项条件并列放在顶部，在汇合公式中复用各自的变量颜色，继续用空心箭头连到推论和终点。",
+          "revise": "拉开右侧两项前提与汇合公式的间距，统一上下标字号，为末端结论留足高度。保留各节编号和三处主张的对应关系、梯度差的减法次序及两路汇入的方向。"
+        }
+      }
+    },
+    {
+      "id": "577d4bbf1565",
+      "title": "TAVAE: A VAE with Adaptable Priors Explains Contextual Modulation in the Visual Cortex",
+      "authors": "Balázs Meszéna, Keith T. Murray, Julien Corbo, O. Batuhan Erkat, Márton A. Hajnal, Pierre-Olivier Polack, Gergő Orbán",
+      "rank": "Paper",
+      "sha256": "1f442495fbdf7db7a4b1d28e62a0a35d1dd4dc50ede8c22b240b4cd7ead94ca0",
+      "sourcePdfSha256": "776b9fbe0d2a531bceeda973fb8a929c0f75ceba45d853a92784cf77bca8ccc8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.11956v1",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/577d4bbf1565.png",
+      "paper": "https://arxiv.org/abs/2602.11956v1",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008132",
+      "pdf": "https://arxiv.org/pdf/2602.11956v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验与分析 视觉方向刺激与群体响应的八联图",
+      "content": {
+        "zh-CN": {
+          "heading": "视觉方向刺激与群体响应的八联图",
+          "analysis": "上排从黑白条纹刺激过渡到紫黄热图和蓝绿响应曲线，下排以橙色模型图及等高线连接方向剖面，上下同向的角度轴方便比读。",
+          "draw": "将装置与刺激日程放在左上，邻接时间响应热图和两组实测曲线，下一行展开模型、潜空间示意及方向曲线，用横虚线标明参照角度。",
+          "revise": "拉开热图色标与相邻纵轴标题的距离，减淡遮住峰值的灰色虚线，保持角度从上到下递增、分组颜色、训练日程和各面板独立的横轴单位。"
+        }
+      }
+    },
+    {
+      "id": "cba99e723544",
+      "title": "Warm-Start Actor-Critic: From Approximation Error to Sub-optimality Gap",
+      "authors": "Hang Wang, Sen Lin, Junshan Zhang",
+      "rank": "Paper",
+      "sha256": "8501d7e05320b22235d6fc7edfc332536964859d6e4ac9f69ce41f87c209f47e",
+      "sourcePdfSha256": "129428e05a9b4842611a14688de8933b392d91d5e7899c62f1763b51df4a9d0a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/cba99e723544.png",
+      "paper": "https://proceedings.mlr.press/v202/wang23q.html",
+      "conference": "https://proceedings.mlr.press/v202/wang23q.html",
+      "pdf": "https://proceedings.mlr.press/v202/wang23q/wang23q.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验与分析 价值与策略近似误差的逐步传播",
+      "content": {
+        "zh-CN": {
+          "heading": "价值与策略近似误差的逐步传播",
+          "analysis": "上框以红蓝细圈分开价值估计和策略更新两处近似，下半幅将同色策略节点按迭代时刻对齐。黑色基准轨迹与末端虚线间距共同标示两类误差。",
+          "draw": "上半页从当前策略依次连到价值量和策略更新公式，分出精确与近似路径。下半页按时间排三层圆节点，以实线串起更新轨迹，虚线指向对应比较项。",
+          "revise": "扩展上框策略公式的排版宽度，将末端两段误差符号与节点轮廓分开。逐项核对波浪号、帽号和时间下标，维持两段误差对应的端点及箭头方向。"
+        }
+      }
+    },
+    {
+      "id": "88e103652041",
+      "title": "STEER: Assessing the Economic Rationality of Large Language Models",
+      "authors": "Narun Krishnamurthi Raman, Taylor Lundy, Samuel Joseph Amouyal, Yoav Levine, Kevin Leyton-Brown, Moshe Tennenholtz",
+      "rank": "Paper",
+      "sha256": "4e1c1f302594a8dfb974491b54b1c4214e8b0aa3fc491385808895f1f6052de7",
+      "sourcePdfSha256": "f9760c3b718d6ef2600a7cc5985fdac219fac2324789906517843a0e2c1041c5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/88e103652041.png",
+      "paper": "https://proceedings.mlr.press/v235/raman24b.html",
+      "conference": "https://proceedings.mlr.press/v235/raman24b.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 经济理性四类决策的并列树图",
+      "content": {
+        "zh-CN": {
+          "heading": "经济理性四类决策的并列树图",
+          "analysis": "红绿蓝紫四条深色标题分别统领浅色模块，细黑分支从各自中轴伸向两列子项。模块内嵌更浅的元素框，形成大类、模块与元素三个可辨层级。",
+          "draw": "将四个分类根节点水平排齐，每类选独立色相，以同色浅底卡片容纳编号和模块名。沿各类中轴向左右分出直角箭头，奇数个模块时把余项置于中轴底端，卡片内再嵌浅色元素框。",
+          "revise": "放宽绿色类别中长标题的行距，统一各列第二排分支与卡片顶缘之间的空隙。保留四个根节点、十九个模块及其原编号，特别保留第二类底部编号和两侧模块的归属。"
+        }
+      }
+    },
+    {
+      "id": "acdfbe016a3c",
+      "title": "How Interpretable Are Interpretable Graph Neural Networks?",
+      "authors": "Yongqiang Chen, Yatao Bian, Bo Han, James Cheng",
+      "rank": "Paper",
+      "sha256": "806266b1d8b3bf1830e03c260a74f5f1e81d6d555a507817cd19c87f9471c65e",
+      "sourcePdfSha256": "63b3e210d9a98ba1197fdec4fad8a004caac9e4a9d7a0135cc6022ecff94012b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/acdfbe016a3c.png",
+      "paper": "https://proceedings.mlr.press/v235/chen24b.html",
+      "conference": "https://proceedings.mlr.press/v235/chen24b.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 子图期望与预测期望的双路示例",
+      "content": {
+        "zh-CN": {
+          "heading": "子图期望与预测期望的双路示例",
+          "analysis": "蓝色原图经浅橙箭头分出四个带概率的子图，右方用橙色虚框上下排列两条计算路径。成对柱形和不等号使运算次序的差别可以直接比较。",
+          "draw": "从含两类局部结构的图出发，以淡线保留每个样本未选的边。在四个样本旁绘制概率和对应分类柱形，再把先分类后求期望与先求期望后分类分置上下。",
+          "revise": "加深半透明箭头旁的概率字样，增大右侧两式与虚线框的距离。保持四个概率和对应柱高、两类图案顺序、两条计算式及中部等号与不等号的指向。"
+        }
+      }
+    },
+    {
+      "id": "3d330c5d3831",
+      "title": "Compositional Generalization via Forced Rendering of Disentangled Latents",
+      "authors": "Qiyao Liang, Daoyuan Qian, Liu Ziyin, Ila R Fiete",
+      "rank": "Paper",
+      "sha256": "109446e0210a60f9b092e8aa8c693eb4226f5796167a037eafd5af99aec76ecf",
+      "sourcePdfSha256": "b561a58b9440ec928a5292d0e0b8014836d89afa8a97302ee22358b14ffec344",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/3d330c5d3831.png",
+      "paper": "https://proceedings.mlr.press/v267/liang25n.html",
+      "conference": "https://proceedings.mlr.press/v267/liang25n.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验与分析 二维高斯重建与核矩阵分区诊断",
+      "content": {
+        "zh-CN": {
+          "heading": "二维高斯重建与核矩阵分区诊断",
+          "analysis": "蓝绿两类编码汇入黄色解码器，红色虚框在目标图、误差热图和灰度重建中反复出现，建立了不同面板间的空间参照。",
+          "draw": "在左上绘制坐标编码和目标示意，左下按行组合误差热图与分布内外样例，右半区排出叠加检验和两种核矩阵，为热图分别附上色标。",
+          "revise": "增大灰度图中红色叉号与虚线的辨识度，统一小图边长和轴标签位置，保留各行误差色标的独立取值及样本位置。"
+        }
+      }
+    },
+    {
+      "id": "da4a9ac4a229",
+      "title": "Identifying biological perturbation targets through causal differential networks",
+      "authors": "Menghua Wu, Umesh Padia, Sean H. Murphy, Regina Barzilay, Tommi Jaakkola",
+      "rank": "Paper",
+      "sha256": "9a99b127b9655c9277fe16f260f516663f1fd2455f28d308b33cfe706c388641",
+      "sourcePdfSha256": "974a4ff23dc7ea033ec8ee385319a032b46677886108682a5587f57e28c7bfe0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/da4a9ac4a229.png",
+      "paper": "https://proceedings.mlr.press/v267/wu25v.html",
+      "conference": "https://proceedings.mlr.press/v267/wu25v.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 观测与干预差异的三层图解",
+      "content": {
+        "zh-CN": {
+          "heading": "观测与干预差异的三层图解",
+          "analysis": "三个细框横向衔接应用、因果解释与预测，蓝粉两色在圆节点和矩阵中重复，方便从图结构的变化追踪到右侧的目标索引。",
+          "draw": "首栏用上下两组状态对交代问题，中栏把两张有向图及相应矩阵成对摆放，末栏按行对应观测与干预示意，在右侧集中展示预测标记。",
+          "revise": "提高浅蓝连边和粉色变化节点的明度对比，给右栏底部数据规模说明留出空间，维持观测与干预的上下对应、边方向和目标标号。"
+        }
+      }
+    },
+    {
+      "id": "022412386292",
+      "title": "Position: Graph Learning Will Lose Relevance Due To Poor Benchmarks",
+      "authors": "Maya Bechler-Speicher, Ben Finkelshtein, Fabrizio Frasca, Luis Müller, Jan Tönshoff, Antoine Siraudin, Viktor Zaverkin, Michael M. Bronstein, Mathias Niepert, Bryan Perozzi, Mikhail Galkin, Christopher Morris",
+      "rank": "Paper",
+      "sha256": "303d1936e99dc00ab2c1776449d99a13eebebe995a1f9928648ae30d3ccb1896",
+      "sourcePdfSha256": "2b0810cb80c3a5671b618eb33f584d1340e8105b42a7f062680dfd9b2d9df67b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/022412386292.png",
+      "paper": "https://proceedings.mlr.press/v267/bechler-speicher25a.html",
+      "conference": "https://proceedings.mlr.press/v267/bechler-speicher25a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 用倾斜色签区分长短期研究挑战",
+      "content": {
+        "zh-CN": {
+          "heading": "用倾斜色签区分长短期研究挑战",
+          "analysis": "四叠白色便笺沿水平线排布，倾斜的蓝绿标题条把议题按时间尺度区分。正文以灰色编号分列建议，第三张之后的浅灰箭头将视线引向最后一项长期挑战。",
+          "draw": "横向排开四张带轻微错位纸影的便笺，在各页上方贴统一角度的斜色签。用两种颜色编码时间跨度并在右下设图例，每张纸内按编号写对应建议，在最后一张前留出箭头空间。",
+          "revise": "减少正文强制断词，调宽首张与第三张便笺的文字区，让编号与首行基线齐平。保留四项挑战的原顺序、各自对应的两条建议以及绿色短期和蓝色长期的分类。"
+        }
+      }
+    }
+  ]
+}

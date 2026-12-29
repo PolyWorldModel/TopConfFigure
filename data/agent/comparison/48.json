@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 48,
+  "pages": 57,
+  "next": "data/agent/comparison/49.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "bb351a4a01fc",
+      "title": "Towards Long-Horizon Interpretability: Efficient and Faithful Multi-Token Attribution for Reasoning LLMs",
+      "authors": "Wenbo Pan, Zhichao Liu, Xianlong Wang, Yu Haining, Xiaohua Jia",
+      "rank": "Paper",
+      "sha256": "ca50073aa3a48beda648e718356c846a0eefb2409ec84dfd2605d146f014fca7",
+      "sourcePdfSha256": "74912a8aea941dd94ba1d93deed5d3ba4c43e7ff951610ebccba7a8e2f917a7a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/bb351a4a01fc.png",
+      "paper": "https://proceedings.mlr.press/v306/pan26g.html",
+      "conference": "https://proceedings.mlr.press/v306/pan26g.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 逐词回溯与分段归因的路径对照",
+      "content": {
+        "zh-CN": {
+          "heading": "逐词回溯与分段归因的路径对照",
+          "analysis": "上排两条斜向方块链使用一致的深浅蓝色，细弧线与粗折线区分回溯方式。下面两幅柱图与一幅耗时折线图分别呈现权重、恢复率及规模变化。",
+          "draw": "在左右两栏画相同顺序的输入、推理和输出方块，一侧以多条细弧逐个回指，另一侧以分段粗箭头回溯。把复杂度放在链条上方，底排并置两组柱图与时间曲线。",
+          "revise": "把底排两幅柱图的百分数改用对比度更高的字色，错开耗时图左端密集刻度。保留两种复杂度表达式、回溯方向、柱内数值和各折线的原始取点。"
+        }
+      }
+    },
+    {
+      "id": "afac9559575c",
+      "title": "Transforming Weather Data from Pixel to Latent Space",
+      "authors": "Sijie Zhao, Feng Liu, Xueliang Zhang, Hao Chen, Tao Han, Junchao Gong, Ran Tao, Pengfeng Xiao, Xinyu Gu, Lei Bai",
+      "rank": "Paper",
+      "sha256": "9df7a0363d426a519dca3baa47d93932fb47b4e03ef671184d4934aad0f216f8",
+      "sourcePdfSha256": "66ed097c7608e833c4a74878e1ecd8782ae63911e5c1d5c1ed1ca57e4964066d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/afac9559575c.png",
+      "paper": "https://proceedings.mlr.press/v306/zhao26ad.html",
+      "conference": "https://proceedings.mlr.press/v306/zhao26ad.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 气象变量在像素空间与潜空间的双层处理",
+      "content": {
+        "zh-CN": {
+          "heading": "气象变量在像素空间与潜空间的双层处理",
+          "analysis": "多种气象场以彩色立方体并排展示，灰区按子集接入不同任务模型，绿区让多组小立方体通过同一模型。中间粉色横带串起两端的编码和解码。",
+          "draw": "顶行画出各类气象变量沿空间轴堆叠的体块，中段将输入子集和输出子集分放两端。左侧向下编码成统一尺寸的小块，经过共享模型后沿右侧向上解码。",
+          "revise": "补足底部绿色分区和潜空间标题下的留白，加深纵向灰箭头。维持各气象变量名称、子集编号、两层模型数量差异及平滑与清晰结果的原标注。"
+        }
+      }
+    },
+    {
+      "id": "263cd1656769",
+      "title": "ADEPT: RL-Aligned Agentic Decoding of Emotion via Evidence Probing Tools — From Consensus Learning to Ambiguity-Driven Emotion Reasoning",
+      "authors": "Esther Sun, Bo-Hao Su, Abinay Reddy Naini, Shinji Watanabe, Carlos Busso",
+      "rank": "Paper",
+      "sha256": "1154cbb3bad6044745972b4181ea46464e62af06ee5e04bea5ddf29efabab67e",
+      "sourcePdfSha256": "43bf855183262d7d7d98fb0d1dc574eb3667a2ce62a18d1f5e8dfca11c32163b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/263cd1656769.png",
+      "paper": "https://proceedings.mlr.press/v306/sun26am.html",
+      "conference": "https://proceedings.mlr.press/v306/sun26am.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 五票情绪标注的多数与并列案例",
+      "content": {
+        "zh-CN": {
+          "heading": "五票情绪标注的多数与并列案例",
+          "analysis": "两条黑底投票带分别呈现多数和并列两种票型，橙、浅绿、红三色沿用到输出标签。下方灰黄双栏并排，让读者直接追踪少数票与并列票各自的归宿。",
+          "draw": "将问卷选项置顶，纵排两个案例，每例先横列五名标注者的色签，再用左窄右宽的双栏展示传统标签与主次标签。给同一种情绪固定颜色，把并列主标签放在同一行。",
+          "revise": "把浅绿色和浅灰色底上的白字改为深色，为第二例并列的两个主标签预留等高空间。不可合并原始五票，保留无共识标记、并列主情绪及两例中各自的次情绪。"
+        }
+      }
+    },
+    {
+      "id": "69be73652484",
+      "title": "DeCoDe: Decoupling Binding Position and Molecular Conformation in 3D Ligand Diffusion for Structure-Based Drug Design",
+      "authors": "Julong Yang, Wen Huang, Junhui Chen, Jian Peng",
+      "rank": "Paper",
+      "sha256": "c0a4fcc3342c8925f8d774c752de27801c85e4bec4b82de74d61bc9074c58dfc",
+      "sourcePdfSha256": "f66a8f9529cd78f67ff65884cf8bccaedddd2f8a1776dbaa8e55a01291e0cc88",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/69be73652484.png",
+      "paper": "https://proceedings.mlr.press/v306/yang26z.html",
+      "conference": "https://proceedings.mlr.press/v306/yang26z.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 两行三帧对照分离与联合扩散",
+      "content": {
+        "zh-CN": {
+          "heading": "两行三帧对照分离与联合扩散",
+          "analysis": "横向虚线隔开两条过程，灰色背景粒子衬托红黄蓝点阵，深蓝虚线轮廓提供位置参照。首尾帧竖向对齐，使两种方法的中间状态成为比较焦点。",
+          "draw": "将两种过程排成等宽上下两行，每行依次显示起始、中间和结束快照。锁定背景轮廓，用黑色虚线椭圆围出对象，在上行区分整体位移和局部调整，下行以贯穿全宽的箭头指明进程。",
+          "revise": "减淡灰球阴影，拉开中间帧橙色箭头和深蓝虚线的间距，将底部文字移至箭头中央。沿用两行各自的粒子位置和终帧连接关系，明确上行分阶段、下行同步的差别。"
+        }
+      }
+    },
+    {
+      "id": "b3ea36bda82d",
+      "title": "Discretized Density-Guided Source-Free Domain Adaptation for Regression",
+      "authors": "Gezheng Xu, Qi Chen, Qiuhao Zeng, Charles Ling, Boyu Wang",
+      "rank": "Paper",
+      "sha256": "0523c6564a489683403251ce0ab332659760206c73a1ccd36222cbc07099c95a",
+      "sourcePdfSha256": "3f492ba4ac473891d2ce070ad67dd9baade7256cce9da57abb99f29d8ffa4e55",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/b3ea36bda82d.png",
+      "paper": "https://proceedings.mlr.press/v306/xu26i.html",
+      "conference": "https://proceedings.mlr.press/v306/xu26i.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 分类与回归的邻域修正和不确定性",
+      "content": {
+        "zh-CN": {
+          "heading": "分类与回归的邻域修正和不确定性",
+          "analysis": "左栏用橙星、红方与蓝圈呈现分类簇，右栏用渐变点串出连续响应，两侧共享浅绿邻域和条纹目标符号。中栏并列柱形分布与点值，解释两类输出携带的信息差异。",
+          "draw": "横排三个独立面板，左侧画带局部邻域和输出柱图的分类散点，右侧让连续点列向下投影到响应轴。中央上排比较两种熵水平的分布，下排用单点与问号提示确定输出缺少显式不确定性。",
+          "revise": "将左栏类别柱图与图例稍微拉开，增强右栏浅黄点与白底的反差，统一两侧绿色虚框的线宽。保持分类边界、邻域内样本归属、熵大小关系及回归投影位置。"
+        }
+      }
+    },
+    {
+      "id": "60c096b7f822",
+      "title": "Fair Classification with Efficient and Post-hoc Controllable Fairness-Accuracy Trade-off",
+      "authors": "Maaya Sakata, Kazuto Fukuchi",
+      "rank": "Paper",
+      "sha256": "0b6000356acc32c8093b83b8c1cf775566904c14436b8268f952c2f6625487d2",
+      "sourcePdfSha256": "a76af720b21b1212c67a3cbf82be3ee72810f70ae6d634f0179da27e0da4f00c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/60c096b7f822.png",
+      "paper": "https://proceedings.mlr.press/v306/sakata26a.html",
+      "conference": "https://proceedings.mlr.press/v306/sakata26a.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 训练分色与预测同构的双行流程",
+      "content": {
+        "zh-CN": {
+          "heading": "训练分色与预测同构的双行流程",
+          "analysis": "上行浅蓝、下行粉红标出两种训练过程，右边同用浅绿包住预测阶段。白底平行四边形跨越分界，直观标明各自交给后处理的中间量。",
+          "draw": "把两套方法分别排在上下两行，每行用一对圆角底框区分训练和预测。将中间结果压在框间，另从数据集下边引出折线，和约束输入分别接入后处理。",
+          "revise": "把两行后处理框下方的两个箭头稍微拉开，避免数据旁路与约束输入看似合流。保留各自训练器名称、中间变量和最终分类器的上下标。"
+        }
+      }
+    },
+    {
+      "id": "30ef30575248",
+      "title": "Iterative Refinement Neural Operators are Learned Fixed-Point Solvers: A Principled Approach to Spectral Bias Mitigation",
+      "authors": "Xiaotian Liu, Shuyuan Shang, Xiaopeng Wang, Pu Ren, Yaoqing Yang",
+      "rank": "Paper",
+      "sha256": "4d8bbb0ae8bf677f3649144ad23c63a2200ee37b8d4a80b060ed93ce081b265d",
+      "sourcePdfSha256": "87e13c6eb4ecd5d9dd211b970f3aa909e0206a3f5b180e0ec91546e7c1b5180c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/30ef30575248.png",
+      "paper": "https://proceedings.mlr.press/v306/liu26dm.html",
+      "conference": "https://proceedings.mlr.press/v306/liu26dm.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 单次前向与迭代细化的流场预测",
+      "content": {
+        "zh-CN": {
+          "heading": "单次前向与迭代细化的流场预测",
+          "analysis": "上下两行共用绿紫色输入场和蓝色算子框，上行直连输出，下行用浅绿背景围住带加法的回路。左右两端对齐后，读者可同时比较计算路径与预测细节。",
+          "draw": "用水平虚线分开两条算子流程，在相同横坐标放置输入和预测色场。把基础算子接入下排迭代框，并从输入底部引出旁路，在框内标出拼接、细化、相加和回传。",
+          "revise": "增大下排回路与更新公式的垂直间距，给加法节点留出独立空间。保持输入旁路的接入位置、迭代次数符号与原有更新公式，四张色场保持原取值映射。"
+        }
+      }
+    },
+    {
+      "id": "ccc964ebb181",
+      "title": "Just-In-Time Reinforcement Learning: Continual Learning in LLM Agents Without Gradient Updates",
+      "authors": "Yibo Li, Zijie Lin, Ailin Deng, Xuan Zhang, Yufei He, Shuo Ji, Tri Cao, Bryan Hooi",
+      "rank": "Paper",
+      "sha256": "93d2115ff71599dbb158a0e2847c9028116afbe72db691035c0fd8e90ed80295",
+      "sourcePdfSha256": "129b312889fac5c77ef3d691367c37f1d33c873ab8c13bec0f5dfaead3a73cf1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/ccc964ebb181.png",
+      "paper": "https://proceedings.mlr.press/v306/li26cv.html",
+      "conference": "https://proceedings.mlr.press/v306/li26cv.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 训练更新与测试时调整的双栏对照",
+      "content": {
+        "zh-CN": {
+          "heading": "训练更新与测试时调整的双栏对照",
+          "analysis": "浅蓝与浅橙整栏区分训练和测试，底部的两个公式框对齐。左侧从历史轨迹直达可学习策略，右侧让检索结果和冻结策略汇入优势估计，路径差异清楚。",
+          "draw": "并排绘制两块等高的圆角底板，将阶段名称置于方法名下方。左栏串起历史轨迹、可训练策略与梯度更新，右栏从当前状态向下检索轨迹，再与冻结策略共同指向优势估计和输出调整。",
+          "revise": "缩短左栏策略下方的空白，使两栏策略图标处在接近的高度。右栏给优势变量旁的下行箭头留足空间，完整保留两个目标式中的策略下标与散度约束。"
+        }
+      }
+    }
+  ]
+}

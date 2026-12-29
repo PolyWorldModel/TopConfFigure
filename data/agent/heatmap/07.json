@@ -1,0 +1,109 @@
+{
+  "purpose": "heatmap",
+  "page": 7,
+  "pages": 7,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8a08a39838e1",
+      "title": "Discriminative Policy Optimization for Token-Level Reward Models",
+      "authors": "Hongzhan Chen, Tao Yang, Shiping Gao, Ruijun Chen, Xiaojun Quan, Hongtao Tian, Ting Yao",
+      "rank": "Paper",
+      "sha256": "49680748801c53b5b00c4e0ec3bdd9f7a50a2ac2b14ebcd03b9b7e523d9215f8",
+      "sourcePdfSha256": "7c1fe8746eaa3874f81cba3cce7142e97a015b074528244750335f6e4e6517f7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/8a08a39838e1.png",
+      "paper": "https://proceedings.mlr.press/v267/chen25ca.html",
+      "conference": "https://proceedings.mlr.press/v267/chen25ca.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "热力图 成对词元奖励色带与区段括号",
+      "content": {
+        "zh-CN": {
+          "heading": "成对词元奖励色带与区段括号",
+          "analysis": "两组回答各用上下两条紫绿黄色带比较不同模型，深浅背景配白黑括号，能将高低奖励区间定位到下方倾斜排列的词元。",
+          "draw": "将同一条回答的两种模型结果按词元逐列对齐，每行右端独立放色标，组间留出标签空间，以对比色短括号标明局部奖励范围。",
+          "revise": "增大倾斜词元标签与窄色标刻度的字号，避免白色括号压住浅色单元，保留各模型量程、回答分组和标注区间的准确边界。"
+        }
+      }
+    },
+    {
+      "id": "219f7b20d595",
+      "title": "Exact Functional ANOVA Decomposition for Categorical Inputs Models",
+      "authors": "Baptiste Ferrere, Nicolas Bousquet, Fabrice Gamboa, Jean-Michel Loubes, Joseph Muré",
+      "rank": "Paper",
+      "sha256": "e6b020fdc950d695c6763292e305684f869732aed37625eedc20bdd541ae716d",
+      "sourcePdfSha256": "468efc7f0cd378129098cf2dfb96ff03865a141666c6fdf14c213bd325320fcf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/219f7b20d595.png",
+      "paper": "https://proceedings.mlr.press/v306/ferrere26a.html",
+      "conference": "https://proceedings.mlr.press/v306/ferrere26a.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "热力图 手写数字的有符号归因与绝对重要性",
+      "content": {
+        "zh-CN": {
+          "heading": "手写数字的有符号归因与绝对重要性",
+          "analysis": "黑底白字先交代输入轮廓，中间用蓝灰红表达贡献方向，右侧用深紫到亮黄展示强度。后两格叠加同一数字边界，便于定位同一笔画。",
+          "draw": "把原始二值样本和两幅归因图横排为三个等大方格，锁定像素坐标。给带符号的归因设置以零为中心的发散色带，绝对量另配从暗到亮的连续色带。",
+          "revise": "加强中图灰底上数字边界的对比度，将下方两根色条与对应方格对齐。保留输入为数字八、归因目标为类别三的区别，以及负值、零点和正值的原始映射。"
+        }
+      }
+    },
+    {
+      "id": "1968d3e5ba56",
+      "title": "Cognitive Expert Language Models Better Align with the Corresponding Brain Systems",
+      "authors": "Zhivar Sourati, Mengxuan Helen Wu, Nona Ghazizadeh, Jonas Kaplan, Morteza Dehghani, Samuel A. Nastase",
+      "rank": "Paper",
+      "sha256": "c4aec201441aa309164245b43c0605cfb0d2efa64d89397f7beb4105e354a89d",
+      "sourcePdfSha256": "99a450ff7fd2e8fa8fa56412c69d35bc1deb785858f7313f0d631429ce9cf105",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=MpWfEs4E4v",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/1968d3e5ba56.png",
+      "paper": "https://openreview.net/forum?id=MpWfEs4E4v",
+      "conference": "https://openreview.net/forum?id=MpWfEs4E4v",
+      "pdf": "https://openreview.net/pdf?id=MpWfEs4E4v#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "heatmap",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "热力图 体素对齐与认知专家的名次矩阵",
+      "content": {
+        "zh-CN": {
+          "heading": "体素对齐与认知专家的名次矩阵",
+          "analysis": "上排黑色实线和橙色虚线比较实测与预测，再用紫黄连续色带映射相关性。下排六色图标贯穿专家、皮层分区与矩阵列，深框区分同领域专家位置和实际名次。",
+          "draw": "顶栏按刺激、模型与脑响应、编码拟合、留出预测及皮层映射分五步。下栏把提示和微调接到六类专家，对齐彩色脑区图和六行六列排名矩阵，单独描边对应领域单元。",
+          "revise": "为右下排名矩阵增大图标与数值间距，另列说明深框表示对应专家。保留半球方向、连续色标端点、每行排名、位移及显著性原值，避免把框线误读为最优标记。"
+        }
+      }
+    }
+  ]
+}

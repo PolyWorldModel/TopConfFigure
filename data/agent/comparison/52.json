@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 52,
+  "pages": 57,
+  "next": "data/agent/comparison/53.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "e0ab46ed5425",
+      "title": "The Surprising Effectiveness of Negative Reinforcement in LLM Reasoning",
+      "authors": "Xinyu Zhu, Mengzhou Xia, Zhepei Wei, Wei-Lin Chen, Danqi Chen, Yu Meng",
+      "rank": "Paper",
+      "sha256": "b730eb7d4afd33c7f347d7edb5badcc50fcf44bb3f2b3bf7725ab3ba7f710b95",
+      "sourcePdfSha256": "7a61337b66ada32a6cadd6c9826c9bdbac7b070c9861bd225a1425c7330e1182",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.01347v2",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/e0ab46ed5425.png",
+      "paper": "https://arxiv.org/abs/2506.01347v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b8026fe01f5f8f7a80a1a9bf01d08cad-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2506.01347v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 同一道题的正负样本强化对照",
+      "content": {
+        "zh-CN": {
+          "heading": "同一道题的正负样本强化对照",
+          "analysis": "浅黄横条固定问题，左侧紫框模型发散出四条回答。两条蓝色与两条粉色样本各自汇入同色目标框，右端红绿箭头把两个通过率指标的变化分开。",
+          "draw": "以一道简短算术题贯穿全图，将四条采样答案按正负分为上下两组，每组用两支箭头连接各自的强化目标。目标公式右侧按相同顺序排列两个评估指标。",
+          "revise": "加深下方粉色目标标题与连线，调整公式和通过率列之间的间距。保持四个样本的分组、两种目标正负号以及两个采样规模下各自的升降方向。"
+        }
+      }
+    },
+    {
+      "id": "ca8cc6fd99c9",
+      "title": "All You Need is One: Capsule Prompt Tuning with a Single Vector",
+      "authors": "Yiyang Liu, James C. Liang, Heng Fan, Wenhao Yang, Yiming Cui, Xiaotian Han, Lifu Huang, Dongfang Liu, Qifan Wang, Cheng Han",
+      "rank": "Paper",
+      "sha256": "32e01226cd353bd57d07eb8dee0d9067d879aecbafc8388e09f6c371cb0e8613",
+      "sourcePdfSha256": "caf134d852869e74d33f1e6829ac6429862b9d0d60e126eb6c0451e4603cc050",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.16670v1",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/ca8cc6fd99c9.png",
+      "paper": "https://arxiv.org/abs/2510.16670v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/7f8b8bc8ebac661c442c4dafd5d98c08-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2510.16670v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 多向量提示与单胶囊提示的逐层对照",
+      "content": {
+        "zh-CN": {
+          "heading": "多向量提示与单胶囊提示的逐层对照",
+          "analysis": "两列浅蓝冻结层保持同高，左列淡黄红影方块与右列红白胶囊形成数量对照。最右侧将胶囊拆成任务和实例两部分，让参数规模差异与构造方式同时可读。",
+          "draw": "画两套高度一致的冻结网络，在输入和中间层插入成排可调方块或一颗双色胶囊。右侧放大胶囊构造，将任务向量和实例均值连至加号，底部并列标注参数量。",
+          "revise": "给右侧构造图加宽公式区域，避免分量下标挤在边线上。保留每层提示的位置、冻结与调优图例、实例均值方向和两列近似参数量。"
+        }
+      }
+    },
+    {
+      "id": "ccf43b0ff171",
+      "title": "Disentangling Hyperedges through the Lens of Category Theory",
+      "authors": "Yoonho Lee, Junseok Lee, Sangwoo Seo, Sungwon Kim, Yeongmin Kim, Chanyoung Park",
+      "rank": "Paper",
+      "sha256": "abbe53cc25f36051173f172b7e7d3e6ee7d08c93c084b2156889e3adf03561d1",
+      "sourcePdfSha256": "195bd2e573c4e5a384c1883d33f8cfc733d09217ea751a33f2298e7393bd22f6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.16289v1",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/ccf43b0ff171.png",
+      "paper": "https://arxiv.org/abs/2510.16289v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/34634e7f60a26b996b1102a3ae2046e1-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2510.16289v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 两条超边表征路径的一致性对照",
+      "content": {
+        "zh-CN": {
+          "heading": "两条超边表征路径的一致性对照",
+          "analysis": "灰色中心列连接节点特征与混合超边，蓝绿左右两列分别投影到不同因子。横向彩色箭头和纵向灰色箭头在下排相遇，用等号与不等号标出路径差异。",
+          "draw": "以节点特征和超边表征构成上下两层中轴，向左右各展开一种因子。沿竖向画消息传递，沿横向画因子投影，在两条路线会合处并排对比向量并标注相关性。",
+          "revise": "将下排红色等号和不等号与上下向量条拉开，给浅绿色分量添加细轮廓。保留两侧因子编号、消息传递与投影方向、高低相关性及右侧图例的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "30aad0e47486",
+      "title": "FedRTS: Federated Robust Pruning via Combinatorial Thompson Sampling",
+      "authors": "Hong Huang, Hai Yang, Yuan Chen, Jiaxun Ye, Dapeng Wu",
+      "rank": "Paper",
+      "sha256": "7cc96ced32861f18a4ced65bb67a5fe8b3892686afabf27bffca9460885b724d",
+      "sourcePdfSha256": "ea778a7720db4794bd14d56ae19b32f39c47d260f15910a55eb6f78772a5e98b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2501.19122v3",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/30aad0e47486.png",
+      "paper": "https://arxiv.org/abs/2501.19122v3",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/eda9523faa5e7191aee1c2eaff669716-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2501.19122v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 联邦剪枝中确定性调整与概率调整",
+      "content": {
+        "zh-CN": {
+          "heading": "联邦剪枝中确定性调整与概率调整",
+          "analysis": "中线两侧都将服务器放在客户矩阵上方，橙色格和斜纹格显示权重状态。右侧加入成组概率曲线和洋红重点词，便于比较上传内容及服务器的调整依据。",
+          "draw": "左右镜像排布两类联邦调整方案，底部按相同顺序摆客户网格。左上用聚合矩阵接入剪枝步骤，右上并列更新前后的分布矩阵，下接权重汇合与拓扑更新箭头。",
+          "revise": "给右侧上传索引和通信标注留独立空隙，避免长斜线穿过文字。保留未参与客户的标识、矩阵中每个斜纹位置、两步操作次序和服务器回路方向。"
+        }
+      }
+    },
+    {
+      "id": "890eb566915b",
+      "title": "Heterogeneous Adversarial Play in Interactive Environments",
+      "authors": "Manjie Xu, Xinyi Yang, Jiayu Zhan, Wei Liang, Chi Zhang, Yixin Zhu",
+      "rank": "Paper",
+      "sha256": "a2891ce38a95ac1e45173972d20878d64fcdb755a4ebfff612cea5344ac698b8",
+      "sourcePdfSha256": "ca1ec768146115a9be920046800abbc5d174a20a638aaeb8112947db3c92b8ea",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.18407v1",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/890eb566915b.png",
+      "paper": "https://arxiv.org/abs/2510.18407v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/727855c31df8821fd18d41c23daebf10-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2510.18407v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 启发式选课与对抗课程的双循环",
+      "content": {
+        "zh-CN": {
+          "heading": "启发式选课与对抗课程的双循环",
+          "analysis": "两栏都用浅蓝学生、粉色教师和绿色环境构成环形反馈。左侧任务池与右侧近期记录占据相同位置，右栏额外的红绿求解率标记让反馈差异更明显。",
+          "draw": "以学生在左、教师在上、环境在下的骨架画两个并列回路。左栏插入任务池和切换策略，右栏替换成近期记录与教师策略，沿弧线标出奖励和学习反馈。",
+          "revise": "将右侧求解率变化字样移到对应箭头的外侧，拉开记录框内两组优化目标。保留师生回报的原始符号关系、任务选择方向以及两栏相同的环境位置。"
+        }
+      }
+    },
+    {
+      "id": "aa1e8d0bca59",
+      "title": "Learning from Demonstrations via Capability-Aware Goal Sampling",
+      "authors": "Yuanlin Duan, Yuning Wang, Wenjie Qiu, He Zhu",
+      "rank": "Paper",
+      "sha256": "f7b6200ed5121a4c2c1798b6f9bd25601295fdcd7a80c2945cf0d7638e62d61a",
+      "sourcePdfSha256": "5cef028dd1a8e87b18d2067d0324af046dbfbabfd3b9914ad0dc4618d14dc267",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2601.08731v1",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/aa1e8d0bca59.png",
+      "paper": "https://arxiv.org/abs/2601.08731v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/82c5f628a36bc30a87cd72fe0a81affc-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2601.08731v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 可达区域中的终点追逐与分段探索",
+      "content": {
+        "zh-CN": {
+          "heading": "可达区域中的终点追逐与分段探索",
+          "analysis": "并排虚框复用黑点示范轨迹与红星终点，灰色区域描出当前策略可达范围。左侧虚线偏离示范，右侧黑色和蓝色分支则把抵达中间目标与继续探索分开。",
+          "draw": "固定两幅图的示范路径及目标编号，分别铺出灰色可达区。左图从起点画直接追逐终点的虚线，右图先沿路径到选定目标，再从该点向不同方向发出探索箭头。",
+          "revise": "加深右侧浅蓝探索虚线，把节点编号放在线条下方并隔开说明气泡。保持两幅可达区边界、被选中的中间节点、终点星号和图例线型的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "6f46258d2a60",
+      "title": "TV-Rec: Time-Variant Convolutional Filter for Sequential Recommendation",
+      "authors": "Yehjin Shin, Jeongwhan Choi, Seojin Kim, Noseong Park",
+      "rank": "Paper",
+      "sha256": "ee6cd4a7ec54151bffe897870e6fcdbc33ae157b85acaf2c3242638b125f6672",
+      "sourcePdfSha256": "60ecdd726414d6939dab0ce95808990feee60109d2e4db1e6ed5698caf861fba",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.25259v1",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/6f46258d2a60.png",
+      "paper": "https://arxiv.org/abs/2510.25259v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ed31c00af5238b649171d64718c92cb2-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2510.25259v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 固定与时变卷积的阶梯系数图",
+      "content": {
+        "zh-CN": {
+          "heading": "固定与时变卷积的阶梯系数图",
+          "analysis": "左右两栏把滤波系数排成同样的阶梯，白底输入与补零位置逐列对齐。左栏系数同为浅蓝，右栏按时刻切换蓝紫红，连线颜色指向相应求和结果。",
+          "draw": "先横排三项输入与两个补零格，再在其上依次右移三组系数框。左栏复用同组系数，右栏为各时刻添加上标和独立颜色，用下行箭头表示乘法并向下汇聚求和。",
+          "revise": "加大下半区求和连线之间的距离，将操作标签从最后一列旁略向外移。保持补零的位置、各系数的双重索引及每条贡献线对应的输出节点。"
+        }
+      }
+    },
+    {
+      "id": "66a3363ec53f",
+      "title": "Achilles' Heel of Mamba: Essential difficulties of the Mamba architecture demonstrated by synthetic data",
+      "authors": "Tianyi Chen, Pengxiao Lin, Zhiwei Wang, Zhi-Qin John Xu",
+      "rank": "Paper",
+      "sha256": "d8ea376f18d27d0a56613b36fa36e696b41b5e2b634b1247729f10a7cdb676f2",
+      "sourcePdfSha256": "67a67bc17dd6c0368e1dd59cbc7668afbffdfcf18678eaa074cf9b5c517bd7fa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2509.17514v2",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/66a3363ec53f.png",
+      "paper": "https://arxiv.org/abs/2509.17514v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/f8e55d98b0c2569bd0aa25b076e6b3f8-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2509.17514v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 共享输入输出轴上的两种序列模型",
+      "content": {
+        "zh-CN": {
+          "heading": "共享输入输出轴上的两种序列模型",
+          "analysis": "上下结构共用绿色输入映射和投影，浅灰圆角框标出重复块。上排三路注意力与下排蓝灰状态空间子框形成对照，橙色归一化节点帮助定位主干和旁路。",
+          "draw": "把两个模型沿同一输入输出方向上下排列，统一嵌入、投影和末端函数的横坐标。上排展开注意力及前馈支路，下排用深色内框标出状态空间运算，外围单独走门控和残差线。",
+          "revise": "给下排状态空间内的矩阵乘积增大标注间距，加粗细小接线点，使交叉与汇合易于区分。维持两个重复次数、上下归一化位置和所有门控旁路的原始连接。"
+        }
+      }
+    }
+  ]
+}

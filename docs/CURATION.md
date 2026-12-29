@@ -13,7 +13,9 @@ A useful example teaches one decision a reader can transfer to a different paper
 
 ## Coverage
 
-Main collections use Figure 1 in the cited version. The ACL and EMNLP collection includes selected figures and tables from other pages. Oral, Spotlight and Highlight reflect presentation designations. Poster entries were selected for design value. These labels do not confer an award.
+Collections group figures and tables by conference and year. Check each entry for its identifier in the cited version. ACL totals include any entries marked Findings, a separate publication track from the main conference. Use Paper when a paper record is confirmed but its presentation category is unknown. Select Special for thematic collections. Oral, Spotlight and Highlight reflect presentation designations. Poster entries were selected for design value. These labels do not confer an award.
+
+For accepted papers, the year is the conference edition. An OpenReview Submission is a submitted version of an accepted paper, which may still bear an anonymous review header. An arXiv author copy may have different numbering. The cited page, version and figure identifier refer to the actual source used. No unpublished submission is assigned to a venue based on its title alone.
 
 ## Corrections
 

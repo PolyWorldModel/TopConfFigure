@@ -15,8 +15,12 @@ The same distinctions apply when one file contains several types of material. Fo
 ## Source policies
 
 - **PMLR.** Use the proceedings landing page in each entry, include the authors and the original proceedings citation, and link to the original PMLR paper. See the [PMLR publication agreement](https://proceedings.mlr.press/pmlr-license-agreement.html).
-- **ACL Anthology.** The selected ACL and EMNLP papers are ACL publications from 2024, © 2024 Association for Computational Linguistics. See [ACL's copyright policy](https://aclanthology.org/faq/copyright/).
+- **ACL Anthology.** Check the publisher and year of each volume, including Findings. For works published by the Association for Computational Linguistics, retain the copyright year and publisher credit shown in the entry. See [ACL's copyright policy](https://aclanthology.org/faq/copyright/).
+- **OpenReview, ICLR Proceedings and NeurIPS.** Check the individual paper and exact PDF version for explicit CC BY 4.0 terms. For an ICLR proceedings PDF with evidence on OpenReview, confirm that the stated terms cover that exact version. Keep the evidence link in the entry. A conference listing, acceptance decision or downloadable PDF alone is insufficient.
+- **OpenReview Submission.** Use the individual submission record and its version-specific terms. An acceptance decision identifies the conference edition and does not by itself grant a license.
 - **arXiv.** The gallery uses the author's public copy when that record indicates [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Check the individual paper link for version and licensing information. An arXiv posting alone does not establish this license. Figure numbering can differ from the proceedings version. See [arXiv licensing](https://info.arxiv.org/help/license/index.html).
+
+Each admitted entry requires a separate CC BY 4.0 review of the cited version. The conference record identifies the publication. Follow the paper and rightsEvidence links in the catalog to check the version used for the crop, which can differ from the conference copy.
 
 The selected figure region was rendered from the PDF as a PNG. The surrounding page and external caption were omitted. The gallery's interpretations and prompts are separate from the source artwork. Changes to the crop do not change the source data. For reuse, include the authors and title, venue, year, figure identifier, a link to the source, the license and a note about cropping or further edits. Retain any applicable notices.
 

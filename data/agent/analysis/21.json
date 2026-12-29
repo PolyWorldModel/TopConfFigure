@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 21,
+  "pages": 26,
+  "next": "data/agent/analysis/22.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "24366a90f5d9",
+      "title": "Personalized Generation In Large Model Era: A Survey",
+      "authors": "Yiyan Xu, Jinghao Zhang, Alireza Salemi, Xinting Hu, Wenjie Wang, Fuli Feng, Hamed Zamani, Xiangnan He, Tat-Seng Chua",
+      "rank": "Paper",
+      "sha256": "817f47161c9e4b20e906477e2615ec2136997d7f08cd8539826767181bb520d6",
+      "sourcePdfSha256": "891fbdf0bb2f864af011ec762ae27dde28fb548f2555e8c1139892ec7bc07df3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/24366a90f5d9.png",
+      "paper": "https://aclanthology.org/2025.acl-long.1201/",
+      "conference": "https://aclanthology.org/2025.acl-long.1201/",
+      "pdf": "https://aclanthology.org/2025.acl-long.1201.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "实验与分析 个性化生成的六模态时间树",
+      "content": {
+        "zh-CN": {
+          "heading": "个性化生成的六模态时间树",
+          "analysis": "用户输入和基础模型在树根分两层排列，六条柔和彩色主枝沿年份向上生长，细枝末端的描边小框让方法名称与所属模态对应。",
+          "draw": "从底部两个输入框接入三组基础模型，以统一树干分出不同模态的彩色主枝，沿纵向年份虚线安排研究节点，并在分支旁注出个性化条件。",
+          "revise": "拉开文本和图像分支间密集的方法框，移开压在树干上的用户条件文字，维持年份位置、六个模态分支、方法归属和原图灵感来源署名。"
+        }
+      }
+    },
+    {
+      "id": "f534563c0cb9",
+      "title": "Bypass Back-propagation: Optimization-based Structural Pruning for Large Language Models via Policy Gradient",
+      "authors": "Yuan Gao, Zujing Liu, Weizhong Zhang, Bo Du, Gui-Song Xia",
+      "rank": "Paper",
+      "sha256": "70903a06a9a3df38f10a11cf30af5d061b41e42713dfb7a69991dbb89538effc",
+      "sourcePdfSha256": "61c7e2df182d3f84328e30f87d2b4ea9f3bcd8f38a1ac45612f621e9e8efcce6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/f534563c0cb9.png",
+      "paper": "https://aclanthology.org/2025.acl-long.1421/",
+      "conference": "https://aclanthology.org/2025.acl-long.1421/",
+      "pdf": "https://aclanthology.org/2025.acl-long.1421.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验与分析 剪枝方法的三级分类树与文献索引",
+      "content": {
+        "zh-CN": {
+          "heading": "剪枝方法的三级分类树与文献索引",
+          "analysis": "细黑折线按是否更新权重、方法依据和传播需求展开，右侧浅灰格容纳两类剪枝文献，蓝色引用与红色本文方法彼此区分，便于顺枝定位。",
+          "draw": "从左向右布置三级二分树，让每条末端分支正对一个灰色文献格。按结构化与非结构化分行列举文献，只给本文所在条目用红字，并用独立符号标记实验对照。",
+          "revise": "调整右栏密集文献的断行，让作者和年份尽量同排，各格随内容增高并将连接线居中。保持分类层次、黑桃对照标记、空缺项和红色方法所在分支不变。"
+        }
+      }
+    },
+    {
+      "id": "1c40bce26826",
+      "title": "Lifting the Veil on Visual Information Flow in MLLMs: Unlocking Pathways to Faster Inference",
+      "authors": "Hao Yin, Guangzong Si, Zilei Wang",
+      "rank": "Paper",
+      "sha256": "b97401b92443d477094b430228a4be3e23d8b891797967f52d8964dd0b3f3abf",
+      "sourcePdfSha256": "c735f4283c44e58698e68979e19529ae9e475d6d42213cce8030219c9a0f5f2b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2503.13108v1",
+      "venue": "CVPR",
+      "year": 2025,
+      "image": "gallery/2025/CVPR/1c40bce26826.png",
+      "paper": "https://arxiv.org/abs/2503.13108v1",
+      "conference": "https://openaccess.thecvf.com/content/CVPR2025/html/Yin_Lifting_the_Veil_on_Visual_Information_Flow_in_MLLMs_Unlocking_CVPR_2025_paper.html",
+      "pdf": "https://arxiv.org/pdf/2503.13108v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 浅层视觉注入与深层聚合的流向假说",
+      "content": {
+        "zh-CN": {
+          "heading": "浅层视觉注入与深层聚合的流向假说",
+          "analysis": "深蓝、浅蓝和绿色短条区分系统、视觉与指令词元。两道竖虚线分开输入和两组深度示意，紫色下折带与蓝色直带的深浅互换，突出两种主导路径的假设。",
+          "draw": "先竖排三种输入词元，再复制成浅层和深层各一对等高列。用横向蓝带连接视觉位置，以紫带向下弯到指令位置，各阶段用实线标主流、虚线标次流，右侧设独立图例。",
+          "revise": "降低背景宽带的饱和度，让穿过词元的细箭头更清楚。逐层保留蓝紫两种连线的端点、实虚转换和词元排列，并标明这组流向是论文提出的假说。"
+        }
+      }
+    },
+    {
+      "id": "e6d718b92399",
+      "title": "Improving Semantic Understanding in Speech Language Models via Brain-tuning",
+      "authors": "Omer Moussa, Dietrich Klakow, Mariya Toneva",
+      "rank": "Paper",
+      "sha256": "81eb6410502badb50dd26ceb39e56119ed4647bb1641ed9a3856db7300605c99",
+      "sourcePdfSha256": "f72f8b1ca1ed5f2a23cdedcf9adc43ac9a449e03fefa359aeb279a9c160541e9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=KL8Sm4xRn7",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/e6d718b92399.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/95b7a93e60fdfd10cc202f44fd6adf5f-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30063",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/95b7a93e60fdfd10cc202f44fd6adf5f-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验与分析 语音模型脑响应微调与三项预期评价",
+      "content": {
+        "zh-CN": {
+          "heading": "语音模型脑响应微调与三项预期评价",
+          "analysis": "上方用深蓝和金色区分冻结与调优层，右端对照预测和实测脑响应。下方左侧分解特征，右侧用红蓝色标和方向箭头呈现三项指标的预期变化。",
+          "draw": "先在顶栏从语音波形画到预测脑响应，令真实信号经过掩码后接入同一损失。左下展开低层特征与残差比较，右下用两行模型、三列指标排列预期评价示意。",
+          "revise": "为右下各列色标与方向箭头增加距离，放大左下残差公式并明确标出预期结果。保持冻结与微调层的区分、实测信号通路和三项评价各自的改善方向。"
+        }
+      }
+    },
+    {
+      "id": "5af986a15afd",
+      "title": "To Code or Not To Code? Exploring Impact of Code in Pre-training",
+      "authors": "Viraat Aryabumi, Yixuan Su, Raymond Ma, Adrien Morisot, Ivan Zhang, Acyr Locatelli, Marzieh Fadaee, Ahmet Üstün, Sara Hooker",
+      "rank": "Paper",
+      "sha256": "e34071364918342bea16a10f00dda88a280c9bb3657c87579d1849f8741e3fab",
+      "sourcePdfSha256": "45d8f9e4e1d70a5dc7bead9ab25fee34e8c5cc60db7a49bcf7c8ee018ba2a349",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=zSfeN1uAcx",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/5af986a15afd.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/c513d1786f85531fac7050947736265f-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/27667",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/c513d1786f85531fac7050947736265f-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验与分析 代码预训练的数据混合与初始化变量",
+      "content": {
+        "zh-CN": {
+          "heading": "代码预训练的数据混合与初始化变量",
+          "analysis": "中央红蓝渐变框承接三个数据圆柱并指向模型，右上多面体用颜色复现初始化来源。左侧紫青两组清单与右下橙色清单把评测、数据消融和模型消融分开。",
+          "draw": "从底部数据源向上连接混合比例与主模型，另沿外侧铺设同色线路，指向随机、代码和均衡三种初始化图形。用独立列表列出数据变量、模型变量和评估项目。",
+          "revise": "为底部并行的红蓝初始化线增加间隔，提升浅绿色冷却数据箭头的可见性。保留原有数据源到各初始化方案的连接关系、两类消融与评估清单的归属。"
+        }
+      }
+    },
+    {
+      "id": "cef169596b00",
+      "title": "Energy-based Backdoor Defense Against Federated Graph Learning",
+      "authors": "Guancheng Wan, Zitong Shi, Wenke Huang, Guibin Zhang, Dacheng Tao, Mang Ye",
+      "rank": "Paper",
+      "sha256": "0322b1be95dbacdd9c12793a992a63ee4a3dc77035d0eaa3fb7d2487c98dd84d",
+      "sourcePdfSha256": "5221a6944f328112d09e32583e775c5cb0e5aff5b9d5f46458a41dc59fa56695",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=5Jc7r5aqHJ",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/cef169596b00.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/ea64883d500d31738cd39eb49a748fa4-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30953",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/ea64883d500d31738cd39eb49a748fa4-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "实验与分析 图联邦学习防御难点的双栏拆解",
+      "content": {
+        "zh-CN": {
+          "heading": "图联邦学习防御难点的双栏拆解",
+          "analysis": "左侧黑虚框以红绿节点图展示结构和位置差异，右侧浅蓝框并列结构与属性异质性，底部以两块灰色结论框归纳防御难点。",
+          "draw": "把示例图与防御判别示意分为两栏，用一致的节点轮廓对应图结构和属性向量，再用不同色块标记待区分的模型样本及其关系。",
+          "revise": "将右栏双向箭头旁的文字与细波纹分开，扩大两栏结论框内边距，保留红绿节点拓扑、属性向量对应关系和三组模型的原始类别。"
+        }
+      }
+    },
+    {
+      "id": "26bcb37d2efc",
+      "title": "Enhancing Pre-trained Representation Classifiability can Boost its Interpretability",
+      "authors": "Shufan Shen, Zhaobo Qi, Junshu Sun, Qingming Huang, Qi Tian, Shuhui Wang",
+      "rank": "Paper",
+      "sha256": "20f3567ad2d3339dd97d96356a907f20d1419de212f17f151eda69ecd461f114",
+      "sourcePdfSha256": "764e4acdcd87ed87a782d50011bcba6f6c8b29093f1bd1ab9ed16579d9243efe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=GjfIZan5jN",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/26bcb37d2efc.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/dbef234be68d8b170240511639610fd1-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30262",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/dbef234be68d8b170240511639610fd1-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验与分析 可解释语义区域与准确率关系示意",
+      "content": {
+        "zh-CN": {
+          "heading": "可解释语义区域与准确率关系示意",
+          "analysis": "灰白图例统领左侧的语义区域和解释框，两条虚线标出区域的对应。右边圆点与方点分开标注两组模型，沿准确率和可解释性双轴展示相对位置。",
+          "draw": "把表示画成含不规则灰区的白色方框，以虚线映射到灰色解释框，并汇合到评分名称。右侧另设双轴，分别以圆形与方形标出两组模型，只在同组点间画虚线。",
+          "revise": "缩短顶部图例与正文的空隙，错开相邻圆点旁的模型名称。维持各点的相对坐标、组内连线及灰白语义，不为原本无尺度的示意坐标轴添加虚构数值或拟合线。"
+        }
+      }
+    },
+    {
+      "id": "4cd8a42f38fa",
+      "title": "From movement to cognitive maps: recurrent neural networks reveal how locomotor development shapes hippocampal spatial coding",
+      "authors": "Marco P Abrate, Laurenz Muessig, Joshua P Bassett, Hui Min Tan, Francesca Cacucci, Thomas J Wills, Caswell Barry",
+      "rank": "Paper",
+      "sha256": "ccd2f9677c9c039a4d4fac2e0d3264832472ea80725eae974b9827b63ff0ad9c",
+      "sourcePdfSha256": "412e2f9ac1c3c75ccb932b7036b689e95132fa4be0d7fb4ca2f7058d64bd292f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=8bM7MkxJee",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/4cd8a42f38fa.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/f37e77e8155b6baaab5e229914041838-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10011188",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/f37e77e8155b6baaab5e229914041838-Paper-Conference.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验与分析 运动发育聚类与模拟轨迹六格图",
+      "content": {
+        "zh-CN": {
+          "heading": "运动发育聚类与模拟轨迹六格图",
+          "analysis": "上排用红蓝相关矩阵、按年龄着色的三形散点和蓝色信息准则折线展示聚类证据。下排从黑白场景到蓝色轨迹再到像素阵列，把模拟环境和观察联系起来。",
+          "draw": "以两行三列组织证据。首行依次绘制同序双轴矩阵、用点形编码运动类别的二维嵌入、不同簇数下的信息准则。次行展示几何环境、带位置和方向箭头的渐变轨迹及对应灰度视图。",
+          "revise": "放宽散点图区给右下角点形图例留白，把相关系数和年龄色条的标题各自贴近刻度。保留簇数与折线极小值的对应、运动方向和角速度标记，以及位置和像素两套坐标单位。"
+        }
+      }
+    }
+  ]
+}

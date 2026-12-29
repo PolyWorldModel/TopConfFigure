@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 44,
+  "pages": 57,
+  "next": "data/agent/comparison/45.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "f91975ca7e77",
+      "title": "Generalist Equivariant Transformer Towards 3D Molecular Interaction Learning",
+      "authors": "Xiangzhe Kong, Wenbing Huang, Yang Liu",
+      "rank": "Paper",
+      "sha256": "1c540ce4fe981ced8f454bce4d9f1e4e781fa9b27bd99738e3db4086f9d8096e",
+      "sourcePdfSha256": "1987b4dfe07ed761a5c579697222439666620100d99953cc2f4abef3f1ec1c25",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/f91975ca7e77.png",
+      "paper": "https://proceedings.mlr.press/v235/kong24b.html",
+      "conference": "https://proceedings.mlr.press/v235/kong24b.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 分子图表示粒度对照",
+      "content": {
+        "zh-CN": {
+          "heading": "分子图表示粒度对照",
+          "analysis": "虚线把白底画面分成三组，中间并置原子图和块图，青色蛋白质结构提供共同参照。下方灰阶向量与模型框对齐，清楚显示分别编码和统一编码的差异。",
+          "draw": "以同一处结合区域为对照，在左组分开展示蛋白质和小分子模型及向量合并，在中组并排画两种单层图，在右组突出原子集合。沿底边对齐各组输出，用淡绿标出目标模型。",
+          "revise": "提高后两幅结构中灰色圈线的对比度，增加图名与模型框间距，保留分组虚线及相同观察视角，尤其要维持左侧两个向量合并和其余各路独立输出的关系。"
+        }
+      }
+    },
+    {
+      "id": "b97aad13a89a",
+      "title": "Graph Generation with Diffusion Mixture",
+      "authors": "Jaehyeong Jo, Dongki Kim, Sung Ju Hwang",
+      "rank": "Paper",
+      "sha256": "2e724f636c757b0bfebc9303a194998a1fdec77af243ebeb8878b48a856aea04",
+      "sourcePdfSha256": "923fca5bfebf59c06e269e10778a718e4f64682a8a8f9d2e392c1e6df6bb542d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/b97aad13a89a.png",
+      "paper": "https://proceedings.mlr.press/v235/jo24b.html",
+      "conference": "https://proceedings.mlr.press/v235/jo24b.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 红绿拓扑对照与生成时间轴",
+      "content": {
+        "zh-CN": {
+          "heading": "红绿拓扑对照与生成时间轴",
+          "analysis": "上排把两种扩散过程放在同一高度，红色标出预测与终态的不匹配，绿色对应匹配情形，下排用球棍快照串起拓扑变化。",
+          "draw": "沿上缘并列两条状态链，在每条链下放局部预测和最终连边图，用双向符号标识比较关系，再以横向时间轴排出生成快照。",
+          "revise": "为红绿比较框补充不同线型，放大下方时刻分数，保留各图节点连边、断轴及收敛括号覆盖的时间范围。"
+        }
+      }
+    },
+    {
+      "id": "ced74371aee6",
+      "title": "Masked Face Recognition with Generative-to-Discriminative Representations",
+      "authors": "Shiming Ge, Weijia Guo, Chenyu Li, Zhang Junzheng, Yong Li, Dan Zeng",
+      "rank": "Paper",
+      "sha256": "96425352ede5346ddb22580fe5692ef1feff6a6339d3cda95d1fd8df3054cde9",
+      "sourcePdfSha256": "00e17863b7126b94727c8ec590c418ae39ba0a8545bea0edb53ecb9bc57f873c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/ced74371aee6.png",
+      "paper": "https://proceedings.mlr.press/v235/ge24a.html",
+      "conference": "https://proceedings.mlr.press/v235/ge24a.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 口罩人像的三种表征路径",
+      "content": {
+        "zh-CN": {
+          "heading": "口罩人像的三种表征路径",
+          "analysis": "三行都从同一黑白口罩头像开始，蓝色虚线划分方法。空心层叠矩形与斜纹窄条区分处理模块和中间表示，右侧不同图标明确分出重建与身份判断两类输出。",
+          "draw": "按生成、判别、生成转判别的顺序纵向排列三条路径。固定左端输入位置，用字母标记层叠模块，以斜纹条表示中间特征，第一行接重建头像，其余两行接带勾叉的证件图标。",
+          "revise": "给第三行标题与编码器顶部留出间距，将两组证件图标沿同一竖线对齐。保留首行编码与解码的对应关系、第二行直接分类以及末行两个中间表示的顺序。"
+        }
+      }
+    },
+    {
+      "id": "bb6b61c6aa6f",
+      "title": "Multi-Patch Prediction: Adapting Language Models for Time Series Representation Learning",
+      "authors": "Yuxuan Bian, Xuan Ju, Jiangtong Li, Zhijian Xu, Dawei Cheng, Qiang Xu",
+      "rank": "Paper",
+      "sha256": "8f74766b493dcea605474449f298eea1f91662c756a3fe8b9d00c69137b96e95",
+      "sourcePdfSha256": "12b7254f112aff99ebc90e4dfdd2811b4a09b8ca164c7d7a61e021fb7368d4e3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/bb6b61c6aa6f.png",
+      "paper": "https://proceedings.mlr.press/v235/bian24a.html",
+      "conference": "https://proceedings.mlr.press/v235/bian24a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 并列时序解码路径与双阶段学习图",
+      "content": {
+        "zh-CN": {
+          "heading": "并列时序解码路径与双阶段学习图",
+          "analysis": "三列红绿蓝时序从下往上进入共享的蓝色主干，绿色分块解码器单独突出，右侧以同色模块说明两个训练阶段的对应关系。",
+          "draw": "在底部横排三组同尺度信号，按采样、分块和下游任务分层绘制箭头，给序列解码与分块解码不同跨度，另框展开训练阶段。",
+          "revise": "将红色比例注记移离蓝色虚线边框，并让表征文字避开彩色点簇，保持灰色遮挡块数量、预测区间和两阶段输入输出关系。"
+        }
+      }
+    },
+    {
+      "id": "06336aebac8e",
+      "title": "Soft Prompt Recovers Compressed LLMs, Transferably",
+      "authors": "Zhaozhuo Xu, Zirui Liu, Beidi Chen, Shaochen Zhong, Yuxin Tang, Jue Wang, Kaixiong Zhou, Xia Hu, Anshumali Shrivastava",
+      "rank": "Paper",
+      "sha256": "f0c1632409f7dde0a212182615fdb3be865cd6d885d9ff0a7c303ffc748f8077",
+      "sourcePdfSha256": "efccc19708b2ef7e6078e59d344d0ec849084180a0947283c9f7679454ca0e5f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/06336aebac8e.png",
+      "paper": "https://proceedings.mlr.press/v235/xu24s.html",
+      "conference": "https://proceedings.mlr.press/v235/xu24s.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 压缩模型的三组问答对照",
+      "content": {
+        "zh-CN": {
+          "heading": "压缩模型的三组问答对照",
+          "analysis": "三行问题贯穿四种模型设置，蓝色页签指明各列条件，实线与虚线区分完整和压缩模型。浅绿底只落在部分回答上，读者能逐题检查提示带来的变化。",
+          "draw": "排出三行五列的圆角卡片，第一列放问题，其余列按完整模型、压缩模型、硬提示和学习提示排序。把蓝色条件标签叠在首行上缘，逐字对应标出原图中改善的回答。",
+          "revise": "为卡片文字与黑色边框增加内边距，细化虚线并移除顶端孤立横线。保留全部回答原文、稀疏率和绿色标注范围，尤其保持第二行硬提示回答不着色。"
+        }
+      }
+    },
+    {
+      "id": "6a388c824be5",
+      "title": "Equivariant Frames and the Impossibility of Continuous Canonicalization",
+      "authors": "Nadav Dym, Hannah Lawrence, Jonathan W. Siegel",
+      "rank": "Paper",
+      "sha256": "4b22144bb94553d8cd2bb905cc11f00c3727b11cfd9f9b8712303f66c32f47ad",
+      "sourcePdfSha256": "6eb0a519a2b6f223b921127b04b9f4ad881a51d39b5d5debd6bc145695d5d1b9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/6a388c824be5.png",
+      "paper": "https://proceedings.mlr.press/v235/dym24a.html",
+      "conference": "https://proceedings.mlr.press/v235/dym24a.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 猫图旋转前后的不变性对照",
+      "content": {
+        "zh-CN": {
+          "heading": "猫图旋转前后的不变性对照",
+          "analysis": "橙色下箭头把原图与旋转图配成两行，蓝箭头指向规范化后的单图，绿色箭头展开多帧。右侧青蓝套框解释方法的包含关系。",
+          "draw": "把同一线描图标的两种朝向分别送入左右两套流程，左栏展示单个代表和分类概率，右栏展开一组变换并画输出直方图，在外侧另画方法集合的嵌套框。",
+          "revise": "给两组小直方图的纵轴文字留出空间，错开红色均值标签和绿色双向箭头。保留两行相同的百分之九十八示例值、各帧朝向以及最右的集合层级。"
+        }
+      }
+    },
+    {
+      "id": "83e643a94a6a",
+      "title": "Gated Linear Attention Transformers with Hardware-Efficient Training",
+      "authors": "Songlin Yang, Bailin Wang, Yikang Shen, Rameswar Panda, Yoon Kim",
+      "rank": "Paper",
+      "sha256": "654cffdeada74c08835927628a4e4e4badbbf3c565010153351def0d324823fe",
+      "sourcePdfSha256": "a1bcc2c138c81a36cfce7351d0c680792f5ccda250a8bd5ecc40c9e2bbe96ac7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/83e643a94a6a.png",
+      "paper": "https://proceedings.mlr.press/v235/yang24ab.html",
+      "conference": "https://proceedings.mlr.press/v235/yang24ab.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "square",
+      "featured": false,
+      "keywords": "结构对照 注意力状态串行传递与分块并行",
+      "content": {
+        "zh-CN": {
+          "heading": "注意力状态串行传递与分块并行",
+          "analysis": "橙色读入、粉色写回和紫色片上构造共用一排图例，灰色串行框与淡黄叠页分开表达状态递推和块间并行。",
+          "draw": "在上方用水平虚线连接连续状态，把查询键值排在下方、两类输出置顶，下方拆出状态计算和分块并行两幅小图，沿用同一存储图例。",
+          "revise": "拉开上图多条斜箭头的起点并加粗虚线状态链，确保跨块和块内输出各自的依赖、状态下标与读写颜色一一对应。"
+        }
+      }
+    },
+    {
+      "id": "bfe6e88f44f4",
+      "title": "TabLog: Test-Time Adaptation for Tabular Data Using Logic Rules",
+      "authors": "Weijieying Ren, Xiaoting Li, Huiyuan Chen, Vineeth Rakesh, Zhuoyi Wang, Mahashweta Das, Vasant G Honavar",
+      "rank": "Paper",
+      "sha256": "20a2bdcffe0d133704ace15692fc8537ced1493072a2bc56f672bf27e664a9de",
+      "sourcePdfSha256": "9ed5390cc518c8d902a444cf2de7bfd38f755a73797723e802555c45cc67557e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/bfe6e88f44f4.png",
+      "paper": "https://proceedings.mlr.press/v235/ren24b.html",
+      "conference": "https://proceedings.mlr.press/v235/ren24b.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 逻辑规则迁移中的锁定层与可调项",
+      "content": {
+        "zh-CN": {
+          "heading": "逻辑规则迁移中的锁定层与可调项",
+          "analysis": "左右分栏共享由下到上的特征流，绿色、黄色和蓝色模块在目标域一侧部分换成灰锁。红框与问号把读者的注意力从完整谓词引到待调整的阈值。",
+          "draw": "并排画源域和目标域的分类过程，从数值输入和类别编码两路向上合并。在相同高度标出冻结模块，旁边展开两条逻辑表达式，用不同边框区分谓词与逻辑联结符。",
+          "revise": "增大阈值下标和圈注之间的间距，把右栏两个锁与左栏对应操作水平对齐。保留规则中的比较方向、逻辑运算符、待调阈值和规则重要性说明。"
+        }
+      }
+    }
+  ]
+}

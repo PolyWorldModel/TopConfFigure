@@ -1,0 +1,202 @@
+{
+  "purpose": "method",
+  "page": 29,
+  "pages": 29,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "7607aedff70a",
+      "title": "MAGIC: Topology-Aware Analytic Graph Few-Shot Class-Incremental Learning",
+      "authors": "Junlin Chen, Yuhan Wang, Xuefei Wang, Xiao Wang, Ruijie Wang, Jianxin Li",
+      "rank": "Paper",
+      "sha256": "f9f329b711e7aa10770973fbdb1030f8dd3192d26bb7386af94082ca7373b968",
+      "sourcePdfSha256": "980a17b02ed055b47963e9b3c789e54575ddcadddd97cd3e4a1e4e84098ba94a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.04963v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/7607aedff70a.png",
+      "paper": "https://arxiv.org/abs/2610.04963v2",
+      "conference": "https://openreview.net/forum?id=rtgNIphX4H",
+      "pdf": "https://arxiv.org/pdf/2610.04963v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 节点增量扩展与局部标签修正",
+      "content": {
+        "zh-CN": {
+          "heading": "节点增量扩展与局部标签修正",
+          "analysis": "顶行以黄色箭头串起三幅逐渐扩大的节点图，彩色光晕标出蒸馏相关位置。底部把相似度分组与分类器更新拆成两个区域，能追踪先验和标签各自的来源。",
+          "draw": "上排画基础会话到新增会话的图扩展，用问号区分未标注节点。下排左边按相似度分桶并列出成对势，右边从初始分类器分出局部子图，再合流至更新后的分类器。",
+          "revise": "压低节点光晕的饱和度，把右下说明文字与虚线边分开。原样保留各图的边、节点颜色与问号、成对势公式、蒸馏指向及标签修正次序。"
+        }
+      }
+    },
+    {
+      "id": "e72590c6bb8c",
+      "title": "Sudoku: Understanding Spatial Organization of Tissue by Learning to Generate",
+      "authors": "Mo Chen, Junjie Pang, Adi Lin, Erpai Luo, Zhen Li, Yuxiang Li, Tao Qin, Haiguang Liu, Xuegong Zhang, Shaoshuai Li, Lei Wei, Qijin Yin",
+      "rank": "Paper",
+      "sha256": "05c613ec1be750378e69ac80059951cb5d08d87bb4e68e4505e4d6c881b97096",
+      "sourcePdfSha256": "3dab524154ba832e265ec021531b3f3c129b39c285acf1938380613f5e242e63",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.37044v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/e72590c6bb8c.png",
+      "paper": "https://arxiv.org/abs/2611.37044v1",
+      "conference": "https://openreview.net/forum?id=kaRKugVrc5",
+      "pdf": "https://arxiv.org/pdf/2611.37044v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 掩码比例连接空间表征与生成示意",
+      "content": {
+        "zh-CN": {
+          "heading": "掩码比例连接空间表征与生成示意",
+          "analysis": "左边多彩圆点和方块把空间邻域对应到序列，灰色掩码及蓝色去噪层突出信息缺口。中央渐变轴把右侧浅蓝完整观测与浅橙部分观测的用途分开。",
+          "draw": "画出圆形邻域、两级量化和带坐标的序列，逐列对齐掩码前后方块与底部预测分布。右边沿掩码率轴分层，上层展示聚合与检索，下层用圆点变化展示缺失区域补全。",
+          "revise": "增大左上量化框内粗细两级图例，分离左缘多尺度说明与主序列。保留掩码位置、坐标编码、完整观测与部分观测条件以及逐步恢复的先后顺序。"
+        }
+      }
+    },
+    {
+      "id": "49a599801246",
+      "title": "MassAlloc Attention: Let Attention Allocate Its Own Compute",
+      "authors": "Jingze Shi, Zhangyang Peng, Xianduo Li, Yanlin Qi, Xiaotian Lin, Haoxian Chen, Liangdong Wang, Guang Liu, Yuyu Luo",
+      "rank": "Paper",
+      "sha256": "0bd694fc4919cac2ac7fabce15e05583cd19d5eaecd864337b0226aeca804aea",
+      "sourcePdfSha256": "102df5f86758f8ae0349e3015ac885f1d95681f146daa596c2f0a6222e83427f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.32712v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/49a599801246.png",
+      "paper": "https://arxiv.org/abs/2609.32712v1",
+      "conference": "https://openreview.net/forum?id=VB0oDV42rx",
+      "pdf": "https://arxiv.org/pdf/2609.32712v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 三角注意力网格与双向稀疏分配",
+      "content": {
+        "zh-CN": {
+          "heading": "三角注意力网格与双向稀疏分配",
+          "analysis": "中央橙色下三角网格交代可计算的因果区域，左右红蓝虚框分别配向左和向右的次序箭头。橙色保留格与白色跳过格对齐，便于区分打分与后续计算。",
+          "draw": "在中间按查询和键的索引绘制阶梯状因果网格，沿边标记前后向遍历方向。左右各列五个分数格，分别经在线归一化和离线概率行进入保留或跳过的判断。",
+          "revise": "将中央竖排方向说明与格网行号拉开，给左右顶部长箭头留出相同高度。确保分数下标、升降序方向、所有合法格的打分范围及两侧保留位置均与原图一致。"
+        }
+      }
+    },
+    {
+      "id": "ca13d7057f7e",
+      "title": "Graph Hierarchical Recurrence for Long-Range Generalization",
+      "authors": "Stefano Carotti, Marco Pacini, Alessio Gravina, Davide Bacciu, Bruno Lepri, Sebastiano Bontorin",
+      "rank": "Paper",
+      "sha256": "f13edf0755af0f806137a55200192cab9a5979c3e84c520291b2a8b017965df0",
+      "sourcePdfSha256": "183bef598c665f84faa0205bcb3d3186b792c7eeba2b04486e87bfa5c01d0c88",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.18387v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/ca13d7057f7e.png",
+      "paper": "https://arxiv.org/abs/2605.18387v2",
+      "conference": "https://openreview.net/forum?id=JZVaMaxglU",
+      "pdf": "https://arxiv.org/pdf/2605.18387v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 上下层图递归的嵌套时间展开",
+      "content": {
+        "zh-CN": {
+          "heading": "上下层图递归的嵌套时间展开",
+          "analysis": "低层黑色节点图沿下边横排，红色边随步骤展开，上层以紫色节点和橙边构成更小的图。青色向上折线与黄色向下折线分别显示池化和回传。",
+          "draw": "在两个高度重复绘制同一层的节点布局，底层每一组用省略号隔开首末步，上层按慢一层的时间索引排列。以不同颜色标出跨层池化和反池化，右端分别引出两层最终状态。",
+          "revise": "加强浅青向上箭头和底部全局步括线的对比，把高低层时间下标与图边稍微错开。节点相对位置、逐步变色的边及两种递归各自的终止索引都应原样对应。"
+        }
+      }
+    },
+    {
+      "id": "b1def0834b3a",
+      "title": "Tree-Aware Posterior Distillation for Long-Horizon Agentic Reinforcement Learning",
+      "authors": "Heming Zou, Qi Wang, Yixiu Mao, Yun Qu, Yuyi Guo, Zeyuan Liu, Chenglin Li, Weijie Liu, Saiyong Yang, Xiangyang Ji",
+      "rank": "Paper",
+      "sha256": "55e1260fe57bebc0dad7a284968a1bc250355247f6a1b447052fb9a3650e25e7",
+      "sourcePdfSha256": "1c52213b907bdfa8cec796cdf517d991a2f79059f051b4d5209f984fd36b5258",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.23181v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/b1def0834b3a.png",
+      "paper": "https://arxiv.org/abs/2610.23181v2",
+      "conference": "https://openreview.net/forum?id=xmHs4HLScl",
+      "pdf": "https://arxiv.org/pdf/2610.23181v2#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 从前缀树回传到师生分布匹配",
+      "content": {
+        "zh-CN": {
+          "heading": "从前缀树回传到师生分布匹配",
+          "analysis": "蓝箭头沿共享前缀树向外采样，绿箭头沿选中子树回传，红绿叶节点标出终局反馈。右边以星形和空心圆分别标出教师与策略概率，竖向折线将匹配关系具体化。",
+          "draw": "从提示和行为策略开始画一棵含共享前缀的树，在叶节点标记奖励及对错，沿部分分支反向标示回传。将节点信用和当前策略分成上下两行概率条，以相同参考线对齐，再从匹配区引出虚线更新策略。",
+          "revise": "放大树中相向的蓝绿箭头间距，避免遮挡所选节点的信用符号。原样保留各终局奖励和回传范围、教师概率的构造式、二分之一参考线及重复更新的批次数标注。"
+        }
+      }
+    },
+    {
+      "id": "01358fc2a571",
+      "title": "DOPD: Dual On-policy Distillation",
+      "authors": "Xinlei Yu, Gen Li, Qingyi Si, Guibin Zhang, Yuqi Xu, Congcong Wang, Shuai Dong, Kaiwen Tuo, Xiangyu Zeng, Kaituo Feng, Qunzhong Wang, Yang Shi, Xiaobin Hu, Xiangyu Yue, Jiaqi Wang, Shuicheng Yan",
+      "rank": "Paper",
+      "sha256": "7035dfbba019981f3b1722f5d7861f706cdcb17ba9462e2cf947db005c0f4c46",
+      "sourcePdfSha256": "f58a669955b7a69b3e1faaa71d4bebf87eb5e1e8b998172acec3286017b17c58",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=wYpvwm09Fx",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/01358fc2a571.png",
+      "paper": "https://openreview.net/forum?id=wYpvwm09Fx",
+      "conference": "https://openreview.net/forum?id=wYpvwm09Fx",
+      "pdf": "https://openreview.net/pdf?id=wYpvwm09Fx#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 4",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 蓝绿双策略回传与四种蒸馏条件",
+      "content": {
+        "zh-CN": {
+          "heading": "蓝绿双策略回传与四种蒸馏条件",
+          "analysis": "上半部用蓝绿弧线把两种带额外信息的策略连回灰色词元序列。下半部的双色柱先汇成灰色差距柱，再以四行条件表对应蒸馏来源和强度。",
+          "draw": "从原始输入经学生采样画出横向词元序列，右侧并列带额外信息的学生与教师，用不同深浅的回弧标记监督。下排对齐两组概率柱、绝对差值和四种条件组合。",
+          "revise": "将蓝色回弧与上方概率公式再分开一些，为条件表中的同向和反向箭头增大间距。保留绝对差值定义、四种高低组合、对应策略及其原有强度标签。"
+        }
+      }
+    }
+  ]
+}

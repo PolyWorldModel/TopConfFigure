@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 54,
+  "pages": 56,
+  "next": "data/agent/pipeline/55.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "329aec1c87be",
+      "title": "When Self-Belief Misleads: Active Label Acquisition for Reinforcement Learning with Verifiable Rewards",
+      "authors": "Li Wang, Xiaodong Lu, Xiaohan Wang, Yikun Ban, Jiajun Chai, Wei Lin, Tianhao Peng, Guojun Yin",
+      "rank": "Paper",
+      "sha256": "3ad78d002d70d0b358fe24ab1eb6ba3853c1c544fb3f4196d8c7e142ed40bb53",
+      "sourcePdfSha256": "f150b94f5e92761326613dbd5b9aae845f06013910222ef72214b9e7852ca682",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=gTmAU56bNb",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/329aec1c87be.png",
+      "paper": "https://openreview.net/forum?id=gTmAU56bNb",
+      "conference": "https://openreview.net/forum?id=gTmAU56bNb",
+      "pdf": "https://openreview.net/pdf?id=gTmAU56bNb#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 两级可靠性筛选与三路样本去向",
+      "content": {
+        "zh-CN": {
+          "heading": "两级可靠性筛选与三路样本去向",
+          "analysis": "藏蓝、绿、酒红栏头依次区分可靠性分类、二次评分和参数更新。蓝绿灰三种样本框纵向对齐，第一层的高分直达上框，低分才转入二层，使两次选择容易区分。",
+          "draw": "在第一列排布输入批次、分类器和可靠性向量，下面配小型输出表。第二列让高分路径直达伪标签框，余项再分成真实标签与丢弃两支，末列分上下展示策略训练和分类器训练。",
+          "revise": "将两处选取比例标签从水平线上抬起，给低分转入第二层的箭头增色。保留两级筛选的先后关系、伪标签与真实标签各自的训练去向、丢弃分支终点和外侧回流线。"
+        }
+      }
+    },
+    {
+      "id": "be8ff38b5ed3",
+      "title": "CNCGEN: A Dataset and Framework for Machining Process Planning and Toolpath Generation from B-rep Models",
+      "authors": "Xiaolei Zhou, Boyi Lin, Yuchao Feng, Jianwei Zheng",
+      "rank": "Paper",
+      "sha256": "fb5cd6a134b0d968fce85474ebad6d01739da5081e929b17b5005bda61de089e",
+      "sourcePdfSha256": "b9341b000e10e9087c03fcb573eda3840d596f898e75a792a3f226859eac766e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.39738v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/be8ff38b5ed3.png",
+      "paper": "https://arxiv.org/abs/2609.39738v1",
+      "conference": "https://openreview.net/forum?id=ZcTWawQepH",
+      "pdf": "https://arxiv.org/pdf/2609.39738v1#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 加工规划四栏与状态回传回路",
+      "content": {
+        "zh-CN": {
+          "heading": "加工规划四栏与状态回传回路",
+          "analysis": "灰色栏头横向分出四个阶段，绿色物体嵌入、蓝色工序状态和橙色刀路参数依次衔接，最右侧折返线把验证反馈和主流程分开。",
+          "draw": "横排特征识别、工序规划、刀路生成和验证训练四栏，各栏以向下粗箭头串联核心模块。用成排小方格表示中间序列，将状态反馈沿栏间空白接回生成条件。",
+          "revise": "加宽生成与验证之间的走线槽，突出红色验证箭头与灰色状态回路的区别，保留交叉注意力的输入分工、验证器冻结状态及前缀修正的回传方向。"
+        }
+      }
+    },
+    {
+      "id": "8ecadab771b3",
+      "title": "ProgressNet: Sketching and Prompting with a Frozen Text-to-Image Model",
+      "authors": "Arkaprabha Basu, Chaitat Utintu, Yi-Zhe Song",
+      "rank": "Paper",
+      "sha256": "3ee9562673db13b74007c8532e48dc675711a051dd5d55b02ac32c885f1120ca",
+      "sourcePdfSha256": "9503337286234e896939dc07a7089a7c454b5867e81cf2cc96afb7b707c8ab4d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.03512v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/8ecadab771b3.png",
+      "paper": "https://arxiv.org/abs/2610.03512v1",
+      "conference": "https://openreview.net/forum?id=ZJFpeigObi",
+      "pdf": "https://arxiv.org/pdf/2610.03512v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 4",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 草图多轮生成中的记忆准备与注入",
+      "content": {
+        "zh-CN": {
+          "heading": "草图多轮生成中的记忆准备与注入",
+          "analysis": "淡黄区分三行展示保留、白色填充和灰色填充，紫色区把绿色控制网络与生成主干嵌套排列，底部虚线说明本轮输出如何变成下轮输入。",
+          "draw": "左侧分列草图、提示和上一轮输出，按添加、擦除及更新提示三种操作准备记忆。中部绘制成对控制单元和加法节点，右侧连接生成层，从底部画两种调节入口及跨轮回路。",
+          "revise": "把下方实线填充路径与跨轮虚线再拉开些，增大掩码符号和控制层标注。保留擦除区域白填、未确定区域灰填的差别及六层注入说明，勿将三种操作画成连续步骤。"
+        }
+      }
+    },
+    {
+      "id": "d8a9489a8f69",
+      "title": "CyberClear: A Benchmark for LLM Agent Systems on APT Attack Chain Provenance",
+      "authors": "Qi Chen, Fushuo Huo, Hangli Shen, Jingcai Guo, Shuhao Li, Guang Cheng",
+      "rank": "Paper",
+      "sha256": "3e327040520b3cc3d2f93d6dc696958f779068a2f8b0ec4d2a63bf89148cf8fa",
+      "sourcePdfSha256": "73a7733d3cf6f1116f48006ec88ec9a41ba5560aa47c1200018a7d178ca06c3c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=xltpXfyZDL",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/d8a9489a8f69.png",
+      "paper": "https://openreview.net/forum?id=xltpXfyZDL",
+      "conference": "https://openreview.net/forum?id=xltpXfyZDL",
+      "pdf": "https://openreview.net/pdf?id=xltpXfyZDL#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 证据图谱的四阶段编制与复核",
+      "content": {
+        "zh-CN": {
+          "heading": "证据图谱的四阶段编制与复核",
+          "analysis": "蓝色编号嵌进四段灰色箭头栏，虚线列框将提取、制图、自动检查与人工复核分开。中间用缩略图和放大框展示图结构与时间线，自动检查的红绿箭头标出返工和通过两种去向。",
+          "draw": "把数据整理过程分成四个纵栏，在第二栏用一个放大框同步排列节点关系与下方事件时间线。第三栏将四项自动检查排成方阵，顶端用两色箭头标明去向，末栏用逐行勾选展示专家复核。",
+          "revise": "放大第三栏出口的阶段编号，并给时间线与上方虚线连接留出空间。维持两类日志的不同处理路径、自动复核回到第二阶段或转入第四阶段的方向，以及四项人工检查内容。"
+        }
+      }
+    },
+    {
+      "id": "436616dd9bef",
+      "title": "REI: Learning Ideation from Repository Evolution",
+      "authors": "Muyu Zou, Xiang Feng, Yufei Xu, Shanshan Ye, Zulong Chen, Lingyu Mu, Jinxin Hu, Jing Zhang",
+      "rank": "Paper",
+      "sha256": "70360353cd894a8f9fb8375a608ab56fd5a7b54f0b6182df5fca94dd7c1296d0",
+      "sourcePdfSha256": "39a20a9ece56fb1dd92354e1e59823be6d554ebb8f44f01a90660d0dc661371a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.33183v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/436616dd9bef.png",
+      "paper": "https://arxiv.org/abs/2611.33183v1",
+      "conference": "https://openreview.net/forum?id=f5f1OtpnyR",
+      "pdf": "https://arxiv.org/pdf/2611.33183v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 仓库演化学习与分组奖励校正",
+      "content": {
+        "zh-CN": {
+          "heading": "仓库演化学习与分组奖励校正",
+          "analysis": "紫色上栏从提交历史分出策略和奖励模型，绿色下栏用黄蓝绿三行并排对照原始与校正后的分数。星号标出各类别保留项，窄蓝栏另外串起推理时的生成、排序与评估。",
+          "draw": "将历史版本画成带跨节点弧线的时间轴，按成功样本与成败样本组合分出两个学习目标。下排把构想、原始分和校正分按类别对齐，沿底部闭合强化学习回路，右侧独立排列推理步骤。",
+          "revise": "增大类别先验框内的小柱及其文字，给校正分上的星号和升降箭头留白。保留每组构想数量、各组最优项标记、固定参考与奖励模型的连接及策略回传方向。"
+        }
+      }
+    },
+    {
+      "id": "f0e31e736d60",
+      "title": "EnGRICH: Enhancing Generative Reward Modeling with Critiques from Humans",
+      "authors": "Xuancheng Li, Beining Wang, Haitao Li, Heng Wang, Yujia Zhou, Qingyi Pan, Blaze Chen, Yiqun Liu, Min Zhang, Qingyao Ai",
+      "rank": "Paper",
+      "sha256": "3b2825346e5acc333d5969a6a642660aae7dfcb0e790d3126d569c9e8d37f517",
+      "sourcePdfSha256": "f1c8237ecaed1b298307b87dc5244a3f3890580cdf9b916f3fc51fb936de1756",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.05370v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/f0e31e736d60.png",
+      "paper": "https://arxiv.org/abs/2610.05370v2",
+      "conference": "https://openreview.net/forum?id=YMoKcwIb8J",
+      "pdf": "https://arxiv.org/pdf/2610.05370v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 人工评语驱动的联合训练与推理三段图",
+      "content": {
+        "zh-CN": {
+          "heading": "人工评语驱动的联合训练与推理三段图",
+          "analysis": "两条竖虚线将人工监督、过程引导优化和部署隔开。中段蓝色评估模型与下方紫色核验链围绕棕色更新模块布局，火焰和雪花使训练状态易于辨别。",
+          "draw": "两侧窄栏分别纵排人工评语提炼步骤与部署推理，中央宽栏上置评估采样、下置评分准则生成和核验。把引导探索与过程奖励放在二者之间，用折线返回更新目标。",
+          "revise": "加宽中段上下层间距，分开准则更新虚线与策略更新实线。保留两阶段监督学习的冻结条件、三类逐点诊断结果及部署时的模型状态。"
+        }
+      }
+    },
+    {
+      "id": "28ba0b54cc0a",
+      "title": "When Interfaces Speak: Data-Aware Generative UI Harness for Active Interaction",
+      "authors": "Xiaolong Li, Xiaohan Xu, Jinyang Li, Xinnuo Xu, Ge Qu, Nan Huo, Jack Williams, Reynold Cheng",
+      "rank": "Paper",
+      "sha256": "65e2e38d40068d903049e13ebac3c5369a4e7e4424fb356a70b1dc36e342d62d",
+      "sourcePdfSha256": "fa49442c02eb377741d30858fc61818f6a0c7ca25d51a3036852eda9491f36ff",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Mj6Wz4S1Sm",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/28ba0b54cc0a.png",
+      "paper": "https://openreview.net/forum?id=Mj6Wz4S1Sm",
+      "conference": "https://openreview.net/forum?id=Mj6Wz4S1Sm",
+      "pdf": "https://openreview.net/pdf?id=Mj6Wz4S1Sm#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 领域数据到交互任务的三栏设计",
+      "content": {
+        "zh-CN": {
+          "heading": "领域数据到交互任务的三栏设计",
+          "analysis": "三张等宽浅蓝卡片以蓝色圆号串起数据、工具和任务，左栏图标逐级归并为表格，中栏以彩色代码区别查询与动作，右栏用删除线直观呈现参数遮蔽。",
+          "draw": "把构建流程分成三列，在列内用分级小标题控制阅读顺序。先画领域图标、规范化类别与载入结果，再上下放两类工具定义及其检查项，最后串起查询链、参数遮蔽、自然语言请求和任务验证。",
+          "revise": "对齐三列标题基线，给右栏参数中的删除线增加辨识度，底部验证图标与文字留出间隔。保持查询链指向最终动作的方向，保留被遮蔽的参数集合和两类不同的验证项目。"
+        }
+      }
+    },
+    {
+      "id": "6067f1aaf7a8",
+      "title": "EdgeKernelBench: Unified LLM-Driven Kernel Generation for Edge Backends",
+      "authors": "Yuhua Zheng, Xueyi Chen, Xinze Zou, Xin Li, Haoji Hu, Huan Wang",
+      "rank": "Paper",
+      "sha256": "c9a8d0eac6e0ea9616caeeff8e493f35493b7079ca5b29bbbcf46c2a825a3cb5",
+      "sourcePdfSha256": "399c32c295ff8cd007d250e31b5f21aa21eb3b93b3fdf52b88339ff1356657b3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=ANZI83pUJW",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/6067f1aaf7a8.png",
+      "paper": "https://openreview.net/forum?id=ANZI83pUJW",
+      "conference": "https://openreview.net/forum?id=ANZI83pUJW",
+      "pdf": "https://openreview.net/pdf?id=ANZI83pUJW#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 从边缘算子任务到多后端验证",
+      "content": {
+        "zh-CN": {
+          "heading": "从边缘算子任务到多后端验证",
+          "analysis": "三列虚线框分别组织基准构建、生成与评估，中栏浅蓝中间表示接入三种绿色适配器。右侧编号从编译到汇报依次向下，便于追踪同一候选的验收过程。",
+          "draw": "在左栏按来源、静态图转换、审核和任务层级纵排。中央把参考任务与设备描述送入模型，将图、张量和调度表示经适配器接到硬件，右栏按步骤列出验证。",
+          "revise": "加深适配器与设备之间的绿色细线，给左右两列的小字号说明腾出行距。保留三类表示、编译后端与硬件配对，以及先核对正确性再比较性能的顺序。"
+        }
+      }
+    }
+  ]
+}

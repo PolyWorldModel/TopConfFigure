@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 43,
+  "pages": 66,
+  "next": "data/agent/architecture/44.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "45bb6eb4ba41",
+      "title": "Neuro-Symbolic Entity Alignment via Variational Inference",
+      "authors": "Shengyuan Chen, Zheng Yuan, Qinggang Zhang, Wen Hua, Jiannong Cao, Xiao Huang",
+      "rank": "Paper",
+      "sha256": "dcf14581594ce0153245e2dba48e6226b0268236aa514323b4b70eb09cafab71",
+      "sourcePdfSha256": "b21a962bddf863676219f7b55509535583038e0bbd373b18283acad669b2a352",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.04153v2",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/45bb6eb4ba41.png",
+      "paper": "https://arxiv.org/abs/2410.04153v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/85632be2cd69e9a0ef4ba054c096fac9-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2410.04153v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 规则分解与实体嵌入的双路对齐",
+      "content": {
+        "zh-CN": {
+          "heading": "规则分解与实体嵌入的双路对齐",
+          "analysis": "蓝红路径区分两张知识图谱，黄色连线贯穿左右两端。上支将长规则拆成短规则，下支用彩色点云呈现实体嵌入，两支在联合概率图处会合，突出信息来源。",
+          "draw": "将源图和目标图上下排列，以一条实线连接预先匹配的实体。从图对引出符号规则与神经表示两条支路，在右侧合入交替更新模块，再画出增加匹配关系后的图对。",
+          "revise": "为上支规则权重的连乘式单独留行，把下支点云的公式移至无散点处。保留已有匹配与新增匹配的线型差异、两条路径颜色和交替步骤中固定及更新的参数。"
+        }
+      }
+    },
+    {
+      "id": "53a772653191",
+      "title": "Oryx: a Scalable Sequence Model for Many-Agent Coordination in Offline MARL",
+      "authors": "Claude Formanek, Omayma Mahjoub, Louay Ben Nessir, Sasha Abramowitz, Ruan de Kock, Wiem Khlifi, Daniel Rajaonarivonivelomanantsoa, Simon Du Toit, Arnol Fokam, Siddarth Singh, Ulrich Mbou Sob, Felix Chalumeau, Arnu Pretorius",
+      "rank": "Paper",
+      "sha256": "ed7202c382d07d28b50a6326866ae25f7d6a5de0ff4578f7dbfaf3e53de336fe",
+      "sourcePdfSha256": "fa457a68ccc6ffd5a59b6cc93267f4fba1770fc248224a284ab62e7ddb78e6a7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.22151v2",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/53a772653191.png",
+      "paper": "https://arxiv.org/abs/2505.22151v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/efc12560842b25037c6d2d77754239f5-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2505.22151v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 离线多智能体序列的双输出网络",
+      "content": {
+        "zh-CN": {
+          "heading": "离线多智能体序列的双输出网络",
+          "analysis": "左侧蓝底数据集分出两路绿色序列，淡黄编码器位于解码器上方。粉色错层卡片重复时间与智能体维度，使编码观测、策略分布和价值输出可逐项对照。",
+          "draw": "从多帧网格样本引出上下两组观测与动作卡片，用错位叠放表现时间索引。将编码后的观测折返接入解码器上缘，在其右侧各用一个全连接模块连接策略和价值序列。",
+          "revise": "拉宽绿色输入和粉色输出栏，使时间下标与卡片标题分离，缩短编码结果下接解码器的折线。保持两类保留模块的差异、时间先后和两个输出头的各自去向。"
+        }
+      }
+    },
+    {
+      "id": "931ed6981745",
+      "title": "Transformer Copilot: Learning from The Mistake Log in LLM Fine-tuning",
+      "authors": "Jiaru Zou, Yikun Ban, Zihao Li, Yunzhe Qi, Ruizhong Qiu, Ling Yang, Jingrui He",
+      "rank": "Paper",
+      "sha256": "de0b47093eb20b0e7f094dbe487ced4be7aa5ff4459d06775c6c4aa98fb78a26",
+      "sourcePdfSha256": "a223bbf8096034ed55877690a13c0b2b633e532c87d8b33aceb5cfdea70626df",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.16270v2",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/931ed6981745.png",
+      "paper": "https://arxiv.org/abs/2505.16270v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ea8153fc07d892e24057ba09a7d38d0c-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2505.16270v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 错误日志衔接主辅模型的训练与推理",
+      "content": {
+        "zh-CN": {
+          "heading": "错误日志衔接主辅模型的训练与推理",
+          "analysis": "大左栏用浅紫色日志横条连接主模型与下方多层辅助网络，灰箭头标明逐层信息来源。右侧上下小框分别画联合训练回路和预测融合，便于区分两种运行方式。",
+          "draw": "左侧铺开主模型、日志和辅助模型三层，在首尾注意力层旁画出日志输入与右移错误序列的连接。右上用双向更新示意训练，右下并列两条输出送入融合与解码。",
+          "revise": "拉开辅助层内查询、键和值三个端口，为日志下方的新输入标签留足空间。保留错误序列右移标记、跨层连线、主辅两路输出符号和训练更新方向。"
+        }
+      }
+    },
+    {
+      "id": "3f1c878eab2f",
+      "title": "CAT: Circular-Convolutional Attention for Sub-Quadratic Transformers",
+      "authors": "Yoshihiro Yamada",
+      "rank": "Paper",
+      "sha256": "30649ba7999e4a3391ba648453a28c10d31c881696b633c5ee74effc1a683b36",
+      "sourcePdfSha256": "d13e250f99be25bf0dad05ad90b933c4265cedeb74037af6d28f026a03a97c29",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2504.06704v2",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/3f1c878eab2f.png",
+      "paper": "https://arxiv.org/abs/2504.06704v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/d9f8b5abc8e0926539ecbb492af7b2f1-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2504.06704v2#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 从稠密注意力到频域计算的三列演进",
+      "content": {
+        "zh-CN": {
+          "heading": "从稠密注意力到频域计算的三列演进",
+          "analysis": "三列按从下到上的相同数据流排布，粉色底纹指示发生变化的部分，红色算子与彩色矩阵突出循环结构。两支黑色横箭头把映射简化与频域加速分成两步。",
+          "draw": "以标准注意力为左列，中央画由短向量构成的循环矩阵，右列展开双路频域变换、逐元素乘法和逆变换。各列对齐输入输出，并在顶端写出原复杂度。",
+          "revise": "把黑色阶段箭头移到列间留白，露出虚线框边缘和中间张量尺寸。保持彩色元素的循环移位、两路变换接线以及前两列与末列各自的复杂度标注。"
+        }
+      }
+    },
+    {
+      "id": "1d43110f7482",
+      "title": "Wavy Transformer",
+      "authors": "Satoshi Noguchi, Yoshinobu Kawahara",
+      "rank": "Paper",
+      "sha256": "a0bcf5292e4eb4746d97c41167a34674263ca93161dbc2adc952200c587b0556",
+      "sourcePdfSha256": "ddd14f9d1e496c82e5f5f4d41030a83282c1a6c6a213e7d379e7cc3f64dbe100",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2508.12787v2",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/1d43110f7482.png",
+      "paper": "https://arxiv.org/abs/2508.12787v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b7aa34d2d24f9bab3056993b7bfa0f1b-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2508.12787v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 双变量变换块与分层公式气泡",
+      "content": {
+        "zh-CN": {
+          "heading": "双变量变换块与分层公式气泡",
+          "analysis": "左侧虚线框内由下至上叠放浅黄注意力、浅粉加法和浅蓝归一化模块，黑色回线标出两次残差。右侧三只气泡逐层指向算子，成对公式便于跟踪两个变量。",
+          "draw": "把网络块放在左侧窄栏，沿主干从下往上连线，残差绕到左外侧。右栏上下放三只带尖角的公式框，分别对准前馈、归一化与注意力加法，每框对齐两行变量。",
+          "revise": "在前馈公式框与归一化框之间增加行距，把气泡尖端对准对应模块中心。保留两组残差起点、层序上下标、转置符号和归一化分母的全部项。"
+        }
+      }
+    },
+    {
+      "id": "c37934911ee6",
+      "title": "ENMA: Tokenwise Autoregression for Generative Neural PDE Operators",
+      "authors": "Armand Kassaï Koupaï, Lise Le Boudec, Louis Serrano, Patrick Gallinari",
+      "rank": "Paper",
+      "sha256": "ccb0e1fe2c99fbca493ea91149d4273e2b47a7c953a1888f740e9c38ec630ff7",
+      "sourcePdfSha256": "d5bb55a4845f3a7817292413e6699116514e862dde07207817d583357ddf06a1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.06158v3",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/c37934911ee6.png",
+      "paper": "https://arxiv.org/abs/2506.06158v3",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b9155a40314b3e4a6110b4b9dcdf8d57-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2506.06158v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 时空自回归的双层循环",
+      "content": {
+        "zh-CN": {
+          "heading": "时空自回归的双层循环",
+          "analysis": "蓝色编解码模块分居两端，粉色预测网络围绕紫色潜在序列排布。绿色回环分别贴近空间生成和跨帧路径，配合右端堆叠场图区分帧内与时间推进。",
+          "draw": "将不规则网格和初始场序列接入左侧编码器，沿底部铺开潜在帧。居中向上叠放时空预测与空间生成模块，保留掩码格，用长短两条循环路径连接帧内更新和跨帧输出。",
+          "revise": "调深长回路的点线并加大掩码格与紫色已知格的反差，分开右侧输出网格和生成序列的时间标注。保留初始帧数、预测时长及两层自回归各自的反馈端点。"
+        }
+      }
+    },
+    {
+      "id": "d1623f485959",
+      "title": "MFlowAudio: Efficient Text-to-Audio Synthesis via Mamba-based Stateful Flow Matching",
+      "authors": "Hao Dai, Panyu Chen, Jagmohan Chauhan",
+      "rank": "Paper",
+      "sha256": "d3e970e41f7637324421e4658e21ec5206c8725a89ab95f3ece2faaf47061100",
+      "sourcePdfSha256": "377916837f45e4ecec1ec1143d95949ebe4ef6a3429fe2fe230cec5aac4073f2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.41852v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/d1623f485959.png",
+      "paper": "https://arxiv.org/abs/2610.41852v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/152369",
+      "pdf": "https://arxiv.org/pdf/2610.41852v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 音频生成主干与双向扫描展开图",
+      "content": {
+        "zh-CN": {
+          "heading": "音频生成主干与双向扫描展开图",
+          "analysis": "青、红、蓝页签依次标记音频流程、核心块和扫描机制。中央时间与通道模块并排，右侧用蓝色横箭头和红色竖箭头对应同一张潜在表示热图，便于区分两个轴。",
+          "draw": "左栏把编码器、潜变量、核心块和解码器串起，噪声从侧面以虚线输入。中栏展开时间与通道分支并在加法节点汇合，右栏将两套扫描小图分别靠热图左侧和底边放置，沿图外标出遍历方向。",
+          "revise": "放大右侧热图的坐标和扫描框内部字母，移动中栏残差回路线使其避开条件输入。维持蓝横红竖的方向对应、噪声输入虚线及各加法节点的先后位置。"
+        }
+      }
+    },
+    {
+      "id": "53169a4a556e",
+      "title": "BSTabDiff: Block-Subunit Diffusion Priors for High-Dimensional Tabular Data Generation",
+      "authors": "Al Zadid Sultan Bin Habib, Md Younus Ahamed, Prashnna Gyawali, Gianfranco Doretto, Donald A. Adjeroh",
+      "rank": "Paper",
+      "sha256": "4252f2110425feac4281a031c91344f227fd497b13d822f09b09cc8f81b11129",
+      "sourcePdfSha256": "d2ab16d91f19758da0c6fea41bdb82dfb39c4129281423ec07504b01038d2d46",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.09257v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/53169a4a556e.png",
+      "paper": "https://arxiv.org/abs/2606.09257v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/151140",
+      "pdf": "https://arxiv.org/pdf/2606.09257v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 分块潜变量解码与缺失掩码汇流",
+      "content": {
+        "zh-CN": {
+          "heading": "分块潜变量解码与缺失掩码汇流",
+          "analysis": "上方浅蓝色容器集中呈现深蓝椭圆潜变量，向下扇出三个公式框，向右引出桃色虚框掩码。底部两张蓝灰小表横向对照，让特征排序和缺失处理在输出处汇合。",
+          "draw": "先画标签先验进入分块潜变量框的横向箭头，从框底分派到首、次、末三个解码块。将逆分布运算置于各块下半部，底部并排画规范空间表与置换输出表，另从右上掩码垂直接入输出。",
+          "revise": "增加公式框内上下两行的行距，并将中间的特征置换标记与两端表格的中心线对齐。保留每块逆分布函数的下标、掩码比特顺序及直接通往输出表的竖箭头。"
+        }
+      }
+    }
+  ]
+}

@@ -83,7 +83,7 @@
     "ko"
   ],
   "fallback": "zh-CN",
-  "size": 1851,
+  "size": 3267,
   "full_language_entries": 12,
   "facets": {
     "category": [
@@ -112,6 +112,7 @@
       "wide"
     ],
     "venue": [
+      "AAAI",
       "ACL",
       "CVPR",
       "EMNLP",
@@ -120,13 +121,17 @@
       "NeurIPS"
     ],
     "year": [
+      2023,
       2024,
       2025,
-      2026
+      2026,
+      2027
     ],
     "rank": [
+      "Findings",
       "Highlight",
       "Oral",
+      "Paper",
       "Poster",
       "Special",
       "Spotlight"
@@ -146,7 +151,7 @@
         "ja": "エージェント間のやり取り",
         "ko": "에이전트 상호작용"
       },
-      "count": 82,
+      "count": 214,
       "first": "data/agent/agents/01.json"
     },
     "analysis": {
@@ -156,7 +161,7 @@
         "ja": "実験と分析",
         "ko": "실험 및 분석"
       },
-      "count": 156,
+      "count": 207,
       "first": "data/agent/analysis/01.json"
     },
     "architecture": {
@@ -166,7 +171,7 @@
         "ja": "ネットワーク構造",
         "ko": "네트워크 구조"
       },
-      "count": 154,
+      "count": 522,
       "first": "data/agent/architecture/01.json"
     },
     "comparison": {
@@ -176,7 +181,7 @@
         "ja": "構造の比較",
         "ko": "구조 비교"
       },
-      "count": 251,
+      "count": 450,
       "first": "data/agent/comparison/01.json"
     },
     "convergence": {
@@ -196,7 +201,7 @@
         "ja": "分布と散布図",
         "ko": "분포와 산점도"
       },
-      "count": 99,
+      "count": 107,
       "first": "data/agent/distribution/01.json"
     },
     "geometry": {
@@ -206,7 +211,7 @@
         "ja": "グラフと幾何",
         "ko": "그래프와 기하"
       },
-      "count": 190,
+      "count": 237,
       "first": "data/agent/geometry/01.json"
     },
     "heatmap": {
@@ -216,7 +221,7 @@
         "ja": "ヒートマップ",
         "ko": "히트맵"
       },
-      "count": 46,
+      "count": 51,
       "first": "data/agent/heatmap/01.json"
     },
     "inference": {
@@ -226,7 +231,7 @@
         "ja": "学習と推論",
         "ko": "학습과 추론"
       },
-      "count": 151,
+      "count": 214,
       "first": "data/agent/inference/01.json"
     },
     "method": {
@@ -236,7 +241,7 @@
         "ja": "手法と過程",
         "ko": "방법과 과정"
       },
-      "count": 6,
+      "count": 230,
       "first": "data/agent/method/01.json"
     },
     "metrics": {
@@ -246,7 +251,7 @@
         "ja": "複数指標の比較",
         "ko": "지표 비교"
       },
-      "count": 120,
+      "count": 138,
       "first": "data/agent/metrics/01.json"
     },
     "pipeline": {
@@ -256,7 +261,7 @@
         "ja": "アルゴリズムの流れ",
         "ko": "알고리즘 흐름"
       },
-      "count": 203,
+      "count": 441,
       "first": "data/agent/pipeline/01.json"
     },
     "radar": {
@@ -266,7 +271,7 @@
         "ja": "レーダーチャート",
         "ko": "방사형 차트"
       },
-      "count": 18,
+      "count": 19,
       "first": "data/agent/radar/01.json"
     },
     "result": {
@@ -276,7 +281,7 @@
         "ja": "実験結果",
         "ko": "실험 결과"
       },
-      "count": 4,
+      "count": 10,
       "first": "data/agent/result/01.json"
     },
     "table": {
@@ -286,7 +291,7 @@
         "ja": "論文の表",
         "ko": "논문 표"
       },
-      "count": 2,
+      "count": 8,
       "first": "data/agent/table/01.json"
     },
     "task": {
@@ -296,7 +301,7 @@
         "ja": "タスクの説明",
         "ko": "과제 예시"
       },
-      "count": 113,
+      "count": 149,
       "first": "data/agent/task/01.json"
     },
     "tradeoffs": {
@@ -306,7 +311,7 @@
         "ja": "資源と性能",
         "ko": "자원과 성능"
       },
-      "count": 148,
+      "count": 162,
       "first": "data/agent/tradeoffs/01.json"
     }
   }

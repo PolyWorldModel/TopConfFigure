@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 12,
+  "pages": 27,
+  "next": "data/agent/agents/13.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "e618f5f7f8c7",
+      "title": "DARS: Dynamic Action Re-Sampling to Enhance Coding Agent Performance by Adaptive Tree Traversal",
+      "authors": "Vaibhav Aggarwal, Ojasv Kamal, Abhinav Japesh, Zhijing Jin, Bernhard Schölkopf",
+      "rank": "Paper",
+      "sha256": "e5697aeb602ad9203db982fbc53d99b45e977f0a63e0c0ddc1cdfec52d7adf5b",
+      "sourcePdfSha256": "0893eb9e47c80ab21e976d0028e53cffa31bc3996836eaebb6024fcec19ab986",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/e618f5f7f8c7.png",
+      "paper": "https://aclanthology.org/2025.acl-long.973/",
+      "conference": "https://aclanthology.org/2025.acl-long.973/",
+      "pdf": "https://aclanthology.org/2025.acl-long.973.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 补丁生成与评审的双层流程及动作扩展",
+      "content": {
+        "zh-CN": {
+          "heading": "补丁生成与评审的双层流程及动作扩展",
+          "analysis": "上方绿蓝粉三段重复排列，反馈线把两条生成轨迹联系起来。下方蓝色评分表指向黄色评审框，右边独立放大生成器与选择器，区分动作选择和补丁评审。",
+          "draw": "把输入分成两条复现、定位与修复路径，在两行之间画回传反馈。下半幅让多个候选补丁和双维评分表汇入评审模型，右侧另设纵向细节栏展示动作采样与选择。",
+          "revise": "缩小右栏标题，为选择准则和候选动作文字腾出空间，并放大评审框的分数行。保留轨迹反馈的方向、风险与修复两套分值映射和最终补丁编号。"
+        }
+      }
+    },
+    {
+      "id": "767b16f3bf6c",
+      "title": "Dynamic Personality in LLM Agents: A Framework for Evolutionary Modeling and Behavioral Analysis in the Prisoner's Dilemma",
+      "authors": "Weiqi Zeng, Bo Wang, Dongming Zhao, Zongfeng Qu, Ruifang He, Yuexian Hou, Qinghua Hu",
+      "rank": "Findings",
+      "sha256": "06605bfc4631efc459d244024efbdf2ac49501469eb7b48075b1375ae2d26187",
+      "sourcePdfSha256": "704ff91cf0631df783a1ad208d71fad31c060e206e835de6291083b8d904ad19",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/767b16f3bf6c.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.1185/",
+      "conference": "https://aclanthology.org/2025.findings-acl.1185/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.1185.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 从双人博弈到群体人格选择",
+      "content": {
+        "zh-CN": {
+          "heading": "从双人博弈到群体人格选择",
+          "analysis": "左侧用放大表格展示一局的多轮互动，浅绿和浅红分辨两种行为，右侧沿收益排序排列彩色小人，底部长线把筛选结果送回下一代。",
+          "draw": "先并列画出多组双人对局，放大其中一组，以镜像表头记录人格、行为与收益。右侧将排序队列分成复制和淘汰两路，用底边回线表示重新配对。",
+          "revise": "增加回合表内两列收益的间隔，放大人格变化提示和淘汰符号旁的文字。保持个体颜色、原有总收益、上下各半的筛选比例及随机重组方向。"
+        }
+      }
+    },
+    {
+      "id": "6e81d8557904",
+      "title": "A Fully Generative Motivational Interviewing Counsellor Chatbot for Moving Smokers Towards the Decision to Quit",
+      "authors": "Zafarullah Mahmood, Soliman Ali, Jiading Zhu, Mohamed Abdelwahab, Michelle Yu Collins, Sihan Chen, Yi Cheng Zhao, Jodi Wolff, Osnat C. Melamed, Nadia Minian, Marta Maslej, Carolynne Cooper, Matt Ratto, Peter Selby, Jonathan Rose",
+      "rank": "Findings",
+      "sha256": "fec6b30296e0f9d59d61acabc4d9f7912dbd79dcbf2a392ccc6aa9a5a0822514",
+      "sourcePdfSha256": "230e71751656c8aad6e5b1f7b80d3ca30ac74ae1cf708fc6dc64a0c5383a2552",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/6e81d8557904.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.1283/",
+      "conference": "https://aclanthology.org/2025.findings-acl.1283/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.1283.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 对话记录下方的观察与监督回路",
+      "content": {
+        "zh-CN": {
+          "heading": "对话记录下方的观察与监督回路",
+          "analysis": "用户与咨询机器人分居两端，灰蓝气泡在中间形成对话记录。青绿色底将观察者与咨询端连为一体，白色折箭头另行标明监督方向。",
+          "draw": "把谈话双方放在左右圆角卡内，让发言箭头各自指向中间的对应气泡。下方叠放审核、偏题识别与结束识别模块，用折箭头将记录经观察者接回咨询端。",
+          "revise": "收窄左下青色空区并缩小白色折箭头的宽度，为观察者标签留出横向空间。保留咨询端的提示标记、三类观察角色及监督回路的方向。"
+        }
+      }
+    },
+    {
+      "id": "2b716501d902",
+      "title": "MegaAgent: A Large-Scale Autonomous LLM-based Multi-Agent System Without Predefined SOPs",
+      "authors": "Qian Wang, Tianyu Wang, Zhenheng Tang, Qinbin Li, Nuo Chen, Jingsheng Liang, Bingsheng He",
+      "rank": "Findings",
+      "sha256": "72b4289a440a40c88e91a0c54064a51f824e49b44f375a9310757e9c5e538e21",
+      "sourcePdfSha256": "131b19fdc93625b6217e8dba6d0609c43b141100a432985955f45d74e1daa75a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/2b716501d902.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.259/",
+      "conference": "https://aclanthology.org/2025.findings-acl.259/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.259.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 分层招募与并行协作网络",
+      "content": {
+        "zh-CN": {
+          "heading": "分层招募与并行协作网络",
+          "analysis": "橙、蓝、绿竖向色带区分三级组织，组内黑色双向箭头与跨组的彩色连线分工明确。右侧图例拆出角色和动作，底部存储栏交代各组共享的资源。",
+          "draw": "从最左的用户与负责人起笔，沿浅色竖带逐级展开任务组。同层并行小组上下对齐，用环形连线表现组内对话，以不同色箭头表现任务拆分和监督，在下方横排存储模块。",
+          "revise": "把第二层下组的招募气泡向下移，给紧邻的跨层箭头留白。保留管理者和普通成员的颜色区分、双向与单向箭头、并行分组及函数调用清单。"
+        }
+      }
+    },
+    {
+      "id": "360c50b49d8b",
+      "title": "CROSSAGENTIE: Cross-Type and Cross-Task Multi-Agent LLM Collaboration for Zero-Shot Information Extraction",
+      "authors": "Meng Lu, Yuzhang Xie, Zhenyu Bi, Shuxiang Cao, Xuan Wang",
+      "rank": "Findings",
+      "sha256": "82103a5528298329edd17bb4f9cc57b113f6b1b2e92a3f36567f93a10a175dbc",
+      "sourcePdfSha256": "7cd2e2e766e39e4190db19843577d408fae0a63eb9d919dc8d99df2f57133ff1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/360c50b49d8b.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.718/",
+      "conference": "https://aclanthology.org/2025.findings-acl.718/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.718.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 三栏放大多智能体抽取与消歧",
+      "content": {
+        "zh-CN": {
+          "heading": "三栏放大多智能体抽取与消歧",
+          "analysis": "左栏紫箭头串起原句和抽取表，中栏黄绿粉三段纵向拆解协作。右侧同色区域按行放大冲突、组内讨论与跨组修正，读者能循着颜色追踪同一个案例。",
+          "draw": "在左侧先交代输入与结构化输出，再向右展开三段协作。给实体组和关系组配不同底色，把判定表、讨论气泡和双向修正分别与对应阶段水平对齐，底部单列微调后的推理过程。",
+          "revise": "为右栏组内讨论增大行距，将底部竖排单模型标签改成横排并拓宽框体。保留实体和关系的正误标记、空值、双向修正方向及模板微调到单模型的连线。"
+        }
+      }
+    },
+    {
+      "id": "f01b9455c598",
+      "title": "Identifying Collective Intelligence Factor in LLM Agent Groups for Generalizable Multi-Agent System Design",
+      "authors": "Zhilun Zhou, Zihan Liu, Jiahe Liu, Yihan Wang, Qingyu Shao, Fengli Xu, Depeng Jin, Yong Li",
+      "rank": "Findings",
+      "sha256": "f80daa8b9d5db44e25c34b9fcd06ebd2c00301ecbac26fb9b3a97074a2f46f81",
+      "sourcePdfSha256": "5e988bc21fcbbef5f8164017de24abc4a34862dd5b5e856e18fdf1d4d3082638",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2026,
+      "image": "gallery/2026/ACL/f01b9455c598.png",
+      "paper": "https://aclanthology.org/2026.findings-acl.624/",
+      "conference": "https://aclanthology.org/2026.findings-acl.624/",
+      "pdf": "https://aclanthology.org/2026.findings-acl.624.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 从人类群体类比到智能体分组测评",
+      "content": {
+        "zh-CN": {
+          "heading": "从人类群体类比到智能体分组测评",
+          "analysis": "左半用对应的人物与机器人网络建立类比，黄色圆形内的红色问号标出待检验假设。右半由灰、橙、黄三栏展示群组测试、因子计算和新任务预测，重复的拓扑便于对照。",
+          "draw": "用上下两行分别绘制人类和智能体交互网络，让实线和虚线经各自的因子圆指向同一任务清单。用竖虚线隔开实验区，在测试栏与计分栏按相同行序绘出各组网络。",
+          "revise": "拉宽测试栏内网络与任务之间的空隙，错开连线端点以便追踪多对多映射。保持各组节点颜色、拓扑、对应因子数值和待验证因子旁的问号，勿将预测任务并入已测任务。"
+        }
+      }
+    },
+    {
+      "id": "da7f520212d6",
+      "title": "AvatarGPT: All-in-One Framework for Motion Understanding, Planning, Generation and Beyond",
+      "authors": "Zixiang Zhou, Yu Wan, Baoyuan Wang",
+      "rank": "Paper",
+      "sha256": "32c699d5d92fa5db3bce1d89fcacb5866449f7cfcad4ee286ffe09df4ad677f7",
+      "sourcePdfSha256": "42a5cc6b7d32806d5fb753f5a54e0859d12dc6c0cf4eef4bd0c37679d9e07ebf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2311.16468v1",
+      "venue": "CVPR",
+      "year": 2024,
+      "image": "gallery/2024/CVPR/da7f520212d6.png",
+      "paper": "https://arxiv.org/abs/2311.16468v1",
+      "conference": "https://openaccess.thecvf.com/content/CVPR2024/html/Zhou_AvatarGPT_All-in-One_Framework_for_Motion_Understanding_Planning_Generation_and_Beyond_CVPR_2024_paper.html",
+      "pdf": "https://arxiv.org/pdf/2311.16468v1#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 从办公室动作指令到连续姿态的分解图",
+      "content": {
+        "zh-CN": {
+          "heading": "从办公室动作指令到连续姿态的分解图",
+          "analysis": "灰底对话区给出用户意图，中间两组蓝色任务框各带三行桃色步骤和姿态缩略图。右边把黄橙人形叠在同一地面上，配合四色箭头图例区分规划、拆解、生成与动作衔接。",
+          "draw": "左侧放一问一答的圆角气泡，沿顶部用蓝色弯箭头串联两段任务。每段向下分出三个步骤，逐行用空心箭头连接对应的姿态序列，最后用紫色弯箭头接到整段动作说明与合成图。",
+          "revise": "加宽两栏步骤文字的行距，为红色向下箭头留出独立通道。维持两段任务与六个步骤的原有配对、每组姿态顺序和四色箭头定义，避免把同一动作的连续姿态拆成多个角色。"
+        }
+      }
+    },
+    {
+      "id": "0f8198535e9d",
+      "title": "MAESTRO: Open-Ended Environment Design for Multi-Agent Reinforcement Learning",
+      "authors": "Mikayel Samvelyan, Akbir Khan, Michael Dennis, Minqi Jiang, Jack Parker-Holder, Jakob Foerster, Roberta Raileanu, Tim Rocktäschel",
+      "rank": "Paper",
+      "sha256": "60eb43e01e6d92bc1bc6cf5b3c13273a439ca94995e2d71b67a094afc1f6c2cb",
+      "sourcePdfSha256": "0bf00ecfdd12ea586519eaf60a095f4d4bff6b94f00e11c8a631e8dca5156051",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2303.03376v1",
+      "venue": "ICLR",
+      "year": 2023,
+      "image": "gallery/2023/ICLR/0f8198535e9d.png",
+      "paper": "https://arxiv.org/abs/2303.03376v1",
+      "conference": "https://iclr.cc/virtual/2023/poster/11250",
+      "pdf": "https://arxiv.org/pdf/2303.03376v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 搭档种群与环境缓存的配色索引",
+      "content": {
+        "zh-CN": {
+          "heading": "搭档种群与环境缓存的配色索引",
+          "analysis": "上半部以红色学生机器人为中心，评估和训练从两侧接入，下半部按机器人颜色垂直对应各自的迷宫缓存。实线和虚线区分训练流与个体取放。",
+          "draw": "在中间放大学生智能体，两侧分别摆放新环境评估和优先训练的配对样例。把搭档群体横排在虚框中，每位搭档下方叠放同色环境卡片，并连出抽取、存入和更新路径。",
+          "revise": "将学生快照的虚线移到说明文字旁，给缓存更新折线预留垂直通道。维持橙色受评搭档与被更新缓存的配对、蓝色训练样例及高遗憾值优先的说明。"
+        }
+      }
+    }
+  ]
+}

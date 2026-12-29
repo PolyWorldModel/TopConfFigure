@@ -1,7 +1,7 @@
 {
   "purpose": "task",
   "page": 8,
-  "pages": 15,
+  "pages": 19,
   "next": "data/agent/task/09.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -12,37 +12,6 @@
     "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
   },
   "items": [
-    {
-      "id": "81664ad8afd2",
-      "title": "Algorithms with Calibrated Machine Learning Predictions",
-      "authors": "Judy Hanwen Shen, Ellen Vitercik, Anders Wikum",
-      "rank": "Spotlight",
-      "sha256": "3f5440f9b73f437748360ae2467ace133ab3bafa2ee277190d5e0f6d5687d8f1",
-      "sourcePdfSha256": "18df64974030a5102908bd49ae47cdfeea29e589d0ebce85bacad0f069fbe850",
-      "license": "CC-BY-4.0",
-      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
-      "venue": "ICML",
-      "year": 2025,
-      "image": "gallery/2025/ICML/81664ad8afd2.png",
-      "paper": "https://proceedings.mlr.press/v267/shen25f.html",
-      "conference": "https://icml.cc/virtual/2025/poster/45433",
-      "pdf": "",
-      "pdfPage": 6,
-      "reference": "Figure 1",
-      "version": "PMLR",
-      "category": "task",
-      "layout": "landscape",
-      "featured": false,
-      "keywords": "",
-      "content": {
-        "zh-CN": {
-          "heading": "双层概率轴上的六项作业重排",
-          "analysis": "两条概率轴共用三根竖虚线，分别标出零点、分界值和右端点。上层六个预测叉点各指向一个编号框，下层各区间汇到单个叉点再分出三根箭头，展现粗粒度预测下的排序变化。",
-          "draw": "画出上下两种校准粒度的作业排序。上轴给六个独立概率各放叉号和向上编号框，以折线将两个区间各自收拢到下轴代表点，再向下扇出原有编号。",
-          "revise": "加宽左侧三个密排编号框的间隙，用短斜箭头保持原叉点位置。将下方两组三叉箭线与区间汇聚线区分粗细，逐项核对上下编号顺序和分界值所在竖线。"
-        }
-      }
-    },
     {
       "id": "99aec0419a60",
       "title": "Quantifying Frontier LLM Capabilities for Container Sandbox Escape",
@@ -257,6 +226,37 @@
           "analysis": "左侧数据库、语言模型和评分策略纵向串联。右侧以培养皿和趋势图标区分两类任务，叠放的热图与单幅热图并排，下方分列散点示例和指标清单。",
           "draw": "把基准概览分成一窄两宽三列，左列画模型来源和评分入口，中列叠放示意热图并配双色散点，右列放单张热图和独立指标框。",
           "revise": "将左右热图的前景矩阵顶边对齐，叠层向后错开且不遮坐标名。放大下方散点图例，让蓝菱形和橙方块在缩印后仍可辨。"
+        }
+      }
+    },
+    {
+      "id": "9e519a25106f",
+      "title": "Learning to Solve Differential Equation Constrained Optimization Problems",
+      "authors": "Vincenzo Di Vito, Mostafa Mohammadian, Kyri Baker, Ferdinando Fioretto",
+      "rank": "Spotlight",
+      "sha256": "5c4c0a02418446c2242fc5e60c27da30d6da2ef160cb08b8972388582af16dac",
+      "sourcePdfSha256": "7e2b29d70af1928cc53f36670bd2c3ac36b0ce732486bb5a204608b997f02ecf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.01786",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/9e519a25106f.png",
+      "paper": "https://arxiv.org/abs/2410.01786",
+      "conference": "https://iclr.cc/virtual/2025/poster/29404",
+      "pdf": "https://arxiv.org/pdf/2410.01786#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "time",
+      "content": {
+        "zh-CN": {
+          "heading": "四节点电网与两侧状态曲面",
+          "analysis": "黑线把两个白色发电节点与两个深灰负荷节点连成环。两侧彩色曲面经箭头指向发电机，棕色状态量与蓝色决策量用匹配的下标标出各自归属。",
+          "draw": "将电网简化为四节点闭环，白点外接发电机图标，灰点旁放楼宇。左右各嵌入带色标的状态曲面，以箭头引向对应机组，用两种字色区分状态和输出。",
+          "revise": "把左侧状态符号从曲面坐标框移到箭头旁，放大两处小色标的刻度。调整发电机与节点间的间距，核对两组状态和输出的下标仍一一对应。"
         }
       }
     }

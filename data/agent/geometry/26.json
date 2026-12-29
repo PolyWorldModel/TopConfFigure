@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 26,
+  "pages": 30,
+  "next": "data/agent/geometry/27.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "5d5d035baced",
+      "title": "Temporal superposition and feature geometry of RNNs under memory demands",
+      "authors": "Pratyaksh Sharma, Alexandra M Proca, Lucas Prieto, Pedro A. M. Mediano",
+      "rank": "Paper",
+      "sha256": "0ac1fb797917a6127ed1a9b72b1e40717135caf5b9f2893d95a50abc8543c619",
+      "sourcePdfSha256": "855119eb39ef3a4820e2c9d2512d68ed1322b0699301933d6d85f13eb5ac3ba5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=7cMzTpbJHC",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/5d5d035baced.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/bfcb583d225b1db8d3ca2331f6785774-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10011279",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/bfcb583d225b1db8d3ca2331f6785774-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "图与几何 空间与时间叠加的向量投影",
+      "content": {
+        "zh-CN": {
+          "heading": "空间与时间叠加的向量投影",
+          "analysis": "形状编码特征种类，红至绿的色阶编码新旧程度，中间两幅共原点向量图分开展示这两个维度，右侧小图再分解干扰类型。",
+          "draw": "先画按特征和年龄排列的符号表，用同色异形端点表示空间分布，用同形异色端点表示时间轨迹，最右并列两类干扰的几何示意。",
+          "revise": "加深浅黄色端点的外轮廓，错开向量旁的字母与虚线，保留向量夹角、新旧顺序、投影辅助线和灰色未展示区域。"
+        }
+      }
+    },
+    {
+      "id": "bd7f02d02c0d",
+      "title": "Why DPO is a Misspecified Estimator and How to Fix It",
+      "authors": "Aditya Gopalan, Sayak Ray Chowdhury, Debangshu Banerjee",
+      "rank": "Paper",
+      "sha256": "ffb5912d5c2c0e5da178d2298d2f8ae215a446a2611d38bc17774f48fd13b05c",
+      "sourcePdfSha256": "2019995765a48bf82deedcfab14becea047fdb6977bd5baa18196eecc8a2b1ab",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.20413v1",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/bd7f02d02c0d.png",
+      "paper": "https://arxiv.org/abs/2510.20413v1",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008563",
+      "pdf": "https://arxiv.org/pdf/2510.20413v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 奖励流形投影与局部线性放大图",
+      "content": {
+        "zh-CN": {
+          "heading": "奖励流形投影与局部线性放大图",
+          "analysis": "左侧橙色箭头从黑点落到绿色曲线的不同位置，灰色引线展开局部区域，右图用蓝色虚线和交点表示额外自由度与理想解之间的关系。",
+          "draw": "在左边的平滑曲线上标出多个候选投影点，用同一黑点连接各投影，再将矩形窗口放大到右侧，以绿色直线和蓝色虚线展示局部几何。",
+          "revise": "把橙色说明移到两条投影箭头外侧，适当增粗放大框的灰色引线，保留真值、参考点、理想解、两种方向线和局部线性近似的标识。"
+        }
+      }
+    },
+    {
+      "id": "6e628503c615",
+      "title": "Calibrating Multimodal Learning",
+      "authors": "Huan Ma, Qingyang Zhang, Changqing Zhang, Bingzhe Wu, Huazhu Fu, Joey Tianyi Zhou, Qinghua Hu",
+      "rank": "Paper",
+      "sha256": "3d640425a169082a474197c13bd081aa3aaf6f240ed15bb665bd9c5788e76b03",
+      "sourcePdfSha256": "d3997cce1f0e3e91636b3cd52fbe041a3e93bcb3e790524e0b86157f8783e31d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/6e628503c615.png",
+      "paper": "https://proceedings.mlr.press/v202/ma23i.html",
+      "conference": "https://proceedings.mlr.press/v202/ma23i.html",
+      "pdf": "https://proceedings.mlr.press/v202/ma23i/ma23i.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 逐个移除投影后的候选与置信度",
+      "content": {
+        "zh-CN": {
+          "heading": "逐个移除投影后的候选与置信度",
+          "analysis": "上排三件白色几何体置于深灰角落，橙蓝绿光晕固定对应三面投影。下排用问号替换缺失信息，候选删线逐步减少，底部渐淡箭头解释置信度方向。",
+          "draw": "先把三类几何体放入同角度的墙角场景，为左右墙和地面各固定一种投影颜色。下排横向排列逐次移除投影的场景，在其下标注仍可行与被排除的候选。",
+          "revise": "将竖排类别名改为等宽横排标题，提高浅灰删除线与白底的对比度。维持每个几何体在三个平面的投影形状、问号出现次序和从高到低的置信度方向。"
+        }
+      }
+    },
+    {
+      "id": "524f3abc22db",
+      "title": "Equivariant Architectures for Learning in Deep Weight Spaces",
+      "authors": "Aviv Navon, Aviv Shamsian, Idan Achituve, Ethan Fetaya, Gal Chechik, Haggai Maron",
+      "rank": "Paper",
+      "sha256": "1079b39f08ca32f399ae48a1f7a685ae5b80f239571ad540c7a70a8209763589",
+      "sourcePdfSha256": "451fb15171d5dd3e051b209963186d950187092c4a8068b706928356ca338419",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/524f3abc22db.png",
+      "paper": "https://proceedings.mlr.press/v202/navon23a.html",
+      "conference": "https://proceedings.mlr.press/v202/navon23a.html",
+      "pdf": "https://proceedings.mlr.press/v202/navon23a/navon23a.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 权重矩阵与神经元置换对照",
+      "content": {
+        "zh-CN": {
+          "heading": "权重矩阵与神经元置换对照",
+          "analysis": "上排三个矩阵用橙色、青色带标出相邻层同时变动的行列，交叉格以混色显示。下排网络复用两种颜色与弧形箭头，将抽象置换落实到具体隐藏单元。",
+          "draw": "从左向右排第三、第二、第一层权重矩阵，在相邻矩阵的列和行标出同色置换，交叉处叠色。在下方画四列全连接节点，按同一索引高亮两组隐藏节点并标注置换符号。",
+          "revise": "减淡下排密集的灰色连接线，略加粗中间矩阵四个交叉格的轮廓。保留三个矩阵的左右次序、两种置换各自对应的行列位置、节点编号关系与弧形箭头方向。"
+        }
+      }
+    },
+    {
+      "id": "159080e3c493",
+      "title": "Harmonizing Geometry and Uncertainty: Diffusion with Hyperspheres",
+      "authors": "Muskan Dosi, Chiranjeev Chiranjeev, Kartik Thakral, Mayank Vatsa, Richa Singh",
+      "rank": "Paper",
+      "sha256": "954bc54ebe5d263c747bb8f3e35444c5a59e82e163a9e7fbd62952710fec0d7b",
+      "sourcePdfSha256": "9e092bb232c1935967f75de0f902e7da9dc9a8c5eab54d18bdb6cb900ae4821a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/159080e3c493.png",
+      "paper": "https://proceedings.mlr.press/v267/dosi25a.html",
+      "conference": "https://proceedings.mlr.press/v267/dosi25a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "图与几何 高斯与球面扩散的双向演化对照",
+      "content": {
+        "zh-CN": {
+          "heading": "高斯与球面扩散的双向演化对照",
+          "analysis": "上下两排以立方体和球面扇区表现不同几何空间，红绿反向箭头分开前向与逆向过程，右端三色散点图让两排的类别分布可以直接对照。",
+          "draw": "沿同一时间方向平行排列两种扩散过程，用彩色点簇和虚线锥面标出位置与方向变化，在右侧对齐放置各自的三维类别散点图。",
+          "revise": "增强下排锥面虚线和底部参数文字的对比度，保留红绿箭头的相反方向、浓度与时间的对应关系及右栏原始三维视角。"
+        }
+      }
+    },
+    {
+      "id": "60e03691e098",
+      "title": "On the Similarities of Embeddings in Contrastive Learning",
+      "authors": "Chungpa Lee, Sehee Lim, Kibok Lee, Jy-Yong Sohn",
+      "rank": "Paper",
+      "sha256": "5d3d39b19c8abf0370fd975cbcb2f137260cfa8ef70b9276f3dcba49f34f5abb",
+      "sourcePdfSha256": "42ac9a64e46c2bf8785a7625baa2640bb8f3a3c7dc62b678705689db5b09771d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/60e03691e098.png",
+      "paper": "https://proceedings.mlr.press/v267/lee25v.html",
+      "conference": "https://proceedings.mlr.press/v267/lee25v.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "图与几何 三组对比样本配对矩阵",
+      "content": {
+        "zh-CN": {
+          "heading": "三组对比样本配对矩阵",
+          "analysis": "三张等大方阵沿水平方向排开，行列都按两组嵌入划成四块。绿色窄斜带固定在交叉块对角线上，蓝色斜纹三角区随方案变化，白色留空让未选配对清楚可见。",
+          "draw": "将两组嵌入按相同顺序排到横纵轴，重复绘制三份等比例四分网格。以浅绿深边标出跨组对应项，按各方案分别在纳入的非对角区域铺蓝色斜纹，其余单元留白。",
+          "revise": "降低细网格线的对比度，适当放宽斜纹间距，避免负样本标记压住边线。保留三图的坐标次序、绿色正配对位置、各自蓝色负配对范围及未选中的空白区域。"
+        }
+      }
+    },
+    {
+      "id": "091864df8d12",
+      "title": "Point-Level Topological Representation Learning on Point Clouds",
+      "authors": "Vincent Peter Grande, Michael T Schaub",
+      "rank": "Paper",
+      "sha256": "ba5e498342aa7e5d10da41e2c17982eecc842bdf464eba76a08a3178e4567404",
+      "sourcePdfSha256": "76c7f84cf71da9049646a82db22ba8965e2df58d4d0a6032846033821e42faef",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/091864df8d12.png",
+      "paper": "https://proceedings.mlr.press/v267/grande25a.html",
+      "conference": "https://proceedings.mlr.press/v267/grande25a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 四色拓扑环到点级特征向量",
+      "content": {
+        "zh-CN": {
+          "heading": "四色拓扑环到点级特征向量",
+          "analysis": "灰色输入点云下接条形码，蓝橙红绿逐一对应主环与三个小环。下排沿四步展示生成元、网格与分量分布，右上用弯箭头把输出点位和四色向量直接配对。",
+          "draw": "以一个大环连接三个小环的点云为贯穿示例，从左上输入向下进入编号步骤。让每个环的颜色贯穿条形码、轮廓、三角网和分量图，末步向上汇入带局部向量的输出。",
+          "revise": "提高第四步未选中点云的灰度对比，缩小应用插图边框以留出向量标注空间。保留条形码长度、四个环与向量分量的对应顺序，以及各条引线指向的采样位置。"
+        }
+      }
+    },
+    {
+      "id": "6234bb4f2f96",
+      "title": "Riemannian Metric Matching for Scalable Geometric Modeling of Distributions",
+      "authors": "Jacob Bamberger, Adam Gosztolai, Pierre Vandergheynst, Michael M. Bronstein, Iolo Jones",
+      "rank": "Paper",
+      "sha256": "7013630294ca32d6302c9f5cd5611e42c4894d72384c4e2b0fd4fa7ac2a6d7ba",
+      "sourcePdfSha256": "ba0b7698a11ead65adb3357261b59b0168c315b7cb97c5b6bcabaf782cee2f44",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/6234bb4f2f96.png",
+      "paper": "https://proceedings.mlr.press/v306/bamberger26a.html",
+      "conference": "https://proceedings.mlr.press/v306/bamberger26a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "图与几何 点云局部度量与四种几何视图",
+      "content": {
+        "zh-CN": {
+          "heading": "点云局部度量与四种几何视图",
+          "analysis": "左侧黑色点云外套方向各异的浅灰椭圆，局部框连接匹配示意，右侧四格重复同一点云轮廓，用红蓝场、箭头和路径分别呈现几何量。",
+          "draw": "在主点云各采样位置画局部度量椭圆，单独放大一个邻域并标出局部连线与中心点，右侧按相同坐标布局排布标量场、局部维数、内蕴梯度和插值路径。",
+          "revise": "提高左侧椭圆与局部引线的对比度，放大右下路径端点标记，保留点云坐标、局部椭圆方向、梯度箭头及插值曲线的实际走向。"
+        }
+      }
+    }
+  ]
+}

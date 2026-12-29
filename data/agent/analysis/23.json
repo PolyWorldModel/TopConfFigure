@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 23,
+  "pages": 26,
+  "next": "data/agent/analysis/24.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "c89bca88bfc0",
+      "title": "Towards a General Time Series Forecasting Model with Unified Representation and Adaptive Transfer",
+      "authors": "Yihang Wang, Yuying Qiu, Peng Chen, Kai Zhao, Yang Shu, Zhongwen Rao, Lujia Pan, Bin Yang, Chenjuan Guo",
+      "rank": "Paper",
+      "sha256": "4e3bde170d889d18365cae53c89f72c979441c6c77b0c9a78c6ea2731a15530c",
+      "sourcePdfSha256": "d452a7b01f0de6771bcc3bc9c05788129575928ab316542a7e7500e25aa48c7d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/c89bca88bfc0.png",
+      "paper": "https://proceedings.mlr.press/v267/wang25ci.html",
+      "conference": "https://proceedings.mlr.press/v267/wang25ci.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 多域时间序列迁移路径与嵌入散点对读",
+      "content": {
+        "zh-CN": {
+          "heading": "多域时间序列迁移路径与嵌入散点对读",
+          "analysis": "左侧分层波形配红色频段示意输入，深灰共享表示与彩色专属表示分路传递。右侧两幅散点图共用三色图例，便于按域比较迁移后的点群分布。",
+          "draw": "先把多组波形沿斜轴叠放，用括线串联频率和数据域，再上下分出直接迁移与自适应迁移。右侧配同尺度散点双图，在底部合并数据域图例。",
+          "revise": "放大源域深灰条中的图标文字及两个散点坐标轴刻度，分开交汇处的实虚线，保持各域颜色、每个目标框的输入来源与原始散点位置。"
+        }
+      }
+    },
+    {
+      "id": "dc519a66b2c5",
+      "title": "Error Propagation Mechanisms and Compensation Strategies for Quantized Diffusion Models",
+      "authors": "Songwei Liu, Chao Zeng, Chenqian Yan, Xurui Peng, Xing Wang, Fangmin Chen, Xing Mei",
+      "rank": "Paper",
+      "sha256": "06d147d997d0fb8fabfc76ea50fbbf5ff021821758516c630fa167e44084669c",
+      "sourcePdfSha256": "be9588f472c1c392953344724d8256c4bc3bef440258062d68d9dc349bf2396e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/dc519a66b2c5.png",
+      "paper": "https://proceedings.mlr.press/v306/liu26fv.html",
+      "conference": "https://proceedings.mlr.press/v306/liu26fv.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 量化误差传播与逐步补偿轨迹",
+      "content": {
+        "zh-CN": {
+          "heading": "量化误差传播与逐步补偿轨迹",
+          "analysis": "左侧灰色与棕红菱形按时间步对齐，竖向箭头度量差异，底行绿色补偿块接入加法节点。右图用同色轨迹把逐步运算连接到分布上的终点。",
+          "draw": "先画上下两条同步的迭代链，在对应状态之间标误差并沿时间轴传递。第三行逐步插入补偿支路，右侧将三种线色映射到由同一点出发的有向轨迹。",
+          "revise": "把菱形下方重叠的函数值标注移到独立基线，给右侧两支竖向误差箭头留出间隔。保留时间递减顺序、误差递推式和校正项的接入位置。"
+        }
+      }
+    },
+    {
+      "id": "e5ff0c501c8a",
+      "title": "Modeling Hierarchical Thinking in Large Reasoning Models",
+      "authors": "G M Shahariar, Erfan Shayegani, Ali Nazari, Nael Abu-Ghazaleh",
+      "rank": "Paper",
+      "sha256": "a6126a5872595522851483ae2abe7b01e03b18e8a145f4396c6710a781900243",
+      "sourcePdfSha256": "0e357a7ec77d0bd1421567739423fb5617f3a91dbf6dab8cebf0bd981d0d352d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/e5ff0c501c8a.png",
+      "paper": "https://proceedings.mlr.press/v306/shahariar26a.html",
+      "conference": "https://proceedings.mlr.press/v306/shahariar26a.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "square",
+      "featured": false,
+      "keywords": "实验与分析 六类推理状态的彩色定义卡",
+      "content": {
+        "zh-CN": {
+          "heading": "六类推理状态的彩色定义卡",
+          "analysis": "六块浅蓝、紫、绿、黄、粉和青色卡片按定义长度调整高度，黑色小图标与加粗状态名构成检索线索，正文紧跟其后方便逐项辨认。",
+          "draw": "用等宽圆角条纵排六类状态，每条用一个黑色符号引出加粗名称及括号短码，再用常规字重写定义。按解释长度增加行数并维持相同内边距。",
+          "revise": "给各条定义设置悬挂缩进，避免较长英文词在行尾被生硬拆分。维持六组名称、短码、定义和图标的配对，不额外加表示固定顺序的箭头。"
+        }
+      }
+    },
+    {
+      "id": "871ff8272ab8",
+      "title": "Rare Event Analysis of Large Language Models",
+      "authors": "Jake Mcallister Dorman, Edward Gillman, Dominic C Rose, Jamie F. Mair, Juan P. Garrahan",
+      "rank": "Paper",
+      "sha256": "ec039e6b4b3c18cae898091b775aa1426a0c2afcdbcd0b9d41653f845ae91b19",
+      "sourcePdfSha256": "64cc018de0e8d1c8243f9b44a8541e77ef460196accb6637a96a4ad0c3e6eb90",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/871ff8272ab8.png",
+      "paper": "https://proceedings.mlr.press/v306/dorman26a.html",
+      "conference": "https://proceedings.mlr.press/v306/dorman26a.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 文本候选接受记录与可读性轨迹",
+      "content": {
+        "zh-CN": {
+          "heading": "文本候选接受记录与可读性轨迹",
+          "analysis": "橙色固定提示与蓝色续文逐行对齐，绿勾和红叉搭配彩色改动展示接受或拒绝。右图的蓝色叉点实线与橙色虚线区分单步读数和累积平均。",
+          "draw": "左侧把当前文本和下一次候选交替排列，仅给变化片段上接受或拒绝色，行尾加符号。右侧以步数为横轴同步画观测值和累积平均，使用不同线型。",
+          "revise": "加宽候选标记列以分开步号和文本，调深偏浅的绿色改动，保留被拒绝后续文不变的例子，并维持右图各步的数值、线型与图例对应。"
+        }
+      }
+    },
+    {
+      "id": "57e39026f19a",
+      "title": "Biased Generalization in Diffusion Models",
+      "authors": "Jerome Garnier-Brun, Luca Biggio, Davide Beltrame, Marc Mezard, Luca Saglietti",
+      "rank": "Paper",
+      "sha256": "47060d9215ee29ac013c864d059515d18499c5ec80db2474a4664797a25c9021",
+      "sourcePdfSha256": "6eff09f2c352a909a366f4f2ebea87f59e0c60b923acfadd5e39c11303c9cb9a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/57e39026f19a.png",
+      "paper": "https://proceedings.mlr.press/v306/garnier-brun26a.html",
+      "conference": "https://proceedings.mlr.press/v306/garnier-brun26a.html",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验与分析 树结构对照与断轴散度曲线",
+      "content": {
+        "zh-CN": {
+          "heading": "树结构对照与断轴散度曲线",
+          "analysis": "左侧上下并置黑色完整树和青色过滤树，空心方块与虚边标出结构差异。右侧蓝绿实线和红色系虚线在同一时间轴交叠，断轴给早期峰值留下更多比较空间。",
+          "draw": "左栏将两棵树的根和叶节点纵向对齐，以实虚线及方块填充区分层级。右栏以归一化时间为横轴画散度曲线，用色阶区分各组参数，用线型分开两组方法，在轴框上下同步标出断点。",
+          "revise": "拉开图例里三种红色虚线的明度差，增加绿色曲线贴近零线处的辨识度。维持树的层数与连接关系、横轴断点范围、各曲线峰高及对应的样本规模标签。"
+        }
+      }
+    },
+    {
+      "id": "61d920062c6f",
+      "title": "DecodeShare: Tracing the Shared Subspace of LLM Decode-Time Decisions",
+      "authors": "Zishan Shao, Lixun Zhang, Kangning Cui, Yixiao Wang, Ting Jiang, Hancheng Ye, Qinsi Wang, Zhixu Du, Yuzhe Fu, Fan Yang, Danyang Zhuo, Yiran Chen, Hai Helen Li",
+      "rank": "Paper",
+      "sha256": "8f0026ba95a754337f2c1fa815b71dba49171bd81675ce59b23e17bfc68d7f69",
+      "sourcePdfSha256": "8040c2963ff87073bca210217c6a0b876de3fab121523bd55f46c23dbc585574",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/61d920062c6f.png",
+      "paper": "https://proceedings.mlr.press/v306/shao26j.html",
+      "conference": "https://proceedings.mlr.press/v306/shao26j.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 跨任务共享子空间与主成分分布",
+      "content": {
+        "zh-CN": {
+          "heading": "跨任务共享子空间与主成分分布",
+          "analysis": "左侧青蓝色卡片引出激活矩阵，中间由散点和半透明立方体示意共享平面。右侧两层方差谱将深蓝与青色分量交替标记，能直接定位共享方向的分布。",
+          "draw": "把提示输入和激活收集置于左端，以弧形箭头接到矩阵与跨任务散点。中央画投影平面及主成分方向，末端按网络层上下排布共享与非共享色条，叠加累计曲线。",
+          "revise": "缩小右上说明框以免压到方差谱，给累计曲线末端的比例标注留出空白。保留两个层号、主成分索引次序、共享颜色对应和原始累计解释方差百分比。"
+        }
+      }
+    },
+    {
+      "id": "e6d5363f1814",
+      "title": "Emergent Analogical Reasoning in Transformers",
+      "authors": "Gouki Minegishi, Jingyuan Feng, Hiroki Furuta, Takeshi Kojima, Yusuke Iwasawa, Yutaka Matsuo",
+      "rank": "Paper",
+      "sha256": "7eb2b72b06acfa1c26bcdb385416caddeb396739625b7aee50100d8691307384",
+      "sourcePdfSha256": "50fa11425dcff91881c2b0739ddbf6238d9eb99dcf46ce5e517950f1c2515122",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/e6d5363f1814.png",
+      "paper": "https://proceedings.mlr.press/v306/minegishi26a.html",
+      "conference": "https://proceedings.mlr.press/v306/minegishi26a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 类比推理任务与训练阶段的三联分析",
+      "content": {
+        "zh-CN": {
+          "heading": "类比推理任务与训练阶段的三联分析",
+          "analysis": "左侧关系图旁以红蓝绿框对应三组样例，中间同色训练曲线说明各自出现变化的时间，右侧紫绿双轴图与前后嵌入对照把统计变化接到几何结构。",
+          "draw": "按任务、训练动态、机制证据排成横向三栏。先画实体有向图与类别映射，紧邻列出三组彩色样例，再按训练步数绘制准确率。末栏以符号连接曲线位置和两幅嵌入图。",
+          "revise": "为右上双轴曲线的三角与星形标记留白，放大下方嵌入点标签。保留实体边方向、训练与分布外样例的映射、对数步数轴和前后时刻的类别颜色。"
+        }
+      }
+    },
+    {
+      "id": "d22af1240d32",
+      "title": "Hierarchical Successor Representation for Robust Transfer",
+      "authors": "Changmin Yu, Máté Lengyel",
+      "rank": "Paper",
+      "sha256": "5408576264bc7d25fbcf396ab4cf9946c962621cb60b3442b85c71eed2573471",
+      "sourcePdfSha256": "57a32abe7723359fc2ca4f3e00f2a22e891fe6648ca42879e95bd0a085d7e0d7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/d22af1240d32.png",
+      "paper": "https://proceedings.mlr.press/v306/yu26u.html",
+      "conference": "https://proceedings.mlr.press/v306/yu26u.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验与分析 四房间环境的矩阵、策略与表征对照",
+      "content": {
+        "zh-CN": {
+          "heading": "四房间环境的矩阵、策略与表征对照",
+          "analysis": "顶部用红蓝橙分支介绍表征构造，旁边列出三张黑墙网格。中层以虚线切分蓝底占用矩阵，底层复用房间轮廓展示基向量，让状态分组与空间位置相互对应。",
+          "draw": "按计算关系、环境示例、矩阵和嵌入分区排版。给三幅房间地图固定墙体位置，用绿红方格标起终点，再将各特征向量的红蓝热图与相应策略箭头图上下配对。",
+          "revise": "增大选项网格内的蓝色动作箭头，把起止状态图例与下方房间灰阶图例隔开。保持各房间编号和矩阵块次序，分别保留占用量与归一化特征向量的色标。"
+        }
+      }
+    }
+  ]
+}

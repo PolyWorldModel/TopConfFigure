@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 18,
+  "pages": 27,
+  "next": "data/agent/agents/19.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "ad76f59d174c",
+      "title": "Beyond LLM-Based Reasoning: Lightweight GNNs for Agent Failure Attribution",
+      "authors": "Ting-Wei Li, Yuanchen Bei, Xiao Lin, Hanghang Tong",
+      "rank": "Paper",
+      "sha256": "3eccbc502bc1cdcd65439d315f2056fce3f46152226859ffb3f13f6773e62823",
+      "sourcePdfSha256": "6273eedf657d645f2c8c6ae5f9507b9596345375de3721962242bb5211319539",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2608.18575v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/ad76f59d174c.png",
+      "paper": "https://arxiv.org/abs/2608.18575v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/149719",
+      "pdf": "https://arxiv.org/pdf/2608.18575v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 从失败对话轨迹到逐智能体归因",
+      "content": {
+        "zh-CN": {
+          "heading": "从失败对话轨迹到逐智能体归因",
+          "analysis": "四块浅色底板依次承接对话、建图、图网络和归因。黄蓝灰角色配色一直沿用到节点与输出，紫色时间边和橙色虚线角色边能区分两种关联。",
+          "draw": "左端以带日志的机器人串起多轮发言，中间把每轮映成同色节点，按时间和角色分别连边。再画多层邻居汇聚和预测头，右侧对齐错误类型表与角色判定。",
+          "revise": "拉开建图栏底部日志框与边线的间隔，加粗区分两类连线的图例。保留同一角色的多次发言节点、时序方向和右栏每个角色的错误类别或正常标记。"
+        }
+      }
+    },
+    {
+      "id": "69d109a7c466",
+      "title": "CLIFT: Conformal Self-Verification for Web Agent Training and Test-Time Scaling",
+      "authors": "Yifan Zhang, Yutong Dai, Viraj Prabhu, Zhiyuan Hu, Ran Xu, Zeyuan Chen",
+      "rank": "Paper",
+      "sha256": "2d3540042fcd54d9c2f498f2eb47b38498ae5a18d1741ff2a23b534f514183f2",
+      "sourcePdfSha256": "1439514978cc7ed976b5f689dd7a7b9d98c31844d207d6c25286cce9ba129479",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.06829v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/69d109a7c466.png",
+      "paper": "https://arxiv.org/abs/2610.06829v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/150357",
+      "pdf": "https://arxiv.org/pdf/2610.06829v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 认证问题库贯穿训练评分与轨迹选择",
+      "content": {
+        "zh-CN": {
+          "heading": "认证问题库贯穿训练评分与轨迹选择",
+          "analysis": "上排蓝绿橙三框依次呈现评分、自验与认证，横向分隔线在数据库处断开，下排紫色双轨迹汇入同一问题库，突出同一资源在两个阶段的用途。",
+          "draw": "先将网页交互轨迹送入批量评分和自验模块，在认证框内用套框表示网址层级。让认证问题库跨越上下分区，训练端画更新回路，测试端并列贪心与多样轨迹并接到最终答案。",
+          "revise": "把右上较长的奖励式与认证权重式上下对齐，留出问题库回流箭头的空间。保留验证分数的截断方式、训练更新与测试冻结的区别，以及下方多数票的选择规则。"
+        }
+      }
+    },
+    {
+      "id": "77033e089c4e",
+      "title": "HACO: Hedged Agent Computing for Reliable LLM Systems",
+      "authors": "Enhan Li, Hongyang Du",
+      "rank": "Paper",
+      "sha256": "c5e2d467752589ed3b85d1ce29e75f030170a0943048177bff7dd993066fddc0",
+      "sourcePdfSha256": "7530ce70a73965c26b4c77a04df9bf599f5b322b4a1473af93d55daf9a5341b8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.19215v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/77033e089c4e.png",
+      "paper": "https://arxiv.org/abs/2607.19215v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/148236",
+      "pdf": "https://arxiv.org/pdf/2607.19215v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 跨数据中心的冗余分配与经验反馈",
+      "content": {
+        "zh-CN": {
+          "heading": "跨数据中心的冗余分配与经验反馈",
+          "analysis": "窄栏依次抽取角色并展示绿色候选智能体，宽栏把能力、可靠性与成本映射到冗余集合。右侧地图对齐执行轨迹，底部橙色虚线回传档案更新。",
+          "draw": "把查询与上下文压缩到最左侧的角色框，中段用三种评估量引出乐观排序和保守可靠性累积。在地图上按站点摆放选中代理，将执行记录接入胜者选择，再从经验库存画返回线。",
+          "revise": "适当加宽候选排序与可靠性公式所在列，给底边虚线反馈留出标签位置。保留各代理编号与站点的配对、冗余集合成员、轨迹结果和胜者选择条件。"
+        }
+      }
+    },
+    {
+      "id": "d840bd34e393",
+      "title": "CASPIAN: Online Detection and Attribution of Cascade Attacks in LLM Multi-Agent Systems via Cross-Channel Causal Monitoring",
+      "authors": "Kavana Venkatesh, Jafar Isbarov, Saad Amin, Murat Kantarcioglu, Jiaming Cui",
+      "rank": "Paper",
+      "sha256": "4cc008b134ce70fdd60107ef8399fbf43f5badd061133b2b702d101e36818746",
+      "sourcePdfSha256": "9ee94ba25f34ef69a74906d48ba913acf523c89b871ba8e4da56da851c210002",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.19240v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/d840bd34e393.png",
+      "paper": "https://arxiv.org/abs/2605.19240v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/150932",
+      "pdf": "https://arxiv.org/pdf/2605.19240v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 四通道影响张量与级联事件归因",
+      "content": {
+        "zh-CN": {
+          "heading": "四通道影响张量与级联事件归因",
+          "analysis": "左侧绿紫蓝橙连线区分代理交互，中部将同色矩阵堆成四通道张量，右侧红色监测区与下方紫色历史窗口相接，串起检测和事后归因。",
+          "draw": "从一组代理与共享资源画出可达关系图，将两名代理的状态按四类通道拆开，结合历史计算有向影响。中部叠放四张矩阵，右侧并置谱信号、两种告警判定及窗口归因路径。",
+          "revise": "给右上三幅谱信号小图增加宽度，将时间刻度与曲线说明分离。保留四类通道色标、拓扑掩码、单轮突发和多轮持续两种判定，以及归因路径中的角色顺序。"
+        }
+      }
+    },
+    {
+      "id": "b460591d6817",
+      "title": "Careful Judge: Safe and Efficient Human--AI Collaborative Decision Making",
+      "authors": "Chenyu Zhang, Rachel Luo, Boyi Li, Anjali Parashar, Marco Pavone, Apoorva Sharma",
+      "rank": "Paper",
+      "sha256": "4b96e3fb65ab936b11b6ad3f7f59f28e196656f5ce4da57430b178e49ad08e92",
+      "sourcePdfSha256": "d537acea611fdddcfe2878f4fec1ad26df5daee766ac15d63dd05a15cd8fd713",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=C1YBvAJWb2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/b460591d6817.png",
+      "paper": "https://openreview.net/forum?id=C1YBvAJWb2",
+      "conference": "https://openreview.net/forum?id=C1YBvAJWb2",
+      "pdf": "https://openreview.net/pdf?id=C1YBvAJWb2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 人机决策的双重检查与时序反馈",
+      "content": {
+        "zh-CN": {
+          "heading": "人机决策的双重检查与时序反馈",
+          "analysis": "左栏以粉蓝菱形区分主动检查和安全检查，紫框汇集人工反馈。右栏按时间并列六个驾驶场景，用绿黄横条和蓝色阈线对应各次判断，下方再展示成本、自动化和风险。",
+          "draw": "先从模型预测和置信度引出四项校正量，画出两项检查的条件分支和下一轮反馈。右边沿时间轴逐列对齐场景、状态条、人机选择、决策结果与三项指标。",
+          "revise": "增宽两处菱形之间的连线，避免否定标签挤在箭头旁。保留主动检查先于安全检查的顺序、阈值不等号以及同一场景在不同时间的判断主体与结果。"
+        }
+      }
+    },
+    {
+      "id": "0fe2ea3176d7",
+      "title": "ChipMATE: Training Verilog and Reference-Model Agents for RTL Generation",
+      "authors": "Zhongkai Yu, Yichen Lin, Chenyang Zhou, Yuwei Zhang, Kun Zhou, Junxia Cui, Haotian Ye, Zhengding Hu, Zaifeng Pan, Ruiyi Wang, Yujie Zhao, Hejia Zhang, Jingbo Shang, Jishen Zhao, Yufei Ding",
+      "rank": "Paper",
+      "sha256": "e8e7314607af5ae6daecbd6e400851ccd248a3578e1973167352f44c9fb711ef",
+      "sourcePdfSha256": "4180fad3c2c1e33dcb6a68fc1e6ea5c1cf13483bae346b4f9a662637e0e83ce2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=UTcIU82eME",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/0fe2ea3176d7.png",
+      "paper": "https://openreview.net/forum?id=UTcIU82eME",
+      "conference": "https://openreview.net/forum?id=UTcIU82eME",
+      "pdf": "https://openreview.net/pdf?id=UTcIU82eME#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 双智能体交叉验证与回退训练图",
+      "content": {
+        "zh-CN": {
+          "heading": "双智能体交叉验证与回退训练图",
+          "analysis": "顶排按生成、交叉验证、多轮纠错分成三格，蓝红分别指代两位智能体。下排训练阶段延续颜色，并在右边单列参考模型数据来源，便于区分协作过程与训练准备。",
+          "draw": "用双色平行通道表示两位智能体独立采样，合流后画出波形比对及失配反馈，再用带分数的小时间线示范回退。下排将单体训练、联合训练和参考数据生成分成相邻区域。",
+          "revise": "放大右上回退时间线的轮次及匹配率，去掉各分区过重的投影以腾出空间。保持回退到原轮次的弧线方向、严格提高才接受的条件和两阶段各自的数据筛选区间。"
+        }
+      }
+    },
+    {
+      "id": "41b813de3922",
+      "title": "Agents Are Systems, Not Models: Rethinking Agentic Evaluation",
+      "authors": "Luis Wiedmann, Leander Girrbach, Cordelia Schmid, Zeynep Akata",
+      "rank": "Paper",
+      "sha256": "bec902c16f74ef91aba31f8850287c61db72f4a55d1f0b4b98f4beba9c62fe20",
+      "sourcePdfSha256": "e54a20922f62148c75c5208f5019a3dda2f920a7edc3416fcdcdb6f9c98ea5af",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.01618v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/41b813de3922.png",
+      "paper": "https://arxiv.org/abs/2610.01618v2",
+      "conference": "https://openreview.net/forum?id=YwbaJYv7HU",
+      "pdf": "https://arxiv.org/pdf/2610.01618v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 左右输入汇入中央智能体的评测图",
+      "content": {
+        "zh-CN": {
+          "heading": "左右输入汇入中央智能体的评测图",
+          "analysis": "左列蓝框叠放五个可变配置，右列琥珀框分组罗列科学任务，二者指向灰色沙箱。底部三条绿色箭头分送评测结果，参数来源、运行位置与评价维度分层明确。",
+          "draw": "在画面中央嵌套沙箱与执行框，内部放紫色主模型和推理、行动、结果三个小格。左栏按配置维度分行，右栏按学科包围任务卡，左右箭头指向中央，下方水平排开三项同级评价指标。",
+          "revise": "扩大两侧指向沙箱的短箭头上方文字，并给右侧任务名与处理阶段间增加空白。保留五个可调维度、学科内原有任务归属、中央执行回环以及三类评价的同级地位。"
+        }
+      }
+    },
+    {
+      "id": "7b86cc718c5d",
+      "title": "ExpHarness: Model-Agnostic Experience Learning through a Trainable Harness",
+      "authors": "Tao Feng, Chongrui Ye, Fangxu Yu, Tianyang Luo, Jingjun Xu, Xueqiang Xu, Haozhen Zhang, Weizhi Zhang, Zijie Lei, Zhigang Hua, Yan Xie, Shuang Yang, Jiaxuan You",
+      "rank": "Paper",
+      "sha256": "8ee76ec109b04a7ba4d6ae3ca603eb2f3ca8428d7b9a3ec6a4315cb0bbd8d26e",
+      "sourcePdfSha256": "756e45fabfc4625ddf57b9b5fd734f4b131be0bafd822c2cb77dc0aa48a3adf6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.30712v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/7b86cc718c5d.png",
+      "paper": "https://arxiv.org/abs/2605.30712v2",
+      "conference": "https://openreview.net/forum?id=lzmbp5BFV8",
+      "pdf": "https://arxiv.org/pdf/2605.30712v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 检索策略与经验图同步更新回路",
+      "content": {
+        "zh-CN": {
+          "heading": "检索策略与经验图同步更新回路",
+          "analysis": "绿色控制框用两只刻度盘表示检索调节量，中央虚线格按播种、扩散、排序组织经验图。右端上下对照有无记忆的表现，底部两个更新框沿同一任务时间轴展开。",
+          "draw": "从任务嵌入连到检索代理，横排图上种子、扩散得分和排序结果。在冻结执行器下方安排两种记忆条件与奖励公式，再向下分出代理更新和经验图维护两块，共用底部任务轴。",
+          "revise": "将图扩散区的色标与种子节点图例拉开，扩大最右维护框内前后图之间的距离。保留执行器冻结状态、两种表现的相减顺序、奖励附加项和两条更新支路。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 15,
+  "pages": 29,
+  "next": "data/agent/method/16.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "5bb1df640bae",
+      "title": "Self-Distillation Enables Continual Learning",
+      "authors": "Idan Shenfeld, Mehul Damani, Jonas Hübotter, Pulkit Agrawal",
+      "rank": "Paper",
+      "sha256": "8b8c9868053be2354e740dab9db0a4fa802de611414e0cf8d2b80e10f1d61b17",
+      "sourcePdfSha256": "d8f9a4c18af5e0a606336ab5398953bb5f3041d3d22bfc8599199e8c2625fe00",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/5bb1df640bae.png",
+      "paper": "https://proceedings.mlr.press/v306/shenfeld26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/61434",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 共享模型双角色与蒸馏等值线",
+      "content": {
+        "zh-CN": {
+          "heading": "共享模型双角色与蒸馏等值线",
+          "analysis": "左侧灰色容器把教师和学生置于同一模型内，两条蓝色柱形分布从不同输入汇到蒸馏目标。右侧深浅蓝等值面标出基准、教师及蒸馏模型位置，以虚实曲线区分关系。",
+          "draw": "在一个共享模型框内上下排布学生和教师，让查询通往两者、示范仅接教师。把两组词元分布接到目标函数，从上方画采样反馈线，在右侧用渐变等值线展示各策略的位置。",
+          "revise": "增大等值线上的白色小数和底部图例，给学生分支的蓝色虚线留出独立通道。保持由学生分布采样、梯度返回学生端、散度比值顺序以及右侧各点的相对位置。"
+        }
+      }
+    },
+    {
+      "id": "2f4110d46062",
+      "title": "World-Model Inspired Emotion-aware Token Refinement for Training-Free Multimodal Emotion Recognition",
+      "authors": "Kejun Liu, Zhe Chen, Yuanyuan Liu, Ke Wang, Yibing Zhan, Wei Xiang, Hongyan Zhang",
+      "rank": "Paper",
+      "sha256": "a24c7f63cb3f7841fcea8e6c833f2cd9aadc8106220a6bdc10a6be4f1c8b4bb7",
+      "sourcePdfSha256": "2044939147061b2df50e47f22a308ef51e2e7c65f279e7b9061be69b5e5b5f8d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/2f4110d46062.png",
+      "paper": "https://proceedings.mlr.press/v306/liu26o.html",
+      "conference": "https://proceedings.mlr.press/v306/liu26o.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 词元筛选与重加权的双因子图",
+      "content": {
+        "zh-CN": {
+          "heading": "词元筛选与重加权的双因子图",
+          "analysis": "顶端乘积式以橙绿两色呼应下方的筛选器和调制器。左侧分行列出视觉与内容评分，右侧分支衡量可预测性，贯穿两端的空心虚线框提示哪些位置已被舍弃。",
+          "draw": "先把词元权重写成选择因子和调制因子的乘积，分别引向左右两框。左框用上下两路对比查询评分并标出保留集合，右框分出易预测与难预测路径，再按原顺序画回加权序列。",
+          "revise": "将右边竖置的调制公式改为横排，拉开底部粉色与绿色查询图例的间距。沿用原正负查询箭头、两路评分示例、舍弃位置及两个因子的乘积关系。"
+        }
+      }
+    },
+    {
+      "id": "5174e2cc23ca",
+      "title": "Contrastive Training of Complex-Valued Autoencoders for Object Discovery",
+      "authors": "Aleksandar Stanić, Anand Gopalakrishnan, Kazuki Irie, Jürgen Schmidhuber",
+      "rank": "Paper",
+      "sha256": "f0498d250a421ec8b79ad1ac91b85109a37d3e6d79496d2d0287ebc3dd458505",
+      "sourcePdfSha256": "2d131b4bc164b52d4bb7d40ae700c9781e5bed81c6e4d1d73011a7a59c49b574",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.15001v3",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/5174e2cc23ca.png",
+      "paper": "https://arxiv.org/abs/2305.15001v3",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/2439ec22091b9d6cfbebf3284b40116e-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2305.15001v3#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 从复数特征网格到正负样本配对",
+      "content": {
+        "zh-CN": {
+          "heading": "从复数特征网格到正负样本配对",
+          "analysis": "左边用两张网格拆分幅值与相位，中间以色块配方向箭头区分地址和特征。紫色锚点、绿色正例和红色负例沿连线延伸至右侧，方便追踪选择过程。",
+          "draw": "在左侧竖排编码器和解码器，上方并列幅值与相位网格。用紫色叉号定位锚点，将候选地址与向量上下配对，以绿红边框选中样本并向右展开正负关系。",
+          "revise": "弱化穿过中间格子的灰色连线，让被选中样本的边框与箭头保持清晰。保留锚点在网格中的位置、每个向量的朝向和右侧配对的正负号。"
+        }
+      }
+    },
+    {
+      "id": "d77d7782f1a5",
+      "title": "Lexinvariant Language Models",
+      "authors": "Qian Huang, Eric Zelikman, Sarah Li Chen, Yuhuai Wu, Gregory Valiant, Percy Liang",
+      "rank": "Paper",
+      "sha256": "c60a7486c5fa1e3f41a022bfcdf45a2add9b163b1032a2cf033cce77ff62ec84",
+      "sourcePdfSha256": "d7ac2edea230e57450b480ffe1dfae1404c98f60766323a960c93f45feb66f54",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2305.16349v1",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/d77d7782f1a5.png",
+      "paper": "https://arxiv.org/abs/2305.16349v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/4b734e95f0788a030a69caa987516186-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2305.16349v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 字母置换等式与随机嵌入色带",
+      "content": {
+        "zh-CN": {
+          "heading": "字母置换等式与随机嵌入色带",
+          "analysis": "左栏三行概率等式用同一颜色串起置换前后的对应字母，右栏把相同颜色延续到模型底部的输入格，直接把不变性定义联系到预测示例。",
+          "draw": "将三组字符按位置对齐并在行间置入等号，给重复出现的字符分配固定颜色。右侧自下而上排列原序列、随机嵌入、彩色格栅及预测模块。",
+          "revise": "用低饱和色替换嵌入框内干扰文字的渐变，放大空格占位符。保留三行字符串的逐位替换、概率等号及右侧下一字符预测结果。"
+        }
+      }
+    },
+    {
+      "id": "3bd71af7dcd5",
+      "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+      "authors": "Aman Madaan, Niket Tandon, Prakhar Gupta, Skyler Hallinan, Luyu Gao, Sarah Wiegreffe, Uri Alon, Nouha Dziri, Shrimai Prabhumoye, Yiming Yang, Shashank Gupta, Bodhisattwa Prasad Majumder, Katherine Hermann, Sean Welleck, Amir Yazdanbakhsh, Peter Clark",
+      "rank": "Paper",
+      "sha256": "0511fcc6768618adea6bde1a08963cf83a14836cca409ccb604b6b04b983228d",
+      "sourcePdfSha256": "81e44592314d80218ad108d3490cd0b84ba5962fefd5c84819987afd77a57087",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2303.17651v2",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/3bd71af7dcd5.png",
+      "paper": "https://arxiv.org/abs/2303.17651v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/91edff07232fb1b55a505a9e9f6c0ff3-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2303.17651v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 同一模型的反馈与修订双回路",
+      "content": {
+        "zh-CN": {
+          "heading": "同一模型的反馈与修订双回路",
+          "analysis": "紫色模型框居中，浅蓝输入自上而下进入。左右粉色与橙色框各以弧线连接中央，编号沿两条下弧排列，明确反馈和修订的先后顺序。",
+          "draw": "将共享模型置于画心，上方设置唯一输入，左右分放反馈和修订。用上下弧线分别表示发出与返回，在返回弧上放步骤序号，下方逐侧解释操作。",
+          "revise": "削弱方框投影并给中央图标下的模型符号留白，放大三个圆形编号。两侧回路必须各自返回同一个模型，保持先评价已有输出再据此修订的顺序。"
+        }
+      }
+    },
+    {
+      "id": "627f07eab3d4",
+      "title": "Conformal Meta-learners for Predictive Inference of Individual Treatment Effects",
+      "authors": "Ahmed Alaa, Zaid Ahmad, Mark van der Laan",
+      "rank": "Paper",
+      "sha256": "e2d898be9a34954589cab43ca4003e338cd9a0e419665c0ac41d9d01f81edd26",
+      "sourcePdfSha256": "44d9469311fa115bf0ec4ae92e049acc1f507cdd707b2490d7cfc0a6c50867bd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2308.14895v3",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/627f07eab3d4.png",
+      "paper": "https://arxiv.org/abs/2308.14895v3",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/94ab02a30b0e4a692a42ccd0b4c55399-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2308.14895v3#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 伪结果回归与分数分位点对照",
+      "content": {
+        "zh-CN": {
+          "heading": "伪结果回归与分数分位点对照",
+          "analysis": "左侧蓝红渐变框分开辅助估计和效应回归，中间虚线框写出伪结果公式。右侧两幅绿色密度图以空心样本点和竖虚线标出不同分数的分位位置。",
+          "draw": "把回归步骤沿左栏向下排开，在两级估计器之间插入公式框。右栏上下对齐两组分数曲线，沿基线放置观测点，用竖虚线和下方括弧定位对应的分位数。",
+          "revise": "拉开左右标题的间距，加深下方浅绿括弧，避免分位点虚线盖住空心点。保留两种分数分布的偏态、各自阈值位置及伪结果公式的估计符号。"
+        }
+      }
+    },
+    {
+      "id": "618a9e183fd2",
+      "title": "Schema-learning and rebinding as mechanisms of in-context learning and emergence",
+      "authors": "Sivaramakrishnan Swaminathan, Antoine Dedieu, Rajkumar Vasudeva Raju, Murray Shanahan, Miguel Lazaro-Gredilla, Dileep George",
+      "rank": "Paper",
+      "sha256": "0c5b7fd4c522e6d9fed2904294b5a5186fed4f6461a737278e275aefcacefb28",
+      "sourcePdfSha256": "0851b557b6ac4ffc266995070e59dc61f99bdff71c6e25476295f04b6d653ca6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2307.01201v1",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "image": "gallery/2023/NeurIPS/618a9e183fd2.png",
+      "paper": "https://arxiv.org/abs/2307.01201v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/5bc3356e0fa1753fff7e8d6628e71b22-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2307.01201v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 从房间观测序列到潜状态重绑定",
+      "content": {
+        "zh-CN": {
+          "heading": "从房间观测序列到潜状态重绑定",
+          "analysis": "上排从彩色房间、观测序列逐步抽象到概率图，下排在两幅有色网络间插入无色槽位结构。相同连线与不同观测颜色让结构和映射的区别清晰可见。",
+          "draw": "把房间路径与对应动作色块放在左上，向右展开克隆状态和相邻时刻的概率依赖。下排重复同一网络布局，中间去掉颜色标明槽位，两侧连接各自的观测色块。",
+          "revise": "拉开下排竖写槽位编号与发射矩阵的间隔，淡化交叉弧线并保留端点箭头。逐一核对两个房间的墙面颜色、观测映射、潜状态连接和时间下标。"
+        }
+      }
+    },
+    {
+      "id": "13707174eaf5",
+      "title": "Generalized Protein Pocket Generation with Prior-Informed Flow Matching",
+      "authors": "Zaixi Zhang, Marinka Zitnik, Qi Liu",
+      "rank": "Paper",
+      "sha256": "87e5b7592d4540e66c271730a0db31f41a168a04a735c1f87c42840d41de8bb0",
+      "sourcePdfSha256": "bb12840a958188f792a76a9ebe37c34a3b6326542a8ee90255d6605a063072ec",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2409.19520v1",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/13707174eaf5.png",
+      "paper": "https://arxiv.org/abs/2409.19520v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/43eeff8a47075418c3e2b8b204053448-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2409.19520v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 结构细节与连续状态的双区示意",
+      "content": {
+        "zh-CN": {
+          "heading": "结构细节与连续状态的双区示意",
+          "analysis": "竖虚线将左侧局部结构标注与右侧整体现象分开，灰色轮廓衬出青色区域的连续变化。底部用红蓝线条区分两类路径，避免主序列淹没在注释中。",
+          "draw": "在窄栏用虚线放大局部几何结构，宽栏沿同一水平轴陈列若干状态快照，固定观察角度与青色标记区域。把解释性小图置于下方两端，留出中央连线区。",
+          "revise": "增加底部说明框与主图间的留白，分开靠近圆形汇合点的文字和箭头。保留各快照的先后顺序、局部结构的指示位置及原图红蓝两种路径的区分。"
+        }
+      }
+    }
+  ]
+}

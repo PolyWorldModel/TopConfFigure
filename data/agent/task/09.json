@@ -1,7 +1,7 @@
 {
   "purpose": "task",
   "page": 9,
-  "pages": 15,
+  "pages": 19,
   "next": "data/agent/task/10.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -12,37 +12,6 @@
     "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
   },
   "items": [
-    {
-      "id": "9e519a25106f",
-      "title": "Learning to Solve Differential Equation Constrained Optimization Problems",
-      "authors": "Vincenzo Di Vito, Mostafa Mohammadian, Kyri Baker, Ferdinando Fioretto",
-      "rank": "Spotlight",
-      "sha256": "5c4c0a02418446c2242fc5e60c27da30d6da2ef160cb08b8972388582af16dac",
-      "sourcePdfSha256": "7e2b29d70af1928cc53f36670bd2c3ac36b0ce732486bb5a204608b997f02ecf",
-      "license": "CC-BY-4.0",
-      "rightsEvidence": "https://arxiv.org/abs/2410.01786",
-      "venue": "ICLR",
-      "year": 2025,
-      "image": "gallery/2025/ICLR/9e519a25106f.png",
-      "paper": "https://arxiv.org/abs/2410.01786",
-      "conference": "https://iclr.cc/virtual/2025/poster/29404",
-      "pdf": "https://arxiv.org/pdf/2410.01786#page=3",
-      "pdfPage": 3,
-      "reference": "Figure 1",
-      "version": "arXiv",
-      "category": "task",
-      "layout": "landscape",
-      "featured": false,
-      "keywords": "time",
-      "content": {
-        "zh-CN": {
-          "heading": "四节点电网与两侧状态曲面",
-          "analysis": "黑线把两个白色发电节点与两个深灰负荷节点连成环。两侧彩色曲面经箭头指向发电机，棕色状态量与蓝色决策量用匹配的下标标出各自归属。",
-          "draw": "将电网简化为四节点闭环，白点外接发电机图标，灰点旁放楼宇。左右各嵌入带色标的状态曲面，以箭头引向对应机组，用两种字色区分状态和输出。",
-          "revise": "把左侧状态符号从曲面坐标框移到箭头旁，放大两处小色标的刻度。调整发电机与节点间的间距，核对两组状态和输出的下标仍一一对应。"
-        }
-      }
-    },
     {
       "id": "646bc8d32a39",
       "title": "Efficient Backdoor Attacks for Deep Neural Networks in Real-world Scenarios",
@@ -257,6 +226,37 @@
           "analysis": "黄、绿、蓝三栏依次呈现科研人员对两份带引文回答投票、按 Elo 排列的模型榜单，以及用成对偏好数据检验模型裁判的过程。",
           "draw": "左栏画问题气泡和检索入口，下方并列两份带编号引文的回答，用金色拇指标出票选。中栏排紧凑榜单，右栏将多组偏好票用箭头连向裁判图标。",
           "revise": "把左下拇指移到获选回答的框边，给引文编号留足行距。右栏统一每组 A、B 方框宽度，缩小拇指以免遮字，榜单分数按小数点对齐。"
+        }
+      }
+    },
+    {
+      "id": "b085e8169308",
+      "title": "Fine-tuning Reinforcement Learning Models is Secretly a Forgetting Mitigation Problem",
+      "authors": "Maciej Wolczyk, Bartłomiej Cupiał, Mateusz Ostaszewski, Michał Bortkiewicz, Michał Zając, Razvan Pascanu, Łukasz Kuciński, Piotr Miłoś",
+      "rank": "Spotlight",
+      "sha256": "017b93714f794f1954fe3daef1eb467c650bcdb4ed56a6d68cf3b725dd892c8d",
+      "sourcePdfSha256": "42c3f9b6c1fe3817845611883638a7b5136e3fd208ef406a3cd843060afc8a66",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/b085e8169308.png",
+      "paper": "https://proceedings.mlr.press/v235/wolczyk24a.html",
+      "conference": "https://icml.cc/virtual/2024/poster/34992",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "",
+      "content": {
+        "zh-CN": {
+          "heading": "远近状态间的微调前后轨迹",
+          "analysis": "两行分别刻画状态覆盖不足和克隆不完美。蓝色横箭头连接微调前后，橙、青圆到星形目标之间的轨迹由绿、黄、红三色标出各段表现。",
+          "draw": "用上下两行模拟两种能力遗忘情境，每行左右重复近端圆、远端圆和目标星。按各段策略质量画收束或发散的彩色轨迹，中间标出微调初期。",
+          "revise": "拉开远端圆与目标星的距离，使右列红色发散箭头停在星形轮廓前。加深下排黄色轨迹及其图例，保留微调前两段均接近完美的区分。"
         }
       }
     }

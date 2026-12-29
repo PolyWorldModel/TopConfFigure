@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 10,
+  "pages": 29,
+  "next": "data/agent/method/11.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "d173be194948",
+      "title": "Block-wise Adaptive Caching for Accelerating Diffusion Policy",
+      "authors": "Kangye Ji, Yuan Meng, Hanyun Cui, Ye Li, Jianbo Zhou, Shengjia Hua, Lei Chen, Zhi Wang",
+      "rank": "Paper",
+      "sha256": "b0832bcdb025bf69cdec0522ef2993eae8bfb32dd01f847ce68f34e7c930d07e",
+      "sourcePdfSha256": "e0de4f567cb00f4b4ac86ccf9aace56b5a915ea1f36ea3220ba2854a69996a39",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=c6ZWfQLOWD",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/d173be194948.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/2712b17bb58ea5b2b65c45857b024744-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10008539",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/2712b17bb58ea5b2b65c45857b024744-Paper-Conference.pdf#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "ICLR Proceedings",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 缓存计划与逐块误差传播对照",
+      "content": {
+        "zh-CN": {
+          "heading": "缓存计划与逐块误差传播对照",
+          "analysis": "浅绿上带把紫色特征图、绿色相似矩阵和缓存日程横向串联，浅蓝下带展示误差排序与两组方格。红色路径和绿色路径对照，清楚呈现传播与截断的位置。",
+          "draw": "上层画出网络块、时间特征和相似矩阵，将预算从上方接入求解器，用深浅色格阵表示缓存计划。把特征与计划分别引入下层的误差筛选和方格对照，用气泡记号标明合并处。",
+          "revise": "避开上层标题布置两条下折连线，放大误差列表中被选中的数值。保留更新与跳过的两种绿色、红色传播线、合并后的终止位置及两个阶段标签。"
+        }
+      }
+    },
+    {
+      "id": "03899c339e74",
+      "title": "D2Match: Leveraging Deep Learning and Degeneracy for Subgraph Matching",
+      "authors": "Xuanzhou Liu, Lin Zhang, Jiaqi Sun, Yujiu Yang, Haiqin Yang",
+      "rank": "Paper",
+      "sha256": "d46882afb04812f1f680aa835e75e4994f8db18af495ec35dfad4916ce8f0cfc",
+      "sourcePdfSha256": "492764fa2c15a6cddba70873619e62798f64fbcb21255639fe9751aabf670c97",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/03899c339e74.png",
+      "paper": "https://proceedings.mlr.press/v202/liu23ba.html",
+      "conference": "https://proceedings.mlr.press/v202/liu23ba.html",
+      "pdf": "https://proceedings.mlr.press/v202/liu23ba/liu23ba.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 双层子树展开与匹配矩阵",
+      "content": {
+        "zh-CN": {
+          "heading": "双层子树展开与匹配矩阵",
+          "analysis": "上下两行将目标图和查询图的根节点涂成相同的黄色，蓝绿邻点与粉色三角区域沿步骤延续。右端用二部图和矩阵对照，把子树对应关系落到具体格子。",
+          "draw": "在左端上下放置带相同配色规则的两张小图，向中间展开为相向的根树，再以圆角框圈出分解后的子树。用粗黑箭头指引阅读，末列上下放二部图与对应矩阵。",
+          "revise": "将右端竖排的二部图和完美匹配标题移至各自图块上方，放大矩阵中的零与一，同时维持节点撇号、实虚连线、着色单元及各阶段所列定理条件的对应。"
+        }
+      }
+    },
+    {
+      "id": "a1fdb85009ea",
+      "title": "LongCoder: A Long-Range Pre-trained Language Model for Code Completion",
+      "authors": "Daya Guo, Canwen Xu, Nan Duan, Jian Yin, Julian Mcauley",
+      "rank": "Paper",
+      "sha256": "2dd4fe70050557e99f00e246770db0306ca5e09e54ca13f8cd80f3fb3d09f2c0",
+      "sourcePdfSha256": "b9dd301948fa59153b1b13dcbf5a2d77235a4d0f95fa9942f50b4a4e711c87ad",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/a1fdb85009ea.png",
+      "paper": "https://proceedings.mlr.press/v202/guo23j.html",
+      "conference": "https://proceedings.mlr.press/v202/guo23j.html",
+      "pdf": "https://proceedings.mlr.press/v202/guo23j/guo23j.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 跨窗口代码流与三角注意力图",
+      "content": {
+        "zh-CN": {
+          "heading": "跨窗口代码流与三角注意力图",
+          "analysis": "左栏把窗口外、窗口内和待补全代码垂直分层，绿色记忆标记与粉色桥接标记通过同色点线指向下文。右侧三个三角网格共用色键，帮助对照局部、全局及桥接位置。",
+          "draw": "将两段上下文各放入圆角框，底部单列补全位置。以浅绿小格突出可全局访问的记忆标记，以粉色小框承接局部聚合，再在右侧按相同比例堆叠三种注意力矩阵和共享图例。",
+          "revise": "给左栏底部的两色箭头分配不同的弯折高度，避免遮挡补全代码。保持换行标记、跨窗口信息流方向和三种模型对应的下三角网格着色，保留随机注意力的独立色键。"
+        }
+      }
+    },
+    {
+      "id": "19658d433509",
+      "title": "Rockmate: an Efficient, Fast, Automatic and Generic Tool for Re-materialization in PyTorch",
+      "authors": "Xunyi Zhao, Théotime Le Hellard, Lionel Eyraud-Dubois, Julia Gusak, Olivier Beaumont",
+      "rank": "Paper",
+      "sha256": "cc9bda1e80629e03ba2160c0e1159b40438c01211b509e1288b6862408354656",
+      "sourcePdfSha256": "c46d0f70806fd8a99b6f614c5a8eb26daf77470a418ae2f59f39c0c8ae9041d8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/19658d433509.png",
+      "paper": "https://proceedings.mlr.press/v202/zhao23b.html",
+      "conference": "https://proceedings.mlr.press/v202/zhao23b.html",
+      "pdf": "https://proceedings.mlr.press/v202/zhao23b/zhao23b.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "square",
+      "featured": false,
+      "keywords": "方法与过程 计算依赖图并排激活保留时间轴",
+      "content": {
+        "zh-CN": {
+          "heading": "计算依赖图并排激活保留时间轴",
+          "analysis": "左侧淡紫运算节点由红色圆角框细分，灰框提示更大的模型块。右侧橙色前向与反向时段沿黑轴展开，绿色及空心节点落在对应横行，便于对照各块的激活状态。",
+          "draw": "沿纵向从嵌入层向上搭建带残差支路的依赖图，以灰色外框和红色内框区分两级划分。右侧按时间顺序排前向块与逆序反向块，用细垂线限定每行的跨度与节点状态。",
+          "revise": "将左侧竖排块名与边框略微分离，右侧为绿色实心和白色空心节点补上经原文核实的图例。维持三个块的配对顺序、各时间边界、依赖箭头和每个激活节点的填充状态。"
+        }
+      }
+    },
+    {
+      "id": "e04eb9b428ad",
+      "title": "Structure-informed Language Models Are Protein Designers",
+      "authors": "Zaixiang Zheng, Yifan Deng, Dongyu Xue, Yi Zhou, Fei Ye, Quanquan Gu",
+      "rank": "Paper",
+      "sha256": "7ef7708437ae41738e64c367334432e3812d79f9e8247a7e39658394ca093355",
+      "sourcePdfSha256": "5ae6d4e9fca5684e8798cb337c83044b24d191d2a289ef3b6496aa5d461bbbd6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/e04eb9b428ad.png",
+      "paper": "https://proceedings.mlr.press/v202/zheng23a.html",
+      "conference": "https://proceedings.mlr.press/v202/zheng23a.html",
+      "pdf": "https://proceedings.mlr.press/v202/zheng23a/zheng23a.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 案例与折线证据并列的六分图布局",
+      "content": {
+        "zh-CN": {
+          "heading": "案例与折线证据并列的六分图布局",
+          "analysis": "左列以上方结构局部和字符对齐图引出下方蓝橙折线，右列将两张来源卡接到共用的大框，粉绿底色沿用到内部模块，串起案例、定量比较与方法概览。",
+          "draw": "采用左窄右宽的六分图布局，左上用引线连接局部示意和对齐样例，左下放双折线与参考线。右上两列卡片各自向下连接大框，以同色底板区分内部区域。",
+          "revise": "将左下图例移出曲线密集区，放大横轴刻度及右侧回环标记，给顶部两列来源标题留足空间。保留各分图编号、参考线数值、数据点位置与模块连线方向。"
+        }
+      }
+    },
+    {
+      "id": "66dd5ca8b70d",
+      "title": "Linkless Link Prediction via Relational Distillation",
+      "authors": "Zhichun Guo, William Shiao, Shichang Zhang, Yozen Liu, Nitesh V Chawla, Neil Shah, Tong Zhao",
+      "rank": "Paper",
+      "sha256": "85f15f9995f7fe3788dbfeca107b6c1772f6ec0f1f1db30d6280e6f24f278a56",
+      "sourcePdfSha256": "2c6e1f8c5817faeeb2f6d1bbfc0a4f45b59ccb236f8a3dcb08423ae63e60fe4c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/66dd5ca8b70d.png",
+      "paper": "https://proceedings.mlr.press/v202/guo23f.html",
+      "conference": "https://proceedings.mlr.press/v202/guo23f.html",
+      "pdf": "https://proceedings.mlr.press/v202/guo23f/guo23f.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 师生双轨的直接蒸馏与关系蒸馏",
+      "content": {
+        "zh-CN": {
+          "heading": "师生双轨的直接蒸馏与关系蒸馏",
+          "analysis": "橙色教师与蓝色学生沿上下两排同步展开，浅灰竖箭头表示直接匹配，绿虚框内共享采样节点后再比较排序和分布，两类监督的位置一目了然。",
+          "draw": "从左端图结构和节点属性分别接出输入线，画出上下对应的编码条与解码节点对。在右端用绿色虚框圈出共享采样、候选连边、排序和分布比较。",
+          "revise": "加深中部灰色损失标注，将采样节点编号与上下箭头留出间隔。保留图结构仅接教师的输入差异，以及两种直接匹配和两种关系损失各自的连接位置。"
+        }
+      }
+    },
+    {
+      "id": "8b20d07d5725",
+      "title": "Simple Hardware-Efficient Long Convolutions for Sequence Modeling",
+      "authors": "Daniel Y Fu, Elliot L Epstein, Eric Nguyen, Armin W Thomas, Michael Zhang, Tri Dao, Atri Rudra, Christopher Re",
+      "rank": "Paper",
+      "sha256": "b5e947c5054ed8bca0bd3ac9186b917e5c662abda929e4ec81171c069233d6af",
+      "sourcePdfSha256": "6d670d98032d65f79de805e07ed9ce7b7c0e224771b91c6defd32af673909114",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2023,
+      "image": "gallery/2023/ICML/8b20d07d5725.png",
+      "paper": "https://proceedings.mlr.press/v202/fu23a.html",
+      "conference": "https://proceedings.mlr.press/v202/fu23a.html",
+      "pdf": "https://proceedings.mlr.press/v202/fu23a/fu23a.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 长卷积的曲线、矩阵分解与范围嵌套",
+      "content": {
+        "zh-CN": {
+          "heading": "长卷积的曲线、矩阵分解与范围嵌套",
+          "analysis": "黑色竖线将蓝色权重曲线、绿红矩阵运算和蓝绿嵌套色块分成三栏，尺度从单条曲线扩展到方法覆盖范围。",
+          "draw": "把原始权重曲线放在两种正则化小图上方，居中画片上存储中的矩阵分解与三遍运算示意，末栏用嵌套矩形标出适用范围。",
+          "revise": "拉开中栏分解标题与下方运算箭头的距离，并增强右栏白字反差，保留曲线指向、稀疏矩阵非零位置和集合包含顺序。"
+        }
+      }
+    },
+    {
+      "id": "1e0a15573305",
+      "title": "Drug Discovery with Dynamic Goal-aware Fragments",
+      "authors": "Seul Lee, Seanie Lee, Kenji Kawaguchi, Sung Ju Hwang",
+      "rank": "Paper",
+      "sha256": "39313c10c100926190d0433e5f9f75e257351e24e1699e72a6086bdee8884b18",
+      "sourcePdfSha256": "28eb1725a4da550fe157cb1e48f7c0354ba235f7b4c8b913ca53eb0700a344f5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/1e0a15573305.png",
+      "paper": "https://proceedings.mlr.press/v235/lee24o.html",
+      "conference": "https://proceedings.mlr.press/v235/lee24o.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 分子片段筛选与命中率并排图",
+      "content": {
+        "zh-CN": {
+          "heading": "分子片段筛选与命中率并排图",
+          "analysis": "浅蓝色放大区把下方的片段筛选模块展开，红黄绿节点与嵌入矩阵逐段呼应，右侧蓝柱单独呈现各方法的新颖命中率。",
+          "draw": "先画训练集经筛选生成片段词表的短流程，用渐变三角连接上方细节图。将分子图、节点矩阵、片段池化和权重预测从左向右排，在最右侧留一栏绘制百分比柱图。",
+          "revise": "增加权重回路和噪声注入标签之间的空隙，稍微加宽右栏以分开倾斜的方法名。保留片段的三色映射、属性预测分支、五根柱的原值及百分比刻度。"
+        }
+      }
+    }
+  ]
+}

@@ -12,7 +12,7 @@
 
 <table><tr><td width="61%" align="center"><a href="../../docs/exploration.svg"><img width="100%" src="../../docs/exploration.svg" alt="다중 로봇 협력 탐색"></a><br><strong>다중 로봇 협력 탐색</strong> · <a href="../../docs/exploration.svg">SVG</a> · <a href="https://arxiv.org/abs/2407.14931">구성 참고 자료</a></td><td width="39%" align="center"><a href="../../docs/accuracy.svg"><img width="100%" src="../../docs/accuracy.svg" alt="연산량과 정확도 (예시 데이터)"></a><br><strong>연산량과 정확도 (예시 데이터)</strong> · <a href="../../docs/accuracy.svg">SVG</a> · <a href="https://arxiv.org/abs/2502.20087">구성 참고 자료</a></td></tr></table>
 
-<p align="center"><strong>도표 1,851개 · 맞춤 프롬프트 3,702개 · 학회 6곳 · 2024–2026</strong></p>
+<p align="center"><strong>도표 3,267개 · 맞춤 프롬프트 6,534개 · 학회 7곳 · 2023–2027</strong></p>
 
 엄선한 논문 도표의 구성, 색상, 시각적 위계와 표현 기법을 분석했습니다. AI 도우미가 이를 활용해 논문 그림을 새로 그리거나 다듬을 수 있습니다.
 
@@ -50,17 +50,18 @@ Jialin Wu, Xia Hu, Yaqing Wang, Bo Pang, Radu Soricut · [Omni-SMoLA: Boosting G
 
 ## 학회별 수록 규모
 
-| 학회 | 2024 | 2025 | 2026 | 합계 |
-| --- | ---: | ---: | ---: | ---: |
-| ICLR | [145](../../browse/ICLR-2024/01.md) | [219](../../browse/ICLR-2025/01.md) | [156](../../browse/ICLR-2026/01.md) | 520 |
-| ICML | [157](../../browse/ICML-2024/01.md) | [169](../../browse/ICML-2025/01.md) | [281](../../browse/ICML-2026/01.md) | 607 |
-| NeurIPS | [145](../../browse/NeurIPS-2024/01.md) | [218](../../browse/NeurIPS-2025/01.md) | [172](../../browse/NeurIPS-2026/01.md) | 535 |
-| CVPR | [51](../../browse/CVPR-2024/01.md) | [60](../../browse/CVPR-2025/01.md) | [66](../../browse/CVPR-2026/01.md) | 177 |
-| ACL | [7](../../gallery/layers.md) | — | — | 7 |
-| EMNLP | [5](../../gallery/pruning.md) | — | — | 5 |
-| 합계 | 510 | 666 | 675 | **1851** |
+| 학회 | 2023 | 2024 | 2025 | 2026 | 2027 | 합계 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| ICLR | [15](../../browse/ICLR-2023/01.md) | [151](../../browse/ICLR-2024/01.md) | [334](../../browse/ICLR-2025/01.md) | [211](../../browse/ICLR-2026/01.md) | [406](../../browse/ICLR-2027/01.md) | 1117 |
+| ICML | [35](../../browse/ICML-2023/01.md) | [207](../../browse/ICML-2024/01.md) | [267](../../browse/ICML-2025/01.md) | [353](../../browse/ICML-2026/01.md) | — | 862 |
+| NeurIPS | [36](../../browse/NeurIPS-2023/01.md) | [186](../../browse/NeurIPS-2024/01.md) | [259](../../browse/NeurIPS-2025/01.md) | [373](../../browse/NeurIPS-2026/01.md) | — | 854 |
+| CVPR | [6](../../browse/CVPR-2023/01.md) | [56](../../browse/CVPR-2024/01.md) | [64](../../browse/CVPR-2025/01.md) | [68](../../browse/CVPR-2026/01.md) | — | 194 |
+| ACL | [61](../../browse/ACL-2023/01.md) | [50](../../browse/ACL-2024/01.md) | [81](../../browse/ACL-2025/01.md) | [15](../../browse/ACL-2026/01.md) | — | 207 |
+| EMNLP | — | [5](../../gallery/pruning.md) | — | — | — | 5 |
+| AAAI | [5](../../browse/AAAI-2023/01.md) | [7](../../browse/AAAI-2024/01.md) | [15](../../browse/AAAI-2025/01.md) | [1](../../browse/AAAI-2026/01.md) | — | 28 |
+| 합계 | 158 | 662 | 1020 | 1021 | 406 | **3267** |
 
-논문 수가 아닌 도표 수를 집계했습니다. 주요 네 학회는 Figure 1을, ACL과 EMNLP는 특집 도표를 수록합니다. 숫자를 누르면 관련 분책으로 이동합니다. 발표 유형은 수상 여부와 다릅니다.
+도표 수를 집계했습니다. 숫자를 누르면 관련 분책으로 이동합니다. 발표 유형은 수상 여부와 다릅니다. 연도는 학회 개최 연도입니다. 일부 채택 논문의 투고본이나 프리프린트에서 가져온 그림 번호와 쪽수는 표시된 판본을 기준으로 합니다. ACL 합계에는 본 학회와 구분하여 Findings로 표시한 도표 94개가 포함됩니다.
 
 ## 독자의 질문에 맞는 표현 방식
 
@@ -80,7 +81,7 @@ Jialin Wu, Xia Hu, Yaqing Wang, Bo Pang, Radu Soricut · [Omni-SMoLA: Boosting G
 
 새 그림에는 본인의 방법과 데이터를, 수정할 때는 편집 원본과 캡션, 관련 문단을 함께 제공하세요. 고정할 명칭, 수치와 관계를 명시한 뒤 원하는 도구에서 실행하고 실제 게재 크기로 확인하세요. 갤러리는 이미지를 직접 생성하지 않습니다.
 
-README와 갤러리 화면, 대표 사례 12개는 영어·중국어·일본어·한국어를 지원합니다. 나머지 1839개 사례의 해설과 프롬프트, Markdown 분책은 중국어로 표시됩니다.
+README와 갤러리 화면, 대표 사례 12개는 영어·중국어·일본어·한국어를 지원합니다. 나머지 3255개 사례의 해설과 프롬프트, Markdown 분책은 중국어로 표시됩니다.
 
 <details><summary>에이전트 설정 및 명령어</summary>
 
@@ -94,7 +95,7 @@ README와 갤러리 화면, 대표 사례 12개는 영어·중국어·일본어�
 
 ```sh
 python -B scripts/agent.py describe
-python -B scripts/agent.py search "shared scale heatmap" --lang ko
+python -B scripts/agent.py search "one scale for four heatmaps" --lang ko
 python -B scripts/agent.py get cf78bce36ddf --mode draw --lang ko
 ```
 

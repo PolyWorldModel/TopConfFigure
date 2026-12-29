@@ -1,8 +1,8 @@
 {
   "purpose": "method",
   "page": 1,
-  "pages": 1,
-  "next": null,
+  "pages": 29,
+  "next": "data/agent/method/02.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
     "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
@@ -195,6 +195,68 @@
           "analysis": "两组柱子共用横坐标。蓝色和红色表示各自高出的部分，紫色从零起画到两者中较低的一边。黑叉和黄星把读者的注意力从整体分布引向具体采样位置。\n\n紫色高度是逐点最小值。把两组数据直接堆叠会得到总和，改变图意。图中的交集规则比配色更值得借鉴。",
           "draw": "请按我的两组同口径分布画重叠柱图。先对齐类别和计量单位，再将每个类别较小的值画成公共底段，上方只画各自超出部分。图例注明交集定义。只有提供了实际样本时才标注样本点。交付绘图脚本和矢量图。",
           "revise": "检查我图中的重叠色是否能从数据复算。将透明叠色换成明确的交集色，保留两组原始柱高、轴范围和样本位置。抽查两组大小关系相反的类别，分别还原两边数值。缺数据时只标出疑点，不估读重画。"
+        }
+      }
+    },
+    {
+      "id": "719ec9b8507b",
+      "title": "Bi-level Contrastive Learning for Knowledge-Enhanced Molecule Representations",
+      "authors": "Pengcheng Jiang, Cao Xiao, Tianfan Fu, Parminder Bhatia, Taha Kass-Hout, Jimeng Sun, Jiawei Han",
+      "rank": "Paper",
+      "sha256": "043d6910a312f333d7bcd9f80a92498ebb24b49e32cf6268ffa0ae99c44ddb83",
+      "sourcePdfSha256": "a8025ba9413c3dd2e9cc2a7438edb8fe5e674af4d7b81021fd81aab9465574e4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.01631v6",
+      "venue": "AAAI",
+      "year": 2025,
+      "image": "gallery/2025/AAAI/719ec9b8507b.png",
+      "paper": "https://arxiv.org/abs/2306.01631v6",
+      "conference": "https://ojs.aaai.org/index.php/AAAI/article/view/32013",
+      "pdf": "https://arxiv.org/pdf/2306.01631v6#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 分子与知识图谱的双层预训练",
+      "content": {
+        "zh-CN": {
+          "heading": "分子与知识图谱的双层预训练",
+          "analysis": "左边以蓝色分子为中心向绿色邻居和黄色属性放射，右侧两列彩框分述预训练任务，末列把两类表征接入对比学习和微调。",
+          "draw": "用一张局部知识图标明中心实体、相邻分子和属性节点，再分别展开分子级与图谱级任务，最右用上下两区连接对比表征和性质预测。",
+          "revise": "调整中心分子下方密集的斜向关系文字，给末列额外特征留出独立入口，保留节点配色、边方向、两种表征的读出方式和微调连接。"
+        }
+      }
+    },
+    {
+      "id": "f54a8fc0c08a",
+      "title": "MoralDial: A Framework to Train and Evaluate Moral Dialogue Systems via Moral Discussions",
+      "authors": "Hao Sun, Zhexin Zhang, Fei Mi, Yasheng Wang, Wei Liu, Jianwei Cui, Bin Wang, Qun Liu, Minlie Huang",
+      "rank": "Paper",
+      "sha256": "d1f3acea501079c1ebb634bb978c59f9506e4d037b98bc55f48ca5d8b7633221",
+      "sourcePdfSha256": "71a5c7be61608d4a4ee85f55fee4595d30423b9ec7880b3a3e16cfe208929466",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/f54a8fc0c08a.png",
+      "paper": "https://aclanthology.org/2023.acl-long.123/",
+      "conference": "https://aclanthology.org/2023.acl-long.123/",
+      "pdf": "https://aclanthology.org/2023.acl-long.123.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 道德讨论中的立场与回应分支",
+      "content": {
+        "zh-CN": {
+          "heading": "道德讨论中的立场与回应分支",
+          "analysis": "上方桃色框集中列出基本立场，下方蓝色讨论状态通过分叉箭头连接两块绿色行为区。立场示例在不同区块重复使用桃色，便于分辨解释与修正各自引用的依据。",
+          "draw": "用横跨全幅的例句栏说明立场表达，再在左下画出用户问题、判断依据与系统答复。在分歧处放置醒目标记，向右分别引出解释和修正两组对话。",
+          "revise": "缩小外围灰色虚线的线宽，拉开左侧对齐标记与下方答复的距离。保留立场句的同色映射、人物与系统的发言归属，以及两类行为的并列分支。"
         }
       }
     }

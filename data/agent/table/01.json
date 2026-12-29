@@ -73,6 +73,192 @@
           "revise": "检查我表里的每个子列是否归到正确的组表头。统一组内列次序并连同数值一起移动，调整局部横线和间距。抽取首行、换组行与末行，按同条件基线复核倍率，考虑原始精度。发现不一致时列出位置，不擅自改值。"
         }
       }
+    },
+    {
+      "id": "ce00a62c8a80",
+      "title": "Hypothetical Training for Robust Machine Reading Comprehension of Tabular Context",
+      "authors": "Moxin Li, Wenjie Wang, Fuli Feng, Hanwang Zhang, Qifan Wang, Tat-Seng Chua",
+      "rank": "Findings",
+      "sha256": "1fefd6728c3c303c05c6cf8b1c84a5fd254b7ba501a1515269f965e5f35428bd",
+      "sourcePdfSha256": "b114d86e9ada919bb79b0232c3573512a98ebfaf7ff54972c777ce34be4ba396",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/ce00a62c8a80.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.79/",
+      "conference": "https://aclanthology.org/2023.findings-acl.79/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.79.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "table",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "论文表格 表格改值与假设问句的成对对照",
+      "content": {
+        "zh-CN": {
+          "heading": "表格改值与假设问句的成对对照",
+          "analysis": "左侧上下两张财务表用绿色追踪收入和净利润的联动，中央橙绿金额突出两种假设。右侧灰色向量与彩色虚线把问答变化对应到两种训练方式。",
+          "draw": "固定年份列并上下排列原表和修改表，旁边逐行列出问题、答案和样本类型。将两个训练示意置于右栏，用短向量条和带方向虚线标注差异及监督关系。",
+          "revise": "拉开右上向量差与文字说明的距离，金额列采用等宽数字。逐项保持年份、收入、成本、净利润及四行答案，区分上下文改变与问题改变对应的符号。"
+        }
+      }
+    },
+    {
+      "id": "5756f79de589",
+      "title": "KAN: Kolmogorov–Arnold Networks",
+      "authors": "Ziming Liu, Yixuan Wang, Sachin Vaidya, Fabian Ruehle, James Halverson, Marin Soljacic, Thomas Y. Hou, Max Tegmark",
+      "rank": "Paper",
+      "sha256": "748ec74b556bcdc7daaf588a849f347b705bc8a898b7e8a71419438d32e8e66e",
+      "sourcePdfSha256": "baa1ac628aa3ad0ee780f541a06fabf8a7c66a6760cde24691d2e3515b0e2273",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Ozo7qJ5vZi",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/5756f79de589.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/afaed89642ea100935e39d39a4da602c-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29784",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/afaed89642ea100935e39d39a4da602c-Paper-Conference.pdf#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "table",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "论文表格 按定理与深浅层对照两类网络",
+      "content": {
+        "zh-CN": {
+          "heading": "按定理与深浅层对照两类网络",
+          "analysis": "窄首列固定比较维度，宽双列交替排入公式与拓扑图。左侧红蓝连线和右侧边上小曲线形成对照，能直接看出两类网络可学习部分所处的位置。",
+          "draw": "绘制三列表，首列依次列出定理、浅层公式与结构、深层公式与结构。两个模型列都把网络示意置于对应公式下，借助引线标明节点与边各自承担的操作。",
+          "revise": "放大右列边上的函数小图并提高线条对比度，为底部层名和引线预留独立空隙。保留左右两列的求和范围、函数复合次序和固定或可学习的标识。"
+        }
+      }
+    },
+    {
+      "id": "8c17834ea5f2",
+      "title": "ThinKV: Thought-Adaptive KV Cache Compression for Efficient Reasoning Models",
+      "authors": "Akshat Ramachandran, Marina Neseem, Charbel Sakr, Rangharajan Venkatesan, Brucek Khailany, Tushar Krishna",
+      "rank": "Paper",
+      "sha256": "9413910320abe31a96aaf0f31c6edd7776b8f65b73887bf64694efbd7909ed4f",
+      "sourcePdfSha256": "5eaeb807839ec7d51c7d93851367cc450a1bae09c9b2ea45f360cb31c6afe132",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2510.01290v2",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/8c17834ea5f2.png",
+      "paper": "https://arxiv.org/abs/2510.01290v2",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009980",
+      "pdf": "https://arxiv.org/pdf/2510.01290v2#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 6",
+      "version": "arXiv",
+      "category": "table",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "论文表格 缓存块映射与掩码演变表",
+      "content": {
+        "zh-CN": {
+          "heading": "缓存块映射与掩码演变表",
+          "analysis": "左上蓝底缓冲区通向彩色逻辑块，右上物理块用交叉线标出移除位置，下方表格借同色弧线将块编号、填充量和掩码变化对应起来。",
+          "draw": "从解码步骤逐个引入词元，堆放量化前后两行缓冲区，横排逻辑块和物理块网格，在下方画映射表并用带字母的弧线连回两端。",
+          "revise": "在表格首行增加垂直空白以容纳小圆标，分开右侧交叉的两道蓝色弧线，保留量化位宽、物理块索引、逐位掩码及底部演变次序。"
+        }
+      }
+    },
+    {
+      "id": "1fd413c90a2a",
+      "title": "Towards Interpretable Deep Local Learning with Successive Gradient Reconciliation",
+      "authors": "Yibo Yang, Xiaojie Li, Motasem Alfarra, Hasan Abed Al Kader Hammoud, Adel Bibi, Philip Torr, Bernard Ghanem",
+      "rank": "Paper",
+      "sha256": "c1d276390116f29b92fa3eaa9c5483e7f92c4952252973e73547dff9289614fe",
+      "sourcePdfSha256": "f85695e0533c7c8d0f0c037c4d15efae39d7ddceab9f28160304a79a39959d83",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/1fd413c90a2a.png",
+      "paper": "https://proceedings.mlr.press/v235/yang24m.html",
+      "conference": "https://proceedings.mlr.press/v235/yang24m.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "table",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "论文表格 三行对齐的梯度路径与更新公式",
+      "content": {
+        "zh-CN": {
+          "heading": "三行对齐的梯度路径与更新公式",
+          "analysis": "细黑线把方法、路径和更新规则切成三列，蓝色正向箭头贯穿同一排参数块，红色梯度线随方法改变长度。右栏公式可与各行损失逐一核对。",
+          "draw": "将全局反传、局部学习及带梯度协调的局部学习按行排列，对齐对应层的参数框和省略号。分别标记前向路径、输出与输入特征的梯度，最右列写出对应更新式。",
+          "revise": "放大末行红色梯度下标，拉开虚线和参数框底边，给双行公式留出足够行高。不能混淆两类红线，须保留各局部损失的连接层次和附加项的平方范数。"
+        }
+      }
+    },
+    {
+      "id": "2bab5d8ac9c8",
+      "title": "Diffusion Forcing: Next-token Prediction Meets Full-Sequence Diffusion",
+      "authors": "Boyuan Chen, Diego Marti Monso, Yilun Du, Max Simchowitz, Russ Tedrake, Vincent Sitzmann",
+      "rank": "Paper",
+      "sha256": "1bf8082a4a65224ba6bd8424a08afd0ece065092636755407eb24226081b4432",
+      "sourcePdfSha256": "c56876c19d3e98ff687226b4872242f744c617c4a6eaf1c386f0f967359ff878",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.01392v4",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/2bab5d8ac9c8.png",
+      "paper": "https://arxiv.org/abs/2407.01392v4",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/2aee1c4159e48407d68fe16ae8e6e49e-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2407.01392v4#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "table",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "论文表格 五种序列生成能力的图解矩阵",
+      "content": {
+        "zh-CN": {
+          "heading": "五种序列生成能力的图解矩阵",
+          "analysis": "顶行采用树形分支、曲线和长短不同的节点链示意五项能力，下方三行用红叉绿勾承载判断，末行加粗方法名，读者能沿列直接核对对应能力。",
+          "draw": "将五个能力标题等宽排列，每个标题下配一幅与该能力直接相关的小图。左侧纵列各方法，居中放置形状和颜色均有区别的判断符号，用较粗字重突出末行。",
+          "revise": "放大组合性一栏两张小坐标图的竖排说明，为引导项下方的公式预留空间。保留五列能力顺序、每格勾叉、树的分支方向和最右示例的序列长度差异。"
+        }
+      }
+    },
+    {
+      "id": "3b4afe42dba7",
+      "title": "End-To-End Causal Effect Estimation from Unstructured Natural Language Data",
+      "authors": "Nikita Dhawan, Leonardo Cotta, Karen Ullrich, Rahul G. Krishnan, Chris J. Maddison",
+      "rank": "Paper",
+      "sha256": "7ec5dc8acb10ab0dc4ff389a7dec071b9744dadb0cda0051ab114300ef53fd68",
+      "sourcePdfSha256": "d3dbd87bd904a4bb751dc322aea9af0a401f1e912a4690aaae64fb190f6508aa",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.07018v3",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/3b4afe42dba7.png",
+      "paper": "https://arxiv.org/abs/2407.07018v3",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/8d2aad53fa148791ffd004a7c9cce5ad-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2407.07018v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "table",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "论文表格 三类因果研究的图标比较表",
+      "content": {
+        "zh-CN": {
+          "heading": "三类因果研究的图标比较表",
+          "analysis": "五列分别用货币符号、分色人群、分配图标、数据表和因果图呈现研究特征。末行改用多色人群与浅棕文本页，直观显示自然语言观测在数据形态上的区别。",
+          "draw": "左栏按研究设计列出三行，表头下画短横线分隔比较维度。用重复符号表达相对成本，以相同大小的人物代表队列，末列在估计方法下配对应的节点有向图。",
+          "revise": "加宽左侧研究名称列，统一末列因果图的节点尺寸并放大文本卡示例。保持各行货币符号数量、人群分组、处理分配方式、观测字段和因果箭头方向。"
+        }
+      }
     }
   ]
 }

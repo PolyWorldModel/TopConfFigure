@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 4,
+  "pages": 29,
+  "next": "data/agent/method/05.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "1871cc2f9a80",
+      "title": "DISC: Plug-and-Play Decoding Intervention with Similarity of Characters for Chinese Spelling Check",
+      "authors": "Ziheng Qiao, Houquan Zhou, Yumeng Liu, Zhenghua Li, Min Zhang, Bo Zhang, Chen Li, Ji Zhang, Fei Huang",
+      "rank": "Paper",
+      "sha256": "925e07ec4c0cde86e0611d61b33031244f35b7bc6dc79697ef987483c726defe",
+      "sourcePdfSha256": "4fe93cfe9ca31614945e4a2a057819e26c67e7b0c590cc977204aefea499ee8f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/1871cc2f9a80.png",
+      "paper": "https://aclanthology.org/2025.acl-long.1373/",
+      "conference": "https://aclanthology.org/2025.acl-long.1373/",
+      "pdf": "https://aclanthology.org/2025.acl-long.1373.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 错字纠正主线与候选字概率放大窗",
+      "content": {
+        "zh-CN": {
+          "heading": "错字纠正主线与候选字概率放大窗",
+          "analysis": "左侧自下而上呈现错句、编码、解码与改正结果，红蓝文字对照关键字。右侧橙底放大窗将相似度夹在新旧分布之间，同列柱形便于逐字查看排序变化。",
+          "draw": "用竖直空心箭头串起原句、编码器、字符表示、解码器和改正句。从干预模块牵出两条虚线，在右侧自下而上排列原始分布、相似度和新分布，统一候选字横坐标。",
+          "revise": "放大三个小图下方的候选汉字和中间相似度数值，将释义框与柱图留出间隔。保持原句与改句的单字差异、各柱高及相似度参与解码的运算符号。"
+        }
+      }
+    },
+    {
+      "id": "fa6b9201db76",
+      "title": "Theory of Mind in Large Language Models: Assessment and Enhancement",
+      "authors": "Ruirui Chen, Weifeng Jiang, Chengwei Qin, Cheston Tan",
+      "rank": "Paper",
+      "sha256": "884b97249992ba889b77c308efd7ce849eef15b323958362d105a67e330ed6dd",
+      "sourcePdfSha256": "57cc2c8d6f2ab52e64e9e59051f545815788874e36b2091f37a03004132d3694",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/fa6b9201db76.png",
+      "paper": "https://aclanthology.org/2025.acl-long.1522/",
+      "conference": "https://aclanthology.org/2025.acl-long.1522/",
+      "pdf": "https://aclanthology.org/2025.acl-long.1522.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 心理理论评测与增强的双色分类树",
+      "content": {
+        "zh-CN": {
+          "heading": "心理理论评测与增强的双色分类树",
+          "analysis": "左侧蓝色竖条作为根节点，桃色上枝收纳评测基准，浅绿下枝展开增强方法。直角折线逐层细分，虚框叶节点与虚线支路让两类特殊条目容易定位。",
+          "draw": "在横向画布左端竖排研究主题，向右分出评测和增强两支。将故事基准细分为多模态与纯文本，再展开两类文本故事；在下支把额外技术对应的两种方法并列到最右列。",
+          "revise": "调整最下方虚框高度，给末行示例与边界留出空间。保持互动基准和早期方法的虚线样式，避免将互动基准并入故事分支或将纯提示方法并入微调。"
+        }
+      }
+    },
+    {
+      "id": "a6a83c0a3611",
+      "title": "Multi-task Adversarial Attacks against Black-box Model with Few-shot Queries",
+      "authors": "Wenqiang Wang, Yan Xiao, Hao Lin, Yangshijie Zhang, Xiaochun Cao",
+      "rank": "Paper",
+      "sha256": "692a1cc99ad7c2aaea38047e7253f8be5c7c27205a55a0e695fc8151cad9919a",
+      "sourcePdfSha256": "9aaa2afd28a864704134eba2abf446fc59b325820a2c043750107389e9453475",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/a6a83c0a3611.png",
+      "paper": "https://aclanthology.org/2025.acl-long.684/",
+      "conference": "https://aclanthology.org/2025.acl-long.684/",
+      "pdf": "https://aclanthology.org/2025.acl-long.684.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 三色分区的候选样本筛选图",
+      "content": {
+        "zh-CN": {
+          "heading": "三色分区的候选样本筛选图",
+          "analysis": "橙色宽栏铺开矩阵、向量色条和聚类示意，紫色窄栏用菱形条件分隔候选序列，蓝色右栏叠放模型组与公式。渐变粗箭头说明阶段次序，灰虚线补充跨区依赖。",
+          "draw": "为三个阶段设置深浅成对的标题色和底色，左栏以矩阵与色块阵列说明数据形态，中栏竖排条件节点和编号示例，右栏上下放模型集合与计算式，最终符号单独置底。",
+          "revise": "将中栏最下方候选框向上收进虚线边界，给左栏相邻输入输出标签留间隔。保留条件符号、候选编号、公式上下标和灰色虚线跨越分区的起点与终点。"
+        }
+      }
+    },
+    {
+      "id": "5288d164276d",
+      "title": "Revisit Self-Debugging with Self-Generated Tests for Code Generation",
+      "authors": "Xiancai Chen, Zhengwei Tao, Kechi Zhang, Changzhi Zhou, Xinyu Zhang, Wanli Gu, Yuanpeng He, Mengdi Zhang, Xunliang Cai, Haiyan Zhao, Zhi Jin",
+      "rank": "Paper",
+      "sha256": "d87cd1c57721651c06bed502add6aa2a3fa67e4c2be3ae871b59e0800b3457a8",
+      "sourcePdfSha256": "a9068bcf89c62527d03f0116386e14372e9550b324a36e4fdb1af694775fa1b9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/5288d164276d.png",
+      "paper": "https://aclanthology.org/2025.acl-long.881/",
+      "conference": "https://aclanthology.org/2025.acl-long.881/",
+      "pdf": "https://aclanthology.org/2025.acl-long.881.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 程序自调试的结果核对与过程检查",
+      "content": {
+        "zh-CN": {
+          "heading": "程序自调试的结果核对与过程检查",
+          "analysis": "左侧灰色程序块与绿色测试块上下排列，分别接入执行器，蓝色回路传回反馈。右栏上下复用同一输入，让橙色的最终输出与中间状态成为两种检查的焦点。",
+          "draw": "用两个虚线大框分隔总流程和局部对比，左框以编号箭头串联生成、运行与反馈，右框上下对齐同一程序及测试输入，上层比较输出，下层展开执行中的变量状态。",
+          "revise": "把右侧判断符号移出两行之间的标题带，加深浅绿色流程箭头。原例中的预期结果和实际结果须分别保留，维持左侧两路生成、执行与回传的编号关系。"
+        }
+      }
+    },
+    {
+      "id": "5bd675ccc55b",
+      "title": "DYNTEXT: Semantic-Aware Dynamic Text Sanitization for Privacy-Preserving LLM Inference",
+      "authors": "Juhua Zhang, Zhiliang Tian, Minghang Zhu, Yiping Song, Taishu Sheng, Siyi Yang, Qiunan Du, Xinwang Liu, Minlie Huang, Dongsheng Li",
+      "rank": "Findings",
+      "sha256": "7973707e4e722918a92c7a813445296677d214fbc8c20b904c3244f079b103b3",
+      "sourcePdfSha256": "f77c71b8ae7829b25c4ad8abe4b34e952916bb8adf6bb3596764fc502a198dea",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/5bd675ccc55b.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.1038/",
+      "conference": "https://aclanthology.org/2025.findings-acl.1038/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.1038.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 语义密度决定邻域的三段示意",
+      "content": {
+        "zh-CN": {
+          "heading": "语义密度决定邻域的三段示意",
+          "analysis": "粉红与薄荷绿贯穿词块、散点和柱形图。左列等半径内的点数差异与中列变动的邻域大小相互对应，右列用逐词映射收束。",
+          "draw": "沿横轴安排密度估计、动态邻域和替换三块内容。先画疏密不同的两簇点与等半径圆，再画加噪与归一化柱图，用同色邻域连接后续替换概率和词序列。",
+          "revise": "加粗中央蓝色参照圈，拉开彩色邻域标注与公式基线的间距。保留左右词例的颜色映射、等半径条件、邻域缩放关系和替换概率表达式。"
+        }
+      }
+    },
+    {
+      "id": "28fd5959458f",
+      "title": "Robust and Minimally Invasive Watermarking for EaaS",
+      "authors": "Zongqi Wang, Baoyuan Wu, Jingyuan Deng, Yujiu Yang",
+      "rank": "Findings",
+      "sha256": "3feb18c7f8692bc60578e5eb3fd69a4a1ac190cab2dfd7b8103c7cfb3e865d96",
+      "sourcePdfSha256": "c3d1f6ab96133e4f2d1364ffe0a495f339a4fc572dce751c78a6710cdd9b4e22",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/28fd5959458f.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.112/",
+      "conference": "https://aclanthology.org/2025.findings-acl.112/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.112.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 嵌入水印的三阶段总览与局部展开",
+      "content": {
+        "zh-CN": {
+          "heading": "嵌入水印的三阶段总览与局部展开",
+          "analysis": "上排蓝、粉、黄底划开服务提供、模型训练与版权核验。两条黑色虚线向下引出绿色和橙色细节框，帮助读者对照局部判断与全局流程。",
+          "draw": "按角色和阶段划分顶部三栏，用虚线框标明服务边界，图标区分数据集与模型。将注入和验证节点分别引向底部放大框，以菱形和双列对照表达判定。",
+          "revise": "把跨栏流程线与通往局部放大框的引线改用两种线型，给右下两列标题留足空间。保留两种触发条件、向量色块位置及核验输出。"
+        }
+      }
+    },
+    {
+      "id": "1d67f0147c7f",
+      "title": "Q-Mamba: Towards more efficient Mamba models via post-training quantization",
+      "authors": "Chen Tianqi, Yuanteng Chen, Peisong Wang, Weixiang Xu, Zeyu Zhu, Jian Cheng",
+      "rank": "Findings",
+      "sha256": "2778f6d642f98d3bd276cb01d7a371c0bac31d5123e94b4093ef123fd7f09c12",
+      "sourcePdfSha256": "85c9768677911cd5891296d22572e3c669e8325834880dc1d89ce505889746da",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/1d67f0147c7f.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.551/",
+      "conference": "https://aclanthology.org/2025.findings-acl.551/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.551.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 同构三联图展示状态与权重量化",
+      "content": {
+        "zh-CN": {
+          "heading": "同构三联图展示状态与权重量化",
+          "analysis": "三座深蓝虚线框固定模块位置，浅绿和浅蓝分别表示全精度与量化。两枚黄色横箭头交代阶段次序，中央的火焰与雪花补充哪些参数参与重建。",
+          "draw": "先画一套自下向上的状态空间模块，复制为等高三栏。保留输入投影和右侧旁路，中栏只给量化状态模块换色并标示可学习与冻结位置，右栏再为量化线性层换色。",
+          "revise": "把中央图例移到三栏上方，分开紧贴线性层的雪花与旁边的图例符号。保持状态先于权重量化、卷积层的原有颜色，以及选择性参数和乘法节点的连线。"
+        }
+      }
+    },
+    {
+      "id": "13b536c0c2ff",
+      "title": "Task Knowledge Injection via Interpolations and Reinstatement for Large Language Model Generalization",
+      "authors": "Yukun Zhao, Lingyong Yan, Zhenyang Li, Shuaiqiang Wang, Zhumin Chen, Zhaochun Ren, Dawei Yin",
+      "rank": "Findings",
+      "sha256": "cda5274ab8d3140646f10b6f07be81570216db197a836a78bd0286c26aa15e84",
+      "sourcePdfSha256": "4c5ec23c4526eb803f312ca260eaef94923795c779e8d01c76902b0fb6e29800",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/13b536c0c2ff.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.780/",
+      "conference": "https://aclanthology.org/2025.findings-acl.780/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.780.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 任务重加权与先验输入双路径",
+      "content": {
+        "zh-CN": {
+          "heading": "任务重加权与先验输入双路径",
+          "analysis": "中央竖虚线分开两种知识注入方式。左侧绿色和橙色方格经重加权后接入蓝色网络，右侧用并排的桃色输入框突出先验与当前输入之间的联系。",
+          "draw": "用对开布局并置两种训练路径。一边从输入分出编码检索支路，把候选向量汇成一列后连入网络的不同层。另一边用虚框包住参考模型，再把先验与当前输入分别接入共享模型。",
+          "revise": "把左侧模型名称移到网络框留白处，避免盖住层间连线，右上参考模型和目标改用横排。保持左右目标框的方向、重加权分支的接入点及两个输入间的双向箭头。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 34,
+  "pages": 56,
+  "next": "data/agent/pipeline/35.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "c78a6000ff24",
+      "title": "Logical Consistency of Large Language Models in Fact-Checking",
+      "authors": "Bishwamittra Ghosh, Sarah Hasan, Naheed Anjum Arafat, Arijit Khan",
+      "rank": "Paper",
+      "sha256": "0e7776c8f4ae4a9f1539ca1a026def505326f1997ec8802ac9cd774c64a49187",
+      "sourcePdfSha256": "a20588d1e887a6e7f6f986beb77b52e8c75b3c60938431bad0d84d25b3d60341",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=SimlDuN0YT",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/c78a6000ff24.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/3209cf3312b2cbb68e33644362ddc2bd-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29583",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/3209cf3312b2cbb68e33644362ddc2bd-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 知识子图到事实核查提示的双路汇合",
+      "content": {
+        "zh-CN": {
+          "heading": "知识子图到事实核查提示的双路汇合",
+          "analysis": "左上淡青色事实框分出两条路线，一条直达查询，另一条绕经右上子图和右下粉色上下文。查询中对应占位符用不同色彩标出，说明两类输入如何合并。",
+          "draw": "将待检验的事实三元组放在左上，右侧以实体为节点、蓝字为有向关系展开相关子图。把关系整理成下方三元组清单，再向左回接同时接收原事实的提问框。",
+          "revise": "给子图中央奖项和两侧关系词多留空白，统一上下文清单与提问框的基线。保持人物间影响关系及获奖和提名箭头的原方向，勿将待核验的输入改写成判定结论。"
+        }
+      }
+    },
+    {
+      "id": "d5fa243fe3c0",
+      "title": "Montessori-Instruct: Generate Influential Training Data Tailored for Student Learning",
+      "authors": "Xiaochuan Li, Zichun Yu, Chenyan Xiong",
+      "rank": "Paper",
+      "sha256": "50865cdd4cd3c6bb9da505d2babf4e757bd148a4c6c413098832437d975dc78a",
+      "sourcePdfSha256": "e92b91369b72b12517ce03b32d05a45a3616da1b3d9987d61069941d57698d04",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=9RCT0ngvZP",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/d5fa243fe3c0.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/ba1d33849b963efc6b5d3082ad68f480-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30692",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/ba1d33849b963efc6b5d3082ad68f480-Paper-Conference.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "ICLR Proceedings",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 学生反馈驱动的教师偏好更新环",
+      "content": {
+        "zh-CN": {
+          "heading": "学生反馈驱动的教师偏好更新环",
+          "analysis": "顶部三段花括线划出生成、测量与构建数据集的步骤，浅蓝问答卡分为两路，经黄色学生节点接入绿红偏好卡，底部回线交代数据如何用于更新教师。",
+          "draw": "从种子和教师节点引出成对的指令与响应卡片，按学生侧局部影响的正负分成上下支路，在汇入紫色数据筒前分别标注加减号，沿底部回接教师。",
+          "revise": "加深偏好数据筒至教师的细灰回线，避免正负号压到卡片边缘，维持两路影响量的不等号、卡片字段差异与直接偏好优化的更新方向。"
+        }
+      }
+    },
+    {
+      "id": "3f236b842ca0",
+      "title": "Planning Anything with Rigor: General-Purpose Zero-Shot Planning with LLM-based Formalized Programming",
+      "authors": "Yilun Hao, Yang Zhang, Chuchu Fan",
+      "rank": "Paper",
+      "sha256": "083b1b834f0859fe7b9b38ec59e7f836ef4428a947fae21c8dc059e3c9f7ab5d",
+      "sourcePdfSha256": "3c8eb88f4f906d08a3922c44571d6216bc63aad220f9450dd67d151f494c3f24",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=0K1OaL6XuK",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/3f236b842ca0.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/a1c8a68e52499c9396854e3f967e37c0-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/31260",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/a1c8a68e52499c9396854e3f967e37c0-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 咖啡供应链规划与逐级自检回路",
+      "content": {
+        "zh-CN": {
+          "heading": "咖啡供应链规划与逐级自检回路",
+          "analysis": "浅黄表头横排任务、背景与问题，蓝色标题串联定义、形式化和代码生成，底部青色检查栏与中层三列相呼应，斜向回线指明修改后从何处继续。",
+          "draw": "先用通栏表格容纳三类输入，再横排目标与约束清单、结构化变量和求解代码，给运行错误单画小环；从结果整理节点接入底部三项自检，末端放置方案框。",
+          "revise": "拓宽中间变量示例栏以减少字段换行，拉开结果整理下方的一对反向箭头，保留需求变化比例、约束符号、每个判断分支和修正后重入的位置。"
+        }
+      }
+    },
+    {
+      "id": "cbbe92aee535",
+      "title": "Tracking the Copyright of Large Vision-Language Models through Parameter Learning Adversarial Images",
+      "authors": "Yubo Wang, Jianting Tang, Chaohu Liu, Linli Xu",
+      "rank": "Paper",
+      "sha256": "d51da69d90d75f38b5478f1ce5bff2e9c2c7a4391dc164ab61ce53ea563a82c1",
+      "sourcePdfSha256": "5b7386dd5487f3ebaa627613e2596abccfa31f227f4c7d2bef43b7e74d500af3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=K7xpl3LZQp",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/cbbe92aee535.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/d368eba3fb546ae5d868dae2ecb17200-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30074",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/d368eba3fb546ae5d868dae2ecb17200-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 触发图构造与双路版权验证",
+      "content": {
+        "zh-CN": {
+          "heading": "触发图构造与双路版权验证",
+          "analysis": "桃色区内回折箭头表现模型与触发图的关系，浅黄色区用虚框圈住图文输入。两排机器人、答复框与红绿符号形成一一对应，便于核对验证结果。",
+          "draw": "把触发图生成过程放在左侧窄栏，右侧宽栏先组合图像与文字，再平行连接两类待测模型。在每行末尾配独立的回答气泡和判定标记。",
+          "revise": "将上排模型边线的红色重影改为清晰单线，增加下排长答复的行间距。保留原模型与触发图间的双向关系、两类回答原文及对应红绿判定。"
+        }
+      }
+    },
+    {
+      "id": "bb3bb40de248",
+      "title": "Composing Unbalanced Flows for Flexible Docking and Relaxation",
+      "authors": "Gabriele Corso, Vignesh Ram Somnath, Noah Getz, Regina Barzilay, Tommi Jaakkola, Andreas Krause",
+      "rank": "Paper",
+      "sha256": "8144bbde508f7a95339cca3a07cd8d4314c019160dbf89d9c64db8e25b192c06",
+      "sourcePdfSha256": "58f8e373cc7e19d926d565322c9312c5f1fc50bb693fbe7ed647e181f1a3f06b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=gHLWTzKiZV",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/bb3bb40de248.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/451dbb8f4fca0327ac4e6782786673bf-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28828",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/451dbb8f4fca0327ac4e6782786673bf-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 结构快照与双色分布交替排列",
+      "content": {
+        "zh-CN": {
+          "heading": "结构快照与双色分布交替排列",
+          "analysis": "横向主线用深蓝箭头串起两步处理，蓝色主体在半透明粉色环境中始终可辨。两个步骤下方各有小型分布图，分别以红蓝和蓝绿对照结构状态。",
+          "draw": "将分离的两类结构置于左端，用大括号合入第一步。沿横向交替放置圆角步骤框与同视角结构快照，在每个步骤下方配一幅双色分布示意，用白色点线表示对应位置。",
+          "revise": "压低粉色表面在边缘的高光，把分布图上的白点加深色细描边。不要改变快照中两部分的相对姿态、各阶段的数值和单位或下方两组颜色与结构标签的对应。"
+        }
+      }
+    },
+    {
+      "id": "0b6d829ddc45",
+      "title": "Lean-STaR: Learning to Interleave Thinking and Proving",
+      "authors": "Haohan Lin, Zhiqing Sun, Sean Welleck, Yiming Yang",
+      "rank": "Paper",
+      "sha256": "0ea0ec87f6566e2a2508cfdfcf5bf409e3e114252538e4250ff70f6c9e57249f",
+      "sourcePdfSha256": "af1310235487754b8e5ffdcf7c754c0cb4bd283e4ab028f85d6f70460affeef5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=SOWZ59UyNc",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/0b6d829ddc45.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/a5357781c204d4412e44ed9cbcdb08d5-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29611",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/a5357781c204d4412e44ed9cbcdb08d5-Paper-Conference.pdf#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "ICLR Proceedings",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 斜纹数据节点与专家迭代闭环",
+      "content": {
+        "zh-CN": {
+          "heading": "斜纹数据节点与专家迭代闭环",
+          "analysis": "蓝色斜纹表示数据集，绿色斜纹表示模型，顶部大弧线把基础数据送往末端。沿底边的微调路径和最右端回环可以分开追踪初始训练与迭代过程。",
+          "draw": "用两种斜线填充区分数据节点和模型节点。下排画基础模型到监督微调模型的主线，中间接入推理数据，上方用长弧跨越中间步骤，右端竖排模型和数据组成回路。",
+          "revise": "把生成推理说明的三行文字移到斜箭头旁，增大右侧专家迭代回弧与标注的距离。保留基础数据的三条分流、模型两条微调路径及末端循环方向。"
+        }
+      }
+    },
+    {
+      "id": "2e8c49840d81",
+      "title": "Agent Data Protocol: Unifying Datasets for Diverse, Effective Fine-tuning of LLM Agents",
+      "authors": "Yueqi Song, Ketan Ramaneti, Zaid Sheikh, Ziru Chen, Boyu Gou, Tianbao Xie, Yiheng Xu, Danyang Zhang, Apurva Gandhi, Fan Yang, Joseph Liu, Tianyue Ou, Zhihao Yuan, Frank F. Xu, Shuyan Zhou, Xingyao Wang, Xiang Yue, Tao Yu, Huan Sun, Yu Su, Graham Neubig",
+      "rank": "Paper",
+      "sha256": "3cbe04ad9e9da3d11acb096d3a2afd222c5d86d21992c5d598f6ffe88b9d11a1",
+      "sourcePdfSha256": "5b2cd742aa1fa36366fcc4c763264a425e861af97e4893597b50170c679ad48d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=tG6301ORHd",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/2e8c49840d81.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e79c09f39aca8507f527daad3601b3aa-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006993",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e79c09f39aca8507f527daad3601b3aa-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 智能体对话到动作观测轨迹的逐条映射",
+      "content": {
+        "zh-CN": {
+          "heading": "智能体对话到动作观测轨迹的逐条映射",
+          "analysis": "上排由粉色数据源经过蓝色协议标题分流至三个紫色出口，下排用粉色对话气泡对照淡黄字段卡。动作和观测分列后用大括号收束，展示多轮记录如何归入一条轨迹。",
+          "draw": "上方概括多源数据经中间协议转为不同微调格式，协议下分列动作和观测类型。下方按时间交替放置指令与环境反馈，逐行连到各自字段卡，并在最右侧汇成轨迹对象。",
+          "revise": "减弱卷轴装饰并加深浅色卡上的字段字样，拉开跨越动作列的两条长箭头。维持三类动作、两类观测的对应关系、对话先后顺序和右端轨迹的标识与内容字段。"
+        }
+      }
+    },
+    {
+      "id": "b291bc1f4d3d",
+      "title": "Mastering Sparse CUDA Generation through Pretrained Models and Deep Reinforcement Learning",
+      "authors": "Yaoyu Wang, Hankun Dai, Zhidong Yang, Junmin Xiao, Guangming Tan",
+      "rank": "Paper",
+      "sha256": "2ffa66dc0fbba75312abfd6caded9cbbd4f21ddff6a0c4c0dffb2c0c2a38bf02",
+      "sourcePdfSha256": "cc0866ebff883bf5da36e1a9e3d8ae3df3bcd7fde9b577af11d562010cb321a3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=VdLEaGPYWT",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/b291bc1f4d3d.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/32400dbdd8b99abe47a49e43dcb1fcf5-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10009120",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/32400dbdd8b99abe47a49e43dcb1fcf5-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 稀疏矩阵代码生成与双程序计时",
+      "content": {
+        "zh-CN": {
+          "heading": "稀疏矩阵代码生成与双程序计时",
+          "analysis": "左侧蓝色策略和价值模块围绕粉色奖励条构成回路。右侧把稀疏矩阵索引放在两份蓝底程序上方，底部并列结果与红色计时，便于从同一输入追到性能差异。",
+          "draw": "把状态、动作、价值和执行反馈连成紧凑的纵向回路。右侧举一个矩阵任务，以网格和行列索引双重表达输入，平铺两个等宽代码窗，沿底部从生成指向执行并按程序顺序列时间。",
+          "revise": "给并排代码窗增加横向空间，防止长行挤到分隔线。保持程序编号、矩阵非零位置和索引一致，计时逐行对齐相应候选，保留正确性与时间共同构成的反馈。"
+        }
+      }
+    }
+  ]
+}

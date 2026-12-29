@@ -1,8 +1,8 @@
 {
   "purpose": "heatmap",
   "page": 6,
-  "pages": 6,
-  "next": null,
+  "pages": 7,
+  "next": "data/agent/heatmap/07.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
     "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
@@ -195,6 +195,68 @@
           "analysis": "左上分开历史波形和预测段，右上两图按层展示熵与注意力秩。中排抽取首尾各两层的红蓝归因图，用括线将省略处展开成底排八幅小图，便于比较中间层纹理。",
           "draw": "将时间序列预测示例与逐层熵、秩曲线并列，下一行按词元编号和时间步绘制首尾层归因热图。由中央省略号下引括线展开中间各层，采用一致的红蓝色阶与时间范围。",
           "revise": "加大首幅热图的词元编号和时间步刻度，缩细指向局部纹理的黑箭头。给下方八张小图补齐对应层号，明确上方统计图从零开始的索引与热图层号间的对应。"
+        }
+      }
+    },
+    {
+      "id": "6469dc6f0c64",
+      "title": "Behavioral Analysis of Information Salience in Large Language Models",
+      "authors": "Jan Trienes, Jörg Schlötterer, Junyi Jessy Li, Christin Seifert",
+      "rank": "Findings",
+      "sha256": "fb20d410e2fff4182a4b5e8b5921023b2fd48c7438275cff3be72a6511f5d5b0",
+      "sourcePdfSha256": "1534888029e033a5d5099ba9c47a3b3e0c1e80e4d9a54c9cc33893fc03c7a36c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/6469dc6f0c64.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.1204/",
+      "conference": "https://aclanthology.org/2025.findings-acl.1204/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.1204.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "热力图 从逐条核验到摘要内容显著性热图",
+      "content": {
+        "zh-CN": {
+          "heading": "从逐条核验到摘要内容显著性热图",
+          "analysis": "左栏用文档图标和三簇彩点呈现问题来源，中栏黄、紫、蓝底依次区分提问、断言和摘要，右侧热图的虚圈将一个格子与具体得分联系起来。",
+          "draw": "用三列组织不同长度的摘要、问答核验示例和热图。在断言前加勾叉，在摘要内划线标记对应文字，按问题分行、字数分列，圈出示例所在单元格。",
+          "revise": "将五种长度的刻度逐一对准热图列心，减轻灰色虚圈对蓝色格子的遮挡。保留第二个问题在五十词摘要中四条断言仅支持一条的示范及色阶方向。"
+        }
+      }
+    },
+    {
+      "id": "8e4015abff86",
+      "title": "SyllableLM: Learning Coarse Semantic Units for Speech Language Models",
+      "authors": "Alan Baade, Puyuan Peng, David Harwath",
+      "rank": "Paper",
+      "sha256": "7c75c03b00c9918ecf7e9ac3980ebd84d16f1e0d8abde3e8e2854aeaee296bc4",
+      "sourcePdfSha256": "ca480c8e47c7046b97ff43824195d700467c77b7b278093d3393aef8c1d2f9c3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=dGSOn7sdWg",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/8e4015abff86.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/2844b1bec82dd4be201f68715c03ed1b-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28995",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/2844b1bec82dd4be201f68715c03ed1b-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "heatmap",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "热力图 语音分段与音节热图的时间对齐",
+      "content": {
+        "zh-CN": {
+          "heading": "语音分段与音节热图的时间对齐",
+          "analysis": "左右两幅紫黄热图都把词语和频谱压在同一时间轴上，白色竖虚线定位分界。中部蓝色教师与粉色学生对置，右侧数字列把连续语音和离散音节联系起来。",
+          "draw": "从竖向波形引出预测矩阵和分段波形，在中部虚框内分上下两路绘制教师池化与学生损失，再放一幅同时间尺度的热图。底部对齐词和音素，末端列出聚类编号并画回迭代箭头。",
+          "revise": "给频谱下密集的音素标记预留两行交错位置，减轻右侧聚类文字与反馈线的拥挤。保持词界虚线、掩蔽频段、教师学生对应关系和重复音节编号的顺序。"
         }
       }
     }

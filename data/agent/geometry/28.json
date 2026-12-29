@@ -1,0 +1,264 @@
+{
+  "purpose": "geometry",
+  "page": 28,
+  "pages": 30,
+  "next": "data/agent/geometry/29.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "fd5621d1dc9d",
+      "title": "Fast Tree-Field Integrators: From Low Displacement Rank to Topological Transformers",
+      "authors": "Krzysztof Choromanski, Arijit Sehanobish, Somnath Basu Roy Chowdhury, Han Lin, Avinava Dubey, Tamas Sarlos, Snigdha Chaturvedi",
+      "rank": "Paper",
+      "sha256": "a415f7afa9ed874bbc7bb4e84b29c1f89960cb46527c11f427223e61ccabbfee",
+      "sourcePdfSha256": "2f90eae0e102138c00d4dd38d732a3161d35786e2f4e1b31ce7d4f8a3f8509be",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2406.15881v2",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/fd5621d1dc9d.png",
+      "paper": "https://arxiv.org/abs/2406.15881v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/41aa1c9f57ea83d7c41f0d3e98ed3dd4-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2406.15881v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 加权树的枢轴拆分与叶节点矩阵",
+      "content": {
+        "zh-CN": {
+          "heading": "加权树的枢轴拆分与叶节点矩阵",
+          "analysis": "左图以零号枢轴分开绿色和红色子树，蓝色数字注明边权。右图用相同配色的立体表按层分叉，最终的四个蓝字矩阵与上方子问题位置一一对应。",
+          "draw": "先把加权树沿枢轴上下排开，在右侧逐层画左右成对的索引表。每层用斜箭头指向两个子表，最底部按原节点次序铺开距离矩阵，统一以蓝字表示数值。",
+          "revise": "拉开零号枢轴附近两条边权引线，在上层表的行名和格子之间留足空隙。保持顶点编号、边权、左右子表中的索引映射及四个叶矩阵的行列次序。"
+        }
+      }
+    },
+    {
+      "id": "1b857f6c8ecc",
+      "title": "Learning Elastic Costs to Shape Monge Displacements",
+      "authors": "Michal Klein, Aram-Alexandre Pooladian, Pierre Ablin, Eugène Ndiaye, Jonathan Niles-Weed, Marco Cuturi",
+      "rank": "Paper",
+      "sha256": "3a6092eaab2610f95acb8ff6a9fc177be38fdea653af063dd9e2622c2f024259",
+      "sourcePdfSha256": "334fbbdfd75ad711fe14e484c5e164636ab65e9f2b824bb2fe4d44aa6e3c3b2f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2306.11895v2",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/1b857f6c8ecc.png",
+      "paper": "https://arxiv.org/abs/2306.11895v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/c455e799c485252c147fcf81e3aee2b1-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2306.11895v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "图与几何 四种代价下的最优传输位移",
+      "content": {
+        "zh-CN": {
+          "heading": "四种代价下的最优传输位移",
+          "analysis": "四个小图共用灰色等值线和蓝色方形起点，黑箭头连接橙色圆形终点。后两图的红色向量提供共同参照，便于分辨改变代价项后位移方向的差异。",
+          "draw": "横排四个等比例坐标框，顶部逐一写出代价函数。在完全相同的底图和起点上画各自映射后的端点与箭头，后两框标注参照向量，底部共用点形与线型图例。",
+          "revise": "降低灰色等值线饱和度，稍缩密集处的箭头头部，并为底部图例补足边距。保留重合点、起终点配对、四式系数及红向量方向，避免为分离标记而挪动坐标。"
+        }
+      }
+    },
+    {
+      "id": "e9402a5da201",
+      "title": "Non-Euclidean Mixture Model for Social Network Embedding",
+      "authors": "Roshni G. Iyer, Yewen Wang, Wei Wang, Yizhou Sun",
+      "rank": "Paper",
+      "sha256": "54065d7a0c41b6b502a022070909defdd9b542bfad9f56acdd77ef6ebbadeea4",
+      "sourcePdfSha256": "0e68f36703312331d8ac8bd6cddfcf50c1848216deced6c834ace8bd29acb39e",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2411.04876v1",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/e9402a5da201.png",
+      "paper": "https://arxiv.org/abs/2411.04876v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/c9e20f70f049ac5be8955c8bb970d0a5-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2411.04876v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "图与几何 双曲与球面嵌入的混合解码及投影",
+      "content": {
+        "zh-CN": {
+          "heading": "双曲与球面嵌入的混合解码及投影",
+          "analysis": "浅蓝编码区的灰黄两支连接绿色解码区，红色双箭头标出各损失约束。右侧深浅灰同心圆把抽象空间关系具体化，蓝色投影和洋红色弧线分别表示映射与距离。",
+          "draw": "以同一输入图分出两种几何编码，分别标注先验和互补权重，在右侧汇入混合解码器。另设几何小图，用嵌套圆、径向投影和球面弧线标明跨空间比较的点。",
+          "revise": "把两支之间竖排的空间统一说明改为水平引注，并让右图投影公式避开坐标轴。保留两种权重归属、各损失的连接端点以及三维球与二维球面的标识。"
+        }
+      }
+    },
+    {
+      "id": "ffc0643e7176",
+      "title": "BuresTomFlow: Bures-Geometric Flow Matching for Posterior Quantum Tomography",
+      "authors": "Lu Wei, Chenfeng Cao, Yufeng Wang, Haibin Ling",
+      "rank": "Paper",
+      "sha256": "c484a6ecadaf232a0364ad2303b743e87a58096f4d3d664594c57e6f6724d390",
+      "sourcePdfSha256": "51176a396fe7c6192accb530708f37af39551fd0db4f07c47b0d4ba0cafd0af4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2612.17362v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/ffc0643e7176.png",
+      "paper": "https://arxiv.org/abs/2612.17362v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/148329",
+      "pdf": "https://arxiv.org/pdf/2612.17362v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "图与几何 测量记录到后验样本的几何流",
+      "content": {
+        "zh-CN": {
+          "heading": "测量记录到后验样本的几何流",
+          "analysis": "左栏把测量表与目标矩阵叠放，中栏以蓝橙点群和弯曲轨迹呈现输运，红色虚线作为欧氏参照，右栏矩阵小图与检查项逐层对应。",
+          "draw": "沿横向布置条件记录、速度场与后验检查，在中央状态空间内分置两组样本点，用弧线画输运路径，以不同线型并列基准路径。",
+          "revise": "加深曲面上的约束文字和红色基准线，给右侧矩阵与公式留出间隔，保留速度场条件、路径方向、半正定与单位迹检查。"
+        }
+      }
+    },
+    {
+      "id": "b54a20729b7f",
+      "title": "Concorde: Geometry-Aware Link Prediction via Decoupled Energy Minimization",
+      "authors": "Ege Demirci, Ambuj Singh",
+      "rank": "Paper",
+      "sha256": "e68a422c1c25b54aa8f0849495eec10dc1b3743372251efe6736caf2a1982b35",
+      "sourcePdfSha256": "261d764489dfa8c8e5565f121142e45d4ecc0bd5ca1f65c81ab4bdfe2db3f125",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.36204v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/b54a20729b7f.png",
+      "paper": "https://arxiv.org/abs/2610.36204v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/150148",
+      "pdf": "https://arxiv.org/pdf/2610.36204v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "图与几何 三路几何能量汇合与边排序",
+      "content": {
+        "zh-CN": {
+          "heading": "三路几何能量汇合与边排序",
+          "analysis": "灰色观测图向蓝橙绿三支分流，每支将公式和几何示意并置，彩色折线标明系数并汇入紫色叠加框，红虚线单列训练损失。",
+          "draw": "从缺边图分出三条等间距路径，依次配上图扩散、混合曲率与测地场小图，在汇合前标各自系数，右端用递减横条表示候选边排名。",
+          "revise": "让汇合竖线两侧的权重下标更醒目，增加叠加式与对称化说明之间的行距，保留独立谱锚点、三支权重、损失指向和排名指标。"
+        }
+      }
+    },
+    {
+      "id": "4d36bbb37415",
+      "title": "METRO: Metric-Enhanced Token Routing Operator",
+      "authors": "Nodens Koren, Thomas Hofmann, Georgios Kissas",
+      "rank": "Paper",
+      "sha256": "358abe4a2e1917078763f21a205778e4eef5e9b7607d9f21137f653a996ae887",
+      "sourcePdfSha256": "51b743ca8bfffac7a54e8954465c176ce1e86f85033de8b88dad64e812a265d0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.05100v1",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/4d36bbb37415.png",
+      "paper": "https://arxiv.org/abs/2610.05100v1",
+      "conference": "https://neurips.cc/virtual/2026/poster/154570",
+      "pdf": "https://arxiv.org/pdf/2610.05100v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 球形邻域到椭球邻域的切片图",
+      "content": {
+        "zh-CN": {
+          "heading": "球形邻域到椭球邻域的切片图",
+          "analysis": "左侧紫粉叠片自下而上标示切片、注意力和还原，米色权重块把前后两步串起来。右侧沿折返方向排布同一流场上的圆形与椭圆邻域，让潜空间变换有了可视参照。",
+          "draw": "在左栏以纵向堆叠表示算子次序，侧边画一条复用切片权重的弧线。右栏从带中心点的流场出发，连续排列两类邻域，在最右端向下展开彩色切片，再向左经过主干和重组得到输出。",
+          "revise": "放大叠层中的红色邻域轮廓和底部距离公式，给权重回路的两端加大间距。保留球形到椭球形的变换方向、聚合与广播顺序，以及切片经主干再还原的路径。"
+        }
+      }
+    },
+    {
+      "id": "0ad387eb4bcf",
+      "title": "PACE: Geometry-Aware Bridge Transport for Single-Cell Trajectory Inference",
+      "authors": "Chenglei Yu, Chuanrui Wang, Bangyan Liao, Tailin Wu",
+      "rank": "Paper",
+      "sha256": "70066314120125b4fb45ccff95a09a67b82785fe6b942382f770e0878a92950c",
+      "sourcePdfSha256": "dc22e48bef8f5ec26715a5aae195dea7ca9d1a101bc47590577f5921e8e44847",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.18587v4",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/0ad387eb4bcf.png",
+      "paper": "https://arxiv.org/abs/2605.18587v4",
+      "conference": "https://neurips.cc/virtual/2026/poster/155854",
+      "pdf": "https://arxiv.org/pdf/2605.18587v4#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 跨时刻点云与各向异性输运示意",
+      "content": {
+        "zh-CN": {
+          "heading": "跨时刻点云与各向异性输运示意",
+          "analysis": "蓝、青、橙点云在上下六格中保持时间身份，深青和紫红箭头另行区分切向与法向。上排交代局部几何与代价，下排在相同点位重复画轨迹，便于看出路径和配对分别如何变化。",
+          "draw": "将时间点颜色和方向箭头集中放在顶部图例。上排依次画无配对快照、带邻域椭圆的局部度量和代价表达式，下排用成对小图展示路径与配对更新，末格叠加速度场。",
+          "revise": "把局部投影示意中的权重标签移离虚线椭圆，放大下排连接点的箭头。保持时间配色、切向与法向代价差异、两类更新的迭代关系和速度学习目标。"
+        }
+      }
+    },
+    {
+      "id": "7f7aa1b8afc1",
+      "title": "Scaling Storm-Resolving Atmospheric AI Simulation to the Entire Planet",
+      "authors": "Zeyuan Hu, Akshay Subramaniam, Noel Keen, Tao Ge, Jaideep Pathak, Mohammad Shoaib Abbas, Suman Ravuri, Karthik Kashinath, Naser Mahfouz, Peter Caldwell, Mike Pritchard, Noah Brenowitz",
+      "rank": "Paper",
+      "sha256": "ddb54fd818ca4463aae1383dfe6f1853e7c41886d191d2c562da38787ee0e523",
+      "sourcePdfSha256": "a1b2f1b2e29935633258c5e951de4f66756ac2eb1df4309c234514e2693c217c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2606.31248v2",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/7f7aa1b8afc1.png",
+      "paper": "https://arxiv.org/abs/2606.31248v2",
+      "conference": "https://neurips.cc/virtual/2026/poster/155879",
+      "pdf": "https://arxiv.org/pdf/2606.31248v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "geometry",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "图与几何 球面分块训练与局部方向放大",
+      "content": {
+        "zh-CN": {
+          "heading": "球面分块训练与局部方向放大",
+          "analysis": "左列在同一球面上用红色网格展示采样与重叠，黄色带标明边界，右下红蓝投影扇区和局部坐标框解释不同纬度的方向变化。",
+          "draw": "上下对齐两颗同视角网格球，分别标出采样块与重叠带，把更新模型横置右上，在右下用圆形剖面和两处方格放大图展示局部方向。",
+          "revise": "加深边界带的文字和局部东向箭头，让极区坐标轴避开极点标签，保持球面分区、投影射线与十分钟预测间隔一致。"
+        }
+      }
+    }
+  ]
+}

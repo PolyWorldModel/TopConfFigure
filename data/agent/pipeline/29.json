@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 29,
+  "pages": 56,
+  "next": "data/agent/pipeline/30.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "c07b5c15ff29",
+      "title": "Ex3: Automatic Novel Writing by Extracting, Excelsior and Expanding",
+      "authors": "Huang Lei, Jiaming Guo, Guanhua He, Xishan Zhang, Rui Zhang, Shaohui Peng, Shaoli Liu, Tianshi Chen",
+      "rank": "Paper",
+      "sha256": "6207fde1b1e3f305e933537a073c1622557552daaa4ba2d9bcd278a288476027",
+      "sourcePdfSha256": "90930b895be6870506542ba85efbe06defa591d2a4f90a64dd17117b915e4794",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/c07b5c15ff29.png",
+      "paper": "https://aclanthology.org/2024.acl-long.494/",
+      "conference": "https://aclanthology.org/2024.acl-long.494/",
+      "pdf": "https://aclanthology.org/2024.acl-long.494.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 镜像树形展示小说提取与展开",
+      "content": {
+        "zh-CN": {
+          "heading": "镜像树形展示小说提取与展开",
+          "analysis": "左侧梯形将粉色文本节点逐级汇入橙色根节点，右侧蓝边梯形反向展开成黄色序列。中间放大的样本与齿轮把两棵树连接起来，橙色括线划出三段。",
+          "draw": "在画布两端竖排输入和输出文本单元，内侧分别绘制收拢、展开的分层树。将训练样本放大为中央圆窗，连接微调前后模型，底部用三组括线标注阶段。",
+          "revise": "加深两侧树中半透明节点的轮廓，给左上方构建语料的虚线多留高度。保持原树层号、汇聚方向、右侧深度优先路径和训练样例中的输入输出对应关系。"
+        }
+      }
+    },
+    {
+      "id": "6a198c1e2721",
+      "title": "A Community-Centric Perspective for Characterizing and Detecting Anti-Asian Violence-Provoking Speech",
+      "authors": "Gaurav Verma, Rynaa Grover, Jiawei Zhou, Binny Mathew, Jordan Kraemer, Munmun Choudhury, Srijan Kumar",
+      "rank": "Paper",
+      "sha256": "70342cf02bdbb66f0777000e26517573626a69632650ad38e42492f285bcf93a",
+      "sourcePdfSha256": "ae3d8ebf0c0935397bdd9bd37f72df2bc6641c874a2faeafb59f649086ca30dd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/6a198c1e2721.png",
+      "paper": "https://aclanthology.org/2024.acl-long.684/",
+      "conference": "https://aclanthology.org/2024.acl-long.684/",
+      "pdf": "https://aclanthology.org/2024.acl-long.684.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 四区折返的采样与社区标注流程",
+      "content": {
+        "zh-CN": {
+          "heading": "四区折返的采样与社区标注流程",
+          "analysis": "薄荷绿圆号标出左上、左下、右下、右上的阅读顺序。蓝色漏斗突出逐步筛选，右下粉橙套叠区域与独立浅绿区说明标注类别之间的包含和分离。",
+          "draw": "将采集和最终分类放在上排两端，下排加宽给规范验证与人工标注。用跨区细箭头交代原始数据的不同去向，把样本量写在抽样点旁，再用嵌套椭圆表示类别关系。",
+          "revise": "拉开第二、三区的编号标题与跨框连线，在抽样漏斗旁增加字号。严格保留原始规模、各次抽取数、筛选阈值和标注计数，不把嵌套的类别改为互斥分区。"
+        }
+      }
+    },
+    {
+      "id": "2fc1b4410d98",
+      "title": "Meta-Tuning LLMs to Leverage Lexical Knowledge for Generalizable Language Style Understanding",
+      "authors": "Ruohao Guo, Wei Xu, Alan Ritter",
+      "rank": "Paper",
+      "sha256": "81e68cf447af1bb1a646ef0c16b72be8b74caad3823b6697aa29627df81e6fa9",
+      "sourcePdfSha256": "e468c815b73179cc68aa9811c509da458970fe3370feab44a8c5c0298db10c1b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/2fc1b4410d98.png",
+      "paper": "https://aclanthology.org/2024.acl-long.740/",
+      "conference": "https://aclanthology.org/2024.acl-long.740/",
+      "pdf": "https://aclanthology.org/2024.acl-long.740.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 词表注入与跨风格零样本评估",
+      "content": {
+        "zh-CN": {
+          "heading": "词表注入与跨风格零样本评估",
+          "analysis": "两个虚线框以编号区分微调与评估，错层彩边卡露出多种风格名称，左下黄色词表向上注入指令，右下同色箭头把测试风格对应到输出。",
+          "draw": "先用一张展开卡展示类别名、词表与输入句的颜色分工，其余卡片错位露出标题，在另一栏用多组未见风格指令指向同一个语言模型。",
+          "revise": "加深底部浅黄色和浅粉色输出字，拉开四个标签与虚线边界的距离，维持各输出与测试卡的颜色配对及训练和评估的风格划分。"
+        }
+      }
+    },
+    {
+      "id": "0954ea55e7f8",
+      "title": "Instruction Tuning with Retrieval-based Examples Ranking for Aspect-based Sentiment Analysis",
+      "authors": "Guangmin Zheng, Jin Wang, Liang-Chih Yu, Xuejie Zhang",
+      "rank": "Findings",
+      "sha256": "315b7b15c0f73446a8378face0e186f9527a5293f3b331ec4cf69cee41ddd760",
+      "sourcePdfSha256": "f2353583e2ab26f09ca2a0b74e5711d33c880cd2c5e455da499611eedfebfd2a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/0954ea55e7f8.png",
+      "paper": "https://aclanthology.org/2024.findings-acl.284/",
+      "conference": "https://aclanthology.org/2024.findings-acl.284/",
+      "pdf": "https://aclanthology.org/2024.findings-acl.284.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 检索排序与任务推断的双梯度回路",
+      "content": {
+        "zh-CN": {
+          "heading": "检索排序与任务推断的双梯度回路",
+          "analysis": "黑色横虚线划分上下任务，共用的语言模型竖框跨越分界。蓝绿色与红色分数格区分正负候选，两条红线沿上下外缘回指不同模块，清楚显示各自更新对象。",
+          "draw": "上层从数据集和样本开始，串接检索器、候选表和推断模型，再把高低分组送往对比损失。下层将选出的示例经模板接入同一模型，分别沿画布上下边缘画梯度回线。",
+          "revise": "将蓝色候选下传线与黑色样本横线交叉处处理成跳线，避免误读为相连。保留候选分值与上下分组、前若干项到模板的路径，以及两类损失各自的梯度落点。"
+        }
+      }
+    },
+    {
+      "id": "a30b21a01791",
+      "title": "Speech-based Slot Filling using Large Language Models",
+      "authors": "Guangzhi Sun, Shutong Feng, Dongcheng Jiang, Chao Zhang, Milica Gašić, Phil Woodland",
+      "rank": "Findings",
+      "sha256": "97c84ee8b5ba109990f0d361b654ebc75abfc81f79f89299cd4790b81aa19193",
+      "sourcePdfSha256": "9876ae3f784c0b3b2fecdd56a30204c588968b01d45b9e615b5a82e6eabc4e62",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/a30b21a01791.png",
+      "paper": "https://aclanthology.org/2024.findings-acl.379/",
+      "conference": "https://aclanthology.org/2024.findings-acl.379/",
+      "pdf": "https://aclanthology.org/2024.findings-acl.379.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 语音候选与知识检索汇入槽位提示",
+      "content": {
+        "zh-CN": {
+          "heading": "语音候选与知识检索汇入槽位提示",
+          "analysis": "蓝色模块把语音识别、知识库与语言模型区分于白色文本示例。识别列表向右和向下分流，在粉色提示气泡中重合，上方红字输出对应最终抽取的字段。",
+          "draw": "从左上波形向下排识别器和候选转写列表。将前若干项水平送入提示框，另一路经知识库和字段序列化从底部接入。把语言模型放在框上方，侧接适配模块并标出结构化输出。",
+          "revise": "扩大知识条目框与提示框的间距，给向上接入的折线和字段文本留白。保留候选词的拼写差异及排序、提示中实际展示的示例、知识字段和输出字段的对应关系。"
+        }
+      }
+    },
+    {
+      "id": "519930b53785",
+      "title": "Are U a Joke Master? Pun Generation via Multi-Stage Curriculum Learning towards a Humor LLM",
+      "authors": "Yang Chen, Chong Yang, Tu Hu, Xinhao Chen, Man Lan, Li Cai, Xinlin Zhuang, Xuan Lin, Xin Lu, Aimin Zhou",
+      "rank": "Findings",
+      "sha256": "96f8f8e348b2f49d527eafe0ca96eb26c7c5eb16599ca6bdb8df9889ab76b000",
+      "sourcePdfSha256": "63603991747fa7c8bd1d47b9d0534a95e764b2f271b77d6fad9b13866900111f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/519930b53785.png",
+      "paper": "https://aclanthology.org/2024.findings-acl.51/",
+      "conference": "https://aclanthology.org/2024.findings-acl.51/",
+      "pdf": "https://aclanthology.org/2024.findings-acl.51.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 双层偏好训练中的数据与参数流",
+      "content": {
+        "zh-CN": {
+          "heading": "双层偏好训练中的数据与参数流",
+          "analysis": "上下两块训练区用深蓝卡片分别呈现二项和三项偏好排序，蓝色虚线跟踪样本去向，橙线单独标明上下模型间的参数传递。",
+          "draw": "把词对与提示语置于顶端，初始模型和判别器布在两侧，中央上下排列两轮排序与训练，用不同颜色的虚线标出采样回路和参数传递。",
+          "revise": "扩大上下训练区的间距，让绕行的蓝虚线避开阶段标题，放大左下角图例，保留偏好顺序、两种判别结果和橙色传参箭头的方向。"
+        }
+      }
+    },
+    {
+      "id": "cdaf3b1621f7",
+      "title": "Large Language Models are Few-Shot Training Example Generators: A Case Study in Fallacy Recognition",
+      "authors": "Tariq Alhindi, Smaranda Muresan, Preslav Nakov",
+      "rank": "Findings",
+      "sha256": "db54de30463c73e6cfc990cd6d16b61de7e9a83afeaa10061999a59509422127",
+      "sourcePdfSha256": "b51e270848e32055dc63a618ce904f6638190784718c44a72b39d30146775312",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/cdaf3b1621f7.png",
+      "paper": "https://aclanthology.org/2024.findings-acl.732/",
+      "conference": "https://aclanthology.org/2024.findings-acl.732/",
+      "pdf": "https://aclanthology.org/2024.findings-acl.732.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 原始与合成数据双路汇入提示",
+      "content": {
+        "zh-CN": {
+          "heading": "原始与合成数据双路汇入提示",
+          "analysis": "灰色原始数据块引出一长一短两路，浅蓝曲边提示框、橙色模型和黄色合成数据各有固定形状和颜色，汇合点明确显示第二次提示的两种输入。",
+          "draw": "从左侧数据源引出上下两条路径。上路直接跨至右侧大提示框，下路依次穿过小提示框、生成模型和合成样本，再合流送往分类模型，模型下方标示样本设置。",
+          "revise": "给上下两条输入箭头在大提示框边缘留出均等间距，增大底部样本设置文字。保持原始数据直达的路径、零样本与少样本位置及最终分类输出不变。"
+        }
+      }
+    },
+    {
+      "id": "0afcbeece789",
+      "title": "Code Needs Comments: Enhancing Code LLMs with Comment Augmentation",
+      "authors": "Demin Song, Honglin Guo, Yunhua Zhou, Shuhao Xing, Yudong Wang, Zifan Song, Wenwei Zhang, Qipeng Guo, Hang Yan, Xipeng Qiu, Dahua Lin",
+      "rank": "Findings",
+      "sha256": "b7b26d5497c98f23df7a3302f7dbe1d785489f270cf2f29552c8b93fc5160aa2",
+      "sourcePdfSha256": "ff5e653031b930a1c644da3bb9a1663c151b59c0ec22dc3fff24148f693af50a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2024,
+      "image": "gallery/2024/ACL/0afcbeece789.png",
+      "paper": "https://aclanthology.org/2024.findings-acl.809/",
+      "conference": "https://aclanthology.org/2024.findings-acl.809/",
+      "pdf": "https://aclanthology.org/2024.findings-acl.809.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 代码注释生成的三色自增强回路",
+      "content": {
+        "zh-CN": {
+          "heading": "代码注释生成的三色自增强回路",
+          "analysis": "浅蓝和浅绿上栏分担指令微调与数据生成，桃色下栏承接再训练。沿黑色粗箭头绕行一周能回到起始模型，绿色区内的两种筛选路径仍可分别跟读。",
+          "draw": "把两项准备工作并排置顶，用数据库、模型和文档三种符号标识对象。在右栏上下分出两种筛选路径，从右侧引线进入底部再训练区，再向左上回接原模型。",
+          "revise": "为绿色区右侧上下两个数据集标签增加右边距，拉开恢复路径和主回路的间隔，保留显式与隐式筛选各自的去向及再训练箭头向左的读序。"
+        }
+      }
+    }
+  ]
+}

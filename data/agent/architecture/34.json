@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 34,
+  "pages": 66,
+  "next": "data/agent/architecture/35.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "e5f2a84b7e65",
+      "title": "Diffusion-based Missing-view Generation With the Application on Incomplete Multi-view Clustering",
+      "authors": "Jie Wen, Shijie Deng, Waikeung Wong, Guoqing Chao, Chao Huang, Lunke Fei, Yong Xu",
+      "rank": "Paper",
+      "sha256": "040a1721cfb343ca5cd9076c776f38b5128d91c7da8f626678b6f65ab49185da",
+      "sourcePdfSha256": "17bf4b7ec8547da8cad1a2fb0c70e6e09a986b190529a1d3ab0265b8de521d04",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/e5f2a84b7e65.png",
+      "paper": "https://proceedings.mlr.press/v235/wen24c.html",
+      "conference": "https://proceedings.mlr.press/v235/wen24c.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 缺失视图的条件组合与训练生成双图",
+      "content": {
+        "zh-CN": {
+          "heading": "缺失视图的条件组合与训练生成双图",
+          "analysis": "左栏以绿色方块标目标视图，蓝圆、橙菱形与黄多边形区分条件视图，虚实轮廓提示缺失情况。右侧上下重复灰色编解码器，突出两种运行过程。",
+          "draw": "左侧按训练与测试划分样本，将完整、无条件、部分条件三种组合对齐到相同列。右上绘加噪训练及损失，右下绘重复去噪回路，统一条件分支颜色。",
+          "revise": "加深左栏空心虚线图标和右侧跨层连线，给顶部损失公式腾出独立行。保留各样本缺失模式、测试输入指向生成模块的箭头和去噪次数标记。"
+        }
+      }
+    },
+    {
+      "id": "5187c07a7a9b",
+      "title": "Diffusion Language Models Are Versatile Protein Learners",
+      "authors": "Xinyou Wang, Zaixiang Zheng, Fei Ye, Dongyu Xue, Shujian Huang, Quanquan Gu",
+      "rank": "Paper",
+      "sha256": "f0654ad2a033f52292f4de111a6b7afee9fd0452e5289fbff2bbbc060fcee1d2",
+      "sourcePdfSha256": "254177dabd508697b6d1a1c60200f7156f8f8e0886411b643e0803248af9edbb",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/5187c07a7a9b.png",
+      "paper": "https://proceedings.mlr.press/v235/wang24ct.html",
+      "conference": "https://proceedings.mlr.press/v235/wang24ct.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 扩散语言模型的主时间轴与任务分区",
+      "content": {
+        "zh-CN": {
+          "heading": "扩散语言模型的主时间轴与任务分区",
+          "analysis": "上部用紫色状态圆串起时间轴，红灰反向箭头区分两种过程。下部左窄右宽，预测任务列表与三组条件生成示例共用同一模型框，容易辨认模块复用。",
+          "draw": "让时间轴横跨上半页，将各状态的示例放在正下方，模型局部结构用引线展开。下半页左侧留给表示任务，右侧按先两列后通栏的方式编排三个编号示例。",
+          "revise": "把上方红色说明移至模型框外，避免压住节点图案。增大下方浅灰示例文字的对比度，保持时间下标、双向过程的箭头、分区编号和原有示例对应关系。"
+        }
+      }
+    },
+    {
+      "id": "a2610f1efcb1",
+      "title": "ESM All-Atom: Multi-Scale Protein Language Model for Unified Molecular Modeling",
+      "authors": "Kangjie Zheng, Siyu Long, Tianyu Lu, Junwei Yang, Xinyu Dai, Ming Zhang, Zaiqing Nie, Wei-Ying Ma, Hao Zhou",
+      "rank": "Paper",
+      "sha256": "2836bbad1980735239e3eb7222088a9e61352b4be6ffc458f3cd7ba3794d0043",
+      "sourcePdfSha256": "5233f382777135888ed7c1683d6c147c19886ed6b2736aa3cf55692d6041c321",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/a2610f1efcb1.png",
+      "paper": "https://proceedings.mlr.press/v235/zheng24h.html",
+      "conference": "https://proceedings.mlr.press/v235/zheng24h.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 双源混合与双尺度预训练结构",
+      "content": {
+        "zh-CN": {
+          "heading": "双源混合与双尺度预训练结构",
+          "analysis": "左端绿色方块和橙色圆点分列两行，混合数据集竖条把两路接入浅蓝模型框。残基序列与原子方阵上下排列，便于追踪两种尺度各自的编码方式。",
+          "draw": "给两类数据各画一条预处理通道，用共享竖栏表示样本混合。在主框内并列两种输入示例，上层列出位置编码，下层放距离矩阵，再连接共享编码器、双预测头和目标示意。",
+          "revise": "将竖排的预测头文字改为横向两行，放大原子方阵的深色单元。保留两类样本各自的掩码和坐标噪声步骤，避免把混合采样画成蛋白质与分子配对输入。"
+        }
+      }
+    },
+    {
+      "id": "b779dcd6fb4f",
+      "title": "Generative Enzyme Design Guided by Functionally Important Sites and Small-Molecule Substrates",
+      "authors": "Zhenqiao Song, Yunlong Zhao, Wenxian Shi, Wengong Jin, Yang Yang, Lei Li",
+      "rank": "Paper",
+      "sha256": "46884687715a87543d884642e407464e478da4ed0726f8c9ec66f4de34aa90cc",
+      "sourcePdfSha256": "803db355d6d2183a7e45f7bb74bd6ac3b1852f250afd1c2401932a6ca1e89c1b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/b779dcd6fb4f.png",
+      "paper": "https://proceedings.mlr.press/v235/song24k.html",
+      "conference": "https://proceedings.mlr.press/v235/song24k.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 酶生成架构与邻域等变层展开",
+      "content": {
+        "zh-CN": {
+          "heading": "酶生成架构与邻域等变层展开",
+          "analysis": "左侧蓝灰模块从底部接收序列、坐标与底物，右侧用粉红、蓝和青绿区分特征、坐标与消息，虚线联结总览和局部运算，读者可逐级追踪更新过程。",
+          "draw": "从下向上组织酶建模和底物表示两支，将相互作用预测放在汇合处。用虚线引出坐标更新与消息更新两个小框，再在右端画近邻选择、索引提取和残差连接的完整路径。",
+          "revise": "拉开近邻索引上下标与虚线框的距离，加深浅绿色消息更新文字，给右端近邻集合留出边距。保留功能位点标记、各层重复次数以及加减乘算子和残差方向。"
+        }
+      }
+    },
+    {
+      "id": "a7b376148661",
+      "title": "LAGMA: LAtent Goal-guided Multi-Agent Reinforcement Learning",
+      "authors": "Hyungho Na, Il-Chul Moon",
+      "rank": "Paper",
+      "sha256": "d50626611de74fabd31e226b8ee119945fdd1546fa8592c71be888c6eef6c0ed",
+      "sourcePdfSha256": "7a277d8dd58aacd6be98a6f4242501a988a941a6264fe3e4a7659e6468301f8c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/a7b376148661.png",
+      "paper": "https://proceedings.mlr.press/v235/na24b.html",
+      "conference": "https://proceedings.mlr.press/v235/na24b.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 量化码本引导的目标轨迹与奖励回路",
+      "content": {
+        "zh-CN": {
+          "heading": "量化码本引导的目标轨迹与奖励回路",
+          "analysis": "蓝色回放缓冲区横跨上部，左侧量化模块与右侧训练框经底排三个圆角框连成回路。绿色起点、黄色路径和紫色目标在小图间复用，便于比较轨迹。",
+          "draw": "在左上安排编码器和解码器，下接分区码本。沿底部依次画目标轨迹生成和内在奖励计算，将实际轨迹从上方接入比较，再把奖励引回右上控制器与混合网络。",
+          "revise": "拉开左栏码本读写线与覆盖损失的虚线通道，在右栏分隔奖励回传和梯度箭头。保留各轨迹的起点、终点、目标星号及回放缓冲区与训练框之间的方向。"
+        }
+      }
+    },
+    {
+      "id": "bab2b60182ea",
+      "title": "Learning Latent Structures in Network Games via Data-Dependent Gated-Prior Graph Variational Autoencoders",
+      "authors": "Xue Yu, Muchen Li, Yan Leng, Renjie Liao",
+      "rank": "Paper",
+      "sha256": "37fe847ebc2dd56d0eb7cec81f395be6f97ca666fa069b9517348d96406b0cd6",
+      "sourcePdfSha256": "ca179e290c48c0520f68f20632eb5653c2948fdb5d24d104599ddb0df62f7398",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/bab2b60182ea.png",
+      "paper": "https://proceedings.mlr.press/v235/yu24f.html",
+      "conference": "https://proceedings.mlr.press/v235/yu24f.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 图变分模型的预训练与三路编码",
+      "content": {
+        "zh-CN": {
+          "heading": "图变分模型的预训练与三路编码",
+          "analysis": "黑色竖虚线分开两阶段，橙色可训练模块和灰色冻结模块让读者看到同一编码器的状态切换，右侧三条绿色隐变量路径分别汇入蓝色损失框。",
+          "draw": "在左栏画合成数据、谱图网络与预训练损失，右栏让观测矩阵分接三类编码器。以立方体、方阵和窄矩阵区分各自隐变量，按实际依赖接入解码网络和三项损失。",
+          "revise": "把右上角图例与损失项拉开，扩大蓝框内条件分布和散度公式的字号。保留协方差输入、谱图编码器冻结标识、三种隐变量形状及各项损失的连线。"
+        }
+      }
+    },
+    {
+      "id": "587526d07f6c",
+      "title": "UniAudio: Towards Universal Audio Generation with Large Language Models",
+      "authors": "Dongchao Yang, Jinchuan Tian, Xu Tan, Rongjie Huang, Songxiang Liu, Haohan Guo, Xuankai Chang, Jiatong Shi, Sheng Zhao, Jiang Bian, Zhou Zhao, Xixin Wu, Helen M. Meng",
+      "rank": "Paper",
+      "sha256": "d48ec2eb576f9957b40b4a50eb38c9a2e60806b70f1946ab9508af2d0b9facdd",
+      "sourcePdfSha256": "6dadd63b7e76bcb5d4272ec93414d44ccb658c26ba6ace479d0c708676469b24",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/587526d07f6c.png",
+      "paper": "https://proceedings.mlr.press/v235/yang24x.html",
+      "conference": "https://proceedings.mlr.press/v235/yang24x.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 多模态音频任务扇图与词元序列",
+      "content": {
+        "zh-CN": {
+          "heading": "多模态音频任务扇图与词元序列",
+          "analysis": "左侧五类彩色输入经大括号归入紫色模块，虚线向橙框任务圆点展开。右侧沿用黄、蓝、红三色标记文本、音素和音频，读者可在两条序列之间追踪对应模态。",
+          "draw": "左区以竖框为中心向外扇形排列任务，用虚线从中心连到各圆点。右区从底部三个编码入口向上串接分色词元带、横向语言模型和输出词元带，再从音频段引出解码器与结果框。",
+          "revise": "放大编码器角上的雪花与主模型旁的火焰，拉开扇形任务圆点和右侧主框的间距。保留输入输出两条序列相差一个位置的排列、每段边界标记及音频解码箭头。"
+        }
+      }
+    },
+    {
+      "id": "03aa02c48307",
+      "title": "USTAD: Unified Single-model Training Achieving Diverse Scores for Information Retrieval",
+      "authors": "Seungyeon Kim, Ankit Singh Rawat, Manzil Zaheer, Wittawat Jitkrittum, Veeranjaneyulu Sadhanala, Sadeep Jayasumana, Aditya Krishna Menon, Rob Fergus, Sanjiv Kumar",
+      "rank": "Paper",
+      "sha256": "cfb331acf4f090ba8084c443a71691d66a5d16157b1abaaff16b4fb85e82d7dd",
+      "sourcePdfSha256": "3b4c3105768092c97ec895338b049ee6c09de6ec6cc502f41368ff28c3f2cbda",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2024,
+      "image": "gallery/2024/ICML/03aa02c48307.png",
+      "paper": "https://proceedings.mlr.press/v235/kim24ad.html",
+      "conference": "https://proceedings.mlr.press/v235/kim24ad.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 检索双评分与师生蒸馏连线",
+      "content": {
+        "zh-CN": {
+          "heading": "检索双评分与师生蒸馏连线",
+          "analysis": "底部青橙色特殊词元和灰阶文本块区分输入类型，左侧并列单框与双框评分路径。右侧紫色学生编码器嵌在蓝色教师框之间，实虚线分别展示分数和嵌入层面的联系。",
+          "draw": "从词元行向上绘制模型、池化节点与分数，先并置联合输入和分开输入的两种评分方式。右侧对齐教师与学生的查询表示，用虚线标嵌入匹配，顶部再连两端分数。",
+          "revise": "增加两种评分路径与蒸馏区之间的留白，加粗顶部浅细连线，避免匹配文字挤到节点。维持空查询和空文档的对应位置、池化方向及学生仅编码查询的结构。"
+        }
+      }
+    }
+  ]
+}

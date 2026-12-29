@@ -1,8 +1,8 @@
 {
   "purpose": "analysis",
   "page": 20,
-  "pages": 20,
-  "next": null,
+  "pages": 26,
+  "next": "data/agent/analysis/21.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
     "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
@@ -133,6 +133,130 @@
           "analysis": "两张图共用温度档位，蓝圆、橙方和绿三角分别标出三个模型。左图曲线在高温区靠近零线，右图仍分列于不同词元长度区间，可沿相同温度比较两个指标。",
           "draw": "让模型在各采样温度的循环比例与回复长度分列左右两图，横轴刻度完全对齐。用三种颜色配三种点形对应模型规模，左图保留零线，右图按实际词元量级标数。",
           "revise": "把重复图例移到两图上方，露出右图蓝线末段及圆点。将左图高温处的空心方块与实心三角分层绘制，使接近零值的轨迹可分辨且不改变横坐标。"
+        }
+      }
+    },
+    {
+      "id": "7db7c99d26da",
+      "title": "Analyzing Transformers in Embedding Space",
+      "authors": "Guy Dar, Mor Geva, Ankit Gupta, Jonathan Berant",
+      "rank": "Paper",
+      "sha256": "29a5211e4a0b5cb1553ab1ef4ce6f8745843d9f594c6d0b928ff8ab3a0a8a133",
+      "sourcePdfSha256": "7b742aeb30447002f77531ebf12184af6b216e4611ac3b8cc6e4a3a7006a5a85",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/7db7c99d26da.png",
+      "paper": "https://aclanthology.org/2023.acl-long.893/",
+      "conference": "https://aclanthology.org/2023.acl-long.893/",
+      "pdf": "https://aclanthology.org/2023.acl-long.893.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验与分析 嵌入空间的解释、对齐与拼接",
+      "content": {
+        "zh-CN": {
+          "heading": "嵌入空间的解释、对齐与拼接",
+          "analysis": "两条竖虚线分出三种用途，左边彩色向量对应词项列表，中间红黄热图过渡到黑白匹配图，右边黄蓝层堆叠指明拼接来源。",
+          "draw": "先用向量和矩阵两种形状区分词与词对解释，再画两组模型投影到公共空间的过程，最后放大拼接层内部的从第一特征空间经嵌入空间到第二特征空间的映射。",
+          "revise": "将左栏各组高响应词项对齐并增大行距，放大下方层号与拼接层中的逆映射上标，保持热图格值、匹配位置及模型层配色一致。"
+        }
+      }
+    },
+    {
+      "id": "ed6d038ecdaa",
+      "title": "Feature Interactions Reveal Linguistic Structure in Language Models",
+      "authors": "Jaap Jumelet, Willem Zuidema",
+      "rank": "Findings",
+      "sha256": "7141da01cf5c5d49f02aa5516d179f95ad08c906ba4c0390921f1f40fb7e83ae",
+      "sourcePdfSha256": "c95a74b597f87b59b4dfcea67d6c23737dae1da0a9334c3cb6783510258d52e4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/ed6d038ecdaa.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.554/",
+      "conference": "https://aclanthology.org/2023.findings-acl.554/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.554.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 括号文法与模型交互矩阵的回看路径",
+      "content": {
+        "zh-CN": {
+          "heading": "括号文法与模型交互矩阵的回看路径",
+          "analysis": "灰蓝文法区、桃色训练区和浅绿矩阵区横向相连。红色破坏符号和绿色正确标记分开正负样本，顶部虚线把提取的交互结构带回生成规则作比较。",
+          "draw": "从文法产生式展开成两组括号串，在下排标红被替换位置。中间用上下等宽网络显示两种判别输出，右侧将树形结构叠放在方阵上方，沿顶边画评估回路。",
+          "revise": "加深样本串中的灰色括号，放大红色星号并对齐正负例各位置。保留矩阵双轴字符次序、绿色单元位置、树的分叉和回到文法的虚线箭头。"
+        }
+      }
+    },
+    {
+      "id": "f0631c29797d",
+      "title": "Enhancing Neural Topic Model with Multi-Level Supervisions from Seed Words",
+      "authors": "Yang Lin, Xin Gao, Xu Chu, Yasha Wang, Junfeng Zhao, Chao Chen",
+      "rank": "Findings",
+      "sha256": "2a37f6b9f299b6712f58b846939359dd9c0f03ad93971e205fe0fac00d868c6a",
+      "sourcePdfSha256": "9c3d97ecd94a163a9fd364a831ad048238100c262ac06411dd493c2d319a4aac",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/f0631c29797d.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.845/",
+      "conference": "https://aclanthology.org/2023.findings-acl.845/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.845.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 词义歧义与种子词监督噪声",
+      "content": {
+        "zh-CN": {
+          "heading": "词义歧义与种子词监督噪声",
+          "analysis": "左侧灰底短文用红蓝词组提示语境变化，虚线右侧绿蓝橙三行将文档、种子词权重和柱图对齐，读者能追踪同一主题色在各行的分布。",
+          "draw": "把同一词在不同语境中的片段单独列在左边，右边按主题排文档、带权词表与小柱图，让文档底色、词头和相应柱子共用图例。",
+          "revise": "给左侧文字补足内边距，缩短词表到柱图间的空白并加深灰色小柱，保留各词权重、主题配色和原本分离的两组示例。"
+        }
+      }
+    },
+    {
+      "id": "cc22e4afd184",
+      "title": "Amplifying Trans and Nonbinary Voices: A Community-Centred Harm Taxonomy for LLMs",
+      "authors": "Eddie L. Ungless, Sunipa Dev, Cynthia L. Bennett, Rebecca Gulotta, Jasmijn Bastings, Remi Denton",
+      "rank": "Paper",
+      "sha256": "4903a1dd9cb3617f514f6e01f8a72a39282ecf6a314582327261c7dbb155c23f",
+      "sourcePdfSha256": "646ef094ea6241f1b57bb1917bb919eccadfeb5c306a6a0d88428ee4f91f96b6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/cc22e4afd184.png",
+      "paper": "https://aclanthology.org/2025.acl-long.1001/",
+      "conference": "https://aclanthology.org/2025.acl-long.1001/",
+      "pdf": "https://aclanthology.org/2025.acl-long.1001.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验与分析 五列并置的社区风险分类",
+      "content": {
+        "zh-CN": {
+          "heading": "五列并置的社区风险分类",
+          "analysis": "浅蓝等大圆形把五种风险放在同一层级，下方黑点清单按实际子类数量向下延展，粗体关键词让读者能跨列查找关注点。",
+          "draw": "把一级类别居中放进一排同色圆形，每个圆下按统一左边距列出子类，以粗体突出核心词并让长项采用悬挂缩进。",
+          "revise": "重排第一列圆内标题避免单词断开，给第二列和第三列清单增加词间留白，保持五类并列关系、子项原文和各自归属。"
         }
       }
     }

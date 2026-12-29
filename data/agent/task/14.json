@@ -1,7 +1,7 @@
 {
   "purpose": "task",
   "page": 14,
-  "pages": 15,
+  "pages": 19,
   "next": "data/agent/task/15.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -12,37 +12,6 @@
     "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
   },
   "items": [
-    {
-      "id": "2caf2fbc231e",
-      "title": "POGEMA: A Benchmark Platform for Cooperative Multi-Agent Pathfinding",
-      "authors": "Alexey Skrynnik, Anton Andreychuk, Anatolii Borzilov, Alexander Chernyavskiy, Konstantin Yakovlev, Aleksandr Panov",
-      "rank": "Poster",
-      "sha256": "a471d519dea52135fc8bc9ecf255ec322a4b8caf005c689ebf6e0cda4851ea80",
-      "sourcePdfSha256": "eb871bc2a41fce87594ff8027dadc26c1d4b4f8251a4bd9d027569a8551d56ce",
-      "license": "CC-BY-4.0",
-      "rightsEvidence": "https://arxiv.org/abs/2407.14931",
-      "venue": "ICLR",
-      "year": 2025,
-      "image": "gallery/2025/ICLR/2caf2fbc231e.png",
-      "paper": "https://arxiv.org/abs/2407.14931",
-      "conference": "https://iclr.cc/virtual/2025/poster/30881",
-      "pdf": "https://arxiv.org/pdf/2407.14931#page=1",
-      "pdfPage": 1,
-      "reference": "Figure 1",
-      "version": "arXiv",
-      "category": "task",
-      "layout": "wide",
-      "featured": false,
-      "keywords": "Pathfinding Cooperation Coordination",
-      "content": {
-        "zh-CN": {
-          "heading": "多智能体寻路棋盘与分层观测",
-          "analysis": "左边等距网格中每个棋子对应一面同色目标旗，中间把局部观测拆为障碍、智能体和目标三层二值矩阵。右侧六轴雷达图汇总多种求解器的表现。",
-          "draw": "用等距视角画有矮墙的方格地图，给智能体和目的地配对着色。从红色个体视角展开三张错层二值表，右边用一张共享刻度的雷达图比较求解器。",
-          "revise": "略微拉开三张倾斜矩阵，保证彩色占位格与层名同时露出。将雷达图外圈六个标签向外移，尤其让顶部两项避开蓝色虚线和上方的求解器图例。"
-        }
-      }
-    },
     {
       "id": "d9e1897fcdad",
       "title": "Offline Reinforcement Learning of High-Quality Behaviors Under Robust Style Alignment",
@@ -257,6 +226,37 @@
           "analysis": "左侧五根彩柱配逐年篇数和红色趋势箭头，灰色引线过渡到右侧环图。六个图标扇区围绕零阶优化主题，最外圈再将议题归入三个方向。",
           "draw": "用左小右大的构图连接年度论文计数和观点分类。柱顶标篇数，趋势箭头放在柱群上方。右图中央写主题，六瓣放编号、图标及短语，外弧标出三组归属。",
           "revise": "将柱图上方的望远镜图标抬高，给末柱数字与红箭头留出间隙。收窄外环文字并校正弧向，保持基础、评估和基础设施各自覆盖的议题编号不变。"
+        }
+      }
+    },
+    {
+      "id": "aa9973170f3e",
+      "title": "SleepLM: Natural-Language Intelligence for Human Sleep",
+      "authors": "Zongzhe Xu, Zitao Shuai, Eideen Mozaffari, Ravi Shankar Aysola, Rajesh Kumar, Yuzhe Yang",
+      "rank": "Spotlight",
+      "sha256": "1165a758772b529d2fb49726e6846c991b618d28c509bb5d60ca83be56a93c1f",
+      "sourcePdfSha256": "319596bdd3952bdc2281b9c80e9c63df70dc9ef10445fac7c1f11ca652cf57a0",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/aa9973170f3e.png",
+      "paper": "https://proceedings.mlr.press/v306/xu26at.html",
+      "conference": "https://icml.cc/virtual/2026/poster/65807",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "event sleep SleepLM",
+      "content": {
+        "zh-CN": {
+          "heading": "睡眠信号与分层描述夹列雷达图",
+          "analysis": "左侧用体表位置连到四类波形，下方列出定位、检索等任务。右边按全局、局部和通道分组展示描述，中央模型下方的分色雷达图汇总多种评估场景。",
+          "draw": "画一张睡眠语言模型总览，将人体传感位置与彩色波形排在左栏，多层文本示例置于右栏并高亮关键短语。两侧箭头汇入顶部模型，底部用分区雷达图与任务小图对应。",
+          "revise": "加深指向中央模型的两支浅灰箭头，缩窄雷达图外圈色带，为靠近外缘的轴刻度留白。右栏保留三种边框色，将通道描述的换行点移到完整术语之后。"
         }
       }
     }

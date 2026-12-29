@@ -1,0 +1,264 @@
+{
+  "purpose": "task",
+  "page": 17,
+  "pages": 19,
+  "next": "data/agent/task/18.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "8d0b74671cb2",
+      "title": "Towards Empowerment Gain through Causal Structure Learning in Model-Based Reinforcement Learning",
+      "authors": "Hongye Cao, Fan Feng, Meng Fang, Shaokang Dong, Tianpei Yang, Jing Huo, Yang Gao",
+      "rank": "Paper",
+      "sha256": "d98c4bad46df7955801e64ee8de828e82801ca415c4a4bac7b131a9edfbe6e08",
+      "sourcePdfSha256": "236ee62bcec5daacd3608489c3e99dac5e73ff61fbaf121475f8ef7ab9489ef4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=vgXI1Ws0ma",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/8d0b74671cb2.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/c745bfa5b50544882938ff4f89ff26ac-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/27900",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/c745bfa5b50544882938ff4f89ff26ac-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "任务示意 机械臂三条轨迹与跨时因果图",
+      "content": {
+        "zh-CN": {
+          "heading": "机械臂三条轨迹与跨时因果图",
+          "analysis": "左半用灰虚线叠出机械臂旧姿态，三行末端用两组勾叉独立判断可控性与目标命中。右半沿用深蓝、灰和棕色方块，将物体对应到三行状态节点。",
+          "draw": "从同一初始机械臂向右分出三条路径，各画前后两帧并在下方并排标出两项判断。右栏按时间分列，状态、动作与奖励分层，以左图物块颜色索引状态行。",
+          "revise": "为左上角子图号补足留白，扩大右图动作层与状态层的间距以分清交叉连线。保持三种物块含义、每条轨迹的勾叉组合及全部跨时有向边不变。"
+        }
+      }
+    },
+    {
+      "id": "489ea8c84bb0",
+      "title": "Unifying Unsupervised Graph-Level Anomaly Detection and Out-of-Distribution Detection: A Benchmark",
+      "authors": "Yili Wang, Yixin Liu, Xu Shen, Chenyu Li, Rui Miao, Kaize Ding, Ying Wang, Shirui Pan, Xin Wang",
+      "rank": "Paper",
+      "sha256": "2321d4ac0c28e9fe5dcca02047e353900027d0303df7802479441d077b72289a",
+      "sourcePdfSha256": "752d902847cae6fca9e656d8d48a44d5eae14c775ed637c2942f0bb10d53b53f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=g90RNzs8wX",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/489ea8c84bb0.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/e58fa42d4b7a798eef8d0d75098f87ad-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28832",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/e58fa42d4b7a798eef8d0d75098f87ad-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "任务示意 图级异常与分布偏移的四列分类树",
+      "content": {
+        "zh-CN": {
+          "heading": "图级异常与分布偏移的四列分类树",
+          "analysis": "灰色总标题经粉色与浅绿两支分成四列，蓝框和橙框在各列统一标出分布内外示例。类别异常列多放一组蓝框，直观说明已知类可包含多个类别。",
+          "draw": "用两级分叉将总任务细分为内在异常、类别异常、数据集间偏移和集内偏移。每列用小型结构图配右下角色签，保持已知样本在上、待区分样本在下的阅读顺序。",
+          "revise": "提高最右列骨架细线和第三列灰色节点的对比度，将色签移离示例边缘。保留四种类型的父级归属、第二列两组已知类与一组未知类以及数据集和骨架编号。"
+        }
+      }
+    },
+    {
+      "id": "88e71c51a6e1",
+      "title": "$PhyWorldBench$: A Comprehensive Evaluation of Physical Realism in Text-to-Video Models",
+      "authors": "Jing Gu, Xian Liu, Yu Zeng, Ashwin Nagarajan, Fangrui Zhu, Daniel Hong, Yue Fan, Qianqi Yan, Kaiwen Zhou, Ming-Yu Liu, Xin Eric Wang",
+      "rank": "Paper",
+      "sha256": "d119239f88cc0a84172ca573222de0438cca34b954c698552a057fc435f29b4c",
+      "sourcePdfSha256": "154c1ecc6bcc81909574bbf588de0dc39d18c04189b9d0201235b77c8c13ea19",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=rlZeILv3fm",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/88e71c51a6e1.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/79d86433c2acd12b6fa98553435d226e-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2026/poster/10007119",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2026/file/79d86433c2acd12b6fa98553435d226e-Paper-Conference.pdf#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "任务示意 金字塔与物理评测分类卡阵",
+      "content": {
+        "zh-CN": {
+          "heading": "金字塔与物理评测分类卡阵",
+          "analysis": "左侧用五层彩色金字塔列出评测设计中的数量关系，下方淡黄卡单列反物理现象。右侧六张基础类卡和三张复合类卡由点线隔开，插画与条目相邻便于检索。",
+          "draw": "将版面按一比三分栏，窄栏按层次叠放由窄至宽的彩色梯形，底部留出独立类别。宽栏按三列排卡，每卡居中放标题，左放小型物理示意，右放五项列表，以横点线划分基础和复合类别。",
+          "revise": "减弱金字塔各层下方的倒影，把过小的示意图内标注放大并拉开长条目的换行距离。保持各层原始数量、十个主类与五项子类的对应，反物理类仍独立成区。"
+        }
+      }
+    },
+    {
+      "id": "9b30ae70ca77",
+      "title": "RoboCasa365: A Large-Scale Simulation Framework for Training and Benchmarking Generalist Robots",
+      "authors": "Soroush Nasiriany, Sepehr Nasiriany, Abhiram Maddukuri, Yuke Zhu",
+      "rank": "Paper",
+      "sha256": "518003a616cc6f82e7c9104ecd32f7be264d6b54f4981ae11f02e8432aa6b3e9",
+      "sourcePdfSha256": "f3e6877b8de3dd471afb6951c1e067729e2a57c53fcb3d6daaa0f4af5080206b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.04356v1",
+      "venue": "ICLR",
+      "year": 2026,
+      "image": "gallery/2026/ICLR/9b30ae70ca77.png",
+      "paper": "https://arxiv.org/abs/2603.04356v1",
+      "conference": "https://iclr.cc/virtual/2026/poster/10006981",
+      "pdf": "https://arxiv.org/pdf/2603.04356v1#page=1",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "任务示意 机器人厨房仿真资源与任务全景",
+      "content": {
+        "zh-CN": {
+          "heading": "机器人厨房仿真资源与任务全景",
+          "analysis": "浅青底板将仿真场景、物体、交互设施排在上方，浅蓝底板在下方呈现技能、连续操作和语义推理。两色连线接到中央名称，两侧数字便于核对资源规模。",
+          "draw": "沿中心横轴放置仿真平台名称和规模统计，向上连至三个资源图组，向下连到三类任务。用小网格呈现单项技能，用折线箭头组织跨多步的厨房操作序列。",
+          "revise": "加大底部动作标签和连续指令文字，分开数据时长与分项来源。保留任务、场景、对象和轨迹数量的限定符，保持连续操作各帧顺序与六组连线的归属。"
+        }
+      }
+    },
+    {
+      "id": "2e35cb057f6b",
+      "title": "Beyond Task-Specific Reasoning: A Unified Conditional Generative Framework for Abstract Visual Reasoning",
+      "authors": "Fan Shi, Bin Li, Xiangyang Xue",
+      "rank": "Paper",
+      "sha256": "5e4668631ba78df103c54933a176e97cba53ea834b84dfd5e67d1e9c0d346da5",
+      "sourcePdfSha256": "6133c102eb9a365b4e272ab59b47c7e2dbad99680f75fa8141776ede17114fa2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/2e35cb057f6b.png",
+      "paper": "https://proceedings.mlr.press/v267/shi25f.html",
+      "conference": "https://proceedings.mlr.press/v267/shi25f.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "任务示意 四种抽象推理题的版式对照",
+      "content": {
+        "zh-CN": {
+          "heading": "四种抽象推理题的版式对照",
+          "analysis": "黑白几何图形按题型分四栏，绿色与红色边框标记不同任务中的特定格子，最右橙蓝框分开两组样例，保留了各题不同的作答方式。",
+          "draw": "将矩阵补全、视觉类比、异类选择与成对判断横向排开。按各自题面布置候选项、问号和查询图，用细彩框局部强调题格，保持内部几何图形为灰阶。",
+          "revise": "给第二栏候选图下方的标签增加底边留白，统一各题编号的字号。不要调整图形的朝向、填充、数量或候选排列，保留彩框所指的原有位置。"
+        }
+      }
+    },
+    {
+      "id": "ea5aaab6eb46",
+      "title": "Generalizing from SIMPLE to HARD Visual Reasoning: Can We Mitigate Modality Imbalance in VLMs?",
+      "authors": "Simon Park, Abhishek Panigrahi, Yun Cheng, Dingli Yu, Anirudh Goyal, Sanjeev Arora",
+      "rank": "Paper",
+      "sha256": "64f81906c94941d25b8ea23e773661000cb9f17a9c5ac746539514bf3f748aec",
+      "sourcePdfSha256": "ca28a8b2eedad1df604f138f20f1fd8d0ed9b8de6a3904b72f8de680ed800021",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/ea5aaab6eb46.png",
+      "paper": "https://proceedings.mlr.press/v267/park25j.html",
+      "conference": "https://proceedings.mlr.press/v267/park25j.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "任务示意 连续读表的双模态难度对照",
+      "content": {
+        "zh-CN": {
+          "heading": "连续读表的双模态难度对照",
+          "analysis": "左侧虚线框逐步拆解蓝色表头和黄色读取路径，右侧并排的杏色底板用对勾与叉标出两种输入下从小表到大表的差异。",
+          "draw": "先并列摆放同一张表的图像和排版源码，在下方逐格演示换行读取的过程，再用两个等宽区域对照不同模态的小表与大表。",
+          "revise": "加深右下淡绿箭头并拉开它与红箭头的间隔，保留底部跨模态弧线方向、起止格坐标和读出数字的原有顺序。"
+        }
+      }
+    },
+    {
+      "id": "1171bd322b5a",
+      "title": "Learning Joint Interventional Effects from Single-Variable Interventions in Additive Models",
+      "authors": "Armin Kekić, Sergio Hernan Garrido Mejia, Bernhard Schölkopf",
+      "rank": "Paper",
+      "sha256": "cecea87b5c5b7651a901f35f646d0901e6afb1d5b4b34654684ef42dffa88e4d",
+      "sourcePdfSha256": "41e56db7e399a8b04b33024e235a7a5636cb5f3a5eb2025cec21169f5d9f813f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/1171bd322b5a.png",
+      "paper": "https://proceedings.mlr.press/v267/kekic25a.html",
+      "conference": "https://proceedings.mlr.press/v267/kekic25a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "任务示意 从单变量干预到联合干预",
+      "content": {
+        "zh-CN": {
+          "heading": "从单变量干预到联合干预",
+          "analysis": "绿色框呈现观测分布，粉色框并列若干单变量干预，两者共同置于训练区域。独立蓝框中的全部动作节点带方框，直接揭示预测时干预集合的变化。",
+          "draw": "固定结果、动作和协变量的三层节点位置，依次画观测图、两端的单变量干预图和联合干预图。以小方框圈出干预变量，外层再将训练与预测分组。",
+          "revise": "加大因果图里弧边与省略号的空隙，统一三种分布公式的基线。维持每次干预后的入边变化、动作下标及训练区和预测区的原始划分。"
+        }
+      }
+    },
+    {
+      "id": "1930be02e8f5",
+      "title": "RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies",
+      "authors": "Yinpei Dai, Hongze Fu, Jayjun Lee, Yuejiang Liu, Haoran Zhang, Jianing Yang, Chelsea Finn, Nima Fazeli, Joyce Chai",
+      "rank": "Paper",
+      "sha256": "f2c4804e29ca1883d8bea0d76d900df8e7d6e55a9cafe0b92cdc14f12cb0e7b4",
+      "sourcePdfSha256": "b187d4e8009f84b381755358ba7af31040e86d446b9a0a250c298045be69c7fc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/1930be02e8f5.png",
+      "paper": "https://proceedings.mlr.press/v306/dai26c.html",
+      "conference": "https://proceedings.mlr.press/v306/dai26c.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "任务示意 四类机器人记忆任务的时间帧对照",
+      "content": {
+        "zh-CN": {
+          "heading": "四类机器人记忆任务的时间帧对照",
+          "analysis": "中央名称向四个彩色任务框伸出连线，橙红两框展示连续操作，紫蓝两框把观看与执行分开。帧角时间戳使计数、定位、指代和模仿的时序要求可以直接对比。",
+          "draw": "采用四角布局，给每个任务配置一条指令、带时间戳的仿真帧和一句记忆问题。将观看视频的帧组置于虚线框内，机械臂执行帧另列，用同色连线接到中央分类图标。",
+          "revise": "放大帧角的时间戳，并让右列视频与执行之间的间隔一致。保留每组原有时间点、遮挡和高亮状态，以及四项任务分别对应的记忆类别。"
+        }
+      }
+    }
+  ]
+}

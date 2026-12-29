@@ -1,0 +1,264 @@
+{
+  "purpose": "analysis",
+  "page": 25,
+  "pages": 26,
+  "next": "data/agent/analysis/26.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "aa42c15520bc",
+      "title": "The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity",
+      "authors": "Parshin Shojaee, Iman Mirzadeh, Keivan Alizadeh, Maxwell Horton, Samy Bengio, Mehrdad Farajtabar",
+      "rank": "Paper",
+      "sha256": "e25ec9857dafea3e7d8f2a380acd3e0109d39fba13f55e625840e1b053ee38ed",
+      "sourcePdfSha256": "b114f0f23c664c7dcf72e4ec359a51f1443a81672c121bfa368c177e420dc82f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2506.06941v3",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/aa42c15520bc.png",
+      "paper": "https://arxiv.org/abs/2506.06941v3",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/9b26ad15462c81548c0689188d2e8018-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2506.06941v3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验与分析 汉诺塔状态核验与复杂度分区曲线",
+      "content": {
+        "zh-CN": {
+          "heading": "汉诺塔状态核验与复杂度分区曲线",
+          "analysis": "上方把彩色移动记录与三幅盘面状态相邻排布，另开灰底答案通道。下方三图采用对应的淡黄、淡蓝和淡粉背景，便于沿盘数对照正确率、推理开销和解出现的位置。",
+          "draw": "在上排左侧分开模型过程与答案，右侧纵排初始、中间、目标三座塔，用同色步骤对应状态迁移。下排共享复杂度分区，依次画三种指标并就近标注线名。",
+          "revise": "拉开上排末次移动记录与状态箭头的间隔，把右下两组文字置于曲线外侧。保持盘号及移动顺序、两种提取用途、三图分段边界与各自纵轴尺度。"
+        }
+      }
+    },
+    {
+      "id": "5d914b778ec3",
+      "title": "Learning Dynamics of RNNs in Closed-Loop Environments",
+      "authors": "Yoav Ger, Omri Barak",
+      "rank": "Paper",
+      "sha256": "ff272baaa92606001a8bf052b1e99c3dc04772a2c7dc2e239d7bf0604e4c4e0c",
+      "sourcePdfSha256": "fca8836c7f4878a544904af04a1aaf7a4fa1db4019aec497db6c25659072b5db",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2505.13567v2",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/5d914b778ec3.png",
+      "paper": "https://arxiv.org/abs/2505.13567v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/8acd02d0c55edc3b47a7f9aa42b9cfae-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2505.13567v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 开闭环训练的损失地形与阶段曲线",
+      "content": {
+        "zh-CN": {
+          "heading": "开闭环训练的损失地形与阶段曲线",
+          "analysis": "左栏上下画反馈环和教师监督，中栏把蓝红轨迹叠在同一片渐变损失面，右栏分两图绘制训练与测试损失。顶部三块浅色区间把闭环变化分段呈现。",
+          "draw": "依次绘制学习回路、参数平面上的损失曲面和双轴损失曲线。让两条轨迹共用起止标记，右栏用黑虚线标训练、彩色实线标测试，按原有阶段界线填浅底色。",
+          "revise": "加大中图起止文字与轨迹端点间隔，给右侧两幅图标清左右轴对应关系。保留反馈方向、参数轴、对数刻度、阶段分界以及下图测试曲线的局部峰值。"
+        }
+      }
+    },
+    {
+      "id": "6ec55f197f16",
+      "title": "Attention Sinks Induce Gradient Sinks: Massive Activations as Gradient Regulators in Transformers",
+      "authors": "Yihong Chen, Zhouchen Lin, Quanming Yao",
+      "rank": "Paper",
+      "sha256": "c1bcf12effbeddc4925923eb9355fd1d3b36fc04a5d85879b081814321116ad4",
+      "sourcePdfSha256": "f75e461e7c56488b86f214462bab3504aae10ea60b9e128934754f4a75473f6c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2603.17771v3",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "image": "gallery/2026/NeurIPS/6ec55f197f16.png",
+      "paper": "https://arxiv.org/abs/2603.17771v3",
+      "conference": "https://neurips.cc/virtual/2026/poster/151217",
+      "pdf": "https://arxiv.org/pdf/2603.17771v3#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 前向残差与反向梯度对读图",
+      "content": {
+        "zh-CN": {
+          "heading": "前向残差与反向梯度对读图",
+          "analysis": "左侧黑色前向路径与橙色虚线反向路径上下呼应，红绿蓝标出不同测量点并复用于比例公式。右栏展开注意力内部结构，粉色块单独标出值向量缩放的位置。",
+          "draw": "将前向计算横排在上，直接在对应注意力子层下方逆向画梯度路径。为测量点指定不同文字颜色，在公式框内延用同色变量，右侧从查询、键和值三个入口向上展开注意力。",
+          "revise": "扩大右下两条备选值路径的编号与公式间距，避免投影标签贴边。保留归一化和残差顺序、各梯度比的分子分母，并明确两条值路径是替代关系。"
+        }
+      }
+    },
+    {
+      "id": "77b8845d3ae6",
+      "title": "Beyond Linear Concepts: Discovering and Aligning Non-Linear Concept Manifolds in Large Language Models",
+      "authors": "Tido Specht, Elias Benedict Krey, Nils Neukirch, Nils Strodthoff",
+      "rank": "Paper",
+      "sha256": "dea073fe58c92c37814c88a821884c861dba1e1c2d3960c67e93b37b8413988c",
+      "sourcePdfSha256": "f4507f5b4ae9533246354a6d388f50b653efada1f039fe15f864a68c761dd192",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=gs4ycgFXAB",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/77b8845d3ae6.png",
+      "paper": "https://openreview.net/forum?id=gs4ycgFXAB",
+      "conference": "https://openreview.net/forum?id=gs4ycgFXAB",
+      "pdf": "https://openreview.net/pdf?id=gs4ycgFXAB#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验与分析 非线性概念的发现与跨层对齐",
+      "content": {
+        "zh-CN": {
+          "heading": "非线性概念的发现与跨层对齐",
+          "analysis": "方法区三列依次展示蓝色层块、四色相交簇和配对成本，簇色沿用到隶属度条。右侧四个小框换用热图与关系图等形式，分开呈现层深、模型、语言和训练阶段的观察。",
+          "draw": "从选定层的词元激活画起，用相交椭圆与簇外点呈现模糊归属。将两组分区接入概念成本和部分匹配，右侧纵排四种分析视角，分别附上对应的小图。",
+          "revise": "提高层深示意与跨语言子图中浅色小字的对比度，给匹配节点留足底部空间。保持四色隶属度数值、未匹配惩罚、模型连线强弱和训练阶段顺序。"
+        }
+      }
+    },
+    {
+      "id": "97606d573623",
+      "title": "MAS-Gate: Unlocking Multi-Agent System Lifecycle via Node-Centric Quantification",
+      "authors": "Hehai Lin, Zixuan Wang, Ming Yan, Peidong Wang, Shilei Cao, Minzhi Li, Bosheng Ding, Juepeng Zheng, Chengwei Qin",
+      "rank": "Paper",
+      "sha256": "c295fe74422340adf4d3a89d24e55a2f9f125f697ef5cdc368755b1ccd7ff8a8",
+      "sourcePdfSha256": "f9a68163d05d93b80f2e26455370b5ea293e48ef2bfafa30359faa22d26a948c",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=UUQE182z38",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/97606d573623.png",
+      "paper": "https://openreview.net/forum?id=UUQE182z38",
+      "conference": "https://openreview.net/forum?id=UUQE182z38",
+      "pdf": "https://openreview.net/pdf?id=UUQE182z38#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 节点贡献分解与六节点推理实例",
+      "content": {
+        "zh-CN": {
+          "heading": "节点贡献分解与六节点推理实例",
+          "analysis": "左半用绿色圆框和黑箭头标识智能体与信息传递，蓝橙小框分别展开节点内效用和节点间强度。右侧将六个节点横向对准红绿分数卡，使正负贡献能逐节点查读。",
+          "draw": "先用小型有向图展示输入、节点及累积上下文，再以两个放大区画出节点前后对比与下游传播。右栏另排一个六节点问答实例，每个节点以同高虚线连接带符号分值及简短解释。",
+          "revise": "拉开右侧相邻分值框和文字说明，缩短横向虚线以免盖过节点间的实线箭头。沿用原节点编号、信息流方向、所有分数的正负号及问题标签旁的判断标记。"
+        }
+      }
+    },
+    {
+      "id": "9aed934b0bf7",
+      "title": "Intrinsic timescale placement shapes temporal computation and learning in recurrent networks",
+      "authors": "Subati Abulikemu, John Suckling, Michail Mamalakis",
+      "rank": "Paper",
+      "sha256": "3d0172eb5a1deda3289f3a538ebef1e3e596d16409f9adbadf75b673564ecdd7",
+      "sourcePdfSha256": "f816a6e08a5fd35c1e791266c5ec2b2a91319e8360dae2d655c0be218265468d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2611.41851v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/9aed934b0bf7.png",
+      "paper": "https://arxiv.org/abs/2611.41851v1",
+      "conference": "https://openreview.net/forum?id=pfzlSEhvqC",
+      "pdf": "https://arxiv.org/pdf/2611.41851v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 循环网络时间尺度的配置与任务对照",
+      "content": {
+        "zh-CN": {
+          "heading": "循环网络时间尺度的配置与任务对照",
+          "analysis": "灰色环形图先交代连接条件，红蓝渐变再编码快慢节点，重复布局让位置变化容易比较。后续时间任务、学习方式与皮层示意依次接续同一色义。",
+          "draw": "左端按时间尺度是否一致和三种循环连接条件组成矩阵，再用相同拓扑展示三种放置方式。中间画刺激、延迟和响应示意，右端上下并置学习设置及皮层对照。",
+          "revise": "加深红蓝渐变条两端与任务延迟线下的浅灰文字，分开节点得分引线和度数图例。保持时间尺度快慢方向、各节点分配、四种任务的响应规则和固定或训练条件。"
+        }
+      }
+    },
+    {
+      "id": "1cf80f52a91d",
+      "title": "Rethinking Probability-Based Reinforcement Learning From Posterior Concentration",
+      "authors": "Shiu-Hong Kao, Yubo Zhao, Zhenyu Tian, Pengzhan Sun, Yicong Li, Angela Yao",
+      "rank": "Paper",
+      "sha256": "d062f0011da9d9dd10e45ac0472aa12d11ba6e6ab7f0a368972808958c73d80b",
+      "sourcePdfSha256": "35f6ed6ae030e009fd8048926a08275b2fdf65d85c21da46bde3045124ba5372",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.01458v5",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/1cf80f52a91d.png",
+      "paper": "https://arxiv.org/abs/2610.01458v5",
+      "conference": "https://openreview.net/forum?id=FxHYVRmaCJ",
+      "pdf": "https://arxiv.org/pdf/2610.01458v5#page=7",
+      "pdfPage": 7,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "analysis",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "实验与分析 后验集中漏斗与两条推理路径",
+      "content": {
+        "zh-CN": {
+          "heading": "后验集中漏斗与两条推理路径",
+          "analysis": "左栏是纵向奖励回路，中央浅黄与浅绿收窄带包围一棵逐词分叉树，紫蓝两条路径与上方分布的同色点相呼应。右栏用成对柱形示意采样分布如何变化。",
+          "draw": "在基线与改进方案之间留出宽幅区域，画出逐渐收紧的分布包络和分支节点。在顶部排列三幅概率剖面，沿两条突出路径标记终点，底部以双向箭头标出长度差并引向正则项。",
+          "revise": "拉开中央两条路径末端的词元标注与橙色竖虚线，避免遮挡节点。保留两个终点在分布中的对应、长度差的起讫、采样柱序和右下组合奖励公式。"
+        }
+      }
+    },
+    {
+      "id": "66ae90afa4c8",
+      "title": "Reproducing, Analyzing, and Detecting Reward Hacking in Rubric‑Based Reinforcement Learning",
+      "authors": "Xuekang Wang, Zhuoyuan Hao, Shuo Hou, Hao Peng, Juanzi Li, Xiaozhi Wang",
+      "rank": "Paper",
+      "sha256": "d51dcbc1ea1cb149a80ad1089b90ffda615ef6346313c4c41f6591f413d53141",
+      "sourcePdfSha256": "5b5f9879b3ee1bd10b72ae6b1731266db703da8f2b0094ddad0acb04ed2584dd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=x1NU8zqn5u",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/66ae90afa4c8.png",
+      "paper": "https://openreview.net/forum?id=x1NU8zqn5u",
+      "conference": "https://openreview.net/forum?id=x1NU8zqn5u",
+      "pdf": "https://openreview.net/pdf?id=x1NU8zqn5u#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "analysis",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "实验与分析 双评审奖励轨迹与起点检测",
+      "content": {
+        "zh-CN": {
+          "heading": "双评审奖励轨迹与起点检测",
+          "analysis": "左列四色卡片列出四类可控偏差，两名评审在中间上下成对出现。三条奖励轨迹下另放差距折线与频次柱图，右下绿色反馈线将检测结果接回参考起点，便于核对。",
+          "draw": "左侧纵排四类偏差并画出标准评审和带偏评审。把问题、策略、回答置于轨迹图上方，将奖励差距与捷径频次并排放在下方。右侧分出行为分析与检测智能体，用不同线型区分观察和验证。",
+          "revise": "把绿色验证回线移至观察输入卡片外侧，避免与蓝色点线相互遮挡。明确区分三条奖励曲线的点型，保留检测者可见的四项输入及示例起点与参考值的对应。"
+        }
+      }
+    }
+  ]
+}

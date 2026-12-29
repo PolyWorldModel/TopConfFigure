@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 22,
+  "pages": 66,
+  "next": "data/agent/architecture/23.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "1a40951a0144",
+      "title": "Local Byte Fusion for Neural Machine Translation",
+      "authors": "Makesh Narsimhan Sreedhar, Xiangpeng Wan, Yu Cheng, Junjie Hu",
+      "rank": "Paper",
+      "sha256": "67dd97bc95c29ff3439bd4b0ba0cf618ad6f460b1ff72d13394ffe5e53f9228d",
+      "sourcePdfSha256": "641933143aebea5aad14b9f230f9f731933e4c1527f455d9d2b643c1bd122219",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/1a40951a0144.png",
+      "paper": "https://aclanthology.org/2023.acl-long.397/",
+      "conference": "https://aclanthology.org/2023.acl-long.397/",
+      "pdf": "https://aclanthology.org/2023.acl-long.397.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 局部字节融合的两种展开图",
+      "content": {
+        "zh-CN": {
+          "heading": "局部字节融合的两种展开图",
+          "analysis": "左侧蓝色融合框定位在嵌入与编码器之间，中部彩框表示不同卷积跨度，右侧用词边界和块状掩码解释注意力范围。",
+          "draw": "先画窄列标出局部融合层，再横排两种内部实现，一侧沿同一序列叠放多尺度卷积分组，另一侧以虚线将各词内字节连向输出。",
+          "revise": "增加中间卷积标记与分栏虚线的距离，放大右上角掩码圆点，保持四行分组宽度、加权汇合方式与各词自注意力范围一致。"
+        }
+      }
+    },
+    {
+      "id": "bfef20c25092",
+      "title": "Dynamic Regularization in UDA for Transformers in Multimodal Classification",
+      "authors": "Ivonne Monter-Aldana, Adrian Pastor Lopez Monroy, Fernando Sanchez-Vega",
+      "rank": "Paper",
+      "sha256": "99d52896ad266e5adb8a96b7d0eecc0b7fcc80604167fd7918f1718dd9a60bb2",
+      "sourcePdfSha256": "560fd36f7f3ac6092f3ae21dce187ab06a44ef519274c10008888f45537767ca",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/bfef20c25092.png",
+      "paper": "https://aclanthology.org/2023.acl-long.485/",
+      "conference": "https://aclanthology.org/2023.acl-long.485/",
+      "pdf": "https://aclanthology.org/2023.acl-long.485.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "square",
+      "featured": false,
+      "keywords": "网络结构 双塔逐层互换分类标记",
+      "content": {
+        "zh-CN": {
+          "heading": "双塔逐层互换分类标记",
+          "analysis": "蓝框文本塔与粉框图像塔左右镜像，绿色和酒红色折线横穿两塔，顶端蓝粉短条再次合并，清楚区分层内交互与最终拼接。",
+          "draw": "从词元与图像块两组输入向上绘制等高编码塔，在重复层内以两条错位折线传递对侧分类标记，再把池化向量并接到分类头。",
+          "revise": "降低荧光绿和深蓝底色的饱和度，让下标清晰可辨，并给顶端箭头留白，保留两处红叉、逐层交换方向和拼接顺序。"
+        }
+      }
+    },
+    {
+      "id": "cf9fc4e514d7",
+      "title": "Binary and Ternary Natural Language Generation",
+      "authors": "Zechun Liu, Barlas Oguz, Aasish Pappu, Yangyang Shi, Raghuraman Krishnamoorthi",
+      "rank": "Paper",
+      "sha256": "f44ee0dd751d536d7b1ba4db15dc66d05c0747231181d006c633dbcf123be81e",
+      "sourcePdfSha256": "53be1f8133d228c443bf9da524153be55730f1f62f90dd357301d80d03674f9a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/cf9fc4e514d7.png",
+      "paper": "https://aclanthology.org/2023.acl-long.5/",
+      "conference": "https://aclanthology.org/2023.acl-long.5/",
+      "pdf": "https://aclanthology.org/2023.acl-long.5.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 注意力与前馈层中的量化位置",
+      "content": {
+        "zh-CN": {
+          "heading": "注意力与前馈层中的量化位置",
+          "analysis": "左右点划框分隔自注意力和前馈层，浅紫与深紫区分对称和非对称激活量化，方格纹标识权重量化。三路并排投影让读者能沿乘法节点追踪不同量化位置。",
+          "draw": "从顶部量化嵌入引出三列查询、键和值投影，以淡色棋盘格画权重，以双色圆角框画激活。按运算次序汇合三路，再在右侧竖排前馈层的两次全连接。",
+          "revise": "降低浅黄蓝棋盘格的饱和度，给乘法节点附近的归一化标签留白。维持查询与键先相乘、再结合值的顺序，保留两处非对称激活在相应算子之后的位置。"
+        }
+      }
+    },
+    {
+      "id": "36b9abc91067",
+      "title": "Robust Representation Learning with Reliable Pseudo-labels Generation via Self-Adaptive Optimal Transport for Short Text Clustering",
+      "authors": "Xiaolin Zheng, Mengling Hu, Weiming Liu, Chaochao Chen, Xinting Liao",
+      "rank": "Paper",
+      "sha256": "01f95e6e0da17fe2fe393b9cf13896456120ef0e74445374d976c77da71052fa",
+      "sourcePdfSha256": "43998f7c6ad28011cc542e7b26ff99e821f019935bcd319ba705261819a019f2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/36b9abc91067.png",
+      "paper": "https://aclanthology.org/2023.acl-long.585/",
+      "conference": "https://aclanthology.org/2023.acl-long.585/",
+      "pdf": "https://aclanthology.org/2023.acl-long.585.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 伪标签随最优传输接入对比学习",
+      "content": {
+        "zh-CN": {
+          "heading": "伪标签随最优传输接入对比学习",
+          "analysis": "上层用橙红矩阵表现从代价到传输的变化，下层将绿色聚类与橙色投影分开。跨层灰虚线表示权重共享，红折线把伪标签单独引至类别对比目标，监督来源一目了然。",
+          "draw": "把聚类分配和自适应最优传输左右相接，依次画出代价矩阵、函数曲线及传输矩阵。下方从增强样本分出类别和实例两支，用垂直虚线对齐共享模块。",
+          "revise": "给右下两组点簇及图例多分配一列空间，放大传输矩阵右侧的色标。保持代价矩阵的样本与簇轴向、伪标签的红色连接终点和两条对比损失各自的输入。"
+        }
+      }
+    },
+    {
+      "id": "33c4adc173a5",
+      "title": "CTC-based Non-autoregressive Speech Translation",
+      "authors": "Chen Xu, Xiaoqian Liu, Xiaowen Liu, Qingxuan Sun, Yuhao Zhang, Murun Yang, Qianqian Dong, Tom Ko, Mingxuan Wang, Tong Xiao, Anxiang Ma, Jingbo Zhu",
+      "rank": "Paper",
+      "sha256": "1260cb61c391d5a073d4a918ba6e2b75af8719532c85dee815ae05d9866e3960",
+      "sourcePdfSha256": "906a2d469f3d7a262668501f236d8a739a0e9edb00070829494a63d27fc745df",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/33c4adc173a5.png",
+      "paper": "https://aclanthology.org/2023.acl-long.744/",
+      "conference": "https://aclanthology.org/2023.acl-long.744/",
+      "pdf": "https://aclanthology.org/2023.acl-long.744.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 跨层注意力与预测表示混合",
+      "content": {
+        "zh-CN": {
+          "heading": "跨层注意力与预测表示混合",
+          "analysis": "左侧蓝红边框上下排列声学与文本编码，中间以珊瑚线突出跨层注意力。右侧蓝色预测矩阵和红色参考矩阵相向排列，圆点与编号标清哪些列参与了表示混合。",
+          "draw": "按整体编码、跨层连接、表示混合划分三栏，前两栏自下而上画计算顺序。右栏让参考与预测分布按列对齐，在中间画两排表示点，用红虚框标出替换来源。",
+          "revise": "将右上图例中的分布符号与概率列对齐，给中部跨层回线和残差线留出不同通道。保持双重监督、各列示例概率、首尾列的替换关系及两种表示的选择入口。"
+        }
+      }
+    },
+    {
+      "id": "6c19581a5118",
+      "title": "Disentangled Phonetic Representation for Chinese Spelling Correction",
+      "authors": "Zihong Liang, Xiaojun Quan, Qifan Wang",
+      "rank": "Paper",
+      "sha256": "b3f1a28f32d9b698b15b8caf6f681c868064f742a4f519d3349d5ccb9eccbf40",
+      "sourcePdfSha256": "b21820e10e2862e2a989978a4421475db83dce998b08fa3993277b8894086b96",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/6c19581a5118.png",
+      "paper": "https://aclanthology.org/2023.acl-long.755/",
+      "conference": "https://aclanthology.org/2023.acl-long.755/",
+      "pdf": "https://aclanthology.org/2023.acl-long.755.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 共享编码器的字音双次前向计算",
+      "content": {
+        "zh-CN": {
+          "heading": "共享编码器的字音双次前向计算",
+          "analysis": "图中央与左侧的两座浅色编码器通过双箭头注明参数共享。顶部小柱图区分文字与拼音目标，右侧红蓝方阵把注意力隔离范围定位到具体行列。",
+          "draw": "在中间绘制汉字拼音拼接输入，在左侧另放纯文字输入，向上堆叠同构编码器和输出分布。用虚线连出两次计算的蒸馏关系，并在右侧放大分离掩码。",
+          "revise": "为两次前向计算增加醒目的顺序标识，避免从左到右误读，扩大顶部损失下标。保持掩码左下角的禁用区域、字音分界、共享层数和蒸馏连线不变。"
+        }
+      }
+    },
+    {
+      "id": "7a98c546aee9",
+      "title": "Extract and Attend: Improving Entity Translation in Neural Machine Translation",
+      "authors": "Zixin Zeng, Rui Wang, Yichong Leng, Junliang Guo, Shufang Xie, Xu Tan, Tao Qin, Tie-Yan Liu",
+      "rank": "Findings",
+      "sha256": "29518048bdd489452402b6e0c31529d7edf4a5ce10c39753b854b26710b13001",
+      "sourcePdfSha256": "c8a9521de1d02fbe119d7013d272f3b369670fa8e1e32618e552dc06f05d41a7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/7a98c546aee9.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.107/",
+      "conference": "https://aclanthology.org/2023.findings-acl.107/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.107.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 候选译名与实体标签的双侧对齐",
+      "content": {
+        "zh-CN": {
+          "heading": "候选译名与实体标签的双侧对齐",
+          "analysis": "上方两块浅橙色模块用折线标出跨端注意力，下方绿框内的两类标记各自对齐词元。红蓝虚线把源实体和候选前缀一一对应起来。",
+          "draw": "将编码器和解码器左右排开，在各自下方按词元宽度绘制两层色带。把词典和音译入口放在底部，用同色虚线连接实体跨度与译名候选。",
+          "revise": "拉开虚线的水平走线间距，给候选前缀与右移输出的交界留出空隙。保留两个位置编号序列的独立起点以及源端实体类别与各词的对应。"
+        }
+      }
+    },
+    {
+      "id": "78f269ec7a8f",
+      "title": "Reinforcement Learning for Topic Models",
+      "authors": "Jeremy Costello, Marek Reformat",
+      "rank": "Findings",
+      "sha256": "003e1b5fcf01f746047c5cb98292202c19a104cb631c800bfcf10a577a474176",
+      "sourcePdfSha256": "6b542db8909dfae15c26df256196f0f394cbce97e64f4b8d6e011163f5cbd501",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2023,
+      "image": "gallery/2023/ACL/78f269ec7a8f.png",
+      "paper": "https://aclanthology.org/2023.findings-acl.265/",
+      "conference": "https://aclanthology.org/2023.findings-acl.265/",
+      "pdf": "https://aclanthology.org/2023.findings-acl.265.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 主题分布采样的策略反馈环",
+      "content": {
+        "zh-CN": {
+          "heading": "主题分布采样的策略反馈环",
+          "analysis": "黑白空心箭头串起上方均值与方差双支和下方词分布支路，右侧灰框收纳动作、策略和奖励，沿底边折返的长线使反馈路径可追踪。",
+          "draw": "在上层从文档嵌入分出均值和方差网络，下层并置词分布与词袋数据，将散度和对数似然分别送入右侧奖励框，再闭合策略回路。",
+          "revise": "为后验分布附近的折角箭头分配独立通道，将可调参数的斜箭头与主数据流拉开，保留灰白框语义以及奖励、动作和策略间的方向。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "pipeline",
+  "page": 49,
+  "pages": 56,
+  "next": "data/agent/pipeline/50.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "129d90cea9e3",
+      "title": "Does Local Video Understanding Transfer Across Encounters? The EgoGears Benchmark",
+      "authors": "Yuedong Tan, Lei Qi, Yu Liu, Di Wen, Ruiping Liu, Xiaoye Wang, Yufan Chen, Junwei Zheng, Chengzhi Wu, Chen Zhang, Zhihang Chen, Haiwen Sun, Zongwei Wu, Radu Timofte, Danda Pani Paudel, Kunyu Peng",
+      "rank": "Paper",
+      "sha256": "1356a134b4843957d5601062743bc94279d7839679924276950451fd651dfbf5",
+      "sourcePdfSha256": "b9023919d1c4be4573965d625e9a6a4dfd3b5a21f85d9b00a26623b5b4d71ba5",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.37938v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/129d90cea9e3.png",
+      "paper": "https://arxiv.org/abs/2609.37938v1",
+      "conference": "https://openreview.net/forum?id=ZCbtbLdAP9",
+      "pdf": "https://arxiv.org/pdf/2609.37938v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 单视频与跨视频问答的双路审校",
+      "content": {
+        "zh-CN": {
+          "heading": "单视频与跨视频问答的双路审校",
+          "analysis": "蓝色采集框向右和向下分流，橙色单视频支路横排，绿色跨视频支路纵排。两路在紫色人工复核区合并，样本量仍用原支路颜色区分。",
+          "draw": "从左上采集条件引出两条垂直相交的工作路径。沿右侧安排切片与分类，沿下方安排多视频证据和自动筛查，在右下用三列表示人工审查、裁决与发布。",
+          "revise": "将右下各组问答数与片段数按位对齐，减少手写体小字拥挤。保留两路生成、待审和发布的三组样本规模以及采集条件中的光照与速度档数。"
+        }
+      }
+    },
+    {
+      "id": "343c0e19a1c3",
+      "title": "WINGS🪽: Reference-Free Gaussian Splatting Inpainting with 3D-Native Generative Priors",
+      "authors": "Noé Lallouet, Michael Fischer, Elie Michel",
+      "rank": "Paper",
+      "sha256": "0a86f5fcac653127f254eb62e6832eaa4e97a6759d423b0ce527d673a8c441f4",
+      "sourcePdfSha256": "bc6b014700e6530228120e1dadd425d986ba8662c2cfce6b0505f29e2b0b9126",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=xLAAiixRoc",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/343c0e19a1c3.png",
+      "paper": "https://openreview.net/forum?id=xLAAiixRoc",
+      "conference": "https://openreview.net/forum?id=xLAAiixRoc",
+      "pdf": "https://openreview.net/pdf?id=xLAAiixRoc#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 六格三维补全与场景解码适配",
+      "content": {
+        "zh-CN": {
+          "heading": "六格三维补全与场景解码适配",
+          "analysis": "灰色首尾框用相似的彩色高斯形状对照缺损和补全，蓝绿两格复用立体色块表示上下文与补全潜变量。顶部长箭头单列渲染路径，便于辨别解码器适配的另一项输入。",
+          "draw": "画两排各三格的编号流程。首排依次放掩码输入、上下文编码、场景解码适配，次排从结构补全通向条件采样与解码合并。用上下对齐的彩块展示空缺填充，用雪花和火焰区分参数状态。",
+          "revise": "将首行跨过编码器的渲染引线略抬高，给右上两行标题与火焰留出空隙。保持上下文分别送往结构补全、采样和解码适配的支路，不改两处低秩适配标志。"
+        }
+      }
+    },
+    {
+      "id": "9859eda6ea14",
+      "title": "RPTune: Learned Context Curation for LLM Catalog Search",
+      "authors": "Chuxuan Hu, Hejie Cui, Norman Huang, Shubham Kumar Bharti, Wang-Chiew Tan, Sercan Ö. Arık",
+      "rank": "Paper",
+      "sha256": "514f10d67d4e26a3c70092ad75f0e72a2d6689cc3c2c961f96c85503e079fd62",
+      "sourcePdfSha256": "17c4894da8ba686c376be55f9d5def0420f9df1f41e9fae1308fb3f2a229d740",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=PkLAt2VOY3",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/9859eda6ea14.png",
+      "paper": "https://openreview.net/forum?id=PkLAt2VOY3",
+      "conference": "https://openreview.net/forum?id=PkLAt2VOY3",
+      "pdf": "https://openreview.net/pdf?id=PkLAt2VOY3#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 商品目录重排的推断与分步训练",
+      "content": {
+        "zh-CN": {
+          "heading": "商品目录重排的推断与分步训练",
+          "analysis": "上排黄色模块依次处理商品、查询与重排结果，矩阵缩成窄表显示目录裁剪。下排用同一合成相关度表连接三阶段训练，雪花与火焰说明参数状态。",
+          "draw": "用上下两个虚线大框分别容纳推断与训练。上排让查询同时进入编码器和最终选择器，商品目录经过重排再送入模型。下排从相关度表引出连续和离散奖励。",
+          "revise": "增大下排两组奖励取值的字号，将查询引线与分数查表虚线错开。保留冻结模型反馈给重排器的路径、最终后训练的更新对象及两种奖励范围。"
+        }
+      }
+    },
+    {
+      "id": "177e5d39c8b0",
+      "title": "TabFM-Auto: Self-Evolving Pipelines for Tabular Foundation Models",
+      "authors": "Deqing Fu, Huangyuan Su, Rajat Sen, Taman Narayan, Sujay Sanghavi, Abhimanyu Das, Weihao Kong",
+      "rank": "Paper",
+      "sha256": "daa35c9598d26f95ba5429c02f5197626f2f200239198d1bc8b48a7d421996a1",
+      "sourcePdfSha256": "1190bb0c0b25b1eba0869f1f4d76af3d14762f7f8dc7666e356c848ce4940690",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.37989v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/177e5d39c8b0.png",
+      "paper": "https://arxiv.org/abs/2609.37989v1",
+      "conference": "https://openreview.net/forum?id=Cxjxm589se",
+      "pdf": "https://arxiv.org/pdf/2609.37989v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 表格模型的闭环搜索与推断数据流",
+      "content": {
+        "zh-CN": {
+          "heading": "表格模型的闭环搜索与推断数据流",
+          "analysis": "上排酒红、橙色与深蓝三框表示编辑、候选流程及隔离评估，评分与日志沿底边回传。下排把最终流程拆成五栏，彩色小表展示列与行的变化。",
+          "draw": "先画三框闭环，在评估框内用三行色块轮换验证折。下排从含缺失值的输入表出发，依次示意特征变换、上下文选行、冻结模型计算和校准输出。",
+          "revise": "放大上方代码差异的行距，缩小右下排名数字以给校准曲线留出空间。保留三折轮换、测试隔离和零梯度更新说明，原样保留评分与基线差值。"
+        }
+      }
+    },
+    {
+      "id": "c6026493a4a7",
+      "title": "FDE-Bench: Evaluating End-to-End Delivery from Underspecified Real-World Business Requests",
+      "authors": "Huaiming Li, Can Huang, Chufan Wu, Danyu Liu, Xiaomin Yuan, Qinze Li, Yui Lo, Wenhui Bai, Qianlong Wang, Zengle Ge, Xiyu Yan, Yuheng Cheng, Jinhui Ren, Guokai Chen, Jiaqun Liu, Haoran Li, Qianhui Liu, Annan Li, Jianmin Wu, Dawei Yin, Dou Shen",
+      "rank": "Paper",
+      "sha256": "84539a1320458efc94b33076b83eee0d7370004ff67c43de62017848fd5c0e38",
+      "sourcePdfSha256": "588ba10cb0c3191f4cf257c3ae2171979a50a0c0c4090c498844ccb475ccfeff",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=ve6kfpCq6U",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/c6026493a4a7.png",
+      "paper": "https://openreview.net/forum?id=ve6kfpCq6U",
+      "conference": "https://openreview.net/forum?id=ve6kfpCq6U",
+      "pdf": "https://openreview.net/pdf?id=ve6kfpCq6U#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 项目交付与基准构建上下对照",
+      "content": {
+        "zh-CN": {
+          "heading": "项目交付与基准构建上下对照",
+          "analysis": "青紫金三列将业务请求、项目讨论和方案交付逐项映射到下方的任务构建步骤。粉色文件名与蓝灰色审核横栏分层，便于辨认材料去向和最终筛选条件。",
+          "draw": "上排用角色图标表现请求、澄清、交付三步，下排以相同色带对应输入脱敏、需求提炼和评价构建。用竖箭头连接来源及产物，再把三路引向跨栏人工筛选区，底端标注案例总量。",
+          "revise": "放大浅粉标签内的文件名，让每个文件与旁边的用途按基线对齐。保持角色分工和三列垂直映射，完整保留有效性、难度、多样性三项筛选依据和最终案例数。"
+        }
+      }
+    },
+    {
+      "id": "a976231d1de0",
+      "title": "PoreML: A Data-Driven Framework for Learning Multiphase Flow in Porous Media",
+      "authors": "Chunyang Wang, Mingrui Zhang, Yuyan Zhang, Linqi Zhu, Xin Ju, Edo Sicco Boek, Martin J. Blunt, Gege Wen",
+      "rank": "Paper",
+      "sha256": "9fe3a0a71274d16fe57582a0e8b9f9c44db985ea4acf462c41b1a441101edc89",
+      "sourcePdfSha256": "6c3e1c1f0851bb25ff056923282b11c40bfedd613d7c1369819ecb95f283a221",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.10314v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/a976231d1de0.png",
+      "paper": "https://arxiv.org/abs/2610.10314v1",
+      "conference": "https://openreview.net/forum?id=bbVkkJjsgW",
+      "pdf": "https://arxiv.org/pdf/2610.10314v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 多孔介质流动预测与两类迁移检验",
+      "content": {
+        "zh-CN": {
+          "heading": "多孔介质流动预测与两类迁移检验",
+          "analysis": "灰色半透明孔隙衬托深蓝流体，上部大框从计算样本接到相邻时刻预测和几何指标。下部两个虚框用相同网络符号区分放大尺度与改变几何来源。",
+          "draw": "左上垂直放置多孔几何、求解器与时序样本，右上将两帧体绘制用网络连接。下方用面积边界、体积填色和曲率圆弧示意指标，底排并列两类迁移。",
+          "revise": "加深几何指标下的浅灰标签，统一下方网络问号和箭头的基线。保留两种立方网格尺寸、两处权重不变的标注，以及生成几何向扫描几何的转换方向。"
+        }
+      }
+    },
+    {
+      "id": "1b64eb184214",
+      "title": "Routing Without Embeddings: Fast And Interpretable Routing With Regular Expressions",
+      "authors": "Yifan Lu, Qiyue Zhang, Haotian Shan, Hanjie Chen, Jiarong Xing",
+      "rank": "Paper",
+      "sha256": "6603b011f572c0b31712501a2e0d2a46a93be4089b2811d533710d68782d693d",
+      "sourcePdfSha256": "d81caec8707d271ab983c920892e03417e0fe2e14215cdcb799e0cd8923cea95",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.34326v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/1b64eb184214.png",
+      "paper": "https://arxiv.org/abs/2609.34326v1",
+      "conference": "https://openreview.net/forum?id=rDBLCxYYB0",
+      "pdf": "https://arxiv.org/pdf/2609.34326v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "算法流程 离线发现正则特征与在线模型路由",
+      "content": {
+        "zh-CN": {
+          "heading": "离线发现正则特征与在线模型路由",
+          "analysis": "上排三个虚框把文档激活矩阵、彩色潜变量族和规则筛选并列，下排绿色向量通向蓝色回归器。跨行折线说明在线选择使用固定的离线规则。",
+          "draw": "从文档和潜变量的计数矩阵开始，画出分簇网络和两个族的释义卡片。把候选规则与相关性评估接成回路，将选定规则下引至查询、特征向量和候选模型得分。",
+          "revise": "在上下两排之间留出更宽通道，避免固定规则引线贴近在线标题。保留语料与潜变量规模、相关性筛选回路及候选模型相对得分和最终选择。"
+        }
+      }
+    },
+    {
+      "id": "56ebcb0eaaf2",
+      "title": "MedPRMBench: A Fine-grained Benchmark for Process Reward Models in Medical Reasoning",
+      "authors": "Xiang Zheng, Lingyan Wu, Weiqi Zhai, Wei Wang, Xuan Ren, Zifan Zhang, Bing Zhao",
+      "rank": "Paper",
+      "sha256": "47f6352dd69a664a16c579eab9b16f14b7e75a82ce8c0088fe50a87dbb0a0a32",
+      "sourcePdfSha256": "681545a64f5c72170ac2a9a5408f5c0d6724d4609fc80a71c3fcc72b6aec1b24",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2604.17282v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/56ebcb0eaaf2.png",
+      "paper": "https://arxiv.org/abs/2604.17282v2",
+      "conference": "https://openreview.net/forum?id=QNXn5yVALq",
+      "pdf": "https://arxiv.org/pdf/2604.17282v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 两类推理来源与分级错误审校",
+      "content": {
+        "zh-CN": {
+          "heading": "两类推理来源与分级错误审校",
+          "analysis": "蓝、粉、紫三栏分开数据筛选、推理图构造和质量控制，折线将两类样本导向各自路径。右上用一枚红叉定位受改动的步骤，色弧另示严重等级。",
+          "draw": "先由难度筛选器分出专家推理和仅有问答的样本，再画多模型投票、结论节点识别和子图精简。末栏并列步骤干预、错误分类与分级，下接复核和规模统计。",
+          "revise": "让直接通过的上方路径避开中栏标题，分开右侧色弧与类别文字。保留两种推理来源的处理差别、十四种错误的三类分组、四档严重度及最终样本量。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 47,
+  "pages": 57,
+  "next": "data/agent/comparison/48.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "1c2db884814d",
+      "title": "Primphormer: Efficient Graph Transformers with Primal Representations",
+      "authors": "Mingzhen He, Ruikai Yang, Hanling Tian, Youmei Qiu, Xiaolin Huang",
+      "rank": "Paper",
+      "sha256": "1ae1481a476dd1e4faa32eb521ee04896904cc6349e57452e76d7d7a8fd890f5",
+      "sourcePdfSha256": "1cafe266b385d94add5ab9f5e1defc554336dbaa9dc2eacc2961201284d3a87f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/1c2db884814d.png",
+      "paper": "https://proceedings.mlr.press/v267/he25t.html",
+      "conference": "https://proceedings.mlr.press/v267/he25t.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 图网络层中的两种注意力计算",
+      "content": {
+        "zh-CN": {
+          "heading": "图网络层中的两种注意力计算",
+          "analysis": "左侧灰框并列消息传递和注意力模块，两块浅绿框再展开标准与原始表示计算。粉蓝方块沿用查询与键的色标，黄色输出框突显两种公式的组合方式。",
+          "draw": "先画出图网络单层的并行分支、加法节点及残差路径。从注意力模块引出两张同尺寸详图，一张先组合查询与键，另一张分别计算两路表示后拼接投影。",
+          "revise": "为左栏残差线增加转弯空间，避免右栏中间特征的分叉箭头压住公式。保留标准注意力中的值分支、替代结构的双路权重和拼接先后顺序。"
+        }
+      }
+    },
+    {
+      "id": "8e089e07fe7e",
+      "title": "Representative Ranking for Deliberation in the Public Sphere",
+      "authors": "Manon Revel, Smitha Milli, Tyler Lu, Jamelle Watson-Daniels, Maximilian Nickel",
+      "rank": "Paper",
+      "sha256": "03db2605365cfe074168a3a6c72781c3d74f436434553c027d7fac45ca610aa9",
+      "sourcePdfSha256": "deb606e83df708f7af310fa8aacbc692023108b3cd0a35b9c0cc082f9e6308b1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/8e089e07fe7e.png",
+      "paper": "https://proceedings.mlr.press/v267/revel25a.html",
+      "conference": "https://proceedings.mlr.press/v267/revel25a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 评论排序目标与代表性矩阵",
+      "content": {
+        "zh-CN": {
+          "heading": "评论排序目标与代表性矩阵",
+          "analysis": "上方黑色评分函数并列评论集和用户认可矩阵，黄绿箭头指向两种排序约束，下方等宽区域让评论选择与用户覆盖逐行对应。",
+          "draw": "先画同一候选评论与用户矩阵，再分成常规优化和带代表性约束的两路，把入选评论竖排在各自左侧，以细箭头连至认可用户。",
+          "revise": "调深黄色路径说明并增大顶部矩阵图例，统一两个下方矩阵的格宽，保留六位用户的行序、每路三条入选评论和所有认可关系。"
+        }
+      }
+    },
+    {
+      "id": "bbdb243875da",
+      "title": "Robust Noise Attenuation via Adaptive Pooling of Transformer Outputs",
+      "authors": "Greyson Brothers",
+      "rank": "Paper",
+      "sha256": "b266fef2879e2c0e2f4d97ae0aa51b66483e84abdea7beed7b9559aee70887ec",
+      "sourcePdfSha256": "61a93fd0309c41174f5a3cd4d403e4317b56b9d283b298c5599403ec91413e40",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/bbdb243875da.png",
+      "paper": "https://proceedings.mlr.press/v267/brothers25a.html",
+      "conference": "https://proceedings.mlr.press/v267/brothers25a.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 红蓝信号条对比两种池化结果",
+      "content": {
+        "zh-CN": {
+          "heading": "红蓝信号条对比两种池化结果",
+          "analysis": "两列共用深灰编码块，底部纯红蓝条和中部混色条逐一对齐，使背景条件保持可比。顶端常规池化采用渐变底及混色输出，自适应池化用蓝底和蓝条突出信号差别。",
+          "draw": "从下往上画两条等宽流程，输入层并排放蓝色信号条和红色噪声条。经过相同的深灰模块后画出混色表征，顶部各放一个池化框，用水平箭头引出单条聚合结果。",
+          "revise": "加一组小图例标明蓝色信号和红色噪声，增强浅蓝池化框上白字的对比度。保留两列相同的输入条数、混色位置及各自输出配色，不给示意渐变附加数值比例。"
+        }
+      }
+    },
+    {
+      "id": "6bab7ad03506",
+      "title": "Sparse Spectral Training and Inference on Euclidean and Hyperbolic Neural Networks",
+      "authors": "Jialin Zhao, Yingtao Zhang, Xinghang Li, Huaping Liu, Carlo Vittorio Cannistraci",
+      "rank": "Paper",
+      "sha256": "a38eaa33ef2a68404145509a1d9da41f8232c6e80829fa2b853cd0051ccdd462",
+      "sourcePdfSha256": "fa8a0d61615efd362d297ec53caeabf07df201632d5bf83061d674336e52dfc8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/6bab7ad03506.png",
+      "paper": "https://proceedings.mlr.press/v267/zhao25ah.html",
+      "conference": "https://proceedings.mlr.press/v267/zhao25ah.html",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 低秩适配与频谱更新的四联对照",
+      "content": {
+        "zh-CN": {
+          "heading": "低秩适配与频谱更新的四联对照",
+          "analysis": "四组黄色输入输出竖条形成固定参照，前三组以蓝色冻结矩阵和橙色低秩支路展示加法结构，末组转为高亮矩阵行列，突出采样位置。",
+          "draw": "让四种更新方式沿同一水平线排开，先画冻结主路和可训练支路，再给发生周期操作的面板加回转标记，最后用相同橙色标出分解矩阵中互相对应的成分。",
+          "revise": "加深第二栏矩阵内的白色公式背景并放大上下标，给末栏采样小图留足顶部空白，维持两类周期操作的不同指向和三个矩阵的乘法次序。"
+        }
+      }
+    },
+    {
+      "id": "f5c92c0fe40c",
+      "title": "Sundial: A Family of Highly Capable Time Series Foundation Models",
+      "authors": "Yong Liu, Guo Qin, Zhiyuan Shi, Zhi Chen, Caiyin Yang, Xiangdong Huang, Jianmin Wang, Mingsheng Long",
+      "rank": "Paper",
+      "sha256": "90e2ea9e044b0880bd27c514e29a06f4323d819eda387f58f0dbc537490b8a19",
+      "sourcePdfSha256": "3a3b94cc3fb7053240d8032a2f7741c06ae7a12245f2cdc4d79df90ebfd52ff9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2025,
+      "image": "gallery/2025/ICML/f5c92c0fe40c.png",
+      "paper": "https://proceedings.mlr.press/v267/liu25be.html",
+      "conference": "https://proceedings.mlr.press/v267/liu25be.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 时间序列分词与三类建模范式对照",
+      "content": {
+        "zh-CN": {
+          "heading": "时间序列分词与三类建模范式对照",
+          "analysis": "蓝色横带把多领域数据归入同一入口，浅蓝框截取连续波形，浅绿块承接离散数字。下部三栏沿用词元颜色，再以粉灰底区别分布设定。",
+          "draw": "在上半幅并排画滑窗框选的波形和从数值转成离散块的例子，下半幅复制三套等宽的输入、模型、输出和目标结构，分别对齐词元与损失。",
+          "revise": "加大绿色词元数字与底色的明度差，把分布设定图例同词元图例拉开。保留三栏的模型名称、输入输出类型与各自末端训练目标。"
+        }
+      }
+    },
+    {
+      "id": "4ac90255144f",
+      "title": "MV-FGAD: Towards Efficient and Effective Federated Graph Anomaly Detection via Multi-view Learning",
+      "authors": "Junyi Yan, Ke Liang, Hao Yu, Meng Liu, Hao Tan, Tianrui Liu, Jun-Jie Huang, Xinwang Liu",
+      "rank": "Paper",
+      "sha256": "5f73676edbfc4f8b2692f7c75a38b415f688c3b1bf274698fec5c1b2b8ab3e70",
+      "sourcePdfSha256": "08ce3026130f92c545b3d9e4218ea66477cf0895ecee3e73914c72dd5f3feaee",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/4ac90255144f.png",
+      "paper": "https://proceedings.mlr.press/v306/yan26i.html",
+      "conference": "https://proceedings.mlr.press/v306/yan26i.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 中心三类数据源与镜像传输路径",
+      "content": {
+        "zh-CN": {
+          "heading": "中心三类数据源与镜像传输路径",
+          "analysis": "中间三格虚框竖排银行、交易与客户，两侧蓝橙大框分别汇集数据和参数。左边原始记录旁的红三角与右边重复的绿色拼片形成对照，传输对象可直接辨别。",
+          "draw": "以三层来源图标为中心轴，左边蓝线承载文件、交易与客户记录，右边橙线承载统一的参数符号。上下两对折线向内收拢，中间两条水平线直达两种检测框。",
+          "revise": "将中间交易示意简化为与上下两格等重的线描符号，为红三角增设异常标记图例。保持三个来源分别通往两侧的六条箭线，参数侧不增加原始记录或异常符号。"
+        }
+      }
+    },
+    {
+      "id": "fbc92965527e",
+      "title": "Path-dependent Discrete Amortized Inference",
+      "authors": "Tiago Silva, Esmeralda S. Whitammer, Salem Lahlou",
+      "rank": "Paper",
+      "sha256": "0e7f1589dd811cb57d30e37c857dee3b42439aa9658550087462f6d5fa4840a9",
+      "sourcePdfSha256": "2be9460b57b12b968a6125c89b064e68f6faba308cf4b234f294f31248030da4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/fbc92965527e.png",
+      "paper": "https://proceedings.mlr.press/v306/silva26a.html",
+      "conference": "https://proceedings.mlr.press/v306/silva26a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 单层状态链与双层潜变量链",
+      "content": {
+        "zh-CN": {
+          "heading": "单层状态链与双层潜变量链",
+          "analysis": "两排蓝色圆节点沿同一时间顺序展开，下图增加浅绿潜变量层，垂直和斜向箭头将同一步更新与跨步依赖区分开来。",
+          "draw": "先以水平状态链连接初始状态、中间步和终点，第二幅复制相同位置并在下方加入潜变量链，逐一标明同列向下和跨列向上的有向依赖。",
+          "revise": "减淡节点阴影，放宽下图终点两条入边的间距，保留首个潜变量的独立起点、各时间下标、省略区间及终止节点的双重输入。"
+        }
+      }
+    },
+    {
+      "id": "e40e9ea60540",
+      "title": "TokSuite: Measuring the Impact of Tokenizer Choice on Language Model Behavior",
+      "authors": "Gül Sena Altıntaş, Malikeh Ehghaghi, Brian Lester, Fengyuan Liu, Wanru Zhao, Marco Ciccone, Colin Raffel",
+      "rank": "Paper",
+      "sha256": "b5eb41ba1679a7fe5ef799d88907b21c53a1a32f3181113048f42d58442412e9",
+      "sourcePdfSha256": "058401c1db8554c178153168748ffc78ec53bb6e40c7ee3459317af9103ae1e1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/e40e9ea60540.png",
+      "paper": "https://proceedings.mlr.press/v306/altintas26a.html",
+      "conference": "https://proceedings.mlr.press/v306/altintas26a.html",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 同一概念在多语种与扰动下的分词格",
+      "content": {
+        "zh-CN": {
+          "heading": "同一概念在多语种与扰动下的分词格",
+          "analysis": "顶端原词统领两行四列虚线分组，上排按语言、下排按扰动类型展开。黄蓝绿粉四种色块标识分词器，同行块间留缝直接显示切分位置。",
+          "draw": "在顶部居中放置原始词和分词器色标。将翻译、识别错误、拼写变体、近义替换和表情符号分别装入带页签的虚线框，每个词元独占一个圆角块，按原序排成一行。",
+          "revise": "加宽绿色图例避免模型名从词中间换行，拉齐各分组的底边。核对波斯语字形与排列顺序，保留空白词元、问号的重复次数和各组实际给出的分词器组合。"
+        }
+      }
+    }
+  ]
+}

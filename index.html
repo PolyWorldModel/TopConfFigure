@@ -39,7 +39,6 @@ const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll
 const option=(v,t)=>'<option value="'+esc(v)+'">'+esc(t)+'</option>';
 const langs={'en':'English','zh-CN':'简体中文','ja':'日本語','ko':'한국어'};
 const fields={year:'year',rank:'rank',type:'category',shape:'layout'};
-const venues=['ICLR','ICML','NeurIPS','CVPR','ACL','EMNLP'];
 const totals=Object.fromEntries(venues.map(v=>[v,list.filter(d=>d.venue===v).length]));
 const full=list.filter(d=>Object.keys(d.content).length===4).length;
 const search=list.map(d=>[d.title,d.authors,d.venue,d.year,d.rank,d.reference,d.keywords,
@@ -48,9 +47,9 @@ const search=list.map(d=>[d.title,d.authors,d.venue,d.year,d.rank,d.reference,d.
 let lang='en', u=lexicon.en, v='', pg=0, pos=-1, all=list.slice();
 const fmt=(s,vars)=>s.replace(/\{(\w+)\}/g,(_,key)=>vars[key]);
 const local=d=>d.content[lang]||d.content['zh-CN'];
-const rank=d=>d.rank==='Special'?u.special:d.rank;
+const rank=d=>label(d.rank);
 const desc=d=>d.venue+' '+d.year+' · '+d.reference;
-const label=z=>u.terms[z]||u[z]||(z==='Special'?u.special:z);
+const label=z=>u.terms[z]||u[z]||(z==='Special'?u.special:z==='Paper'?u.paper:z);
 const ids=Object.keys(fields);
 const filters=Object.fromEntries(ids.map(k=>[k,[...new Set(list.map(d=>String(d[fields[k]])))].sort()]));
 filters.year.reverse();
@@ -102,12 +101,12 @@ function detail(i){
  pos=i;const d=all[i],c=local(d), translated=!!d.content[lang];
  $('#ref').textContent=desc(d)+' · '+rank(d);
  $('#back').disabled=i===0;$('#forward').disabled=i===all.length-1;
- const note=d.version==='ACL'?'© 2024 Association for Computational Linguistics':'© '+u.authors;
- const src=d.version==='arXiv'?u.pre+' · arXiv':d.version==='ACL'?'ACL Anthology':'PMLR';
+ const note=d.version==='ACL'?'© '+d.year+' Association for Computational Linguistics':'© '+u.authors;
+ const src=d.version==='arXiv'?u.pre+' · arXiv':d.version==='ACL'?'ACL Anthology':d.version;
  const titles=d.category==='table'?[u.makeTable,u.editTable]:[u.draw,u.revise];
  const contentLang=translated?lang:'zh-CN';
  $('article').innerHTML=`<h2 id="title">${esc(d.title)}</h2><small>${esc(d.authors)}</small>
- <div class="links">${link(d.paper,u.paper)}${d.version!=='ACL'?link(d.conference,u.conference):''}${d.pdf?link(d.pdf,u.pdf):''}${link(d.image,u.zoom)}</div>
+ <div class="links">${link(d.paper,u.paper)}${d.version!=='ACL'?link(d.conference,u.conference):''}${d.pdf?link(d.pdf,u.pdf):''}${link(d.image,u.zoom)}${d.detailCrop?link(d.detailCrop.image,u.detailCrop):''}</div>
  <small>${esc(fmt(u.credit,{s:src,p:d.pdfPage,r:d.reference}))}</small>
  <a target="_blank" rel="noopener" href="${d.image}"><img alt="${esc(c.heading)}" src="${d.image}"></a>
  ${translated?'':'<div class="badge">'+esc(u.fallback)+'</div>'}

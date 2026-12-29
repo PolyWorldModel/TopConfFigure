@@ -1,0 +1,47 @@
+{
+  "purpose": "pipeline",
+  "page": 56,
+  "pages": 56,
+  "next": null,
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "c00605357022",
+      "title": "MoviEdit: Long-form Multi-Shot Video Editing Made Easy",
+      "authors": "Suhyeon Lee, Zhengang Li, Soo Ye Kim, Peihao Zhu, Jong Chul Ye, Chun-Hao Paul Huang, Duygu Ceylan, Yan Kang, Hyeonho Jeong",
+      "rank": "Paper",
+      "sha256": "c94f818f547b970d2136f0e40afc01293f7f039ce0d5979ca3db20f82da80d64",
+      "sourcePdfSha256": "f0b37e748ecfe3ccef9ae0257fafac39592e1264778aa2562e06fbe92e96a79a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=eBRf1mIk7U",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/c00605357022.png",
+      "paper": "https://openreview.net/forum?id=eBRf1mIk7U",
+      "conference": "https://openreview.net/forum?id=eBRf1mIk7U",
+      "pdf": "https://openreview.net/pdf?id=eBRf1mIk7U#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "pipeline",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "算法流程 多镜头编辑配对数据的三种路径",
+      "content": {
+        "zh-CN": {
+          "heading": "多镜头编辑配对数据的三种路径",
+          "analysis": "灰色预处理与橙色定位任务并列在首行，蓝色横带把跨镜头空间编辑和镜头内传播顺次展开。绿色底带先共用一条去噪线再分叉，源与目标标签贯穿各步，便于比较两类对齐方式。",
+          "draw": "用抽象人物色块绘制连续小帧，将原片预处理和主体定位分列顶行。中间放置首帧联合编辑、质量检查与分镜传播；下行把源描述、目标描述和共享说明合流，随后分成两条标色轨迹。",
+          "revise": "加深绿色带内共享与分叉轨迹的颜色差异，给源和目标标签留出独立空间。保留定位掩码、先跨镜头后镜头内的编辑次序、各处质量检查位置及分叉后的控制方向。"
+        }
+      }
+    }
+  ]
+}

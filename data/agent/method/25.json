@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 25,
+  "pages": 29,
+  "next": "data/agent/method/26.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "3e2e3ce3cd0a",
+      "title": "ReCAP: Retrieval-Guided Capability Reuse for Multimodal Continual Instruction Tuning",
+      "authors": "Tao Hu, Zhinuo Zhou, Xialiang Tong, De-Chuan Zhan, Da-Wei Zhou",
+      "rank": "Paper",
+      "sha256": "6e5e566cf7314eab5e81ca1878675eafe7e58313015765231026b980ecde402b",
+      "sourcePdfSha256": "9fb4eef17fdc7eeffae179038be64cea75e2bf75123ff246f0ce285b8248b9d2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.37889v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/3e2e3ce3cd0a.png",
+      "paper": "https://arxiv.org/abs/2609.37889v1",
+      "conference": "https://openreview.net/forum?id=W1MVAZmjG8",
+      "pdf": "https://arxiv.org/pdf/2609.37889v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 从三类检索结果到共享基底与任务核心",
+      "content": {
+        "zh-CN": {
+          "heading": "从三类检索结果到共享基底与任务核心",
+          "analysis": "三块蓝色编号标题沿横向给出方法顺序。左栏绿紫蓝三支拆开领域、推理和格式，中栏把推理路径对应到串联模块，右栏用两绿夹一橙的矩阵乘积点明参数分工。",
+          "draw": "从一条图文指令画出知识库检索，将返回内容拆成三个有名色块。把提示增强和图像编码放在中栏上方，放大语言模型的模块组合，再用矩阵分解和分类色条说明可复用子空间。",
+          "revise": "放大中栏底部推理阶段的四个选择依据，分离共享基底的绿色与受保护状态的图例区域。保留两个基底夹住任务核心的乘法次序、历史核心锁定及当前核心可编辑的标志。"
+        }
+      }
+    },
+    {
+      "id": "f9afd71bdaf5",
+      "title": "SIVA-RL: Sensitivity-Invariance Visual Alignment for Multimodal Reinforcement Learning",
+      "authors": "Cheng Tang, Junzhi Ning, Min Cen, Wei Li, Xinyi Zeng, Pinxian Zeng, Rongbin Li, Qiming Zhu, Yuqiang Li, Junjun He, Yirong Chen, Ming Hu",
+      "rank": "Paper",
+      "sha256": "30f0cee9202c1ce5f251b0a4a64669de2ef54e34bbb8b3cc84873f4769f462f4",
+      "sourcePdfSha256": "d1aaf652358fcc47970cde3f0c79361c462dbcfb03756a743a79310526898f42",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2607.13931v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/f9afd71bdaf5.png",
+      "paper": "https://arxiv.org/abs/2607.13931v1",
+      "conference": "https://openreview.net/forum?id=yeW4fKqyPb",
+      "pdf": "https://arxiv.org/pdf/2607.13931v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 配对视觉干预与奖励差分流曲线",
+      "content": {
+        "zh-CN": {
+          "heading": "配对视觉干预与奖励差分流曲线",
+          "analysis": "左侧紫色虚线串联图块交换位置，蓝绿两组样本共用中央策略。下方三条权重曲线把小、中、大差值映射到不同处理，右下相向与背向箭头进一步说明两类对齐目标。",
+          "draw": "上下对齐原始图与局部替换图，配上完全相同的问题。让两路答案分别验算，以原始奖励减干预奖励，在横轴上画不变、跳过、敏感三条权重曲线，右栏展开重评分和更新。",
+          "revise": "把原始答案正确性检查框与差值公式之间的虚线移开，留出通过和跳过两个条件的说明位置。维持原始回答作为停止梯度的锚点、中段跳过和两端相反的对齐方向。"
+        }
+      }
+    },
+    {
+      "id": "8c86c206a679",
+      "title": "MiLoop: Selective Memory Propagation for Neural Combinatorial Optimization",
+      "authors": "Changliang Zhou, Yuanyao Chen, Rongsheng Chen, Zhiyun Lin, Zhenkun Wang",
+      "rank": "Paper",
+      "sha256": "f541beb7a5aba3b2df49380a5ada95d63d65e45faf69b485aa895e0b7a16e80a",
+      "sourcePdfSha256": "0298e5a4bb7e5f6896efcc7c4130b09d7cebcfb954c4b43799f00d62d074442f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=K41ebvrKaw",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/8c86c206a679.png",
+      "paper": "https://openreview.net/forum?id=K41ebvrKaw",
+      "conference": "https://openreview.net/forum?id=K41ebvrKaw",
+      "pdf": "https://openreview.net/pdf?id=K41ebvrKaw#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 共享记忆带串联三步路径构造",
+      "content": {
+        "zh-CN": {
+          "heading": "共享记忆带串联三步路径构造",
+          "analysis": "左侧把记忆融合、注意力和选择性更新叠成纵向剖面，右侧沿时间展开三个相邻步骤。底部绿阶长条贯穿三列，区分上下读写和跨步传递的黑色虚线。",
+          "draw": "左边放大一个决策步，从实例和记忆输入向上绘制融合、注意力、门控更新与动作选择。右边复制三列状态和概率条，将选中动作虚线接到下一实例，并用底部共享记忆条连接各列。",
+          "revise": "拉开概率条旁的动作编号与黑色跨步虚线，强化底部记忆分格的边界。保留各步访问节点、路径前缀、门控算子及绿色读写箭头方向，让局部计算能与时间展开逐项核对。"
+        }
+      }
+    },
+    {
+      "id": "bab4b4833a11",
+      "title": "PMOPD: Task Ordering, Cycling, and Parameter-Update Subspace Protection in Multi-Teacher On-Policy Distillation",
+      "authors": "Youzhi Liu, Ruobing Zheng, Boyuan Tong, Tianqi Li, Pingqi Li, Hanbo Bi, Yi Yuan, Jingdong Chen",
+      "rank": "Paper",
+      "sha256": "15912462bd27e70369172a3d4bf6b70d6d4fd2ea0a60b22560982aac5dc85bbe",
+      "sourcePdfSha256": "de001f366aaba8f1e9c985d01b2f99a01364b7f3baca0e8d4a9dfa0b2c51b180",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Th9EmakZ47",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/bab4b4833a11.png",
+      "paper": "https://openreview.net/forum?id=Th9EmakZ47",
+      "conference": "https://openreview.net/forum?id=Th9EmakZ47",
+      "pdf": "https://openreview.net/pdf?id=Th9EmakZ47#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 多教师顺序蒸馏与梯度子空间保护",
+      "content": {
+        "zh-CN": {
+          "heading": "多教师顺序蒸馏与梯度子空间保护",
+          "analysis": "上排绿橙蓝三段顺次连接代码、推理和数学教师，学生参数矩阵随训练变色。下排紫色记忆框从空集扩展为两种色条，并向上连接后两段的投影操作，体现保护范围的累积。",
+          "draw": "沿横轴安排一轮三阶段蒸馏，教师从上方接入，学生从左向右传递。下方将相邻权重之差经截断分解接到保护记忆，再将各自投影公式与对应训练阶段对齐。",
+          "revise": "拉开权重上标与雪花图标间距，强化首段空记忆的虚线边缘。保留初始恒等投影、后两段梯度去除路径、记忆正交化表达式和周期末清空标记。"
+        }
+      }
+    },
+    {
+      "id": "e284245c4831",
+      "title": "Weak-to-Strong On-Policy Distillation",
+      "authors": "Fangxu Yu, Weijia Xu, Michael Xu, Tianyi Zhou, Zinan Lin",
+      "rank": "Paper",
+      "sha256": "e53426e706c216965085e97e34b74aee5599e06af2da0d9d52ce989ce5a44eaa",
+      "sourcePdfSha256": "a8bf0efe3771c10612549929a1bf58f4b8135dd92abadbd7e510f676e1873abd",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=CS0Sx3gpKP",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/e284245c4831.png",
+      "paper": "https://openreview.net/forum?id=CS0Sx3gpKP",
+      "conference": "https://openreview.net/forum?id=CS0Sx3gpKP",
+      "pdf": "https://openreview.net/pdf?id=CS0Sx3gpKP#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 正负教师差分与代理分布蒸馏",
+      "content": {
+        "zh-CN": {
+          "heading": "正负教师差分与代理分布蒸馏",
+          "analysis": "紫绿两组弱教师柱图相减得到偏移，再与蓝色冻结学生输出汇合。橙色代理分布和红色训练学生上下对照，最右窄栏列出三种正负模型来源。",
+          "draw": "让同一问题分流给对照教师与两种学生状态，在统一词序上画各组输出柱。先做正负差分，再按系数加到基础输出并归一化，末端用散度框关联代理与学生分布。",
+          "revise": "把差分图中向下的负柱与标题分隔，统一右侧三组来源说明的行距。保留正减负的次序、缩放因子、归一化位置、散度参数顺序和冻结或可训练状态。"
+        }
+      }
+    },
+    {
+      "id": "98ef2c010cbf",
+      "title": "IDRF: Inverse-Distilled Reward Fine-Tuning of Masked Discrete Diffusion Models",
+      "authors": "Vladislav Gromadskii, David Li, Samson Gourevitch, Yazid Janati, Eric Moulines, Maxim Panov, Alexander Korotin",
+      "rank": "Paper",
+      "sha256": "ff6dd0144eb13dde29cddb5d6e088745565198ce334869b7366e7eb2e1b3f227",
+      "sourcePdfSha256": "74d804c63a834d5032713b60a328e0c70d71577f83a23206e4469998a1d1b470",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=SfJkTpXA6p",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/98ef2c010cbf.png",
+      "paper": "https://openreview.net/forum?id=SfJkTpXA6p",
+      "conference": "https://openreview.net/forum?id=SfJkTpXA6p",
+      "pdf": "https://openreview.net/pdf?id=SfJkTpXA6p#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 掩码扩散采样的奖励与逆蒸馏损失",
+      "content": {
+        "zh-CN": {
+          "heading": "掩码扩散采样的奖励与逆蒸馏损失",
+          "analysis": "左上采样框把中间状态和完整样本分开，粉色学生的输出重新加噪后进入蓝绿两种评分器。橙色奖励路径绕行底部，在右下与加权差值汇合。",
+          "draw": "从掩码序列画出分段采样步数，中间态接学生预测，终态单独接奖励。把加噪分布分别送入冻结参考和可训练辅助模型，让两种损失在减号处相遇，再接总目标。",
+          "revise": "把上排蓝色和下排绿色损失的边框向外扩，给减号两侧留出箭头长度。保持中间态与终态分流、两损失相减顺序、蒸馏项系数及虚线和点划线的用途。"
+        }
+      }
+    },
+    {
+      "id": "16164609d20c",
+      "title": "Residual Trajectory Distillation for Generative Retrieval",
+      "authors": "Weihao Shen, Wei Chen, Fuwei Zhang, Guojun Liu, Qingsong Hua, Wei Lin, Fuzhen Zhuang",
+      "rank": "Paper",
+      "sha256": "e02c0ac7b9fc2ac5803f0c53d3d4a82f3e622e8a4660fa40523f949c86f98de6",
+      "sourcePdfSha256": "2fd4c022ca00d0ac2c1d5ac6f3597d5b4c8d77d33c8283c2accd42ae46706fda",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2609.39319v1",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/16164609d20c.png",
+      "paper": "https://arxiv.org/abs/2609.39319v1",
+      "conference": "https://openreview.net/forum?id=9xeLf4RXlj",
+      "pdf": "https://arxiv.org/pdf/2609.39319v1#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 残差教师的多步蒸馏与三角对齐",
+      "content": {
+        "zh-CN": {
+          "heading": "残差教师的多步蒸馏与三角对齐",
+          "analysis": "青色上路从物品编码走向教师缓存，蓝色下路展开解码器状态，中部四排分布以金色散度块对齐，右侧上三角矩阵说明哪些当前位置与未来目标相配。",
+          "draw": "将冻结索引器与查询解码器上下排布，从同一隐状态向四个预测头分叉，每排并置学生分布、散度和教师分布，右侧以上三角方格区分当前与未来步。",
+          "revise": "加深未来步浅色格中的幂次符号并为底部求和式留边，保持四排预测头、残差递推、教师锚定和矩阵行列之间的位置对应。"
+        }
+      }
+    },
+    {
+      "id": "94c1a327b77c",
+      "title": "Direction-Aware Token Credit Assignment with Reward-Model Gradients",
+      "authors": "Yikuan Hu, Jifeng Zhu, Minle Su, Jiaqin Yue, Gujie Shao, Yanzhe Chen, Haoxuan Jia, Haoran Xu, Wangzhou Dai",
+      "rank": "Paper",
+      "sha256": "5e88bff2c68e7ed25b407c6a8759cabc0b2a2bbbd88e78facca5616481d69017",
+      "sourcePdfSha256": "02b64b50019d89fcc87b9566eb4ec90882ce0d2f13610171560a7532df4da2fe",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=69Vz1tbMkI",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/94c1a327b77c.png",
+      "paper": "https://openreview.net/forum?id=69Vz1tbMkI",
+      "conference": "https://openreview.net/forum?id=69Vz1tbMkI",
+      "pdf": "https://openreview.net/pdf?id=69Vz1tbMkI#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 方向内积驱动的词元优势分配",
+      "content": {
+        "zh-CN": {
+          "heading": "方向内积驱动的词元优势分配",
+          "analysis": "蓝色虚框分隔顶部前向生成和左下两条反向路径，黄红箭头在橙色曲面上显示方向差异。右栏上下对照灰色与紫色柱形，表现权重分配前后的变化。",
+          "draw": "上排从提示到奖励归一化画一条前向链，左下并行引出分数方向和奖励方向。中央以曲面箭头展示内积正负，右侧把该信号和基准优势共同接入分配模块。",
+          "revise": "为曲面上两支候选方向补足角度标签间距，提升浅紫连线对比度。原样保留方向内积符号、反向桥接的虚线和两组优势柱形的相对高度。"
+        }
+      }
+    }
+  ]
+}

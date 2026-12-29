@@ -1,7 +1,7 @@
 {
   "purpose": "task",
   "page": 12,
-  "pages": 15,
+  "pages": 19,
   "next": "data/agent/task/13.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
@@ -12,37 +12,6 @@
     "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
   },
   "items": [
-    {
-      "id": "1ce48692e211",
-      "title": "Position: We Can’t Understand AI Using our Existing Vocabulary",
-      "authors": "John Hewitt, Robert Geirhos, Been Kim",
-      "rank": "Spotlight",
-      "sha256": "b4420ab2707a085031d157405ce3557918440e214d8ba9f4267dfc5e7abf3250",
-      "sourcePdfSha256": "e6873baee038e095475e51e4ea98f904e99f51547e6dc6abb333b4df1e50e195",
-      "license": "CC-BY-4.0",
-      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
-      "venue": "ICML",
-      "year": 2025,
-      "image": "gallery/2025/ICML/1ce48692e211.png",
-      "paper": "https://proceedings.mlr.press/v267/hewitt25a.html",
-      "conference": "https://icml.cc/virtual/2025/poster/40128",
-      "pdf": "",
-      "pdfPage": 1,
-      "reference": "Figure 1",
-      "version": "PMLR",
-      "category": "task",
-      "layout": "landscape",
-      "featured": false,
-      "keywords": "",
-      "content": {
-        "zh-CN": {
-          "heading": "几何图形演示人机概念错位",
-          "analysis": "左右两列用相交的矩形和三角形代表机器与人的概念，红框中并置紫色矩形和橙色三角形。向下的箭头展示双方引入对方词汇后，底部出现共同图形。",
-          "draw": "用两列半透明色块表现不同概念系统，中央红框放一对难以对应的形状和问号。沿左右下箭头各引入来自对方的形状，再用双向箭头连接更新后的组合。",
-          "revise": "将两列词汇旁的小图标与文字垂直居中，保证橙色三角形和紫色矩形在上下两排方向一致。给底部双向箭头留出净空，保留叠色形成的交集。"
-        }
-      }
-    },
     {
       "id": "954b07b4bef7",
       "title": "Understanding Catastrophic Forgetting in Language Models via Implicit Inference",
@@ -257,6 +226,37 @@
           "analysis": "双层虚框界定机制及其外层角色，青绿色突出特定时刻和条件分支。各步输出向下汇入同一观察条，最右端并列列出样本是否出现的两种假设。",
           "draw": "将时序隐私评估画成抽象示意图，上排按时间排列机制方框，仅高亮指定时刻。用竖线把各步可见输出引至下方观察栏，再连到并列的双假设说明框。",
           "revise": "拉开嵌套虚框下沿与观察栏之间的距离，让输出下标完整显露。将青色条件标记对准相应时刻的输入边，检查两个假设标签和时间符号对应原图。"
+        }
+      }
+    },
+    {
+      "id": "dfaf9d7e3bc1",
+      "title": "Learning Structured Reasoning via Tractable Trajectory Control",
+      "authors": "Po-Nien Kung, Zhen Yang, Jeffrey Luo, Cheng-Fu Yang, Haikang Deng, Zi-Yi Dou, Yinfei Yang, Nanyun Peng, Zhe Gan, Kai-Wei Chang",
+      "rank": "Spotlight",
+      "sha256": "51938acc1e04c31b159aa73a57eb8034fa563d5d468066482f1ac57a11146ae1",
+      "sourcePdfSha256": "78be43acaffe662d4b3ea3202dd3f754be1d5582d9d5524b3589bd136855e561",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/dfaf9d7e3bc1.png",
+      "paper": "https://proceedings.mlr.press/v306/kung26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/60733",
+      "pdf": "",
+      "pdfPage": 1,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "task",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "Pattern Induction Counterfactual",
+      "content": {
+        "zh-CN": {
+          "heading": "五种推理行为的路径对照",
+          "analysis": "上四格用回折、逆序、归纳括号和结果分叉表现不同推理行为，底部通栏将重复步骤引向目标。蓝色斜体短语贴近转折点，帮助将语言线索与步骤变化对应。",
+          "draw": "上方按两行两列画回溯、逆向推理、归纳和反事实，每格给出简短节点序列与一句蓝色语言线索。底部横跨两列展示重复步骤被觉察后转向目标的过程。",
+          "revise": "弱化灰色节点投影，加宽回溯图底部的折返空间，确保箭头从第三步回到第二步。反事实格保留原结果与替代结果间的虚线，底部提示短语两侧各留一段箭距。"
         }
       }
     }

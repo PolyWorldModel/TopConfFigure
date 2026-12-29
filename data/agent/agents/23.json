@@ -1,0 +1,264 @@
+{
+  "purpose": "agents",
+  "page": 23,
+  "pages": 27,
+  "next": "data/agent/agents/24.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "0de7e69e9414",
+      "title": "Vision Wormhole: Latent-Space Communication in Heterogeneous Multi-Agent Systems",
+      "authors": "Xiaoze Liu, Ruowang Zhang, Weichen Yu, Siheng Xiong, Liu He, Feijie Wu, Hoin Jung, Matt Fredrikson, Xiaoqian Wang, Jing Gao",
+      "rank": "Paper",
+      "sha256": "d01e7ce7d5d34b0ada474726af66ecd42b083c5f3ffe7887c63b2939512955b8",
+      "sourcePdfSha256": "2be6453700011c66aff91b9ef36db855a06c486d1fd520344d9717312bcdd1b1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2602.15382v5",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/0de7e69e9414.png",
+      "paper": "https://arxiv.org/abs/2602.15382v5",
+      "conference": "https://openreview.net/forum?id=AGeAHsA41k",
+      "pdf": "https://arxiv.org/pdf/2602.15382v5#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 3",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 异构智能体通过参考空间传递消息",
+      "content": {
+        "zh-CN": {
+          "heading": "异构智能体通过参考空间传递消息",
+          "analysis": "标题横线把训练两栏和推理一栏分开。浅蓝回路限定编解码器的更新范围，两色机器人通过斜方框对齐到共享表示，最右缓冲区明确多方通信的中介。",
+          "draw": "给训练阶段留两栏，先画冻结主干、编解码器与蒸馏损失回路，再将两组仿射映射对称放置。推理栏以参考空间缓存为中心，左右排列发送和接收智能体。",
+          "revise": "拉开参考空间标记与细箭头的距离，给底部类别标签和图例补留白。保留双向映射、参数更新仅回到编解码器、固定图像缓存及最终文字输出的位置。"
+        }
+      }
+    },
+    {
+      "id": "0f10e8a47adb",
+      "title": "When Updating Stops Being Learning: Rethinking LLM Self-Evolution via learnable information gain",
+      "authors": "Chenxu Wang, Chaozhuo Li, Xinze Shi, Songyang Liu, Kyrie You Wu, Ziluowen Luo, Shun Zhang, Chenxi Li, Litian Zhang",
+      "rank": "Paper",
+      "sha256": "8278f06042cfa73ba5781ff42250bd7fe58067cb491997071f922a290dda7abd",
+      "sourcePdfSha256": "6ae4f3d2fbb1982983f841e94a594a60d93ae220444098eb3a287b476acca1a2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=evM0uA9W71",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/0f10e8a47adb.png",
+      "paper": "https://openreview.net/forum?id=evM0uA9W71",
+      "conference": "https://openreview.net/forum?id=evM0uA9W71",
+      "pdf": "https://openreview.net/pdf?id=evM0uA9W71#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 信息增益驱动的问答更新与停止判定",
+      "content": {
+        "zh-CN": {
+          "heading": "信息增益驱动的问答更新与停止判定",
+          "analysis": "上排蓝底展现提问、求解、筛选和回传闭环，下方灰区比较相邻轮次，绿区用粗细不同的箭头表示样本权重，末端菱形把停止条件单独列出。",
+          "draw": "先用横排角色与数据桶建立训练回路，再从数据桶下接两轮数据和同一个参考模型。左下展示增益曲线，右下分成逐样本加权和整体均值监测两层。",
+          "revise": "放大曲线与阈值线相交处的标注，把右下两条判定分支从虚线边框内缩。保留各处原始不等号、三档权重和损失分别回到筛选及更新模块的方向。"
+        }
+      }
+    },
+    {
+      "id": "9322f3c25d9b",
+      "title": "CausGround: Causal Interaction Grounding for Adaptive Embodied Planning",
+      "authors": "Yijun Shen, Diqi He, Jinbang Guo, Wanyue Zhang, Jiaming Mi, Huan Yang, Zhongyuan Wang, Zhiwei Yu, Kai Zhang",
+      "rank": "Paper",
+      "sha256": "f0b477b0594b6ce4832a937f9b7408232f12557db8ac2b74f56d8c8b6d349500",
+      "sourcePdfSha256": "d3e3abebde897308f5aa6805c5b06a2591b737c84818bdf128c6cb7ca53006a3",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=EZIiWzX6tO",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/9322f3c25d9b.png",
+      "paper": "https://openreview.net/forum?id=EZIiWzX6tO",
+      "conference": "https://openreview.net/forum?id=EZIiWzX6tO",
+      "pdf": "https://openreview.net/pdf?id=EZIiWzX6tO#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 杯子入冰箱任务的因果规划三联图",
+      "content": {
+        "zh-CN": {
+          "heading": "杯子入冰箱任务的因果规划三联图",
+          "analysis": "粉色左栏连续画出机器人执行中的困惑，蓝色中栏以抓杯为中心用深蓝和灰色分开相关与无关属性。紫色右栏从当前观察追溯所需条件，再顺序列出可执行动作。",
+          "draw": "固定同一机器人、杯子和冰箱贯穿三栏。左边用场景小图给出普通规划过程，中间从多场景经验向下连接动作前提、结果及知识库，右边把任务和观察并排置顶，依次画条件关系、规划器及动作序列。",
+          "revise": "降低顶端经验缩略图的旋转幅度，给中央抓取动作四周的属性连线增留空间。保留相关与无关条件的两色图例、抓取前后手部状态及右侧先后执行的动作顺序。"
+        }
+      }
+    },
+    {
+      "id": "2672b89e6c85",
+      "title": "HyperLogic: A Hard, Forward-Authored Chinese Logical Reasoning Benchmark with Execution-Derived Answers",
+      "authors": "Ming Zhang, Qiyuan Peng, Yinxi Wei, Yujiong Shen, Kexin Tan, Yuhui Wang, Zhenghao Xiang, Junjie Ye, Zhangyue Yin, Zhiheng Xi, Shihan Dou, Weikang Wang, Yuhao Zhang, Tao Gui, Ruizhi Yang, Qi Zhang, Xuanjing Huang, Alex Chen, Maxm Pan",
+      "rank": "Paper",
+      "sha256": "5ddd147e81a4d4a7c597e0a3d5a7ab435a5a863bc12646bb1a3e35427a8032c5",
+      "sourcePdfSha256": "ee72ebae4225458ddb1fca481963ba0c11bfe92207688c0b9bd431d751fe0906",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2605.19597v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/2672b89e6c85.png",
+      "paper": "https://arxiv.org/abs/2605.19597v2",
+      "conference": "https://openreview.net/forum?id=OuFCDydWCF",
+      "pdf": "https://arxiv.org/pdf/2605.19597v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 逻辑题构建、求解与三路评测",
+      "content": {
+        "zh-CN": {
+          "heading": "逻辑题构建、求解与三路评测",
+          "analysis": "蓝绿金三栏依次展开出题、生成答案与评测，左侧四角色回路和中间双代理并列形成对照，右边三行共用题目和评分图标，方便定位工具条件的变化。",
+          "draw": "用三栏串起题库建设、答案审定和评测。首栏将种子、角色迭代、分级策略库自上而下连接，第二栏将两路形式化接到求解器和人工审核，末栏并列三种答题环境。",
+          "revise": "为左栏四角色的回转箭头留出独立横带，增加中栏向下箭头和标题的间距。保留基础与高难两级题数、两名代理及评测中的直接作答和两种沙箱条件。"
+        }
+      }
+    },
+    {
+      "id": "5d4609b63412",
+      "title": "EnvLunch: The Environment as a Free Lunch for Learning to Interact",
+      "authors": "Wei Liu, Min Gao, Yali Du, Yulan He",
+      "rank": "Paper",
+      "sha256": "0df4bed18848bf0d457d3b7342f77c8385605d0fda3c34885ffe0301093dc293",
+      "sourcePdfSha256": "f8815a906b1212db5f731db69f20c667a195d3ca0bf958c3c5a10a62b39e62e9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.33817v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/5d4609b63412.png",
+      "paper": "https://arxiv.org/abs/2610.33817v2",
+      "conference": "https://openreview.net/forum?id=sAmBz5FzWu",
+      "pdf": "https://arxiv.org/pdf/2610.33817v2#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 反事实环境中的轨迹恢复与验证",
+      "content": {
+        "zh-CN": {
+          "heading": "反事实环境中的轨迹恢复与验证",
+          "analysis": "上排绿蓝橙三框从采样过渡到恢复与验证，三个环境的圆柱色序重复出现，便于比较两条轨迹。下方紫框接续下游训练，粉框以两条曲线示意标签效率。",
+          "draw": "将随机轨迹和末次观测置于起始框，旁列智能体恢复过程。验证框上下对齐恢复轨迹与随机轨迹在相同扰动环境中的结果，再在下方连接有标注训练和效率示意曲线。",
+          "revise": "加宽验证框末端的奖励区域，保证三个环境及勾叉逐列对齐。保持原有匹配结果、预热初始化关系和曲线图例，不为定性趋势补造数值刻度。"
+        }
+      }
+    },
+    {
+      "id": "8f374a756969",
+      "title": "EvoRubric: Self-Evolving Rubric-Driven RL for Open-Ended Generation",
+      "authors": "Xin Guan, Xiaomeng Hu, Shen Huang, Zhenyi Wang, Bo Zhang, Zijian Li, Pengjun Xie, Bo Liu, Jiuxin Cao",
+      "rank": "Paper",
+      "sha256": "c24958f14d29aff4e62ade10906b4c7ac05ac6aa33afc7806f37135038a0b8e9",
+      "sourcePdfSha256": "9c038091bc29a9a1c3db58220ac4944442a69a408d7f2c41683916d5c0b3fb95",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=JfJZDKKw1o",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/8f374a756969.png",
+      "paper": "https://openreview.net/forum?id=JfJZDKKw1o",
+      "conference": "https://openreview.net/forum?id=JfJZDKKw1o",
+      "pdf": "https://openreview.net/pdf?id=JfJZDKKw1o#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "智能体交互 评分准则与回答生成的双回路更新",
+      "content": {
+        "zh-CN": {
+          "heading": "评分准则与回答生成的双回路更新",
+          "analysis": "上排暖色候选准则逐条经过验证，下排蓝色回答汇入紫色评分矩阵。最右两个奖励框分别沿图顶和图底回接生成器与推理器，体现同一策略下不同角色的反馈路径。",
+          "draw": "从查询处分出准则生成和回答采样两路，给前者画逐条筛选标记，把筛后集合与回答接入分层评分矩阵。并排放置一致性曲线和无区分度列示例，底部接记忆池，外侧画回到各自角色的奖励线。",
+          "revise": "把上方更新线与验证区标题拉开，给评分矩阵右侧两幅共识曲线留足横轴空间。保持矩阵三个维度、零方差剔除标记、两组相关系数及两条奖励回路的不同终点。"
+        }
+      }
+    },
+    {
+      "id": "b3f7473493b3",
+      "title": "Tempo-Zero: Recursive Self-Play in Executable Worlds for Video Reasoning",
+      "authors": "Jingmin Zhu, Yanyan Zou, Xiuyu Li, James Bailey, Dinh Phung, Tao Yu, Yunyun Hou, Jun Liu, Jun Zhou, Sirui Wang, Nan Duan, Jiachen Liu, Qiuhong Ke",
+      "rank": "Paper",
+      "sha256": "60477d19e094458dc88f94877b7d19bdf1d208d5ac83420baf9ca389dbce234f",
+      "sourcePdfSha256": "8176a35728ffb9de59f2577e23863c51ca23406d42bfdbaa96692728cefc0b16",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2610.32433v2",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/b3f7473493b3.png",
+      "paper": "https://arxiv.org/abs/2610.32433v2",
+      "conference": "https://openreview.net/forum?id=cizDyhcm7v",
+      "pdf": "https://arxiv.org/pdf/2610.32433v2#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 可执行环境中的出题与解题自博弈",
+      "content": {
+        "zh-CN": {
+          "heading": "可执行环境中的出题与解题自博弈",
+          "analysis": "左侧蓝底展示程序库与编译产物，右侧薄荷绿底用粉绿人像区分共享策略的两种角色。下方浅黄带承接课程和规则选择，虚线回指环境，区分任务演化与奖励更新。",
+          "draw": "从可执行程序缩略图开始，将视频、判定标准与规范问题按不同出口送出。让提问者和求解者并列共享策略，下方安排题库与双奖励框，并预留贯穿底边的环境反馈通道。",
+          "revise": "提高题库说明与下方黄色虚线的对比度，避免环境更新路径贴近规范问题框。保留两个角色的共享策略、题库回放关系、两项执行验证奖励及联合更新回路。"
+        }
+      }
+    },
+    {
+      "id": "96e7846d5c15",
+      "title": "Self-Evolving Multi-Agent Systems via Decentralized Memory",
+      "authors": "Guangya Hao, Yunbo Long, Zhuokai Zhao",
+      "rank": "Paper",
+      "sha256": "1145f94b0b00ab170033a17ef5e89d6a171baf77189d822b85aa5202b4fcaed6",
+      "sourcePdfSha256": "57a535d87b5c2f9292852fa7ab0b42f41904870585c1fbe344c716f5a80bb630",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Pkco2UrMsu",
+      "venue": "ICLR",
+      "year": 2027,
+      "image": "gallery/2027/ICLR/96e7846d5c15.png",
+      "paper": "https://openreview.net/forum?id=Pkco2UrMsu",
+      "conference": "https://openreview.net/forum?id=Pkco2UrMsu",
+      "pdf": "https://openreview.net/pdf?id=Pkco2UrMsu#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "OpenReview Submission",
+      "category": "agents",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "智能体交互 分散式双记忆池与阶段评估",
+      "content": {
+        "zh-CN": {
+          "heading": "分散式双记忆池与阶段评估",
+          "analysis": "左侧大虚线框展开单个智能体的蓝色探索池与黄绿色利用池，中央放大一条协作记忆。右侧浅蓝框中每个角色都有同样的双图标，说明记忆归属。",
+          "draw": "用一对分叉箭头从在线路由器引向生成与检索，分别标出权重。将利用池内的任务、行动和历史协作记录局部放大，右侧布置四个带私有记忆的智能体，并从上方引回评估反馈。",
+          "revise": "放大中间记忆样本里的字段名和协作箭头，给右侧问号与交叉线留出间距。保留两个池的权重对应关系、智能体间的实虚连线以及分阶段更新方向。"
+        }
+      }
+    }
+  ]
+}

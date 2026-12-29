@@ -12,7 +12,7 @@
 
 <table><tr><td width="61%" align="center"><a href="../../docs/exploration.svg"><img width="100%" src="../../docs/exploration.svg" alt="複数ロボットによる協調探索"></a><br><strong>複数ロボットによる協調探索</strong> · <a href="../../docs/exploration.svg">SVG</a> · <a href="https://arxiv.org/abs/2407.14931">構図の参考</a></td><td width="39%" align="center"><a href="../../docs/accuracy.svg"><img width="100%" src="../../docs/accuracy.svg" alt="計算量と正解率 (サンプルデータ)"></a><br><strong>計算量と正解率 (サンプルデータ)</strong> · <a href="../../docs/accuracy.svg">SVG</a> · <a href="https://arxiv.org/abs/2502.20087">構図の参考</a></td></tr></table>
 
-<p align="center"><strong>図表 1,851 点 · 専用プロンプト 3,702 件 · 国際会議 6 件 · 2024–2026</strong></p>
+<p align="center"><strong>図表 3,267 点 · 専用プロンプト 6,534 件 · 国際会議 7 件 · 2023–2027</strong></p>
 
 各図の構図、配色、視覚的な階層、伝え方を解説。AI アシスタントがその工夫を応用して、論文図を作成・改善します。
 
@@ -50,17 +50,18 @@ Jialin Wu, Xia Hu, Yaqing Wang, Bo Pang, Radu Soricut · [Omni-SMoLA: Boosting G
 
 ## 会議別の収録数
 
-| 会議 | 2024 | 2025 | 2026 | 合計 |
-| --- | ---: | ---: | ---: | ---: |
-| ICLR | [145](../../browse/ICLR-2024/01.md) | [219](../../browse/ICLR-2025/01.md) | [156](../../browse/ICLR-2026/01.md) | 520 |
-| ICML | [157](../../browse/ICML-2024/01.md) | [169](../../browse/ICML-2025/01.md) | [281](../../browse/ICML-2026/01.md) | 607 |
-| NeurIPS | [145](../../browse/NeurIPS-2024/01.md) | [218](../../browse/NeurIPS-2025/01.md) | [172](../../browse/NeurIPS-2026/01.md) | 535 |
-| CVPR | [51](../../browse/CVPR-2024/01.md) | [60](../../browse/CVPR-2025/01.md) | [66](../../browse/CVPR-2026/01.md) | 177 |
-| ACL | [7](../../gallery/layers.md) | — | — | 7 |
-| EMNLP | [5](../../gallery/pruning.md) | — | — | 5 |
-| 合計 | 510 | 666 | 675 | **1851** |
+| 会議 | 2023 | 2024 | 2025 | 2026 | 2027 | 合計 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| ICLR | [15](../../browse/ICLR-2023/01.md) | [151](../../browse/ICLR-2024/01.md) | [334](../../browse/ICLR-2025/01.md) | [211](../../browse/ICLR-2026/01.md) | [406](../../browse/ICLR-2027/01.md) | 1117 |
+| ICML | [35](../../browse/ICML-2023/01.md) | [207](../../browse/ICML-2024/01.md) | [267](../../browse/ICML-2025/01.md) | [353](../../browse/ICML-2026/01.md) | — | 862 |
+| NeurIPS | [36](../../browse/NeurIPS-2023/01.md) | [186](../../browse/NeurIPS-2024/01.md) | [259](../../browse/NeurIPS-2025/01.md) | [373](../../browse/NeurIPS-2026/01.md) | — | 854 |
+| CVPR | [6](../../browse/CVPR-2023/01.md) | [56](../../browse/CVPR-2024/01.md) | [64](../../browse/CVPR-2025/01.md) | [68](../../browse/CVPR-2026/01.md) | — | 194 |
+| ACL | [61](../../browse/ACL-2023/01.md) | [50](../../browse/ACL-2024/01.md) | [81](../../browse/ACL-2025/01.md) | [15](../../browse/ACL-2026/01.md) | — | 207 |
+| EMNLP | — | [5](../../gallery/pruning.md) | — | — | — | 5 |
+| AAAI | [5](../../browse/AAAI-2023/01.md) | [7](../../browse/AAAI-2024/01.md) | [15](../../browse/AAAI-2025/01.md) | [1](../../browse/AAAI-2026/01.md) | — | 28 |
+| 合計 | 158 | 662 | 1020 | 1021 | 406 | **3267** |
 
-集計単位は論文ではなく図表です。主要4会議は Figure 1、ACL と EMNLP は特集の図表です。数字から該当の分冊を開けます。発表区分は受賞を意味しません。
+図表の点数を集計しています。数字から該当の分冊を開けます。発表区分は受賞を意味しません。 年は会議の開催年です。採択論文の投稿版やプレプリントを使った場合、図番号とページは記載の版に対応します。 ACL の合計には、本会議と区別して Findings と明記した図表が 94 点含まれます。
 
 ## 読者の疑問から設計を選ぶ
 
@@ -80,7 +81,7 @@ Jialin Wu, Xia Hu, Yaqing Wang, Bo Pang, Radu Soricut · [Omni-SMoLA: Boosting G
 
 新規作図には手法とデータを、修正には編集可能な元ファイル、図注、本文の該当箇所を添えます。変更しないラベル、数値、関係を指定し、利用する作図ツールで実行した後、掲載時の大きさで確認してください。ギャラリー内で画像生成は行いません。
 
-README、操作画面、厳選した 12 例は英・中・日・韓の4言語に対応しています。残りの 1839 例の解説とプロンプト、Markdown 分冊は中国語です。
+README、操作画面、厳選した 12 例は英・中・日・韓の4言語に対応しています。残りの 3255 例の解説とプロンプト、Markdown 分冊は中国語です。
 
 <details><summary>エージェントの設定とコマンド</summary>
 
@@ -94,7 +95,7 @@ README、操作画面、厳選した 12 例は英・中・日・韓の4言語に
 
 ```sh
 python -B scripts/agent.py describe
-python -B scripts/agent.py search "shared scale heatmap" --lang ja
+python -B scripts/agent.py search "one scale for four heatmaps" --lang ja
 python -B scripts/agent.py get cf78bce36ddf --mode draw --lang ja
 ```
 

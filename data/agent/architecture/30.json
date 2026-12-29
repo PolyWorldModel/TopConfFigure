@@ -1,0 +1,264 @@
+{
+  "purpose": "architecture",
+  "page": 30,
+  "pages": 66,
+  "next": "data/agent/architecture/31.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "936ec6e8a82f",
+      "title": "Layer Swapping for Zero-Shot Cross-Lingual Transfer in Large Language Models",
+      "authors": "Lucas Bandarkar, Benjamin Muller, Pritish Yuvraj, Rui Hou, Nayan Singhal, Hongjiang Lv, Bing Liu",
+      "rank": "Paper",
+      "sha256": "0ac16e9ebceebdd14321146cc26c8dc493f612f2e4e90054890918ef1a681e55",
+      "sourcePdfSha256": "cd18c4489de2c79634c78db03b67f03bac565226bd2c57bd50d4bfcf3fb0f6b7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=vQhn4wrQ6j",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/936ec6e8a82f.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7f9a44cb707ede42a659ad85d940dd55-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/27913",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/7f9a44cb707ede42a659ad85d940dd55-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 语言与数学专家的分层拼接",
+      "content": {
+        "zh-CN": {
+          "heading": "语言与数学专家的分层拼接",
+          "analysis": "左侧灰色基座向黄色语言专家和蓝色数学专家分叉，右侧用同色横条标记层的来源。浅绿过渡层紧贴蓝色主体的上下两端，使读者能沿输入到输出的方向辨认每处切换。",
+          "draw": "将基础模型画成左侧圆形节点，分两束箭头指向上下两组专家，并在箭旁分别注明训练数据。右栏自底向上堆叠黄色、浅绿、蓝色、浅绿、黄色层组，按组加括号和来源说明，底边与顶边画出输入输出箭头。",
+          "revise": "拉开左下专家圆的重叠范围，给两段过渡区的括号标签留出更宽的间隔。保留上下黄色层的不同数量、蓝色中段的省略标记、两组微调数据的对应关系以及自下而上的计算方向。"
+        }
+      }
+    },
+    {
+      "id": "730309990c4a",
+      "title": "LoLCATs: On Low-Rank Linearizing of Large Language Models",
+      "authors": "Michael Zhang, Simran Arora, Rahul Chalamala, Benjamin Spector, Alan Wu, Krithik Ramesh, Aaryan Singhal, Christopher Re",
+      "rank": "Paper",
+      "sha256": "885dd62dc98987f97563acc96666279e0b16443addf9ae8a16121be68e9f3d7d",
+      "sourcePdfSha256": "e9ab84fa4ecf69237ce1293a7ac7561d4944a0dcbcf806237d66cea9c7b7d111",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=8VtGeyJyx9",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/730309990c4a.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/72163d1c3c1726f1c29157d06e9e93c1-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30763",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/72163d1c3c1726f1c29157d06e9e93c1-Paper-Conference.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 注意力迁移与低秩线性化三联图",
+      "content": {
+        "zh-CN": {
+          "heading": "注意力迁移与低秩线性化三联图",
+          "analysis": "三个黑边面板从模型替换位置过渡到逐层匹配与端到端更新，蓝色投影模块旁的雪花对照右栏虚框，使参数状态在重复结构中容易辨认。",
+          "draw": "横排模型设置、注意力迁移、低秩更新三栏，用折线从模型块引出局部放大图，中栏并排两个注意力分支并接到误差框，末栏标出可更新部分。",
+          "revise": "提高中栏浅灰模块的边界对比度，给雪花和虚框留出空隙，维持各投影矩阵的冻结标记、损失输入方向和右侧低秩更新范围。"
+        }
+      }
+    },
+    {
+      "id": "40d264033c67",
+      "title": "pMoE: Prompting Diverse Experts Together Wins More in Visual Adaptation",
+      "authors": "Shentong Mo, Xufang Luo, Dongsheng Li",
+      "rank": "Paper",
+      "sha256": "63d36867e2a3bff76a53cf4db961f6f54567b41ec5f7920e4925c4447f1251f4",
+      "sourcePdfSha256": "6a15c603384159ce5336137d08ae3d0f32034034e692d697df19aaa35daf2574",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=scozdyKzET",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/40d264033c67.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/c54a5c64fd929d05547dba74db0e7e8c-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/28112",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/c54a5c64fd929d05547dba74db0e7e8c-Paper-Conference.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 跨专家提示词的动态分派",
+      "content": {
+        "zh-CN": {
+          "heading": "跨专家提示词的动态分派",
+          "analysis": "三座竖向虚线框代表不同专家，横跨中段的粉色区域把分派过程集中到一起。橙色提示方块沿红蓝线汇入中央专家，与青色图像块形成清晰区别。",
+          "draw": "选取首个、中间和末个专家作为代表，每列上下分别画相邻两层。中间铺设横向分派带，从各列提取提示块，在两组乘法和求和符号处合流，将带双色描边的结果送入中央上层。",
+          "revise": "拉开分派带底部交叉的红蓝曲线，并为右侧权重矩阵留出更宽的注释区。保留每个提示块的来源、乘后相加的次序、中央专家接收位置及各层下标。"
+        }
+      }
+    },
+    {
+      "id": "9a5b7694f249",
+      "title": "Rethinking Neural Multi-Objective Combinatorial Optimization via Neat Weight Embedding",
+      "authors": "Jinbiao Chen, Zhiguang Cao, Jiahai Wang, Yaoxin Wu, Hanzhang Qin, Zizhen Zhang, Yue-Jiao Gong",
+      "rank": "Paper",
+      "sha256": "a5067eba420ed510047923cd67b23bd822bd50511757cc22881d72a3157a79e6",
+      "sourcePdfSha256": "803a28871a090a4bc4e7ada37755e2da6f29edf8eb55fb00b5072256dc66c8c9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=GM7cmQfk2F",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/9a5b7694f249.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/78efbc5386c5a7c241e7fcc482d3c3dc-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30285",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/78efbc5386c5a7c241e7fcc482d3c3dc-Paper-Conference.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 权重加入位置的三联编码器对照",
+      "content": {
+        "zh-CN": {
+          "heading": "权重加入位置的三联编码器对照",
+          "analysis": "三组架构均以淡黄操作块、淡蓝状态格及虚框区分层次，解码器排列一致，亮黄色只强调加法和条件注意力，读者能沿相同层位寻找差异。",
+          "draw": "从左到右并排画基准、权重相加和条件注意力三组编解码器。统一节点特征入口与解码端的高度，以突出色绘制两种权重接入点，并在虚框外标注重复次数。",
+          "revise": "增加第三组权重旁路与编码器虚框之间的空隙，放大蓝色状态格的上下标。维持三组的层数与步数符号、各条残差连线以及条件注意力的额外权重输入。"
+        }
+      }
+    },
+    {
+      "id": "d5af5843897b",
+      "title": "Toward Efficient Multi-Agent Exploration With Trajectory Entropy Maximization",
+      "authors": "Tianxu Li, Kun Zhu",
+      "rank": "Paper",
+      "sha256": "181829da6c9ab5c1276932273913626d792bc652f1c0cc864d7c1b3a713b9b02",
+      "sourcePdfSha256": "55e3ae09c295f1584d20896980b7b04ccfd190383f391283a150b8f2b436317f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=YvKJGYL4j7",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/d5af5843897b.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/377ca194437916417e3dbe0dc67254f1-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29242",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/377ca194437916417e3dbe0dc67254f1-Paper-Conference.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "网络结构 多智能体轨迹表征与粒子熵估计",
+      "content": {
+        "zh-CN": {
+          "heading": "多智能体轨迹表征与粒子熵估计",
+          "analysis": "橙色虚框独立出智能体和混合网络，蓝色虚框包住轨迹表征学习，中央深蓝块以散点邻域解释熵估计。两侧经上方符号和折线相接，方便追踪内在奖励的来源。",
+          "draw": "把智能体价值计算竖排在左侧，在右侧让编码后的自回归分支和身份表征共同指向对比损失。中间预留轨迹向量一行，向下接近邻粒子示意，向上标回熵奖励。",
+          "revise": "将上沿密集的轨迹上标与价值函数留出间隔，加深深蓝块内的近邻指示线。原样保留身份分支、各智能体索引、局部价值通向混合网络及熵相关分支的不同去向。"
+        }
+      }
+    },
+    {
+      "id": "cbcf89db7628",
+      "title": "Words in Motion: Extracting Interpretable Control Vectors for Motion Transformers",
+      "authors": "Omer Sahin Tas, Royden Wagner",
+      "rank": "Paper",
+      "sha256": "0049797c77aa85bf90a24c0f89eaeb959d99ef4e77c2af96fa04b369f8f88a8b",
+      "sourcePdfSha256": "049061f0e3b6b0fa3265c7296dd3460da3a0128237a8f41c2c186bbf1c500575",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=J9eKm7j6KD",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/cbcf89db7628.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/d8f1702373bc5f9a085b9f8226c589b2-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30124",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/d8f1702373bc5f9a085b9f8226c589b2-Paper-Conference.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 运动特征探针与控制向量回注",
+      "content": {
+        "zh-CN": {
+          "heading": "运动特征探针与控制向量回注",
+          "analysis": "左侧蓝色轨迹图与句中蓝字对应，右侧黑线表示运动编码主路。紫色探针和编解码器从隐藏态下接，绿色控制向量经缩放再回到主路，便于追踪干预位置。",
+          "draw": "在左端配对简化轨迹和突出运动词的描述框，中部纵排运动词元与隐藏状态。向下接探针及稀疏编码分支，经主成分分析和解码得到控制向量，再从右向左回接加号。",
+          "revise": "把底部浅红支线和蓝色主成分分析箭头加深，并让两条进入解码器的红线错开。保留探针取样位置、模块重复标记、向量下标及先缩放后相加的顺序。"
+        }
+      }
+    },
+    {
+      "id": "2b131447ace3",
+      "title": "Deep Learning Alternatives Of The Kolmogorov Superposition Theorem",
+      "authors": "Leonardo Ferreira Guilhoto, Paris Perdikaris",
+      "rank": "Paper",
+      "sha256": "1817fd71e3962bec29d3fbd5aeb7118f9441b189d7e74d58ee2ce5c08a385b04",
+      "sourcePdfSha256": "a505338ead63988ce2ae7eea82ac5df96c4a5d21809f82bf558f1bf254ceec85",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=SyVPiehSbg",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/2b131447ace3.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/c2469e35d469e3c0eca09dbe484eb474-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/29570",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/c2469e35d469e3c0eca09dbe484eb474-Paper-Conference.pdf#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 从可调激活分支到整网堆叠",
+      "content": {
+        "zh-CN": {
+          "heading": "从可调激活分支到整网堆叠",
+          "analysis": "竖线隔开单层细节与网络总览，左图深蓝向量扇出到多个激活分支并产生橙色标量，右图绿色层夹在蓝色输入和紫色输出之间，局部与整体清楚分级。",
+          "draw": "一侧把共享输入分送到纵向排列的激活函数，再横接各自的稠密映射和标量输出。另一侧用两端投影夹住重复层，在中间模块上方用括号标明重复次数。",
+          "revise": "将灰色稠密层上方的双行标题移出箭头密集区域，统一左右图例色块高度。保留各激活函数与权重的下标配对、向量维度以及仅对中间层生效的重复标记。"
+        }
+      }
+    },
+    {
+      "id": "3b155096796b",
+      "title": "GridMix: Exploring Spatial Modulation for Neural Fields in PDE Modeling",
+      "authors": "Honghui Wang, Shiji Song, Gao Huang",
+      "rank": "Paper",
+      "sha256": "8dd986c73c20069cd7f1fde86d27fcf43a5c03fc17eabf48a477c60aff091a18",
+      "sourcePdfSha256": "6df06620eaf40e42d619b12efc6e7e693c94bcb9a6c2fd9268f274348a7b0aa1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://openreview.net/forum?id=Fur0DtynPX",
+      "venue": "ICLR",
+      "year": 2025,
+      "image": "gallery/2025/ICLR/3b155096796b.png",
+      "paper": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/e7938ede51225b490bb69f7b361a9259-Abstract-Conference.html",
+      "conference": "https://iclr.cc/virtual/2025/poster/30317",
+      "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/e7938ede51225b490bb69f7b361a9259-Paper-Conference.pdf#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "ICLR Proceedings",
+      "category": "architecture",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "网络结构 神经场编码与解码的双向路径",
+      "content": {
+        "zh-CN": {
+          "heading": "神经场编码与解码的双向路径",
+          "analysis": "左半由两组场图和绿黄球面概括输入输出之间的变换，右侧上下复用蓝色网络和绿色调制块。黑红箭头区分前向与反向，直观突出编码阶段的更新。",
+          "draw": "以竖虚线隔开整体框架与细节，左边在两张潜空间示意之间画处理箭头。右边把编码放在解码上方，对齐采样网格、网络、调制与潜码，仅在编码图标注反向更新。",
+          "revise": "移开上图红色更新说明，使其与潜码方块保持留白，统一两排采样网格的斜纹粗细。保留训练和测试坐标下标、前反向箭头及两种潜码的颜色区别。"
+        }
+      }
+    }
+  ]
+}

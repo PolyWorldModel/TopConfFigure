@@ -1,7 +1,7 @@
 {
   "purpose": "pipeline",
   "page": 8,
-  "pages": 26,
+  "pages": 56,
   "next": "data/agent/pipeline/09.json",
   "paper_defaults": {
     "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",

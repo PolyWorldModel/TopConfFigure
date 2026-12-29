@@ -1,0 +1,264 @@
+{
+  "purpose": "comparison",
+  "page": 37,
+  "pages": 57,
+  "next": "data/agent/comparison/38.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "d1464801ec73",
+      "title": "LongCite: Enabling LLMs to Generate Fine-grained Citations in Long-Context QA",
+      "authors": "Jiajie Zhang, Yushi Bai, Xin Lv, Wanjun Gu, Danqing Liu, Minhao Zou, Shulin Cao, Lei Hou, Yuxiao Dong, Ling Feng, Juanzi Li",
+      "rank": "Findings",
+      "sha256": "8a7accec23f4fcfb778be8adaa05d50f2fe37f3b051d6cab4cf2bac01a013270",
+      "sourcePdfSha256": "fa1cb09d03dcb90ee6f847c83516a737485e3d0db1f70b8829349430372175db",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/d1464801ec73.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.264/",
+      "conference": "https://aclanthology.org/2025.findings-acl.264/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.264.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 三行对照引文生成时机与粒度",
+      "content": {
+        "zh-CN": {
+          "heading": "三行对照引文生成时机与粒度",
+          "analysis": "横向虚线隔开三条生成流程，浅绿问题和浅黄上下文形成共同起点。橙色输出框中的蓝色编号让读者可以顺着同一行核对引文对应的是文本块还是句子。",
+          "draw": "将待比较的三条流程按行排列，统一输入卡片配色。让检索与生成箭头按实际执行顺序换位，第三行在模型前标出句子索引，右侧用相同底色承载带编号的答复。",
+          "revise": "扩大橙框内引文编号与正文之间的间距，适当缩小右侧表情图标以留出文字空间。保留先检索和后检索的次序差异、句子索引范围与各行评价。"
+        }
+      }
+    },
+    {
+      "id": "293ab7090c6a",
+      "title": "Beyond Words: Integrating Theory of Mind into Conversational Agents for Human-Like Belief, Desire, and Intention Alignment",
+      "authors": "Mehdi Jafari, Yuncheng Hua, Hao Xue, Flora D. Salim",
+      "rank": "Findings",
+      "sha256": "6e34c0c44563e8b1350d235c10d0ffcbe2539aaa69ccaa47c5db744e9a3bf88e",
+      "sourcePdfSha256": "b1dbe53c5e63e528fb476fc82243bdeb5997f821f768fee26907cee184ff7b9d",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/293ab7090c6a.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.287/",
+      "conference": "https://aclanthology.org/2025.findings-acl.287/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.287.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 以用户为中轴的四轮对话对照",
+      "content": {
+        "zh-CN": {
+          "heading": "以用户为中轴的四轮对话对照",
+          "analysis": "中央橙色气泡用黄色标出用户线索，两侧紫色与青色对话按相同轮次向下推进。右侧在回复前插入灰色推断框，读者可逐轮核对线索如何影响回答。",
+          "draw": "将用户列置于中间，左右安排两种助手，在两侧外缘画向下的时间箭头。按轮次错开提问和回复的高度，用窄灰框在右列每次回答上方标明当轮推断。",
+          "revise": "压缩顶部头像占用的高度，给第四轮较长的取消会议消息多留一行，避免英文单词跨行拆断。维持四轮对应、黄底线索及右侧灰框先于回复的顺序。"
+        }
+      }
+    },
+    {
+      "id": "0119525a4c9a",
+      "title": "CRPO: Confidence-Reward Driven Preference Optimization for Machine Translation",
+      "authors": "Guofeng Cui, Pichao Wang, Yang Liu, Zemian Ke, Zhu Liu, Vimal Bhat",
+      "rank": "Findings",
+      "sha256": "f459eff72597312c1b98dd2e43879f5bb96534b5ae8fdaecad1f20959f1a8ab2",
+      "sourcePdfSha256": "3f51324c223f7a13ec80844d14dc6f25f140651f56e8d52c81d485b3d8e8438b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/0119525a4c9a.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.31/",
+      "conference": "https://aclanthology.org/2025.findings-acl.31/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.31.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 三种偏好样本筛选策略的分栏对照",
+      "content": {
+        "zh-CN": {
+          "heading": "三种偏好样本筛选策略的分栏对照",
+          "analysis": "上排两种方法并列，下排完整留给联合评分，淡彩网络和黑色文档图标反复出现，使读者可以沿箭头对比采样、配对和打分次序。",
+          "draw": "用相同参考模型和候选文档开头，在上排分别画单项打分后拒绝采样与配对打分后阈值筛选，下排横向展开奖励和置信度的组合。",
+          "revise": "加深浅色模型图标，留出候选对上下标与括号的间距，原样保留两种组合运算符、阈值不等式、最大值选择及偏好数据集终点。"
+        }
+      }
+    },
+    {
+      "id": "3cb2e56e87d8",
+      "title": "The Devil Is in the Word Alignment Details: On Translation-Based Cross-Lingual Transfer for Token Classification Tasks",
+      "authors": "Benedikt Ebing, Goran Glavaš",
+      "rank": "Findings",
+      "sha256": "bc3f67538932e2f0b5c5900157dc7a06f44f819c0f48a261cf5b0461f8e1d1d2",
+      "sourcePdfSha256": "f6a6d162d748739f2d59acd34c38b1f1ab9af99d2ebe9686c4343bffd85808bf",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/3cb2e56e87d8.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.931/",
+      "conference": "https://aclanthology.org/2025.findings-acl.931/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.931.pdf#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 三行对照词对齐与标签投射",
+      "content": {
+        "zh-CN": {
+          "heading": "三行对照词对齐与标签投射",
+          "analysis": "四列由翻译排到跨度映射，横虚线区分训练中的两种结果，实线隔开测试情形。橙线显示词对齐，绿蓝端点把局部过滤判断与最终标签范围对应起来。",
+          "draw": "把处理步骤写成共用列头，让两条训练案例和一条测试案例占据三行。逐词对齐上下两排索引，以短线连接词对，在每个候选跨度旁标出筛选结果，最后呈现保留标签或舍弃符号。",
+          "revise": "拉开第二、三行右侧交叉对齐线和下标，给末列绿色与蓝色边界补充可区分的线型。严格保留翻译方向、各词编号、逐段勾叉及失败样本在训练和测试时的不同处理。"
+        }
+      }
+    },
+    {
+      "id": "d2ff97368bab",
+      "title": "Outlier-weighed Layerwise Sampling for LLM Fine-tuning",
+      "authors": "Pengxiang Li, Lu Yin, Xiaowei Gao, Shiwei Liu",
+      "rank": "Findings",
+      "sha256": "662ce251da04959bed3f8dd2ea732ed25ae9163535111fb87d6aeb7f02d80ede",
+      "sourcePdfSha256": "a536cf3a755795fb1029dffdf3e74f076138572f4801dea15af84918eb93d62b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2025,
+      "image": "gallery/2025/ACL/d2ff97368bab.png",
+      "paper": "https://aclanthology.org/2025.findings-acl.996/",
+      "conference": "https://aclanthology.org/2025.findings-acl.996/",
+      "pdf": "https://aclanthology.org/2025.findings-acl.996.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 三栏对照微调层与低秩梯度",
+      "content": {
+        "zh-CN": {
+          "heading": "三栏对照微调层与低秩梯度",
+          "analysis": "白底竖虚线隔开三套自下而上的计算图，橙色和蓝色分别标出激活与冻结的参数。右栏把采样概率写在各层旁，并将低秩梯度更新展开在侧边，便于逐层比较。",
+          "draw": "在三栏底部和顶部对齐黄色输入与输出条，左栏叠放全量更新的矩阵，中栏并排布置冻结矩阵与低秩分支并用加号汇合，右栏在抽样层旁标注概率并引出梯度更新细图。",
+          "revise": "加宽右栏的梯度更新小框，放大投影、优化和回投影标签，并将层名与概率分成两行对齐。保留各层原始采样数值、矩阵维度、中栏初始化公式及冻结颜色对应关系。"
+        }
+      }
+    },
+    {
+      "id": "94184c7b722e",
+      "title": "SAFO: Stable Adaptive Fairness Optimization for LLM-Based Social Survey Simulation",
+      "authors": "Chenxi Lin, Zhuoren Jiang, Kaisong Song, Yiquan Wu",
+      "rank": "Paper",
+      "sha256": "3f7c65f09781c2941acd8b572ebdcfc8cfb40bee21be8405dba8158de27a6b83",
+      "sourcePdfSha256": "2ddd39d4f7cb00abfee78f25717b5146338a9f94587dc2f5d4770dbb3db6f14f",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2026,
+      "image": "gallery/2026/ACL/94184c7b722e.png",
+      "paper": "https://aclanthology.org/2026.acl-long.1458/",
+      "conference": "https://aclanthology.org/2026.acl-long.1458/",
+      "pdf": "https://aclanthology.org/2026.acl-long.1458.pdf#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 年龄组差距与跨种子波动对照",
+      "content": {
+        "zh-CN": {
+          "heading": "年龄组差距与跨种子波动对照",
+          "analysis": "左上红绿路径对照两种调查模拟，左下三色柱展示年龄组差距。右侧两列用同尺度损失曲线和下方绿色波动图把平均走势与稳定性分开。",
+          "draw": "把调查样本放在左上角，分出两条建模与决策路径。在下方按年龄组并排画三种方法的柱，右边为两种训练方法分别绘制损失与跨种子波动，共用步数轴。",
+          "revise": "将贴近柱顶的差距定义移至图例下方独立一行，为红黑曲线增加线型区分。保留多数群体减少数群体的计算顺序、年龄占比、零值和各图步数范围。"
+        }
+      }
+    },
+    {
+      "id": "48e5bb0faadd",
+      "title": "LLaDA 1.5: Variance-Reduced Preference Optimization for Large Language Diffusion Models",
+      "authors": "Fengqi Zhu, Rongzhen Wang, Shen Nie, Xiaolu Zhang, Chunwei Wu, Jun Zhou, Yankai Lin, Ji-Rong Wen, Chongxuan Li",
+      "rank": "Paper",
+      "sha256": "e077231c059f12c98052592b40d13c917c162dfc7adf7456bd976696116317dd",
+      "sourcePdfSha256": "00bda30fce8b52ab6758b7573dbbdebaa6dc14c65e32fb5b899f7bda720485e8",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://aclanthology.org/faq/copyright/",
+      "venue": "ACL",
+      "year": 2026,
+      "image": "gallery/2026/ACL/48e5bb0faadd.png",
+      "paper": "https://aclanthology.org/2026.acl-long.524/",
+      "conference": "https://aclanthology.org/2026.acl-long.524/",
+      "pdf": "https://aclanthology.org/2026.acl-long.524.pdf#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 3",
+      "version": "ACL",
+      "category": "comparison",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "结构对照 偏好优化中的掩码采样分配",
+      "content": {
+        "zh-CN": {
+          "heading": "偏好优化中的掩码采样分配",
+          "analysis": "蓝绿小格区别两条序列，斜纹标出掩码。左侧分叉黑箭头与右侧逐次红箭头形成对照，顶部括号和共享标记交代策略与参考模型如何使用样本。",
+          "draw": "将样本输入和损失计算放在两端，中间以竖虚线隔开两种分配方案。左半按四个估计项纵排成对采样，右半合并共享项，用红箭头逐一对齐时间步与掩码序列。",
+          "revise": "为上方共享箭头和估计量下标增加间距，用一致线宽重画斜纹。逐格核对两类序列的掩码位置、时间步编号和各项共享关系，保留末端损失符号。"
+        }
+      }
+    },
+    {
+      "id": "22a5182972c4",
+      "title": "3D Video Object Detection with Learnable Object-Centric Global Optimization",
+      "authors": "Jiawei He, Yuntao Chen, Naiyan Wang, Zhaoxiang Zhang",
+      "rank": "Paper",
+      "sha256": "31c34ff229b44775a6e8b3b9362457608c8631db49b8bff7bb2846a0b9d38135",
+      "sourcePdfSha256": "584b944bea6a3837610ee5a264fed278594a909106531611066231670b5ef0d7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2303.15416v1",
+      "venue": "CVPR",
+      "year": 2023,
+      "image": "gallery/2023/CVPR/22a5182972c4.png",
+      "paper": "https://arxiv.org/abs/2303.15416v1",
+      "conference": "https://openaccess.thecvf.com/content/CVPR2023/html/He_3D_Video_Object_Detection_With_Learnable_Object-Centric_Global_Optimization_CVPR_2023_paper.html",
+      "pdf": "https://arxiv.org/pdf/2303.15416v1#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "comparison",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "结构对照 四路并排对照时序信息的接入点",
+      "content": {
+        "zh-CN": {
+          "heading": "四路并排对照时序信息的接入点",
+          "analysis": "绿色标出历史信息，蓝色矩形和圆形区分当前特征与对象。四组小图共用顶部图例，沿绿色输入往下看，就能比较时间信息在哪一步参与检测。",
+          "draw": "把逐目标跟踪、鸟瞰特征交叉注意力、代价体和对象级优化横向铺开。让历史输入从上方接入，用橙色与黄色分别标示不可学习、可学习的模块，右边竖排各对象输出。",
+          "revise": "加宽中间两组的黄色框以容纳术语，调整四组输出圆的上下间距。保留逐目标跟踪的虚线边界、各时间下标，以及末组检测器直通优化模块的下方支路。"
+        }
+      }
+    }
+  ]
+}

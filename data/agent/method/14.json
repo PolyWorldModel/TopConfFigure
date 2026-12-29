@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 14,
+  "pages": 29,
+  "next": "data/agent/method/15.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "05aaaf7e4de5",
+      "title": "Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers",
+      "authors": "Adam Karvonen, James Chua, Clément Dumas, Kit Fraser-Taliente, Subhash Kantamneni, Julian Minder, Euan Ong, Arnab Sen Sharma, Daniel Wen, Owain Evans, Samuel Marks",
+      "rank": "Paper",
+      "sha256": "113d7b35be5b9e4d34bf1187a2e4bb0629adc6d4255d53c8ad0bcb94e6fe0d4c",
+      "sourcePdfSha256": "e6dcdc5f6262e6fdd25261108148d83a10de9b86f4448e00b256ed2a5dab72b4",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/05aaaf7e4de5.png",
+      "paper": "https://proceedings.mlr.press/v306/karvonen26a.html",
+      "conference": "https://proceedings.mlr.press/v306/karvonen26a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 一次激活采集分支到两组问答",
+      "content": {
+        "zh-CN": {
+          "heading": "一次激活采集分支到两组问答",
+          "analysis": "左右两列用圈号区分采集与解释，蓝底标出原模型回复，黄色标出解释结果。红框和分叉虚线把同一采集位置对应到两次提问。",
+          "draw": "在左侧排一轮灰蓝问答并用细框圈出采集标记，右侧纵排两组灰黄问答，让一根红色虚线在栏间分叉，分别指向两组输入中的同一类占位符。",
+          "revise": "给采集说明与红色虚线间增加行距，统一两组黄色回复的左边界。保持原始对话、任务说明及两个提问共用同一激活来源的关系。"
+        }
+      }
+    },
+    {
+      "id": "5242be21a759",
+      "title": "Pretrained Vision-Language-Action Models are Surprisingly Resistant to Forgetting in Continual Learning",
+      "authors": "Huihan Liu, Changyeon Kim, Bo Liu, Minghuan Liu, Yuke Zhu",
+      "rank": "Paper",
+      "sha256": "6a3e64b83cdd2602a1adf52466fead6446389eb7f116154e5c09f718066084aa",
+      "sourcePdfSha256": "aa319e6f87a6e351e7dacc63d2a1a5850bdde99f7f9d2f356c274fa9b3a39ecc",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/5242be21a759.png",
+      "paper": "https://proceedings.mlr.press/v306/liu26bu.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71117",
+      "pdf": "",
+      "pdfPage": 8,
+      "reference": "Figure 6",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 跨任务组件互换的三段实验图",
+      "content": {
+        "zh-CN": {
+          "heading": "跨任务组件互换的三段实验图",
+          "analysis": "绿色系上层代表视觉语言主干，暖色下层代表动作头，同一组件随任务阶段改变深浅。三段依次呈现连续训练、交叉组合和替换后再训练，虚箭头落到各自评测任务。",
+          "draw": "先将三个阶段的双层模块沿水平方向串起，再用竖线划出两组互换实验。末段把替换组件叠在被划掉的旧组件上方，训练用水平实箭头，评测用向下弯曲的虚箭头。",
+          "revise": "改用深色字标注最浅的绿色与橙色块，适当增大任务下标，并避开末栏叉线。保持两种互换组合、所有评测任务编号及末段关于学习速度的疑问语气。"
+        }
+      }
+    },
+    {
+      "id": "508a12558128",
+      "title": "WeDLM: Reconciling Diffusion Language Models with Standard Causal Attention for Fast Inference",
+      "authors": "Aiwei Liu, Minghua He, Shaoxun Zeng, Sijun Zhang, Linhao Zhang, Chuhan Wu, Wei Jia, Yuan Liu, Zhou Xiao, Jie Zhou",
+      "rank": "Paper",
+      "sha256": "320810c0069b410aa6844bb64996f94e85e6d24ce633105150711911f4282e26",
+      "sourcePdfSha256": "9b233645a8aafd2054f65dba3114acd358f4f40d42f7ac54caf26bf4b8085742",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/508a12558128.png",
+      "paper": "https://proceedings.mlr.press/v306/liu26av.html",
+      "conference": "https://icml.cc/virtual/2026/oral/71142",
+      "pdf": "",
+      "pdfPage": 5,
+      "reference": "Figure 2",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 词元重排与双流分块掩码",
+      "content": {
+        "zh-CN": {
+          "heading": "词元重排与双流分块掩码",
+          "analysis": "左栏蓝色词元和橙框遮蔽位随步骤向下重排，位置下标同步保留，右栏用绿色阶梯和灰色分块对应上方记忆流与两段预测流。",
+          "draw": "逐行展示原序列、遮蔽、重排和因果掩码，给每个词元附原始位置号，再按双流输入的各段长度分割下方注意力矩阵。",
+          "revise": "将前后缀括号下的两段说明拉开，在矩阵顶部补齐与输入段落对应的分界标记，逐格保留可见区域、阻断区域及位置下标。"
+        }
+      }
+    },
+    {
+      "id": "06d49110cfca",
+      "title": "Decomposed On-Policy Distillation for Vision-Language Reasoning: Steering Gradients for Visual Grounding",
+      "authors": "Hee Suk Yoon, Eunseop Yoon, Jaehyun Jang, Soohwan Eom, Ji Woo Hong, Mark A. Hasegawa-Johnson, Qi Dai, Chong Luo, Chang D. Yoo",
+      "rank": "Paper",
+      "sha256": "096138ce3a17c28aaf7703c75c491f7d678877ddd0ed8ebaefc4238ef3dc7daf",
+      "sourcePdfSha256": "09d8566fe890029e15a4eff3054d3f40f4deb3396985c8bf14492f03d3fb6ee2",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/06d49110cfca.png",
+      "paper": "https://proceedings.mlr.press/v306/yoon26f.html",
+      "conference": "https://proceedings.mlr.press/v306/yoon26f.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 2",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 图文蒸馏三路损失与梯度方向",
+      "content": {
+        "zh-CN": {
+          "heading": "图文蒸馏三路损失与梯度方向",
+          "analysis": "上方淡紫卡片交代学生采样来源，下方同排学生和灰色教师对应四组对数概率。中部蓝粉绿描边公式与右侧同色向量相互对应，直接展示分解前后的梯度方向。",
+          "draw": "左上单独画学生生成轨迹，将轨迹分别与图文输入、纯文本输入组合后接入师生模型。中央上下排视觉目标构造及三项损失，右端从同一原点画出分量和标准目标的方向示意。",
+          "revise": "把四行概率表达式与输入箭头按基线对齐，放宽视觉目标框以免条件符号挤在一起。保持师生上下标、图像条件有无、散度两端顺序和右侧向量及弧箭头方向。"
+        }
+      }
+    },
+    {
+      "id": "0210bb7874f2",
+      "title": "Divide-and-Denoise: A Game-Theoretic Method for Fairly Composing Diffusion Models",
+      "authors": "Abhi Gupta, Polina Barabanshchikova, Vikas K Garg, Samuel Kaski, Tommi Jaakkola",
+      "rank": "Paper",
+      "sha256": "600a038ff72d898dd3a0f924735a5142254f59137421f95e4621ec842ae813a1",
+      "sourcePdfSha256": "a60cd2d86acb8a03794ae52f44e45f8086ce90ebf354f12f0ac9be80d0ea8c1a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/0210bb7874f2.png",
+      "paper": "https://proceedings.mlr.press/v306/gupta26a.html",
+      "conference": "https://proceedings.mlr.press/v306/gupta26a.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 潜空间分配与去噪的同步演化",
+      "content": {
+        "zh-CN": {
+          "heading": "潜空间分配与去噪的同步演化",
+          "analysis": "米白上行用蓝橙红三色网格记录分配，浅绿下行从噪声逐步显出狮子。中间共用三个模型的图示与上下两式，把每步网格变动和样本更新放在同一时间位置。",
+          "draw": "画出上下对齐的两条离散时间序列，上行按格着色标记分配，下行在同尺度样本上叠网格。居中展开三个模型各自的分配与图像，向上下两侧分别连接对应优化式。",
+          "revise": "放大中央小网格和优化公式下标，将省略步的箭头与状态变量分开。保持分配与样本的时间下标差异、三种颜色的区域边界及末列生成结果。"
+        }
+      }
+    },
+    {
+      "id": "534b993d3d81",
+      "title": "Efficiently Training Time-to-First-Spike Spiking Neural Networks from Scratch",
+      "authors": "Kaiwei Che, Zhengyu Ma, Yifan Huang, Peng Xue, Li Yuan, Wei Fang, Yonghong Tian",
+      "rank": "Paper",
+      "sha256": "3eb703bea2995c8a4ef4d83b24a0015c5cb48d51709abd5ac126cb3ee398b43e",
+      "sourcePdfSha256": "7121abc38296f88d1bd8e96f09e69d5959ae2f624cff001b9ba3c564d419c434",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/534b993d3d81.png",
+      "paper": "https://proceedings.mlr.press/v306/che26a.html",
+      "conference": "https://icml.cc/virtual/2026/poster/66489",
+      "pdf": "",
+      "pdfPage": 4,
+      "reference": "Figure 3",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 神经元相邻时刻的三色状态传递",
+      "content": {
+        "zh-CN": {
+          "heading": "神经元相邻时刻的三色状态传递",
+          "analysis": "两个黑色虚线框并排复现上一时刻与当前时刻，金色横线传递电位、蓝线指向发放变量、绿线进入掩码，使三种变化能分别追踪。",
+          "draw": "用等尺寸虚线框画相邻两个时间步，将输入置底、电位置中、脉冲和掩码并列在上，区分内部更新箭头、跨步连线及对外输出。",
+          "revise": "将右下角图例移到独立空白区，拉大跨步箭头与虚线边框之间的间隔，保留三个阶段的颜色对应、变量下标和顶部黑色输出。"
+        }
+      }
+    },
+    {
+      "id": "f66e20b4b3a5",
+      "title": "Interpretable Functional Koopman Learning with Non-Markovian Closure for Spatiotemporal Systems",
+      "authors": "Wanfeng Lu, He Ma, Wei Lin, Qunxi Zhu",
+      "rank": "Paper",
+      "sha256": "76fb7f12dc9320e3aa9385d8773ec5b3e8c52a9313e3cb70172b4cd1d2369be1",
+      "sourcePdfSha256": "9918ea9da373042de7923191c1beabf1206431c5acbb6f2b8b706bca00676d69",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/f66e20b4b3a5.png",
+      "paper": "https://proceedings.mlr.press/v306/lu26u.html",
+      "conference": "https://proceedings.mlr.press/v306/lu26u.html",
+      "pdf": "",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 冻结线性骨干与记忆修正的螺旋轨迹",
+      "content": {
+        "zh-CN": {
+          "heading": "冻结线性骨干与记忆修正的螺旋轨迹",
+          "analysis": "左侧浅蓝竖栏标记状态与函数空间转换，中右两栏在同色场上叠放黑、橙、青三色螺旋。实虚线接续呈现重建和外推，使两种动力学描述能够按位置比较。",
+          "draw": "先沿左边布置延迟观测、编码、解码与重建的纵向导引。中栏用橙线将线性模型轨迹叠在黑色真值上，右栏补入青色记忆修正曲线，在上下边缘对应排列采样帧。",
+          "revise": "把轨迹图例移到两幅色场上方独立留出的白带，加深浅灰的编解码标签。保留训练与外推分界、实虚线语义、冻结骨干方程和两类记忆修正选项。"
+        }
+      }
+    },
+    {
+      "id": "8b366f179632",
+      "title": "Joint-Space Empowerment for Dexterous Coordination in Tendon-Driven Hands",
+      "authors": "James Heald, Vittorio Caggiano, Vikash Kumar, Maneesh Sahani",
+      "rank": "Paper",
+      "sha256": "99e726fa9a8c5ba63675b8d35d4c501d6632be5e0fb4a8767f2369d2fbc555f9",
+      "sourcePdfSha256": "46a8d16fec1adc006f025f9df95d620575da853cc9357b1ced6c54b2da1250e9",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://proceedings.mlr.press/pmlr-license-agreement.html",
+      "venue": "ICML",
+      "year": 2026,
+      "image": "gallery/2026/ICML/8b366f179632.png",
+      "paper": "https://proceedings.mlr.press/v306/heald26a.html",
+      "conference": "https://proceedings.mlr.press/v306/heald26a.html",
+      "pdf": "",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "PMLR",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 肌腱动作与关节速度的通信通道示意",
+      "content": {
+        "zh-CN": {
+          "heading": "肌腱动作与关节速度的通信通道示意",
+          "analysis": "红绿边框把肌腱驱动和关节运动分开，右上以橙点标识蓝色曲面上的潜在动作。下方通信链沿用橙、红、绿节点，把几何图与物理量逐一对应起来。",
+          "draw": "在黑底上并置同视角的骨架驱动图和关节运动叠影，右侧绘制不同状态的蓝色曲面。下排从潜在动作开始，依次串起预编码器、动作、状态转移、下一状态和关节空间解码器，终点标关节速度。",
+          "revise": "提高右上浅蓝状态标签和后层曲面的对比度，让橙点与坐标轴错开。保留肌腱走向及姿态叠影，不移动通信通道括线的两端，维持状态转移条件和时间下标。"
+        }
+      }
+    }
+  ]
+}

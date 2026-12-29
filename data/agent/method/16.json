@@ -1,0 +1,264 @@
+{
+  "purpose": "method",
+  "page": 16,
+  "pages": 29,
+  "next": "data/agent/method/17.json",
+  "paper_defaults": {
+    "priority": "Honor explicit author and venue constraints. A promotional placement does not change the intended paper medium.",
+    "observe": "Inspect the original PNG. Compare canvas, type, contrast, color meanings, reading order and spacing. Identify one transferable rule and one feature to omit.",
+    "canvas": "Use a solid white paper canvas. For SVG put a plain white rect covering the viewBox first. Keep dark scientific images local to their panels. No decorative background or in-figure title.",
+    "type": "Match the manuscript at final column width. Default to Times New Roman for Latin labels and numbers. Keep math consistent and labels editable.",
+    "hierarchy": "Use dark ink and limited semantic accents, reinforced by shape, line style or direct labels. Preserve generous whitespace and clear endpoints.",
+    "proof": "Render at intended width on white and compare with the source and manuscript. Verify margins, label size, grayscale clarity, arrows, values and units. Structural success alone is insufficient."
+  },
+  "items": [
+    {
+      "id": "15617ba8b4d6",
+      "title": "Idiographic Personality Gaussian Process for Psychological Assessment",
+      "authors": "Yehu Chen, Muchen Xi, Jacob Montgomery, Joshua Jackson, Roman Garnett",
+      "rank": "Paper",
+      "sha256": "b3b06884f6b956ed635607c611cacd95b0657fff0ef69709294d203f74f3923a",
+      "sourcePdfSha256": "992529958cb3aa51e27b43546fad318f7d6dcb619e400aec32300deb5f71862a",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.04970v1",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/15617ba8b4d6.png",
+      "paper": "https://arxiv.org/abs/2407.04970v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/6225ca7eaef477a05d01e90b0615ab4f-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2407.04970v1#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 群体与个体载荷合成的矩阵图解",
+      "content": {
+        "zh-CN": {
+          "heading": "群体与个体载荷合成的矩阵图解",
+          "analysis": "左侧上下两组青色方格将群体和个体载荷映射为协方差矩阵，中部用带圈运算符串联时间因子，右侧粉蓝立体网格展示序数变换前后的形状。",
+          "draw": "用两个对齐的矩阵行表示群体与个体输入，分别画出对应协方差结构并在中央合并。将时间核和因子张量放入同一虚框，右端上下排列潜量与观测。",
+          "revise": "加深红色分组虚线，拉开合并符号附近的折线与矩阵边缘。保持青色单元的位置、各张量维度标注、两种带圈运算符及序数模型的转换方向。"
+        }
+      }
+    },
+    {
+      "id": "d4c252ac629a",
+      "title": "ReFT: Representation Finetuning for Language Models",
+      "authors": "Zhengxuan Wu, Aryaman Arora, Zheng Wang, Atticus Geiger, Dan Jurafsky, Christopher D. Manning, Christopher Potts",
+      "rank": "Paper",
+      "sha256": "9ad45e2b69ecc1bce1aaa60ee3bd83edebc7360e80335da3c81a283f7a070691",
+      "sourcePdfSha256": "0a05f0a333aaa5a660fcd04ebe773904a880168480990dd5e42ab5e0ec56e32b",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2404.03592v3",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/d4c252ac629a.png",
+      "paper": "https://arxiv.org/abs/2404.03592v3",
+      "conference": "https://neurips.cc/virtual/2024/poster/94174",
+      "pdf": "https://arxiv.org/pdf/2404.03592v3#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 2",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 指定层干预与低秩子空间编辑",
+      "content": {
+        "zh-CN": {
+          "heading": "指定层干预与低秩子空间编辑",
+          "analysis": "左图用绿色节点标出灰色词元栈中受干预的位置，右图把绿色平面与小型运算图并置。统一的绿色把选中隐藏状态与允许编辑的子空间联系起来。",
+          "draw": "先列出干预元组，在词元与层构成的网格中标出指定位置，画出接入和返回的曲线。右栏并置倾斜坐标平面及向量计算图，以同色标识子空间。",
+          "revise": "将斜面上的文字移至边缘并用引线指回，放大右端矩阵转置和加减号。保持第一、第三位置与第二层的选择、原向量旁路和限制在子空间内的编辑方向。"
+        }
+      }
+    },
+    {
+      "id": "045b81a45943",
+      "title": "Amortized Planning with Large-Scale Transformers: A Case Study on Chess",
+      "authors": "Anian Ruoss, Grégoire Delétang, Sourabh Medapati, Jordi Grau-Moya, Li Kevin Wenliang, Elliot Catt, John Reid, Cannada A. Lewis, Joel Veness, Tim Genewein",
+      "rank": "Paper",
+      "sha256": "5b2817c7800d7a240dd0a905181e9655d302ebb7d605e0c8cd0fdc5cb31664ac",
+      "sourcePdfSha256": "669077facef3084a0731feec80f46f1e5d39c13f519b02659e23584db5e01dec",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2402.04494v2",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/045b81a45943.png",
+      "paper": "https://arxiv.org/abs/2402.04494v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/78f0db30c39c850de728c769f42fc903-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2402.04494v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 从棋局标注表到三种落子预测器",
+      "content": {
+        "zh-CN": {
+          "heading": "从棋局标注表到三种落子预测器",
+          "analysis": "上排洋红框将选中的局面行展开为合法动作表，粉、蓝、绿三列又对应右下预测器标题。左下用不同色的圆柱列明数据划分，让监督信号与样本来源各有位置。",
+          "draw": "把棋谱、去重局面和标注数据沿顶栏排列，选一行用描边引到动作明细。下栏左侧按来源分组展示各训练和测试规模，右侧用同色列名对齐损失与决策公式。",
+          "revise": "提高上排胜率数字和左下重叠比例的对比度，为三栏策略公式设置一致的基线。保持标注值、合法动作和最优着法的对应，特别保留不同策略的极小与极大方向。"
+        }
+      }
+    },
+    {
+      "id": "4ee0e8a2c217",
+      "title": "Learning Goal-Conditioned Representations for Language Reward Models",
+      "authors": "Vaskar Nath, Dylan Slack, Jeff Da, Yuntao Ma, Hugh Zhang, Spencer Whitehead, Sean Hendryx",
+      "rank": "Paper",
+      "sha256": "3ac49ca4d5542d99f6b6aa85c995a28f173670fe64229d8acfbbc38256e74db7",
+      "sourcePdfSha256": "1ff1a83aecc7701a6fb52d1fadeb52458ae6077a551f1140e4c76b0a372402b1",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2407.13887v2",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/4ee0e8a2c217.png",
+      "paper": "https://arxiv.org/abs/2407.13887v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/d46f127a80dc58cbc0732a717285c43a-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2407.13887v2#page=2",
+      "pdfPage": 2,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "landscape",
+      "featured": false,
+      "keywords": "方法与过程 偏好回答中的源词与目标词配对",
+      "content": {
+        "zh-CN": {
+          "heading": "偏好回答中的源词与目标词配对",
+          "analysis": "同一道题下方并排两种回答，蓝色源词、绿色正目标和粉色负目标从句子延续到隐藏状态。底部相向和背向箭头直接区分两组相似度目标。",
+          "draw": "在通栏问题下各放一份回答，给抽中的词着色。分别经过奖励模型画出隐藏状态序列，把左列源状态分送至两组配对，并让目标状态按回答来源垂直下接。",
+          "revise": "为底部跨栏连线增加独立通道，错开中间两个状态说明。明确此例的两枚蓝色源状态都来自偏好回答，保留绿色与粉色目标的来源和相反优化方向。"
+        }
+      }
+    },
+    {
+      "id": "81bd46217974",
+      "title": "Variational Delayed Policy Optimization",
+      "authors": "Qingyuan Wu, Simon Sinong Zhan, Yixuan Wang, Yuhui Wang, Chung-Wei Lin, Chen Lv, Qi Zhu, Chao Huang",
+      "rank": "Paper",
+      "sha256": "0c40b7023e5808bf19664a7236aa5b51fd7b81aafb784fc4ddd8d6f5ca9ce7e6",
+      "sourcePdfSha256": "12a5e15e35317e1ac7c8a2530b39ec2a3013320af23b1fa28bed6b37ed5a0eae",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.14226v2",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/81bd46217974.png",
+      "paper": "https://arxiv.org/abs/2405.14226v2",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/61a18c8a7a1ea7445375dd7255905bc3-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2405.14226v2#page=6",
+      "pdfPage": 6,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 延迟策略与参考策略的四项损失",
+      "content": {
+        "zh-CN": {
+          "heading": "延迟策略与参考策略的四项损失",
+          "analysis": "左右两区用橙色动作、绿色状态对齐相同时间点，中央两条红色双向线标明成对比较。右侧绕行的两条红线连到参考评价器，区分了两组目标及其损失来源。",
+          "draw": "把延迟策略和信念估计器叠在左侧共享模块中，参考策略放右侧，时间序列动作在上、状态在下。利用中缝标出两组比较损失，最右另画评价器及更新线。",
+          "revise": "压缩顶部粗体标题所占高度，给右侧红折线和公式编号留出独立间距。保留两项优化方向、四项损失与方程编号的对应以及估计序列和参考序列的时间下标。"
+        }
+      }
+    },
+    {
+      "id": "2b02d77153be",
+      "title": "Warm-starting Push-Relabel",
+      "authors": "Sami Davies, Sergei Vassilvitskii, Yuyan Wang",
+      "rank": "Paper",
+      "sha256": "2fedf515996b3ce7066122d83d53edef75255d36eb938f06cbcb2090b10ae938",
+      "sourcePdfSha256": "a5a7f339a8e1e32d9c0ec8f094a374323ef7c14b8469c8479071951bfb04f556",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2405.18568v1",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "image": "gallery/2024/NeurIPS/2b02d77153be.png",
+      "paper": "https://arxiv.org/abs/2405.18568v1",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/39ec972afab01e0d8ddc6834a9d12ac1-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2405.18568v1#page=5",
+      "pdfPage": 5,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 网络流四阶段的割线移动",
+      "content": {
+        "zh-CN": {
+          "heading": "网络流四阶段的割线移动",
+          "analysis": "四张有向图共用节点位置，粗空心箭头带出折返阅读顺序。红色曲线标割，红色直箭头标当步流动，黑色实心和虚边节点让局部余缺变化可追踪。",
+          "draw": "将同一有向网络固定在两行两列中，按时间次序更新节点填充和割线形状。把当步流动用红色箭头紧贴已有边绘制，在各图下方概括本阶段处理的节点。",
+          "revise": "加粗浅灰原流量箭头并拉开与红色箭头的距离，在画面边缘添加节点状态图例。保留每一阶段割线绕过的节点、流向及后两图相同的割线位置。"
+        }
+      }
+    },
+    {
+      "id": "5548db161ced",
+      "title": "Composing Global Solutions to Reasoning Tasks via Algebraic Objects in Neural Nets",
+      "authors": "Yuandong Tian",
+      "rank": "Paper",
+      "sha256": "022458c49446e7751ff80f5c332965c855a6956bdec0301d2d5935475ad53c8e",
+      "sourcePdfSha256": "5cbba997ce1c8f665d6969a5fa7f1d8abb9b8589dd289ddeb490baddd581cba7",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2410.01779v4",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/5548db161ced.png",
+      "paper": "https://arxiv.org/abs/2410.01779v4",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/666c3cae2f4d0cd796d2113fb797f38d-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2410.01779v4#page=3",
+      "pdfPage": 3,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 从网络族和损失约束到代数组合解",
+      "content": {
+        "zh-CN": {
+          "heading": "从网络族和损失约束到代数组合解",
+          "analysis": "左列桃色网络族、灰色损失公式和约束表通过深蓝折线会合。右列从并列部分解逐层过渡到深蓝结果栏，粉箭头旁的运算名称使两步组合的先后清楚可见。",
+          "draw": "将模型族按隐藏节点数递增排列，在下方展开目标函数与充分条件表。用同色符号联结公式和表格，右侧并排写出两个部分解，分两级下箭头标注乘法和加法。",
+          "revise": "将倾斜的黄色提示移到公式区上方留白处，放大约束表中易混的下标和撇号。保持各约束集合的成员关系、两次代数组合的次序与终式的归一化因子。"
+        }
+      }
+    },
+    {
+      "id": "16d274b77e86",
+      "title": "Exploiting Task Relationships in Continual Learning via Transferability-Aware Task Embeddings",
+      "authors": "Yanru Wu, Jianning Wang, Xiangyu Chen, Enming Zhang, Yang Tan, Hanbing Liu, Yang Li",
+      "rank": "Paper",
+      "sha256": "56c8f13ede4e19364e16f94ecd4f66a05b2a7e6dac9428ea5b014a5328f91e90",
+      "sourcePdfSha256": "caf9d31383dcc7398838790004fc5339e5d6d1c502bccf4eb0ee931d44d03bb6",
+      "license": "CC-BY-4.0",
+      "rightsEvidence": "https://arxiv.org/abs/2502.11609v4",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "image": "gallery/2025/NeurIPS/16d274b77e86.png",
+      "paper": "https://arxiv.org/abs/2502.11609v4",
+      "conference": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/f3e644506dad33613919fa85af6665d0-Abstract-Conference.html",
+      "pdf": "https://arxiv.org/pdf/2502.11609v4#page=4",
+      "pdfPage": 4,
+      "reference": "Figure 1",
+      "version": "arXiv",
+      "category": "method",
+      "layout": "wide",
+      "featured": false,
+      "keywords": "方法与过程 持续学习中的任务时间轴与嵌入引导",
+      "content": {
+        "zh-CN": {
+          "heading": "持续学习中的任务时间轴与嵌入引导",
+          "analysis": "上排按时间列出过去、当前和未来任务，橙色虚框突出当前模型。浅蓝训练带与浅黄嵌入带上下对齐，蓝黄曲线区分历史信息进入两条学习路径的方式。",
+          "draw": "横向铺开任务序列，用灰色弱化过去与未来区，在当前任务框内画输入、参数和输出。下方分别放超网络和任务嵌入，沿时间轴对齐索引，用异色弧线连接历史嵌入。",
+          "revise": "将正则化与引导标签移出最密集的曲线交会区，拉开带帽和无帽嵌入的间距。保留任务可访问性、各索引以及蓝黄弧线各自的起止点。"
+        }
+      }
+    }
+  ]
+}
