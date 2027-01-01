@@ -63,7 +63,13 @@
       "method": "Methods and processes",
       "result": "Experimental results",
       "table": "Paper tables"
-    }
+    },
+    "headline": "Atlas",
+    "filters": "Filter figures",
+    "menu": "Menu",
+    "theme": "Switch page color",
+    "guide": "Agent guide",
+    "gallery": "Gallery"
   },
   "zh-CN": {
     "name": "科研图表设计模式库",
@@ -129,7 +135,13 @@
       "method": "方法与过程",
       "result": "实验结果",
       "table": "论文表格"
-    }
+    },
+    "headline": "顶会图鉴",
+    "filters": "筛选图表",
+    "menu": "菜单",
+    "theme": "切换页面底色",
+    "guide": "Agent 指南",
+    "gallery": "画廊"
   },
   "ja": {
     "name": "研究図表のデザインパターン集",
@@ -195,7 +207,13 @@
       "method": "手法と過程",
       "result": "実験結果",
       "table": "論文の表"
-    }
+    },
+    "headline": "論文図鑑",
+    "filters": "図表を絞り込む",
+    "menu": "メニュー",
+    "theme": "背景色を切り替え",
+    "guide": "Agent ガイド",
+    "gallery": "ギャラリー"
   },
   "ko": {
     "name": "연구 도표 디자인 패턴 라이브러리",
@@ -261,6 +279,12 @@
       "method": "방법과 과정",
       "result": "실험 결과",
       "table": "논문 표"
-    }
+    },
+    "headline": "논문 도감",
+    "filters": "그림 필터",
+    "menu": "메뉴",
+    "theme": "배경색 전환",
+    "guide": "Agent 가이드",
+    "gallery": "갤러리"
   }
 }
